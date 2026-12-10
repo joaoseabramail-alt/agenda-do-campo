@@ -17426,6 +17426,276 @@
      "nota": "Campo null mantido: não equivale a ausência de toxicidade. Não foi recuperada avaliação primária suficiente da planta inteira e dos diferentes usos."
     }
    }
+  },
+  {
+   "id": "ameixeira_jardim",
+   "nome": "Ameixeira-de-jardim (mirabolano)",
+   "nome_cientifico": "Prunus cerasifera",
+   "categoria": "ornamental",
+   "folha": "caduca",
+   "tipo_lua": "a",
+   "propagacao": {
+    "sementeira": {
+     "dificuldade": 1,
+     "meses": [
+      10,
+      11,
+      12
+     ],
+     "nota": "Semeie os caroços no outono, ao ar livre, para o frio do inverno quebrar a dormência.",
+     "fiel_variedade": false
+    },
+    "estacas": {
+     "dificuldade": 2,
+     "meses": [
+      11,
+      12,
+      1
+     ],
+     "nota": "Estacas lenhosas de ramos do ano, no repouso."
+    },
+    "enxertia": {
+     "dificuldade": 2,
+     "meses": [
+      7,
+      8
+     ],
+     "nota": "Borbulha em T para manter as formas de folha roxa (por exemplo, 'Pissardii'), quando a casca descola."
+    }
+   },
+   "metodo_recomendado": [
+    "enxertia",
+    "estacas"
+   ],
+   "nota_variedade": "As formas de folha roxa não se mantêm por semente.",
+   "poda": [
+    {
+     "meses": [
+      6,
+      7
+     ],
+     "tipo": "Precisa de pouca poda. Se for preciso, pode depois da floração ou no verão, em tempo seco, para reduzir o risco da doença do chumbo; evite podar no inverno"
+    }
+   ],
+   "plantacao": {
+    "meses": [
+     11,
+     12,
+     1,
+     2,
+     3
+    ],
+    "o_que": "raiz nua ou torrão"
+   },
+   "colheita": [
+    7,
+    8
+   ],
+   "adubacao": "Use cobertura orgânica afastada do tronco. Só reforce a adubação se o crescimento ou uma análise indicar necessidade.",
+   "rega": "Regue em períodos secos durante a instalação. Depois, só em secas prolongadas.",
+   "floracao": "Floresce cedo, no fim do inverno (fevereiro–março), antes ou com as primeiras folhas.",
+   "solo": "Pouco exigente; prefere solo bem drenado.",
+   "resistencia_geada": "Rústica no solo; as flores precoces podem queimar com geadas tardias.",
+   "exposicao": "Sol pleno.",
+   "autoctone": false,
+   "toxicidade": "Os frutos maduros são comestíveis, mas os caroços, as folhas e a casca contêm compostos cianogénicos: não os coma."
+  },
+  {
+   "id": "leucadendron",
+   "nome": "Leucadendro 'Wilson's Wonder'",
+   "nome_cientifico": "Leucadendron 'Wilson's Wonder'",
+   "categoria": "ornamental",
+   "folha": "persistente",
+   "tipo_lua": "a",
+   "propagacao": {
+    "estacas": {
+     "dificuldade": 3,
+     "meses": [
+      8,
+      9,
+      10
+     ],
+     "nota": "Estacas semi-lenhosas de pontas, em substrato muito drenante e sem adubo; é a forma de manter a cultivar."
+    }
+   },
+   "metodo_recomendado": [
+    "estacas"
+   ],
+   "nota_variedade": "Cultivar híbrida: só se mantém por estaca.",
+   "poda": [
+    {
+     "meses": [
+      4,
+      5
+     ],
+     "tipo": "Depois da floração, corte os ramos que floriram cerca de um terço, sempre acima de folhas. Não corte para dentro da madeira velha sem folhas, que não rebenta"
+    }
+   ],
+   "plantacao": {
+    "meses": [
+     3,
+     4,
+     10
+    ],
+    "o_que": "torrão"
+   },
+   "adubacao": "Normalmente não precisa de adubo. Não use adubos com fósforo nem estrume: as proteáceas são muito sensíveis. Se for preciso, use adubo próprio para proteáceas.",
+   "rega": "Regue na instalação. Depois de estabelecido tolera secura; o encharcamento mata a planta.",
+   "floracao": "Brácteas amarelas e vermelhas do fim do inverno à primavera.",
+   "solo": "Solo ácido, pobre e muito bem drenado; evite solos pesados ou calcários.",
+   "resistencia_geada": "Tolera geadas ligeiras; proteja as plantas jovens e as de vaso nas geadas fortes.",
+   "exposicao": "Sol pleno, em local arejado.",
+   "autoctone": false,
+   "toxicidade": null
+  },
+  {
+   "id": "alfeneiro_japao",
+   "nome": "Alfeneiro-do-japão",
+   "nome_cientifico": "Ligustrum lucidum",
+   "categoria": "ornamental",
+   "folha": "persistente",
+   "tipo_lua": "a",
+   "propagacao": {
+    "estacas": {
+     "dificuldade": 1,
+     "meses": [
+      7,
+      8,
+      9
+     ],
+     "nota": "Estacas semi-lenhosas; enraízam com facilidade."
+    },
+    "sementeira": {
+     "dificuldade": 1,
+     "meses": [
+      10,
+      11
+     ],
+     "nota": "Germina facilmente; não deixe que as sementes se espalhem para matas ou margens de rios.",
+     "fiel_variedade": false
+    }
+   },
+   "poda": [
+    {
+     "meses": [
+      3,
+      4
+     ],
+     "tipo": "Em árvore, pouca poda: retire ramos mortos ou mal colocados. Em sebe, apare na primavera e, se preciso, no verão"
+    },
+    {
+     "meses": [
+      7,
+      8
+     ],
+     "tipo": "Se quiser evitar que se espalhe por semente, corte os cachos de flores depois de florirem, antes de formarem frutos"
+    }
+   ],
+   "plantacao": {
+    "meses": [
+     3,
+     4,
+     10,
+     11
+    ],
+    "o_que": "torrão"
+   },
+   "adubacao": "Use cobertura orgânica afastada do tronco. Só reforce a adubação se o crescimento ou uma análise indicar necessidade.",
+   "rega": "Regue em períodos secos durante a instalação. Depois, só em secas prolongadas.",
+   "floracao": "Cachos de flores brancas e perfumadas no início do verão; frutos negros no outono e inverno.",
+   "solo": "Pouco exigente; tolera solos pobres.",
+   "resistencia_geada": "Rústico no solo.",
+   "exposicao": "Sol ou meia-sombra.",
+   "autoctone": false,
+   "toxicidade": "Os frutos e as folhas são tóxicos se ingeridos; mantenha-os fora do alcance de crianças e animais.",
+   "legal": "Espalha-se facilmente por semente levada pelas aves e pode escapar dos jardins: não o plante junto a matas ou margens de rios e confirme o seu estatuto no DL 92/2019 antes de propagar.",
+   "legal_botoes": [
+    "plantar",
+    "sem",
+    "estacas"
+   ]
+  },
+  {
+   "id": "goji",
+   "nome": "Goji",
+   "nome_cientifico": "Lycium barbarum",
+   "categoria": "pequeno fruto",
+   "folha": "caduca",
+   "tipo_lua": "a",
+   "propagacao": {
+    "estacas": {
+     "dificuldade": 1,
+     "meses": [
+      12,
+      1,
+      2,
+      6,
+      7
+     ],
+     "nota": "Estacas lenhosas no repouso ou herbáceas no início do verão; enraízam com facilidade."
+    },
+    "sementeira": {
+     "dificuldade": 1,
+     "meses": [
+      3,
+      4
+     ],
+     "nota": "Semeie as sementes de frutos maduros em alfobre.",
+     "fiel_variedade": false
+    }
+   },
+   "metodo_recomendado": [
+    "estacas"
+   ],
+   "divisao": [
+    {
+     "meses": [
+      2,
+      3
+     ],
+     "metodo": "Separe os rebentos que nascem das raízes, com raiz, e plante-os logo"
+    }
+   ],
+   "poda": [
+    {
+     "meses": [
+      1,
+      2
+     ],
+     "tipo": "No fim do inverno, retire os ramos mortos, fracos ou cruzados e encurte os muito compridos; os frutos formam-se nos rebentos novos e nos ramos do ano anterior"
+    },
+    {
+     "meses": [
+      6,
+      7
+     ],
+     "tipo": "No verão, retire os rebentos da base e das raízes que não forem necessários, para a planta não se espalhar"
+    }
+   ],
+   "plantacao": {
+    "meses": [
+     11,
+     12,
+     1,
+     2,
+     3
+    ],
+    "o_que": "raiz nua ou torrão"
+   },
+   "colheita": [
+    7,
+    8,
+    9,
+    10
+   ],
+   "adubacao": "Use cobertura orgânica afastada do tronco. Só reforce a adubação se o crescimento ou uma análise indicar necessidade.",
+   "rega": "Regue em períodos secos durante a instalação e o crescimento dos frutos; tolera alguma secura depois de estabelecido.",
+   "floracao": "Pequenas flores violeta do fim da primavera ao verão.",
+   "solo": "Pouco exigente; prefere solo bem drenado.",
+   "resistencia_geada": "Rústico no solo.",
+   "exposicao": "Sol pleno.",
+   "autoctone": false,
+   "toxicidade": "Os frutos maduros são comestíveis. Quem toma anticoagulantes (varfarina) deve falar com o médico antes de os comer com regularidade."
   }
  ]
 }
