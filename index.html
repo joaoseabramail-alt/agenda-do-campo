@@ -511,12 +511,12 @@ document.addEventListener("click",e=>{
 /* ---------- Pesquisa de plantas ---------- */
 const semAc=s=>String(s||"").toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g,"");
 function linhaPlanta(p){
-  return `<li><div class="it-top"><button type="button" class="ficha-btn it-name" data-id="${esc(p.id)}" aria-expanded="false"><span class="seta" aria-hidden="true">›</span><span>${esc(p.nome)}<i class="sci">${esc(p.nome_cientifico)}</i></span></button></div></li>`;
+  return `<li><div class="it-top"><button type="button" class="ficha-btn it-name" data-id="${esc(p.id)}" aria-expanded="false"><span class="seta" aria-hidden="true">›</span><span>${esc(p.nome)}<i class="sci">${esc(p.nome_cientifico)}${p.outros_nomes&&p.outros_nomes.length?" · também: "+esc(p.outros_nomes.join(", ")):""}</i></span></button></div></li>`;
 }
 function mostrarResultados(){
   const box=$("resultados"),q=semAc($("procura").value.trim());
   if(!DB||!q){box.hidden=true;box.innerHTML="";return}
-  const res=DB.plantas.filter(p=>semAc(p.nome).includes(q)||semAc(p.nome_cientifico).includes(q));
+  const res=DB.plantas.filter(p=>semAc(p.nome).includes(q)||semAc(p.nome_cientifico).includes(q)||(p.outros_nomes||[]).some(n=>semAc(n).includes(q)));
   res.sort((a,b)=>(semAc(a.nome).startsWith(q)?0:1)-(semAc(b.nome).startsWith(q)?0:1)||a.nome.localeCompare(b.nome,"pt"));
   const info=res.length?res.length+(res.length===1?" planta encontrada":" plantas encontradas")+". Toque no nome para ver a ficha.":"Nenhuma planta com esse nome na base de dados.";
   box.innerHTML=`<div class="res-info" role="status">${info}</div>${res.length?`<ul class="resultados">${res.map(linhaPlanta).join("")}</ul>`:""}`;

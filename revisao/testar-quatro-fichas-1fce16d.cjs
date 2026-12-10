@@ -4,7 +4,9 @@ const fs=require('fs'),path=require('path'),cp=require('child_process'),vm=requi
 const root=path.join(__dirname,'..'),base='1fce16daa4487091286ada8764cb5ba0f829ef51';
 const disk=f=>fs.readFileSync(path.join(root,f),'utf8');
 const at=(r,f)=>cp.execFileSync('git',['show',`${r}:${f}`],{cwd:root,encoding:'utf8'});
-const now=f=>process.env.AGENDA_RONDA_QUATRO?at(process.env.AGENDA_RONDA_QUATRO,f):disk(f);
+// Ronda publicada: os dados ficam fixados no commit aceite (fd436c8), como nos outros testes; AGENDA_RONDA_QUATRO permite outro commit.
+const ronda=process.env.AGENDA_RONDA_QUATRO||'fd436c8';
+const now=f=>at(ronda,f);
 const B=JSON.parse(at(base,'plantas.json')).plantas,A=JSON.parse(now('plantas.json')).plantas;
 const before=new Map(B.map(p=>[p.id,p])),after=new Map(A.map(p=>[p.id,p]));
 const ids=['ameixeira_jardim','leucadendron','alfeneiro_japao','goji'];

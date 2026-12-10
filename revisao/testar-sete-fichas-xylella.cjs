@@ -5,7 +5,9 @@ const fs=require('fs'),path=require('path'),cp=require('child_process'),vm=requi
 const root=path.join(__dirname,'..'),base='cf11ab885475a56dfcc6ee7f03e18c570b9d9819';
 const old=f=>cp.execFileSync('git',['show',`${base}:${f}`],{cwd:root,encoding:'utf8'});
 const read=f=>fs.readFileSync(path.join(root,f),'utf8');
-const data=f=>process.env.AGENDA_RONDA_SETE?cp.execFileSync('git',['show',`${process.env.AGENDA_RONDA_SETE}:${f}`],{cwd:root,encoding:'utf8'}):read(f);
+// Ronda publicada: os dados ficam fixados no commit aceite (b2cb478), como nos outros testes; AGENDA_RONDA_SETE permite outro commit.
+const ronda=process.env.AGENDA_RONDA_SETE||'b2cb478';
+const data=f=>cp.execFileSync('git',['show',`${ronda}:${f}`],{cwd:root,encoding:'utf8'});
 const B=JSON.parse(old('plantas.json')),A=JSON.parse(data('plantas.json'));
 const ids=['castanheiro_india','pimento_padron','poligala','pitosporo_tenuifolium','lima_dedo','tuia_gigante','cipreste_comum'];
 const before=new Map(B.plantas.map(p=>[p.id,p])),after=new Map(A.plantas.map(p=>[p.id,p]));
