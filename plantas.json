@@ -17436,13 +17436,13 @@
    "tipo_lua": "a",
    "propagacao": {
     "sementeira": {
-     "dificuldade": 1,
+     "dificuldade": 3,
      "meses": [
       10,
       11,
       12
      ],
-     "nota": "Semeie os caroços no outono, ao ar livre, para o frio do inverno quebrar a dormência.",
+     "nota": "Semeie os caroços no outono, em viveiro protegido de roedores. A dormência é profunda: um inverno pode não bastar e a germinação pode prolongar-se por mais de uma estação.",
      "fiel_variedade": false
     },
     "estacas": {
@@ -17450,9 +17450,11 @@
      "meses": [
       11,
       12,
-      1
+      1,
+      6,
+      7
      ],
-     "nota": "Estacas lenhosas de ramos do ano, no repouso."
+     "nota": "Lenhosas no repouso; herbáceas no início do verão, com calor de fundo. O enraizamento depende do clone e das condições; o sucesso não é igual em todas as cultivares."
     },
     "enxertia": {
      "dificuldade": 2,
@@ -17460,21 +17462,21 @@
       7,
       8
      ],
-     "nota": "Borbulha em T para manter as formas de folha roxa (por exemplo, 'Pissardii'), quando a casca descola."
+     "nota": "Borbulha em lasca para conservar uma cultivar identificada, em porta-enxerto compatível; não confundir rebentos do porta-enxerto com a cultivar."
     }
    },
    "metodo_recomendado": [
     "enxertia",
     "estacas"
    ],
-   "nota_variedade": "As formas de folha roxa não se mantêm por semente.",
+   "nota_variedade": "A semente não garante a cultivar de folha roxa. Use estacas ou enxertos de uma planta-mãe identificada; não colha material abaixo do ponto de enxertia.",
    "poda": [
     {
      "meses": [
       6,
       7
      ],
-     "tipo": "Precisa de pouca poda. Se for preciso, pode depois da floração ou no verão, em tempo seco, para reduzir o risco da doença do chumbo; evite podar no inverno"
+     "tipo": "Pouca ou nenhuma poda de rotina. Se necessária, faça poucos cortes no verão e em tempo seco, para reduzir o risco de doença do chumbo; evite a poda de inverno"
     }
    ],
    "plantacao": {
@@ -17493,12 +17495,31 @@
    ],
    "adubacao": "Use cobertura orgânica afastada do tronco. Só reforce a adubação se o crescimento ou uma análise indicar necessidade.",
    "rega": "Regue em períodos secos durante a instalação. Depois, só em secas prolongadas.",
-   "floracao": "Floresce cedo, no fim do inverno (fevereiro–março), antes ou com as primeiras folhas.",
+   "floracao": "Floração precoce, no fim do inverno ou início da primavera, dependente da cultivar e do clima.",
    "solo": "Pouco exigente; prefere solo bem drenado.",
    "resistencia_geada": "Rústica no solo; as flores precoces podem queimar com geadas tardias.",
    "exposicao": "Sol pleno.",
    "autoctone": false,
-   "toxicidade": "Os frutos maduros são comestíveis, mas os caroços, as folhas e a casca contêm compostos cianogénicos: não os coma."
+   "toxicidade": "A polpa dos frutos maduros é comestível, confirmada a espécie. Não coma folhas, ramos ou sementes; não mastigue nem triture os caroços e retire-os antes de fazer sumo, pois contêm compostos cianogénicos.",
+   "notas": {
+    "estacas": {
+     "11": "Material lenhoso de ramos do ano, durante o repouso.",
+     "12": "Material lenhoso de ramos do ano, durante o repouso.",
+     "1": "Material lenhoso de ramos do ano, durante o repouso.",
+     "6": "Material herbáceo no início do verão; calor de fundo e humidade controlada.",
+     "7": "Material herbáceo no início do verão; calor de fundo e humidade controlada."
+    }
+   },
+   "revisao": {
+    "propagacao.sementeira": {"estado":"parcial","data_revisao":"2026-12-10","alcance":{"verificado":["tecnica","texto"],"por_rever":["meses","dificuldade"]},"fontes":[{"titulo":"Forest Research — Prunus cerasifera","url":"https://www.forestresearch.gov.uk/tools-and-resources/seed-storage/prunus-cerasifera/","seccao":"Dormancy characteristics; Efficacy of pretreatment","consultado":"2026-12-10","sustenta":["tecnica","texto"]}],"adaptacao_local":{"estado":"provisoria","nota":"Meses orientativos; não validados por observação em Sardoura."},"nota":"A escala 3 é editorial, por dormência profunda e germinação irregular; a fonte não atribui um número de dificuldade. Outubro–dezembro permanece orientativo."},
+    "propagacao.estacas": {"estado":"parcial","data_revisao":"2026-12-10","alcance":{"verificado":["tecnica","texto"],"por_rever":["meses","dificuldade"]},"fontes":[{"titulo":"RHS — Prunus cerasifera","url":"https://www.rhs.org.uk/plants/94416/prunus-cerasifera-f/details","seccao":"Propagation; Pruning","consultado":"2026-12-10","sustenta":["tecnica","texto"]},{"titulo":"Ugur e Gundesli (2020) — Investigation of propagation with hardwood cutting in different Prunus species","url":"https://dergipark.org.tr/en/download/article-file/1246751","seccao":"Material and Methods, p. 185; Results","consultado":"2026-12-10","sustenta":["tecnica","texto"]}],"adaptacao_local":{"estado":"provisoria","nota":"Meses orientativos; não validados por observação em Sardoura."},"nota":"Junho–julho acrescentado para herbáceas. O ensaio de lenhosas é de porta-enxertos e ambiente controlado; não valida a dificuldade 2 de uma cultivar ornamental nem um protocolo doméstico."},
+    "propagacao.enxertia": {"estado":"parcial","data_revisao":"2026-12-10","alcance":{"verificado":["tecnica","texto"],"por_rever":["meses","dificuldade"]},"fontes":[{"titulo":"RHS — Prunus cerasifera Nigra","url":"https://www.rhs.org.uk/plants/61117/prunus-cerasifera-nigra/details","seccao":"Propagation","consultado":"2026-12-10","sustenta":["tecnica","texto"]}],"adaptacao_local":{"estado":"provisoria","nota":"Meses orientativos; não validados por observação em Sardoura."},"nota":"Corrigida borbulha em T para lasca conforme a fonte; julho–agosto é uma janela orientativa, sem validação local."},
+    "poda": {"estado":"parcial","data_revisao":"2026-12-10","alcance":{"verificado":["tecnica","texto"],"por_rever":["meses"]},"fontes":[{"titulo":"RHS — Prunus cerasifera","url":"https://www.rhs.org.uk/plants/94416/prunus-cerasifera-f/details","seccao":"Propagation; Pruning","consultado":"2026-12-10","sustenta":["tecnica","texto"]}],"adaptacao_local":{"estado":"provisoria","nota":"Meses orientativos; não validados por observação em Sardoura."},"nota":"Mantém junho–julho; verão seco é o critério, não qualquer momento depois da floração."},
+    "toxicidade": {"estado":"confirmado","data_revisao":"2026-12-10","alcance":{"verificado":["texto"],"por_rever":[]},"fontes":[{"titulo":"NC State Extension — Prunus cerasifera","url":"https://plants.ces.ncsu.edu/plants/prunus-cerasifera/","seccao":"Poisonous to Humans; Edibility","consultado":"2026-12-10","sustenta":["texto"]}]},
+    "colheita": {"estado":"parcial","data_revisao":"2026-12-10","alcance":{"verificado":["tecnica"],"por_rever":["meses"]},"fontes":[{"titulo":"NC State Extension — Prunus cerasifera","url":"https://plants.ces.ncsu.edu/plants/prunus-cerasifera/","seccao":"Poisonous to Humans; Edibility","consultado":"2026-12-10","sustenta":["tecnica"]}],"adaptacao_local":{"estado":"provisoria","nota":"Meses orientativos; não validados por observação em Sardoura."},"nota":"Julho–agosto não foi confirmado em Sardoura; algumas cultivares ornamentais dão pouco ou nenhum fruto."},
+    "plantacao": {"estado":"provisorio","data_revisao":"2026-12-10","alcance":{"verificado":[],"por_rever":["meses","tecnica"]},"fontes":[],"nota":"Novembro–março mantido para plantas em repouso; não plantar em solo gelado ou encharcado. Falta validação da janela local."},
+    "floracao": {"estado":"parcial","data_revisao":"2026-12-10","alcance":{"verificado":["texto"],"por_rever":["meses"]},"fontes":[{"titulo":"NC State Extension — Prunus cerasifera","url":"https://plants.ces.ncsu.edu/plants/prunus-cerasifera/","seccao":"Seasons of Interest","consultado":"2026-12-10","sustenta":["texto"]}],"adaptacao_local":{"estado":"provisoria","nota":"Estação de referência; não confirma a época observada em Sardoura."}}
+   }
   },
   {
    "id": "leucadendron",
@@ -17511,24 +17532,24 @@
     "estacas": {
      "dificuldade": 3,
      "meses": [
+      7,
       8,
-      9,
-      10
+      9
      ],
-     "nota": "Estacas semi-lenhosas de pontas, em substrato muito drenante e sem adubo; é a forma de manter a cultivar."
+     "nota": "Para conservar o clone, estacas semi-lenhosas de planta-mãe identificada, com calor de fundo e humidade controlada; evite encharcar o substrato. Cultivar masculina, também conhecida por Bell’s Sunrise; a semente não reproduz o clone."
     }
    },
    "metodo_recomendado": [
     "estacas"
    ],
-   "nota_variedade": "Cultivar híbrida: só se mantém por estaca.",
+   "nota_variedade": "Cultivar híbrida masculina, também conhecida por Bell’s Sunrise. Conserva-se por propagação vegetativa, normalmente por estacas; a semente não reproduz o clone.",
    "poda": [
     {
      "meses": [
       4,
       5
      ],
-     "tipo": "Depois da floração, corte os ramos que floriram cerca de um terço, sempre acima de folhas. Não corte para dentro da madeira velha sem folhas, que não rebenta"
+     "tipo": "Depois de terminar a floração, apare só se necessário, deixando folhagem em cada ramo cortado. Evite uma poda forte em madeira sem folhas"
     }
    ],
    "plantacao": {
@@ -17539,14 +17560,23 @@
     ],
     "o_que": "torrão"
    },
-   "adubacao": "Normalmente não precisa de adubo. Não use adubos com fósforo nem estrume: as proteáceas são muito sensíveis. Se for preciso, use adubo próprio para proteáceas.",
+   "adubacao": "Não adube por rotina. Se houver necessidade, use formulação de baixo teor de fósforo adequada a proteáceas, conforme o rótulo; evite adubações fortes e estrume.",
    "rega": "Regue na instalação. Depois de estabelecido tolera secura; o encharcamento mata a planta.",
-   "floracao": "Brácteas amarelas e vermelhas do fim do inverno à primavera.",
-   "solo": "Solo ácido, pobre e muito bem drenado; evite solos pesados ou calcários.",
+   "floracao": "Brácteas coloridas do outono à primavera; floração sobretudo no inverno e primavera, variável com o local.",
+   "solo": "Solo muito bem drenado. Esta cultivar pode tolerar alguma alcalinidade; não a plante em solo que permaneça encharcado.",
    "resistencia_geada": "Tolera geadas ligeiras; proteja as plantas jovens e as de vaso nas geadas fortes.",
    "exposicao": "Sol pleno, em local arejado.",
    "autoctone": false,
-   "toxicidade": null
+   "toxicidade": null,
+   "revisao": {
+    "propagacao.estacas": {"estado":"parcial","data_revisao":"2026-12-10","alcance":{"verificado":["tecnica","texto"],"por_rever":["meses","dificuldade"]},"fontes":[{"titulo":"RHS — Leucadendron salignum","url":"https://www.rhs.org.uk/plants/9990/leucadendron-salignum/details","seccao":"Propagation","consultado":"2026-12-10","sustenta":["tecnica","texto"]},{"titulo":"San Marcos Growers — Leucadendron Wilson’s Wonder (arquivo do viveiro)","url":"https://www.smgrowers.com/products/plants/plantdisplay.asp?plant_id=4598","seccao":"Habit and Cultural Information; descrição da cultivar","consultado":"2026-12-10","sustenta":["texto"]}],"adaptacao_local":{"estado":"provisoria","nota":"Meses orientativos; não validados por observação em Sardoura."},"nota":"Julho–setembro em vez de agosto–outubro: tradução orientativa de verão/início do outono. Extrapolação de L. salignum, um dos progenitores; não é ensaio de Wilson’s Wonder em Sardoura."},
+    "poda": {"estado":"parcial","data_revisao":"2026-12-10","alcance":{"verificado":["tecnica","texto"],"por_rever":["meses"]},"fontes":[{"titulo":"University of California ANR — Leucadendron","url":"https://ucanr.edu/blog/uc-master-gardeners-diggin-it-slo/article/leucadendron","seccao":"Snapshot; poda depois da floração","consultado":"2026-12-10","sustenta":["tecnica","texto"]}],"adaptacao_local":{"estado":"provisoria","nota":"Meses orientativos; não validados por observação em Sardoura."},"nota":"Abril–maio mantém-se condicionado ao fim efetivo da floração; fonte ao nível do género, não ensaio desta cultivar."},
+    "solo": {"estado":"confirmado","data_revisao":"2026-12-10","alcance":{"verificado":["texto"],"por_rever":[]},"fontes":[{"titulo":"San Marcos Growers — Leucadendron Wilson’s Wonder (arquivo do viveiro)","url":"https://www.smgrowers.com/products/plants/plantdisplay.asp?plant_id=4598","seccao":"Habit and Cultural Information; descrição da cultivar","consultado":"2026-12-10","sustenta":["texto"]}],"nota":"Observações de um produtor californiano desta cultivar; tolerância à alcalinidade não significa tolerância ao encharcamento."},
+    "floracao": {"estado":"parcial","data_revisao":"2026-12-10","alcance":{"verificado":["texto"],"por_rever":["meses"]},"fontes":[{"titulo":"San Marcos Growers — Leucadendron Wilson’s Wonder (arquivo do viveiro)","url":"https://www.smgrowers.com/products/plants/plantdisplay.asp?plant_id=4598","seccao":"Habit and Cultural Information; descrição da cultivar","consultado":"2026-12-10","sustenta":["texto"]}],"adaptacao_local":{"estado":"provisoria","nota":"Meses orientativos; não validados por observação em Sardoura."},"nota":"Fonte do hemisfério norte; as brácteas não são a mesma coisa que o período de abertura das flores. Não confirma datas locais."},
+    "adubacao": {"estado":"parcial","data_revisao":"2026-12-10","alcance":{"verificado":["texto"],"por_rever":["tecnica"]},"fontes":[{"titulo":"SANBI PlantZAfrica — Leucadendron sessile","url":"https://pza.sanbi.org/leucadendron-sessile","seccao":"Growing: excerto indexado sobre adubos com pouco ou nenhum P; acesso direto bloqueado","consultado":"2026-12-10","sustenta":["texto"]},{"titulo":"University of California ANR — Leucadendron","url":"https://ucanr.edu/blog/uc-master-gardeners-diggin-it-slo/article/leucadendron","seccao":"Snapshot; poda depois da floração","consultado":"2026-12-10","sustenta":["texto"]}],"nota":"Retirada a proibição absoluta de qualquer fósforo. Sem dose universal; SANBI consultado através do excerto indexado, por bloqueio do acesso direto, e relativo a outra espécie do género."},
+    "plantacao": {"estado":"provisorio","data_revisao":"2026-12-10","alcance":{"verificado":[],"por_rever":["meses","tecnica"]},"fontes":[],"nota":"Março–abril e outubro mantidos como orientação; decidir pela drenagem e pelo risco de frio no local."},
+    "toxicidade": {"estado":"provisorio","data_revisao":"2026-12-10","alcance":{"verificado":[],"por_rever":["texto"]},"fontes":[],"nota":"Null não significa planta não tóxica: não foi encontrada avaliação primária suficiente da cultivar e dos diferentes usos."}
+   }
   },
   {
    "id": "alfeneiro_japao",
@@ -17561,34 +17591,38 @@
      "meses": [
       7,
       8,
-      9
+      9,
+      12,
+      1,
+      2
      ],
-     "nota": "Estacas semi-lenhosas; enraízam com facilidade."
+     "nota": "Semi-lenhosas no verão ou lenhosas no inverno, de planta-mãe identificada; não são a mesma técnica nem têm sucesso garantido."
     },
     "sementeira": {
-     "dificuldade": 1,
+     "dificuldade": null,
      "meses": [
       10,
       11
      ],
-     "nota": "Germina facilmente; não deixe que as sementes se espalhem para matas ou margens de rios.",
+     "nota": "A semente não conserva uma cultivar selecionada. Contenha a frutificação e a regeneração espontânea; evite dispersar sementes para matas e linhas de água.",
      "fiel_variedade": false
     }
    },
    "poda": [
     {
      "meses": [
-      3,
-      4
+      6,
+      7,
+      8
      ],
-     "tipo": "Em árvore, pouca poda: retire ramos mortos ou mal colocados. Em sebe, apare na primavera e, se preciso, no verão"
+     "tipo": "Num exemplar em árvore, pouca poda; se necessária, corrija no verão. Em sebe, apare ligeiramente conforme o crescimento"
     },
     {
      "meses": [
       7,
       8
      ],
-     "tipo": "Se quiser evitar que se espalhe por semente, corte os cachos de flores depois de florirem, antes de formarem frutos"
+     "tipo": "Para conter a dispersão, retire as inflorescências antes da formação dos frutos; adapte a intervenção à floração observada"
     }
    ],
    "plantacao": {
@@ -17608,12 +17642,34 @@
    "exposicao": "Sol ou meia-sombra.",
    "autoctone": false,
    "toxicidade": "Os frutos e as folhas são tóxicos se ingeridos; mantenha-os fora do alcance de crianças e animais.",
-   "legal": "Espalha-se facilmente por semente levada pelas aves e pode escapar dos jardins: não o plante junto a matas ou margens de rios e confirme o seu estatuto no DL 92/2019 antes de propagar.",
+   "legal": "Ligustrum lucidum não consta do anexo II do DL 92/2019 consultado. Isso não autoriza a introdução na natureza: contenha a frutificação e a regeneração espontânea.",
    "legal_botoes": [
     "plantar",
     "sem",
     "estacas"
-   ]
+   ],
+   "nota_variedade": "Não confundir Ligustrum lucidum com L. japonicum pelo nome comum. Para conservar uma cultivar, use propagação vegetativa de material identificado.",
+   "invasora": false,
+   "notas": {
+    "estacas": {
+     "7": "Estacas semi-lenhosas no verão, conforme a maturação dos ramos.",
+     "8": "Estacas semi-lenhosas no verão, conforme a maturação dos ramos.",
+     "9": "Estacas semi-lenhosas no verão, conforme a maturação dos ramos.",
+     "12": "Estacas lenhosas no inverno.",
+     "1": "Estacas lenhosas no inverno.",
+     "2": "Estacas lenhosas no inverno."
+    }
+   },
+   "revisao": {
+    "propagacao.estacas": {"estado":"parcial","data_revisao":"2026-12-10","alcance":{"verificado":["tecnica","texto"],"por_rever":["meses","dificuldade"]},"fontes":[{"titulo":"RHS — Ligustrum lucidum","url":"https://www.rhs.org.uk/plants/10103/ligustrum-lucidum/details","seccao":"Propagation; Pruning; Potentially harmful","consultado":"2026-12-10","sustenta":["tecnica","texto"]}],"adaptacao_local":{"estado":"provisoria","nota":"Meses orientativos; não validados por observação em Sardoura."},"nota":"Acrescentado dezembro–fevereiro para a técnica lenhosa; julho–setembro para semi-lenhosas continua orientativo. A fonte não valida a dificuldade 1."},
+    "propagacao.sementeira": {"estado":"provisorio","data_revisao":"2026-12-10","alcance":{"verificado":[],"por_rever":["meses","tecnica","dificuldade"]},"fontes":[],"nota":"Retiradas a garantia de germinação fácil e a dificuldade 1 sem prova. Outubro–novembro e o protocolo de sementeira continuam por confirmar."},
+    "poda": {"estado":"parcial","data_revisao":"2026-12-10","alcance":{"verificado":["tecnica","texto"],"por_rever":["meses"]},"fontes":[{"titulo":"RHS — Ligustrum lucidum","url":"https://www.rhs.org.uk/plants/10103/ligustrum-lucidum/details","seccao":"Propagation; Pruning; Potentially harmful","consultado":"2026-12-10","sustenta":["tecnica","texto"]},{"titulo":"NC State Extension — Ligustrum lucidum","url":"https://plants.ces.ncsu.edu/plants/ligustrum-lucidum/","seccao":"Description; prevenção de dispersão; toxicidade","consultado":"2026-12-10","sustenta":["tecnica","texto"]}],"adaptacao_local":{"estado":"provisoria","nota":"Meses orientativos; não validados por observação em Sardoura."},"nota":"A correção estrutural passa de março–abril para junho–agosto. A remoção de flores depende da fenologia e ocorre antes de formar frutos, não de uma data fixa."},
+    "toxicidade": {"estado":"confirmado","data_revisao":"2026-12-10","alcance":{"verificado":["texto"],"por_rever":[]},"fontes":[{"titulo":"RHS — Ligustrum lucidum","url":"https://www.rhs.org.uk/plants/10103/ligustrum-lucidum/details","seccao":"Propagation; Pruning; Potentially harmful","consultado":"2026-12-10","sustenta":["texto"]}]},
+    "legal": {"estado":"confirmado","data_revisao":"2026-12-10","alcance":{"verificado":["estatuto","texto"],"por_rever":[]},"fontes":[{"titulo":"Diário da República — DL 92/2019, texto consolidado","url":"https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2019-124568069","seccao":"Anexo II; artigos 13.º e 17.º","consultado":"2026-12-10","sustenta":["estatuto","texto"]}],"nota":"Ausência do anexo II, não declaração de inocuidade ecológica nem autorização geral de plantação ou circulação."},
+    "invasora": {"estado":"confirmado","data_revisao":"2026-12-10","alcance":{"verificado":["estatuto"],"por_rever":[]},"fontes":[{"titulo":"Diário da República — DL 92/2019, texto consolidado","url":"https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2019-124568069","seccao":"Anexo II; artigos 13.º e 17.º","consultado":"2026-12-10","sustenta":["estatuto"]}],"nota":"False refere-se à ausência da espécie no anexo II consultado, não à ausência de comportamento invasor noutros países."},
+    "plantacao": {"estado":"provisorio","data_revisao":"2026-12-10","alcance":{"verificado":[],"por_rever":["meses","tecnica"]},"fontes":[],"nota":"Mantém março–abril e outubro–novembro; falta validação dos meses para Sardoura."},
+    "floracao": {"estado":"parcial","data_revisao":"2026-12-10","alcance":{"verificado":["texto"],"por_rever":["meses"]},"fontes":[{"titulo":"NC State Extension — Ligustrum lucidum","url":"https://plants.ces.ncsu.edu/plants/ligustrum-lucidum/","seccao":"Description","consultado":"2026-12-10","sustenta":["texto"]}],"adaptacao_local":{"estado":"provisoria","nota":"Estação de referência; não confirma a época observada em Sardoura."}}
+   }
   },
   {
    "id": "goji",
@@ -17632,7 +17688,7 @@
       6,
       7
      ],
-     "nota": "Estacas lenhosas no repouso ou herbáceas no início do verão; enraízam com facilidade."
+     "nota": "Estacas lenhosas no repouso ou herbáceas no início do verão; use material de uma planta-mãe identificada para conservar a cultivar."
     },
     "sementeira": {
      "dificuldade": 1,
@@ -17640,7 +17696,7 @@
       3,
       4
      ],
-     "nota": "Semeie as sementes de frutos maduros em alfobre.",
+     "nota": "Semear em abrigo luminoso na primavera; a germinação é favorecida a 18–20 °C. A semente não garante os caracteres de uma cultivar.",
      "fiel_variedade": false
     }
    },
@@ -17659,10 +17715,10 @@
    "poda": [
     {
      "meses": [
-      1,
-      2
+      2,
+      3
      ],
-     "tipo": "No fim do inverno, retire os ramos mortos, fracos ou cruzados e encurte os muito compridos; os frutos formam-se nos rebentos novos e nos ramos do ano anterior"
+     "tipo": "No fim do inverno ou início da primavera, faça poda ligeira: retire ramos mortos ou mal colocados e encurte só os excessivos, conservando estrutura produtiva. Uma poda forte pode reduzir a colheita seguinte"
     },
     {
      "meses": [
@@ -17695,7 +17751,29 @@
    "resistencia_geada": "Rústico no solo.",
    "exposicao": "Sol pleno.",
    "autoctone": false,
-   "toxicidade": "Os frutos maduros são comestíveis. Quem toma anticoagulantes (varfarina) deve falar com o médico antes de os comer com regularidade."
+   "toxicidade": "Consuma apenas frutos bem maduros e de espécie identificada. Se toma varfarina, fale com o médico ou farmacêutico antes de consumir goji, incluindo chá ou sumo: há relatos de interação com hemorragia.",
+   "nota_variedade": "A semente pode dar plantas diferentes. Para conservar uma cultivar selecionada, use estacas ou rebentos enraizados de uma planta-mãe identificada.",
+   "invasora": false,
+   "notas": {
+    "estacas": {
+     "12": "Material lenhoso durante o repouso.",
+     "1": "Material lenhoso durante o repouso.",
+     "2": "Material lenhoso durante o repouso.",
+     "6": "Material herbáceo no início do verão, protegido da desidratação.",
+     "7": "Material herbáceo no início do verão, protegido da desidratação."
+    }
+   },
+   "revisao": {
+    "propagacao.estacas": {"estado":"parcial","data_revisao":"2026-12-10","alcance":{"verificado":["tecnica","texto"],"por_rever":["meses","dificuldade"]},"fontes":[{"titulo":"RHS — Lycium barbarum","url":"https://www.rhs.org.uk/plants/86879/lycium-barbarum-f/details","seccao":"Propagation; Pruning","consultado":"2026-12-10","sustenta":["tecnica","texto"]}],"adaptacao_local":{"estado":"provisoria","nota":"Meses orientativos; não validados por observação em Sardoura."}},
+    "propagacao.sementeira": {"estado":"parcial","data_revisao":"2026-12-10","alcance":{"verificado":["tecnica","texto"],"por_rever":["meses","dificuldade"]},"fontes":[{"titulo":"RHS — Goji berries","url":"https://www.rhs.org.uk/fruit/goji-berries/grow-your-own","seccao":"Harvesting; Propagation","consultado":"2026-12-10","sustenta":["tecnica","texto"]}],"adaptacao_local":{"estado":"provisoria","nota":"Meses orientativos; não validados por observação em Sardoura."}},
+    "divisao": {"estado":"parcial","data_revisao":"2026-12-10","alcance":{"verificado":["tecnica","texto"],"por_rever":["meses"]},"fontes":[{"titulo":"RHS — Lycium barbarum","url":"https://www.rhs.org.uk/plants/86879/lycium-barbarum-f/details","seccao":"Propagation; Pruning","consultado":"2026-12-10","sustenta":["tecnica","texto"]}],"adaptacao_local":{"estado":"provisoria","nota":"Meses orientativos; não validados por observação em Sardoura."},"nota":"Fevereiro–março traduz o fim do inverno; separar apenas rebentos que tenham raízes próprias."},
+    "poda": {"estado":"parcial","data_revisao":"2026-12-10","alcance":{"verificado":["tecnica","texto"],"por_rever":["meses"]},"fontes":[{"titulo":"RHS — Lycium barbarum","url":"https://www.rhs.org.uk/plants/86879/lycium-barbarum-f/details","seccao":"Propagation; Pruning","consultado":"2026-12-10","sustenta":["tecnica","texto"]},{"titulo":"Utah State University Extension — Goji in the garden","url":"https://extension.usu.edu/yardandgarden/research/goji-in-the-garden","seccao":"Pruning; How to Harvest and Use Goji Berries","consultado":"2026-12-10","sustenta":["tecnica","texto"]}],"adaptacao_local":{"estado":"provisoria","nota":"Meses orientativos; não validados por observação em Sardoura."},"nota":"Fevereiro–março substitui janeiro–fevereiro. RHS e USU descrevem de modo diferente a idade da madeira produtiva; sai a frase categórica herdada. Mantém-se o controlo dos rebentos no verão."},
+    "colheita": {"estado":"parcial","data_revisao":"2026-12-10","alcance":{"verificado":["tecnica"],"por_rever":["meses"]},"fontes":[{"titulo":"RHS — Goji berries","url":"https://www.rhs.org.uk/fruit/goji-berries/grow-your-own","seccao":"Harvesting; Propagation","consultado":"2026-12-10","sustenta":["tecnica"]},{"titulo":"Utah State University Extension — Goji in the garden","url":"https://extension.usu.edu/yardandgarden/research/goji-in-the-garden","seccao":"Pruning; How to Harvest and Use Goji Berries","consultado":"2026-12-10","sustenta":["tecnica"]}],"adaptacao_local":{"estado":"provisoria","nota":"Meses orientativos; não validados por observação em Sardoura."},"nota":"Mantém julho–outubro como orientação, só com frutos plenamente maduros; depende da cultivar, maturação e primeiras geadas."},
+    "toxicidade": {"estado":"confirmado","data_revisao":"2026-12-10","alcance":{"verificado":["texto"],"por_rever":[]},"fontes":[{"titulo":"Rivera et al. (2012) — Probable interaction between Lycium barbarum (Goji) and Warfarin","url":"https://accpjournals.onlinelibrary.wiley.com/doi/10.1002/j.1875-9114.2012.01018.x","seccao":"Abstract: relato de caso, sumo de goji e varfarina","consultado":"2026-12-10","sustenta":["texto"]},{"titulo":"RHS — Goji berries","url":"https://www.rhs.org.uk/fruit/goji-berries/grow-your-own","seccao":"Harvesting; Propagation","consultado":"2026-12-10","sustenta":["texto"]}],"nota":"Relato de caso de interação provável com varfarina; não é ensaio de dose segura nem prova relativa a todos os anticoagulantes."},
+    "invasora": {"estado":"confirmado","data_revisao":"2026-12-10","alcance":{"verificado":["estatuto"],"por_rever":[]},"fontes":[{"titulo":"Diário da República — DL 92/2019, texto consolidado","url":"https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2019-124568069","seccao":"Anexo II; artigos 13.º e 17.º","consultado":"2026-12-10","sustenta":["estatuto"]}],"nota":"Lycium barbarum não consta do anexo II consultado. Não confundir estatuto legal com capacidade de se espalhar por sementes e rebentos."},
+    "plantacao": {"estado":"provisorio","data_revisao":"2026-12-10","alcance":{"verificado":[],"por_rever":["meses","tecnica"]},"fontes":[],"nota":"Mantém novembro–março no repouso. As fontes estrangeiras usam janelas diferentes e distinguem plantas estabelecidas de mudas jovens; não valida o calendário local."},
+    "floracao": {"estado":"parcial","data_revisao":"2026-12-10","alcance":{"verificado":["texto"],"por_rever":["meses"]},"fontes":[{"titulo":"RHS — Lycium barbarum","url":"https://www.rhs.org.uk/plants/86879/lycium-barbarum-f/details","seccao":"Description","consultado":"2026-12-10","sustenta":["texto"]}],"adaptacao_local":{"estado":"provisoria","nota":"Estação de referência; não confirma a época observada em Sardoura."}}
+   }
   }
  ]
 }
