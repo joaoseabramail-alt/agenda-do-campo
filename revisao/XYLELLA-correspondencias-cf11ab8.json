@@ -1,5 +1,5 @@
 {
-  "data_consulta": "2026-11-26",
+  "data_consulta": "2026-12-10",
   "data_lista_dgav": "2026-05-06",
   "fonte": "https://www.dgav.pt/wp-content/uploads/2026/04/Xf_Listaespeciesinfetadas_ZD-AMP_26_2.pdf",
   "correspondencias": [
@@ -184,6 +184,14 @@
       "taxon_lista": "Pelargonium graveolens",
       "correspondencia": "sobreposição parcial com Pelargonium spp.; não todo o género",
       "entrada": 61
+    },
+    {
+      "id": "ameixeira_jardim",
+      "taxon_base": "Prunus cerasifera",
+      "taxon_lista": "Prunus cerasifera",
+      "correspondencia": "espécie",
+      "entrada": 64
     }
-  ]
+  ],
+  "base_atualizacao": "1fce16d"
 }

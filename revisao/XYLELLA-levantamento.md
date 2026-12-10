@@ -2,6 +2,8 @@
 
 Consulta: **26/11/2026**. Base: `cf11ab885475a56dfcc6ee7f03e18c570b9d9819` (156 fichas). Este levantamento não altera tratamentos nem acrescenta avisos às restantes plantas.
 
+Atualização da tabela em **10/12/2026**, base `1fce16d` (160 fichas): acrescentada `ameixeira_jardim`, entrada 64 da mesma lista DGAV de 06/05/2026. Não se acrescenta aviso na app. A conclusão geográfica abaixo continua datada da consulta de 26/11/2026; esta atualização não a revalida.
+
 ## Delimitação: conclusão e prova consultada
 
 **Santa Maria de Sardoura fica fora das zonas demarcadas de Baião e da Área Metropolitana do Porto nos documentos consultados, incluindo as respetivas zonas tampão.** A proximidade do Douro ou de Baião não permite deduzir que uma propriedade esteja dentro da delimitação.
@@ -39,11 +41,12 @@ Também existem condições de produção e primeira circulação fora das zonas
 
 Fonte da tabela: [lista DGAV atualizada em 06/05/2026](https://www.dgav.pt/wp-content/uploads/2026/04/Xf_Listaespeciesinfetadas_ZD-AMP_26_2.pdf), 82 entradas. O segmento `/2026/04/` do URL não é a data de atualização impressa. O Edital 19/2026 reproduz a listagem.
 
-São **26 fichas relacionadas**: 20 correspondências de espécie, uma variedade dessa espécie, três fichas abrangidas por entradas de género e duas fichas genéricas com sobreposição apenas parcial. Não se apresentam as 26 como 26 espécies individualmente detetadas. A correspondência estruturada, incluindo o número da entrada oficial, está em [XYLELLA-correspondencias-cf11ab8.json](XYLELLA-correspondencias-cf11ab8.json).
+São **27 fichas relacionadas**: 21 correspondências de espécie, uma variedade dessa espécie, três fichas abrangidas por entradas de género e duas fichas genéricas com sobreposição apenas parcial. Não se apresentam as 27 como 27 espécies individualmente detetadas. A correspondência estruturada, incluindo o número da entrada oficial, está em [XYLELLA-correspondencias-cf11ab8.json](XYLELLA-correspondencias-cf11ab8.json).
 
 | Ficha (`id`) | Táxon na lista local | Alcance da correspondência |
 |---|---|---|
 | `castanheiro` | Castanea sativa | espécie |
+| `ameixeira_jardim` | Prunus cerasifera | espécie; entrada 64 |
 | `laranjeira` | Citrus sinensis | espécie; a base escreve × |
 | `limoeiro` | Citrus limon | espécie; a base escreve × |
 | `tangerineira` | Citrus reticulata | espécie |
