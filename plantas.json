@@ -5565,14 +5565,10 @@
     "estacas": {
      "dificuldade": 1,
      "meses": [
-      3,
       4,
       5,
-      6,
-      7,
       8,
-      9,
-      10
+      9
      ],
      "nota": null
     },
@@ -5628,10 +5624,10 @@
    "toxicidade": null,
    "notas": {
     "estacas": {
-     "3": "Estacas de 10 cm, tirando as folhas de baixo.",
-     "4": "Estacas de pontas.",
-     "5": "Estacas de pontas.",
-     "7": "Estacas de pontas."
+     "4": "Na primavera, destaque um rebento lateral com um pequeno talão de madeira mais velha.",
+     "5": "Na primavera, destaque um rebento lateral com um pequeno talão de madeira mais velha.",
+     "8": "Use estacas semilenhosas com a base já firme.",
+     "9": "Use estacas semilenhosas com a base já firme."
     }
    },
    "revisao": {
@@ -5664,6 +5660,36 @@
       "nota": "Meses mantidos como lembrete provisório. Confirmar espécie ou cultivar, floração, retoma do crescimento e risco de geada na parcela de Sardoura; não se validou o calendário local."
      },
      "nota": "Revistas as duas entradas. É uma manutenção após floração, não uma regra de poda forte de primavera."
+    },
+    "propagacao.estacas": {
+     "estado": "parcial",
+     "data_revisao": "2026-12-16",
+     "alcance": {
+      "verificado": [
+       "tecnica",
+       "texto"
+      ],
+      "por_rever": [
+       "meses",
+       "dificuldade"
+      ]
+     },
+     "fontes": [
+      {
+       "titulo": "RHS — Herbs: Propagating",
+       "seccao": "Rosemary",
+       "url": "https://www.rhs.org.uk/propagation/propagating-herbs",
+       "consultado": "2026-12-16",
+       "sustenta": [
+        "tecnica",
+        "texto"
+       ]
+      }
+     ],
+     "adaptacao_local": {
+      "estado": "provisoria",
+      "nota": "Sem validação em Sardoura. Ajuste ao desenvolvimento da planta e ao risco de geada."
+     }
     }
    }
   },
@@ -5728,14 +5754,10 @@
     "estacas": {
      "dificuldade": 1,
      "meses": [
-      5,
       6,
-      7,
-      8,
-      9,
-      4
+      7
      ],
-     "nota": null
+     "nota": "Escolha rebentos jovens sem flor. Use a ponta herbácea ou a parte já semilenhosa."
     },
     "sementeira": {
      "dificuldade": 2,
@@ -5796,12 +5818,6 @@
    "notas": {
     "podas": {
      "3": "Com crescimento visível e depois do frio forte, faça apenas aparo ligeiro de folhagem desalinhada ou danificada; não corte madeira velha sem folhas."
-    },
-    "estacas": {
-     "4": "Use pontas herbáceas de rebentos sem flor, quando houver crescimento novo suficiente.",
-     "5": "Estacas de pontas.",
-     "7": "Estacas de pontas.",
-     "8": "Estacas de pontas."
     }
    },
    "foto": "Lavanda",
@@ -5845,6 +5861,36 @@
       "nota": "Meses mantidos como lembrete provisório. Confirmar espécie ou cultivar, floração, retoma do crescimento e risco de geada na parcela de Sardoura; não se validou o calendário local."
      },
      "nota": "A ficha agrupa Lavandula spp.; as épocas de floração e rusticidade diferem. A fonte de L. angustifolia sustenta a prudência perante cortes tardios em clima frio/húmido, não a uniformidade de todas as espécies. Setembro mantém-se apenas condicionado; não é uma segunda poda obrigatória."
+    },
+    "propagacao.estacas": {
+     "estado": "parcial",
+     "data_revisao": "2026-12-16",
+     "alcance": {
+      "verificado": [
+       "tecnica",
+       "texto"
+      ],
+      "por_rever": [
+       "meses",
+       "dificuldade"
+      ]
+     },
+     "fontes": [
+      {
+       "titulo": "RHS — Lavender",
+       "seccao": "Propagation",
+       "url": "https://www.rhs.org.uk/plants/lavender/growing-guide/",
+       "consultado": "2026-12-16",
+       "sustenta": [
+        "tecnica",
+        "texto"
+       ]
+      }
+     ],
+     "adaptacao_local": {
+      "estado": "provisoria",
+      "nota": "Sem validação em Sardoura. Ajuste ao desenvolvimento da planta e ao risco de geada."
+     }
     }
    }
   },
@@ -5967,14 +6013,13 @@
     "estacas": {
      "dificuldade": 1,
      "meses": [
-      4,
       5,
       6,
       7,
       8,
       9
      ],
-     "nota": null
+     "nota": "Enraíze em água ou substrato um ramo são de 10 a 15 cm sem flor. No exterior, espere pelo calor e pelo fim das geadas."
     },
     "sementeira": {
      "dificuldade": 1,
@@ -6011,7 +6056,39 @@
    "resistencia_geada": "Sensível a geadas. Proteja em local abrigado e mantenha os vasos sem geada no inverno.",
    "exposicao": "Sol pleno, em local abrigado.",
    "autoctone": null,
-   "toxicidade": null
+   "toxicidade": null,
+   "revisao": {
+    "propagacao.estacas": {
+     "estado": "parcial",
+     "data_revisao": "2026-12-16",
+     "alcance": {
+      "verificado": [
+       "tecnica",
+       "texto"
+      ],
+      "por_rever": [
+       "meses",
+       "dificuldade"
+      ]
+     },
+     "fontes": [
+      {
+       "titulo": "SDSU — Basil: From Seed to Pesto",
+       "seccao": "Planting",
+       "url": "https://extension.sdstate.edu/basil-seed-pesto",
+       "consultado": "2026-12-16",
+       "sustenta": [
+        "tecnica",
+        "texto"
+       ]
+      }
+     ],
+     "adaptacao_local": {
+      "estado": "provisoria",
+      "nota": "Sem validação em Sardoura. Ajuste ao desenvolvimento da planta e ao risco de geada."
+     }
+    }
+   }
   },
   {
    "id": "salsa",
@@ -6078,14 +6155,10 @@
     "estacas": {
      "dificuldade": 1,
      "meses": [
-      4,
-      5,
       6,
-      7,
-      8,
-      9
+      7
      ],
-     "nota": null
+     "nota": "No início do verão, use estacas herbáceas ou rebentos laterais com talão."
     },
     "sementeira": {
      "dificuldade": 1,
@@ -6131,11 +6204,6 @@
    "exposicao": "Sol pleno.",
    "autoctone": false,
    "toxicidade": null,
-   "notas": {
-    "estacas": {
-     "4": "Estacas de pontas."
-    }
-   },
    "revisao": {
     "poda": {
      "estado": "parcial",
@@ -6166,6 +6234,36 @@
       "nota": "Meses mantidos como lembrete provisório. Confirmar espécie ou cultivar, floração, retoma do crescimento e risco de geada na parcela de Sardoura; não se validou o calendário local."
      },
      "nota": "Ficha Salvia officinalis. Não se generaliza a outras sálvias ornamentais nem se certifica março para uma planta ainda sem crescimento."
+    },
+    "propagacao.estacas": {
+     "estado": "parcial",
+     "data_revisao": "2026-12-16",
+     "alcance": {
+      "verificado": [
+       "tecnica",
+       "texto"
+      ],
+      "por_rever": [
+       "meses",
+       "dificuldade"
+      ]
+     },
+     "fontes": [
+      {
+       "titulo": "RHS — Herbs: Propagating",
+       "seccao": "Sage",
+       "url": "https://www.rhs.org.uk/propagation/propagating-herbs",
+       "consultado": "2026-12-16",
+       "sustenta": [
+        "tecnica",
+        "texto"
+       ]
+      }
+     ],
+     "adaptacao_local": {
+      "estado": "provisoria",
+      "nota": "Sem validação em Sardoura. Ajuste ao desenvolvimento da planta e ao risco de geada."
+     }
     }
    }
   },
@@ -6180,14 +6278,12 @@
     "estacas": {
      "dificuldade": 1,
      "meses": [
-      4,
       5,
       6,
       7,
-      8,
-      9
+      8
      ],
-     "nota": null
+     "nota": "No tomilho-comum, use estacas herbáceas de 5 a 7 cm. Confirme a espécie."
     },
     "sementeira": {
      "dificuldade": 1,
@@ -6233,11 +6329,6 @@
    "exposicao": "Sol pleno.",
    "autoctone": null,
    "toxicidade": null,
-   "notas": {
-    "estacas": {
-     "5": "Estacas de pontas."
-    }
-   },
    "legal": "Alguns tomilhos silvestres, como Thymus capitellatus, estão protegidos pelo Decreto-Lei n.º 140/99 (anexos B-II e B-IV, conforme o táxon). Use plantas de viveiro e não recolha plantas silvestres protegidas.",
    "legal_botoes": [
     "podas",
@@ -6248,7 +6339,39 @@
     "alp",
     "div"
    ],
-   "foto": "Thymus"
+   "foto": "Thymus",
+   "revisao": {
+    "propagacao.estacas": {
+     "estado": "parcial",
+     "data_revisao": "2026-12-16",
+     "alcance": {
+      "verificado": [
+       "tecnica",
+       "texto"
+      ],
+      "por_rever": [
+       "meses",
+       "dificuldade"
+      ]
+     },
+     "fontes": [
+      {
+       "titulo": "RHS — Herbs: Propagating",
+       "seccao": "Thyme",
+       "url": "https://www.rhs.org.uk/propagation/propagating-herbs",
+       "consultado": "2026-12-16",
+       "sustenta": [
+        "tecnica",
+        "texto"
+       ]
+      }
+     ],
+     "adaptacao_local": {
+      "estado": "provisoria",
+      "nota": "Sem validação em Sardoura. Ajuste ao desenvolvimento da planta e ao risco de geada."
+     }
+    }
+   }
   },
   {
    "id": "amieiro",
@@ -7639,12 +7762,9 @@
     "estacas": {
      "dificuldade": 1,
      "meses": [
-      11,
-      12,
-      1,
       2
      ],
-     "nota": null
+     "nota": "Identifique a espécie antes de cortar. No negro e no branco usam-se ramos lenhosos. No tremedor prefira segmentos de raiz. Consulte a ficha específica."
     },
     "sementeira": {
      "dificuldade": 2,
@@ -7691,12 +7811,6 @@
    "exposicao": "Sol pleno.",
    "autoctone": null,
    "toxicidade": null,
-   "notas": {
-    "estacas": {
-     "1": "Estacas lenhosas grossas, diretamente no solo húmido.",
-     "11": "Estacas lenhosas."
-    }
-   },
    "foto": "Populus",
    "revisao": {
     "poda": {
@@ -7726,6 +7840,56 @@
       "nota": "Janela de avaliação, não obrigação de podar. Confirmar necessidade, estado da árvore e risco de geada na parcela de Sardoura."
      },
      "nota": "Mantêm-se os meses. A tabela galega indica para Populus «invierno y repaso de chupones en verano»; a RHS (fim do verão) não foi usada para mudar meses em Portugal."
+    },
+    "propagacao.estacas": {
+     "estado": "parcial",
+     "data_revisao": "2026-12-16",
+     "alcance": {
+      "verificado": [
+       "tecnica",
+       "texto"
+      ],
+      "por_rever": [
+       "meses",
+       "dificuldade"
+      ]
+     },
+     "fontes": [
+      {
+       "titulo": "ISA Press — Guia de propagação de árvores e arbustos ribeirinhos",
+       "seccao": "Populus nigra, propagação vegetativa",
+       "url": "https://repositorio.ulisboa.pt/bitstreams/997d7139-ac96-429c-abb9-d6792c5d7598/download#page=104",
+       "consultado": "2026-12-16",
+       "sustenta": [
+        "tecnica",
+        "texto"
+       ]
+      },
+      {
+       "titulo": "ISA Press — Guia de propagação de árvores e arbustos ribeirinhos",
+       "seccao": "Populus alba, propagação vegetativa",
+       "url": "https://repositorio.ulisboa.pt/bitstreams/997d7139-ac96-429c-abb9-d6792c5d7598/download#page=100",
+       "consultado": "2026-12-16",
+       "sustenta": [
+        "tecnica",
+        "texto"
+       ]
+      },
+      {
+       "titulo": "ISA Press — Guia de propagação de árvores e arbustos ribeirinhos",
+       "seccao": "Estacaria, segmentos de raiz",
+       "url": "https://repositorio.ulisboa.pt/bitstreams/997d7139-ac96-429c-abb9-d6792c5d7598/download#page=163",
+       "consultado": "2026-12-16",
+       "sustenta": [
+        "tecnica",
+        "texto"
+       ]
+      }
+     ],
+     "adaptacao_local": {
+      "estado": "provisoria",
+      "nota": "Sem validação em Sardoura. Ajuste ao desenvolvimento da planta e ao risco de geada."
+     }
     }
    }
   },
@@ -9059,12 +9223,11 @@
     "estacas": {
      "dificuldade": 2,
      "meses": [
-      11,
       12,
       1,
       2
      ],
-     "nota": null
+     "nota": "Durante o repouso, use estacas lenhosas de ramos sãos."
     },
     "sementeira": {
      "dificuldade": 2,
@@ -9119,12 +9282,6 @@
    "exposicao": "Sol pleno.",
    "autoctone": null,
    "toxicidade": null,
-   "notas": {
-    "estacas": {
-     "1": "Estacas lenhosas de 25–30 cm de ramos do ano; enraízam bem.",
-     "12": "Estacas lenhosas de 25–30 cm de ramos do ano; enraízam bem."
-    }
-   },
    "revisao": {
     "poda": {
      "estado": "parcial",
@@ -9206,6 +9363,36 @@
       "nota": "Sem validação em Sardoura. Referência de viveiro sujeita ao clima e ao estado vegetativo."
      },
      "nota": "Platane. A referência histórica ao género não confirma os meses do híbrido."
+    },
+    "propagacao.estacas": {
+     "estado": "parcial",
+     "data_revisao": "2026-12-16",
+     "alcance": {
+      "verificado": [
+       "tecnica",
+       "texto"
+      ],
+      "por_rever": [
+       "meses",
+       "dificuldade"
+      ]
+     },
+     "fontes": [
+      {
+       "titulo": "RHS — Platanus × hispanica",
+       "seccao": "Propagation",
+       "url": "https://www.rhs.org.uk/plants/96764/platanus-%C3%97-hispanica/details",
+       "consultado": "2026-12-16",
+       "sustenta": [
+        "tecnica",
+        "texto"
+       ]
+      }
+     ],
+     "adaptacao_local": {
+      "estado": "provisoria",
+      "nota": "Sem validação em Sardoura. Ajuste ao desenvolvimento da planta e ao risco de geada."
+     }
     }
    }
   },
@@ -9222,12 +9409,11 @@
     "estacas": {
      "dificuldade": 1,
      "meses": [
-      11,
       12,
       1,
       2
      ],
-     "nota": "Estacas lenhosas diretamente no solo húmido; 2–6 semanas, sem hormona."
+     "nota": "Use estacas lenhosas de 15 a 30 cm da base ou da parte intermédia do ramo."
     },
     "sementeira": {
      "dificuldade": 1,
@@ -9304,6 +9490,36 @@
       "nota": "Janela de avaliação, não obrigação de podar. Confirmar necessidade, estado da árvore e risco de geada na parcela de Sardoura."
      },
      "nota": "Dezembro–fevereiro passa a fevereiro–março (fim do inverno), com cautela nas geadas; compromisso com a floração por confirmar."
+    },
+    "propagacao.estacas": {
+     "estado": "parcial",
+     "data_revisao": "2026-12-16",
+     "alcance": {
+      "verificado": [
+       "tecnica",
+       "texto"
+      ],
+      "por_rever": [
+       "meses",
+       "dificuldade"
+      ]
+     },
+     "fontes": [
+      {
+       "titulo": "Faria e Almeida — Materiais florestais de reprodução de espécies lenhosas ribeirinhas",
+       "seccao": "Quadro 6, Salix atrocinerea",
+       "url": "https://www.isa.ulisboa.pt/sites/default/files/documents/page/2025/manualdeboaspraticasmfrripicolas.pdf#page=30",
+       "consultado": "2026-12-16",
+       "sustenta": [
+        "tecnica",
+        "texto"
+       ]
+      }
+     ],
+     "adaptacao_local": {
+      "estado": "provisoria",
+      "nota": "Sem validação em Sardoura. Ajuste ao desenvolvimento da planta e ao risco de geada."
+     }
     }
    }
   },
@@ -10962,10 +11178,9 @@
      "meses": [
       3,
       4,
-      5,
-      6
+      5
      ],
-     "nota": null
+     "nota": "Use os rebentos tenros e vigorosos que nascem junto à base da planta."
     },
     "sementeira": {
      "dificuldade": 1,
@@ -11011,9 +11226,36 @@
    "exposicao": "Sol pleno.",
    "autoctone": null,
    "toxicidade": null,
-   "notas": {
-    "estacas": {
-     "3": "Rebentos da base."
+   "revisao": {
+    "propagacao.estacas": {
+     "estado": "parcial",
+     "data_revisao": "2026-12-16",
+     "alcance": {
+      "verificado": [
+       "tecnica",
+       "texto"
+      ],
+      "por_rever": [
+       "meses",
+       "dificuldade"
+      ]
+     },
+     "fontes": [
+      {
+       "titulo": "RHS — Chrysanthemum",
+       "seccao": "By cuttings",
+       "url": "https://www.rhs.org.uk/plants/chrysanthemum/growing-guide",
+       "consultado": "2026-12-16",
+       "sustenta": [
+        "tecnica",
+        "texto"
+       ]
+      }
+     ],
+     "adaptacao_local": {
+      "estado": "provisoria",
+      "nota": "Sem validação em Sardoura. Ajuste ao desenvolvimento da planta e ao risco de geada."
+     }
     }
    }
   },
@@ -11368,7 +11610,6 @@
     "estacas": {
      "dificuldade": 1,
      "meses": [
-      3,
       4,
       5,
       6,
@@ -11376,7 +11617,7 @@
       8,
       9
      ],
-     "nota": null
+     "nota": "Use estacas herbáceas enquanto houver rebentos tenros. Proteja do frio as variedades sensíveis."
     },
     "sementeira": {
      "dificuldade": 2,
@@ -11422,11 +11663,6 @@
    "exposicao": "Meia-sombra, com abrigo do sol forte da tarde.",
    "autoctone": null,
    "toxicidade": null,
-   "notas": {
-    "estacas": {
-     "4": "Estacas herbáceas."
-    }
-   },
    "revisao": {
     "poda": {
      "estado": "parcial",
@@ -11457,6 +11693,46 @@
       "nota": "Meses mantidos como lembrete provisório. Confirmar espécie ou cultivar, floração, retoma do crescimento e risco de geada na parcela de Sardoura; não se validou o calendário local."
      },
      "nota": "A ficha Fuchsia spp. agrupa plantas com rusticidade diferente; a orientação continua limitada às rústicas. Não se declara morta uma planta apenas por ainda não apresentar folhas."
+    },
+    "propagacao.estacas": {
+     "estado": "parcial",
+     "data_revisao": "2026-12-16",
+     "alcance": {
+      "verificado": [
+       "tecnica",
+       "texto"
+      ],
+      "por_rever": [
+       "meses",
+       "dificuldade"
+      ]
+     },
+     "fontes": [
+      {
+       "titulo": "RHS — Tender fuchsias",
+       "seccao": "Propagation",
+       "url": "https://www.rhs.org.uk/plants/fuchsia/tender/growing-guide",
+       "consultado": "2026-12-16",
+       "sustenta": [
+        "tecnica",
+        "texto"
+       ]
+      },
+      {
+       "titulo": "RHS — Hardy fuchsias",
+       "seccao": "Propagation",
+       "url": "https://www.rhs.org.uk/plants/fuchsia/hardy/growing-guide",
+       "consultado": "2026-12-16",
+       "sustenta": [
+        "tecnica",
+        "texto"
+       ]
+      }
+     ],
+     "adaptacao_local": {
+      "estado": "provisoria",
+      "nota": "Sem validação em Sardoura. Ajuste ao desenvolvimento da planta e ao risco de geada."
+     }
     }
    }
   },
@@ -11472,14 +11748,14 @@
     "estacas": {
      "dificuldade": 2,
      "meses": [
-      5,
-      6,
-      7,
       12,
       1,
-      2
+      2,
+      5,
+      6,
+      7
      ],
-     "nota": "Estacas herbáceas da primavera a meados do verão ou lenhosas no inverno."
+     "nota": null
     },
     "sementeira": {
      "dificuldade": 1,
@@ -11534,6 +11810,14 @@
     "podas": {
      "7": "Depois da floração, encurte os rebentos longos laterais a cerca de 5–6 folhas, exceto os que são necessários para prolongar ou renovar a estrutura. Não corte os ramos principais como se fossem laterais.",
      "8": "Depois da floração, encurte os rebentos longos laterais a cerca de 5–6 folhas, exceto os que são necessários para prolongar ou renovar a estrutura. Não corte os ramos principais como se fossem laterais."
+    },
+    "estacas": {
+     "1": "Durante o repouso, use estacas lenhosas de ramos sãos.",
+     "2": "Durante o repouso, use estacas lenhosas de ramos sãos.",
+     "5": "Use estacas herbáceas de rebentos do ano ainda tenros.",
+     "6": "Use estacas herbáceas de rebentos do ano ainda tenros.",
+     "7": "Use estacas herbáceas de rebentos do ano ainda tenros.",
+     "12": "Durante o repouso, use estacas lenhosas de ramos sãos."
     }
    },
    "divisao": [
@@ -11629,6 +11913,36 @@
       "nota": "Sem validação em Sardoura. Referência de viveiro sujeita ao clima e ao estado vegetativo."
      },
      "nota": "Glycine. Abril e maio referem-se à fenda sobre raiz. Não se avalia aqui a bancada aquecida de inverno."
+    },
+    "propagacao.estacas": {
+     "estado": "parcial",
+     "data_revisao": "2026-12-16",
+     "alcance": {
+      "verificado": [
+       "tecnica",
+       "texto"
+      ],
+      "por_rever": [
+       "meses",
+       "dificuldade"
+      ]
+     },
+     "fontes": [
+      {
+       "titulo": "RHS — Wisteria",
+       "seccao": "Propagation",
+       "url": "https://www.rhs.org.uk/plants/wisteria/growing-guide",
+       "consultado": "2026-12-16",
+       "sustenta": [
+        "tecnica",
+        "texto"
+       ]
+      }
+     ],
+     "adaptacao_local": {
+      "estado": "provisoria",
+      "nota": "Sem validação em Sardoura. Ajuste ao desenvolvimento da planta e ao risco de geada."
+     }
     }
    }
   },
@@ -12624,14 +12938,14 @@
     "estacas": {
      "dificuldade": 1,
      "meses": [
-      4,
-      5,
+      12,
+      1,
+      2,
       6,
       7,
-      8,
-      9
+      8
      ],
-     "nota": "Enraíza em 2–5 semanas, em terra ou em água."
+     "nota": null
     },
     "sementeira": {
      "dificuldade": 1,
@@ -12679,6 +12993,47 @@
      "3": "Sem estratificação. Planta tóxica: use luvas.",
      "4": "Sem estratificação. Planta tóxica: use luvas.",
      "5": "Sem estratificação. Planta tóxica: use luvas."
+    },
+    "estacas": {
+     "1": "Use estacas lenhosas de 15 a 20 cm da base ou da parte intermédia do ramo.",
+     "2": "Use estacas lenhosas de 15 a 20 cm da base ou da parte intermédia do ramo.",
+     "6": "Use estacas semilenhosas da extremidade do ramo.",
+     "7": "Use estacas semilenhosas da extremidade do ramo.",
+     "8": "Use estacas semilenhosas da extremidade do ramo.",
+     "12": "Use estacas lenhosas de 15 a 20 cm da base ou da parte intermédia do ramo."
+    }
+   },
+   "revisao": {
+    "propagacao.estacas": {
+     "estado": "parcial",
+     "data_revisao": "2026-12-16",
+     "alcance": {
+      "verificado": [
+       "tecnica",
+       "texto",
+       "meses"
+      ],
+      "por_rever": [
+       "dificuldade"
+      ]
+     },
+     "fontes": [
+      {
+       "titulo": "Faria e Almeida — Materiais florestais de reprodução de espécies lenhosas ribeirinhas",
+       "seccao": "Quadro 6, Nerium oleander",
+       "url": "https://www.isa.ulisboa.pt/sites/default/files/documents/page/2025/manualdeboaspraticasmfrripicolas.pdf#page=30",
+       "consultado": "2026-12-16",
+       "sustenta": [
+        "tecnica",
+        "texto",
+        "meses"
+       ]
+      }
+     ],
+     "adaptacao_local": {
+      "estado": "provisoria",
+      "nota": "Sem validação em Sardoura. Ajuste ao desenvolvimento da planta e ao risco de geada."
+     }
     }
    }
   },
@@ -13241,15 +13596,14 @@
     "estacas": {
      "dificuldade": 1,
      "meses": [
+      10,
       11,
       12,
       1,
       2,
-      5,
-      10,
-      6,
-      7,
-      8
+      3,
+      4,
+      5
      ],
      "nota": null
     },
@@ -13329,17 +13683,6 @@
    "autoctone": null,
    "toxicidade": null,
    "notas": {
-    "estacas": {
-     "1": "Estacas lenhosas de 20 cm, enterradas 2/3.",
-     "2": "Aproveite os ramos da poda.",
-     "5": "Tire estacas herbáceas de pontas de rebentos novos e sãos.",
-     "6": "Use pontas herbáceas de rebentos novos e sãos.",
-     "7": "Use estacas semilenhosas de rebentos sãos do ano, com a base já firme.",
-     "8": "Use estacas semilenhosas de rebentos sãos do ano, com a base já firme.",
-     "10": "No fim do mês, tire estacas lenhosas se os ramos do ano já estiverem em repouso.",
-     "11": "Estacas lenhosas.",
-     "12": "Estacas lenhosas."
-    },
     "podas": {
      "2": "Identifique o tipo antes de cortar. Nas roseiras arbustivas remontantes, faça a poda principal no fim do inverno, conforme o vigor e a retoma do crescimento, retirando madeira morta ou cruzada. Nas trepadeiras, preserve e conduza os ramos principais. Não aplique esta poda às de floração única, nem uma quota universal de ramos ou gomos.",
      "11": "Faça apenas limpeza necessária e prenda os ramos compridos sujeitos ao vento; não trate novembro como uma poda principal igual para todas as roseiras."
@@ -13352,6 +13695,16 @@
      "7": "Borbulha em T em roseira-brava, com tempo fresco.",
      "8": "Use um ramo que já deu flor, sem folhas; ate com fita de borracha ou ráfia húmida.",
      "9": "Borbulha em T no fim do verão, com tempo fresco."
+    },
+    "estacas": {
+     "1": "Desde meados do outono, use estacas lenhosas quando o ramo estiver em repouso.",
+     "2": "Desde meados do outono, use estacas lenhosas quando o ramo estiver em repouso.",
+     "3": "Na primavera, use pontas herbáceas de rebentos do ano.",
+     "4": "Na primavera, use pontas herbáceas de rebentos do ano.",
+     "5": "Na primavera, use pontas herbáceas de rebentos do ano.",
+     "10": "Desde meados do outono, use estacas lenhosas quando o ramo estiver em repouso.",
+     "11": "Desde meados do outono, use estacas lenhosas quando o ramo estiver em repouso.",
+     "12": "Desde meados do outono, use estacas lenhosas quando o ramo estiver em repouso."
     }
    },
    "metodo_recomendado": [
@@ -13460,6 +13813,36 @@
       "nota": "Fonte britânica («do meio para o fim do verão»): julho–setembro fica como janela indicativa em Sardoura, nos dias frescos."
      },
      "nota": "A fonte: borbulha em T do meio para o fim do verão, com tempo fresco; regar os porta-enxertos duas semanas antes se estiver seco, para a casca levantar; ramo que deu flor, sem folhas; atar com borracha ou ráfia húmida; cortar acima da borbulha na primavera seguinte. Proposta do ChatGPT; o Claude passou o texto ao imperativo."
+    },
+    "propagacao.estacas": {
+     "estado": "parcial",
+     "data_revisao": "2026-12-16",
+     "alcance": {
+      "verificado": [
+       "tecnica",
+       "texto"
+      ],
+      "por_rever": [
+       "meses",
+       "dificuldade"
+      ]
+     },
+     "fontes": [
+      {
+       "titulo": "RHS — Roses",
+       "seccao": "Propagation",
+       "url": "https://www.rhs.org.uk/plants/roses/growing-guide/",
+       "consultado": "2026-12-16",
+       "sustenta": [
+        "tecnica",
+        "texto"
+       ]
+      }
+     ],
+     "adaptacao_local": {
+      "estado": "provisoria",
+      "nota": "Sem validação em Sardoura. Ajuste ao desenvolvimento da planta e ao risco de geada."
+     }
     }
    }
   },
@@ -13475,7 +13858,6 @@
     "estacas": {
      "dificuldade": 1,
      "meses": [
-      3,
       4,
       5,
       6,
@@ -13483,7 +13865,7 @@
       8,
       9
      ],
-     "nota": null
+     "nota": "Use pontas tenras de rebentos sãos sem flor. Mantenha ao abrigo das geadas."
     },
     "sementeira": {
      "dificuldade": 1,
@@ -13519,14 +13901,6 @@
    "exposicao": "Sol pleno.",
    "autoctone": null,
    "toxicidade": null,
-   "notas": {
-    "estacas": {
-     "3": "Estacas de pontas, enraízam em vaso.",
-     "4": "Estacas de pontas.",
-     "5": "Estacas de pontas.",
-     "9": "Estacas para guardar no inverno."
-    }
-   },
    "foto": "Pelargonium",
    "revisao": {
     "poda": {
@@ -13558,6 +13932,36 @@
       "nota": "Meses mantidos como lembrete provisório. Confirmar espécie ou cultivar, floração, retoma do crescimento e risco de geada na parcela de Sardoura; não se validou o calendário local."
      },
      "nota": "Pelargonium spp., não os gerânios vivazes do género Geranium. A fonte distingue vários modos de conservação no inverno; não se prescreve corte forte universal."
+    },
+    "propagacao.estacas": {
+     "estado": "parcial",
+     "data_revisao": "2026-12-16",
+     "alcance": {
+      "verificado": [
+       "tecnica",
+       "texto"
+      ],
+      "por_rever": [
+       "meses",
+       "dificuldade"
+      ]
+     },
+     "fontes": [
+      {
+       "titulo": "RHS — Pelargonium",
+       "seccao": "Propagation",
+       "url": "https://www.rhs.org.uk/plants/pelargonium/growing-guide",
+       "consultado": "2026-12-16",
+       "sustenta": [
+        "tecnica",
+        "texto"
+       ]
+      }
+     ],
+     "adaptacao_local": {
+      "estado": "provisoria",
+      "nota": "Sem validação em Sardoura. Ajuste ao desenvolvimento da planta e ao risco de geada."
+     }
     }
    }
   },
@@ -13572,12 +13976,11 @@
     "estacas": {
      "dificuldade": 1,
      "meses": [
-      11,
       12,
       1,
       2
      ],
-     "nota": null
+     "nota": "Em Tamarix africana e T. tetrandra, use estacas lenhosas no inverno. Para outras espécies, confirme a época."
     },
     "sementeira": {
      "dificuldade": 2,
@@ -13631,7 +14034,6 @@
    "exposicao": "Sol pleno.",
    "autoctone": null,
    "toxicidade": null,
-   "notas": {},
    "revisao": {
     "poda": {
      "estado": "parcial",
@@ -13692,6 +14094,46 @@
       "nota": "A indicação única de fevereiro–março passa a março–abril para floração de verão e maio–junho para floração de primavera. As janelas são provisórias e dependem da identificação e da floração observada em Sardoura."
      },
      "nota": "Separadas duas épocas para Tamarix spp.; T. gallica exemplifica o grupo de verão e T. tetrandra o de primavera. A ficha RHS desta última indica poda mínima (grupo 1), não grupo 2; a indicação de forma após floração é ligeira e condicional. São alternativas, não duas podas obrigatórias na mesma planta."
+    },
+    "propagacao.estacas": {
+     "estado": "parcial",
+     "data_revisao": "2026-12-16",
+     "alcance": {
+      "verificado": [
+       "tecnica",
+       "texto"
+      ],
+      "por_rever": [
+       "meses",
+       "dificuldade"
+      ]
+     },
+     "fontes": [
+      {
+       "titulo": "Faria e Almeida — Materiais florestais de reprodução de espécies lenhosas ribeirinhas",
+       "seccao": "Quadro 6, Tamarix africana",
+       "url": "https://www.isa.ulisboa.pt/sites/default/files/documents/page/2025/manualdeboaspraticasmfrripicolas.pdf#page=30",
+       "consultado": "2026-12-16",
+       "sustenta": [
+        "tecnica",
+        "texto"
+       ]
+      },
+      {
+       "titulo": "RHS — Tamarix tetrandra",
+       "seccao": "Propagation",
+       "url": "https://www.rhs.org.uk/plants/58409/tamarix-tetrandra/details",
+       "consultado": "2026-12-16",
+       "sustenta": [
+        "tecnica",
+        "texto"
+       ]
+      }
+     ],
+     "adaptacao_local": {
+      "estado": "provisoria",
+      "nota": "Sem validação em Sardoura. Ajuste ao desenvolvimento da planta e ao risco de geada."
+     }
     }
    }
   },
@@ -15565,12 +16007,11 @@
     "estacas": {
      "dificuldade": 1,
      "meses": [
-      4,
       5,
       6,
       7
      ],
-     "nota": "Enraizar os ladrões em água ou em terra."
+     "nota": "Enraíze em vaso rebentos laterais jovens (ladrões) de plantas sãs. Mantenha em local luminoso sem sol direto."
     }
    },
    "colheita": [
@@ -15611,6 +16052,38 @@
      "6": "Continuar a tirar ladrões.",
      "7": "Ladrões e folhas de baixo.",
      "8": "Despontar o topo para amadurecer os frutos."
+    }
+   },
+   "revisao": {
+    "propagacao.estacas": {
+     "estado": "parcial",
+     "data_revisao": "2026-12-16",
+     "alcance": {
+      "verificado": [
+       "tecnica",
+       "texto"
+      ],
+      "por_rever": [
+       "meses",
+       "dificuldade"
+      ]
+     },
+     "fontes": [
+      {
+       "titulo": "Clemson — Desuckering and Rooting Tomatoes",
+       "seccao": "Rooting tomatoes",
+       "url": "https://hgic.clemson.edu/desuckering-and-rooting-tomatoes/",
+       "consultado": "2026-12-16",
+       "sustenta": [
+        "tecnica",
+        "texto"
+       ]
+      }
+     ],
+     "adaptacao_local": {
+      "estado": "provisoria",
+      "nota": "Sem validação em Sardoura. Ajuste ao desenvolvimento da planta e ao risco de geada."
+     }
     }
    }
   },
@@ -16201,7 +16674,7 @@
       1,
       2
      ],
-     "nota": "Estacas de raiz de plantas jovens durante o repouso. O enraizamento pode ser difícil."
+     "nota": "Durante o repouso de inverno, use estacas de raiz."
     }
    },
    "poda": [
@@ -16239,7 +16712,39 @@
      "ambito": "Revisão das 5 espécies novas. O diff deste commit altera: adubacao, poda, propagacao.alporquia, propagacao.estacas.nota, propagacao.sementeira.nota. Isto regista alterações comprováveis no histórico; sem a documentação original, não certifica a fundamentação dessas alterações nem uma revisão integral dos meses, das podas ou dos tratamentos.",
      "documentacao": "nao_recuperada"
     }
-   ]
+   ],
+   "revisao": {
+    "propagacao.estacas": {
+     "estado": "parcial",
+     "data_revisao": "2026-12-16",
+     "alcance": {
+      "verificado": [
+       "tecnica",
+       "texto"
+      ],
+      "por_rever": [
+       "meses",
+       "dificuldade"
+      ]
+     },
+     "fontes": [
+      {
+       "titulo": "RHS — Cladrastis kentukea",
+       "seccao": "Propagation",
+       "url": "https://www.rhs.org.uk/plants/3898/cladrastis-kentukea/details",
+       "consultado": "2026-12-16",
+       "sustenta": [
+        "tecnica",
+        "texto"
+       ]
+      }
+     ],
+     "adaptacao_local": {
+      "estado": "provisoria",
+      "nota": "Sem validação em Sardoura. Ajuste ao desenvolvimento da planta e ao risco de geada."
+     }
+    }
+   }
   },
   {
    "tipo_lua": "a",
@@ -16259,11 +16764,9 @@
     "estacas": {
      "dificuldade": 1,
      "meses": [
-      12,
-      1,
       2
      ],
-     "nota": "Estacas lenhosas grossas, de 30–40 cm, enterradas diretamente em solo húmido."
+     "nota": "Use estacas lenhosas de 20 a 30 cm."
     },
     "sementeira": {
      "dificuldade": 2,
@@ -16337,6 +16840,37 @@
       "nota": "Janela de avaliação, não obrigação de podar. Confirmar necessidade, estado da árvore e risco de geada na parcela de Sardoura."
      },
      "nota": "Mantêm-se os meses; fontes ibéricas tratam Populus em exploração florestal, sem validar esta espécie no local."
+    },
+    "propagacao.estacas": {
+     "estado": "parcial",
+     "data_revisao": "2026-12-16",
+     "alcance": {
+      "verificado": [
+       "tecnica",
+       "texto",
+       "meses"
+      ],
+      "por_rever": [
+       "dificuldade"
+      ]
+     },
+     "fontes": [
+      {
+       "titulo": "ISA Press — Guia de propagação de árvores e arbustos ribeirinhos",
+       "seccao": "Populus nigra, propagação vegetativa",
+       "url": "https://repositorio.ulisboa.pt/bitstreams/997d7139-ac96-429c-abb9-d6792c5d7598/download#page=104",
+       "consultado": "2026-12-16",
+       "sustenta": [
+        "tecnica",
+        "texto",
+        "meses"
+       ]
+      }
+     ],
+     "adaptacao_local": {
+      "estado": "provisoria",
+      "nota": "Sem validação em Sardoura. Ajuste ao desenvolvimento da planta e ao risco de geada."
+     }
     }
    }
   },
@@ -16354,11 +16888,10 @@
     "estacas": {
      "dificuldade": 2,
      "meses": [
-      12,
-      1,
-      2
+      2,
+      3
      ],
-     "nota": "Estacas lenhosas de rebentos de um ano, durante o repouso e antes da rebentação; o sucesso varia com o clone."
+     "nota": "Use estacas lenhosas da base do ramo com 10 a 15 cm. A pega varia com o clone. No início da primavera também pode usar segmentos de raiz de 5 a 10 cm."
     },
     "sementeira": {
      "dificuldade": 2,
@@ -16442,6 +16975,36 @@
       "nota": "Janela de avaliação, não obrigação de podar. Confirmar necessidade, estado da árvore e risco de geada na parcela de Sardoura."
      },
      "nota": "Mantêm-se os meses; fontes ibéricas tratam Populus em exploração florestal, sem validar esta espécie no local."
+    },
+    "propagacao.estacas": {
+     "estado": "parcial",
+     "data_revisao": "2026-12-16",
+     "alcance": {
+      "verificado": [
+       "tecnica",
+       "texto"
+      ],
+      "por_rever": [
+       "meses",
+       "dificuldade"
+      ]
+     },
+     "fontes": [
+      {
+       "titulo": "ISA Press — Guia de propagação de árvores e arbustos ribeirinhos",
+       "seccao": "Populus alba, propagação vegetativa",
+       "url": "https://repositorio.ulisboa.pt/bitstreams/997d7139-ac96-429c-abb9-d6792c5d7598/download#page=100",
+       "consultado": "2026-12-16",
+       "sustenta": [
+        "tecnica",
+        "texto"
+       ]
+      }
+     ],
+     "adaptacao_local": {
+      "estado": "provisoria",
+      "nota": "Sem validação em Sardoura. Ajuste ao desenvolvimento da planta e ao risco de geada."
+     }
     }
    }
   },
@@ -16459,11 +17022,10 @@
     "estacas": {
      "dificuldade": 3,
      "meses": [
-      12,
-      1,
-      2
+      2,
+      3
      ],
-     "nota": "Estacas de raiz no repouso invernal; as estacas de ramo enraízam com dificuldade. Use substrato leve e húmido, sem encharcar; não danifique excessivamente as raízes da planta-mãe."
+     "nota": "No fim do inverno ou início da primavera, use estacas de raiz. Plante logo após a recolha. Evite retirar raízes da mesma árvore todos os anos."
     },
     "sementeira": {
      "dificuldade": 2,
@@ -16547,6 +17109,46 @@
       "nota": "Janela de avaliação, não obrigação de podar. Confirmar necessidade, estado da árvore e risco de geada na parcela de Sardoura."
      },
      "nota": "Mantêm-se os meses; fontes ibéricas tratam Populus em exploração florestal, sem validar esta espécie no local."
+    },
+    "propagacao.estacas": {
+     "estado": "parcial",
+     "data_revisao": "2026-12-16",
+     "alcance": {
+      "verificado": [
+       "tecnica",
+       "texto"
+      ],
+      "por_rever": [
+       "meses",
+       "dificuldade"
+      ]
+     },
+     "fontes": [
+      {
+       "titulo": "ISA Press — Guia de propagação de árvores e arbustos ribeirinhos",
+       "seccao": "Estacaria, segmentos de raiz",
+       "url": "https://repositorio.ulisboa.pt/bitstreams/997d7139-ac96-429c-abb9-d6792c5d7598/download#page=163",
+       "consultado": "2026-12-16",
+       "sustenta": [
+        "tecnica",
+        "texto"
+       ]
+      },
+      {
+       "titulo": "TCV — Aspen",
+       "seccao": "Root cuttings",
+       "url": "https://treegrowing.tcv.org.uk/grow/tree-recipes/aspen",
+       "consultado": "2026-12-16",
+       "sustenta": [
+        "tecnica",
+        "texto"
+       ]
+      }
+     ],
+     "adaptacao_local": {
+      "estado": "provisoria",
+      "nota": "Sem validação em Sardoura. Ajuste ao desenvolvimento da planta e ao risco de geada."
+     }
     }
    }
   },
@@ -17137,11 +17739,11 @@
     "estacas": {
      "dificuldade": 2,
      "meses": [
-      12,
-      1,
-      2
+      3,
+      6,
+      7
      ],
-     "nota": "Estacas de raiz durante o repouso."
+     "nota": null
     }
    },
    "divisao": [
@@ -17217,6 +17819,43 @@
       "nota": "Janela de avaliação, não obrigação de podar. Confirmar necessidade, estado da árvore e risco de geada na parcela de Sardoura."
      },
      "nota": "Mantêm-se a poda de inverno, a desinfeção e o aviso da grafiose."
+    },
+    "propagacao.estacas": {
+     "estado": "parcial",
+     "data_revisao": "2026-12-16",
+     "alcance": {
+      "verificado": [
+       "tecnica",
+       "texto"
+      ],
+      "por_rever": [
+       "meses",
+       "dificuldade"
+      ]
+     },
+     "fontes": [
+      {
+       "titulo": "ISA Press — Guia de propagação de árvores e arbustos ribeirinhos",
+       "seccao": "Ulmus minor, propagação vegetativa",
+       "url": "https://repositorio.ulisboa.pt/bitstreams/997d7139-ac96-429c-abb9-d6792c5d7598/download#page=134",
+       "consultado": "2026-12-16",
+       "sustenta": [
+        "tecnica",
+        "texto"
+       ]
+      }
+     ],
+     "adaptacao_local": {
+      "estado": "provisoria",
+      "nota": "Sem validação em Sardoura. Ajuste ao desenvolvimento da planta e ao risco de geada."
+     }
+    }
+   },
+   "notas": {
+    "estacas": {
+     "3": "No início da primavera, use segmentos de raiz de 5 a 8 cm.",
+     "6": "Use estacas semilenhosas de 10 a 15 cm. Mantenha humidade do ar elevada para as folhas não secarem.",
+     "7": "Use estacas semilenhosas de 10 a 15 cm. Mantenha humidade do ar elevada para as folhas não secarem."
     }
    }
   },
