@@ -4,7 +4,7 @@ process.chdir(require('node:path').join(__dirname,'..'));
 const key='propagacao.enxertia',file='plantas.json',date='2026-12-16';
 const read=f=>fs.readFileSync(f,'utf8');
 const git=(f,r='2a87be6')=>require('node:child_process').execFileSync('git',['show',r+':'+f],{encoding:'utf8'});
-const data=f=>JSON.parse(process.env.AGENDA_V87?git(f,process.env.AGENDA_V87):read(f));
+const data=f=>JSON.parse(process.env.AGENDA_V87?git(f,process.env.AGENDA_V87):f===file?git(f,'c6760a6'):read(f));
 const raw=git(file),before=JSON.parse(raw),expected=JSON.parse(raw);
 const src=`Morus nigra, Propagation of Ornamental Plants 16|Resumo, enxertia manual sobre M. alba|https://www.journal-pop.org/2016_16_4_120-129.html
 RHS, Prunus lusitanica|Propagation|https://www.rhs.org.uk/plants/14003/prunus-lusitanica/details

@@ -86,9 +86,9 @@
    "toxicidade": null,
    "notas": {
     "enx": {
-     "2": "Enxertia de garfo (fenda ou inglesa), com a planta dormente, antes do novo crescimento.",
-     "3": "Enxertia de garfo (fenda ou inglesa), com a planta dormente, antes do novo crescimento.",
-     "8": "Borbulha em T no fim do mês: casca que descola e olho dormente que rebenta na primavera seguinte."
+     "2": "À inglesa em porta-enxerto jovem ainda dormente, com garfo também em repouso.",
+     "3": "Só no início do mês, antes da rebentação. À inglesa em porta-enxerto jovem ainda dormente, com garfo também em repouso.",
+     "8": "No fim do mês. Borbulha em T de olho dormente, se a casca descolar facilmente. O gomo deverá rebentar na primavera seguinte."
     }
    },
    "metodo_recomendado": [
@@ -104,14 +104,14 @@
    "revisao": {
     "propagacao.enxertia": {
      "estado": "parcial",
-     "data_revisao": "2026-11-20",
+     "data_revisao": "2026-12-16",
      "alcance": {
       "verificado": [
-       "tecnica"
+       "tecnica",
+       "texto",
+       "meses"
       ],
       "por_rever": [
-       "meses",
-       "texto",
        "dificuldade"
       ]
      },
@@ -119,18 +119,20 @@
       {
        "titulo": "University of Georgia Extension — Propagating Deciduous Fruit Plants Common to Georgia (B 818)",
        "url": "https://fieldreport.caes.uga.edu/publications/B818/propagating-deciduous-fruit-plants-common-to-georgia/",
-       "seccao": "T-budding; Whip Grafting; Cleft Grafting",
-       "consultado": "2026-11-20",
+       "seccao": "Whip Grafting, T-Budding e Summary of T-Budding and Grafting",
+       "consultado": "2026-12-16",
        "sustenta": [
-        "tecnica"
+        "tecnica",
+        "texto",
+        "meses"
        ]
       }
      ],
      "adaptacao_local": {
       "estado": "provisoria",
-      "nota": "Fonte da Geórgia (EUA), mais quente: as datas não estão validadas para Sardoura. Guie-se pela planta dormente (garfo) e pela casca que descola (borbulha)."
+      "nota": "Meses de referência fora de Sardoura. Ajuste ao estado da planta e ao tempo local."
      },
-     "nota": "A UGA cobre esta espécie: borbulha de olho dormente no fim de agosto/início de setembro; garfo em fevereiro–março, com a planta dormente. Retirado julho: a borbulha de junho–julho da fonte é forçada no mesmo ano (viveiro), não de olho dormente. A fonte cita «plums» (Prunus domestica não especificado). Julho tinha sido acrescentado em 7a020da sem fonte."
+     "nota": "UGA, viveiro na Geórgia. Janela conservadora para garfo à inglesa e olho dormente. A fonte agrupa as ameixeiras sem distinguir espécies."
     }
    }
   },
@@ -353,7 +355,7 @@
       3,
       4
      ],
-     "nota": "Para amoreira-negra (Morus nigra), pode usar garfo à inglesa sobre amoreira-branca (M. alba) de semente. Março e abril são indicativos."
+     "nota": "Para amoreira-negra sobre amoreira-branca de semente, enxertia à inglesa a partir de meados de março, de preferência em abril."
     },
     "alporquia": {
      "dificuldade": 1,
@@ -450,11 +452,11 @@
      "data_revisao": "2026-12-16",
      "alcance": {
       "verificado": [
+       "tecnica",
        "texto",
-       "tecnica"
+       "meses"
       ],
       "por_rever": [
-       "meses",
        "dificuldade"
       ]
      },
@@ -465,16 +467,17 @@
        "url": "https://www.journal-pop.org/2016_16_4_120-129.html",
        "consultado": "2026-12-16",
        "sustenta": [
+        "tecnica",
         "texto",
-        "tecnica"
+        "meses"
        ]
       }
      ],
      "adaptacao_local": {
       "estado": "provisoria",
-      "nota": "Sem validação em Sardoura."
+      "nota": "Meses de referência fora de Sardoura. Ajuste ao estado da planta e ao tempo local."
      },
-     "nota": "O ensaio em viveiro estudou a negra sobre a branca. Não generalizar à branca como garfo nem fixar uma data local."
+     "nota": "Ensaio com Morus nigra sobre M. alba de semente. Ensaios desde meados de março até maio, melhores resultados em abril. Sem extrapolar à combinação inversa."
     }
    }
   },
@@ -694,7 +697,7 @@
       8,
       9
      ],
-     "nota": "Em plântulas, fenda ou lasca; em rebentos de talhadia com 4–5 cm, coroa."
+     "nota": "Na enxertia de garfo da primavera, use garfos conservados no frio, menos adiantados que o porta-enxerto."
     },
     "alporquia": {
      "dificuldade": 3,
@@ -744,11 +747,12 @@
    "notas": {
     "podas": {},
     "enx": {
-     "4": "Fenda ou inglês, com o porta-enxerto mais adiantado que o garfo; garfos dormentes guardados no frio.",
-     "5": "Placa ou flauta (canutilho), com borbulhas do ano.",
-     "6": "Enxertia de flauta com gomos do ano, quando a casca se separa com facilidade.",
-     "8": "Borbulha em escudo (T): o gomo pega agora e só rebenta na primavera seguinte.",
-     "9": "Borbulha em escudo (T): o gomo pega agora e só rebenta na primavera seguinte."
+     "3": "Fenda lateral com garfo ainda dormente.",
+     "4": "À inglesa, com garfo dormente e porta-enxerto de diâmetro semelhante, ou de fenda se o porta-enxerto for mais grosso. Para mudar a variedade de uma árvore adulta, pode usar coroa se a casca descolar.",
+     "5": "Em árvores adultas, coroa se a casca descolar. Para flauta, escolha ramos de diâmetro semelhante.",
+     "6": "Em Castanea sativa, borbulha em T de gomo ativo, se a casca descolar.",
+     "8": "Borbulha em T de olho dormente, se a casca descolar facilmente. O gomo deverá rebentar na primavera seguinte.",
+     "9": "Borbulha em T de olho dormente, se a casca descolar facilmente. O gomo deverá rebentar na primavera seguinte."
     }
    },
    "metodo_recomendado": [
@@ -797,14 +801,14 @@
     },
     "propagacao.enxertia": {
      "estado": "parcial",
-     "data_revisao": "2026-11-23",
+     "data_revisao": "2026-12-16",
      "alcance": {
       "verificado": [
        "tecnica",
-       "texto"
+       "texto",
+       "meses"
       ],
       "por_rever": [
-       "meses",
        "dificuldade"
       ]
      },
@@ -812,11 +816,12 @@
       {
        "titulo": "Diputación Foral de Bizkaia — Injertos en frutales",
        "url": "https://servicios.educarm.es/templates/portal/ficheros/websDinamicas/20/injerto_en_frutales.pdf",
-       "seccao": "Cuadro «Época de realización del injertado» (p. 4); Práctica de injertado (p. 5)",
-       "consultado": "2026-11-23",
+       "seccao": "Quadro da p. 4, linha da espécie e condições da p. 5",
+       "consultado": "2026-12-16",
        "sustenta": [
         "tecnica",
-        "texto"
+        "texto",
+        "meses"
        ]
       },
       {
@@ -838,13 +843,35 @@
         "tecnica",
         "texto"
        ]
+      },
+      {
+       "titulo": "Catarina de Sousa, A cultura do castanheiro (Sertã, 2014)",
+       "url": "https://www.cm-sabugal.pt/wp-content/uploads/castanheiros-variedades.pdf",
+       "seccao": "Fenda lateral, Gomo ou Borbulha, Coroa",
+       "consultado": "2026-12-16",
+       "sustenta": [
+        "tecnica",
+        "texto",
+        "meses"
+       ]
+      },
+      {
+       "titulo": "Xunta de Galicia, Guía de cultivo do castiñeiro",
+       "url": "https://mediorural.xunta.gal/sites/default/files/publicacions/2019-10/Guia_productor_castana_PDF_INTERACTIVO_1.pdf",
+       "seccao": "Táboa 7, criterios para a elección do método de enxertado",
+       "consultado": "2026-12-16",
+       "sustenta": [
+        "tecnica",
+        "texto",
+        "meses"
+       ]
       }
      ],
      "adaptacao_local": {
       "estado": "provisoria",
-      "nota": "Quadro de Bizkaia (clima atlântico): fenda e inglês em abril, placa em abril–maio, borbulha em escudo em agosto–setembro. Março e junho ficam por rever."
+      "nota": "Meses de referência fora de Sardoura. Ajuste ao estado da planta e ao tempo local."
      },
-     "nota": "Bizkaia (linha CASTAÑO, colunas confirmadas pela posição do texto): fenda abril; inglês abril; escudo agosto–setembro; placa abril–maio. Há ainda «Agosto-Sept.» na coluna da coroa, que não se usou por a coroa no fim do verão ser pouco habitual e a posição ser a menos segura. Nos enxertos de primavera, o porta-enxerto deve estar mais adiantado que o garfo (p. 5). A FAO (projeto da Universidade de Florença): em plântulas, fenda e lasca são os melhores métodos; em rebentos de talhadia com 4–5 cm, coroa. O IPB: a flauta é tradicional no castanheiro; enxertias de gomo de agosto–setembro só rebentam na primavera seguinte. Acrescentados agosto e setembro (escudo). A nota geral «Coroa em abril, flauta em maio–junho» foi substituída: a coroa sai de abril. Notas do ChatGPT; o Claude passou o critério do porta-enxerto adiantado da nota geral para abril."
+     "nota": "Sousa sustenta março, coroa em abril e maio e borbulha ativa em junho. Galiza sustenta a flauta em maio. Bizkaia sustenta o escudo em agosto e setembro."
     }
    }
   },
@@ -880,8 +907,8 @@
     "enxertia": {
      "dificuldade": 1,
      "meses": [
-      2,
       3,
+      4,
       8
      ],
      "nota": null
@@ -929,9 +956,9 @@
    "toxicidade": null,
    "notas": {
     "enx": {
-     "2": "Colha garfos dormentes do ano anterior, da grossura de um lápis; guarde-os no frio em saco fechado.",
-     "3": "Enxerte com o porta-enxerto ativo: inglesa em tronco fino, fenda a partir de 5 cm, casca se for grosso.",
-     "8": "Borbulha em T ou de lasca."
+     "3": "No fim do mês, se o porta-enxerto já estiver ativo, use garfos do ano anterior colhidos em repouso e conservados no frio.",
+     "4": "À inglesa, com garfo dormente e porta-enxerto de diâmetro semelhante, ou de fenda se o porta-enxerto for mais grosso.",
+     "8": "Borbulha em T de olho dormente, se a casca descolar facilmente. O gomo deverá rebentar na primavera seguinte."
     },
     "podas": {
      "6": "Poda logo depois da colheita."
@@ -950,14 +977,14 @@
    "revisao": {
     "propagacao.enxertia": {
      "estado": "parcial",
-     "data_revisao": "2026-11-21",
+     "data_revisao": "2026-12-16",
      "alcance": {
       "verificado": [
-       "tecnica"
+       "tecnica",
+       "texto",
+       "meses"
       ],
       "por_rever": [
-       "meses",
-       "texto",
        "dificuldade"
       ]
      },
@@ -966,17 +993,30 @@
        "titulo": "Oregon State University Extension — Cherry tree grafting, how and when?",
        "url": "https://extension.oregonstate.edu/ask-extension/featured/cherry-tree-grafting-how-when",
        "seccao": "Resposta (Steve Renquist, revista em 2024)",
-       "consultado": "2026-11-21",
+       "consultado": "2026-12-16",
        "sustenta": [
-        "tecnica"
+        "tecnica",
+        "texto",
+        "meses"
+       ]
+      },
+      {
+       "titulo": "Diputación Foral de Bizkaia — Injertos en frutales",
+       "url": "https://servicios.educarm.es/templates/portal/ficheros/websDinamicas/20/injerto_en_frutales.pdf",
+       "seccao": "Quadro da p. 4, linha da espécie e condições da p. 5",
+       "consultado": "2026-12-16",
+       "sustenta": [
+        "tecnica",
+        "texto",
+        "meses"
        ]
       }
      ],
      "adaptacao_local": {
       "estado": "provisoria",
-      "nota": "Fonte do Oregon («por volta do fim de março»): em Sardoura guie-se pelo porta-enxerto a ficar ativo, com o solo e o ar a aquecer."
+      "nota": "Meses de referência fora de Sardoura. Ajuste ao estado da planta e ao tempo local."
      },
-     "nota": "A fonte: enxerto de garfo por volta do fim de março; inglês em tronco da grossura de um lápis, fenda a partir de cerca de 5 cm, fenda ou casca a partir de 7–10 cm; garfos do ano anterior colhidos dormentes, guardados no frigorífico em saco fechado com papel húmido; pega melhor com o solo e o ar a aquecer e o porta-enxerto ativo. A borbulha de agosto não vem nesta fonte e fica por rever. Fevereiro passa a colheita dos garfos. Notas do ChatGPT com os critérios de diâmetro e de conservação repostos pelo Claude; o ChatGPT propunha retirar agosto, o que o Claude não aceitou sem fonte que o contradiga."
+     "nota": "Oregon indica fim de março. Bizkaia, CEREZO, inclui abril e escudo em agosto. Fevereiro só indicava recolha, não execução."
     }
    }
   },
@@ -1016,7 +1056,6 @@
       4,
       5,
       6,
-      7,
       8,
       9
      ],
@@ -1070,7 +1109,9 @@
      "4": "Poda ligeira fora do risco de geada, ajustada à cultivar e à colheita. Cultivares tardias e produções sobrepostas podem exigir outra época; não aplique uma data única a todos os citrinos."
     },
     "enx": {
-     "9": "Borbulha cedo no mês, com calor para a união pegar; proteja o enxerto da geada."
+     "4": "Só em locais já quentes. Se a casca resistir, espere por maio ou junho.",
+     "8": "Só no fim do mês, com nova circulação de seiva, para olho dormente.",
+     "9": "Para olho dormente, enquanto houver calor para a união pegar. Proteja da geada."
     },
     "alp": {
      "5": "Ainda em boa altura.",
@@ -1125,14 +1166,14 @@
     },
     "propagacao.enxertia": {
      "estado": "parcial",
-     "data_revisao": "2026-11-20",
+     "data_revisao": "2026-12-16",
      "alcance": {
       "verificado": [
        "tecnica",
-       "texto"
+       "texto",
+       "meses"
       ],
       "por_rever": [
-       "meses",
        "dificuldade"
       ]
      },
@@ -1146,13 +1187,24 @@
         "tecnica",
         "texto"
        ]
+      },
+      {
+       "titulo": "El injerto de cítricos en campo I",
+       "url": "https://www.mapa.gob.es/app/MaterialVegetal/docs/injerto%20de%20citricos%20en%20campo%20I.pdf",
+       "seccao": "Época de injerto de plantones, ojo velando y ojo durmiendo",
+       "consultado": "2026-12-16",
+       "sustenta": [
+        "tecnica",
+        "texto",
+        "meses"
+       ]
       }
      ],
      "adaptacao_local": {
       "estado": "provisoria",
-      "nota": "Fonte da Califórnia costeira, mais amena: abril–setembro fica como janela indicativa em Sardoura, condicionada à casca que descola e ao calor."
+      "nota": "Meses de referência fora de Sardoura. Ajuste ao estado da planta e ao tempo local."
      },
-     "nota": "A fonte: borbulha em T é o método padrão nos citrinos; fazer na primavera ou no outono, quando a casca se separa facilmente, cedo o bastante para o calor ajudar a união; enxertos de outono protegidos da geada. Retiradas as notas mensais repetitivas."
+     "nota": "Calendário ibérico de citrinos jovens. Abril nas zonas quentes, maio ou junho nas tardias. Segunda janela no fim de agosto e em setembro. Julho não fica como rotina."
     }
    }
   },
@@ -1192,7 +1244,6 @@
       4,
       5,
       6,
-      7,
       8,
       9
      ],
@@ -1253,7 +1304,9 @@
      "4": "Poda ligeira fora do risco de geada, ajustada à cultivar e à colheita. Cultivares tardias e produções sobrepostas podem exigir outra época; não aplique uma data única a todos os citrinos."
     },
     "enx": {
-     "9": "Borbulha cedo no mês, com calor para a união pegar; proteja o enxerto da geada."
+     "4": "Só em locais já quentes. Se a casca resistir, espere por maio ou junho.",
+     "8": "Só no fim do mês, com nova circulação de seiva, para olho dormente.",
+     "9": "Para olho dormente, enquanto houver calor para a união pegar. Proteja da geada."
     },
     "alp": {
      "5": "Ainda em boa altura.",
@@ -1308,14 +1361,14 @@
     },
     "propagacao.enxertia": {
      "estado": "parcial",
-     "data_revisao": "2026-11-20",
+     "data_revisao": "2026-12-16",
      "alcance": {
       "verificado": [
        "tecnica",
-       "texto"
+       "texto",
+       "meses"
       ],
       "por_rever": [
-       "meses",
        "dificuldade"
       ]
      },
@@ -1329,13 +1382,24 @@
         "tecnica",
         "texto"
        ]
+      },
+      {
+       "titulo": "El injerto de cítricos en campo I",
+       "url": "https://www.mapa.gob.es/app/MaterialVegetal/docs/injerto%20de%20citricos%20en%20campo%20I.pdf",
+       "seccao": "Época de injerto de plantones, ojo velando y ojo durmiendo",
+       "consultado": "2026-12-16",
+       "sustenta": [
+        "tecnica",
+        "texto",
+        "meses"
+       ]
       }
      ],
      "adaptacao_local": {
       "estado": "provisoria",
-      "nota": "Fonte da Califórnia costeira, mais amena: abril–setembro fica como janela indicativa em Sardoura, condicionada à casca que descola e ao calor."
+      "nota": "Meses de referência fora de Sardoura. Ajuste ao estado da planta e ao tempo local."
      },
-     "nota": "A fonte: borbulha em T é o método padrão nos citrinos; fazer na primavera ou no outono, quando a casca se separa facilmente, cedo o bastante para o calor ajudar a união; enxertos de outono protegidos da geada. Retiradas as notas mensais repetitivas."
+     "nota": "Calendário ibérico de citrinos jovens. Abril nas zonas quentes, maio ou junho nas tardias. Segunda janela no fim de agosto e em setembro. Julho não fica como rotina."
     }
    }
   },
@@ -1375,7 +1439,6 @@
       4,
       5,
       6,
-      7,
       8,
       9
      ],
@@ -1428,7 +1491,9 @@
      "4": "Poda ligeira fora do risco de geada, ajustada à cultivar e à colheita. Cultivares tardias e produções sobrepostas podem exigir outra época; não aplique uma data única a todos os citrinos."
     },
     "enx": {
-     "9": "Borbulha cedo no mês, com calor para a união pegar; proteja o enxerto da geada."
+     "4": "Só em locais já quentes. Se a casca resistir, espere por maio ou junho.",
+     "8": "Só no fim do mês, com nova circulação de seiva, para olho dormente.",
+     "9": "Para olho dormente, enquanto houver calor para a união pegar. Proteja da geada."
     },
     "alp": {
      "5": "Ainda em boa altura.",
@@ -1483,14 +1548,14 @@
     },
     "propagacao.enxertia": {
      "estado": "parcial",
-     "data_revisao": "2026-11-20",
+     "data_revisao": "2026-12-16",
      "alcance": {
       "verificado": [
        "tecnica",
-       "texto"
+       "texto",
+       "meses"
       ],
       "por_rever": [
-       "meses",
        "dificuldade"
       ]
      },
@@ -1504,13 +1569,24 @@
         "tecnica",
         "texto"
        ]
+      },
+      {
+       "titulo": "El injerto de cítricos en campo I",
+       "url": "https://www.mapa.gob.es/app/MaterialVegetal/docs/injerto%20de%20citricos%20en%20campo%20I.pdf",
+       "seccao": "Época de injerto de plantones, ojo velando y ojo durmiendo",
+       "consultado": "2026-12-16",
+       "sustenta": [
+        "tecnica",
+        "texto",
+        "meses"
+       ]
       }
      ],
      "adaptacao_local": {
       "estado": "provisoria",
-      "nota": "Fonte da Califórnia costeira, mais amena: abril–setembro fica como janela indicativa em Sardoura, condicionada à casca que descola e ao calor."
+      "nota": "Meses de referência fora de Sardoura. Ajuste ao estado da planta e ao tempo local."
      },
-     "nota": "A fonte: borbulha em T é o método padrão nos citrinos; fazer na primavera ou no outono, quando a casca se separa facilmente, cedo o bastante para o calor ajudar a união; enxertos de outono protegidos da geada. Retiradas as notas mensais repetitivas."
+     "nota": "Calendário ibérico de citrinos jovens. Abril nas zonas quentes, maio ou junho nas tardias. Segunda janela no fim de agosto e em setembro. Julho não fica como rotina."
     }
    }
   },
@@ -2181,6 +2257,7 @@
      "meses": [
       2,
       3,
+      4,
       8,
       9
      ],
@@ -2243,10 +2320,11 @@
      "12": "Em árvores adultas de copa livre e em repouso, após a queda da folha e antes do abrolhamento, retire ramos mortos e cruzados e desbaste a copa. Preserve a madeira de frutificação; não encurte todos os rebentos, sobretudo nas variedades que frutificam nas pontas. Evite poda severa."
     },
     "enx": {
-     "2": "Enxertia de garfo, quando os gomos do porta-enxerto começam a inchar.",
-     "3": "Enxertia de garfo, quando os gomos do porta-enxerto começam a inchar.",
-     "8": "Borbulha em T: casca que descola e olho dormente que rebenta na primavera seguinte.",
-     "9": "Borbulha em T: casca que descola e olho dormente que rebenta na primavera seguinte."
+     "2": "À inglesa em porta-enxerto jovem ainda dormente, com garfo também em repouso.",
+     "3": "À inglesa, com garfo dormente e porta-enxerto de diâmetro semelhante, ou de fenda se o porta-enxerto for mais grosso.",
+     "4": "Se o porta-enxerto já estiver ativo e a casca descolar, pode fazer coroa com garfo dormente.",
+     "8": "No fim do mês. Borbulha em T de olho dormente, se a casca descolar facilmente. O gomo deverá rebentar na primavera seguinte.",
+     "9": "No início do mês. Borbulha em T de olho dormente, se a casca descolar facilmente. O gomo deverá rebentar na primavera seguinte."
     }
    },
    "metodo_recomendado": [
@@ -2292,14 +2370,14 @@
     },
     "propagacao.enxertia": {
      "estado": "parcial",
-     "data_revisao": "2026-11-20",
+     "data_revisao": "2026-12-16",
      "alcance": {
       "verificado": [
-       "tecnica"
+       "tecnica",
+       "texto",
+       "meses"
       ],
       "por_rever": [
-       "meses",
-       "texto",
        "dificuldade"
       ]
      },
@@ -2312,13 +2390,35 @@
        "sustenta": [
         "tecnica"
        ]
+      },
+      {
+       "titulo": "University of Georgia Extension — Propagating Deciduous Fruit Plants Common to Georgia (B 818)",
+       "url": "https://fieldreport.caes.uga.edu/publications/B818/propagating-deciduous-fruit-plants-common-to-georgia/",
+       "seccao": "Whip Grafting, T-Budding e Summary of T-Budding and Grafting",
+       "consultado": "2026-12-16",
+       "sustenta": [
+        "tecnica",
+        "texto",
+        "meses"
+       ]
+      },
+      {
+       "titulo": "Diputación Foral de Bizkaia — Injertos en frutales",
+       "url": "https://servicios.educarm.es/templates/portal/ficheros/websDinamicas/20/injerto_en_frutales.pdf",
+       "seccao": "Quadro da p. 4, linha da espécie e condições da p. 5",
+       "consultado": "2026-12-16",
+       "sustenta": [
+        "tecnica",
+        "texto",
+        "meses"
+       ]
       }
      ],
      "adaptacao_local": {
       "estado": "provisoria",
-      "nota": "Datas a confirmar em Sardoura: guie-se pelos gomos do porta-enxerto a inchar (garfo) e pela casca que descola (borbulha)."
+      "nota": "Meses de referência fora de Sardoura. Ajuste ao estado da planta e ao tempo local."
      },
-     "nota": "F1 sustenta a técnica e a época do garfo de forma genérica (fim do inverno, antes do abrolhamento), não os meses da macieira. Retirada a \"época principal em Castelo de Paiva\", sem validação local, e a nota geral redundante."
+     "nota": "Fevereiro refere-se ao viveiro em repouso na UGA. Bizkaia, MANZANO, sustenta março, coroa em abril e escudo em agosto e setembro."
     }
    }
   },
@@ -2707,22 +2807,22 @@
    ],
    "notas": {
     "enx": {
-     "2": "Enxertia de garfo (fenda ou inglesa), com a planta dormente, antes do novo crescimento.",
-     "3": "Enxertia de garfo (fenda ou inglesa), com a planta dormente, antes do novo crescimento.",
-     "8": "Borbulha em T no fim do mês: casca que descola e olho dormente que rebenta na primavera seguinte."
+     "2": "À inglesa em porta-enxerto jovem ainda dormente, com garfo também em repouso.",
+     "3": "Só no início do mês, antes da rebentação. À inglesa em porta-enxerto jovem ainda dormente, com garfo também em repouso.",
+     "8": "No fim do mês. Borbulha em T de olho dormente, se a casca descolar facilmente. O gomo deverá rebentar na primavera seguinte."
     }
    },
    "revisao": {
     "propagacao.enxertia": {
      "estado": "parcial",
-     "data_revisao": "2026-11-20",
+     "data_revisao": "2026-12-16",
      "alcance": {
       "verificado": [
-       "tecnica"
+       "tecnica",
+       "texto",
+       "meses"
       ],
       "por_rever": [
-       "meses",
-       "texto",
        "dificuldade"
       ]
      },
@@ -2730,18 +2830,20 @@
       {
        "titulo": "University of Georgia Extension — Propagating Deciduous Fruit Plants Common to Georgia (B 818)",
        "url": "https://fieldreport.caes.uga.edu/publications/B818/propagating-deciduous-fruit-plants-common-to-georgia/",
-       "seccao": "T-budding; Whip Grafting; Cleft Grafting",
-       "consultado": "2026-11-20",
+       "seccao": "Whip Grafting, T-Budding e Summary of T-Budding and Grafting",
+       "consultado": "2026-12-16",
        "sustenta": [
-        "tecnica"
+        "tecnica",
+        "texto",
+        "meses"
        ]
       }
      ],
      "adaptacao_local": {
       "estado": "provisoria",
-      "nota": "Fonte da Geórgia (EUA), mais quente: as datas não estão validadas para Sardoura. Guie-se pela planta dormente (garfo) e pela casca que descola (borbulha)."
+      "nota": "Meses de referência fora de Sardoura. Ajuste ao estado da planta e ao tempo local."
      },
-     "nota": "A UGA cobre esta espécie: borbulha de olho dormente no fim de agosto/início de setembro; garfo em fevereiro–março, com a planta dormente. Retirado julho: a borbulha de junho–julho da fonte é forçada no mesmo ano (viveiro), não de olho dormente. Forma de Prunus persica; a fonte cita «nectarines». Acrescentada a borbulha de agosto, como no pessegueiro."
+     "nota": "UGA, viveiro na Geórgia. Janela conservadora para garfo à inglesa e olho dormente."
     }
    }
   },
@@ -2952,11 +3054,11 @@
      "11": "Raiz nua, em terra funda e fresca; precisa de 10–12 m de espaço."
     },
     "enx": {
-     "4": "Garfo só com o porta-enxerto já com folhas; corte-o 7–10 dias antes, para escorrer a seiva.",
-     "5": "Garfo só com o porta-enxerto já com folhas; corte-o 7–10 dias antes, para escorrer a seiva.",
-     "6": "Garfo ou placa; evite as duas semanas antes e depois de chuva forte, por causa da seiva.",
-     "8": "Borbulha de placa ou em T no fim do mês, quando a casca descolar nos dois ramos.",
-     "9": "Borbulha de placa ou em T até meados do mês, quando a casca descolar nos dois ramos."
+     "4": "Garfo à inglesa só depois de o porta-enxerto ter folhas. Adie se houver muito fluxo de seiva ou chuva forte próxima.",
+     "5": "Garfo à inglesa só depois de o porta-enxerto ter folhas. Adie se houver muito fluxo de seiva ou chuva forte próxima.",
+     "6": "Em viveiro vigoroso, borbulha de junho com gomos do ano já formados. Exige acompanhamento intensivo.",
+     "8": "No fim do mês, borbulha de placa ou em T, se a casca descolar.",
+     "9": "Até meados do mês, borbulha de placa ou em T, se a casca descolar."
     },
     "podas": {
      "8": "Se necessário, retire ramos mortos ou cruzados durante o verão.",
@@ -2969,14 +3071,14 @@
    "revisao": {
     "propagacao.enxertia": {
      "estado": "parcial",
-     "data_revisao": "2026-11-20",
+     "data_revisao": "2026-12-16",
      "alcance": {
       "verificado": [
-       "tecnica"
+       "tecnica",
+       "texto",
+       "meses"
       ],
       "por_rever": [
-       "meses",
-       "texto",
        "dificuldade"
       ]
      },
@@ -2985,17 +3087,30 @@
        "titulo": "UC Davis Fruit & Nut Research and Information Center — Walnut Propagation",
        "url": "https://fruitsandnuts.ucdavis.edu/walnut-propagation",
        "seccao": "Budding; Patch & T-budding; Grafting",
-       "consultado": "2026-11-20",
+       "consultado": "2026-12-16",
        "sustenta": [
-        "tecnica"
+        "tecnica",
+        "texto",
+        "meses"
+       ]
+      },
+      {
+       "titulo": "Diputación Foral de Bizkaia — Injertos en frutales",
+       "url": "https://servicios.educarm.es/templates/portal/ficheros/websDinamicas/20/injerto_en_frutales.pdf",
+       "seccao": "Quadro da p. 4, linha da espécie e condições da p. 5",
+       "consultado": "2026-12-16",
+       "sustenta": [
+        "tecnica",
+        "texto",
+        "meses"
        ]
       }
      ],
      "adaptacao_local": {
       "estado": "provisoria",
-      "nota": "Fonte da Califórnia: confirmar em Sardoura quando o porta-enxerto tem folhas e quando a casca descola; os meses são indicativos."
+      "nota": "Meses de referência fora de Sardoura. Ajuste ao estado da planta e ao tempo local."
      },
-     "nota": "A fonte: garfo no fim da primavera, depois de o porta-enxerto ter folhas; o risco principal é a seiva escorrer (cortar 7–10 dias antes; evitar oscilações de temperatura e as duas semanas antes e depois de chuva forte ou rega); placa é o método mais comum; borbulha de outono de fim de agosto a meados de setembro. Retirados março e a regra dos 15 °C, que a fonte não sustenta. Proposta do ChatGPT; o Claude repôs nas notas o conselho da seiva."
+     "nota": "Bizkaia inclui a inglesa em abril e maio. UC Davis condiciona o garfo à presença de folhas e distingue junho intensivo da borbulha de fim de verão."
     }
    }
   },
@@ -3444,9 +3559,9 @@
    "notas": {
     "podas": {},
     "enx": {
-     "2": "Enxertia de garfo (fenda ou inglesa), com a planta dormente, antes do novo crescimento.",
-     "3": "Enxertia de garfo (fenda ou inglesa), com a planta dormente, antes do novo crescimento.",
-     "8": "Borbulha em T no fim do mês: casca que descola e olho dormente que rebenta na primavera seguinte."
+     "2": "À inglesa em porta-enxerto jovem ainda dormente, com garfo também em repouso.",
+     "3": "Só no início do mês, antes da rebentação. À inglesa em porta-enxerto jovem ainda dormente, com garfo também em repouso.",
+     "8": "No fim do mês. Borbulha em T de olho dormente, se a casca descolar facilmente. O gomo deverá rebentar na primavera seguinte."
     }
    },
    "metodo_recomendado": [
@@ -3462,14 +3577,14 @@
    "revisao": {
     "propagacao.enxertia": {
      "estado": "parcial",
-     "data_revisao": "2026-11-20",
+     "data_revisao": "2026-12-16",
      "alcance": {
       "verificado": [
-       "tecnica"
+       "tecnica",
+       "texto",
+       "meses"
       ],
       "por_rever": [
-       "meses",
-       "texto",
        "dificuldade"
       ]
      },
@@ -3477,18 +3592,20 @@
       {
        "titulo": "University of Georgia Extension — Propagating Deciduous Fruit Plants Common to Georgia (B 818)",
        "url": "https://fieldreport.caes.uga.edu/publications/B818/propagating-deciduous-fruit-plants-common-to-georgia/",
-       "seccao": "T-budding; Whip Grafting; Cleft Grafting",
-       "consultado": "2026-11-20",
+       "seccao": "Whip Grafting, T-Budding e Summary of T-Budding and Grafting",
+       "consultado": "2026-12-16",
        "sustenta": [
-        "tecnica"
+        "tecnica",
+        "texto",
+        "meses"
        ]
       }
      ],
      "adaptacao_local": {
       "estado": "provisoria",
-      "nota": "Fonte da Geórgia (EUA), mais quente: as datas não estão validadas para Sardoura. Guie-se pela planta dormente (garfo) e pela casca que descola (borbulha)."
+      "nota": "Meses de referência fora de Sardoura. Ajuste ao estado da planta e ao tempo local."
      },
-     "nota": "A UGA cobre esta espécie: borbulha de olho dormente no fim de agosto/início de setembro; garfo em fevereiro–março, com a planta dormente. Retirado julho: a borbulha de junho–julho da fonte é forçada no mesmo ano (viveiro), não de olho dormente. Julho tinha sido acrescentado em 7a020da sem fonte."
+     "nota": "UGA, viveiro na Geórgia. Janela conservadora para garfo à inglesa e olho dormente."
     }
    }
   },
@@ -4056,7 +4173,6 @@
     "enxertia": {
      "dificuldade": 2,
      "meses": [
-      2,
       3,
       4,
       5,
@@ -4129,11 +4245,11 @@
      "1": "Estacas lenhosas de plantas sãs durante o repouso, antes de começar a subir a seiva."
     },
     "enx": {
-     "3": "Garfo lateral, com o porta-enxerto mais adiantado que o garfo.",
-     "4": "Garfo lateral ou borbulha em lasca, com o porta-enxerto mais adiantado que o garfo.",
-     "5": "Enxertia de coroa ou borbulha em lasca.",
-     "8": "Borbulha de placa ou em escudo: o gomo só rebenta na primavera seguinte.",
-     "9": "Borbulha de placa, em escudo ou em lasca: só rebenta na primavera seguinte."
+     "3": "Garfo lateral com o porta-enxerto mais adiantado que o garfo.",
+     "4": "Garfo lateral com o porta-enxerto mais adiantado que o garfo, ou borbulha em lasca.",
+     "5": "Coroa se a casca descolar, ou borbulha em lasca.",
+     "8": "Borbulha em T de olho dormente, se a casca descolar facilmente. O gomo deverá rebentar na primavera seguinte.",
+     "9": "Borbulha em T de olho dormente, se a casca descolar facilmente. O gomo deverá rebentar na primavera seguinte. Em alternativa, borbulha em lasca."
     }
    },
    "metodo_recomendado": [
@@ -4194,14 +4310,14 @@
     },
     "propagacao.enxertia": {
      "estado": "parcial",
-     "data_revisao": "2026-11-23",
+     "data_revisao": "2026-12-16",
      "alcance": {
       "verificado": [
        "tecnica",
-       "texto"
+       "texto",
+       "meses"
       ],
       "por_rever": [
-       "meses",
        "dificuldade"
       ]
      },
@@ -4209,11 +4325,12 @@
       {
        "titulo": "Diputación Foral de Bizkaia — Injertos en frutales",
        "url": "https://servicios.educarm.es/templates/portal/ficheros/websDinamicas/20/injerto_en_frutales.pdf",
-       "seccao": "Cuadro «Época de realización del injertado» (p. 4); Práctica de injertado (p. 5)",
-       "consultado": "2026-11-23",
+       "seccao": "Quadro da p. 4, linha da espécie e condições da p. 5",
+       "consultado": "2026-12-16",
        "sustenta": [
         "tecnica",
-        "texto"
+        "texto",
+        "meses"
        ]
       },
       {
@@ -4228,9 +4345,9 @@
      ],
      "adaptacao_local": {
       "estado": "provisoria",
-      "nota": "Quadro de Bizkaia (clima atlântico): garfo lateral em março–abril, coroa em maio, borbulha em agosto–setembro, lasca em abril–maio e setembro. Fevereiro fica por rever."
+      "nota": "Meses de referência fora de Sardoura. Ajuste ao estado da planta e ao tempo local."
      },
-     "nota": "Bizkaia (linha KIWI): garfo lateral março–abril; coroa maio; borbulha agosto–setembro (na coluna da placa ou do escudo: a posição não permite separar); lasca abril–maio e setembro. Nos enxertos de primavera, o porta-enxerto deve estar mais adiantado que o garfo (p. 5). O IPB: enxertias de gomo de agosto–setembro só rebentam na primavera seguinte. Acrescentados abril, maio, agosto e setembro; fevereiro mantém-se sem nota, por rever (nenhuma fonte o refere nem o contradiz). O PDF da UC Davis sobre o kiwi não se descarregou. Notas do ChatGPT; o Claude passou o critério do porta-enxerto adiantado para março e abril."
+     "nota": "Bizkaia, KIWI. Sem indicação para fevereiro. Agosto e setembro correspondem ao escudo. A coluna da placa está vazia."
     }
    }
   },
@@ -11560,11 +11677,11 @@
      "data_revisao": "2026-12-16",
      "alcance": {
       "verificado": [
+       "tecnica",
        "texto",
-       "tecnica"
+       "meses"
       ],
       "por_rever": [
-       "meses",
        "dificuldade"
       ]
      },
@@ -11575,8 +11692,9 @@
        "url": "https://agsci.oregonstate.edu/sites/agscid7/files/horticulture/osu-nursery-greenhouse-and-christmas-trees/onn080213.pdf",
        "consultado": "2026-12-16",
        "sustenta": [
+        "tecnica",
         "texto",
-        "tecnica"
+        "meses"
        ]
       },
       {
@@ -11592,9 +11710,9 @@
      ],
      "adaptacao_local": {
       "estado": "provisoria",
-      "nota": "Sem validação em Sardoura."
+      "nota": "Meses de referência fora de Sardoura. Ajuste ao estado da planta e ao tempo local."
      },
-     "nota": "Fevereiro refere-se à enxertia de mesa em ambiente protegido."
+     "nota": "Oregon State, Grafting. Fevereiro só para enxertia de mesa em ambiente protegido. A técnica de agosto não integra esta recomendação."
     }
    }
   },
