@@ -1745,7 +1745,34 @@
       5
      ],
      "tipo": "monitorizacao",
-     "texto": "Vigie afídeos nos rebentos."
+     "texto": "Na primavera, procure colónias de afídeos nos rebentos em crescimento.",
+     "revisao": {
+      "estado": "parcial",
+      "data_revisao": "2026-12-16",
+      "alcance": {
+       "verificado": [
+        "texto"
+       ],
+       "por_rever": [
+        "meses"
+       ]
+      },
+      "fontes": [
+       {
+        "titulo": "UC IPM, romã",
+        "seccao": "Cotton aphid, danos",
+        "url": "https://ipm.ucanr.edu/agriculture/pomegranate/cotton-aphid/",
+        "consultado": "2026-12-16",
+        "sustenta": [
+         "texto"
+        ]
+       }
+      ],
+      "adaptacao_local": {
+       "estado": "provisoria",
+       "nota": "Calendário indicativo, sem validação na parcela em Sardoura."
+      }
+     }
     }
    ]
   },
@@ -1941,7 +1968,43 @@
       4
      ],
      "tipo": "cultural",
-     "texto": "Clorose: use adubo acidificante e rega com água pouco calcária."
+     "texto": "Se as folhas amarelecerem, verifique a drenagem e meça o pH antes de adubar ou acidificar. O mirtilo prefere pH 4,5 a 5,5. Se a água for calcária, prefira água da chuva.",
+     "revisao": {
+      "estado": "parcial",
+      "data_revisao": "2026-12-16",
+      "alcance": {
+       "verificado": [
+        "texto"
+       ],
+       "por_rever": [
+        "meses"
+       ]
+      },
+      "fontes": [
+       {
+        "titulo": "RHS, mirtilos",
+        "seccao": "Soil and watering",
+        "url": "https://www.rhs.org.uk/fruit/blueberries/grow-your-own",
+        "consultado": "2026-12-16",
+        "sustenta": [
+         "texto"
+        ]
+       },
+       {
+        "titulo": "UC IPM, deficiência de ferro",
+        "seccao": "Diagnosis",
+        "url": "https://ipm.ucanr.edu/home-and-landscape/iron-deficiency/",
+        "consultado": "2026-12-16",
+        "sustenta": [
+         "texto"
+        ]
+       }
+      ],
+      "adaptacao_local": {
+       "estado": "provisoria",
+       "nota": "Calendário indicativo, sem validação na parcela em Sardoura."
+      }
+     }
     }
    ]
   },
@@ -1968,7 +2031,34 @@
       5
      ],
      "tipo": "cultural",
-     "texto": "Botrytis: palha por baixo dos frutos e boa ventilação. Retire frutos podres."
+     "texto": "Podridão cinzenta: use palha limpa entre as plantas, favoreça o arejamento e retire os frutos afetados sem os misturar com os sãos.",
+     "revisao": {
+      "estado": "parcial",
+      "data_revisao": "2026-12-16",
+      "alcance": {
+       "verificado": [
+        "texto"
+       ],
+       "por_rever": [
+        "meses"
+       ]
+      },
+      "fontes": [
+       {
+        "titulo": "UMN, morangueiro",
+        "seccao": "Mulch and gray mold",
+        "url": "https://extension.umn.edu/garden-and-home/yard-and-garden/gardening-in-minnesota/growing-strawberries-in-the-home-garden",
+        "consultado": "2026-12-16",
+        "sustenta": [
+         "texto"
+        ]
+       }
+      ],
+      "adaptacao_local": {
+       "estado": "provisoria",
+       "nota": "Calendário indicativo, sem validação na parcela em Sardoura."
+      }
+     }
     }
    ]
   },
@@ -1995,7 +2085,34 @@
       7
      ],
      "tipo": "cultural",
-     "texto": "Retire os frutos podres."
+     "texto": "Perante podridão cinzenta, retire com cuidado os frutos afetados e favoreça o arejamento.",
+     "revisao": {
+      "estado": "parcial",
+      "data_revisao": "2026-12-16",
+      "alcance": {
+       "verificado": [
+        "texto"
+       ],
+       "por_rever": [
+        "meses"
+       ]
+      },
+      "fontes": [
+       {
+        "titulo": "RHS, Botrytis",
+        "seccao": "Control",
+        "url": "https://www.rhs.org.uk/disease/grey-mould",
+        "consultado": "2026-12-16",
+        "sustenta": [
+         "texto"
+        ]
+       }
+      ],
+      "adaptacao_local": {
+       "estado": "provisoria",
+       "nota": "Calendário indicativo, sem validação na parcela em Sardoura."
+      }
+     }
     }
    ]
   },
@@ -2273,7 +2390,43 @@
       8
      ],
      "tipo": "monitorizacao",
-     "texto": "Vigie afídeos e ácaros, sobretudo no verso das folhas."
+     "texto": "Procure afídeos nos rebentos e no verso das folhas novas. Se houver pontilhado claro, procure ácaros e teias finas na página inferior.",
+     "revisao": {
+      "estado": "parcial",
+      "data_revisao": "2026-12-16",
+      "alcance": {
+       "verificado": [
+        "texto"
+       ],
+       "por_rever": [
+        "meses"
+       ]
+      },
+      "fontes": [
+       {
+        "titulo": "RHS, afídeos",
+        "seccao": "Symptoms",
+        "url": "https://www.rhs.org.uk/biodiversity/aphids",
+        "consultado": "2026-12-16",
+        "sustenta": [
+         "texto"
+        ]
+       },
+       {
+        "titulo": "RHS, aranhiço",
+        "seccao": "Symptoms",
+        "url": "https://www.rhs.org.uk/biodiversity/glasshouse-red-spider-mite",
+        "consultado": "2026-12-16",
+        "sustenta": [
+         "texto"
+        ]
+       }
+      ],
+      "adaptacao_local": {
+       "estado": "provisoria",
+       "nota": "Calendário indicativo, sem validação na parcela em Sardoura."
+      }
+     }
     }
    ]
   },
@@ -2479,7 +2632,34 @@
       5
      ],
      "tipo": "cultural",
-     "texto": "Ferrugem: não regue as folhas e faça rotação de culturas."
+     "texto": "Para limitar a ferrugem, evite plantas demasiado juntas. O excesso de humidade entre as folhas favorece a doença.",
+     "revisao": {
+      "estado": "parcial",
+      "data_revisao": "2026-12-16",
+      "alcance": {
+       "verificado": [
+        "texto"
+       ],
+       "por_rever": [
+        "meses"
+       ]
+      },
+      "fontes": [
+       {
+        "titulo": "RHS, ferrugem do alho-francês",
+        "seccao": "Control",
+        "url": "https://www.rhs.org.uk/disease/leek-rust",
+        "consultado": "2026-12-16",
+        "sustenta": [
+         "texto"
+        ]
+       }
+      ],
+      "adaptacao_local": {
+       "estado": "provisoria",
+       "nota": "Calendário indicativo, sem validação na parcela em Sardoura."
+      }
+     }
     }
    ]
   },
@@ -2599,7 +2779,34 @@
       5
      ],
      "tipo": "monitorizacao",
-     "texto": "Vigie afídeos nas pontas."
+     "texto": "Procure colónias de afídeos nas pontas dos rebentos e no verso das folhas novas.",
+     "revisao": {
+      "estado": "parcial",
+      "data_revisao": "2026-12-16",
+      "alcance": {
+       "verificado": [
+        "texto"
+       ],
+       "por_rever": [
+        "meses"
+       ]
+      },
+      "fontes": [
+       {
+        "titulo": "RHS, afídeos",
+        "seccao": "Symptoms",
+        "url": "https://www.rhs.org.uk/biodiversity/aphids",
+        "consultado": "2026-12-16",
+        "sustenta": [
+         "texto"
+        ]
+       }
+      ],
+      "adaptacao_local": {
+       "estado": "provisoria",
+       "nota": "Calendário indicativo, sem validação na parcela em Sardoura."
+      }
+     }
     }
    ]
   },
@@ -2630,7 +2837,34 @@
       9
      ],
      "tipo": "cultural",
-     "texto": "Mosca da cenoura: rede anti-insetos ou consociação com cebola."
+     "texto": "Mosca da cenoura: cubra toda a cultura com rede anti-insetos desde a sementeira. Faça rotação para evitar que as moscas emerjam do solo dentro da rede.",
+     "revisao": {
+      "estado": "parcial",
+      "data_revisao": "2026-12-16",
+      "alcance": {
+       "verificado": [
+        "texto"
+       ],
+       "por_rever": [
+        "meses"
+       ]
+      },
+      "fontes": [
+       {
+        "titulo": "RHS, mosca da cenoura",
+        "seccao": "Control",
+        "url": "https://www.rhs.org.uk/biodiversity/carrot-fly",
+        "consultado": "2026-12-16",
+        "sustenta": [
+         "texto"
+        ]
+       }
+      ],
+      "adaptacao_local": {
+       "estado": "provisoria",
+       "nota": "Calendário indicativo, sem validação na parcela em Sardoura."
+      }
+     }
     }
    ]
   },
@@ -2653,6 +2887,7 @@
    "intervencoes": [
     {
      "meses": [
+      3,
       4,
       5,
       6,
@@ -2661,7 +2896,43 @@
       9
      ],
      "tipo": "monitorizacao",
-     "texto": "Traça-do-buxo: procure lagartas e teias no interior da planta."
+     "texto": "Traça-do-buxo: observe também o interior da copa. Procure lagartas, folhas roídas e teias entre os ramos.",
+     "revisao": {
+      "estado": "parcial",
+      "data_revisao": "2026-12-16",
+      "alcance": {
+       "verificado": [
+        "texto"
+       ],
+       "por_rever": [
+        "meses"
+       ]
+      },
+      "fontes": [
+       {
+        "titulo": "Entre Douro e Minho, circular 03/2026",
+        "seccao": "Traça-do-buxo",
+        "url": "https://agrodigital.ccdr-n.pt/sia/Portals/0/Avisos/Circulares/EntreDouro/CIRC_03_13MAR_2026_compressed.pdf",
+        "consultado": "2026-12-16",
+        "sustenta": [
+         "texto"
+        ]
+       },
+       {
+        "titulo": "RHS, traça-do-buxo",
+        "seccao": "Symptoms",
+        "url": "https://www.rhs.org.uk/biodiversity/box-tree-caterpillar",
+        "consultado": "2026-12-16",
+        "sustenta": [
+         "texto"
+        ]
+       }
+      ],
+      "adaptacao_local": {
+       "estado": "provisoria",
+       "nota": "Calendário indicativo, sem validação na parcela em Sardoura."
+      }
+     }
     },
     {
      "meses": [
@@ -2753,7 +3024,34 @@
       6
      ],
      "tipo": "cultural",
-     "texto": "Mancha-negra: retire as folhas doentes e não as deixe no chão."
+     "texto": "Mancha-negra: recolha as folhas doentes caídas. Repita a limpeza no outono.",
+     "revisao": {
+      "estado": "parcial",
+      "data_revisao": "2026-12-16",
+      "alcance": {
+       "verificado": [
+        "texto"
+       ],
+       "por_rever": [
+        "meses"
+       ]
+      },
+      "fontes": [
+       {
+        "titulo": "RHS, mancha-negra",
+        "seccao": "Control",
+        "url": "https://www.rhs.org.uk/disease/rose-black-spot",
+        "consultado": "2026-12-16",
+        "sustenta": [
+         "texto"
+        ]
+       }
+      ],
+      "adaptacao_local": {
+       "estado": "provisoria",
+       "nota": "Calendário indicativo, sem validação na parcela em Sardoura."
+      }
+     }
     },
     {
      "meses": [
@@ -2831,7 +3129,34 @@
       6
      ],
      "tipo": "monitorizacao",
-     "texto": "Vigie cochonilhas."
+     "texto": "Procure cochonilhas nos ramos e folhas. Verifique se estão vivas. Algumas espécies deixam melada e fumagina.",
+     "revisao": {
+      "estado": "parcial",
+      "data_revisao": "2026-12-16",
+      "alcance": {
+       "verificado": [
+        "texto"
+       ],
+       "por_rever": [
+        "meses"
+       ]
+      },
+      "fontes": [
+       {
+        "titulo": "Maryland, cochonilhas",
+        "seccao": "Monitoring for scale insects",
+        "url": "https://extension.umd.edu/resource/monitoring-scale-insects",
+        "consultado": "2026-12-16",
+        "sustenta": [
+         "texto"
+        ]
+       }
+      ],
+      "adaptacao_local": {
+       "estado": "provisoria",
+       "nota": "Calendário indicativo, sem validação na parcela em Sardoura."
+      }
+     }
     },
     {
      "meses": [
@@ -2839,7 +3164,34 @@
       6
      ],
      "tipo": "cultural",
-     "texto": "Clorose: folhas amarelas com nervuras verdes. Corrija com quelato de ferro e adubo para plantas acidófilas."
+     "texto": "Folhas novas amarelas com nervuras verdes podem indicar falta de ferro disponível. Verifique o pH e a drenagem antes de corrigir o solo ou aplicar ferro.",
+     "revisao": {
+      "estado": "parcial",
+      "data_revisao": "2026-12-16",
+      "alcance": {
+       "verificado": [
+        "texto"
+       ],
+       "por_rever": [
+        "meses"
+       ]
+      },
+      "fontes": [
+       {
+        "titulo": "UC IPM, deficiência de ferro",
+        "seccao": "Diagnosis",
+        "url": "https://ipm.ucanr.edu/home-and-landscape/iron-deficiency/",
+        "consultado": "2026-12-16",
+        "sustenta": [
+         "texto"
+        ]
+       }
+      ],
+      "adaptacao_local": {
+       "estado": "provisoria",
+       "nota": "Calendário indicativo, sem validação na parcela em Sardoura."
+      }
+     }
     }
    ]
   },
@@ -2866,7 +3218,34 @@
       5
      ],
      "tipo": "cultural",
-     "texto": "Psila: corte os rebentos com folhas enroladas."
+     "texto": "Psila: margens enroladas, espessas e amareladas são sinais típicos. Se o loureiro mantém o vigor, tolere os danos. Evite cortar rebentos por rotina.",
+     "revisao": {
+      "estado": "parcial",
+      "data_revisao": "2026-12-16",
+      "alcance": {
+       "verificado": [
+        "texto"
+       ],
+       "por_rever": [
+        "meses"
+       ]
+      },
+      "fontes": [
+       {
+        "titulo": "RHS, psila do loureiro",
+        "seccao": "Symptoms and control",
+        "url": "https://www.rhs.org.uk/biodiversity/bay-sucker",
+        "consultado": "2026-12-16",
+        "sustenta": [
+         "texto"
+        ]
+       }
+      ],
+      "adaptacao_local": {
+       "estado": "provisoria",
+       "nota": "Calendário indicativo, sem validação na parcela em Sardoura."
+      }
+     }
     }
    ]
   },
@@ -2893,7 +3272,34 @@
       6
      ],
      "tipo": "monitorizacao",
-     "texto": "Oídio nas árvores jovens."
+     "texto": "Oídio: procure um revestimento branco pulverulento nas folhas, sobretudo nos rebentos novos.",
+     "revisao": {
+      "estado": "parcial",
+      "data_revisao": "2026-12-16",
+      "alcance": {
+       "verificado": [
+        "texto"
+       ],
+       "por_rever": [
+        "meses"
+       ]
+      },
+      "fontes": [
+       {
+        "titulo": "RHS, oídios",
+        "seccao": "Symptoms",
+        "url": "https://www.rhs.org.uk/disease/powdery-mildews",
+        "consultado": "2026-12-16",
+        "sustenta": [
+         "texto"
+        ]
+       }
+      ],
+      "adaptacao_local": {
+       "estado": "provisoria",
+       "nota": "Calendário indicativo, sem validação na parcela em Sardoura."
+      }
+     }
     }
    ]
   },
@@ -2930,10 +3336,40 @@
     },
     {
      "meses": [
-      6
+      6,
+      7,
+      8,
+      9
      ],
      "tipo": "monitorizacao",
-     "texto": "Armadilhas de feromona para seguir o voo das borboletas."
+     "texto": "Processionária: acompanhe o voo com armadilhas de feromona. O voo pode prolongar-se de junho a setembro, conforme o local.",
+     "revisao": {
+      "estado": "parcial",
+      "data_revisao": "2026-12-16",
+      "alcance": {
+       "verificado": [
+        "texto"
+       ],
+       "por_rever": [
+        "meses"
+       ]
+      },
+      "fontes": [
+       {
+        "titulo": "ICNF, processionária",
+        "seccao": "Ciclo e meios biotécnicos",
+        "url": "https://www.icnf.pt/api/file/doc/cc616f3bfbc9eaa1",
+        "consultado": "2026-12-16",
+        "sustenta": [
+         "texto"
+        ]
+       }
+      ],
+      "adaptacao_local": {
+       "estado": "provisoria",
+       "nota": "Calendário indicativo, sem validação na parcela em Sardoura."
+      }
+     }
     },
     {
      "meses": [
@@ -2958,7 +3394,43 @@
       12
      ],
      "tipo": "monitorizacao",
-     "texto": "Nemátodo: vigie durante todo o ano árvores mortas ou com amarelecimento e secura anormais. Os sintomas não confirmam a doença: o diagnóstico é laboratorial. Contacte o ICNF para o enquadramento da parcela e cumpra o abate obrigatório das árvores em declínio e a eliminação dos sobrantes, mesmo sem notificação. Comunicar previamente abate/desramação por MADC; transportar só nas condições legais. DL n.º 95/2011, na redação atual, arts. 6.º–11.º e anexos. Não espere pelo inverno para comunicar ou cumprir medidas urgentes."
+     "texto": "Nemátodo: vigie o ano inteiro a secura e o amarelecimento anormais. Os sintomas não confirmam a causa. Em Portugal continental, é obrigatório abater as coníferas hospedeiras em declínio e eliminar os sobrantes, mesmo sem notificação. Na zona tampão, comunique de imediato ao ICNF. Na zona tampão e nos locais de intervenção, o saneamento é urgente todo o ano. Confirme com o ICNF a zona, os prazos e as condições de transporte e armazenamento. Cumpra a comunicação prévia por MADC para abate, desramação e circulação, salvo exceções legais. DL 95/2011, arts. 6.º a 11.º e anexos.",
+     "revisao": {
+      "estado": "parcial",
+      "data_revisao": "2026-12-16",
+      "alcance": {
+       "verificado": [
+        "texto"
+       ],
+       "por_rever": [
+        "meses"
+       ]
+      },
+      "fontes": [
+       {
+        "titulo": "ICNF, perguntas frequentes NMP",
+        "seccao": "Sintomas e zonas",
+        "url": "https://fogos.icnf.pt/manifesto/docsreferencia/FAQs_Dec-LEI_123_2015_dez2024_.pdf",
+        "consultado": "2026-12-16",
+        "sustenta": [
+         "texto"
+        ]
+       },
+       {
+        "titulo": "DL 95/2011 consolidado",
+        "seccao": "Arts. 6 a 11 e anexos",
+        "url": "https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2011-57189341",
+        "consultado": "2026-12-16",
+        "sustenta": [
+         "texto"
+        ]
+       }
+      ],
+      "adaptacao_local": {
+       "estado": "provisoria",
+       "nota": "Calendário indicativo, sem validação na parcela em Sardoura."
+      }
+     }
     }
    ]
   },
@@ -2993,7 +3465,34 @@
       3
      ],
      "tipo": "cultural",
-     "texto": "Evite encharcamento e feridas nas raízes. Comunique declínio ao ICNF."
+     "texto": "Para reduzir o risco de fitóftora, evite encharcamento, lavouras que firam raízes e transporte de terra infetada nas máquinas. Comece pelas zonas sem sintomas.",
+     "revisao": {
+      "estado": "parcial",
+      "data_revisao": "2026-12-16",
+      "alcance": {
+       "verificado": [
+        "texto"
+       ],
+       "por_rever": [
+        "meses"
+       ]
+      },
+      "fontes": [
+       {
+        "titulo": "ICNF, declínio do montado",
+        "seccao": "Prevenção da fitóftora",
+        "url": "https://www.icnf.pt/api/file/doc/85b9a60e3bfd8db1",
+        "consultado": "2026-12-16",
+        "sustenta": [
+         "texto"
+        ]
+       }
+      ],
+      "adaptacao_local": {
+       "estado": "provisoria",
+       "nota": "Calendário indicativo, sem validação na parcela em Sardoura."
+      }
+     }
     }
    ]
   },
@@ -3078,7 +3577,43 @@
       5
      ],
      "tipo": "cultural",
-     "texto": "Clorose: corrija com quelato de ferro."
+     "texto": "Se as folhas amarelecerem entre nervuras verdes, verifique o pH e a drenagem antes de aplicar ferro. A cor, por si só, não confirma a causa.",
+     "revisao": {
+      "estado": "parcial",
+      "data_revisao": "2026-12-16",
+      "alcance": {
+       "verificado": [
+        "texto"
+       ],
+       "por_rever": [
+        "meses"
+       ]
+      },
+      "fontes": [
+       {
+        "titulo": "UMN, hortênsia",
+        "seccao": "Iron chlorosis",
+        "url": "https://apps.extension.umn.edu/garden/diagnose/plant/deciduous/hydrangea/leavesdiscolored.html",
+        "consultado": "2026-12-16",
+        "sustenta": [
+         "texto"
+        ]
+       },
+       {
+        "titulo": "UC IPM, deficiência de ferro",
+        "seccao": "Diagnosis",
+        "url": "https://ipm.ucanr.edu/home-and-landscape/iron-deficiency/",
+        "consultado": "2026-12-16",
+        "sustenta": [
+         "texto"
+        ]
+       }
+      ],
+      "adaptacao_local": {
+       "estado": "provisoria",
+       "nota": "Calendário indicativo, sem validação na parcela em Sardoura."
+      }
+     }
     }
    ]
   },
@@ -3171,7 +3706,43 @@
       6
      ],
      "tipo": "monitorizacao",
-     "texto": "Vigie afídeos (use luvas ao mexer na planta)."
+     "texto": "Procure colónias de afídeos amarelos nos rebentos do loendro. A planta é tóxica. Use luvas ao manuseá-la.",
+     "revisao": {
+      "estado": "parcial",
+      "data_revisao": "2026-12-16",
+      "alcance": {
+       "verificado": [
+        "texto"
+       ],
+       "por_rever": [
+        "meses"
+       ]
+      },
+      "fontes": [
+       {
+        "titulo": "UF IFAS, Aphis nerii",
+        "seccao": "Description",
+        "url": "https://ask.ifas.ufl.edu/publication/IN520/pdf",
+        "consultado": "2026-12-16",
+        "sustenta": [
+         "texto"
+        ]
+       },
+       {
+        "titulo": "RHS, Nerium oleander",
+        "seccao": "Potentially harmful",
+        "url": "https://www.rhs.org.uk/plants/98456/nerium-oleander-l/details",
+        "consultado": "2026-12-16",
+        "sustenta": [
+         "texto"
+        ]
+       }
+      ],
+      "adaptacao_local": {
+       "estado": "provisoria",
+       "nota": "Calendário indicativo, sem validação na parcela em Sardoura."
+      }
+     }
     }
    ]
   },
@@ -3226,7 +3797,34 @@
       9
      ],
      "tipo": "cultural",
-     "texto": "Borboleta-do-gerânio: retire os botões furados."
+     "texto": "Borboleta-do-gerânio: procure perfurações nos botões e caules. Em pequenos jardins, corte e elimine as inflorescências e os caules atacados.",
+     "revisao": {
+      "estado": "parcial",
+      "data_revisao": "2026-12-16",
+      "alcance": {
+       "verificado": [
+        "texto"
+       ],
+       "por_rever": [
+        "meses"
+       ]
+      },
+      "fontes": [
+       {
+        "titulo": "MAPA, Parques y jardines",
+        "seccao": "Cacyreus marshalli, pp. 95-96",
+        "url": "https://www.famcp.es/wp-content/uploads/Guia-de-Gestion-Integrada-de-Parques-y-Jardines.pdf",
+        "consultado": "2026-12-16",
+        "sustenta": [
+         "texto"
+        ]
+       }
+      ],
+      "adaptacao_local": {
+       "estado": "provisoria",
+       "nota": "Calendário indicativo, sem validação na parcela em Sardoura."
+      }
+     }
     }
    ]
   },
@@ -3251,7 +3849,34 @@
       6
      ],
      "tipo": "monitorizacao",
-     "texto": "Na floração ou durante o crescimento, observe flores e rebentos que escurecem e ficam secos na planta, por vezes com a ponta em gancho. Em caso de suspeita de fogo bacteriano, contacte os serviços fitossanitários."
+     "texto": "Fogo bacteriano: vigie flores que escurecem e rebentos murchos com a ponta em gancho. Comunique imediatamente qualquer suspeita à unidade regional da DGAV. Não desloque material suspeito.",
+     "revisao": {
+      "estado": "parcial",
+      "data_revisao": "2026-12-16",
+      "alcance": {
+       "verificado": [
+        "texto"
+       ],
+       "por_rever": [
+        "meses"
+       ]
+      },
+      "fontes": [
+       {
+        "titulo": "DGAV, fogo bacteriano",
+        "seccao": "Sintomas e suspeita",
+        "url": "https://www.dgav.pt/destaques/noticias/fogo-bacteriano-o-que-e-como-se-propaga-e-o-que-pode-fazer-para-trava-lo/",
+        "consultado": "2026-12-16",
+        "sustenta": [
+         "texto"
+        ]
+       }
+      ],
+      "adaptacao_local": {
+       "estado": "provisoria",
+       "nota": "Calendário indicativo, sem validação na parcela em Sardoura."
+      }
+     }
     }
    ]
   },
@@ -3282,7 +3907,52 @@
       12
      ],
      "tipo": "monitorizacao",
-     "texto": "Observe manchas escuras nas folhas e frutos, sobretudo com tempo húmido. Na floração ou durante o crescimento, observe flores e rebentos que escurecem e ficam secos na planta, por vezes com a ponta em gancho. Em caso de suspeita de fogo bacteriano, contacte os serviços fitossanitários."
+     "texto": "Pedrado: observe manchas acastanhadas nos frutos. Fogo bacteriano: vigie flores que escurecem e rebentos murchos com a ponta em gancho. Comunique imediatamente qualquer suspeita de fogo bacteriano à unidade regional da DGAV. Não desloque material suspeito.",
+     "revisao": {
+      "estado": "parcial",
+      "data_revisao": "2026-12-16",
+      "alcance": {
+       "verificado": [
+        "texto"
+       ],
+       "por_rever": [
+        "meses"
+       ]
+      },
+      "fontes": [
+       {
+        "titulo": "Entre Douro e Minho, circular 01/2026",
+        "seccao": "Pedrado da nespereira",
+        "url": "https://agricultura.ccdr-n.pt/component/phocadownload/category/73-avisos-agricolas?download=861%3Acirc-01-2026-compressed",
+        "consultado": "2026-12-16",
+        "sustenta": [
+         "texto"
+        ]
+       },
+       {
+        "titulo": "DGAV, medidas de controlo do fogo bacteriano",
+        "seccao": "Hospedeiros",
+        "url": "https://www.dgav.pt/wp-content/uploads/2025/08/Medidas-para-o-controlo-do-fogo-bacteriano.pdf",
+        "consultado": "2026-12-16",
+        "sustenta": [
+         "texto"
+        ]
+       },
+       {
+        "titulo": "DGAV, fogo bacteriano",
+        "seccao": "Sintomas e suspeita",
+        "url": "https://www.dgav.pt/destaques/noticias/fogo-bacteriano-o-que-e-como-se-propaga-e-o-que-pode-fazer-para-trava-lo/",
+        "consultado": "2026-12-16",
+        "sustenta": [
+         "texto"
+        ]
+       }
+      ],
+      "adaptacao_local": {
+       "estado": "provisoria",
+       "nota": "Calendário indicativo, sem validação na parcela em Sardoura."
+      }
+     }
     }
    ]
   },
@@ -3311,7 +3981,34 @@
       8
      ],
      "tipo": "monitorizacao",
-     "texto": "A partir da saída dos turões, procure adultos, ovos ou marcas de alimentação. Depois da colheita, observe também a folhagem e procure larvas."
+     "texto": "A partir da saída dos turões, procure adultos, ovos ou marcas de alimentação. Depois da colheita, observe também a folhagem e procure larvas.",
+     "revisao": {
+      "estado": "parcial",
+      "data_revisao": "2026-12-16",
+      "alcance": {
+       "verificado": [
+        "texto"
+       ],
+       "por_rever": [
+        "meses"
+       ]
+      },
+      "fontes": [
+       {
+        "titulo": "UMN, crióceros",
+        "seccao": "Asparagus beetles, identificação",
+        "url": "https://extension.umn.edu/garden-and-home/yard-and-garden/yard-and-garden-insects/asparagus-beetles",
+        "consultado": "2026-12-16",
+        "sustenta": [
+         "texto"
+        ]
+       }
+      ],
+      "adaptacao_local": {
+       "estado": "provisoria",
+       "nota": "Calendário indicativo, sem validação na parcela em Sardoura."
+      }
+     }
     }
    ]
   },
@@ -3338,7 +4035,34 @@
       9
      ],
      "tipo": "monitorizacao",
-     "texto": "Com a cultura instalada, observe folhas, caules e maçarocas. Procure perfurações e resíduos semelhantes a serradura à entrada das galerias. Siga os avisos agrícolas da região."
+     "texto": "Com a cultura instalada, observe folhas, caules e maçarocas. Procure perfurações e resíduos semelhantes a serradura à entrada das galerias. Siga os avisos agrícolas da região.",
+     "revisao": {
+      "estado": "parcial",
+      "data_revisao": "2026-12-16",
+      "alcance": {
+       "verificado": [
+        "texto"
+       ],
+       "por_rever": [
+        "meses"
+       ]
+      },
+      "fontes": [
+       {
+        "titulo": "Cornell, broca do milho",
+        "seccao": "European corn borer, danos",
+        "url": "https://cals.cornell.edu/field-crops/corn/insects-of-corn/european-corn-borer",
+        "consultado": "2026-12-16",
+        "sustenta": [
+         "texto"
+        ]
+       }
+      ],
+      "adaptacao_local": {
+       "estado": "provisoria",
+       "nota": "Calendário indicativo, sem validação na parcela em Sardoura."
+      }
+     }
     }
    ]
   },
@@ -3365,7 +4089,34 @@
       8
      ],
      "tipo": "monitorizacao",
-     "texto": "Observe raminhos e folhas. Procure pequenas carapaças aderentes e confirme se contêm insetos vivos. Algumas cochonilhas deixam melada e fumagina. Vigie se a presença está a aumentar."
+     "texto": "Observe raminhos e folhas. Procure pequenas carapaças aderentes e confirme se contêm insetos vivos. Algumas cochonilhas deixam melada e fumagina. Vigie se a presença está a aumentar.",
+     "revisao": {
+      "estado": "parcial",
+      "data_revisao": "2026-12-16",
+      "alcance": {
+       "verificado": [
+        "texto"
+       ],
+       "por_rever": [
+        "meses"
+       ]
+      },
+      "fontes": [
+       {
+        "titulo": "Maryland, cochonilhas",
+        "seccao": "Monitoring for scale insects",
+        "url": "https://extension.umd.edu/resource/monitoring-scale-insects",
+        "consultado": "2026-12-16",
+        "sustenta": [
+         "texto"
+        ]
+       }
+      ],
+      "adaptacao_local": {
+       "estado": "provisoria",
+       "nota": "Calendário indicativo, sem validação na parcela em Sardoura."
+      }
+     }
     }
    ]
   },
@@ -3390,7 +4141,34 @@
       9
      ],
      "tipo": "monitorizacao",
-     "texto": "Observe avelãs que caiam antes da maturação e abra alguns frutos suspeitos. Procure larvas no interior ou um orifício redondo na casca."
+     "texto": "Gorgulho: abra algumas avelãs suspeitas. Procure larvas no interior ou pequenos orifícios de saída na casca.",
+     "revisao": {
+      "estado": "parcial",
+      "data_revisao": "2026-12-16",
+      "alcance": {
+       "verificado": [
+        "texto"
+       ],
+       "por_rever": [
+        "meses"
+       ]
+      },
+      "fontes": [
+       {
+        "titulo": "RHS, aveleira",
+        "seccao": "Nut weevils",
+        "url": "https://www.rhs.org.uk/nuts/cobnuts-filberts",
+        "consultado": "2026-12-16",
+        "sustenta": [
+         "texto"
+        ]
+       }
+      ],
+      "adaptacao_local": {
+       "estado": "provisoria",
+       "nota": "Calendário indicativo, sem validação na parcela em Sardoura."
+      }
+     }
     }
    ]
   },
@@ -3419,7 +4197,34 @@
       10
      ],
      "tipo": "monitorizacao",
-     "texto": "Após períodos húmidos, procure manchas nas folhas e lesões escuras e deprimidas nos frutos. As manchas podem ter várias causas; confirme o diagnóstico se a incidência aumentar."
+     "texto": "Observe manchas nas folhas e lesões deprimidas nos frutos. Podem ser sinais de antracnose. Peça confirmação se os danos aumentarem.",
+     "revisao": {
+      "estado": "parcial",
+      "data_revisao": "2026-12-16",
+      "alcance": {
+       "verificado": [
+        "texto"
+       ],
+       "por_rever": [
+        "meses"
+       ]
+      },
+      "fontes": [
+       {
+        "titulo": "UF IFAS, doenças do diospireiro",
+        "seccao": "Anthracnose",
+        "url": "https://ufdcimages.uflib.ufl.edu/IR/00/00/52/73/00001/PG02200.pdf",
+        "consultado": "2026-12-16",
+        "sustenta": [
+         "texto"
+        ]
+       }
+      ],
+      "adaptacao_local": {
+       "estado": "provisoria",
+       "nota": "Calendário indicativo, sem validação na parcela em Sardoura."
+      }
+     }
     },
     {
      "meses": [
@@ -3430,7 +4235,34 @@
       9
      ],
      "tipo": "cultural",
-     "texto": "Se precisar de regar, aplique água ao solo para reduzir o tempo de molhamento das folhas."
+     "texto": "Se precisar de regar, aplique água ao solo para reduzir o tempo de molhamento das folhas.",
+     "revisao": {
+      "estado": "parcial",
+      "data_revisao": "2026-12-16",
+      "alcance": {
+       "verificado": [
+        "texto"
+       ],
+       "por_rever": [
+        "meses"
+       ]
+      },
+      "fontes": [
+       {
+        "titulo": "UMN, manchas foliares em árvores",
+        "seccao": "Watering",
+        "url": "https://extension.umn.edu/garden-and-home/yard-and-garden/gardening-in-minnesota/yard-and-garden-problems/leaf-spot-diseases-of-trees-and-shrubs",
+        "consultado": "2026-12-16",
+        "sustenta": [
+         "texto"
+        ]
+       }
+      ],
+      "adaptacao_local": {
+       "estado": "provisoria",
+       "nota": "Calendário indicativo, sem validação na parcela em Sardoura."
+      }
+     }
     }
    ]
   },
@@ -3463,7 +4295,34 @@
       4
      ],
      "tipo": "monitorizacao",
-     "texto": "Em tempo húmido, observe manchas escuras ou arroxeadas nas folhas e queda prematura. Manchas isoladas podem ser sobretudo um problema estético."
+     "texto": "Procure manchas arroxeadas ou em anel nas folhas. Vigie a queda precoce de folhas e a secagem de raminhos.",
+     "revisao": {
+      "estado": "parcial",
+      "data_revisao": "2026-12-16",
+      "alcance": {
+       "verificado": [
+        "texto"
+       ],
+       "por_rever": [
+        "meses"
+       ]
+      },
+      "fontes": [
+       {
+        "titulo": "RHS, manchas do medronheiro",
+        "seccao": "Symptoms",
+        "url": "https://www.rhs.org.uk/disease/arbutus-leaf-spots",
+        "consultado": "2026-12-16",
+        "sustenta": [
+         "texto"
+        ]
+       }
+      ],
+      "adaptacao_local": {
+       "estado": "provisoria",
+       "nota": "Calendário indicativo, sem validação na parcela em Sardoura."
+      }
+     }
     },
     {
      "meses": [
@@ -3499,7 +4358,34 @@
       9
      ],
      "tipo": "monitorizacao",
-     "texto": "Em tempo quente e húmido, procure escurecimento de rebentos, folhas e cachos. Se a secagem se espalhar, peça confirmação da causa."
+     "texto": "Após chuva ou rega que molhe a copa, observe se há rebentos, folhas e cachos a ficar castanhos e a secar. Peça confirmação da causa.",
+     "revisao": {
+      "estado": "parcial",
+      "data_revisao": "2026-12-16",
+      "alcance": {
+       "verificado": [
+        "texto"
+       ],
+       "por_rever": [
+        "meses"
+       ]
+      },
+      "fontes": [
+       {
+        "titulo": "UC IPM, pistacheiro",
+        "seccao": "Botryosphaeria, symptoms and management",
+        "url": "https://ipm.ucanr.edu/agriculture/pistachio/botryosphaeria-panicle-and-shoot-blight/",
+        "consultado": "2026-12-16",
+        "sustenta": [
+         "texto"
+        ]
+       }
+      ],
+      "adaptacao_local": {
+       "estado": "provisoria",
+       "nota": "Calendário indicativo, sem validação na parcela em Sardoura."
+      }
+     }
     },
     {
      "meses": [
@@ -3510,7 +4396,34 @@
       9
      ],
      "tipo": "cultural",
-     "texto": "Se regar por aspersão, ajuste o sistema para a água não atingir a copa."
+     "texto": "Se regar por aspersão, ajuste o sistema para a água não atingir a copa.",
+     "revisao": {
+      "estado": "parcial",
+      "data_revisao": "2026-12-16",
+      "alcance": {
+       "verificado": [
+        "texto"
+       ],
+       "por_rever": [
+        "meses"
+       ]
+      },
+      "fontes": [
+       {
+        "titulo": "UC IPM, pistacheiro",
+        "seccao": "Botryosphaeria, symptoms and management",
+        "url": "https://ipm.ucanr.edu/agriculture/pistachio/botryosphaeria-panicle-and-shoot-blight/",
+        "consultado": "2026-12-16",
+        "sustenta": [
+         "texto"
+        ]
+       }
+      ],
+      "adaptacao_local": {
+       "estado": "provisoria",
+       "nota": "Calendário indicativo, sem validação na parcela em Sardoura."
+      }
+     }
     }
    ]
   },
@@ -3537,7 +4450,34 @@
       11
      ],
      "tipo": "monitorizacao",
-     "texto": "Antes de plantar, verifique se há larvas duras, finas e amareladas no solo, sobretudo em talhões com histórico de danos. À colheita, verifique se há pequenos orifícios nas raízes."
+     "texto": "Antes de plantar, verifique se há alfinetes do solo, sobretudo em talhões com danos anteriores. Na colheita, procure pequenos orifícios circulares nas raízes.",
+     "revisao": {
+      "estado": "parcial",
+      "data_revisao": "2026-12-16",
+      "alcance": {
+       "verificado": [
+        "texto"
+       ],
+       "por_rever": [
+        "meses"
+       ]
+      },
+      "fontes": [
+       {
+        "titulo": "Maryland, pragas do solo na batata-doce",
+        "seccao": "Wireworms",
+        "url": "https://extension.umd.edu/resource/soil-pests-problem-sweet-potatoes",
+        "consultado": "2026-12-16",
+        "sustenta": [
+         "texto"
+        ]
+       }
+      ],
+      "adaptacao_local": {
+       "estado": "provisoria",
+       "nota": "Calendário indicativo, sem validação na parcela em Sardoura."
+      }
+     }
     },
     {
      "meses": [
@@ -3545,7 +4485,34 @@
       5
      ],
      "tipo": "cultural",
-     "texto": "Se o talhão tiver histórico de danos, considere plantar noutro local e planeie a rotação."
+     "texto": "Se o ataque anterior foi intenso, evite repetir a batata-doce nesse talhão nos anos seguintes. As larvas podem persistir vários anos.",
+     "revisao": {
+      "estado": "parcial",
+      "data_revisao": "2026-12-16",
+      "alcance": {
+       "verificado": [
+        "texto"
+       ],
+       "por_rever": [
+        "meses"
+       ]
+      },
+      "fontes": [
+       {
+        "titulo": "Maryland, pragas do solo na batata-doce",
+        "seccao": "Wireworms",
+        "url": "https://extension.umd.edu/resource/soil-pests-problem-sweet-potatoes",
+        "consultado": "2026-12-16",
+        "sustenta": [
+         "texto"
+        ]
+       }
+      ],
+      "adaptacao_local": {
+       "estado": "provisoria",
+       "nota": "Calendário indicativo, sem validação na parcela em Sardoura."
+      }
+     }
     }
    ]
   },
@@ -3574,7 +4541,34 @@
       10
      ],
      "tipo": "monitorizacao",
-     "texto": "Em tempo quente e húmido, procure manchas pequenas, com centro acinzentado e margem escura, primeiro nas folhas mais velhas."
+     "texto": "Com calor e humidade, procure nas folhas mais velhas pequenas manchas circulares castanhas claras com margem castanha ou arroxeada.",
+     "revisao": {
+      "estado": "parcial",
+      "data_revisao": "2026-12-16",
+      "alcance": {
+       "verificado": [
+        "texto"
+       ],
+       "por_rever": [
+        "meses"
+       ]
+      },
+      "fontes": [
+       {
+        "titulo": "Utah State, cercosporiose",
+        "seccao": "Symptoms and management",
+        "url": "https://extension.usu.edu/planthealth/ipm/notes_ag/veg-cercospora-leaf-spot",
+        "consultado": "2026-12-16",
+        "sustenta": [
+         "texto"
+        ]
+       }
+      ],
+      "adaptacao_local": {
+       "estado": "provisoria",
+       "nota": "Calendário indicativo, sem validação na parcela em Sardoura."
+      }
+     }
     },
     {
      "meses": [
@@ -3586,7 +4580,34 @@
       10
      ],
      "tipo": "cultural",
-     "texto": "Dê espaço para as folhas secarem e prefira rega junto ao solo. Em parcelas com cercosporiose confirmada, faça rotação com culturas não hospedeiras."
+     "texto": "Para limitar a cercosporiose, evite molhar a folhagem por períodos prolongados e faça rotação com culturas não hospedeiras.",
+     "revisao": {
+      "estado": "parcial",
+      "data_revisao": "2026-12-16",
+      "alcance": {
+       "verificado": [
+        "texto"
+       ],
+       "por_rever": [
+        "meses"
+       ]
+      },
+      "fontes": [
+       {
+        "titulo": "Utah State, cercosporiose",
+        "seccao": "Symptoms and management",
+        "url": "https://extension.usu.edu/planthealth/ipm/notes_ag/veg-cercospora-leaf-spot",
+        "consultado": "2026-12-16",
+        "sustenta": [
+         "texto"
+        ]
+       }
+      ],
+      "adaptacao_local": {
+       "estado": "provisoria",
+       "nota": "Calendário indicativo, sem validação na parcela em Sardoura."
+      }
+     }
     }
    ]
   },
@@ -3621,7 +4642,34 @@
       11
      ],
      "tipo": "monitorizacao",
-     "texto": "Em mudas e plantas jovens, procure furos irregulares e rastos de muco. Inspecione ao entardecer, sobretudo após chuva, e observe debaixo das folhas baixas."
+     "texto": "Nas plantas jovens, procure furos irregulares e rastos de muco. Observe à noite, quando as lesmas e os caracóis se alimentam.",
+     "revisao": {
+      "estado": "parcial",
+      "data_revisao": "2026-12-16",
+      "alcance": {
+       "verificado": [
+        "texto"
+       ],
+       "por_rever": [
+        "meses"
+       ]
+      },
+      "fontes": [
+       {
+        "titulo": "RHS, lesmas e caracóis",
+        "seccao": "Symptoms",
+        "url": "https://www.rhs.org.uk/biodiversity/slugs-and-snails",
+        "consultado": "2026-12-16",
+        "sustenta": [
+         "texto"
+        ]
+       }
+      ],
+      "adaptacao_local": {
+       "estado": "provisoria",
+       "nota": "Calendário indicativo, sem validação na parcela em Sardoura."
+      }
+     }
     }
    ]
   },
@@ -3656,7 +4704,34 @@
       11
      ],
      "tipo": "monitorizacao",
-     "texto": "Em mudas e plantas jovens, procure furos irregulares e rastos de muco. Inspecione ao entardecer, sobretudo após chuva, e observe debaixo das folhas baixas."
+     "texto": "Nas plantas jovens, procure furos irregulares e rastos de muco. Observe à noite, quando as lesmas e os caracóis se alimentam.",
+     "revisao": {
+      "estado": "parcial",
+      "data_revisao": "2026-12-16",
+      "alcance": {
+       "verificado": [
+        "texto"
+       ],
+       "por_rever": [
+        "meses"
+       ]
+      },
+      "fontes": [
+       {
+        "titulo": "RHS, lesmas e caracóis",
+        "seccao": "Symptoms",
+        "url": "https://www.rhs.org.uk/biodiversity/slugs-and-snails",
+        "consultado": "2026-12-16",
+        "sustenta": [
+         "texto"
+        ]
+       }
+      ],
+      "adaptacao_local": {
+       "estado": "provisoria",
+       "nota": "Calendário indicativo, sem validação na parcela em Sardoura."
+      }
+     }
     }
    ]
   },
@@ -3731,7 +4806,34 @@
       11
      ],
      "tipo": "monitorizacao",
-     "texto": "Vigie cotilédones e primeiras folhas. Muitos furos pequenos e redondos podem indicar álticas, sobretudo se observar besouros pequenos que saltam."
+     "texto": "Vigie cotilédones e primeiras folhas. Muitos furos pequenos e redondos podem indicar álticas, sobretudo se observar besouros pequenos que saltam.",
+     "revisao": {
+      "estado": "parcial",
+      "data_revisao": "2026-12-16",
+      "alcance": {
+       "verificado": [
+        "texto"
+       ],
+       "por_rever": [
+        "meses"
+       ]
+      },
+      "fontes": [
+       {
+        "titulo": "UMN, álticas",
+        "seccao": "Damage and row covers",
+        "url": "https://extension.umn.edu/garden-and-home/yard-and-garden/yard-and-garden-insects/flea-beetles",
+        "consultado": "2026-12-16",
+        "sustenta": [
+         "texto"
+        ]
+       }
+      ],
+      "adaptacao_local": {
+       "estado": "provisoria",
+       "nota": "Calendário indicativo, sem validação na parcela em Sardoura."
+      }
+     }
     },
     {
      "meses": [
@@ -3747,7 +4849,34 @@
       11
      ],
      "tipo": "cultural",
-     "texto": "Em parcelas com histórico de ataque, proteja as plântulas com rede fina desde a sementeira, usando um canteiro em rotação."
+     "texto": "Em parcelas com histórico de ataque, proteja as plântulas com rede fina desde a sementeira, usando um canteiro em rotação.",
+     "revisao": {
+      "estado": "parcial",
+      "data_revisao": "2026-12-16",
+      "alcance": {
+       "verificado": [
+        "texto"
+       ],
+       "por_rever": [
+        "meses"
+       ]
+      },
+      "fontes": [
+       {
+        "titulo": "UMN, álticas",
+        "seccao": "Damage and row covers",
+        "url": "https://extension.umn.edu/garden-and-home/yard-and-garden/yard-and-garden-insects/flea-beetles",
+        "consultado": "2026-12-16",
+        "sustenta": [
+         "texto"
+        ]
+       }
+      ],
+      "adaptacao_local": {
+       "estado": "provisoria",
+       "nota": "Calendário indicativo, sem validação na parcela em Sardoura."
+      }
+     }
     }
    ]
   },
@@ -3788,7 +4917,34 @@
       12
      ],
      "tipo": "monitorizacao",
-     "texto": "Cancro do cipreste (Seiridium): vigie a secagem isolada de ramos e procure lesões na casca, por vezes com resina. Reforce a observação após períodos de chuva ou nevoeiro e quando houver stress por seca."
+     "texto": "Cancro do cipreste: procure ramos isolados a amarelecer ou secar e lesões com resina na casca. Peça confirmação antes de intervir.",
+     "revisao": {
+      "estado": "parcial",
+      "data_revisao": "2026-12-16",
+      "alcance": {
+       "verificado": [
+        "texto"
+       ],
+       "por_rever": [
+        "meses"
+       ]
+      },
+      "fontes": [
+       {
+        "titulo": "UC IPM, cancro do cipreste",
+        "seccao": "Symptoms and management",
+        "url": "https://ipm.ucanr.edu/home-and-landscape/cypress-canker/",
+        "consultado": "2026-12-16",
+        "sustenta": [
+         "texto"
+        ]
+       }
+      ],
+      "adaptacao_local": {
+       "estado": "provisoria",
+       "nota": "Calendário indicativo, sem validação na parcela em Sardoura."
+      }
+     }
     },
     {
      "meses": [
@@ -3797,7 +4953,52 @@
       8
      ],
      "tipo": "cultural",
-     "texto": "Se houver ramos afetados, pode-os em tempo seco, abaixo da lesão, até madeira sã. Desinfete a ferramenta entre cortes e retire os ramos afetados da parcela."
+     "texto": "Se houver ramos afetados, pode-os em tempo seco, abaixo da lesão, até madeira sã. Desinfete a ferramenta entre cortes e retire os ramos afetados da parcela.",
+     "revisao": {
+      "estado": "parcial",
+      "data_revisao": "2026-12-16",
+      "alcance": {
+       "verificado": [
+        "texto"
+       ],
+       "por_rever": [
+        "meses"
+       ]
+      },
+      "fontes": [
+       {
+        "titulo": "UC IPM, cancro do cipreste",
+        "seccao": "Symptoms and management",
+        "url": "https://ipm.ucanr.edu/home-and-landscape/cypress-canker/",
+        "consultado": "2026-12-16",
+        "sustenta": [
+         "texto"
+        ]
+       },
+       {
+        "titulo": "WVU, Seiridium",
+        "seccao": "Management",
+        "url": "https://extension.wvu.edu/files/d/1e136417-9d2b-4371-ab44-05c66de8490d/seiridium-canker.pdf",
+        "consultado": "2026-12-16",
+        "sustenta": [
+         "texto"
+        ]
+       },
+       {
+        "titulo": "Maryland, ciprestes",
+        "seccao": "Seiridium, poda em seco",
+        "url": "https://marylandgrows.umd.edu/2017/06/05/brown-tips-on-leland-cypress/",
+        "consultado": "2026-12-16",
+        "sustenta": [
+         "texto"
+        ]
+       }
+      ],
+      "adaptacao_local": {
+       "estado": "provisoria",
+       "nota": "Calendário indicativo, sem validação na parcela em Sardoura."
+      }
+     }
     }
    ]
   },
@@ -3822,7 +5023,34 @@
       8
      ],
      "tipo": "monitorizacao",
-     "texto": "Grafiose: procure ramos com folhas que murcham, amarelecem e secam de repente, a partir do topo da copa."
+     "texto": "Grafiose: vigie folhas que amarelecem, murcham e depois secam em um ou mais ramos da periferia da copa.",
+     "revisao": {
+      "estado": "parcial",
+      "data_revisao": "2026-12-16",
+      "alcance": {
+       "verificado": [
+        "texto"
+       ],
+       "por_rever": [
+        "meses"
+       ]
+      },
+      "fontes": [
+       {
+        "titulo": "UMN, grafiose",
+        "seccao": "Symptoms and management",
+        "url": "https://extension.umn.edu/garden-and-home/yard-and-garden/lawns-and-landscapes-in-minnesota/dutch-elm-disease",
+        "consultado": "2026-12-16",
+        "sustenta": [
+         "texto"
+        ]
+       }
+      ],
+      "adaptacao_local": {
+       "estado": "provisoria",
+       "nota": "Calendário indicativo, sem validação na parcela em Sardoura."
+      }
+     }
     },
     {
      "meses": [
@@ -3840,7 +5068,34 @@
       12
      ],
      "tipo": "cultural",
-     "texto": "Perante suspeita de grafiose, peça avaliação técnica e faça o saneamento atempadamente, sem esperar por novembro. A remoção dos ramos ou árvores infetados pode reduzir a dispersão; retire ou processe adequadamente a madeira com casca para não manter criadouros dos escaravelhos vetores. Não a leve para outro local como lenha. Desinfetar ferramentas não impede a transmissão por insetos ou por ligações entre raízes."
+     "texto": "Se suspeitar de grafiose, peça avaliação técnica imediata. O saneamento pode exigir a remoção de ramos ou da árvore. Não transporte a madeira afetada como lenha. A casca pode alojar insetos vetores. A doença também passa entre raízes ligadas.",
+     "revisao": {
+      "estado": "parcial",
+      "data_revisao": "2026-12-16",
+      "alcance": {
+       "verificado": [
+        "texto"
+       ],
+       "por_rever": [
+        "meses"
+       ]
+      },
+      "fontes": [
+       {
+        "titulo": "UMN, grafiose",
+        "seccao": "Symptoms and management",
+        "url": "https://extension.umn.edu/garden-and-home/yard-and-garden/lawns-and-landscapes-in-minnesota/dutch-elm-disease",
+        "consultado": "2026-12-16",
+        "sustenta": [
+         "texto"
+        ]
+       }
+      ],
+      "adaptacao_local": {
+       "estado": "provisoria",
+       "nota": "Calendário indicativo, sem validação na parcela em Sardoura."
+      }
+     }
     }
    ]
   }

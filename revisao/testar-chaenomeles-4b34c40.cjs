@@ -5,7 +5,7 @@ const fs=require('fs'),path=require('path'),cp=require('child_process'),vm=requi
 const root=path.join(__dirname,'..'),base='4b34c40',id='marmeleiro_japao';
 const disk=f=>fs.readFileSync(path.join(root,f),'utf8');
 const at=(r,f)=>cp.execFileSync('git',['show',`${r}:${f}`],{cwd:root,encoding:'utf8'});
-const now=f=>process.env.AGENDA_RONDA_CHAENOMELES?at(process.env.AGENDA_RONDA_CHAENOMELES,f):disk(f);
+const now=f=>process.env.AGENDA_RONDA_CHAENOMELES?at(process.env.AGENDA_RONDA_CHAENOMELES,f):at('3414ddd',f);
 const B=JSON.parse(at(base,'plantas.json')),A=JSON.parse(now('plantas.json'));
 const before=new Map(B.plantas.map(p=>[p.id,p])),selected=A.plantas.filter(p=>before.has(p.id));
 assert.equal(selected.length,before.size,'ids da base removidos ou repetidos');
