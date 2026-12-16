@@ -6031,10 +6031,9 @@
     "enxertia": {
      "dificuldade": 3,
      "meses": [
-      2,
-      3
+      2
      ],
-     "nota": "Prefira a mergulhia ou a separação de rebentos; a enxertia sobre hamamélis pode dar plantas menos duradouras."
+     "nota": "Só em viveiro especializado, fenda sobre hamamélis. Para o jardim, prefira mergulhia ou separação de rebentos."
     },
     "alporquia": {
      "dificuldade": 2,
@@ -6106,14 +6105,14 @@
     },
     "propagacao.enxertia": {
      "estado": "parcial",
-     "data_revisao": "2026-11-24",
+     "data_revisao": "2026-12-16",
      "alcance": {
       "verificado": [
-       "texto"
+       "texto",
+       "tecnica",
+       "meses"
       ],
       "por_rever": [
-       "meses",
-       "tecnica",
        "dificuldade"
       ]
      },
@@ -6126,13 +6125,24 @@
        "sustenta": [
         "texto"
        ]
+      },
+      {
+       "titulo": "Promesse de Fleurs, Parrotia persica",
+       "seccao": "Cleft grafting",
+       "url": "https://www.promessedefleurs.ie/gardening-tips/familysheet/emparrotia-persica-em-persian-ironwood-planting-pruning-and-care/",
+       "consultado": "2026-12-16",
+       "sustenta": [
+        "texto",
+        "tecnica",
+        "meses"
+       ]
       }
      ],
      "adaptacao_local": {
       "estado": "provisoria",
-      "nota": "A fonte não dá época nem método; fevereiro–março fica por rever."
+      "nota": "Sem validação em Sardoura. Referência de viveiro sujeita ao clima e ao estado vegetativo."
      },
-     "nota": "Trees and Shrubs Online: a mergulhia foi muito tempo o método principal, a par da separação de rebentos; Bean refere enxertia sobre Hamamelis virginiana, mas as plantas podem ter sido menos longevas e nenhuma parece sobreviver. Nota do ChatGPT, completada pelo Claude."
+     "nota": "Fevereiro segundo um viveiro. A união pode ter menor longevidade."
     }
    }
   },
@@ -6287,10 +6297,10 @@
     "enxertia": {
      "dificuldade": 2,
      "meses": [
-      2,
-      3
+      3,
+      4
      ],
-     "nota": "Variedades: não se mantêm por semente; use estaca ou enxerte na primavera sobre azevinho de semente."
+     "nota": "Para conservar uma cultivar, garfo à inglesa sob vidro sobre azevinho de semente. Use material de viveiro."
     },
     "alporquia": {
      "dificuldade": 2,
@@ -6379,14 +6389,14 @@
     },
     "propagacao.enxertia": {
      "estado": "parcial",
-     "data_revisao": "2026-11-24",
+     "data_revisao": "2026-12-16",
      "alcance": {
       "verificado": [
+       "texto",
        "tecnica",
-       "texto"
+       "meses"
       ],
       "por_rever": [
-       "meses",
        "dificuldade"
       ]
      },
@@ -6400,13 +6410,24 @@
         "tecnica",
         "texto"
        ]
+      },
+      {
+       "titulo": "Baltet, L’Art de greffer",
+       "seccao": "Greffage / Houx",
+       "url": "https://fr.wikisource.org/wiki/L%E2%80%99Art_de_greffer/Texte_entier",
+       "consultado": "2026-12-16",
+       "sustenta": [
+        "texto",
+        "tecnica",
+        "meses"
+       ]
       }
      ],
      "adaptacao_local": {
       "estado": "provisoria",
-      "nota": "Reino Unido: na primavera. Fevereiro–março mantém-se, por rever."
+      "nota": "Sem validação em Sardoura. Referência de viveiro sujeita ao clima e ao estado vegetativo."
      },
-     "nota": "Trees and Shrubs Online (Ilex aquifolium): as variedades não se mantêm por semente e propagam-se por estaca ou enxertia; a enxertia faz-se na primavera sobre plântulas da espécie. Nota do ChatGPT."
+     "nota": "Houx. Referência histórica de cultivo protegido."
     }
    }
   },
@@ -6445,7 +6466,7 @@
       2,
       3
      ],
-     "nota": "Garfo lateral sobre bordo-japonês de semente com 1–3 anos, gomos a inchar; ate com fita e cubra com cera."
+     "nota": "Garfo lateral sobre bordo-japonês de semente com gomos a inchar. Em março, apenas no início."
     },
     "alporquia": {
      "dificuldade": 1,
@@ -6504,14 +6525,14 @@
    "revisao": {
     "propagacao.enxertia": {
      "estado": "parcial",
-     "data_revisao": "2026-11-23",
+     "data_revisao": "2026-12-16",
      "alcance": {
       "verificado": [
+       "texto",
        "tecnica",
-       "texto"
+       "meses"
       ],
       "por_rever": [
-       "meses",
        "dificuldade"
       ]
      },
@@ -6520,10 +6541,11 @@
        "titulo": "Alabama Cooperative Extension System — How to Graft Japanese Maple Trees: A Step-by-Step Guide",
        "url": "https://www.aces.edu/blog/topics/landscaping/how-to-graft-japanese-maple-trees-a-step-by-step-guide/",
        "seccao": "Collection and Preparation of Rootstock and Scion and Grafting Method",
-       "consultado": "2026-11-23",
+       "consultado": "2026-12-16",
        "sustenta": [
         "tecnica",
-        "texto"
+        "texto",
+        "meses"
        ]
       },
       {
@@ -6538,9 +6560,9 @@
      ],
      "adaptacao_local": {
       "estado": "provisoria",
-      "nota": "Alabama (zona 8b): fim de janeiro a início de março. Fevereiro–março mantém-se, por rever para Sardoura."
+      "nota": "Sem validação em Sardoura. Referência de viveiro sujeita ao clima e ao estado vegetativo."
      },
-     "nota": "ACES: garfo lateral de revestimento no inverno; porta-enxerto Acer palmatum de semente com 1–3 anos, colhido com os gomos a inchar e aquecido 1–2 semanas em estufa; garfo dormente com 2–3 gomos; fita e cera. RHS: as cultivares de A. palmatum enxertam-se sobre A. palmatum. Nota do ChatGPT, completada pelo Claude com a idade do porta-enxerto e os gomos a inchar."
+     "nota": "Alabama, zona 8b. Seleção da janela de fim de janeiro a início de março."
     }
    }
   },
@@ -6569,10 +6591,9 @@
     "enxertia": {
      "dificuldade": 3,
      "meses": [
-      2,
       3
      ],
-     "nota": "Prefira a bolota: enxerte só cultivares ou clones escolhidos; a enxertia tende a encurtar a vida da árvore."
+     "nota": "Prefira bolotas. Março refere-se apenas à enxertia de Fastigiata sobre segmentos de raiz de carvalho-alvarinho em bancada protegida."
     },
     "alporquia": {
      "dificuldade": 4,
@@ -6639,14 +6660,14 @@
     },
     "propagacao.enxertia": {
      "estado": "parcial",
-     "data_revisao": "2026-11-24",
+     "data_revisao": "2026-12-16",
      "alcance": {
       "verificado": [
-       "texto"
+       "texto",
+       "tecnica",
+       "meses"
       ],
       "por_rever": [
-       "meses",
-       "tecnica",
        "dificuldade"
       ]
      },
@@ -6659,13 +6680,24 @@
        "sustenta": [
         "texto"
        ]
+      },
+      {
+       "titulo": "IPPS 38 (1988)",
+       "seccao": "Q. robur Fastigiata, pp. 530–531",
+       "url": "https://ipps.org/wp-content/uploads/2025/05/I.P.P.S._Vol_38_1988.pdf#page=541",
+       "consultado": "2026-12-16",
+       "sustenta": [
+        "texto",
+        "tecnica",
+        "meses"
+       ]
       }
      ],
      "adaptacao_local": {
       "estado": "provisoria",
-      "nota": "A fonte não dá época nem método; fevereiro–março fica por rever."
+      "nota": "Sem validação em Sardoura. Referência de viveiro sujeita ao clima e ao estado vegetativo."
      },
-     "nota": "Trees and Shrubs Online (Quercus): os carvalhos devem criar-se, sempre que possível, de bolota; a enxertia só para variedades especiais, espécies raras e clones, e só quando necessária, porque tende a encurtar a vida da árvore e a atrasar o crescimento. Nota do ChatGPT, completada pelo Claude com o motivo."
+     "nota": "Ensaio de 7 de março de 1988, sem generalização à arborização."
     }
    }
   },
@@ -6697,11 +6729,8 @@
     },
     "enxertia": {
      "dificuldade": 3,
-     "meses": [
-      2,
-      3
-     ],
-     "nota": "Prefira a bolota: enxerte só cultivares ou clones escolhidos; a enxertia tende a encurtar a vida da árvore."
+     "meses": [],
+     "nota": "Prefira bolotas. Para conservar uma seleção por enxertia, consulte um viveiro."
     },
     "alporquia": {
      "dificuldade": 4,
@@ -6778,15 +6807,15 @@
      "nota": "Confirmada a distinção entre formação e elevação da copa. Dezembro–fevereiro permanece indicativo. Não se reutilizam recomendações de tratamentos ou afirmações de segurança absoluta da ficha estrangeira."
     },
     "propagacao.enxertia": {
-     "estado": "parcial",
-     "data_revisao": "2026-11-24",
+     "estado": "suspenso",
+     "data_revisao": "2026-12-16",
      "alcance": {
       "verificado": [
-       "texto"
+       "texto",
+       "tecnica"
       ],
       "por_rever": [
        "meses",
-       "tecnica",
        "dificuldade"
       ]
      },
@@ -6799,13 +6828,23 @@
        "sustenta": [
         "texto"
        ]
+      },
+      {
+       "titulo": "IPPS 32 (1982)",
+       "seccao": "Propagation of Pin Oak, Methods and materials",
+       "url": "https://ipps.org/wp-content/uploads/2025/05/I.P.P.S._Vol_32_1982.pdf#page=49",
+       "consultado": "2026-12-16",
+       "sustenta": [
+        "texto",
+        "tecnica"
+       ]
       }
      ],
      "adaptacao_local": {
       "estado": "provisoria",
-      "nota": "A fonte não dá época nem método; fevereiro–março fica por rever."
+      "nota": "Sem validação em Sardoura. Sem calendário ativo."
      },
-     "nota": "Trees and Shrubs Online (Quercus): os carvalhos devem criar-se, sempre que possível, de bolota; a enxertia só para variedades especiais, espécies raras e clones, e só quando necessária, porque tende a encurtar a vida da árvore e a atrasar o crescimento. Nota do ChatGPT, completada pelo Claude com o motivo."
+     "nota": "Ensaio de Canberra na primavera e verão austrais. Sem suporte para fevereiro e março em Portugal."
     }
    }
   },
@@ -6833,11 +6872,8 @@
     },
     "enxertia": {
      "dificuldade": 3,
-     "meses": [
-      2,
-      3
-     ],
-     "nota": "Prefira a bolota: enxerte só cultivares ou clones escolhidos; a enxertia tende a encurtar a vida da árvore."
+     "meses": [],
+     "nota": "Prefira bolotas. Há registo de enxertia em estufa com êxito moderado."
     },
     "alporquia": {
      "dificuldade": 4,
@@ -6905,15 +6941,15 @@
      "nota": "Mantém-se o inverno, provisoriamente. O regulamento de Braga dá o outono–inverno como época adequada para a maioria das podas, mas não é específico de Quercus pyrenaica."
     },
     "propagacao.enxertia": {
-     "estado": "parcial",
-     "data_revisao": "2026-11-24",
+     "estado": "suspenso",
+     "data_revisao": "2026-12-16",
      "alcance": {
       "verificado": [
-       "texto"
+       "texto",
+       "tecnica"
       ],
       "por_rever": [
        "meses",
-       "tecnica",
        "dificuldade"
       ]
      },
@@ -6926,13 +6962,23 @@
        "sustenta": [
         "texto"
        ]
+      },
+      {
+       "titulo": "MITECO, Semillas de especies forestales",
+       "seccao": "Quercus pyrenaica, propagación vegetativa",
+       "url": "https://www.miteco.gob.es/content/dam/miteco/es/parques-nacionales-oapn/publicaciones/Semillas%20-%20Fichas%20de%20especies%20Q-R_tcm30-100341.pdf#page=105",
+       "consultado": "2026-12-16",
+       "sustenta": [
+        "texto",
+        "tecnica"
+       ]
       }
      ],
      "adaptacao_local": {
       "estado": "provisoria",
-      "nota": "A fonte não dá época nem método; fevereiro–março fica por rever."
+      "nota": "Sem validação em Sardoura. Sem calendário ativo."
      },
-     "nota": "Trees and Shrubs Online (Quercus): os carvalhos devem criar-se, sempre que possível, de bolota; a enxertia só para variedades especiais, espécies raras e clones, e só quando necessária, porque tende a encurtar a vida da árvore e a atrasar o crescimento. Nota do ChatGPT, completada pelo Claude com o motivo."
+     "nota": "O MITECO não indica meses para a enxertia em estufa."
     }
    }
   },
@@ -6964,10 +7010,11 @@
     "enxertia": {
      "dificuldade": 1,
      "meses": [
-      2,
-      3
+      3,
+      4,
+      8
      ],
-     "nota": "Garfo dormente de cerca de 15 cm e 3 gomos: lateral antes da rebentação; inglês em março ou início de abril."
+     "nota": "Para conservar uma seleção em viveiro, escolha material compatível."
     },
     "alporquia": {
      "dificuldade": 2,
@@ -7011,19 +7058,24 @@
     },
     "plantar": {
      "11": "Raiz nua; boa para bordaduras, sebes altas e madeira."
+    },
+    "enx": {
+     "3": "À inglesa com lingueta, em abrigo, com garfo dormente.",
+     "4": "Só no início do mês, à inglesa com lingueta em abrigo.",
+     "8": "Borbulha em lasca."
     }
    },
    "revisao": {
     "propagacao.enxertia": {
      "estado": "parcial",
-     "data_revisao": "2026-11-24",
+     "data_revisao": "2026-12-16",
      "alcance": {
       "verificado": [
+       "texto",
        "tecnica",
-       "texto"
+       "meses"
       ],
       "por_rever": [
-       "meses",
        "dificuldade"
       ]
      },
@@ -7037,13 +7089,24 @@
         "tecnica",
         "texto"
        ]
+      },
+      {
+       "titulo": "EFSA, Prunus avium from United Kingdom",
+       "seccao": "3.3.3, Grafting e Chip-budding",
+       "url": "https://efsa.onlinelibrary.wiley.com/doi/10.2903/j.efsa.2024.8836",
+       "consultado": "2026-12-16",
+       "sustenta": [
+        "texto",
+        "tecnica",
+        "meses"
+       ]
       }
      ],
      "adaptacao_local": {
       "estado": "provisoria",
-      "nota": "Viveiros do Reino Unido: garfo lateral no fim do inverno ou início da primavera; inglês em março ou início de abril. Fevereiro–março mantém-se, por rever."
+      "nota": "Sem validação em Sardoura. Referência de viveiro sujeita ao clima e ao estado vegetativo."
      },
-     "nota": "EFSA (viveiros do Reino Unido): a maioria não enxerta e usa semente e plântulas; quando enxertam, garfo dormente de cerca de 15 cm com pelo menos três gomos; garfo lateral (side-spliced) no fim do inverno ou início da primavera, antes da rebentação; inglês em março ou início de abril; enxertia feita em abrigo. Nota do ChatGPT."
+     "nota": "Práticas britânicas descritas pela EFSA. O garfo lateral de fim de inverno não fixa fevereiro."
     }
    }
   },
@@ -7079,12 +7142,11 @@
     "enxertia": {
      "dificuldade": 2,
      "meses": [
-      2,
       3,
       7,
       8
      ],
-     "nota": "Porta-enxerto: cerejeira-brava (Prunus avium)."
+     "nota": "Cultivares como Kanzan. Meses indicativos."
     },
     "alporquia": {
      "dificuldade": 2,
@@ -7136,10 +7198,9 @@
      "5": "Alporque em ramos de 1 a 2 cm, com hormona."
     },
     "enx": {
-     "2": "Enxerte de garfo antes de a seiva subir.",
-     "3": "Enxerte de garfo antes de a seiva subir.",
-     "7": "Faça borbulha em lasca.",
-     "8": "Faça borbulha em lasca."
+     "3": "Garfo antes da rebentação.",
+     "7": "Borbulha em lasca a partir de meados do verão.",
+     "8": "Borbulha em lasca."
     }
    },
    "metodo_recomendado": [
@@ -7155,11 +7216,11 @@
    "revisao": {
     "propagacao.enxertia": {
      "estado": "parcial",
-     "data_revisao": "2026-11-23",
+     "data_revisao": "2026-12-16",
      "alcance": {
       "verificado": [
-       "tecnica",
-       "texto"
+       "texto",
+       "tecnica"
       ],
       "por_rever": [
        "meses",
@@ -7196,13 +7257,23 @@
         "tecnica",
         "texto"
        ]
+      },
+      {
+       "titulo": "RHS, Chip budding",
+       "seccao": "Timing",
+       "url": "https://www.rhs.org.uk/propagation/chip-budding",
+       "consultado": "2026-12-16",
+       "sustenta": [
+        "texto",
+        "tecnica"
+       ]
       }
      ],
      "adaptacao_local": {
       "estado": "provisoria",
-      "nota": "RHS (Reino Unido): garfo no início da primavera; borbulha do meio do verão ao início do outono. Acrescentados julho e agosto, por rever."
+      "nota": "Sem validação em Sardoura. Referência de viveiro sujeita ao clima e ao estado vegetativo."
      },
-     "nota": "RHS ('Kanzan'): borbulha em lasca ou enxertia. RHS (ornamentais): enxertia no início da primavera, antes de a seiva subir; borbulha em lasca ou em T do meio do verão ao início do outono. Oregon State: as cultivares enxertam-se muitas vezes sobre Prunus avium (mais recentemente sobre P. serrula). Acrescentados julho e agosto. Notas do ChatGPT, ajustadas pelo Claude."
+     "nota": "A RHS documenta as técnicas e a estação, sem meses específicos para Kanzan."
     }
    }
   },
@@ -7335,12 +7406,10 @@
     "enxertia": {
      "dificuldade": 2,
      "meses": [
-      2,
-      3,
       7,
       8
      ],
-     "nota": "Só para híbridos e variedades: de semente leva mais de 10 anos a florir e as estacas pegam mal."
+     "nota": "Para cultivares e híbridos, borbulha em escudo, de preferência sobre Cornus kousa. Trabalho de viveiro."
     },
     "alporquia": {
      "dificuldade": 2,
@@ -7421,14 +7490,14 @@
     },
     "propagacao.enxertia": {
      "estado": "parcial",
-     "data_revisao": "2026-11-24",
+     "data_revisao": "2026-12-16",
      "alcance": {
       "verificado": [
+       "texto",
        "tecnica",
-       "texto"
+       "meses"
       ],
       "por_rever": [
-       "meses",
        "dificuldade"
       ]
      },
@@ -7437,26 +7506,22 @@
        "titulo": "Promesse de Fleurs — Cornus kousa, Japanese dogwood: choosing, planting, and care",
        "url": "https://www.promessedefleurs.ie/gardening-tips/familysheet/cornus-kousa-japanese-dogwood-choosing-planting-and-caring-for/",
        "seccao": "Propagation: by grafting",
-       "consultado": "2026-11-24",
+       "consultado": "2026-12-16",
        "sustenta": [
         "tecnica",
-        "texto"
+        "texto",
+        "meses"
        ]
       }
      ],
      "adaptacao_local": {
       "estado": "provisoria",
-      "nota": "Viveiro europeu: borbulha em escudo em julho–agosto. Julho e agosto acrescentados; fevereiro–março mantém-se, por rever."
+      "nota": "Sem validação em Sardoura. Referência de viveiro sujeita ao clima e ao estado vegetativo."
      },
-     "nota": "Promesse de Fleurs (viveiro): de semente leva mais de 10 anos a florir; estacas com resultados fracos; a enxertia é a única forma de propagar híbridos e certas variedades; borbulha em escudo (T) em julho–agosto é o método mais eficaz; porta-enxerto C. florida ou, melhor, C. kousa típico. Acrescentados julho e agosto com nota própria. Notas do ChatGPT, reescritas pelo Claude."
+     "nota": "O viveiro documenta julho e agosto. Sem suporte para o garfo de inverno."
     }
    },
-   "notas": {
-    "enx": {
-     "7": "Borbulha em T, de preferência sobre corniso-japonês típico.",
-     "8": "Borbulha em T, de preferência sobre corniso-japonês típico."
-    }
-   }
+   "notas": {}
   },
   {
    "id": "extremosa",
@@ -7586,7 +7651,7 @@
       2,
       3
      ],
-     "nota": "Para conservar uma seleção de Fraxinus angustifolia, confirme a compatibilidade em viveiro. O fim do inverno é apenas uma referência geral, antes da rebentação."
+     "nota": "Só para conservar uma seleção. Garfo lateral em viveiro no fim do inverno ou início da primavera. Meses indicativos."
     },
     "alporquia": {
      "dificuldade": 3,
@@ -7687,13 +7752,23 @@
        "sustenta": [
         "texto"
        ]
+      },
+      {
+       "titulo": "IPPS 12 (1962)",
+       "seccao": "Grafting Reference Table, Fraxinus",
+       "url": "https://ipps.org/wp-content/uploads/2025/05/I.P.P.S._Vol_12_1962.pdf#page=122",
+       "consultado": "2026-12-16",
+       "sustenta": [
+        "texto",
+        "tecnica"
+       ]
       }
      ],
      "adaptacao_local": {
       "estado": "provisoria",
-      "nota": "Sem validação em Sardoura."
+      "nota": "Sem validação em Sardoura. Referência de viveiro sujeita ao clima e ao estado vegetativo."
      },
-     "nota": "A RHS admite enxertia na espécie. A época é extrapolada de ornamentais."
+     "nota": "Referência ao género Fraxinus, sem calendário próprio para F. angustifolia."
     }
    }
   },
@@ -7871,11 +7946,8 @@
     },
     "enxertia": {
      "dificuldade": 2,
-     "meses": [
-      2,
-      3
-     ],
-     "nota": "Para conservar clones escolhidos, enxerte sobre porta-enxerto de semente; as estacas enraízam mal."
+     "meses": [],
+     "nota": "Para conservar um clone, a enxertia sobre plantas de semente é uma opção de viveiro."
     },
     "alporquia": {
      "dificuldade": 3,
@@ -7961,15 +8033,15 @@
      "nota": "A fonte sustenta eixo único e pouca poda para obter boa estrutura; dezembro–fevereiro não fica validado para a parcela."
     },
     "propagacao.enxertia": {
-     "estado": "parcial",
-     "data_revisao": "2026-11-24",
+     "estado": "suspenso",
+     "data_revisao": "2026-12-16",
      "alcance": {
       "verificado": [
        "texto"
       ],
       "por_rever": [
-       "meses",
        "tecnica",
+       "meses",
        "dificuldade"
       ]
      },
@@ -7978,7 +8050,7 @@
        "titulo": "IPPS Proceedings vol. 33 — Tissue culture propagation of selected mature clones of Liquidambar styraciflua",
        "url": "https://ipps.org/proceedings/volume-33/",
        "seccao": "Resumo do artigo (Sutter & Barker)",
-       "consultado": "2026-11-24",
+       "consultado": "2026-12-16",
        "sustenta": [
         "texto"
        ]
@@ -7986,9 +8058,9 @@
      ],
      "adaptacao_local": {
       "estado": "provisoria",
-      "nota": "A fonte não dá época nem método; fevereiro–março fica por rever."
+      "nota": "Sem validação em Sardoura. Sem calendário ativo."
      },
-     "nota": "IPPS vol. 33 (Sutter & Barker): de semente as árvores variam muito em forma e cor; clones escolhidos enxertam-se ou borbulham-se sobre porta-enxerto de semente, porque as estacas enraízam mal; é um processo caro. Nota do ChatGPT."
+     "nota": "O artigo sobre Liquidambar não indica meses. O calendário de outro artigo no mesmo volume não serve para esta espécie."
     }
    }
   },
@@ -8021,10 +8093,9 @@
     "enxertia": {
      "dificuldade": 2,
      "meses": [
-      2,
       3
      ],
-     "nota": "Garfo lateral sobre magnólia-de-flor-grande de semente."
+     "nota": "Garfo lateral em viveiro sobre magnólia da mesma espécie criada de semente."
     },
     "alporquia": {
      "dificuldade": 1,
@@ -8071,14 +8142,14 @@
    "revisao": {
     "propagacao.enxertia": {
      "estado": "parcial",
-     "data_revisao": "2026-11-23",
+     "data_revisao": "2026-12-16",
      "alcance": {
       "verificado": [
+       "texto",
        "tecnica",
-       "texto"
+       "meses"
       ],
       "por_rever": [
-       "meses",
        "dificuldade"
       ]
      },
@@ -8092,13 +8163,23 @@
         "tecnica",
         "texto"
        ]
+      },
+      {
+       "titulo": "IPPS 45 (1995)",
+       "seccao": "Grafting and Budding Production of Magnolia grandiflora Cultivars",
+       "url": "https://ipps.org/proceedings/volume-45/",
+       "consultado": "2026-12-16",
+       "sustenta": [
+        "texto",
+        "meses"
+       ]
       }
      ],
      "adaptacao_local": {
       "estado": "provisoria",
-      "nota": "América do Norte: no inverno. Fevereiro–março mantém-se, por rever."
+      "nota": "Sem validação em Sardoura. Referência de viveiro sujeita ao clima e ao estado vegetativo."
      },
-     "nota": "Trees and Shrubs Online: as cultivares de M. grandiflora enxertam-se no inverno, de garfo lateral, sobre plantas de semente da mesma espécie (América do Norte). Nota do ChatGPT."
+     "nota": "Março na Carolina do Sul. A técnica vem de Trees and Shrubs Online."
     }
    }
   },
@@ -8130,11 +8211,9 @@
     "enxertia": {
      "dificuldade": 2,
      "meses": [
-      2,
-      3,
       8
      ],
-     "nota": "Porta-enxerto: magnólia de semente (na Europa, Magnolia kobus)."
+     "nota": "Para conservar cultivares, garfo lateral de verão em viveiro. Agosto é indicativo."
     },
     "alporquia": {
      "dificuldade": 2,
@@ -8172,21 +8251,15 @@
    "exposicao": "Sol ou meia-sombra.",
    "autoctone": null,
    "toxicidade": null,
-   "notas": {
-    "enx": {
-     "2": "Enxertia de mesa.",
-     "3": "Enxertia à inglesa ou borbulha em lasca.",
-     "8": "Garfo lateral, o mais habitual, ou borbulha em lasca."
-    }
-   },
+   "notas": {},
    "revisao": {
     "propagacao.enxertia": {
      "estado": "parcial",
-     "data_revisao": "2026-11-23",
+     "data_revisao": "2026-12-16",
      "alcance": {
       "verificado": [
-       "tecnica",
-       "texto"
+       "texto",
+       "tecnica"
       ],
       "por_rever": [
        "meses",
@@ -8198,7 +8271,7 @@
        "titulo": "Trees and Shrubs Online — Magnolia",
        "url": "https://www.treesandshrubsonline.org/articles/magnolia/",
        "seccao": "Propagação: Grafting and budding",
-       "consultado": "2026-11-23",
+       "consultado": "2026-12-16",
        "sustenta": [
         "tecnica",
         "texto"
@@ -8217,9 +8290,9 @@
      ],
      "adaptacao_local": {
       "estado": "provisoria",
-      "nota": "Trees and Shrubs Online: garfo lateral no verão (agosto é típico na Grã-Bretanha). Acrescentado agosto; fevereiro–março mantém-se pela WVU, por rever."
+      "nota": "Sem validação em Sardoura. Referência de viveiro sujeita ao clima e ao estado vegetativo."
      },
-     "nota": "Trees and Shrubs Online: nas magnólias de folha caduca, o habitual é o garfo lateral no verão (agosto na Grã-Bretanha), sobre M. kobus de semente na Europa ou M. acuminata na América do Norte. WVU (género Magnolia): enxertia de mesa no inverno, inglês ou borbulha em lasca na primavera, borbulha em lasca no verão. A fonte não trata especificamente M. stellata. Notas do ChatGPT, ajustadas pelo Claude."
+     "nota": "Agosto na Grã-Bretanha para magnólias caducas em geral. Não confirma a espécie nem os meses de inverno."
     }
    }
   },
@@ -8250,10 +8323,9 @@
     "enxertia": {
      "dificuldade": 3,
      "meses": [
-      2,
-      3
+      8
      ],
-     "nota": "Prefira a semente, com tratamento adequado; a enxertia também é possível."
+     "nota": "Para conservar uma cultivar, borbulha em escudo sobre olaia de semente. Para a espécie, prefira semente."
     },
     "alporquia": {
      "dificuldade": 3,
@@ -8294,14 +8366,14 @@
    "revisao": {
     "propagacao.enxertia": {
      "estado": "parcial",
-     "data_revisao": "2026-11-24",
+     "data_revisao": "2026-12-16",
      "alcance": {
       "verificado": [
-       "texto"
+       "texto",
+       "tecnica",
+       "meses"
       ],
       "por_rever": [
-       "meses",
-       "tecnica",
        "dificuldade"
       ]
      },
@@ -8314,13 +8386,24 @@
        "sustenta": [
         "texto"
        ]
+      },
+      {
+       "titulo": "Baltet, L’Art de greffer",
+       "seccao": "Greffage / Gainier",
+       "url": "https://fr.wikisource.org/wiki/L%E2%80%99Art_de_greffer/Texte_entier",
+       "consultado": "2026-12-16",
+       "sustenta": [
+        "texto",
+        "tecnica",
+        "meses"
+       ]
       }
      ],
      "adaptacao_local": {
       "estado": "provisoria",
-      "nota": "A fonte não dá época nem método; fevereiro–março fica por rever."
+      "nota": "Sem validação em Sardoura. Referência de viveiro sujeita ao clima e ao estado vegetativo."
      },
-     "nota": "Jardim Nacional de Atenas: propaga-se sobretudo por semente com tratamento adequado; a enxertia também é possível. Nota do ChatGPT, reescrita pelo Claude."
+     "nota": "Gainier. Calendário histórico para escudo em agosto."
     }
    }
   },
@@ -8353,10 +8436,9 @@
     "enxertia": {
      "dificuldade": 2,
      "meses": [
-      2,
       3
      ],
-     "nota": "Propague por semente ou enxerte no inverno."
+     "nota": "Prefira semente. Para seleções, fenda ou inglesa ainda em repouso. Março é indicativo."
     },
     "alporquia": {
      "dificuldade": 3,
@@ -8425,14 +8507,14 @@
     },
     "propagacao.enxertia": {
      "estado": "parcial",
-     "data_revisao": "2026-11-24",
+     "data_revisao": "2026-12-16",
      "alcance": {
       "verificado": [
-       "texto"
+       "texto",
+       "tecnica"
       ],
       "por_rever": [
        "meses",
-       "tecnica",
        "dificuldade"
       ]
      },
@@ -8445,13 +8527,23 @@
        "sustenta": [
         "texto"
        ]
+      },
+      {
+       "titulo": "Baltet, L’Art de greffer",
+       "seccao": "Greffage / Aubépine",
+       "url": "https://fr.wikisource.org/wiki/L%E2%80%99Art_de_greffer/Texte_entier",
+       "consultado": "2026-12-16",
+       "sustenta": [
+        "texto",
+        "tecnica"
+       ]
       }
      ],
      "adaptacao_local": {
       "estado": "provisoria",
-      "nota": "Reino Unido: enxertia no inverno. Fevereiro mantém-se; março fica por rever."
+      "nota": "Sem validação em Sardoura. Referência de viveiro sujeita ao clima e ao estado vegetativo."
      },
-     "nota": "RHS: propague por semente ou enxertia no inverno. A fonte não dá técnica nem porta-enxerto. Nota do ChatGPT, reescrita pelo Claude."
+     "nota": "Aubépine. Referência histórica geral. A RHS refere o inverno para a espécie."
     }
    }
   },
@@ -8634,10 +8726,10 @@
     "enxertia": {
      "dificuldade": 2,
      "meses": [
-      2,
-      3
+      3,
+      4
      ],
-     "nota": "Prefira estacas lenhosas de 20–30 cm; enxerte só os clones que enraízam mal."
+     "nota": "Prefira estacas lenhosas. Para clones difíceis, consulte um viveiro sobre enxertia de incrustação. Meses indicativos."
     },
     "alporquia": {
      "dificuldade": 2,
@@ -8725,11 +8817,11 @@
     },
     "propagacao.enxertia": {
      "estado": "parcial",
-     "data_revisao": "2026-11-24",
+     "data_revisao": "2026-12-16",
      "alcance": {
       "verificado": [
-       "tecnica",
-       "texto"
+       "texto",
+       "tecnica"
       ],
       "por_rever": [
        "meses",
@@ -8746,13 +8838,23 @@
         "tecnica",
         "texto"
        ]
+      },
+      {
+       "titulo": "Baltet, L’Art de greffer",
+       "seccao": "Greffage / Platane",
+       "url": "https://fr.wikisource.org/wiki/L%E2%80%99Art_de_greffer/Texte_entier",
+       "consultado": "2026-12-16",
+       "sustenta": [
+        "texto",
+        "tecnica"
+       ]
       }
      ],
      "adaptacao_local": {
       "estado": "provisoria",
-      "nota": "A fonte não dá época da enxertia; fevereiro–março fica por rever."
+      "nota": "Sem validação em Sardoura. Referência de viveiro sujeita ao clima e ao estado vegetativo."
      },
-     "nota": "Trees and Shrubs Online: a maioria dos clones do plátano enraíza facilmente por estaca lenhosa de 20–30 cm, no outono ou no início da primavera; clones difíceis de enraizar ('Augustine Henry', 'Alphen's Globe') vendem-se enxertados. Nota do ChatGPT, reescrita pelo Claude."
+     "nota": "Platane. A referência histórica ao género não confirma os meses do híbrido."
     }
    }
   },
@@ -8973,10 +9075,9 @@
     "enxertia": {
      "dificuldade": 3,
      "meses": [
-      2,
-      3
+      4
      ],
-     "nota": "Prefira a bolota; a enxertia, de árvores escolhidas pela cortiça, exige garfo e porta-enxerto compatíveis."
+     "nota": "Prefira bolotas. Abril refere-se apenas a um ensaio em viveiro com porta-enxertos de três anos e garfos colhidos no próprio dia. Não se aplica a árvores adultas."
     },
     "alporquia": {
      "dificuldade": 4,
@@ -9024,14 +9125,14 @@
    "revisao": {
     "propagacao.enxertia": {
      "estado": "parcial",
-     "data_revisao": "2026-11-24",
+     "data_revisao": "2026-12-16",
      "alcance": {
       "verificado": [
-       "texto"
+       "texto",
+       "tecnica",
+       "meses"
       ],
       "por_rever": [
-       "meses",
-       "tecnica",
        "dificuldade"
       ]
      },
@@ -9053,13 +9154,24 @@
        "sustenta": [
         "texto"
        ]
+      },
+      {
+       "titulo": "Azzena et al. (1994), Nursery grafting of cork oak",
+       "seccao": "Resumo, Sardenha",
+       "url": "https://calendar.eurekamag.com/research/002/662/002662943.php",
+       "consultado": "2026-12-16",
+       "sustenta": [
+        "texto",
+        "tecnica",
+        "meses"
+       ]
       }
      ],
      "adaptacao_local": {
       "estado": "provisoria",
-      "nota": "A fonte não dá época nem método; fevereiro–março fica por rever."
+      "nota": "Sem validação em Sardoura. Referência de viveiro sujeita ao clima e ao estado vegetativo."
      },
-     "nota": "iForest (revisão de 2023): a planta de bolota em viveiro é a técnica mais usada; a enxertia de árvores escolhidas pela cortiça tem dado bons resultados; o êxito depende sobretudo da compatibilidade entre garfo e porta-enxerto. Trees and Shrubs Online (Quercus): carvalhos de bolota sempre que possível. Nota do ChatGPT, reordenada pelo Claude."
+     "nota": "Ensaio na Sardenha, de 1 a 26 de abril. Sem indicação para fevereiro e março."
     }
    }
   },
@@ -9230,10 +9342,10 @@
     "enxertia": {
      "dificuldade": 2,
      "meses": [
-      2,
-      3
+      4,
+      8
      ],
-     "nota": "Prefira a borbulha, comum em viveiro, sobre tília-de-folha-pequena, tília-de-folha-grande ou tília-comum."
+     "nota": "Em viveiro, borbulha em escudo. Meses indicativos para tílias."
     },
     "alporquia": {
      "dificuldade": 2,
@@ -9283,6 +9395,10 @@
     "plantar": {
      "1": "Raiz nua; árvore grande, precisa de espaço.",
      "11": "Raiz nua; árvore grande, precisa de espaço."
+    },
+    "enx": {
+     "4": "Olho ativo se a casca descolar.",
+     "8": "Olho dormente se a casca descolar."
     }
    },
    "foto": "Tilia",
@@ -9340,11 +9456,11 @@
     },
     "propagacao.enxertia": {
      "estado": "parcial",
-     "data_revisao": "2026-11-24",
+     "data_revisao": "2026-12-16",
      "alcance": {
       "verificado": [
-       "tecnica",
-       "texto"
+       "texto",
+       "tecnica"
       ],
       "por_rever": [
        "meses",
@@ -9361,13 +9477,23 @@
         "tecnica",
         "texto"
        ]
+      },
+      {
+       "titulo": "Baltet, L’Art de greffer",
+       "seccao": "Greffage / Tilleul",
+       "url": "https://fr.wikisource.org/wiki/L%E2%80%99Art_de_greffer/Texte_entier",
+       "consultado": "2026-12-16",
+       "sustenta": [
+        "texto",
+        "tecnica"
+       ]
       }
      ],
      "adaptacao_local": {
       "estado": "provisoria",
-      "nota": "A fonte não dá época da borbulha; fevereiro–março fica por rever."
+      "nota": "Sem validação em Sardoura. Referência de viveiro sujeita ao clima e ao estado vegetativo."
      },
-     "nota": "Trees and Shrubs Online (Tilia): a enxertia é possível, mas a borbulha é a prática comum de viveiro, com T. cordata, T. platyphyllos e T. × europaea como porta-enxertos habituais na Europa. Nota do ChatGPT, completada pelo Claude."
+     "nota": "Tilleul. Fonte histórica para o género, sem validação específica para Tilia platyphyllos."
     }
    }
   },
@@ -9497,12 +9623,11 @@
     "enxertia": {
      "dificuldade": 3,
      "meses": [
-      2,
       3,
       7,
       8
      ],
-     "nota": "Para conservar cultivares identificadas; em julho–agosto, borbulha em lasca. A janela de garfo no fim do inverno fica por confirmar."
+     "nota": "Só para conservar cultivares em viveiro."
     }
    },
    "metodo_recomendado": [
@@ -9546,23 +9671,24 @@
      "1": "Árvore de grande porte: reserve espaço para a copa e as raízes adultas; avalie a proximidade de edifícios e infraestruturas."
     },
     "enx": {
-     "7": "Borbulha em lasca.",
-     "8": "Borbulha em lasca."
+     "3": "Garfo de fenda.",
+     "7": "Borbulha em escudo.",
+     "8": "Borbulha em T."
     }
    },
    "foto": "Castanheiro-da-índia",
    "revisao": {
     "propagacao.enxertia": {
      "estado": "parcial",
-     "data_revisao": "2026-11-26",
+     "data_revisao": "2026-12-16",
      "alcance": {
       "verificado": [
-       "tecnica"
+       "texto",
+       "tecnica",
+       "meses"
       ],
       "por_rever": [
-       "meses",
-       "dificuldade",
-       "texto"
+       "dificuldade"
       ]
      },
      "fontes": [
@@ -9583,13 +9709,35 @@
        "sustenta": [
         "tecnica"
        ]
+      },
+      {
+       "titulo": "Baltet, L’Art de greffer",
+       "seccao": "Greffage / Marronnier",
+       "url": "https://fr.wikisource.org/wiki/L%E2%80%99Art_de_greffer/Texte_entier",
+       "consultado": "2026-12-16",
+       "sustenta": [
+        "texto",
+        "tecnica",
+        "meses"
+       ]
+      },
+      {
+       "titulo": "IPPS 12 (1962)",
+       "url": "https://ipps.org/wp-content/uploads/2025/05/I.P.P.S._Vol_12_1962.pdf#page=122",
+       "seccao": "Grafting Reference Table, Aesculus",
+       "consultado": "2026-12-16",
+       "sustenta": [
+        "texto",
+        "tecnica",
+        "meses"
+       ]
       }
      ],
      "adaptacao_local": {
       "estado": "provisoria",
-      "nota": "Referência técnica geral; não confirma os meses nem o comportamento desta planta em Sardoura."
+      "nota": "Sem validação em Sardoura. Referência de viveiro sujeita ao clima e ao estado vegetativo."
      },
-     "nota": "Mantém fevereiro–março por confirmar. A fonte de borbulha em lasca é específica de Baumannii; não prova um protocolo único para todas as cultivares. Substitui o registo parcial de 24/11 sem transformar a janela de inverno em validada."
+     "nota": "Marronnier. Fenda em março e escudo em julho segundo Baltet. A tabela IPPS indica T em agosto."
     },
     "propagacao.sementeira": {
      "estado": "parcial",
@@ -10155,7 +10303,7 @@
       4,
       5
      ],
-     "nota": "Se a variedade enraizar mal, experimente a enxertia por aproximação, com as duas plantas lado a lado."
+     "nota": "Em variedades difíceis de enraizar, um viveiro pode usar aproximação, mantendo as duas plantas enraizadas até à união. Meses por confirmar."
     },
     "alporquia": {
      "dificuldade": 1,
@@ -10230,11 +10378,11 @@
     },
     "propagacao.enxertia": {
      "estado": "parcial",
-     "data_revisao": "2026-11-24",
+     "data_revisao": "2026-12-16",
      "alcance": {
       "verificado": [
-       "tecnica",
-       "texto"
+       "texto",
+       "tecnica"
       ],
       "por_rever": [
        "meses",
@@ -10246,7 +10394,7 @@
        "titulo": "UC ANR — Plant Propagation for Home Gardeners, Part 2: A Comprehensive Guide to Grafting Methods",
        "url": "https://ucanr.edu/node/116166/printable/print",
        "seccao": "4. Approach Grafting",
-       "consultado": "2026-11-24",
+       "consultado": "2026-12-16",
        "sustenta": [
         "tecnica",
         "texto"
@@ -10255,9 +10403,9 @@
      ],
      "adaptacao_local": {
       "estado": "provisoria",
-      "nota": "A fonte não dá época; março–maio fica por rever."
+      "nota": "Sem validação em Sardoura. Referência de viveiro sujeita ao clima e ao estado vegetativo."
      },
-     "nota": "UC ANR: a buganvília está entre as ornamentais que beneficiam de enxertia por aproximação (plantas lado a lado, caules unidos sem destacar o garfo, corte abaixo da união depois de pegar), sobretudo quando a variedade enraíza mal. Nota do ChatGPT, completada pelo Claude."
+     "nota": "A UC documenta a técnica. A indicação geral de primavera não estabelece meses para o género."
     }
    }
   },
@@ -10364,10 +10512,9 @@
      "dificuldade": 2,
      "meses": [
       2,
-      3,
-      4
+      3
      ],
-     "nota": "Fenda sobre camélia em vaso da grossura de um lápis; mantenha húmido debaixo de um frasco, à sombra."
+     "nota": "Fenda em camélia de vaso com espessura de um lápis. Mantenha a união húmida e à sombra. Em março, só no início."
     },
     "alporquia": {
      "dificuldade": 1,
@@ -10419,14 +10566,14 @@
    "revisao": {
     "propagacao.enxertia": {
      "estado": "parcial",
-     "data_revisao": "2026-11-24",
+     "data_revisao": "2026-12-16",
      "alcance": {
       "verificado": [
+       "texto",
        "tecnica",
-       "texto"
+       "meses"
       ],
       "por_rever": [
-       "meses",
        "dificuldade"
       ]
      },
@@ -10435,18 +10582,19 @@
        "titulo": "Southern California Camellia Society — Camellia Propagation",
        "url": "https://socalcamelliasociety.org/Camellia%20Propagation.php",
        "seccao": "Cleft grafting",
-       "consultado": "2026-11-24",
+       "consultado": "2026-12-16",
        "sustenta": [
         "tecnica",
-        "texto"
+        "texto",
+        "meses"
        ]
       }
      ],
      "adaptacao_local": {
       "estado": "provisoria",
-      "nota": "Sul da Califórnia: fevereiro ou início de março, conforme o tempo. Fevereiro–abril mantém-se, por rever."
+      "nota": "Sem validação em Sardoura. Referência de viveiro sujeita ao clima e ao estado vegetativo."
      },
-     "nota": "Southern California Camellia Society: fenda, em geral em fevereiro ou início de março; porta-enxerto: camélia em vaso da grossura de um lápis ou camélia velha cortada; garfo de madeira madura do ano anterior; câmbios alinhados; sempre húmido debaixo de um frasco, em sítio abrigado e à sombra. Nota do ChatGPT, reescrita pelo Claude."
+     "nota": "Sul da Califórnia, fevereiro ou início de março consoante o tempo."
     }
    }
   },
@@ -10915,11 +11063,10 @@
     "enxertia": {
      "dificuldade": 2,
      "meses": [
-      12,
-      1,
-      2
+      4,
+      5
      ],
-     "nota": "Enxertia de viveirista, para as cultivares com nome; em casa, prefira a mergulhia no verão."
+     "nota": "Para conservar cultivares de glicínia-da-china, enxertia de fenda sobre raiz em viveiro. Em casa, prefira mergulhia."
     }
    },
    "poda": [
@@ -11014,14 +11161,14 @@
     },
     "propagacao.enxertia": {
      "estado": "parcial",
-     "data_revisao": "2026-11-23",
+     "data_revisao": "2026-12-16",
      "alcance": {
       "verificado": [
-       "texto"
+       "texto",
+       "tecnica",
+       "meses"
       ],
       "por_rever": [
-       "meses",
-       "tecnica",
        "dificuldade"
       ]
      },
@@ -11034,13 +11181,24 @@
        "sustenta": [
         "texto"
        ]
+      },
+      {
+       "titulo": "Baltet, L’Art de greffer",
+       "seccao": "Greffage / Glycine",
+       "url": "https://fr.wikisource.org/wiki/L%E2%80%99Art_de_greffer/Texte_entier",
+       "consultado": "2026-12-16",
+       "sustenta": [
+        "texto",
+        "tecnica",
+        "meses"
+       ]
       }
      ],
      "adaptacao_local": {
       "estado": "provisoria",
-      "nota": "Sem época na fonte; dezembro–fevereiro fica por rever."
+      "nota": "Sem validação em Sardoura. Referência de viveiro sujeita ao clima e ao estado vegetativo."
      },
-     "nota": "RHS: os viveiristas propagam a glicínia por enxertia e as cultivares com nome são quase sempre enxertadas; para o jardineiro, a mergulhia no verão é o método mais fácil e seguro. A fonte não dá método, época nem porta-enxerto. Nota do ChatGPT, ajustada pelo Claude."
+     "nota": "Glycine. Abril e maio referem-se à fenda sobre raiz. Não se avalia aqui a bancada aquecida de inverno."
     }
    }
   },
@@ -11075,7 +11233,7 @@
       2,
       3
      ],
-     "nota": "Cultivares sobre H. virginiana ou H. vernalis; corte os rebentos que nasçam do porta-enxerto."
+     "nota": "Para cultivares, garfo lateral sobre Hamamelis virginiana. Elimine rebentos do porta-enxerto. Meses indicativos."
     },
     "alporquia": {
      "dificuldade": 2,
@@ -11156,14 +11314,14 @@
     },
     "propagacao.enxertia": {
      "estado": "parcial",
-     "data_revisao": "2026-11-24",
+     "data_revisao": "2026-12-16",
      "alcance": {
       "verificado": [
-       "texto"
+       "texto",
+       "tecnica"
       ],
       "por_rever": [
        "meses",
-       "tecnica",
        "dificuldade"
       ]
      },
@@ -11176,13 +11334,30 @@
        "sustenta": [
         "texto"
        ]
+      },
+      {
+       "titulo": "IPPS 48 (1998)",
+       "seccao": "Field Propagation of Cercis and Hamamelis, Hamamelis",
+       "url": "https://ipps.org/wp-content/uploads/2025/05/I.P.P.S._Vol_48_1998.pdf#page=371",
+       "consultado": "2026-12-16",
+       "sustenta": [
+        "texto",
+        "tecnica"
+       ]
       }
      ],
      "adaptacao_local": {
       "estado": "provisoria",
-      "nota": "A fonte não dá época nem método; janeiro–março fica por rever."
+      "nota": "Sem validação em Sardoura. Referência de viveiro sujeita ao clima e ao estado vegetativo."
      },
-     "nota": "UMass Extension: as cultivares de H. × intermedia enxertam-se muitas vezes sobre H. vernalis ou H. virginiana; os rebentos do porta-enxerto são comuns e devem ser cortados. Nota do ChatGPT, reescrita pelo Claude."
+     "nota": "Tennessee. Bancada no inverno e campo no início da primavera, sem meses exatos."
+    }
+   },
+   "notas": {
+    "enx": {
+     "1": "Em bancada de viveiro.",
+     "2": "Em bancada de viveiro.",
+     "3": "No início da primavera em porta-enxerto já estabelecido."
     }
    }
   },
@@ -11215,11 +11390,10 @@
     "enxertia": {
      "dificuldade": 2,
      "meses": [
-      3,
-      4,
-      5
+      1,
+      2
      ],
-     "nota": "Enxertar cultivares dá planta florida para venda em menos de um ano; por estaca leva 2 a 3 vezes mais."
+     "nota": "Para cultivares de Hibiscus syriacus em repouso, enxertia de viveiro sobre plantas de semente com um ano. À inglesa se os diâmetros forem semelhantes."
     },
     "alporquia": {
      "dificuldade": 1,
@@ -11310,14 +11484,14 @@
     },
     "propagacao.enxertia": {
      "estado": "parcial",
-     "data_revisao": "2026-11-24",
+     "data_revisao": "2026-12-16",
      "alcance": {
       "verificado": [
-       "texto"
+       "texto",
+       "tecnica",
+       "meses"
       ],
       "por_rever": [
-       "meses",
-       "tecnica",
        "dificuldade"
       ]
      },
@@ -11330,13 +11504,24 @@
        "sustenta": [
         "texto"
        ]
+      },
+      {
+       "titulo": "Mark Howard, Hibiscus grafting",
+       "seccao": "Hibiscus syriacus, dormant season",
+       "url": "https://device.report/m/de773da824c2aab0cac0fccfbc87d9c8f34ccbbbbd4cd672f1537bdda257b1bd.pdf#page=124",
+       "consultado": "2026-12-16",
+       "sustenta": [
+        "texto",
+        "tecnica",
+        "meses"
+       ]
       }
      ],
      "adaptacao_local": {
       "estado": "provisoria",
-      "nota": "A fonte não dá época nem técnica; março–maio fica por rever."
+      "nota": "Sem validação em Sardoura. Referência de viveiro sujeita ao clima e ao estado vegetativo."
      },
-     "nota": "IPPS vol. 45 (Anthony Marks): enxertia de cultivares de H. syriacus; dá uma planta vendável em plena flor em menos de um ano, enquanto por estaca demora duas a três vezes mais. Nota do ChatGPT, reescrita pelo Claude."
+     "nota": "Calendário de viveiro de Mark Howard. Não se generaliza a hibiscos tropicais."
     }
    }
   },
@@ -12235,10 +12420,9 @@
     "enxertia": {
      "dificuldade": 2,
      "meses": [
-      2,
       3
      ],
-     "nota": "Prefira estacas (O. fragrans enraíza bem); se enxertar, fenda ou inglês no início da primavera."
+     "nota": "Em Osmanthus fragrans prefira estacas. Fenda ou inglesa no início da primavera, com março apenas indicativo."
     },
     "alporquia": {
      "dificuldade": 1,
@@ -12277,11 +12461,11 @@
    "revisao": {
     "propagacao.enxertia": {
      "estado": "parcial",
-     "data_revisao": "2026-11-24",
+     "data_revisao": "2026-12-16",
      "alcance": {
       "verificado": [
-       "tecnica",
-       "texto"
+       "texto",
+       "tecnica"
       ],
       "por_rever": [
        "meses",
@@ -12293,7 +12477,7 @@
        "titulo": "University of Georgia Extension — Propagating Sweet Tea Olive (Osmanthus fragrans)",
        "url": "https://fieldreport.caes.uga.edu/publications/C1363/propagating-sweet-tea-olive-osmanthus-fragrans/",
        "seccao": "Grafting",
-       "consultado": "2026-11-24",
+       "consultado": "2026-12-16",
        "sustenta": [
         "tecnica",
         "texto"
@@ -12302,9 +12486,9 @@
      ],
      "adaptacao_local": {
       "estado": "provisoria",
-      "nota": "Geórgia (EUA), só O. fragrans: fenda ou inglês no início da primavera, borbulha em T no fim do verão. Fevereiro–março mantém-se, por rever."
+      "nota": "Sem validação em Sardoura. Referência de viveiro sujeita ao clima e ao estado vegetativo."
      },
-     "nota": "University of Georgia Extension (só O. fragrans): a enxertia raramente se usa porque enraíza com relativa facilidade por estaca; fenda ou inglês no início da primavera, ou borbulha em T no fim do verão, sobre planta de semente ou porta-enxerto bem desenvolvido. Não generalizado às outras espécies. Nota do ChatGPT, reescrita pelo Claude."
+     "nota": "UGA indica a estação para O. fragrans, não o mês nem todas as espécies."
     }
    }
   },
@@ -15350,11 +15534,9 @@
     "enxertia": {
      "dificuldade": 2,
      "meses": [
-      2,
-      3,
       8
      ],
-     "nota": "Porta-enxerto: magnólia de semente (na Europa, Magnolia kobus)."
+     "nota": "Para conservar cultivares, garfo lateral de verão em viveiro. Agosto é indicativo."
     }
    },
    "poda": [
@@ -15392,21 +15574,15 @@
      "documentacao": "nao_recuperada"
     }
    ],
-   "notas": {
-    "enx": {
-     "2": "Enxertia de mesa.",
-     "3": "Enxertia à inglesa ou borbulha em lasca.",
-     "8": "Garfo lateral, o mais habitual, ou borbulha em lasca."
-    }
-   },
+   "notas": {},
    "revisao": {
     "propagacao.enxertia": {
      "estado": "parcial",
-     "data_revisao": "2026-11-23",
+     "data_revisao": "2026-12-16",
      "alcance": {
       "verificado": [
-       "tecnica",
-       "texto"
+       "texto",
+       "tecnica"
       ],
       "por_rever": [
        "meses",
@@ -15418,7 +15594,7 @@
        "titulo": "Trees and Shrubs Online — Magnolia",
        "url": "https://www.treesandshrubsonline.org/articles/magnolia/",
        "seccao": "Propagação: Grafting and budding",
-       "consultado": "2026-11-23",
+       "consultado": "2026-12-16",
        "sustenta": [
         "tecnica",
         "texto"
@@ -15437,9 +15613,9 @@
      ],
      "adaptacao_local": {
       "estado": "provisoria",
-      "nota": "Trees and Shrubs Online: garfo lateral no verão (agosto é típico na Grã-Bretanha). Acrescentado agosto; fevereiro–março mantém-se pela WVU, por rever."
+      "nota": "Sem validação em Sardoura. Referência de viveiro sujeita ao clima e ao estado vegetativo."
      },
-     "nota": "Trees and Shrubs Online: nas magnólias de folha caduca, o habitual é o garfo lateral no verão (agosto na Grã-Bretanha), sobre M. kobus de semente na Europa ou M. acuminata na América do Norte. WVU (género Magnolia): enxertia de mesa no inverno, inglês ou borbulha em lasca na primavera, borbulha em lasca no verão. Substitui a nota «Enxertia de garfo em porta-enxerto de magnólia de semente». Notas do ChatGPT, ajustadas pelo Claude."
+     "nota": "Agosto na Grã-Bretanha para magnólias caducas em geral. Não confirma a espécie nem os meses de inverno."
     }
    }
   },
@@ -16125,7 +16301,7 @@
       2,
       3
      ],
-     "nota": "Para conservar uma cultivar, pode usar uma tramazeira de semente como porta-enxerto. Enxerte no inverno, antes da rebentação. Em março, só se ainda estiver em repouso."
+     "nota": "Para conservar uma cultivar, enxerte em repouso sobre tramazeira de semente. Em março, apenas se ainda não rebentou."
     }
    },
    "poda": [
@@ -16198,10 +16374,10 @@
      "alcance": {
       "verificado": [
        "texto",
-       "tecnica"
+       "tecnica",
+       "meses"
       ],
       "por_rever": [
-       "meses",
        "dificuldade"
       ]
      },
@@ -16225,13 +16401,23 @@
         "texto",
         "tecnica"
        ]
+      },
+      {
+       "titulo": "Miley Citrus, Sorbus aucuparia",
+       "seccao": "Grafting, clima marítimo fresco",
+       "url": "https://mileycitrus.com/database/sorbus-aucuparia",
+       "consultado": "2026-12-16",
+       "sustenta": [
+        "texto",
+        "meses"
+       ]
       }
      ],
      "adaptacao_local": {
       "estado": "provisoria",
-      "nota": "Sem validação em Sardoura."
+      "nota": "Sem validação em Sardoura. Referência de viveiro sujeita ao clima e ao estado vegetativo."
      },
-     "nota": "A época refere-se a uma cultivar e o porta-enxerto a um ensaio. Confirmar a combinação."
+     "nota": "Janela de janeiro a março para clima marítimo fresco, restringida ao repouso invernal indicado pela RHS."
     }
    }
   },
@@ -17259,7 +17445,7 @@
       4,
       5
      ],
-     "nota": "Abril e maio são apenas indicativos. Para manter a cultivar, use material de origem sanitária conhecida e confirme o porta-enxerto e a época em viveiro."
+     "nota": "Abril e maio são uma referência geral. Confirme a época e o porta-enxerto em viveiro e use material de origem sanitária conhecida."
     },
     "estacas": {
      "dificuldade": 3,
@@ -17326,8 +17512,8 @@
      "data_revisao": "2026-12-16",
      "alcance": {
       "verificado": [
-       "tecnica",
-       "texto"
+       "texto",
+       "tecnica"
       ],
       "por_rever": [
        "meses",
@@ -17351,15 +17537,16 @@
        "url": "https://mileycitrus.com/database/citrus-australasica",
        "consultado": "2026-12-16",
        "sustenta": [
-        "texto"
+        "texto",
+        "tecnica"
        ]
       }
      ],
      "adaptacao_local": {
       "estado": "provisoria",
-      "nota": "Sem validação em Sardoura. O estado da planta e as condições do local prevalecem sobre o mês."
+      "nota": "Sem validação em Sardoura. Referência de viveiro sujeita ao clima e ao estado vegetativo."
      },
-     "nota": "Miley Citrus identifica abril–maio como regra geral. A fonte australiana documenta enxertia, sem confirmar estes meses. Calendário por rever."
+     "nota": "A fonte chama a estes meses uma regra prática. O boletim australiano não fixa datas para Portugal."
     },
     "propagacao.sementeira": {
      "estado": "parcial",
