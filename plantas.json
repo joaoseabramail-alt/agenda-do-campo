@@ -9620,12 +9620,12 @@
     ],
     "o_que": "raiz nua ou torrão"
    },
-   "adubacao": "Precisa de pouco adubo. Em solo pobre, uma cobertura de composto na primavera chega; adubo a mais dá ramos moles e menos flor.",
-   "rega": "Regue no primeiro verão, nos períodos secos, para o arbusto se instalar. Depois de estabelecida aguenta bem a secura; só regue em secas longas.",
+   "adubacao": "Em solo fértil, normalmente dispensa adubo; uma cobertura de composto bem decomposto é suficiente. Em vaso, pode precisar de adubação regular, seguindo as instruções do fertilizante.",
+   "rega": "Durante a instalação, que pode durar mais do que um verão, mantenha o solo húmido sem encharcar. Depois de bem enraizada no solo, tolera períodos secos; regue se a secura se prolongar.",
    "floracao": "Flores geralmente no verão e até ao início do outono. Evite a dispersão de sementes.",
-   "solo": "Qualquer solo bem drenado, mesmo pobre ou pedregoso. Evite terrenos encharcados no inverno.",
-   "resistencia_geada": "Rústica: aguenta as geadas da região. Num inverno forte pode perder as pontas dos ramos, que se cortam na poda da primavera.",
-   "exposicao": "Sol pleno; à sombra floresce pouco.",
+   "solo": "Adapta-se a vários tipos de solo, incluindo calcários, desde que bem drenados. Evite encharcamento, sobretudo no inverno.",
+   "resistencia_geada": "Buddleja davidii é resistente ao frio, mas as geadas tardias podem danificar as folhas novas. O encharcamento no inverno pode causar perda da planta; a rusticidade não garante ausência de danos.",
+   "exposicao": "Prefere sol pleno, onde floresce melhor; tolera meia-sombra.",
    "autoctone": false,
    "toxicidade": null,
    "legal_botoes": [
@@ -9683,7 +9683,12 @@
       "nota": "Janela proposta passa de fevereiro–março para março–abril, com decisão pela retoma dos gomos e pelo frio. A fonte sustenta primavera, não datas verificadas em Sardoura."
      },
      "nota": "Retirada a altura fixa de 30–50 cm para todos os exemplares. A ficha é B. davidii; não se generaliza a B. alternifolia ou a outras budleias."
-    }
+    },
+    "exposicao": {"estado":"confirmado","data_revisao":"2026-12-16","alcance":{"verificado":["texto"],"por_rever":[]},"fontes":[{"titulo":"NC State Extension — Buddleja davidii","url":"https://plants.ces.ncsu.edu/plants/buddleja-davidii/","seccao":"Description: preferência por pleno sol","consultado":"2026-12-16","sustenta":["texto"]},{"titulo":"RHS — Buddleja davidii","url":"https://www.rhs.org.uk/plants/2448/buddleja-davidii/details","seccao":"Position; Cultivation: sol ou meia-sombra","consultado":"2026-12-16","sustenta":["texto"]}],"adaptacao_local":{"estado":"provisoria","nota":"Preferência geral da espécie; exposição do exemplar não avaliada."}},
+    "solo": {"estado":"confirmado","data_revisao":"2026-12-16","alcance":{"verificado":["texto"],"por_rever":[]},"fontes":[{"titulo":"Purdue Arboretum — Buddleia davidii","url":"https://www.arboretum.purdue.edu/explorer/plants/100/","seccao":"Soil Notes; Additional Information: adaptação e exclusão de solo encharcado","consultado":"2026-12-16","sustenta":["texto"]},{"titulo":"RHS — Buddleja davidii","url":"https://www.rhs.org.uk/plants/2448/buddleja-davidii/details","seccao":"Growing Conditions: drenagem, tipos de solo e pH","consultado":"2026-12-16","sustenta":["texto"]}],"adaptacao_local":{"estado":"provisoria","nota":"Drenagem e características do solo do local não avaliadas."}},
+    "rega": {"estado":"confirmado","data_revisao":"2026-12-16","alcance":{"verificado":["texto"],"por_rever":[]},"fontes":[{"titulo":"RHS — How to grow buddlejas","url":"https://www.rhs.org.uk/plants/buddleja/growing-guide","seccao":"Ongoing Care — Watering: instalação, tipicamente 18 meses","consultado":"2026-12-16","sustenta":["texto"]},{"titulo":"Purdue Arboretum — Buddleia davidii","url":"https://www.arboretum.purdue.edu/explorer/plants/100/","seccao":"Additional Information: tolerância à seca depois de estabelecida","consultado":"2026-12-16","sustenta":["texto"]}],"adaptacao_local":{"estado":"provisoria","nota":"Sem frequência ou volume de rega definidos para o local."}},
+    "adubacao": {"estado":"confirmado","data_revisao":"2026-12-16","alcance":{"verificado":["texto"],"por_rever":[]},"fontes":[{"titulo":"RHS — How to grow buddlejas","url":"https://www.rhs.org.uk/plants/buddleja/growing-guide","seccao":"Ongoing Care — Feeding: distinguir cultivo no solo e em vaso","consultado":"2026-12-16","sustenta":["texto"]}],"adaptacao_local":{"estado":"provisoria","nota":"Necessidade e dose dependem do solo/substrato; sem análise local."}},
+    "resistencia_geada": {"estado":"confirmado","data_revisao":"2026-12-16","alcance":{"verificado":["texto"],"por_rever":[]},"fontes":[{"titulo":"RHS — Buddleja davidii","url":"https://www.rhs.org.uk/plants/2448/buddleja-davidii/details","seccao":"Hardiness: H6 na escala britânica","consultado":"2026-12-16","sustenta":["texto"]},{"titulo":"RHS — How to grow buddlejas","url":"https://www.rhs.org.uk/plants/buddleja/growing-guide","seccao":"Problems: danos de geada tardia e perdas com encharcamento invernal","consultado":"2026-12-16","sustenta":["texto"]}],"adaptacao_local":{"estado":"provisoria","nota":"Sem mínimos térmicos medidos nem avaliação do microclima em Sardoura."}}
    }
   },
   {
