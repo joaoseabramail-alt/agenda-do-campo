@@ -15,12 +15,9 @@
     "estacas": {
      "dificuldade": 2,
      "meses": [
-      11,
-      12,
-      1,
-      2
+      12
      ],
-     "nota": null
+     "nota": "Apenas para experimentar com estacas lenhosas em repouso. A pega é incerta. Prefira a enxertia."
     },
     "sementeira": {
      "dificuldade": 2,
@@ -133,6 +130,36 @@
       "nota": "Meses de referência fora de Sardoura. Ajuste ao estado da planta e ao tempo local."
      },
      "nota": "UGA, viveiro na Geórgia. Janela conservadora para garfo à inglesa e olho dormente. A fonte agrupa as ameixeiras sem distinguir espécies."
+    },
+    "propagacao.estacas": {
+     "estado": "parcial",
+     "data_revisao": "2026-12-16",
+     "alcance": {
+      "verificado": [
+       "tecnica",
+       "texto"
+      ],
+      "por_rever": [
+       "meses",
+       "dificuldade"
+      ]
+     },
+     "fontes": [
+      {
+       "titulo": "A. A. Mohammed (2022) — Rooting hardwood cuttings of plum",
+       "seccao": "Abstract, Prunus domestica no Iraque",
+       "url": "https://www.isca.me/AGRI_FORESTRY/Archive/v10/i1/1.ISCA-RJAFS-2021-013.php",
+       "consultado": "2026-12-16",
+       "sustenta": [
+        "tecnica",
+        "texto"
+       ]
+      }
+     ],
+     "adaptacao_local": {
+      "estado": "provisoria",
+      "nota": "Meses indicativos para Sardoura, sem validação local. Ajustar ao estado vegetativo."
+     }
     }
    }
   },
@@ -361,7 +388,7 @@
       1,
       2
      ],
-     "nota": null
+     "nota": "Use estacas lenhosas de ramos sãos durante o repouso, após a queda das folhas e antes da rebentação."
     },
     "sementeira": {
      "dificuldade": 1,
@@ -421,11 +448,6 @@
    "exposicao": "Sol pleno, em local abrigado.",
    "autoctone": null,
    "toxicidade": null,
-   "notas": {
-    "estacas": {
-     "12": "Estacas lenhosas."
-    }
-   },
    "metodo_recomendado": [
     "estacas"
    ],
@@ -501,6 +523,36 @@
       "nota": "Meses de referência fora de Sardoura. Ajuste ao estado da planta e ao tempo local."
      },
      "nota": "Ensaio com Morus nigra sobre M. alba de semente. Ensaios desde meados de março até maio, melhores resultados em abril. Sem extrapolar à combinação inversa."
+    },
+    "propagacao.estacas": {
+     "estado": "parcial",
+     "data_revisao": "2026-12-16",
+     "alcance": {
+      "verificado": [
+       "tecnica",
+       "texto"
+      ],
+      "por_rever": [
+       "meses",
+       "dificuldade"
+      ]
+     },
+     "fontes": [
+      {
+       "titulo": "RHS — Mulberries",
+       "seccao": "Take cuttings",
+       "url": "https://www.rhs.org.uk/fruit/mulberries/grow-your-own",
+       "consultado": "2026-12-16",
+       "sustenta": [
+        "tecnica",
+        "texto"
+       ]
+      }
+     ],
+     "adaptacao_local": {
+      "estado": "provisoria",
+      "nota": "Meses indicativos para Sardoura, sem validação local. Ajustar ao estado vegetativo."
+     }
     }
    }
   },
@@ -578,17 +630,20 @@
    },
    "divisao": [
     {
-     "metodo": "Multiplique por mergulhia ou aproveite rebentos da base já enraizados de plantas em pé-franco",
      "meses": [
-      10,
       11,
       12,
       1,
-      2,
+      2
+     ],
+     "metodo": "Em plantas de pé-franco, separe apenas rebentos da base já enraizados"
+    },
+    {
+     "meses": [
       3,
-      4,
-      5
-     ]
+      4
+     ],
+     "metodo": "Ao abrir das folhas, use um ramo do ano anterior que dobre sem partir. Mergulhia simples. Prenda e cubra com terra parte de um ramo baixo e flexível, deixando a ponta de fora. Separe só depois de enraizar"
     }
    ],
    "adubacao": "Ajuste ao vigor e à análise do solo. Em plantas de jardim, use cobertura orgânica e reforce apenas se houver carência.",
@@ -685,6 +740,45 @@
       "nota": "Sem validação em Sardoura. O estado da planta e as condições do local prevalecem sobre o mês."
      },
      "nota": "No Oregon, meados de maio pode ser o início das condições favoráveis. Não é uma data limite."
+    },
+    "divisao": {
+     "estado": "parcial",
+     "data_revisao": "2026-12-16",
+     "alcance": {
+      "verificado": [
+       "tecnica",
+       "texto"
+      ],
+      "por_rever": [
+       "meses"
+      ]
+     },
+     "fontes": [
+      {
+       "titulo": "RHS — Cobnuts and filberts",
+       "seccao": "Propagation",
+       "url": "https://www.rhs.org.uk/nuts/cobnuts-filberts",
+       "consultado": "2026-12-16",
+       "sustenta": [
+        "tecnica",
+        "texto"
+       ]
+      },
+      {
+       "titulo": "OSU — Growing hazelnuts in the Pacific Northwest",
+       "seccao": "Simple layering",
+       "url": "https://extension.oregonstate.edu/catalog/em-9075-growing-hazelnuts-pacific-northwest-plant-propagation",
+       "consultado": "2026-12-16",
+       "sustenta": [
+        "tecnica",
+        "texto"
+       ]
+      }
+     ],
+     "adaptacao_local": {
+      "estado": "provisoria",
+      "nota": "Meses indicativos para Sardoura, sem validação local. Ajustar ao estado vegetativo."
+     }
     }
    }
   },
@@ -2147,11 +2241,9 @@
       11,
       12,
       1,
-      2,
-      3,
-      10
+      2
      ],
-     "nota": "Estacas lenhosas de 20–30 cm."
+     "nota": "Use estacas lenhosas de ramos sãos durante o repouso, após a queda das folhas e antes da rebentação."
     },
     "enxertia": {
      "dificuldade": 2,
@@ -2202,13 +2294,6 @@
    "autoctone": true,
    "toxicidade": null,
    "notas": {
-    "estacas": {
-     "1": "Estacas lenhosas de ramos do ano, com 20–30 cm.",
-     "2": "Estacas lenhosas.",
-     "10": "No fim do mês, tire estacas lenhosas só depois da queda das folhas.",
-     "11": "Estacas lenhosas.",
-     "12": "Estacas lenhosas."
-    },
     "alp": {
      "3": "Pode iniciar a alporquia quando a planta retomar o crescimento e passar o risco de geadas fortes."
     }
@@ -2309,6 +2394,36 @@
       "nota": "Sem validação em Sardoura. O estado da planta e as condições do local prevalecem sobre o mês."
      },
      "nota": "Berro descreve a coroa e o látex. Baltet indica abril e maio ao colo ou na raiz. Retém-se abril como referência histórica, sem validar março."
+    },
+    "propagacao.estacas": {
+     "estado": "parcial",
+     "data_revisao": "2026-12-16",
+     "alcance": {
+      "verificado": [
+       "tecnica",
+       "texto"
+      ],
+      "por_rever": [
+       "meses",
+       "dificuldade"
+      ]
+     },
+     "fontes": [
+      {
+       "titulo": "UC ANR — Propagation of Temperate-Zone Fruit Plants",
+       "seccao": "Hardwood cuttings e Summary of methods",
+       "url": "https://ucanr.edu/sites/default/files/2026-03/Propagation%20of%20Temperate-Zone%20Fruit%20Plants_21103.pdf",
+       "consultado": "2026-12-16",
+       "sustenta": [
+        "tecnica",
+        "texto"
+       ]
+      }
+     ],
+     "adaptacao_local": {
+      "estado": "provisoria",
+      "nota": "Meses indicativos para Sardoura, sem validação local. Ajustar ao estado vegetativo."
+     }
     }
    }
   },
@@ -2524,7 +2639,7 @@
       1,
       2
      ],
-     "nota": null
+     "nota": "Use estacas lenhosas de ramos sãos durante o repouso, após a queda das folhas e antes da rebentação."
     },
     "sementeira": {
      "dificuldade": 2,
@@ -2592,12 +2707,6 @@
    "autoctone": false,
    "toxicidade": null,
    "notas": {
-    "estacas": {
-     "1": "Estacas lenhosas, enraízam bem.",
-     "2": "Estacas lenhosas.",
-     "11": "Estacas lenhosas.",
-     "12": "Estacas lenhosas."
-    },
     "enx": {
      "4": "Garfo de fenda ou à inglesa ao colo, apenas se o estado vegetativo ainda o permitir.",
      "8": "Em plantas jovens, borbulha em escudo quando a casca descolar facilmente."
@@ -2677,6 +2786,36 @@
       "nota": "Sem validação em Sardoura. O estado da planta e as condições do local prevalecem sobre o mês."
      },
      "nota": "Referência histórica de Baltet para o marmeleiro comum. Abril para o garfo e julho–agosto para o escudo. Não se confirmou o garfo em fevereiro ou março."
+    },
+    "propagacao.estacas": {
+     "estado": "parcial",
+     "data_revisao": "2026-12-16",
+     "alcance": {
+      "verificado": [
+       "tecnica",
+       "texto"
+      ],
+      "por_rever": [
+       "meses",
+       "dificuldade"
+      ]
+     },
+     "fontes": [
+      {
+       "titulo": "UC ANR — Propagation of Temperate-Zone Fruit Plants",
+       "seccao": "Hardwood cuttings e Summary of methods",
+       "url": "https://ucanr.edu/sites/default/files/2026-03/Propagation%20of%20Temperate-Zone%20Fruit%20Plants_21103.pdf",
+       "consultado": "2026-12-16",
+       "sustenta": [
+        "tecnica",
+        "texto"
+       ]
+      }
+     ],
+     "adaptacao_local": {
+      "estado": "provisoria",
+      "nota": "Meses indicativos para Sardoura, sem validação local. Ajustar ao estado vegetativo."
+     }
     }
    }
   },
@@ -3229,16 +3368,12 @@
    "tipo_lua": "a",
    "propagacao": {
     "estacas": {
-     "dificuldade": 1,
+     "dificuldade": 2,
      "meses": [
-      3,
-      4,
-      5,
-      6,
       7,
       8
      ],
-     "nota": "Estacas semi-lenhosas em areia húmida, à sombra."
+     "nota": "Use estacas semilenhosas com folhas, com a base já firme. Mantenha elevada a humidade do ar em ambiente protegido."
     },
     "sementeira": {
      "dificuldade": 3,
@@ -3304,11 +3439,6 @@
      "3": "Poda moderada de produção, ajustada ao vigor, depois da colheita e fora dos períodos de geada forte. Trabalhe em tempo seco; retire ramos com tumores e desinfete as ferramentas após árvores afetadas. Evite cortes severos. Se persistir risco de geada forte, adie a poda.",
      "4": "Poda moderada de produção, ajustada ao vigor, depois da colheita e fora dos períodos de geada forte. Trabalhe em tempo seco; retire ramos com tumores e desinfete as ferramentas após árvores afetadas. Evite cortes severos. Se persistir risco de geada forte, adie a poda.",
      "2": "Poda moderada de produção, ajustada ao vigor, depois da colheita e fora dos períodos de geada forte. Trabalhe em tempo seco; retire ramos com tumores e desinfete as ferramentas após árvores afetadas. Evite cortes severos. Se persistir risco de geada forte, adie a poda."
-    },
-    "estacas": {
-     "6": "Estacas semi-lenhosas, com humidade constante.",
-     "7": "Use ramos sãos do ano, com base já firme e ponta ainda flexível.",
-     "8": "Use ramos sãos do ano, com base já firme e ponta ainda flexível."
     },
     "alp": {
      "4": "Época principal; pode demorar 3 a 4 meses a enraizar.",
@@ -3409,6 +3539,36 @@
       "nota": "Sem validação em Sardoura. O estado da planta e as condições do local prevalecem sobre o mês."
      },
      "nota": "Referência de viveiro de Pescia, fim de março e abril. Maio não foi confirmado para este protocolo. Não é um calendário de reenxertia de árvores adultas."
+    },
+    "propagacao.estacas": {
+     "estado": "parcial",
+     "data_revisao": "2026-12-16",
+     "alcance": {
+      "verificado": [
+       "tecnica",
+       "texto"
+      ],
+      "por_rever": [
+       "meses",
+       "dificuldade"
+      ]
+     },
+     "fontes": [
+      {
+       "titulo": "UC ANR — Propagation of Temperate-Zone Fruit Plants",
+       "seccao": "Semi-hardwood cuttings, fig. 37",
+       "url": "https://ucanr.edu/sites/default/files/2026-03/Propagation%20of%20Temperate-Zone%20Fruit%20Plants_21103.pdf",
+       "consultado": "2026-12-16",
+       "sustenta": [
+        "tecnica",
+        "texto"
+       ]
+      }
+     ],
+     "adaptacao_local": {
+      "estado": "provisoria",
+      "nota": "Meses indicativos para Sardoura, sem validação local. Ajustar ao estado vegetativo."
+     }
     }
    }
   },
@@ -3882,10 +4042,9 @@
       11,
       12,
       1,
-      2,
-      3
+      2
      ],
-     "nota": null
+     "nota": "Use estacas lenhosas de ramos sãos durante o repouso, após a queda das folhas e antes da rebentação."
     },
     "sementeira": {
      "dificuldade": 1,
@@ -3947,11 +4106,6 @@
    "autoctone": false,
    "toxicidade": null,
    "notas": {
-    "estacas": {
-     "2": "Estacas lenhosas de 20–25 cm.",
-     "11": "Estacas lenhosas.",
-     "12": "Estacas lenhosas."
-    },
     "enx": {
      "3": "Em porta-enxerto grosso, espere pelo início da circulação da seiva.",
      "4": "Só se a planta ainda não tiver rebentado. Referência histórica para a fenda ao colo."
@@ -4051,6 +4205,36 @@
       "nota": "Sem validação em Sardoura. O estado da planta e as condições do local prevalecem sobre o mês."
      },
      "nota": "Berro indica fevereiro–março em Almería e Baltet abril. São referências históricas distintas, condicionadas ao estado da planta."
+    },
+    "propagacao.estacas": {
+     "estado": "parcial",
+     "data_revisao": "2026-12-16",
+     "alcance": {
+      "verificado": [
+       "tecnica",
+       "texto"
+      ],
+      "por_rever": [
+       "meses",
+       "dificuldade"
+      ]
+     },
+     "fontes": [
+      {
+       "titulo": "UC ANR — Propagation of Temperate-Zone Fruit Plants",
+       "seccao": "Hardwood cuttings e Summary of methods",
+       "url": "https://ucanr.edu/sites/default/files/2026-03/Propagation%20of%20Temperate-Zone%20Fruit%20Plants_21103.pdf",
+       "consultado": "2026-12-16",
+       "sustenta": [
+        "tecnica",
+        "texto"
+       ]
+      }
+     ],
+     "adaptacao_local": {
+      "estado": "provisoria",
+      "nota": "Meses indicativos para Sardoura, sem validação local. Ajustar ao estado vegetativo."
+     }
     }
    }
   },
@@ -4065,12 +4249,10 @@
     "estacas": {
      "dificuldade": 1,
      "meses": [
-      11,
-      12,
-      1,
-      2
+      2,
+      3
      ],
-     "nota": "Estacas de raiz."
+     "nota": "Antes da rebentação, retire segmentos de raiz de uma planta sã e plante-os na horizontal. Para separar rebentos já formados, consulte Divisão e mergulhia."
     },
     "sementeira": {
      "dificuldade": 3,
@@ -4174,6 +4356,36 @@
       "nota": "Meses conservados como lembrete provisório. Confirmar cultivar, estado da planta, condução e condições da parcela em Sardoura; não foi validado o calendário local."
      },
      "nota": "Revistas ambas as entradas, incluindo as notas de agosto/setembro, que ficam iguais. Corte total só para uma colheita de outono. Não se prescreveu número fixo de varas por planta, e a variedade deve ser identificada antes de cortar."
+    },
+    "propagacao.estacas": {
+     "estado": "parcial",
+     "data_revisao": "2026-12-16",
+     "alcance": {
+      "verificado": [
+       "tecnica",
+       "texto"
+      ],
+      "por_rever": [
+       "meses",
+       "dificuldade"
+      ]
+     },
+     "fontes": [
+      {
+       "titulo": "UC ANR — Propagation of Temperate-Zone Fruit Plants",
+       "seccao": "Root cuttings, red raspberry",
+       "url": "https://ucanr.edu/sites/default/files/2026-03/Propagation%20of%20Temperate-Zone%20Fruit%20Plants_21103.pdf",
+       "consultado": "2026-12-16",
+       "sustenta": [
+        "tecnica",
+        "texto"
+       ]
+      }
+     ],
+     "adaptacao_local": {
+      "estado": "provisoria",
+      "nota": "Meses indicativos para Sardoura, sem validação local. Ajustar ao estado vegetativo."
+     }
     }
    }
   },
@@ -4193,7 +4405,7 @@
       1,
       2
      ],
-     "nota": null
+     "nota": "Na groselheira vermelha, escolha ramos lenhosos de plantas jovens e sãs durante o repouso."
     },
     "sementeira": {
      "dificuldade": 2,
@@ -4247,11 +4459,6 @@
    "exposicao": "Sol ou meia-sombra, com abrigo.",
    "autoctone": null,
    "toxicidade": null,
-   "notas": {
-    "estacas": {
-     "11": "Estacas lenhosas."
-    }
-   },
    "metodo_recomendado": [
     "estacas"
    ],
@@ -4285,6 +4492,36 @@
       "nota": "Meses conservados como lembrete provisório. Confirmar cultivar, estado da planta, condução e condições da parcela em Sardoura; não foi validado o calendário local."
      },
      "nota": "Ficha Ribes rubrum, não Ribes nigrum. Orientação para arbusto adulto; cordões e formas em leque exigem condução própria. Os meses amplos da base mantêm-se provisórios e sujeitos ao repouso."
+    },
+    "propagacao.estacas": {
+     "estado": "parcial",
+     "data_revisao": "2026-12-16",
+     "alcance": {
+      "verificado": [
+       "tecnica",
+       "texto"
+      ],
+      "por_rever": [
+       "meses",
+       "dificuldade"
+      ]
+     },
+     "fontes": [
+      {
+       "titulo": "RHS — Redcurrants",
+       "seccao": "Taking cuttings",
+       "url": "https://www.rhs.org.uk/fruit/redcurrants/grow-your-own",
+       "consultado": "2026-12-16",
+       "sustenta": [
+        "tecnica",
+        "texto"
+       ]
+      }
+     ],
+     "adaptacao_local": {
+      "estado": "provisoria",
+      "nota": "Meses indicativos para Sardoura, sem validação local. Ajustar ao estado vegetativo."
+     }
     }
    }
   },
@@ -4299,10 +4536,9 @@
     "estacas": {
      "dificuldade": 2,
      "meses": [
-      6,
+      1,
       7,
-      8,
-      1
+      8
      ],
      "nota": null
     },
@@ -4386,15 +4622,17 @@
     "alp": {
      "4": "Alporque em ramos do ano anterior."
     },
-    "estacas": {
-     "1": "Estacas lenhosas de plantas sãs durante o repouso, antes de começar a subir a seiva."
-    },
     "enx": {
      "3": "Garfo lateral com o porta-enxerto mais adiantado que o garfo.",
      "4": "Garfo lateral com o porta-enxerto mais adiantado que o garfo, ou borbulha em lasca.",
      "5": "Coroa se a casca descolar, ou borbulha em lasca.",
      "8": "Borbulha em T de olho dormente, se a casca descolar facilmente. O gomo deverá rebentar na primavera seguinte.",
      "9": "Borbulha em T de olho dormente, se a casca descolar facilmente. O gomo deverá rebentar na primavera seguinte. Em alternativa, borbulha em lasca."
+    },
+    "estacas": {
+     "1": "Use estacas lenhosas da poda de inverno, ainda em repouso.",
+     "7": "Use estacas semilenhosas com folhas, com a base já firme. Mantenha elevada a humidade do ar em ambiente protegido.",
+     "8": "Use estacas semilenhosas com folhas, com a base já firme. Mantenha elevada a humidade do ar em ambiente protegido."
     }
    },
    "metodo_recomendado": [
@@ -4493,6 +4731,46 @@
       "nota": "Meses de referência fora de Sardoura. Ajuste ao estado da planta e ao tempo local."
      },
      "nota": "Bizkaia, KIWI. Sem indicação para fevereiro. Agosto e setembro correspondem ao escudo. A coluna da placa está vazia."
+    },
+    "propagacao.estacas": {
+     "estado": "parcial",
+     "data_revisao": "2026-12-16",
+     "alcance": {
+      "verificado": [
+       "tecnica",
+       "texto"
+      ],
+      "por_rever": [
+       "meses",
+       "dificuldade"
+      ]
+     },
+     "fontes": [
+      {
+       "titulo": "OSU — Growing kiwifruit in your home garden",
+       "seccao": "Propagation",
+       "url": "https://extension.oregonstate.edu/catalog/em-9322-growing-kiwifruit-your-home-garden",
+       "consultado": "2026-12-16",
+       "sustenta": [
+        "tecnica",
+        "texto"
+       ]
+      },
+      {
+       "titulo": "UC ANR — Propagation of Temperate-Zone Fruit Plants",
+       "seccao": "Semi-hardwood cuttings",
+       "url": "https://ucanr.edu/sites/default/files/2026-03/Propagation%20of%20Temperate-Zone%20Fruit%20Plants_21103.pdf",
+       "consultado": "2026-12-16",
+       "sustenta": [
+        "tecnica",
+        "texto"
+       ]
+      }
+     ],
+     "adaptacao_local": {
+      "estado": "provisoria",
+      "nota": "Meses indicativos para Sardoura, sem validação local. Ajustar ao estado vegetativo."
+     }
     }
    }
   },
@@ -4735,7 +5013,7 @@
       1,
       2
      ],
-     "nota": "As estacas lenhosas conservam a casta, mas crescem em pé-franco, sem a proteção de um porta-enxerto resistente à filoxera. Para plantar, prefira material certificado enxertado."
+     "nota": "Escolha sarmentos sãos durante o repouso. As estacas lenhosas conservam a casta, mas crescem em pé-franco, sem a proteção de um porta-enxerto resistente à filoxera. Para plantar, prefira material certificado enxertado."
     },
     "enxertia": {
      "dificuldade": 1,
@@ -4958,6 +5236,45 @@
       "nota": "Bizkaia tem clima atlântico parecido com o de Sardoura; o IPB dá o critério do abrolhamento. Guie-se pelos gomos inchados do porta-enxerto na primavera."
      },
      "nota": "O IPB: garfo «muito usado» na videira, no fim do inverno/início da primavera, pouco antes do abrolhamento; as enxertias de gomo de agosto–setembro pegam mas só abrolham na primavera seguinte (indicação geral). Bizkaia (quadro, linha VID): fenda e inglês abril–maio; lasca e garfo lateral agosto–setembro; a fenda faz-se com os gomos do porta-enxerto inchados, antes do crescimento ativo, senão a casca descola e o garfo não pega; garfos de 2–3 gomos; a lasca é a borbulha mais usada na videira porque os gomos são grossos; atar com fita plástica. Retirado fevereiro (enxertia de mesa, trabalho de viveiro); acrescentado maio. Videira e uva de mesa ficam com os mesmos meses e notas, por serem a mesma espécie. Fontes encontradas pelo ChatGPT na web; o Claude abriu a do IPB e leu o PDF de Bizkaia (descarregado com autorização do utilizador), confirmando as colunas do quadro pelas posições. Notas do ChatGPT com os critérios dos gomos inchados, da casca e do abrolhamento na primavera seguinte repostos pelo Claude."
+    },
+    "propagacao.estacas": {
+     "estado": "parcial",
+     "data_revisao": "2026-12-16",
+     "alcance": {
+      "verificado": [
+       "tecnica",
+       "texto"
+      ],
+      "por_rever": [
+       "meses",
+       "dificuldade"
+      ]
+     },
+     "fontes": [
+      {
+       "titulo": "UC ANR — Propagation of Temperate-Zone Fruit Plants",
+       "seccao": "Hardwood cuttings e Summary of methods",
+       "url": "https://ucanr.edu/sites/default/files/2026-03/Propagation%20of%20Temperate-Zone%20Fruit%20Plants_21103.pdf",
+       "consultado": "2026-12-16",
+       "sustenta": [
+        "tecnica",
+        "texto"
+       ]
+      },
+      {
+       "titulo": "DGAV — Videira",
+       "seccao": "Certificação dos materiais de propagação",
+       "url": "https://www.dgav.pt/plantas/conteudo/sementes-plantas-e-variedades/materiais-de-propagacao/videira/",
+       "consultado": "2026-12-16",
+       "sustenta": [
+        "texto"
+       ]
+      }
+     ],
+     "adaptacao_local": {
+      "estado": "provisoria",
+      "nota": "Meses indicativos para Sardoura, sem validação local. Ajustar ao estado vegetativo."
+     }
     }
    }
   },
@@ -4976,7 +5293,7 @@
       1,
       2
      ],
-     "nota": "As estacas lenhosas conservam a casta, mas crescem em pé-franco, sem a proteção de um porta-enxerto resistente à filoxera. Para plantar, prefira material certificado enxertado."
+     "nota": "Escolha sarmentos sãos durante o repouso. As estacas lenhosas conservam a casta, mas crescem em pé-franco, sem a proteção de um porta-enxerto resistente à filoxera. Para plantar, prefira material certificado enxertado."
     },
     "enxertia": {
      "dificuldade": 1,
@@ -5049,11 +5366,6 @@
      "6": "Desponta conforme o vigor, depois do início da floração; evite retirar demasiada folha.",
      "7": "Desponta dos rebentos.",
      "12": "Em repouso, depois da queda da folha e antes do abrolhamento; evite chuva e geadas fortes. Ajuste a carga à casta, ao vigor e à condução; evite cortes grandes e pode as cepas doentes por último, com ferramentas desinfetadas."
-    },
-    "estacas": {
-     "1": "Estacas lenhosas de sarmentos da poda, com 3 a 4 gomos.",
-     "2": "Estacas lenhosas da poda.",
-     "12": "Estacas lenhosas."
     },
     "enx": {
      "3": "Enxerte de garfo pouco antes do abrolhamento, com os gomos do porta-enxerto inchados.",
@@ -5200,6 +5512,45 @@
       "nota": "Bizkaia tem clima atlântico parecido com o de Sardoura; o IPB dá o critério do abrolhamento. Guie-se pelos gomos inchados do porta-enxerto na primavera."
      },
      "nota": "O IPB: garfo «muito usado» na videira, no fim do inverno/início da primavera, pouco antes do abrolhamento; as enxertias de gomo de agosto–setembro pegam mas só abrolham na primavera seguinte (indicação geral). Bizkaia (quadro, linha VID): fenda e inglês abril–maio; lasca e garfo lateral agosto–setembro; a fenda faz-se com os gomos do porta-enxerto inchados, antes do crescimento ativo, senão a casca descola e o garfo não pega; garfos de 2–3 gomos; a lasca é a borbulha mais usada na videira porque os gomos são grossos; atar com fita plástica. Retirado fevereiro (enxertia de mesa, trabalho de viveiro); acrescentado maio. Videira e uva de mesa ficam com os mesmos meses e notas, por serem a mesma espécie. Fontes encontradas pelo ChatGPT na web; o Claude abriu a do IPB e leu o PDF de Bizkaia (descarregado com autorização do utilizador), confirmando as colunas do quadro pelas posições. Notas do ChatGPT com os critérios dos gomos inchados, da casca e do abrolhamento na primavera seguinte repostos pelo Claude."
+    },
+    "propagacao.estacas": {
+     "estado": "parcial",
+     "data_revisao": "2026-12-16",
+     "alcance": {
+      "verificado": [
+       "tecnica",
+       "texto"
+      ],
+      "por_rever": [
+       "meses",
+       "dificuldade"
+      ]
+     },
+     "fontes": [
+      {
+       "titulo": "UC ANR — Propagation of Temperate-Zone Fruit Plants",
+       "seccao": "Hardwood cuttings e Summary of methods",
+       "url": "https://ucanr.edu/sites/default/files/2026-03/Propagation%20of%20Temperate-Zone%20Fruit%20Plants_21103.pdf",
+       "consultado": "2026-12-16",
+       "sustenta": [
+        "tecnica",
+        "texto"
+       ]
+      },
+      {
+       "titulo": "DGAV — Videira",
+       "seccao": "Certificação dos materiais de propagação",
+       "url": "https://www.dgav.pt/plantas/conteudo/sementes-plantas-e-variedades/materiais-de-propagacao/videira/",
+       "consultado": "2026-12-16",
+       "sustenta": [
+        "texto"
+       ]
+      }
+     ],
+     "adaptacao_local": {
+      "estado": "provisoria",
+      "nota": "Meses indicativos para Sardoura, sem validação local. Ajustar ao estado vegetativo."
+     }
     }
    }
   },
@@ -10738,14 +11089,13 @@
     "estacas": {
      "dificuldade": 1,
      "meses": [
-      5,
-      6,
-      7,
       12,
       1,
-      2
+      2,
+      5,
+      6
      ],
-     "nota": "Estacas herbáceas na primavera ou lenhosas durante o repouso vegetativo."
+     "nota": null
     },
     "sementeira": {
      "dificuldade": 2,
@@ -10798,13 +11148,13 @@
    ],
    "divisao": [
     {
-     "metodo": "Mergulhia simples: fixe no solo um ramo baixo ainda ligado à planta-mãe",
      "meses": [
       3,
       4,
       10,
       11
-     ]
+     ],
+     "metodo": "Mergulhia simples. Prenda e cubra com terra parte de um ramo baixo e flexível, deixando a ponta de fora. Separe só depois de enraizar"
     }
    ],
    "revisoes_anteriores": [
@@ -10813,7 +11163,87 @@
      "ambito": "Auditoria documental de 23 fichas. O diff deste commit altera: divisao, metodo_recomendado, propagacao.estacas.nota, propagacao.sementeira.fiel_variedade. Isto regista alterações comprováveis no histórico; sem a documentação original, não certifica a fundamentação dessas alterações nem uma revisão integral dos meses, das podas ou dos tratamentos.",
      "documentacao": "nao_recuperada"
     }
-   ]
+   ],
+   "notas": {
+    "estacas": {
+     "1": "Use estacas lenhosas de ramos sãos durante o repouso, após a queda das folhas e antes da rebentação.",
+     "2": "Use estacas lenhosas de ramos sãos durante o repouso, após a queda das folhas e antes da rebentação.",
+     "5": "Use rebentos tenros sem flor.",
+     "6": "Use rebentos tenros sem flor.",
+     "12": "Use estacas lenhosas de ramos sãos durante o repouso, após a queda das folhas e antes da rebentação."
+    }
+   },
+   "revisao": {
+    "propagacao.estacas": {
+     "estado": "parcial",
+     "data_revisao": "2026-12-16",
+     "alcance": {
+      "verificado": [
+       "tecnica",
+       "texto"
+      ],
+      "por_rever": [
+       "meses",
+       "dificuldade"
+      ]
+     },
+     "fontes": [
+      {
+       "titulo": "RHS — Forsythia",
+       "seccao": "Cuttings e layering",
+       "url": "https://www.rhs.org.uk/plants/forsythia/growing-guide",
+       "consultado": "2026-12-16",
+       "sustenta": [
+        "tecnica",
+        "texto"
+       ]
+      }
+     ],
+     "adaptacao_local": {
+      "estado": "provisoria",
+      "nota": "Meses indicativos para Sardoura, sem validação local. Ajustar ao estado vegetativo."
+     }
+    },
+    "divisao": {
+     "estado": "parcial",
+     "data_revisao": "2026-12-16",
+     "alcance": {
+      "verificado": [
+       "tecnica",
+       "texto"
+      ],
+      "por_rever": [
+       "meses"
+      ]
+     },
+     "fontes": [
+      {
+       "titulo": "RHS — Forsythia",
+       "seccao": "Cuttings e layering",
+       "url": "https://www.rhs.org.uk/plants/forsythia/growing-guide",
+       "consultado": "2026-12-16",
+       "sustenta": [
+        "tecnica",
+        "texto"
+       ]
+      },
+      {
+       "titulo": "RHS — Layering plants",
+       "seccao": "Simple layering",
+       "url": "https://www.rhs.org.uk/propagation/layering",
+       "consultado": "2026-12-16",
+       "sustenta": [
+        "tecnica",
+        "texto"
+       ]
+      }
+     ],
+     "adaptacao_local": {
+      "estado": "provisoria",
+      "nota": "Meses indicativos para Sardoura, sem validação local. Ajustar ao estado vegetativo."
+     }
+    }
+   }
   },
   {
    "id": "fotinia",
@@ -11537,13 +11967,9 @@
     "estacas": {
      "dificuldade": 1,
      "meses": [
-      5,
-      6,
-      7,
-      8,
-      9,
       2,
-      4
+      6,
+      7
      ],
      "nota": null
     },
@@ -11587,12 +12013,11 @@
    },
    "divisao": [
     {
-     "metodo": "Divisão e mergulhia",
      "meses": [
       3,
-      4,
-      5
-     ]
+      4
+     ],
+     "metodo": "Mergulhia simples. Prenda e cubra com terra parte de um ramo baixo e flexível, deixando a ponta de fora. Separe só depois de enraizar"
     }
    ],
    "adubacao": "Use cobertura orgânica afastada do tronco. Só reforce a adubação se o crescimento ou uma análise indicar necessidade.",
@@ -11604,18 +12029,14 @@
    "autoctone": false,
    "notas": {
     "podas": {},
-    "estacas": {
-     "2": "Pode usar estacas lenhosas de ramos sãos durante o repouso.",
-     "4": "Use estacas herbáceas quando já houver rebentos vigorosos sem flor.",
-     "5": "Estacas herbáceas.",
-     "6": "Estacas herbáceas.",
-     "7": "Até ao fim do mês.",
-     "8": "Últimas estacas.",
-     "9": "Use estacas semilenhosas se a base do rebento já estiver firme."
-    },
     "alp": {
      "5": "Enraízam depressa, em 4 a 6 semanas.",
      "6": "Ainda a tempo."
+    },
+    "estacas": {
+     "2": "Use estacas lenhosas de ramos sãos durante o repouso, após a queda das folhas e antes da rebentação.",
+     "6": "Use estacas herbáceas no início do verão.",
+     "7": "Só enquanto os rebentos se mantiverem tenros."
     }
    },
    "metodo_recomendado": [
@@ -11661,6 +12082,75 @@
       "nota": "Janela proposta passa de fevereiro–março para março–abril para lembrar a avaliação depois do frio. Não se confirmou a data da última geada local; adiar se necessário e usar gomos vivos como referência."
      },
      "nota": "Distingue retirar flores secas de reduzir a estrutura. As cultivares remontantes também podem florir na madeira nova; isso não justifica poda forte indistinta."
+    },
+    "propagacao.estacas": {
+     "estado": "parcial",
+     "data_revisao": "2026-12-16",
+     "alcance": {
+      "verificado": [
+       "tecnica",
+       "texto"
+      ],
+      "por_rever": [
+       "meses",
+       "dificuldade"
+      ]
+     },
+     "fontes": [
+      {
+       "titulo": "RHS — Hydrangea macrophylla",
+       "seccao": "Propagation",
+       "url": "https://www.rhs.org.uk/plants/40792/hydrangea-macrophylla-h/details",
+       "consultado": "2026-12-16",
+       "sustenta": [
+        "tecnica",
+        "texto"
+       ]
+      }
+     ],
+     "adaptacao_local": {
+      "estado": "provisoria",
+      "nota": "Meses indicativos para Sardoura, sem validação local. Ajustar ao estado vegetativo."
+     }
+    },
+    "divisao": {
+     "estado": "parcial",
+     "data_revisao": "2026-12-16",
+     "alcance": {
+      "verificado": [
+       "tecnica",
+       "texto"
+      ],
+      "por_rever": [
+       "meses"
+      ]
+     },
+     "fontes": [
+      {
+       "titulo": "UConn — Hydrangea",
+       "seccao": "Ground layering",
+       "url": "https://homegarden.cahnr.uconn.edu/FactSheets/hydrangea/",
+       "consultado": "2026-12-16",
+       "sustenta": [
+        "tecnica",
+        "texto"
+       ]
+      },
+      {
+       "titulo": "RHS — Layering plants",
+       "seccao": "Simple layering",
+       "url": "https://www.rhs.org.uk/propagation/layering",
+       "consultado": "2026-12-16",
+       "sustenta": [
+        "tecnica",
+        "texto"
+       ]
+      }
+     ],
+     "adaptacao_local": {
+      "estado": "provisoria",
+      "nota": "Meses indicativos para Sardoura, sem validação local. Ajustar ao estado vegetativo."
+     }
     }
    }
   },
