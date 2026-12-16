@@ -225,9 +225,10 @@
      "12": "Raiz nua, em local soalheiro e abrigado das geadas de fevereiro. Em Sardoura, a meia-encosta, nunca no fundo do vale."
     },
     "enx": {
-     "2": "Enxertia de fenda ou à inglesa.",
-     "7": "Borbulha em T enquanto a casca do porta-enxerto descolar; o porta-enxerto habitual é o pessegueiro.",
-     "8": "Borbulha em T enquanto a casca do porta-enxerto descolar; o porta-enxerto habitual é o pessegueiro."
+     "2": "Em viveiro protegido, garfo à inglesa com lingueta em porta-enxerto jovem ainda dormente.",
+     "3": "Em viveiro protegido, garfo à inglesa com lingueta em porta-enxerto jovem ainda dormente.",
+     "7": "Borbulha em T se a casca descolar facilmente e o gomo estiver bem formado.",
+     "8": "Borbulha em T se a casca descolar facilmente e o gomo estiver bem formado."
     }
    },
    "metodo_recomendado": [
@@ -283,14 +284,14 @@
     },
     "propagacao.enxertia": {
      "estado": "parcial",
-     "data_revisao": "2026-11-21",
+     "data_revisao": "2026-12-16",
      "alcance": {
       "verificado": [
-       "tecnica"
+       "tecnica",
+       "texto",
+       "meses"
       ],
       "por_rever": [
-       "meses",
-       "texto",
        "dificuldade"
       ]
      },
@@ -312,13 +313,35 @@
        "sustenta": [
         "tecnica"
        ]
+      },
+      {
+       "titulo": "Das, Kishor e Ahmed, Indian J. Hort. 75 (2018)",
+       "seccao": "pp. 326–331, quadros 1 e 2, viveiro protegido",
+       "url": "https://icarcith.easio.in/DownloadAttachments/2018-walnnut-IJH24152023.pdf#page=165",
+       "consultado": "2026-12-16",
+       "sustenta": [
+        "tecnica",
+        "texto",
+        "meses"
+       ]
+      },
+      {
+       "titulo": "Junta de Andalucía, El Almendro",
+       "seccao": "Injerto de escudete a ojo dormido",
+       "url": "https://www.juntadeandalucia.es/export/drupaljda/1337168415El_Almendro.pdf",
+       "consultado": "2026-12-16",
+       "sustenta": [
+        "tecnica",
+        "texto",
+        "meses"
+       ]
       }
      ],
      "adaptacao_local": {
       "estado": "provisoria",
-      "nota": "Fonte da Califórnia («início do verão», enquanto a casca descola): julho–agosto fica como janela indicativa em Sardoura."
+      "nota": "Sem validação em Sardoura. O estado da planta e as condições do local prevalecem sobre o mês."
      },
-     "nota": "A UC Davis: a variedade é enxertada de borbulha no início do verão e pode continuar enquanto a casca do porta-enxerto descolar; a borbulha em T é a mais comum. A USU: propaga-se habitualmente sobre plântulas de pessegueiro. Retirado «olho dormente», que nenhuma fonte refere. O garfo de fevereiro–março fica por rever (sem fonte). O ChatGPT propunha retirar todos os meses; o Claude manteve-os por rever, porque nenhuma fonte os contradiz."
+     "nota": "Das et al. estudaram fevereiro e março sob proteção. A Andaluzia documenta o escudo de julho a setembro. Mantém-se o intervalo mais curto."
     }
    }
   },
@@ -513,7 +536,7 @@
       4,
       5
      ],
-     "nota": "Garfos de dois gomos colhidos em dezembro e guardados a 0 °C em saco fechado; ate bem a união."
+     "nota": "Em campo, espere por folhas abertas no porta-enxerto e dias perto ou acima de 21 °C. Use garfos ainda dormentes. A pega é irregular."
     },
     "alporquia": {
      "dificuldade": 2,
@@ -582,8 +605,8 @@
      "11": "Raiz nua; plante pelo menos duas variedades para polinizar."
     },
     "enx": {
-     "4": "No campo, com folhas abertas no porta-enxerto e dias perto de 21 °C, para a seiva não encharcar a união.",
-     "5": "Até meados do mês: com dias quentes e sol forte, o garfo murcha antes de a união pegar."
+     "4": "Em anos quentes, estas condições podem ocorrer a partir de meados de abril.",
+     "5": "Em anos tardios, podem surgir só em meados de maio. Evite calor intenso que desidrate o garfo."
     }
    },
    "metodo_recomendado": [
@@ -632,36 +655,36 @@
      "nota": "Revistas as duas operações. Não se transpuseram os programas de renovação intensa por blocos de um pomar comercial do Oregon para uma aveleira de jardim. A renovação e o controlo de rebentos dependem da condução existente."
     },
     "propagacao.enxertia": {
-     "estado": "parcial",
-     "data_revisao": "2026-11-21",
+     "estado": "confirmado",
+     "data_revisao": "2026-12-16",
      "alcance": {
       "verificado": [
        "tecnica",
        "texto",
+       "meses",
        "dificuldade"
       ],
-      "por_rever": [
-       "meses"
-      ]
+      "por_rever": []
      },
      "fontes": [
       {
-       "titulo": "Oregon State University Extension — Growing Hazelnuts in the Pacific Northwest: Plant Propagation (EM 9075)",
+       "titulo": "Oregon State, Growing Hazelnuts in the Pacific Northwest",
        "url": "https://extension.oregonstate.edu/catalog/em-9075-growing-hazelnuts-pacific-northwest-plant-propagation",
-       "seccao": "Grafting; Considerations for Bench Grafting; Considerations for Field Grafting",
-       "consultado": "2026-11-21",
+       "seccao": "Considerations for Field Grafting",
+       "consultado": "2026-12-16",
        "sustenta": [
         "tecnica",
         "texto",
+        "meses",
         "dificuldade"
        ]
       }
      ],
      "adaptacao_local": {
       "estado": "provisoria",
-      "nota": "No Oregon, meados de abril a meados de maio. Em Sardoura guie-se pelas folhas abertas no porta-enxerto e pelos dias perto de 21 °C."
+      "nota": "Sem validação em Sardoura. O estado da planta e as condições do local prevalecem sobre o mês."
      },
-     "nota": "A fonte: no campo, esperar por temperaturas diurnas perto ou acima de 21 °C e por folhas abertas no porta-enxerto, para a seiva não encharcar a união; início do verão é arriscado; resultados muito variáveis. Garfos bem dormentes, colhidos em meados de dezembro, guardados a cerca de 0 °C em saco fechado; garfo de dois gomos. Enxertia de bancada (dezembro–fevereiro) só com aquecimento da união acima de 21 °C. Borbulha sem êxito na aveleira; a mergulhia é o método comum. Retirados fevereiro e março: no campo não há folhas nem calor, e a bancada exige equipamento de calogénese. O ChatGPT propunha manter fevereiro–março com nota de bancada; o Claude não aceitou."
+     "nota": "No Oregon, meados de maio pode ser o início das condições favoráveis. Não é uma data limite."
     }
    }
   },
@@ -1626,7 +1649,7 @@
       3,
       8
      ],
-     "nota": "Garfo no repouso ou borbulha em T no verão, conforme o ramo e o estado da casca."
+     "nota": null
     },
     "alporquia": {
      "dificuldade": 3,
@@ -1671,9 +1694,9 @@
    "toxicidade": null,
    "notas": {
     "enx": {
-     "2": "Antes da rebentação, use garfo dormente. Em ramos de maior diâmetro, pode usar fenda.",
-     "3": "Antes da rebentação, use garfo dormente. Em ramos de maior diâmetro, pode usar fenda.",
-     "8": "Para borbulha em T, escolha um gomo vegetativo maduro. Avance apenas se a casca descolar facilmente."
+     "2": "Em viveiro protegido, garfo à inglesa com lingueta em porta-enxerto jovem ainda dormente.",
+     "3": "Em viveiro protegido, garfo à inglesa com lingueta em porta-enxerto jovem ainda dormente.",
+     "8": "Borbulha em T se a casca descolar facilmente e o gomo estiver bem formado."
     }
    },
    "metodo_recomendado": [
@@ -1692,11 +1715,11 @@
      "data_revisao": "2026-12-16",
      "alcance": {
       "verificado": [
+       "tecnica",
        "texto",
-       "tecnica"
+       "meses"
       ],
       "por_rever": [
-       "meses",
        "dificuldade"
       ]
      },
@@ -1710,13 +1733,24 @@
         "texto",
         "tecnica"
        ]
+      },
+      {
+       "titulo": "Das, Kishor e Ahmed, Indian J. Hort. 75 (2018)",
+       "seccao": "pp. 326–331, quadros 1 e 2, viveiro protegido",
+       "url": "https://icarcith.easio.in/DownloadAttachments/2018-walnnut-IJH24152023.pdf#page=165",
+       "consultado": "2026-12-16",
+       "sustenta": [
+        "tecnica",
+        "texto",
+        "meses"
+       ]
       }
      ],
      "adaptacao_local": {
       "estado": "provisoria",
-      "nota": "Sem validação em Sardoura."
+      "nota": "Sem validação em Sardoura. O estado da planta e as condições do local prevalecem sobre o mês."
      },
-     "nota": "A fonte inclui damasqueiro na reenxertia. Agosto é indicativo, sem data fixa."
+     "nota": "Ensaio de viveiro protegido com damasqueiro. Agosto está no intervalo julho–agosto. Não extrapolar o garfo para árvores adultas no campo."
     }
    }
   },
@@ -1797,8 +1831,8 @@
      "2": "Em repouso e antes do abrolhamento, faça desbaste ligeiro dos ramos mortos, cruzados ou fracos. Preserve madeira de um ano e as pontas produtivas; evite encurtar todos os ramos por igual."
     },
     "enx": {
-     "3": "Inglesa em repouso, com garfos de dois gomos colhidos dormentes e guardados no frio.",
-     "4": "Borbulha em lasca desde o início do crescimento até cerca de um mês após surgirem folhas."
+     "3": "Borbulha em lasca no início do mês, se o porta-enxerto estiver a iniciar o crescimento.",
+     "4": "Enxertia lateral de garfo (veneer). O melhor resultado do ensaio foi com Fuyu sobre Diospyros kaki."
     },
     "plantar": {
      "1": "Evite desfazer o torrão e não plante com o solo encharcado.",
@@ -1858,14 +1892,14 @@
     },
     "propagacao.enxertia": {
      "estado": "parcial",
-     "data_revisao": "2026-11-20",
+     "data_revisao": "2026-12-16",
      "alcance": {
       "verificado": [
-       "tecnica"
+       "tecnica",
+       "texto",
+       "meses"
       ],
       "por_rever": [
-       "meses",
-       "texto",
        "dificuldade"
       ]
      },
@@ -1878,13 +1912,35 @@
        "sustenta": [
         "tecnica"
        ]
+      },
+      {
+       "titulo": "Progressive Horticulture, Standardization of method and time of grafting/budding in Persimmon",
+       "seccao": "Resumo, chip budding",
+       "url": "https://indianjournals.com/article/pho-42-2-011",
+       "consultado": "2026-12-16",
+       "sustenta": [
+        "tecnica",
+        "texto",
+        "meses"
+       ]
+      },
+      {
+       "titulo": "Simkhada e Gemma, IPPS 53 (2003)",
+       "seccao": "p. 430, veneer grafting",
+       "url": "https://ipps.org/wp-content/uploads/2025/03/53_101.pdf",
+       "consultado": "2026-12-16",
+       "sustenta": [
+        "tecnica",
+        "texto",
+        "meses"
+       ]
       }
      ],
      "adaptacao_local": {
       "estado": "provisoria",
-      "nota": "Fonte da Florida: março–abril mantidos como janela indicativa em Sardoura. A borbulha de outono (mais de seis semanas antes da primeira geada) fica por avaliar."
+      "nota": "Sem validação em Sardoura. O estado da planta e as condições do local prevalecem sobre o mês."
      },
-     "nota": "A fonte: inglesa durante o repouso, com garfos de dois gomos colhidos dormentes e guardados no frio; borbulha em lasca de primavera do início do crescimento até um mês após as folhas; fenda no topo sobretudo para mudar a variedade em árvores velhas. Proposta do ChatGPT; o Claude juntou a conservação dos garfos à nota de março, em vez da nota geral."
+     "nota": "Ensaios distintos. Lasca no início de março no Himalaia e garfo lateral em abril no Japão. As combinações de cultivar e porta-enxerto influem na pega."
     }
    }
   },
@@ -1918,10 +1974,9 @@
     "enxertia": {
      "dificuldade": 3,
      "meses": [
-      3,
-      4
+      3
      ],
-     "nota": "Fenda ou inglês com lingueta; trabalhe com cuidado, pois a madeira dura racha facilmente."
+     "nota": "Ensaio de viveiro no início de março, em fenda sobre plântula de feijoa. A madeira racha facilmente e a pega é incerta."
     },
     "alporquia": {
      "dificuldade": 2,
@@ -2035,17 +2090,16 @@
      "nota": "A feijoa não exige poda anual para produzir. A fonte da Florida sustenta apenas a intervenção mínima, sem transpor as suas épocas de floração ou colheita."
     },
     "propagacao.enxertia": {
-     "estado": "parcial",
-     "data_revisao": "2026-11-21",
+     "estado": "confirmado",
+     "data_revisao": "2026-12-16",
      "alcance": {
       "verificado": [
        "tecnica",
        "texto",
+       "meses",
        "dificuldade"
       ],
-      "por_rever": [
-       "meses"
-      ]
+      "por_rever": []
      },
      "fontes": [
       {
@@ -2058,13 +2112,24 @@
         "texto",
         "dificuldade"
        ]
+      },
+      {
+       "titulo": "Research on Grafting Propagation of Feijoa",
+       "seccao": "Métodos e resultados, março de 2024",
+       "url": "https://www.advancedagronomyjournal.com/uploads/archives/20251003180840_ARJ-2025-1-003.1.pdf",
+       "consultado": "2026-12-16",
+       "sustenta": [
+        "tecnica",
+        "texto",
+        "meses"
+       ]
       }
      ],
      "adaptacao_local": {
       "estado": "provisoria",
-      "nota": "A fonte não indica épocas: março–abril fica como janela indicativa em Sardoura."
+      "nota": "Sem validação em Sardoura. O estado da planta e as condições do local prevalecem sobre o mês."
      },
-     "nota": "A fonte: a enxertia é difícil porque a madeira é dura e racha com facilidade; houve êxito com fenda e inglês com lingueta; aconselha enxertar várias cultivares num porta-enxerto comum; as plântulas de feijoa servem de porta-enxerto. Sem épocas. Dificuldade de moderada para difícil. A nota de abril («Enxertia de fenda.») passa à nota geral."
+     "nota": "A comparação de épocas na China testou o início de março. Não testou abril. A dificuldade já estava documentada pela UF/IFAS."
     }
    }
   },
@@ -2091,10 +2156,9 @@
     "enxertia": {
      "dificuldade": 2,
      "meses": [
-      3,
       4
      ],
-     "nota": "Propague por estacas dormentes; raramente enxerte por borbulha de lasca ou placa, inglês ou fenda."
+     "nota": "Prefira estacas. Para reenxertar um tronco grosso, a coroa é uma opção histórica de primavera. Avance apenas se a casca descolar e o látex tiver parado de escorrer."
     },
     "alporquia": {
      "dificuldade": 1,
@@ -2195,14 +2259,14 @@
     },
     "propagacao.enxertia": {
      "estado": "parcial",
-     "data_revisao": "2026-11-21",
+     "data_revisao": "2026-12-16",
      "alcance": {
       "verificado": [
        "tecnica",
-       "texto"
+       "texto",
+       "meses"
       ],
       "por_rever": [
-       "meses",
        "dificuldade"
       ]
      },
@@ -2216,13 +2280,35 @@
         "tecnica",
         "texto"
        ]
+      },
+      {
+       "titulo": "J. M. Berro, Los injertos de higueras y granados (1932)",
+       "seccao": "Granado e Higuera, pp. 809–810",
+       "url": "https://www.mapa.gob.es/ministerio/pags/Biblioteca/Revistas/pdf_Agri/Agri_1932_048_completa.pdf#page=57",
+       "consultado": "2026-12-16",
+       "sustenta": [
+        "tecnica",
+        "texto",
+        "meses"
+       ]
+      },
+      {
+       "titulo": "Charles Baltet, L’Art de greffer",
+       "seccao": "Végétaux à multiplier par la greffe / Figuier",
+       "url": "https://fr.wikisource.org/wiki/L%E2%80%99Art_de_greffer/Texte_entier",
+       "consultado": "2026-12-16",
+       "sustenta": [
+        "tecnica",
+        "texto",
+        "meses"
+       ]
       }
      ],
      "adaptacao_local": {
       "estado": "provisoria",
-      "nota": "A fonte não indica a época da enxertia: março–abril fica como janela indicativa em Sardoura."
+      "nota": "Sem validação em Sardoura. O estado da planta e as condições do local prevalecem sobre o mês."
      },
-     "nota": "A fonte: as figueiras propagam-se normalmente por estacas dormentes (cerca de 15 cm, base em madeira de 2 anos); raramente por borbulha de lasca ou de placa, ou enxerto inglês, lateral, de incrustação ou de fenda. O método recomendado da ficha continua a ser a estaca. Nota do ChatGPT, sem alterações."
+     "nota": "Berro descreve a coroa e o látex. Baltet indica abril e maio ao colo ou na raiz. Retém-se abril como referência histórica, sem validar março."
     }
    }
   },
@@ -2453,8 +2539,7 @@
     "enxertia": {
      "dificuldade": 1,
      "meses": [
-      2,
-      3,
+      4,
       8
      ],
      "nota": null
@@ -2514,9 +2599,8 @@
      "12": "Estacas lenhosas."
     },
     "enx": {
-     "2": "Enxertia de garfo, quando os gomos do porta-enxerto começam a inchar.",
-     "3": "Enxertia de garfo, quando os gomos do porta-enxerto começam a inchar.",
-     "8": "Borbulha em T: casca que descola e olho dormente que rebenta na primavera seguinte."
+     "4": "Garfo de fenda ou à inglesa ao colo, apenas se o estado vegetativo ainda o permitir.",
+     "8": "Em plantas jovens, borbulha em escudo quando a casca descolar facilmente."
     }
    },
    "metodo_recomendado": [
@@ -2555,14 +2639,14 @@
     },
     "propagacao.enxertia": {
      "estado": "parcial",
-     "data_revisao": "2026-11-20",
+     "data_revisao": "2026-12-16",
      "alcance": {
       "verificado": [
-       "tecnica"
+       "tecnica",
+       "texto",
+       "meses"
       ],
       "por_rever": [
-       "meses",
-       "texto",
        "dificuldade"
       ]
      },
@@ -2575,13 +2659,24 @@
        "sustenta": [
         "tecnica"
        ]
+      },
+      {
+       "titulo": "Charles Baltet, L’Art de greffer",
+       "seccao": "Végétaux à multiplier par la greffe / Cognassier",
+       "url": "https://fr.wikisource.org/wiki/L%E2%80%99Art_de_greffer/Texte_entier",
+       "consultado": "2026-12-16",
+       "sustenta": [
+        "tecnica",
+        "texto",
+        "meses"
+       ]
       }
      ],
      "adaptacao_local": {
       "estado": "provisoria",
-      "nota": "Datas a confirmar em Sardoura: guie-se pelos gomos do porta-enxerto a inchar (garfo) e pela casca que descola (borbulha)."
+      "nota": "Sem validação em Sardoura. O estado da planta e as condições do local prevalecem sobre o mês."
      },
-     "nota": "F1 sustenta a técnica do garfo de forma genérica; não há fonte específica do marmeleiro para os meses. Retirada a \"época principal em Castelo de Paiva\"."
+     "nota": "Referência histórica de Baltet para o marmeleiro comum. Abril para o garfo e julho–agosto para o escudo. Não se confirmou o garfo em fevereiro ou março."
     }
    }
   },
@@ -2881,7 +2976,7 @@
       4,
       5
      ],
-     "nota": "Fenda, placa lateral ou inglês, ou borbulha; sobre plântula de nespereira ou marmeleiro (ananicante)."
+     "nota": "Borbulha em escudo ou placa, em porta-enxerto compatível com a casca a descolar facilmente."
     },
     "alporquia": {
      "dificuldade": 2,
@@ -2944,14 +3039,14 @@
    "revisao": {
     "propagacao.enxertia": {
      "estado": "parcial",
-     "data_revisao": "2026-11-21",
+     "data_revisao": "2026-12-16",
      "alcance": {
       "verificado": [
        "tecnica",
-       "texto"
+       "texto",
+       "meses"
       ],
       "por_rever": [
-       "meses",
        "dificuldade"
       ]
      },
@@ -2965,13 +3060,24 @@
         "tecnica",
         "texto"
        ]
+      },
+      {
+       "titulo": "Ministerio de Agricultura, Hojas Divulgadoras 5-6/1969",
+       "seccao": "Níspero, p. 7, Injerto",
+       "url": "https://www.mapa.gob.es/ministerio/pags/biblioteca/hojas/hd_1969_05-06.pdf",
+       "consultado": "2026-12-16",
+       "sustenta": [
+        "tecnica",
+        "texto",
+        "meses"
+       ]
       }
      ],
      "adaptacao_local": {
       "estado": "provisoria",
-      "nota": "A fonte não indica épocas: abril–maio fica como janela indicativa em Sardoura."
+      "nota": "Sem validação em Sardoura. O estado da planta e as condições do local prevalecem sobre o mês."
      },
-     "nota": "A fonte: fenda, placa lateral (veneer) e inglês, ou borbulha de lasca, placa (patch) ou escudo; normalmente sobre plântulas de nespereira, às vezes marmeleiro, ananicante; árvores adultas podem ser cortadas e reenxertadas. Sem épocas. A nota de abril («Enxertia de fenda.») passa à nota geral."
+     "nota": "A janela espanhola de abril e maio refere-se ao escudo ou placa. Não se atribuem estes meses às restantes técnicas."
     }
    }
   },
@@ -3148,10 +3254,9 @@
      "dificuldade": 2,
      "meses": [
       3,
-      4,
-      5
+      4
      ],
-     "nota": "Na primavera, só faça a enxertia de coroa quando a casca do porta-enxerto se separar facilmente da madeira. Introduza o garfo entre ambas."
+     "nota": "Em viveiro, coroa com um garfo sobre uma jovem oliveira de semente, só quando a casca se separar facilmente da madeira."
     },
     "alporquia": {
      "dificuldade": 1,
@@ -3209,6 +3314,9 @@
      "4": "Época principal; pode demorar 3 a 4 meses a enraizar.",
      "5": "Ainda em boa altura.",
      "6": "Últimos alporques de plantas lentas."
+    },
+    "enx": {
+     "3": "Apenas no fim do mês e se a seiva já circular."
     }
    },
    "metodo_recomendado": [
@@ -3265,11 +3373,11 @@
      "data_revisao": "2026-12-16",
      "alcance": {
       "verificado": [
+       "tecnica",
        "texto",
-       "tecnica"
+       "meses"
       ],
       "por_rever": [
-       "meses",
        "dificuldade"
       ]
      },
@@ -3283,13 +3391,24 @@
         "texto",
         "tecnica"
        ]
+      },
+      {
+       "titulo": "Accademia Nazionale dell’Olivo e dell’Olio, Tecniche di propagazione",
+       "seccao": "2.5, Innesto e cura delle piante innestate",
+       "url": "https://dspace.unitus.it/server/api/core/bitstreams/1cfdf360-01f8-4368-9a5a-1faef82f6829/content",
+       "consultado": "2026-12-16",
+       "sustenta": [
+        "tecnica",
+        "texto",
+        "meses"
+       ]
       }
      ],
      "adaptacao_local": {
       "estado": "provisoria",
-      "nota": "Sem validação em Sardoura."
+      "nota": "Sem validação em Sardoura. O estado da planta e as condições do local prevalecem sobre o mês."
      },
-     "nota": "A fonte inclui oliveira na reenxertia de ramos. O estado da casca determina a ocasião."
+     "nota": "Referência de viveiro de Pescia, fim de março e abril. Maio não foi confirmado para este protocolo. Não é um calendário de reenxertia de árvores adultas."
     }
    }
   },
@@ -3784,7 +3903,7 @@
       3,
       4
      ],
-     "nota": "Propague de preferência por estacas lenhosas, colhidas no fim do outono ou início do inverno."
+     "nota": "Prefira estacas lenhosas. Para mudar de variedade por enxertia, use a fenda apenas antes da rebentação."
     },
     "alporquia": {
      "dificuldade": 1,
@@ -3832,6 +3951,10 @@
      "2": "Estacas lenhosas de 20–25 cm.",
      "11": "Estacas lenhosas.",
      "12": "Estacas lenhosas."
+    },
+    "enx": {
+     "3": "Em porta-enxerto grosso, espere pelo início da circulação da seiva.",
+     "4": "Só se a planta ainda não tiver rebentado. Referência histórica para a fenda ao colo."
     }
    },
    "metodo_recomendado": [
@@ -3870,14 +3993,14 @@
     },
     "propagacao.enxertia": {
      "estado": "parcial",
-     "data_revisao": "2026-11-21",
+     "data_revisao": "2026-12-16",
      "alcance": {
       "verificado": [
-       "texto"
+       "tecnica",
+       "texto",
+       "meses"
       ],
       "por_rever": [
-       "meses",
-       "tecnica",
        "dificuldade"
       ]
      },
@@ -3899,13 +4022,35 @@
        "sustenta": [
         "texto"
        ]
+      },
+      {
+       "titulo": "J. M. Berro, Los injertos de higueras y granados (1932)",
+       "seccao": "Granado e Higuera, pp. 809–810",
+       "url": "https://www.mapa.gob.es/ministerio/pags/Biblioteca/Revistas/pdf_Agri/Agri_1932_048_completa.pdf#page=57",
+       "consultado": "2026-12-16",
+       "sustenta": [
+        "tecnica",
+        "texto",
+        "meses"
+       ]
+      },
+      {
+       "titulo": "Charles Baltet, L’Art de greffer",
+       "seccao": "Végétaux à multiplier par la greffe / Grenadier",
+       "url": "https://fr.wikisource.org/wiki/L%E2%80%99Art_de_greffer/Texte_entier",
+       "consultado": "2026-12-16",
+       "sustenta": [
+        "tecnica",
+        "texto",
+        "meses"
+       ]
       }
      ],
      "adaptacao_local": {
       "estado": "provisoria",
-      "nota": "Nenhuma das fontes fala de enxertia na romãzeira: março–abril fica como janela indicativa."
+      "nota": "Sem validação em Sardoura. O estado da planta e as condições do local prevalecem sobre o mês."
      },
-     "nota": "A UGA: as estacas lenhosas são o meio preferido (madeira do ano, cerca de 25 cm, da grossura de um lápis, no fim do outono ou início do inverno). A UF/IFAS: propaga-se facilmente no inverno por estacas lenhosas; a mergulhia também resulta. Nenhuma fala de enxertia: a técnica e a época ficam por rever. O método recomendado da ficha continua a ser a estaca. Nota do ChatGPT; o Claude acrescentou a época das estacas, da UGA."
+     "nota": "Berro indica fevereiro–março em Almería e Baltet abril. São referências históricas distintas, condicionadas ao estado da planta."
     }
    }
   },
@@ -17114,7 +17259,7 @@
       4,
       5
      ],
-     "nota": "Para conservar a cultivar, prefira enxertia em porta-enxerto de citrinos compatível e material de origem sanitária conhecida."
+     "nota": "Abril e maio são apenas indicativos. Para manter a cultivar, use material de origem sanitária conhecida e confirme o porta-enxerto e a época em viveiro."
     },
     "estacas": {
      "dificuldade": 3,
@@ -17178,7 +17323,7 @@
    "revisao": {
     "propagacao.enxertia": {
      "estado": "parcial",
-     "data_revisao": "2026-11-26",
+     "data_revisao": "2026-12-16",
      "alcance": {
       "verificado": [
        "tecnica",
@@ -17199,13 +17344,22 @@
         "tecnica",
         "texto"
        ]
+      },
+      {
+       "titulo": "Miley Citrus, Citrus australasica",
+       "seccao": "Grafting, regra indicativa para clima marítimo",
+       "url": "https://mileycitrus.com/database/citrus-australasica",
+       "consultado": "2026-12-16",
+       "sustenta": [
+        "texto"
+       ]
       }
      ],
      "adaptacao_local": {
       "estado": "provisoria",
-      "nota": "Referência técnica geral; não confirma os meses nem o comportamento desta planta em Sardoura."
+      "nota": "Sem validação em Sardoura. O estado da planta e as condições do local prevalecem sobre o mês."
      },
-     "nota": "Mantém abril–maio, sem validação local. Recomendar enxertia não significa que estacas sejam impossíveis."
+     "nota": "Miley Citrus identifica abril–maio como regra geral. A fonte australiana documenta enxertia, sem confirmar estes meses. Calendário por rever."
     },
     "propagacao.sementeira": {
      "estado": "parcial",
