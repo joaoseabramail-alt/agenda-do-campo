@@ -350,10 +350,10 @@
     "enxertia": {
      "dificuldade": 2,
      "meses": [
-      2,
-      3
+      3,
+      4
      ],
-     "nota": null
+     "nota": "Para amoreira-negra (Morus nigra), pode usar garfo à inglesa sobre amoreira-branca (M. alba) de semente. Março e abril são indicativos."
     },
     "alporquia": {
      "dificuldade": 1,
@@ -444,6 +444,37 @@
       "nota": "Meses conservados como lembrete provisório. Confirmar cultivar, estado da planta, condução e condições da parcela em Sardoura; não foi validado o calendário local."
      },
      "nota": "Ficha conjunta Morus nigra / Morus alba. A fonte específica de M. alba prefere intervenção mais precoce; janeiro fica condicionado ao repouso efetivo, sem o apresentar como igualmente adequado a todas as plantas."
+    },
+    "propagacao.enxertia": {
+     "estado": "parcial",
+     "data_revisao": "2026-12-16",
+     "alcance": {
+      "verificado": [
+       "texto",
+       "tecnica"
+      ],
+      "por_rever": [
+       "meses",
+       "dificuldade"
+      ]
+     },
+     "fontes": [
+      {
+       "titulo": "Morus nigra, Propagation of Ornamental Plants 16",
+       "seccao": "Resumo, enxertia manual sobre M. alba",
+       "url": "https://www.journal-pop.org/2016_16_4_120-129.html",
+       "consultado": "2026-12-16",
+       "sustenta": [
+        "texto",
+        "tecnica"
+       ]
+      }
+     ],
+     "adaptacao_local": {
+      "estado": "provisoria",
+      "nota": "Sem validação em Sardoura."
+     },
+     "nota": "O ensaio em viveiro estudou a negra sobre a branca. Não generalizar à branca como garfo nem fixar uma data local."
     }
    }
   },
@@ -1519,7 +1550,7 @@
       3,
       8
      ],
-     "nota": null
+     "nota": "Garfo no repouso ou borbulha em T no verão, conforme o ramo e o estado da casca."
     },
     "alporquia": {
      "dificuldade": 3,
@@ -1564,9 +1595,9 @@
    "toxicidade": null,
    "notas": {
     "enx": {
-     "2": "Enxertia de garfo (fenda ou inglesa), com a planta dormente, antes do novo crescimento.",
-     "3": "Enxertia de garfo (fenda ou inglesa), com a planta dormente, antes do novo crescimento.",
-     "8": "Borbulha em T no fim do mês: casca que descola e olho dormente que rebenta na primavera seguinte."
+     "2": "Antes da rebentação, use garfo dormente. Em ramos de maior diâmetro, pode usar fenda.",
+     "3": "Antes da rebentação, use garfo dormente. Em ramos de maior diâmetro, pode usar fenda.",
+     "8": "Para borbulha em T, escolha um gomo vegetativo maduro. Avance apenas se a casca descolar facilmente."
     }
    },
    "metodo_recomendado": [
@@ -1581,17 +1612,35 @@
    ],
    "revisao": {
     "propagacao.enxertia": {
-     "estado": "provisorio",
-     "data_revisao": "2026-11-20",
+     "estado": "parcial",
+     "data_revisao": "2026-12-16",
      "alcance": {
+      "verificado": [
+       "texto",
+       "tecnica"
+      ],
       "por_rever": [
        "meses",
-       "texto",
-       "tecnica",
        "dificuldade"
       ]
      },
-     "nota": "Alinhado com os outros Prunus (garfo em fevereiro–março, borbulha de olho dormente em agosto; julho retirado). A UGA não cita o damasqueiro e a fonte indiana indicada pelo ChatGPT (NHB) não pôde ser aberta. Provisório até haver fonte."
+     "fontes": [
+      {
+       "titulo": "UC ANR, Propagation of Temperate-Zone Fruit Plants",
+       "seccao": "Top grafting e resumo final, pp. 61-62",
+       "url": "https://ucanr.edu/sites/default/files/2026-03/Propagation%20of%20Temperate-Zone%20Fruit%20Plants_21103.pdf",
+       "consultado": "2026-12-16",
+       "sustenta": [
+        "texto",
+        "tecnica"
+       ]
+      }
+     ],
+     "adaptacao_local": {
+      "estado": "provisoria",
+      "nota": "Sem validação em Sardoura."
+     },
+     "nota": "A fonte inclui damasqueiro na reenxertia. Agosto é indicativo, sem data fixa."
     }
    }
   },
@@ -2987,7 +3036,7 @@
       4,
       5
      ],
-     "nota": "Na enxertia de coroa, os garfos são colocados entre a casca e a madeira."
+     "nota": "Na primavera, só faça a enxertia de coroa quando a casca do porta-enxerto se separar facilmente da madeira. Introduza o garfo entre ambas."
     },
     "alporquia": {
      "dificuldade": 1,
@@ -3045,10 +3094,6 @@
      "4": "Época principal; pode demorar 3 a 4 meses a enraizar.",
      "5": "Ainda em boa altura.",
      "6": "Últimos alporques de plantas lentas."
-    },
-    "enx": {
-     "4": "A coroa faz-se na primavera, quando a casca descola.",
-     "5": "A coroa faz-se na primavera, quando a casca descola."
     }
    },
    "metodo_recomendado": [
@@ -3101,17 +3146,35 @@
      "nota": "Fevereiro não é autorização para podar com frio. A circular da Terra Quente e a ficha do Centro sustentam técnica e higiene, não um calendário para Sardoura; não foram transpostas receitas químicas nem doses de desinfetantes."
     },
     "propagacao.enxertia": {
-     "estado": "provisorio",
-     "data_revisao": "2026-11-20",
+     "estado": "parcial",
+     "data_revisao": "2026-12-16",
      "alcance": {
+      "verificado": [
+       "texto",
+       "tecnica"
+      ],
       "por_rever": [
        "meses",
-       "tecnica",
-       "texto",
        "dificuldade"
       ]
      },
-     "nota": "Texto genérico da enxertia de coroa (Revista Jardins, «Enxertia: o que é, quando fazer…»: primavera, quando a casca se destaca; não cita a oliveira). Retirada a borbulha de maio, sem fonte. Meses mantidos até haver fonte para a oliveira (por exemplo, o manual RevitAGRI do IPVC, em PDF, não lido)."
+     "fontes": [
+      {
+       "titulo": "UC ANR, Propagation of Temperate-Zone Fruit Plants",
+       "seccao": "Top grafting e resumo final, pp. 61-62",
+       "url": "https://ucanr.edu/sites/default/files/2026-03/Propagation%20of%20Temperate-Zone%20Fruit%20Plants_21103.pdf",
+       "consultado": "2026-12-16",
+       "sustenta": [
+        "texto",
+        "tecnica"
+       ]
+      }
+     ],
+     "adaptacao_local": {
+      "estado": "provisoria",
+      "nota": "Sem validação em Sardoura."
+     },
+     "nota": "A fonte inclui oliveira na reenxertia de ramos. O estado da casca determina a ocasião."
     }
    }
   },
@@ -5840,11 +5903,8 @@
     },
     "enxertia": {
      "dificuldade": 2,
-     "meses": [
-      2,
-      3
-     ],
-     "nota": null
+     "meses": [],
+     "nota": "Prefira a estaquia com material de viveiro."
     },
     "alporquia": {
      "dificuldade": 2,
@@ -5889,7 +5949,48 @@
     "enx",
     "alp",
     "div"
-   ]
+   ],
+   "revisao": {
+    "propagacao.enxertia": {
+     "estado": "suspenso",
+     "data_revisao": "2026-12-16",
+     "alcance": {
+      "verificado": [
+       "texto"
+      ],
+      "por_rever": [
+       "tecnica",
+       "meses",
+       "dificuldade"
+      ]
+     },
+     "fontes": [
+      {
+       "titulo": "RHS, Prunus lusitanica",
+       "seccao": "Propagation",
+       "url": "https://www.rhs.org.uk/plants/14003/prunus-lusitanica/details",
+       "consultado": "2026-12-16",
+       "sustenta": [
+        "texto"
+       ]
+      },
+      {
+       "titulo": "IPCB, Enraizamento de estacas de azereiro",
+       "seccao": "Resumo, subsp. lusitanica",
+       "url": "https://repositorio.ipcb.pt/server/api/core/bitstreams/8220c4a7-8a65-42d9-ba1a-beb51b178d9f/content",
+       "consultado": "2026-12-16",
+       "sustenta": [
+        "texto"
+       ]
+      }
+     ],
+     "adaptacao_local": {
+      "estado": "provisoria",
+      "nota": "Sem validação em Sardoura."
+     },
+     "nota": "Estacas documentadas. Sem suporte suficiente para calendarizar a enxertia de Prunus lusitanica."
+    }
+   }
   },
   {
    "id": "azevinho",
@@ -7223,7 +7324,7 @@
       2,
       3
      ],
-     "nota": null
+     "nota": "Para conservar uma seleção de Fraxinus angustifolia, confirme a compatibilidade em viveiro. O fim do inverno é apenas uma referência geral, antes da rebentação."
     },
     "alporquia": {
      "dificuldade": 3,
@@ -7291,6 +7392,46 @@
       "nota": "Janela de avaliação, não obrigação de podar. Confirmar necessidade, estado da árvore e risco de geada na parcela de Sardoura."
      },
      "nota": "Mantêm-se os meses. Atenção: a tabela galega indica «entre junio y agosto» para Fraxinus sp.; a época fica por rever."
+    },
+    "propagacao.enxertia": {
+     "estado": "parcial",
+     "data_revisao": "2026-12-16",
+     "alcance": {
+      "verificado": [
+       "texto",
+       "tecnica"
+      ],
+      "por_rever": [
+       "meses",
+       "dificuldade"
+      ]
+     },
+     "fontes": [
+      {
+       "titulo": "RHS, Fraxinus angustifolia",
+       "seccao": "Propagation",
+       "url": "https://www.rhs.org.uk/plants/7300/fraxinus-angustifolia/details",
+       "consultado": "2026-12-16",
+       "sustenta": [
+        "texto",
+        "tecnica"
+       ]
+      },
+      {
+       "titulo": "RHS, Grafting ornamental plants and fruit trees",
+       "seccao": "When to graft",
+       "url": "https://www.rhs.org.uk/fruit/fruit-trees/grafting-ornamental",
+       "consultado": "2026-12-16",
+       "sustenta": [
+        "texto"
+       ]
+      }
+     ],
+     "adaptacao_local": {
+      "estado": "provisoria",
+      "nota": "Sem validação em Sardoura."
+     },
+     "nota": "A RHS admite enxertia na espécie. A época é extrapolada de ornamentais."
     }
    }
   },
@@ -8687,11 +8828,8 @@
     },
     "enxertia": {
      "dificuldade": 3,
-     "meses": [
-      2,
-      3
-     ],
-     "nota": null
+     "meses": [],
+     "nota": "Considere estacas de verão."
     },
     "alporquia": {
      "dificuldade": 3,
@@ -8769,6 +8907,36 @@
       "nota": "Janela de avaliação, não obrigação de podar. Confirmar necessidade, desenvolvimento da planta e risco de geada na parcela de Sardoura; os meses locais não foram validados."
      },
      "nota": "Mantidos fevereiro–março para avaliação de pequenas correções. A formação em tronco único é uma escolha, não uma necessidade de todas as stewartias."
+    },
+    "propagacao.enxertia": {
+     "estado": "suspenso",
+     "data_revisao": "2026-12-16",
+     "alcance": {
+      "verificado": [
+       "texto"
+      ],
+      "por_rever": [
+       "tecnica",
+       "meses",
+       "dificuldade"
+      ]
+     },
+     "fontes": [
+      {
+       "titulo": "RHS, Stewartia pseudocamellia",
+       "seccao": "Propagation",
+       "url": "https://www.rhs.org.uk/plants/17794/stewartia-pseudocamellia/details",
+       "consultado": "2026-12-16",
+       "sustenta": [
+        "texto"
+       ]
+      }
+     ],
+     "adaptacao_local": {
+      "estado": "provisoria",
+      "nota": "Sem validação em Sardoura."
+     },
+     "nota": "A RHS documenta estacas e semente. Não confirmei enxertia de Stewartia pseudocamellia como garfo em fevereiro ou março."
     }
    }
   },
@@ -11338,10 +11506,9 @@
     "enxertia": {
      "dificuldade": 2,
      "meses": [
-      2,
-      3
+      2
      ],
-     "nota": null
+     "nota": "Em viveiro, faça enxertia de mesa à inglesa simples com garfo vegetativo e porta-enxerto compatível, ambos em repouso. Proteja a união durante a cicatrização."
     },
     "alporquia": {
      "dificuldade": 1,
@@ -11386,7 +11553,50 @@
    },
    "metodo_recomendado": [
     "estacas"
-   ]
+   ],
+   "revisao": {
+    "propagacao.enxertia": {
+     "estado": "parcial",
+     "data_revisao": "2026-12-16",
+     "alcance": {
+      "verificado": [
+       "texto",
+       "tecnica"
+      ],
+      "por_rever": [
+       "meses",
+       "dificuldade"
+      ]
+     },
+     "fontes": [
+      {
+       "titulo": "Oregon State, Lilac",
+       "seccao": "Grafting, February",
+       "url": "https://agsci.oregonstate.edu/sites/agscid7/files/horticulture/osu-nursery-greenhouse-and-christmas-trees/onn080213.pdf",
+       "consultado": "2026-12-16",
+       "sustenta": [
+        "texto",
+        "tecnica"
+       ]
+      },
+      {
+       "titulo": "International Lilac Society, 1986",
+       "seccao": "Propagation by grafting, pp. 19-20",
+       "url": "https://www.internationallilacsociety.org/wp-content/uploads/2019/08/1986-Lilacs-Proceedings-Vol.-15-No.-1.pdf",
+       "consultado": "2026-12-16",
+       "sustenta": [
+        "texto",
+        "tecnica"
+       ]
+      }
+     ],
+     "adaptacao_local": {
+      "estado": "provisoria",
+      "nota": "Sem validação em Sardoura."
+     },
+     "nota": "Fevereiro refere-se à enxertia de mesa em ambiente protegido."
+    }
+   }
   },
   {
    "id": "limpa_garrafas",
@@ -15652,7 +15862,7 @@
       2,
       3
      ],
-     "nota": "Para manter uma cultivar, enxerte sobre tramazeira de semente no fim do inverno/início da primavera, antes da rebentação; fevereiro–março é indicativo."
+     "nota": "Para conservar uma cultivar, pode usar uma tramazeira de semente como porta-enxerto. Enxerte no inverno, antes da rebentação. Em março, só se ainda estiver em repouso."
     }
    },
    "poda": [
@@ -15718,6 +15928,47 @@
       "nota": "Janela de avaliação, não obrigação de podar. Confirmar necessidade, estado da árvore e risco de geada na parcela de Sardoura."
      },
      "nota": "Dezembro–fevereiro passa a fevereiro–março, antes da rebentação."
+    },
+    "propagacao.enxertia": {
+     "estado": "parcial",
+     "data_revisao": "2026-12-16",
+     "alcance": {
+      "verificado": [
+       "texto",
+       "tecnica"
+      ],
+      "por_rever": [
+       "meses",
+       "dificuldade"
+      ]
+     },
+     "fontes": [
+      {
+       "titulo": "RHS, Sorbus aucuparia Fifeana",
+       "seccao": "Propagation",
+       "url": "https://www.rhs.org.uk/plants/332263/sorbus-aucuparia-fifeana/details",
+       "consultado": "2026-12-16",
+       "sustenta": [
+        "texto",
+        "tecnica"
+       ]
+      },
+      {
+       "titulo": "Kaplan et al., 2015, FAO AGRIS",
+       "seccao": "Resumo, porta-enxerto de semente",
+       "url": "https://agris.fao.org/search/en/providers/122535/records/65dfb1b94c5aef494fe45a1d",
+       "consultado": "2026-12-16",
+       "sustenta": [
+        "texto",
+        "tecnica"
+       ]
+      }
+     ],
+     "adaptacao_local": {
+      "estado": "provisoria",
+      "nota": "Sem validação em Sardoura."
+     },
+     "nota": "A época refere-se a uma cultivar e o porta-enxerto a um ensaio. Confirmar a combinação."
     }
    }
   },
