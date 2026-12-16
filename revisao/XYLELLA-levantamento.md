@@ -4,6 +4,8 @@ Consulta: **26/11/2026**. Base: `cf11ab885475a56dfcc6ee7f03e18c570b9d9819` (156 
 
 Atualização da tabela em **10/12/2026**, base `1fce16d` (160 fichas): acrescentada `ameixeira_jardim`, entrada 64 da mesma lista DGAV de 06/05/2026. Não se acrescenta aviso na app. A conclusão geográfica abaixo continua datada da consulta de 26/11/2026; esta atualização não a revalida.
 
+Conferido em 16/12/2026 (`4b34c40`). *Chaenomeles* (`marmeleiro_japao`) não figura nas 82 entradas da [lista da AMP de 06/05/2026](https://www.dgav.pt/wp-content/uploads/2026/04/Xf_Listaespeciesinfetadas_ZD-AMP_26_2.pdf). Mantêm-se as 27 correspondências. A ausência da lista não prova resistência nem dispensa obrigações fitossanitárias.
+
 ## Delimitação: conclusão e prova consultada
 
 **Santa Maria de Sardoura fica fora das zonas demarcadas de Baião e da Área Metropolitana do Porto nos documentos consultados, incluindo as respetivas zonas tampão.** A proximidade do Douro ou de Baião não permite deduzir que uma propriedade esteja dentro da delimitação.

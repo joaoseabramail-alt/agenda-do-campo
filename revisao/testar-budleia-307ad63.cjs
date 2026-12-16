@@ -5,7 +5,7 @@ const fs=require('fs'),path=require('path'),cp=require('child_process'),vm=requi
 const root=path.join(__dirname,'..'),base='307ad63af06c58f6ba24a6ec09bccd2bdafade9d',id='budleia';
 const disk=f=>fs.readFileSync(path.join(root,f),'utf8');
 const at=(r,f)=>cp.execFileSync('git',['show',`${r}:${f}`],{cwd:root,encoding:'utf8'});
-const now=f=>process.env.AGENDA_RONDA_BUDLEIA?at(process.env.AGENDA_RONDA_BUDLEIA,f):disk(f);
+const now=f=>at(process.env.AGENDA_RONDA_BUDLEIA||'4b34c40',f);
 const B=JSON.parse(at(base,'plantas.json')),A=JSON.parse(now('plantas.json'));
 const before=new Map(B.plantas.map(p=>[p.id,p])),selected=A.plantas.filter(p=>before.has(p.id));
 assert.equal(selected.length,before.size,'ids da base removidos ou repetidos');

@@ -18619,7 +18619,7 @@
       7,
       8
      ],
-     "nota": "Estacas semi-lenhosas no verão, de planta-mãe identificada, em abrigo húmido."
+     "nota": "Estacas semi-lenhosas de rebentos do ano, com a base já firme, de planta-mãe identificada. Enraíze em substrato drenante, mantendo humidade sem encharcar e protegendo do sol forte."
     },
     "sementeira": {
      "dificuldade": 2,
@@ -18627,7 +18627,7 @@
       10,
       11
      ],
-     "nota": "Semeie no outono, ao ar livre ou em abrigo frio, para o inverno quebrar a dormência.",
+     "nota": "Semeie sementes frescas no outono, em recipiente com substrato drenante, ao ar livre ou em abrigo frio. O frio húmido pode ajudar a quebrar a dormência. A germinação pode ser irregular.",
      "fiel_variedade": false
     }
    },
@@ -18635,29 +18635,38 @@
     "estacas",
     "divisao"
    ],
-   "nota_variedade": "A semente não mantém a cor da flor nem a forma da cultivar; use estacas ou mergulhia.",
+   "nota_variedade": "Chaenomeles spp. abrange espécies e híbridos de jardim; confirme a identificação e a cultivar. A semente não garante as características da planta-mãe. Para conservar a cultivar, use estacas ou mergulhia de ramo identificado; rebentos da raiz só de plantas não enxertadas.",
    "divisao": [
     {
      "meses": [
-      2,
-      3
+      3,
+      4
      ],
-     "metodo": "Mergulhia de um ramo baixo, ou separação de rebentos da base que já tenham raízes"
+     "metodo": "Na primavera, se houver rebentos com raízes próprias, separe-os apenas de uma planta não enxertada e replante logo; numa planta enxertada podem pertencer ao porta-enxerto"
+    },
+    {
+     "meses": [
+      9,
+      10,
+      11
+     ],
+     "metodo": "No outono, faça mergulhia de um ramo baixo e flexível, mantendo-o ligado à planta-mãe e o solo húmido; só separe depois de formar boas raízes"
     }
    ],
    "poda": [
     {
      "meses": [
       4,
-      5
+      5,
+      6
      ],
-     "tipo": "Logo depois da floração, retire alguns ramos velhos, cruzados ou mal colocados e encurte os demasiado compridos. Não pode no inverno: cortaria os gomos de flor, que se formam nos ramos do ano anterior"
+     "tipo": "Depois de terminar a floração, pode ligeiramente só se necessário, retirando ramos velhos, cruzados ou mal colocados. Evite a poda de rotina no inverno, que retira gomos de flor. Se quiser colher frutos, conserve os ramos com frutos em formação: a poda depois da floração pode reduzir a colheita desse ano"
     },
     {
      "meses": [
       7
      ],
-     "tipo": "Em plantas encostadas a um muro ou em espaldeira, encurte os rebentos laterais novos a cerca de 5 folhas, para formar esporões de flor"
+     "tipo": "Só nas plantas conduzidas em muro ou espaldeira, faça no verão um ajuste ligeiro dos laterais novos demasiado compridos ou salientes, mantendo a estrutura. Julho é orientativo; evite cortar ramos com frutos se quiser colhê-los"
     }
    ],
    "plantacao": {
@@ -18668,7 +18677,7 @@
      2,
      3
     ],
-    "o_que": "raiz nua ou torrão"
+    "o_que": "planta em raiz nua no repouso ou em torrão, com o solo sem gelo e sem encharcamento"
    },
    "colheita": [
     9,
@@ -18676,12 +18685,24 @@
    ],
    "adubacao": "Use cobertura orgânica afastada da base. Só reforce a adubação se o crescimento ou uma análise indicar necessidade.",
    "rega": "Regue em períodos secos durante a instalação. Depois, só em secas prolongadas.",
-   "floracao": "Flores vermelhas, cor-de-rosa ou brancas no fim do inverno e início da primavera, muitas vezes antes das folhas.",
+   "floracao": "Flores vermelhas, cor-de-rosa ou brancas do fim do inverno à primavera. Alguns híbridos florescem até ao início do verão.",
    "solo": "Pouco exigente; em solos muito calcários as folhas podem amarelecer.",
    "resistencia_geada": "Rústico no solo; as flores precoces podem queimar com geadas tardias.",
    "exposicao": "Sol ou meia-sombra; floresce mais ao sol.",
    "autoctone": false,
-   "toxicidade": "Os frutos crus são duros e muito ácidos: comem-se cozinhados (geleia ou marmelada). Não coma as sementes. Os ramos têm espinhos."
+   "toxicidade": "Use frutos maduros de planta identificada, cozinhados em geleia ou compota; crus são duros, muito ácidos e adstringentes. Retire as sementes antes de preparar e não as coma: contêm toxinas. Os ramos geralmente têm espinhos; use luvas.",
+   "invasora": false,
+   "revisao": {
+    "propagacao.estacas": {"estado":"parcial","data_revisao":"2026-12-16","alcance":{"verificado":["tecnica","texto"],"por_rever":["meses","dificuldade"]},"fontes":[{"titulo":"RHS — Chaenomeles speciosa","url":"https://www.rhs.org.uk/plants/3463/chaenomeles-speciosa/details","seccao":"Propagation","consultado":"2026-12-10","sustenta":["tecnica"]},{"titulo":"RHS — Cuttings: semi-ripe","url":"https://www.rhs.org.uk/propagation/semi-ripe-cuttings","seccao":"When, How e Aftercare","consultado":"2026-12-10","sustenta":["tecnica","texto"]}],"adaptacao_local":{"estado":"provisoria","nota":"Sem validação em Sardoura."}},
+    "propagacao.sementeira": {"estado":"parcial","data_revisao":"2026-12-16","alcance":{"verificado":["tecnica","texto"],"por_rever":["meses","dificuldade"]},"fontes":[{"titulo":"Forestry Commission — Seed manual for ornamental trees and shrubs (1982)","url":"https://cdn.forestresearch.gov.uk/1982/03/fcbu059.pdf","seccao":"PDF pp. 6 e 130, C. japonica","consultado":"2026-12-10","sustenta":["tecnica","texto"]}],"adaptacao_local":{"estado":"provisoria","nota":"Sem validação em Sardoura."}},
+    "divisao": {"estado":"parcial","data_revisao":"2026-12-16","alcance":{"verificado":["tecnica","texto"],"por_rever":["meses"]},"fontes":[{"titulo":"RHS — Chaenomeles japonica","url":"https://www.rhs.org.uk/plants/3461/chaenomeles-japonica/details","seccao":"Propagation","consultado":"2026-12-10","sustenta":["tecnica"]},{"titulo":"RHS — Layering","url":"https://www.rhs.org.uk/propagation/layering","seccao":"Suitable for, When e How","consultado":"2026-12-10","sustenta":["tecnica","texto"]},{"titulo":"RHS — Propagating using suckers","url":"https://www.rhs.org.uk/propagation/suckers","seccao":"Suitable for, When e How","consultado":"2026-12-10","sustenta":["tecnica","texto"]}],"adaptacao_local":{"estado":"provisoria","nota":"Sem validação em Sardoura."}},
+    "poda": {"estado":"parcial","data_revisao":"2026-12-16","alcance":{"verificado":["tecnica","texto"],"por_rever":["meses"]},"fontes":[{"titulo":"RHS — Chaenomeles superba","url":"https://www.rhs.org.uk/plants/209918/chaenomeles-superba/details","seccao":"Descrição e Pruning","consultado":"2026-12-10","sustenta":["tecnica"]},{"titulo":"International Dendrology Society — Chaenomeles","url":"https://www.treesandshrubsonline.org/articles/chaenomeles/","seccao":"Frutos e condução em muro","consultado":"2026-12-10","sustenta":["tecnica","texto"]},{"titulo":"NC State Extension — Chaenomeles speciosa","url":"https://plants.ces.ncsu.edu/plants/chaenomeles-speciosa/","seccao":"Description e Fruit","consultado":"2026-12-10","sustenta":["texto"]}],"adaptacao_local":{"estado":"provisoria","nota":"Sem validação em Sardoura."}},
+    "colheita": {"estado":"parcial","data_revisao":"2026-12-16","alcance":{"verificado":["texto"],"por_rever":["meses"]},"fontes":[{"titulo":"NC State Extension — Chaenomeles speciosa","url":"https://plants.ces.ncsu.edu/plants/chaenomeles-speciosa/","seccao":"Description e Fruit","consultado":"2026-12-10","sustenta":["texto"]},{"titulo":"RHS — Chaenomeles japonica","url":"https://www.rhs.org.uk/plants/3461/chaenomeles-japonica/details","seccao":"Descrição e Potentially harmful","consultado":"2026-12-10","sustenta":["texto"]}],"adaptacao_local":{"estado":"provisoria","nota":"Sem validação em Sardoura."}},
+    "toxicidade": {"estado":"parcial","data_revisao":"2026-12-16","alcance":{"verificado":["texto"],"por_rever":["identificacao"]},"fontes":[{"titulo":"RHS — Chaenomeles speciosa","url":"https://www.rhs.org.uk/plants/3463/chaenomeles-speciosa/details","seccao":"Genus e Potentially harmful","consultado":"2026-12-10","sustenta":["texto"]},{"titulo":"International Dendrology Society — Chaenomeles","url":"https://www.treesandshrubsonline.org/articles/chaenomeles/","seccao":"Frutos e condução em muro","consultado":"2026-12-10","sustenta":["texto"]}],"adaptacao_local":{"estado":"provisoria","nota":"Exemplar por identificar."}},
+    "invasora": {"estado":"confirmado","data_revisao":"2026-12-16","alcance":{"verificado":["estatuto"],"por_rever":[]},"fontes":[{"titulo":"Diário da República — DL 92/2019, texto consolidado","url":"https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2019-124568069","seccao":"Anexo II, Plantas","consultado":"2026-12-16","sustenta":["estatuto"]}],"nota":"Ausência do anexo II. Não autoriza introdução na natureza."},
+    "plantacao": {"estado":"parcial","data_revisao":"2026-12-16","alcance":{"verificado":["tecnica","texto"],"por_rever":["meses"]},"fontes":[{"titulo":"RHS — Trees and shrubs: planting","url":"https://www.rhs.org.uk/plants/types/trees/planting-trees-shrubs","seccao":"When to plant","consultado":"2026-12-10","sustenta":["tecnica","texto"]}],"adaptacao_local":{"estado":"provisoria","nota":"Sem validação em Sardoura."}},
+    "floracao": {"estado":"parcial","data_revisao":"2026-12-16","alcance":{"verificado":["texto"],"por_rever":["meses"]},"fontes":[{"titulo":"RHS — Chaenomeles superba","url":"https://www.rhs.org.uk/plants/209918/chaenomeles-superba/details","seccao":"Descrição e Pruning","consultado":"2026-12-10","sustenta":["texto"]},{"titulo":"UConn Plant Database — Chaenomeles japonica","url":"https://plantdatabase.uconn.edu/detail.php?pid=105","seccao":"Flowers","consultado":"2026-12-10","sustenta":["texto"]}],"adaptacao_local":{"estado":"provisoria","nota":"Sem validação em Sardoura."}}
+   }
   }
  ]
 }
