@@ -113,7 +113,9 @@ if(process.argv.includes('--aplicar')){
  assert(current===original||current===out,'tratamentos.json diverge da base. Não foi alterado.');
  if(current!==out)fs.writeFileSync(file,out);
 }
-const data=f=>JSON.parse(process.env.AGENDA_RONDA_B?git(f,process.env.AGENDA_RONDA_B):read(f));
+const accepted=process.env.AGENDA_RONDA_B||cp.execFileSync('git',['log','-1','--format=%H','-S','Traça-do-buxo: observe também','--',file],{encoding:'utf8'}).trim();
+assert(accepted);
+const data=f=>JSON.parse(git(f,accepted));
 const after=data(file),plants=JSON.parse(git('plantas.json')).plantas,ids=new Set(plants.map(p=>p.id));
 assert.deepEqual(data('plantas.json').plantas.filter(p=>ids.has(p.id)),plants);
 for(const g of after.tratamentos)g.especies=g.especies.filter(id=>ids.has(id));

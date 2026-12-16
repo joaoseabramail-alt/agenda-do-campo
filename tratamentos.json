@@ -160,7 +160,34 @@
       8
      ],
      "tipo": "monitorizacao",
-     "texto": "Bichado (2.ª geração): vigie as armadilhas."
+     "texto": "Bichado: registe as capturas e observe também os frutos. Confirme o risco pelos avisos locais, sem presumir uma geração fixa em agosto.",
+     "revisao": {
+      "estado": "parcial",
+      "data_revisao": "2026-12-16",
+      "alcance": {
+       "verificado": [
+        "texto"
+       ],
+       "por_rever": [
+        "meses"
+       ]
+      },
+      "fontes": [
+       {
+        "titulo": "Entre Douro e Minho 09/2025",
+        "url": "https://agrodigital.ccdr-n.pt/sia/Portals/0/Avisos/Circulares/EntreDouro/Circular%2009%20junho_%202025_%20EAEDM.pdf",
+        "seccao": "Bichado",
+        "consultado": "2026-12-16",
+        "sustenta": [
+         "texto"
+        ]
+       }
+      ],
+      "adaptacao_local": {
+       "estado": "provisoria",
+       "nota": "Meses indicativos, sem validação na parcela em Sardoura."
+      }
+     }
     }
    ]
   },
@@ -294,7 +321,53 @@
       11
      ],
      "tipo": "fitofarmaco",
-     "texto": "Lepra: risco na queda da folha. Se os sintomas, o tempo ou o aviso agrícola indicarem risco, use um produto autorizado para esta cultura (por exemplo, à base de cobre), confirmado no SIFITO, segundo o rótulo."
+     "texto": "Lepra: reveja o histórico de folhas deformadas e os avisos à queda da folha. Confirme se o rótulo abrange o pessegueiro ou a nectarina e esta fase. Só se houver risco, confirme no SIFITO a finalidade para a cultura e o inimigo. Respeite o rótulo, a época e o intervalo de segurança aplicável.",
+     "revisao": {
+      "estado": "parcial",
+      "data_revisao": "2026-12-16",
+      "alcance": {
+       "verificado": [
+        "texto"
+       ],
+       "por_rever": [
+        "meses",
+        "produto"
+       ]
+      },
+      "fontes": [
+       {
+        "titulo": "UC IPM",
+        "url": "https://ipm.ucanr.edu/agriculture/nectarine/peach-leaf-curl/",
+        "seccao": "Peach leaf curl",
+        "consultado": "2026-12-16",
+        "sustenta": [
+         "texto"
+        ]
+       },
+       {
+        "titulo": "DGAV, SIFITO",
+        "url": "https://sifito.dgav.pt/divulgacao/usos",
+        "seccao": "Pessegueiro / Lepra (aut. 2645, filtro Pessegueiro:Lepra, 93 registos)",
+        "consultado": "2026-12-16",
+        "sustenta": [
+         "texto"
+        ]
+       },
+       {
+        "titulo": "DGAV, SIFITO",
+        "url": "https://sifito.dgav.pt/divulgacao/usos",
+        "seccao": "Nectarina / Lepra (aut. 0242, filtro Nectarina:Lepra, 57 registos)",
+        "consultado": "2026-12-16",
+        "sustenta": [
+         "texto"
+        ]
+       }
+      ],
+      "adaptacao_local": {
+       "estado": "provisoria",
+       "nota": "Meses indicativos, sem validação na parcela em Sardoura."
+      }
+     }
     }
    ]
   },
@@ -576,7 +649,44 @@
       11
      ],
      "tipo": "fitofarmaco",
-     "texto": "Cancro bacteriano: risco na queda da folha. Se os sintomas, o tempo ou o aviso agrícola indicarem risco, use um produto autorizado para esta cultura (por exemplo, à base de cobre), confirmado no SIFITO, segundo o rótulo."
+     "texto": "Cancro bacteriano: procure zonas deprimidas de casca morta. À queda da folha, avalie o risco segundo os avisos. Confirme o diagnóstico. Só se houver risco, confirme no SIFITO a finalidade para a cultura e o inimigo. Respeite o rótulo, a época e o intervalo de segurança aplicável.",
+     "revisao": {
+      "estado": "parcial",
+      "data_revisao": "2026-12-16",
+      "alcance": {
+       "verificado": [
+        "texto"
+       ],
+       "por_rever": [
+        "meses",
+        "produto"
+       ]
+      },
+      "fontes": [
+       {
+        "titulo": "RHS",
+        "url": "https://www.rhs.org.uk/disease/bacterial-canker",
+        "seccao": "Bacterial canker, symptoms",
+        "consultado": "2026-12-16",
+        "sustenta": [
+         "texto"
+        ]
+       },
+       {
+        "titulo": "DGAV, SIFITO",
+        "url": "https://sifito.dgav.pt/divulgacao/usos",
+        "seccao": "Cerejeira / Cancro-bacteriano (aut. 2271, filtro Cerejeira:Cancro, 29 registos)",
+        "consultado": "2026-12-16",
+        "sustenta": [
+         "texto"
+        ]
+       }
+      ],
+      "adaptacao_local": {
+       "estado": "provisoria",
+       "nota": "Meses indicativos, sem validação na parcela em Sardoura."
+      }
+     }
     }
    ]
   },
@@ -647,7 +757,44 @@
       10
      ],
      "tipo": "fitofarmaco",
-     "texto": "Crivado: risco na queda da folha. Se os sintomas, o tempo ou o aviso agrícola indicarem risco, use um produto autorizado para esta cultura (por exemplo, à base de cobre), confirmado no SIFITO, segundo o rótulo."
+     "texto": "Crivado: considere o histórico de pequenas manchas que deixam furos nas folhas. À queda da folha, siga os avisos para a amendoeira. Só se houver risco, confirme no SIFITO a finalidade para a cultura e o inimigo. Respeite o rótulo, a época e o intervalo de segurança aplicável.",
+     "revisao": {
+      "estado": "parcial",
+      "data_revisao": "2026-12-16",
+      "alcance": {
+       "verificado": [
+        "texto"
+       ],
+       "por_rever": [
+        "meses",
+        "produto"
+       ]
+      },
+      "fontes": [
+       {
+        "titulo": "INIAV",
+        "url": "https://www.iniav.pt/images/Noticias/manual_de_fruticultura_amendoeira.pdf",
+        "seccao": "Manual de fruticultura, crivado",
+        "consultado": "2026-12-16",
+        "sustenta": [
+         "texto"
+        ]
+       },
+       {
+        "titulo": "DGAV, SIFITO",
+        "url": "https://sifito.dgav.pt/divulgacao/usos",
+        "seccao": "Amendoeira / Crivado (aut. 1797, filtro Amendoeira:Crivado, 54 registos)",
+        "consultado": "2026-12-16",
+        "sustenta": [
+         "texto"
+        ]
+       }
+      ],
+      "adaptacao_local": {
+       "estado": "provisoria",
+       "nota": "Meses indicativos, sem validação na parcela em Sardoura."
+      }
+     }
     }
    ]
   },
@@ -754,7 +901,53 @@
       11
      ],
      "tipo": "fitofarmaco",
-     "texto": "Olho-de-pavão e gafa: risco com as chuvas de outono. Se os sintomas, o tempo ou o aviso agrícola indicarem risco, use um produto autorizado para esta cultura (por exemplo, à base de cobre), confirmado no SIFITO, segundo o rótulo."
+     "texto": "Com as chuvas de outono, avalie separadamente o olho-de-pavão nas folhas e a gafa nos frutos. Uma autorização para uma doença pode não abranger a outra. Atenção à proximidade da colheita. Só se houver risco, confirme no SIFITO a finalidade para a cultura e o inimigo. Respeite o rótulo, a época e o intervalo de segurança aplicável.",
+     "revisao": {
+      "estado": "parcial",
+      "data_revisao": "2026-12-16",
+      "alcance": {
+       "verificado": [
+        "texto"
+       ],
+       "por_rever": [
+        "meses",
+        "produto"
+       ]
+      },
+      "fontes": [
+       {
+        "titulo": "DGAV",
+        "url": "https://snaa.dgav.pt/images/fichas_culturas/ficha_olival.pdf",
+        "seccao": "Olival, 6 e 7",
+        "consultado": "2026-12-16",
+        "sustenta": [
+         "texto"
+        ]
+       },
+       {
+        "titulo": "DGAV, SIFITO",
+        "url": "https://sifito.dgav.pt/divulgacao/usos",
+        "seccao": "Oliveira / Olho-de-pavão (aut. 0106, filtro Oliveira:Olho, 149 registos)",
+        "consultado": "2026-12-16",
+        "sustenta": [
+         "texto"
+        ]
+       },
+       {
+        "titulo": "DGAV, SIFITO",
+        "url": "https://sifito.dgav.pt/divulgacao/usos",
+        "seccao": "Oliveira / Gafa (aut. 1797, filtro Oliveira:Gafa, 65 registos)",
+        "consultado": "2026-12-16",
+        "sustenta": [
+         "texto"
+        ]
+       }
+      ],
+      "adaptacao_local": {
+       "estado": "provisoria",
+       "nota": "Meses indicativos, sem validação na parcela em Sardoura."
+      }
+     }
     }
    ]
   },
@@ -891,7 +1084,43 @@
       8
      ],
      "tipo": "cultural",
-     "texto": "Respeite o intervalo de segurança antes da vindima. Uva de mesa: ensaque os cachos contra vespas e pássaros."
+     "texto": "Antes de colher, confirme o intervalo de segurança de cada tratamento. Na uva de mesa, pode proteger os cachos das aves com sacos de papel.",
+     "revisao": {
+      "estado": "parcial",
+      "data_revisao": "2026-12-16",
+      "alcance": {
+       "verificado": [
+        "texto"
+       ],
+       "por_rever": [
+        "meses"
+       ]
+      },
+      "fontes": [
+       {
+        "titulo": "Avisos do Douro 10/2025",
+        "url": "https://agricultura.ccdr-n.pt/component/phocadownload/category/73-avisos-agricolas?download=846%3Acircular-ead-10-25",
+        "seccao": "Vinha, intervalo de segurança",
+        "consultado": "2026-12-16",
+        "sustenta": [
+         "texto"
+        ]
+       },
+       {
+        "titulo": "Kansas State",
+        "url": "https://hnr.k-state.edu/extension/horticulture-resource-center/horticulture-newsletter/documents/2024/july2024/07152024%20Newsletter%20028.pdf",
+        "seccao": "Protecting grapes from birds",
+        "consultado": "2026-12-16",
+        "sustenta": [
+         "texto"
+        ]
+       }
+      ],
+      "adaptacao_local": {
+       "estado": "provisoria",
+       "nota": "Meses indicativos, sem validação na parcela em Sardoura."
+      }
+     }
     },
     {
      "meses": [
@@ -1348,7 +1577,34 @@
       2
      ],
      "tipo": "cultural",
-     "texto": "Cancro: corte os ramos doentes e desinfete os cortes e a ferramenta; retire-os e destrua-os fora da parcela (enterrar ou compostagem a quente); queimar sobrantes precisa de autorização da câmara ou do ICNF."
+     "texto": "Cancro: assinale ramos suspeitos e peça avaliação. Se for necessária poda sanitária, prefira tempo frio e seco, articulando com a poda de fevereiro e março. Desinfete as ferramentas após cada corte.",
+     "revisao": {
+      "estado": "parcial",
+      "data_revisao": "2026-12-16",
+      "alcance": {
+       "verificado": [
+        "texto"
+       ],
+       "por_rever": [
+        "meses"
+       ]
+      },
+      "fontes": [
+       {
+        "titulo": "CCDR Norte",
+        "url": "https://agrodigital.ccdr-n.pt/Aviso/ImagensDoSiteIcones/PodaCastanheiro/Manual_Poda_de_Castanheiros.pdf",
+        "seccao": "Poda de castanheiros, época e ferramentas",
+        "consultado": "2026-12-16",
+        "sustenta": [
+         "texto"
+        ]
+       }
+      ],
+      "adaptacao_local": {
+       "estado": "provisoria",
+       "nota": "Meses indicativos, sem validação na parcela em Sardoura."
+      }
+     }
     },
     {
      "meses": [
@@ -1405,7 +1661,34 @@
       10
      ],
      "tipo": "cultural",
-     "texto": "Apanhe e destrua ouriços e castanhas bichadas."
+     "texto": "Durante a queda das castanhas, apanhe-as diariamente e separe as perfuradas. A apanha frequente ajuda a limitar danos de gorgulhos.",
+     "revisao": {
+      "estado": "parcial",
+      "data_revisao": "2026-12-16",
+      "alcance": {
+       "verificado": [
+        "texto"
+       ],
+       "por_rever": [
+        "meses"
+       ]
+      },
+      "fontes": [
+       {
+        "titulo": "Purdue",
+        "url": "https://ag.purdue.edu/department/btny/ppdl/potw-dept-folder/2021/chestnut-weevils.html",
+        "seccao": "Chestnut weevils, management",
+        "consultado": "2026-12-16",
+        "sustenta": [
+         "texto"
+        ]
+       }
+      ],
+      "adaptacao_local": {
+       "estado": "provisoria",
+       "nota": "Meses indicativos, sem validação na parcela em Sardoura."
+      }
+     }
     }
    ]
   },
@@ -1719,7 +2002,43 @@
       9
      ],
      "tipo": "monitorizacao",
-     "texto": "Mosca da fruta: armadilhas antes da maturação."
+     "texto": "Mosca-do-Mediterrâneo: acompanhe as capturas em armadilhas à aproximação da maturação. Confirme a presença local com os avisos agrícolas.",
+     "revisao": {
+      "estado": "parcial",
+      "data_revisao": "2026-12-16",
+      "alcance": {
+       "verificado": [
+        "texto"
+       ],
+       "por_rever": [
+        "meses"
+       ]
+      },
+      "fontes": [
+       {
+        "titulo": "USDA APHIS",
+        "url": "https://direct.aphis.usda.gov/sites/default/files/medfly-host-list.pdf",
+        "seccao": "Medfly host list, Acca sellowiana",
+        "consultado": "2026-12-16",
+        "sustenta": [
+         "texto"
+        ]
+       },
+       {
+        "titulo": "Entre Douro e Minho 15/2024",
+        "url": "https://agrodigital.ccdr-n.pt/sia/Portals/0/Avisos/Circulares/EntreDouro/CIRC_15_2024_EAEDM.pdf",
+        "seccao": "Ceratitis capitata",
+        "consultado": "2026-12-16",
+        "sustenta": [
+         "texto"
+        ]
+       }
+      ],
+      "adaptacao_local": {
+       "estado": "provisoria",
+       "nota": "Meses indicativos, sem validação na parcela em Sardoura."
+      }
+     }
     }
    ]
   },
@@ -2452,7 +2771,53 @@
       8
      ],
      "tipo": "fitofarmaco",
-     "texto": "Oídio: manchas brancas nas folhas. Se os sintomas, o tempo ou o aviso agrícola indicarem risco, use um produto autorizado para esta cultura, confirmado no SIFITO, segundo o rótulo."
+     "texto": "Oídio: procure manchas brancas pulverulentas nas duas faces das folhas. Identifique a curgete ou o tipo exato de abóbora. A autorização não se estende automaticamente a todas as abóboras. Só se houver risco, confirme no SIFITO a finalidade para a cultura e o inimigo. Respeite o rótulo, a época e o intervalo de segurança aplicável.",
+     "revisao": {
+      "estado": "parcial",
+      "data_revisao": "2026-12-16",
+      "alcance": {
+       "verificado": [
+        "texto"
+       ],
+       "por_rever": [
+        "meses",
+        "produto"
+       ]
+      },
+      "fontes": [
+       {
+        "titulo": "UMN",
+        "url": "https://extension.umn.edu/agriculture/specialty-crops/vegetable-farming/disease-management/powdery-mildew-of-cucurbits",
+        "seccao": "Powdery mildew of cucurbits",
+        "consultado": "2026-12-16",
+        "sustenta": [
+         "texto"
+        ]
+       },
+       {
+        "titulo": "DGAV, SIFITO",
+        "url": "https://sifito.dgav.pt/divulgacao/usos",
+        "seccao": "Abóbora (abóbora-almiscarada, abóbora-manteiga) / Oídio (aut. 2242, filtro Abóbora:Oídio, 404 registos)",
+        "consultado": "2026-12-16",
+        "sustenta": [
+         "texto"
+        ]
+       },
+       {
+        "titulo": "DGAV, SIFITO",
+        "url": "https://sifito.dgav.pt/divulgacao/usos",
+        "seccao": "Aboborinha (=\"courgette\") / Oídio (aut. 1013, filtro Courgette:Oídio, 149 registos)",
+        "consultado": "2026-12-16",
+        "sustenta": [
+         "texto"
+        ]
+       }
+      ],
+      "adaptacao_local": {
+       "estado": "provisoria",
+       "nota": "Meses indicativos, sem validação na parcela em Sardoura."
+      }
+     }
     }
    ]
   },
@@ -2478,7 +2843,62 @@
       8
      ],
      "tipo": "fitofarmaco",
-     "texto": "Oídio: manchas brancas nas folhas. Se os sintomas, o tempo ou o aviso agrícola indicarem risco, use um produto autorizado para esta cultura, confirmado no SIFITO, segundo o rótulo."
+     "texto": "Oídio: examine as duas faces das folhas à procura de manchas brancas pulverulentas. Verifique a cultura exata, pois melancia, meloeiro e pepino podem ter usos diferentes. Só se houver risco, confirme no SIFITO a finalidade para a cultura e o inimigo. Respeite o rótulo, a época e o intervalo de segurança aplicável.",
+     "revisao": {
+      "estado": "parcial",
+      "data_revisao": "2026-12-16",
+      "alcance": {
+       "verificado": [
+        "texto"
+       ],
+       "por_rever": [
+        "meses",
+        "produto"
+       ]
+      },
+      "fontes": [
+       {
+        "titulo": "UMN",
+        "url": "https://extension.umn.edu/agriculture/specialty-crops/vegetable-farming/disease-management/powdery-mildew-of-cucurbits",
+        "seccao": "Powdery mildew of cucurbits",
+        "consultado": "2026-12-16",
+        "sustenta": [
+         "texto"
+        ]
+       },
+       {
+        "titulo": "DGAV, SIFITO",
+        "url": "https://sifito.dgav.pt/divulgacao/usos",
+        "seccao": "Melancia / Oídio (aut. 1676, filtro Melancia:Oídio, 123 registos)",
+        "consultado": "2026-12-16",
+        "sustenta": [
+         "texto"
+        ]
+       },
+       {
+        "titulo": "DGAV, SIFITO",
+        "url": "https://sifito.dgav.pt/divulgacao/usos",
+        "seccao": "Meloeiro / Oídio (aut. 0106, filtro Meloeiro:Oídio, 165 registos)",
+        "consultado": "2026-12-16",
+        "sustenta": [
+         "texto"
+        ]
+       },
+       {
+        "titulo": "DGAV, SIFITO",
+        "url": "https://sifito.dgav.pt/divulgacao/usos",
+        "seccao": "Pepino / Oídio (aut. 1013, filtro Pepino:Oídio, 188 registos)",
+        "consultado": "2026-12-16",
+        "sustenta": [
+         "texto"
+        ]
+       }
+      ],
+      "adaptacao_local": {
+       "estado": "provisoria",
+       "nota": "Meses indicativos, sem validação na parcela em Sardoura."
+      }
+     }
     }
    ]
   },
@@ -3332,7 +3752,34 @@
       2
      ],
      "tipo": "cultural",
-     "texto": "Processionária: corte os ninhos (bolsas brancas) com luvas, máscara e óculos; os pelos são muito irritantes. Retire-os e destrua-os fora da parcela (enterrar ou compostagem a quente); queimar sobrantes precisa de autorização da câmara ou do ICNF."
+     "texto": "Processionária: observe os ninhos brancos à distância. Afaste pessoas e animais. Os pelos são urticantes. Não manipule ninhos ou lagartas. Recorra a assistência especializada.",
+     "revisao": {
+      "estado": "parcial",
+      "data_revisao": "2026-12-16",
+      "alcance": {
+       "verificado": [
+        "texto"
+       ],
+       "por_rever": [
+        "meses"
+       ]
+      },
+      "fontes": [
+       {
+        "titulo": "ICNF",
+        "url": "https://www.icnf.pt/api/file/doc/412f00324c90eb6c",
+        "seccao": "Processionária, outono e inverno",
+        "consultado": "2026-12-16",
+        "sustenta": [
+         "texto"
+        ]
+       }
+      ],
+      "adaptacao_local": {
+       "estado": "provisoria",
+       "nota": "Meses indicativos, sem validação na parcela em Sardoura."
+      }
+     }
     },
     {
      "meses": [
@@ -3373,10 +3820,57 @@
     },
     {
      "meses": [
+      9,
       10
      ],
      "tipo": "fitofarmaco",
-     "texto": "Processionária: lagartas jovens. Se os sintomas, o tempo ou o aviso agrícola indicarem risco, use um produto autorizado para esta cultura (por exemplo, Bacillus thuringiensis), confirmado no SIFITO, segundo o rótulo."
+     "texto": "Processionária: confirme com um técnico se há lagartas nos primeiros estádios e se é necessário intervir. Não toque nas lagartas. Distinga pinheiro-manso e pinheiro-bravo. Só se houver risco, confirme no SIFITO a finalidade para a cultura e o inimigo. Respeite o rótulo, a época e o intervalo de segurança aplicável.",
+     "revisao": {
+      "estado": "parcial",
+      "data_revisao": "2026-12-16",
+      "alcance": {
+       "verificado": [
+        "texto"
+       ],
+       "por_rever": [
+        "meses",
+        "produto"
+       ]
+      },
+      "fontes": [
+       {
+        "titulo": "ICNF",
+        "url": "https://www.icnf.pt/api/file/doc/412f00324c90eb6c",
+        "seccao": "Processionária, outono e inverno",
+        "consultado": "2026-12-16",
+        "sustenta": [
+         "texto"
+        ]
+       },
+       {
+        "titulo": "DGAV, SIFITO",
+        "url": "https://sifito.dgav.pt/divulgacao/usos",
+        "seccao": "Pinheiro-bravo / Processionária-do-pinheiro (aut. 0172, filtro Pinheiro:Processionária, 20 registos)",
+        "consultado": "2026-12-16",
+        "sustenta": [
+         "texto"
+        ]
+       },
+       {
+        "titulo": "DGAV, SIFITO",
+        "url": "https://sifito.dgav.pt/divulgacao/usos",
+        "seccao": "Pinheiro-manso / Processionária-do-pinheiro (aut. 0173, filtro Pinheiro:Processionária, 20 registos)",
+        "consultado": "2026-12-16",
+        "sustenta": [
+         "texto"
+        ]
+       }
+      ],
+      "adaptacao_local": {
+       "estado": "provisoria",
+       "nota": "Meses indicativos, sem validação na parcela em Sardoura."
+      }
+     }
     },
     {
      "meses": [
@@ -3525,7 +4019,43 @@
       2
      ],
      "tipo": "cultural",
-     "texto": "Retire árvores mortas; não mova terra de zonas afetadas."
+     "texto": "Amieiro: procure escorrências escuras ou ferruginosas na base do tronco. Evite transportar lama entre locais. Limpe calçado e equipamentos. Peça diagnóstico antes de decidir o abate.",
+     "revisao": {
+      "estado": "parcial",
+      "data_revisao": "2026-12-16",
+      "alcance": {
+       "verificado": [
+        "texto"
+       ],
+       "por_rever": [
+        "meses"
+       ]
+      },
+      "fontes": [
+       {
+        "titulo": "Forest Research",
+        "url": "https://www.forestresearch.gov.uk/tools-and-resources/pests-and-diseases/database/phytophthora-disease-of-alder-phytophthora-alni/",
+        "seccao": "Phytophthora of alder, symptoms",
+        "consultado": "2026-12-16",
+        "sustenta": [
+         "texto"
+        ]
+       },
+       {
+        "titulo": "Forest Research",
+        "url": "https://www.forestresearch.gov.uk/climate-change/risks/pests-and-diseases/biosecurity/",
+        "seccao": "Biosecurity, cleaning",
+        "consultado": "2026-12-16",
+        "sustenta": [
+         "texto"
+        ]
+       }
+      ],
+      "adaptacao_local": {
+       "estado": "provisoria",
+       "nota": "Meses indicativos, sem validação na parcela em Sardoura."
+      }
+     }
     }
    ]
   },
@@ -3550,7 +4080,34 @@
       11
      ],
      "tipo": "cultural",
-     "texto": "Antracnose: recolha as folhas caídas e destrua-os fora da parcela (enterrar ou compostagem a quente); queimar sobrantes precisa de autorização da câmara ou do ICNF."
+     "texto": "Antracnose: recolha as folhas caídas e encaminhe-as para eliminação adequada. Evite deixar folhas doentes sob a copa.",
+     "revisao": {
+      "estado": "parcial",
+      "data_revisao": "2026-12-16",
+      "alcance": {
+       "verificado": [
+        "texto"
+       ],
+       "por_rever": [
+        "meses"
+       ]
+      },
+      "fontes": [
+       {
+        "titulo": "UC IPM",
+        "url": "https://ipm.ucanr.edu/home-and-landscape/anthracnose-diseases/",
+        "seccao": "Anthracnose, management",
+        "consultado": "2026-12-16",
+        "sustenta": [
+         "texto"
+        ]
+       }
+      ],
+      "adaptacao_local": {
+       "estado": "provisoria",
+       "nota": "Meses indicativos, sem validação na parcela em Sardoura."
+      }
+     }
     }
    ]
   },
@@ -3768,7 +4325,34 @@
       8
      ],
      "tipo": "cultural",
-     "texto": "Ácaros: pulverize as folhas com água."
+     "texto": "Ácaros: observe o verso das folhas com uma lupa. Se confirmar ácaros e a planta tolerar, lave a página inferior com água. Evite défice de água no solo.",
+     "revisao": {
+      "estado": "parcial",
+      "data_revisao": "2026-12-16",
+      "alcance": {
+       "verificado": [
+        "texto"
+       ],
+       "por_rever": [
+        "meses"
+       ]
+      },
+      "fontes": [
+       {
+        "titulo": "UC IPM",
+        "url": "https://ipm.ucanr.edu/home-and-landscape/spider-mites/",
+        "seccao": "Spider mites, identification",
+        "consultado": "2026-12-16",
+        "sustenta": [
+         "texto"
+        ]
+       }
+      ],
+      "adaptacao_local": {
+       "estado": "provisoria",
+       "nota": "Meses indicativos, sem validação na parcela em Sardoura."
+      }
+     }
     }
    ]
   },
@@ -4331,7 +4915,34 @@
       12
      ],
      "tipo": "cultural",
-     "texto": "Quando a incidência for elevada, recolha as folhas caídas mais afetadas e regue junto ao solo se for necessário."
+     "texto": "Manchas do medronheiro: recolha as folhas afetadas e as caídas junto à base. Vigie a secagem dos ramos.",
+     "revisao": {
+      "estado": "parcial",
+      "data_revisao": "2026-12-16",
+      "alcance": {
+       "verificado": [
+        "texto"
+       ],
+       "por_rever": [
+        "meses"
+       ]
+      },
+      "fontes": [
+       {
+        "titulo": "RHS",
+        "url": "https://www.rhs.org.uk/disease/arbutus-leaf-spots",
+        "seccao": "Arbutus leaf spots, control",
+        "consultado": "2026-12-16",
+        "sustenta": [
+         "texto"
+        ]
+       }
+      ],
+      "adaptacao_local": {
+       "estado": "provisoria",
+       "nota": "Meses indicativos, sem validação na parcela em Sardoura."
+      }
+     }
     }
    ]
   },
@@ -4758,7 +5369,43 @@
       11
      ],
      "tipo": "monitorizacao",
-     "texto": "Da emergência às primeiras folhas verdadeiras, procure pequenos furos redondos e observe se há besouros pequenos que saltam ao aproximar-se."
+     "texto": "Álticas: examine as primeiras folhas. Procure pequenos furos e besouros que saltam quando perturbados.",
+     "revisao": {
+      "estado": "parcial",
+      "data_revisao": "2026-12-16",
+      "alcance": {
+       "verificado": [
+        "texto"
+       ],
+       "por_rever": [
+        "meses"
+       ]
+      },
+      "fontes": [
+       {
+        "titulo": "UMN",
+        "url": "https://extension.umn.edu/garden-and-home/yard-and-garden/yard-and-garden-insects/flea-beetles",
+        "seccao": "Flea beetles, damage and row covers",
+        "consultado": "2026-12-16",
+        "sustenta": [
+         "texto"
+        ]
+       },
+       {
+        "titulo": "RHS",
+        "url": "https://www.rhs.org.uk/biodiversity/flea-beetles-on-brassicas-and-allied-plants",
+        "seccao": "Flea beetles on brassicas, control",
+        "consultado": "2026-12-16",
+        "sustenta": [
+         "texto"
+        ]
+       }
+      ],
+      "adaptacao_local": {
+       "estado": "provisoria",
+       "nota": "Meses indicativos, sem validação na parcela em Sardoura."
+      }
+     }
     },
     {
      "meses": [
@@ -4769,7 +5416,43 @@
       11
      ],
      "tipo": "cultural",
-     "texto": "Em parcelas com histórico de ataque, instale rede fina logo após a sementeira, com os bordos fechados e espaço para a cultura crescer."
+     "texto": "Em canteiro com rotação, proteja as plântulas com rede anti-insetos desde a emergência. Verifique se há insetos sob a rede.",
+     "revisao": {
+      "estado": "parcial",
+      "data_revisao": "2026-12-16",
+      "alcance": {
+       "verificado": [
+        "texto"
+       ],
+       "por_rever": [
+        "meses"
+       ]
+      },
+      "fontes": [
+       {
+        "titulo": "UMN",
+        "url": "https://extension.umn.edu/garden-and-home/yard-and-garden/yard-and-garden-insects/flea-beetles",
+        "seccao": "Flea beetles, damage and row covers",
+        "consultado": "2026-12-16",
+        "sustenta": [
+         "texto"
+        ]
+       },
+       {
+        "titulo": "RHS",
+        "url": "https://www.rhs.org.uk/biodiversity/flea-beetles-on-brassicas-and-allied-plants",
+        "seccao": "Flea beetles on brassicas, control",
+        "consultado": "2026-12-16",
+        "sustenta": [
+         "texto"
+        ]
+       }
+      ],
+      "adaptacao_local": {
+       "estado": "provisoria",
+       "nota": "Meses indicativos, sem validação na parcela em Sardoura."
+      }
+     }
     }
    ]
   },
