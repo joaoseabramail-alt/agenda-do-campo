@@ -160,6 +160,45 @@
       "estado": "provisoria",
       "nota": "Meses indicativos para Sardoura, sem validação local. Ajustar ao estado vegetativo."
      }
+    },
+    "plantacao": {
+     "estado": "parcial",
+     "data_revisao": "2026-12-17",
+     "alcance": {
+      "verificado": [
+       "tecnica",
+       "texto"
+      ],
+      "por_rever": [
+       "meses"
+      ]
+     },
+     "fontes": [
+      {
+       "titulo": "RHS — plums",
+       "seccao": "Planting",
+       "url": "https://www.rhs.org.uk/fruit/plums/grow-your-own",
+       "consultado": "2026-12-17",
+       "sustenta": [
+        "tecnica",
+        "texto"
+       ]
+      },
+      {
+       "titulo": "Jardins — Como plantar com raiz nua",
+       "seccao": "Época e solo",
+       "url": "https://revistajardins.pt/jardinagem/tarefas-de-jardinagem/como-plantar-com-raiz-nua/",
+       "consultado": "2026-12-17",
+       "sustenta": [
+        "tecnica",
+        "texto"
+       ]
+      }
+     ],
+     "adaptacao_local": {
+      "estado": "provisoria",
+      "nota": "Janela indicativa para Sardoura. Ajuste à variedade, à drenagem da parcela e ao risco de geada."
+     }
     }
    }
   },
@@ -227,10 +266,8 @@
    ],
    "plantacao": {
     "meses": [
-     11,
-     12,
-     1,
-     2
+     2,
+     3
     ],
     "o_que": "raiz nua ou torrão"
    },
@@ -248,8 +285,8 @@
      "12": "No repouso e em tempo seco, limite a poda de manutenção ao necessário, ajustando-a à idade e à condução. Retire madeira doente e desinfete as ferramentas. Se houver doença do chumbo, prefira a poda de verão; fevereiro não garante que a árvore ainda esteja em repouso."
     },
     "plantar": {
-     "1": "Raiz nua, a meia-encosta e ao sol; evite os fundos de vale, onde a geada assenta.",
-     "12": "Raiz nua, em local soalheiro e abrigado das geadas de fevereiro. Em Sardoura, a meia-encosta, nunca no fundo do vale."
+     "2": "Com risco de geadas de inverno, prefira o fim do inverno. Plante de raiz nua apenas antes da rebentação, sem geada nem encharcamento.",
+     "3": "Com risco de geadas de inverno, prefira o fim do inverno. Plante de raiz nua apenas antes da rebentação, sem geada nem encharcamento."
     },
     "enx": {
      "2": "Em viveiro protegido, garfo à inglesa com lingueta em porta-enxerto jovem ainda dormente.",
@@ -369,6 +406,45 @@
       "nota": "Sem validação em Sardoura. O estado da planta e as condições do local prevalecem sobre o mês."
      },
      "nota": "Das et al. estudaram fevereiro e março sob proteção. A Andaluzia documenta o escudo de julho a setembro. Mantém-se o intervalo mais curto."
+    },
+    "plantacao": {
+     "estado": "parcial",
+     "data_revisao": "2026-12-17",
+     "alcance": {
+      "verificado": [
+       "tecnica",
+       "texto"
+      ],
+      "por_rever": [
+       "meses"
+      ]
+     },
+     "fontes": [
+      {
+       "titulo": "CNCFS — Amendoeira",
+       "seccao": "4.4 Execução da plantação",
+       "url": "https://cncfs.pt/sites/default/files/documentos/2024-04/amendoeiraproducao.pdf",
+       "consultado": "2026-12-17",
+       "sustenta": [
+        "tecnica",
+        "texto"
+       ]
+      },
+      {
+       "titulo": "Jardins — Como plantar com raiz nua",
+       "seccao": "Época e solo",
+       "url": "https://revistajardins.pt/jardinagem/tarefas-de-jardinagem/como-plantar-com-raiz-nua/",
+       "consultado": "2026-12-17",
+       "sustenta": [
+        "tecnica",
+        "texto"
+       ]
+      }
+     ],
+     "adaptacao_local": {
+      "estado": "provisoria",
+      "nota": "Janela indicativa para Sardoura. Ajuste à variedade, à drenagem da parcela e ao risco de geada."
+     }
     }
    }
   },
@@ -553,6 +629,45 @@
       "estado": "provisoria",
       "nota": "Meses indicativos para Sardoura, sem validação local. Ajustar ao estado vegetativo."
      }
+    },
+    "plantacao": {
+     "estado": "parcial",
+     "data_revisao": "2026-12-17",
+     "alcance": {
+      "verificado": [
+       "tecnica",
+       "texto"
+      ],
+      "por_rever": [
+       "meses"
+      ]
+     },
+     "fontes": [
+      {
+       "titulo": "RHS — mulberries",
+       "seccao": "Planting",
+       "url": "https://www.rhs.org.uk/fruit/mulberries/grow-your-own",
+       "consultado": "2026-12-17",
+       "sustenta": [
+        "tecnica",
+        "texto"
+       ]
+      },
+      {
+       "titulo": "Jardins — Como plantar com raiz nua",
+       "seccao": "Época e solo",
+       "url": "https://revistajardins.pt/jardinagem/tarefas-de-jardinagem/como-plantar-com-raiz-nua/",
+       "consultado": "2026-12-17",
+       "sustenta": [
+        "tecnica",
+        "texto"
+       ]
+      }
+     ],
+     "adaptacao_local": {
+      "estado": "provisoria",
+      "nota": "Janela indicativa para Sardoura. Ajuste à variedade, à drenagem da parcela e ao risco de geada."
+     }
     }
    }
   },
@@ -655,9 +770,10 @@
    "toxicidade": null,
    "notas": {
     "plantar": {
-     "1": "Raiz nua; plante pelo menos duas variedades para polinizar.",
-     "2": "Raiz nua; plante pelo menos duas variedades para polinizar.",
-     "11": "Raiz nua; plante pelo menos duas variedades para polinizar."
+     "1": "Escolha variedades compatíveis com floração coincidente para assegurar a polinização cruzada.",
+     "2": "Escolha variedades compatíveis com floração coincidente para assegurar a polinização cruzada.",
+     "11": "Escolha variedades compatíveis com floração coincidente para assegurar a polinização cruzada.",
+     "12": "Escolha variedades compatíveis com floração coincidente para assegurar a polinização cruzada."
     },
     "enx": {
      "4": "Em anos quentes, estas condições podem ocorrer a partir de meados de abril.",
@@ -779,6 +895,45 @@
       "estado": "provisoria",
       "nota": "Meses indicativos para Sardoura, sem validação local. Ajustar ao estado vegetativo."
      }
+    },
+    "plantacao": {
+     "estado": "parcial",
+     "data_revisao": "2026-12-17",
+     "alcance": {
+      "verificado": [
+       "tecnica",
+       "texto"
+      ],
+      "por_rever": [
+       "meses"
+      ]
+     },
+     "fontes": [
+      {
+       "titulo": "RHS — cobnuts-filberts",
+       "seccao": "Planting time / Cultivation",
+       "url": "https://www.rhs.org.uk/nuts/cobnuts-filberts",
+       "consultado": "2026-12-17",
+       "sustenta": [
+        "tecnica",
+        "texto"
+       ]
+      },
+      {
+       "titulo": "Jardins — Como plantar com raiz nua",
+       "seccao": "Época e solo",
+       "url": "https://revistajardins.pt/jardinagem/tarefas-de-jardinagem/como-plantar-com-raiz-nua/",
+       "consultado": "2026-12-17",
+       "sustenta": [
+        "tecnica",
+        "texto"
+       ]
+      }
+     ],
+     "adaptacao_local": {
+      "estado": "provisoria",
+      "nota": "Janela indicativa para Sardoura. Ajuste à variedade, à drenagem da parcela e ao risco de geada."
+     }
     }
    }
   },
@@ -870,6 +1025,12 @@
      "6": "Em Castanea sativa, borbulha em T de gomo ativo, se a casca descolar.",
      "8": "Borbulha em T de olho dormente, se a casca descolar facilmente. O gomo deverá rebentar na primavera seguinte.",
      "9": "Borbulha em T de olho dormente, se a casca descolar facilmente. O gomo deverá rebentar na primavera seguinte."
+    },
+    "plantar": {
+     "1": "Privilegie solo profundo, solto e bem drenado. Evite zonas onde a água estagne.",
+     "2": "Privilegie solo profundo, solto e bem drenado. Evite zonas onde a água estagne.",
+     "11": "Privilegie solo profundo, solto e bem drenado. Evite zonas onde a água estagne.",
+     "12": "Privilegie solo profundo, solto e bem drenado. Evite zonas onde a água estagne."
     }
    },
    "metodo_recomendado": [
@@ -989,6 +1150,45 @@
       "nota": "Meses de referência fora de Sardoura. Ajuste ao estado da planta e ao tempo local."
      },
      "nota": "Sousa sustenta março, coroa em abril e maio e borbulha ativa em junho. Galiza sustenta a flauta em maio. Bizkaia sustenta o escudo em agosto e setembro."
+    },
+    "plantacao": {
+     "estado": "parcial",
+     "data_revisao": "2026-12-17",
+     "alcance": {
+      "verificado": [
+       "tecnica",
+       "texto"
+      ],
+      "por_rever": [
+       "meses"
+      ]
+     },
+     "fontes": [
+      {
+       "titulo": "INIAV — Castanheiro",
+       "seccao": "Instalação do souto",
+       "url": "https://www.iniav.pt/images/Noticias/manual_de_fruticultura_castanheiro.pdf",
+       "consultado": "2026-12-17",
+       "sustenta": [
+        "tecnica",
+        "texto"
+       ]
+      },
+      {
+       "titulo": "Jardins — Como plantar com raiz nua",
+       "seccao": "Época e solo",
+       "url": "https://revistajardins.pt/jardinagem/tarefas-de-jardinagem/como-plantar-com-raiz-nua/",
+       "consultado": "2026-12-17",
+       "sustenta": [
+        "tecnica",
+        "texto"
+       ]
+      }
+     ],
+     "adaptacao_local": {
+      "estado": "provisoria",
+      "nota": "Janela indicativa para Sardoura. Ajuste à variedade, à drenagem da parcela e ao risco de geada."
+     }
     }
    }
   },
@@ -1134,6 +1334,45 @@
       "nota": "Meses de referência fora de Sardoura. Ajuste ao estado da planta e ao tempo local."
      },
      "nota": "Oregon indica fim de março. Bizkaia, CEREZO, inclui abril e escudo em agosto. Fevereiro só indicava recolha, não execução."
+    },
+    "plantacao": {
+     "estado": "parcial",
+     "data_revisao": "2026-12-17",
+     "alcance": {
+      "verificado": [
+       "tecnica",
+       "texto"
+      ],
+      "por_rever": [
+       "meses"
+      ]
+     },
+     "fontes": [
+      {
+       "titulo": "RHS — cherries",
+       "seccao": "Planting",
+       "url": "https://www.rhs.org.uk/fruit/cherries/grow-your-own",
+       "consultado": "2026-12-17",
+       "sustenta": [
+        "tecnica",
+        "texto"
+       ]
+      },
+      {
+       "titulo": "Jardins — Como plantar com raiz nua",
+       "seccao": "Época e solo",
+       "url": "https://revistajardins.pt/jardinagem/tarefas-de-jardinagem/como-plantar-com-raiz-nua/",
+       "consultado": "2026-12-17",
+       "sustenta": [
+        "tecnica",
+        "texto"
+       ]
+      }
+     ],
+     "adaptacao_local": {
+      "estado": "provisoria",
+      "nota": "Janela indicativa para Sardoura. Ajuste à variedade, à drenagem da parcela e ao risco de geada."
+     }
     }
    }
   },
@@ -1845,6 +2084,45 @@
       "nota": "Sem validação em Sardoura. O estado da planta e as condições do local prevalecem sobre o mês."
      },
      "nota": "Ensaio de viveiro protegido com damasqueiro. Agosto está no intervalo julho–agosto. Não extrapolar o garfo para árvores adultas no campo."
+    },
+    "plantacao": {
+     "estado": "parcial",
+     "data_revisao": "2026-12-17",
+     "alcance": {
+      "verificado": [
+       "tecnica",
+       "texto"
+      ],
+      "por_rever": [
+       "meses"
+      ]
+     },
+     "fontes": [
+      {
+       "titulo": "RHS — apricots",
+       "seccao": "Planting",
+       "url": "https://www.rhs.org.uk/fruit/apricots/grow-your-own",
+       "consultado": "2026-12-17",
+       "sustenta": [
+        "tecnica",
+        "texto"
+       ]
+      },
+      {
+       "titulo": "Jardins — Como plantar com raiz nua",
+       "seccao": "Época e solo",
+       "url": "https://revistajardins.pt/jardinagem/tarefas-de-jardinagem/como-plantar-com-raiz-nua/",
+       "consultado": "2026-12-17",
+       "sustenta": [
+        "tecnica",
+        "texto"
+       ]
+      }
+     ],
+     "adaptacao_local": {
+      "estado": "provisoria",
+      "nota": "Janela indicativa para Sardoura. Ajuste à variedade, à drenagem da parcela e ao risco de geada."
+     }
     }
    }
   },
@@ -2280,8 +2558,7 @@
     "meses": [
      11,
      12,
-     1,
-     2
+     1
     ],
     "o_que": "raiz nua ou torrão"
    },
@@ -2296,6 +2573,11 @@
    "notas": {
     "alp": {
      "3": "Pode iniciar a alporquia quando a planta retomar o crescimento e passar o risco de geadas fortes."
+    },
+    "plantar": {
+     "1": "Procure terminar a plantação cerca de um mês antes do abrolhamento previsto na parcela.",
+     "11": "Procure terminar a plantação cerca de um mês antes do abrolhamento previsto na parcela.",
+     "12": "Procure terminar a plantação cerca de um mês antes do abrolhamento previsto na parcela."
     }
    },
    "metodo_recomendado": [
@@ -2423,6 +2705,45 @@
      "adaptacao_local": {
       "estado": "provisoria",
       "nota": "Meses indicativos para Sardoura, sem validação local. Ajustar ao estado vegetativo."
+     }
+    },
+    "plantacao": {
+     "estado": "parcial",
+     "data_revisao": "2026-12-17",
+     "alcance": {
+      "verificado": [
+       "tecnica",
+       "texto"
+      ],
+      "por_rever": [
+       "meses"
+      ]
+     },
+     "fontes": [
+      {
+       "titulo": "Manual da Figueira",
+       "seccao": "Plantação",
+       "url": "https://fenix.isa.ulisboa.pt/downloadFile/844497944593242/Manual%20da_Figueira.pdf",
+       "consultado": "2026-12-17",
+       "sustenta": [
+        "tecnica",
+        "texto"
+       ]
+      },
+      {
+       "titulo": "Jardins — Como plantar com raiz nua",
+       "seccao": "Época e solo",
+       "url": "https://revistajardins.pt/jardinagem/tarefas-de-jardinagem/como-plantar-com-raiz-nua/",
+       "consultado": "2026-12-17",
+       "sustenta": [
+        "tecnica",
+        "texto"
+       ]
+      }
+     ],
+     "adaptacao_local": {
+      "estado": "provisoria",
+      "nota": "Janela indicativa para Sardoura. Ajuste à variedade, à drenagem da parcela e ao risco de geada."
      }
     }
    }
@@ -2620,6 +2941,45 @@
       "nota": "Meses de referência fora de Sardoura. Ajuste ao estado da planta e ao tempo local."
      },
      "nota": "Fevereiro refere-se ao viveiro em repouso na UGA. Bizkaia, MANZANO, sustenta março, coroa em abril e escudo em agosto e setembro."
+    },
+    "plantacao": {
+     "estado": "parcial",
+     "data_revisao": "2026-12-17",
+     "alcance": {
+      "verificado": [
+       "tecnica",
+       "texto"
+      ],
+      "por_rever": [
+       "meses"
+      ]
+     },
+     "fontes": [
+      {
+       "titulo": "RHS — apples",
+       "seccao": "Planting",
+       "url": "https://www.rhs.org.uk/fruit/apples/grow-your-own",
+       "consultado": "2026-12-17",
+       "sustenta": [
+        "tecnica",
+        "texto"
+       ]
+      },
+      {
+       "titulo": "Jardins — Como plantar com raiz nua",
+       "seccao": "Época e solo",
+       "url": "https://revistajardins.pt/jardinagem/tarefas-de-jardinagem/como-plantar-com-raiz-nua/",
+       "consultado": "2026-12-17",
+       "sustenta": [
+        "tecnica",
+        "texto"
+       ]
+      }
+     ],
+     "adaptacao_local": {
+      "estado": "provisoria",
+      "nota": "Janela indicativa para Sardoura. Ajuste à variedade, à drenagem da parcela e ao risco de geada."
+     }
     }
    }
   },
@@ -2815,6 +3175,45 @@
      "adaptacao_local": {
       "estado": "provisoria",
       "nota": "Meses indicativos para Sardoura, sem validação local. Ajustar ao estado vegetativo."
+     }
+    },
+    "plantacao": {
+     "estado": "parcial",
+     "data_revisao": "2026-12-17",
+     "alcance": {
+      "verificado": [
+       "tecnica",
+       "texto"
+      ],
+      "por_rever": [
+       "meses"
+      ]
+     },
+     "fontes": [
+      {
+       "titulo": "RHS — quince",
+       "seccao": "Planting",
+       "url": "https://www.rhs.org.uk/fruit/quince/grow-your-own",
+       "consultado": "2026-12-17",
+       "sustenta": [
+        "tecnica",
+        "texto"
+       ]
+      },
+      {
+       "titulo": "Jardins — Como plantar com raiz nua",
+       "seccao": "Época e solo",
+       "url": "https://revistajardins.pt/jardinagem/tarefas-de-jardinagem/como-plantar-com-raiz-nua/",
+       "consultado": "2026-12-17",
+       "sustenta": [
+        "tecnica",
+        "texto"
+       ]
+      }
+     ],
+     "adaptacao_local": {
+      "estado": "provisoria",
+      "nota": "Janela indicativa para Sardoura. Ajuste à variedade, à drenagem da parcela e ao risco de geada."
      }
     }
    }
@@ -3078,6 +3477,45 @@
       "nota": "Meses de referência fora de Sardoura. Ajuste ao estado da planta e ao tempo local."
      },
      "nota": "UGA, viveiro na Geórgia. Janela conservadora para garfo à inglesa e olho dormente."
+    },
+    "plantacao": {
+     "estado": "parcial",
+     "data_revisao": "2026-12-17",
+     "alcance": {
+      "verificado": [
+       "tecnica",
+       "texto"
+      ],
+      "por_rever": [
+       "meses"
+      ]
+     },
+     "fontes": [
+      {
+       "titulo": "RHS — nectarines",
+       "seccao": "Planting",
+       "url": "https://www.rhs.org.uk/fruit/nectarines/grow-your-own",
+       "consultado": "2026-12-17",
+       "sustenta": [
+        "tecnica",
+        "texto"
+       ]
+      },
+      {
+       "titulo": "Jardins — Como plantar com raiz nua",
+       "seccao": "Época e solo",
+       "url": "https://revistajardins.pt/jardinagem/tarefas-de-jardinagem/como-plantar-com-raiz-nua/",
+       "consultado": "2026-12-17",
+       "sustenta": [
+        "tecnica",
+        "texto"
+       ]
+      }
+     ],
+     "adaptacao_local": {
+      "estado": "provisoria",
+      "nota": "Janela indicativa para Sardoura. Ajuste à variedade, à drenagem da parcela e ao risco de geada."
+     }
     }
    }
   },
@@ -3295,8 +3733,10 @@
    "toxicidade": null,
    "notas": {
     "plantar": {
-     "1": "Raiz nua, em terra funda e fresca.",
-     "11": "Raiz nua, em terra funda e fresca; precisa de 10–12 m de espaço."
+     "1": "Escolha terreno profundo e bem drenado. Reserve espaço para a copa adulta.",
+     "2": "Escolha terreno profundo e bem drenado. Reserve espaço para a copa adulta.",
+     "11": "Escolha terreno profundo e bem drenado. Reserve espaço para a copa adulta.",
+     "12": "Escolha terreno profundo e bem drenado. Reserve espaço para a copa adulta."
     },
     "enx": {
      "4": "Garfo à inglesa só depois de o porta-enxerto ter folhas. Adie se houver muito fluxo de seiva ou chuva forte próxima.",
@@ -3356,6 +3796,45 @@
       "nota": "Meses de referência fora de Sardoura. Ajuste ao estado da planta e ao tempo local."
      },
      "nota": "Bizkaia inclui a inglesa em abril e maio. UC Davis condiciona o garfo à presença de folhas e distingue junho intensivo da borbulha de fim de verão."
+    },
+    "plantacao": {
+     "estado": "parcial",
+     "data_revisao": "2026-12-17",
+     "alcance": {
+      "verificado": [
+       "tecnica",
+       "texto"
+      ],
+      "por_rever": [
+       "meses"
+      ]
+     },
+     "fontes": [
+      {
+       "titulo": "RHS — walnuts",
+       "seccao": "Planting time / Cultivation",
+       "url": "https://www.rhs.org.uk/nuts/walnuts",
+       "consultado": "2026-12-17",
+       "sustenta": [
+        "tecnica",
+        "texto"
+       ]
+      },
+      {
+       "titulo": "Jardins — Como plantar com raiz nua",
+       "seccao": "Época e solo",
+       "url": "https://revistajardins.pt/jardinagem/tarefas-de-jardinagem/como-plantar-com-raiz-nua/",
+       "consultado": "2026-12-17",
+       "sustenta": [
+        "tecnica",
+        "texto"
+       ]
+      }
+     ],
+     "adaptacao_local": {
+      "estado": "provisoria",
+      "nota": "Janela indicativa para Sardoura. Ajuste à variedade, à drenagem da parcela e ao risco de geada."
+     }
     }
    }
   },
@@ -3751,6 +4230,45 @@
       "nota": "Datas a confirmar em Sardoura: guie-se pelos gomos do porta-enxerto a inchar (garfo) e pela casca que descola (borbulha)."
      },
      "nota": "F2 sustenta fenda em fevereiro–março e escudo em agosto–setembro na pereira (referência geral, não de Sardoura). Os critérios do texto (gomos a inchar, casca que descola) não estão na F2. Retirada a \"época principal em Castelo de Paiva\"."
+    },
+    "plantacao": {
+     "estado": "parcial",
+     "data_revisao": "2026-12-17",
+     "alcance": {
+      "verificado": [
+       "tecnica",
+       "texto"
+      ],
+      "por_rever": [
+       "meses"
+      ]
+     },
+     "fontes": [
+      {
+       "titulo": "RHS — pears",
+       "seccao": "Planting",
+       "url": "https://www.rhs.org.uk/fruit/pears/grow-your-own",
+       "consultado": "2026-12-17",
+       "sustenta": [
+        "tecnica",
+        "texto"
+       ]
+      },
+      {
+       "titulo": "Jardins — Como plantar com raiz nua",
+       "seccao": "Época e solo",
+       "url": "https://revistajardins.pt/jardinagem/tarefas-de-jardinagem/como-plantar-com-raiz-nua/",
+       "consultado": "2026-12-17",
+       "sustenta": [
+        "tecnica",
+        "texto"
+       ]
+      }
+     ],
+     "adaptacao_local": {
+      "estado": "provisoria",
+      "nota": "Janela indicativa para Sardoura. Ajuste à variedade, à drenagem da parcela e ao risco de geada."
+     }
     }
    }
   },
@@ -3885,6 +4403,45 @@
       "nota": "Meses de referência fora de Sardoura. Ajuste ao estado da planta e ao tempo local."
      },
      "nota": "UGA, viveiro na Geórgia. Janela conservadora para garfo à inglesa e olho dormente."
+    },
+    "plantacao": {
+     "estado": "parcial",
+     "data_revisao": "2026-12-17",
+     "alcance": {
+      "verificado": [
+       "tecnica",
+       "texto"
+      ],
+      "por_rever": [
+       "meses"
+      ]
+     },
+     "fontes": [
+      {
+       "titulo": "RHS — peaches",
+       "seccao": "Planting",
+       "url": "https://www.rhs.org.uk/fruit/peaches/grow-your-own",
+       "consultado": "2026-12-17",
+       "sustenta": [
+        "tecnica",
+        "texto"
+       ]
+      },
+      {
+       "titulo": "Jardins — Como plantar com raiz nua",
+       "seccao": "Época e solo",
+       "url": "https://revistajardins.pt/jardinagem/tarefas-de-jardinagem/como-plantar-com-raiz-nua/",
+       "consultado": "2026-12-17",
+       "sustenta": [
+        "tecnica",
+        "texto"
+       ]
+      }
+     ],
+     "adaptacao_local": {
+      "estado": "provisoria",
+      "nota": "Janela indicativa para Sardoura. Ajuste à variedade, à drenagem da parcela e ao risco de geada."
+     }
     }
    }
   },
@@ -3941,12 +4498,10 @@
    ],
    "plantacao": {
     "meses": [
-     11,
-     12,
-     1,
-     2
+     2,
+     3
     ],
-    "o_que": "raiz nua ou torrão"
+    "o_que": "de raiz nua"
    },
    "adubacao": "Ajuste ao vigor e à análise do solo. Em plantas de jardim, use cobertura orgânica e reforce apenas se houver carência.",
    "rega": "Ajuste a rega à chuva e ao solo, especialmente na instalação e no enchimento dos frutos.",
@@ -3958,7 +4513,8 @@
    "toxicidade": null,
    "notas": {
     "plantar": {
-     "2": "Precisa de verões quentes e de solo bem drenado; plante macho e fêmea (1 macho para 8–10 fêmeas). Em Sardoura, só numa leira bem soalheira virada a sul ou poente, longe da humidade do rio."
+     "2": "Plante em repouso, sem geada nem encharcamento.",
+     "3": "Plante em repouso, sem geada nem encharcamento."
     }
    },
    "metodo_recomendado": [
@@ -4025,6 +4581,45 @@
       "nota": "Fonte da Califórnia («early summer», enquanto a casca descola): maio–agosto fica como janela indicativa em Sardoura."
      },
      "nota": "A fonte: a variedade enxerta-se de borbulha no porta-enxerto no início do verão, podendo continuar enquanto a casca do porta-enxerto descolar; a borbulha em T é a mais comum. Saem as notas de maio («placa ou borbulha em T») e junho («placa»): a placa não vem na fonte aberta. Fonte encontrada pelo ChatGPT na web e aberta pelo Claude; nota do ChatGPT, sem alterações."
+    },
+    "plantacao": {
+     "estado": "parcial",
+     "data_revisao": "2026-12-17",
+     "alcance": {
+      "verificado": [
+       "tecnica",
+       "texto"
+      ],
+      "por_rever": [
+       "meses"
+      ]
+     },
+     "fontes": [
+      {
+       "titulo": "AJAP — Pistácio",
+       "seccao": "Plantação, p. 31",
+       "url": "https://culturasemergentes.ajap.pt/wp-content/uploads/2019/01/Manual_Culturas_Emergentes_Pistacio_Digital-min.pdf#page=31",
+       "consultado": "2026-12-17",
+       "sustenta": [
+        "tecnica",
+        "texto"
+       ]
+      },
+      {
+       "titulo": "Jardins — Como plantar com raiz nua",
+       "seccao": "Época e solo",
+       "url": "https://revistajardins.pt/jardinagem/tarefas-de-jardinagem/como-plantar-com-raiz-nua/",
+       "consultado": "2026-12-17",
+       "sustenta": [
+        "tecnica",
+        "texto"
+       ]
+      }
+     ],
+     "adaptacao_local": {
+      "estado": "provisoria",
+      "nota": "Janela indicativa para Sardoura. Ajuste à variedade, à drenagem da parcela e ao risco de geada."
+     }
     }
    }
   },
@@ -4090,10 +4685,8 @@
    ],
    "plantacao": {
     "meses": [
-     11,
-     12,
-     1,
-     2
+     2,
+     3
     ],
     "o_que": "raiz nua ou torrão"
    },
@@ -4109,6 +4702,10 @@
     "enx": {
      "3": "Em porta-enxerto grosso, espere pelo início da circulação da seiva.",
      "4": "Só se a planta ainda não tiver rebentado. Referência histórica para a fenda ao colo."
+    },
+    "plantar": {
+     "2": "Prefira o fim do repouso, antes da rebentação, sem geada nem solo encharcado.",
+     "3": "Prefira o fim do repouso, antes da rebentação, sem geada nem solo encharcado."
     }
    },
    "metodo_recomendado": [
@@ -4234,6 +4831,45 @@
      "adaptacao_local": {
       "estado": "provisoria",
       "nota": "Meses indicativos para Sardoura, sem validação local. Ajustar ao estado vegetativo."
+     }
+    },
+    "plantacao": {
+     "estado": "parcial",
+     "data_revisao": "2026-12-17",
+     "alcance": {
+      "verificado": [
+       "tecnica",
+       "texto"
+      ],
+      "por_rever": [
+       "meses"
+      ]
+     },
+     "fontes": [
+      {
+       "titulo": "University of Nevada — Pomegranate",
+       "seccao": "Planting times",
+       "url": "https://extension.unr.edu/publication.aspx?PubID=3660",
+       "consultado": "2026-12-17",
+       "sustenta": [
+        "tecnica",
+        "texto"
+       ]
+      },
+      {
+       "titulo": "Jardins — Como plantar com raiz nua",
+       "seccao": "Época e solo",
+       "url": "https://revistajardins.pt/jardinagem/tarefas-de-jardinagem/como-plantar-com-raiz-nua/",
+       "consultado": "2026-12-17",
+       "sustenta": [
+        "tecnica",
+        "texto"
+       ]
+      }
+     ],
+     "adaptacao_local": {
+      "estado": "provisoria",
+      "nota": "Janela indicativa para Sardoura. Ajuste à variedade, à drenagem da parcela e ao risco de geada."
      }
     }
    }
@@ -4386,6 +5022,45 @@
       "estado": "provisoria",
       "nota": "Meses indicativos para Sardoura, sem validação local. Ajustar ao estado vegetativo."
      }
+    },
+    "plantacao": {
+     "estado": "parcial",
+     "data_revisao": "2026-12-17",
+     "alcance": {
+      "verificado": [
+       "tecnica",
+       "texto"
+      ],
+      "por_rever": [
+       "meses"
+      ]
+     },
+     "fontes": [
+      {
+       "titulo": "RHS — raspberries",
+       "seccao": "Planting",
+       "url": "https://www.rhs.org.uk/fruit/raspberries/grow-your-own",
+       "consultado": "2026-12-17",
+       "sustenta": [
+        "tecnica",
+        "texto"
+       ]
+      },
+      {
+       "titulo": "Jardins — Como plantar com raiz nua",
+       "seccao": "Época e solo",
+       "url": "https://revistajardins.pt/jardinagem/tarefas-de-jardinagem/como-plantar-com-raiz-nua/",
+       "consultado": "2026-12-17",
+       "sustenta": [
+        "tecnica",
+        "texto"
+       ]
+      }
+     ],
+     "adaptacao_local": {
+      "estado": "provisoria",
+      "nota": "Janela indicativa para Sardoura. Ajuste à variedade, à drenagem da parcela e ao risco de geada."
+     }
     }
    }
   },
@@ -4522,6 +5197,45 @@
       "estado": "provisoria",
       "nota": "Meses indicativos para Sardoura, sem validação local. Ajustar ao estado vegetativo."
      }
+    },
+    "plantacao": {
+     "estado": "parcial",
+     "data_revisao": "2026-12-17",
+     "alcance": {
+      "verificado": [
+       "tecnica",
+       "texto"
+      ],
+      "por_rever": [
+       "meses"
+      ]
+     },
+     "fontes": [
+      {
+       "titulo": "RHS — redcurrants",
+       "seccao": "Planting",
+       "url": "https://www.rhs.org.uk/fruit/redcurrants/grow-your-own",
+       "consultado": "2026-12-17",
+       "sustenta": [
+        "tecnica",
+        "texto"
+       ]
+      },
+      {
+       "titulo": "Jardins — Como plantar com raiz nua",
+       "seccao": "Época e solo",
+       "url": "https://revistajardins.pt/jardinagem/tarefas-de-jardinagem/como-plantar-com-raiz-nua/",
+       "consultado": "2026-12-17",
+       "sustenta": [
+        "tecnica",
+        "texto"
+       ]
+      }
+     ],
+     "adaptacao_local": {
+      "estado": "provisoria",
+      "nota": "Janela indicativa para Sardoura. Ajuste à variedade, à drenagem da parcela e ao risco de geada."
+     }
     }
    }
   },
@@ -4595,12 +5309,11 @@
    ],
    "plantacao": {
     "meses": [
-     11,
-     12,
-     1,
-     2
+     3,
+     4,
+     5
     ],
-    "o_que": "raiz nua ou torrão"
+    "o_que": "em torrão"
    },
    "adubacao": "Ajuste a fertilização à idade e ao vigor. Evite concentrar adubo junto ao colo ou às raízes novas.",
    "rega": "Mantenha humidade regular com rega junto ao solo, especialmente em verão seco. Evite encharcamento.",
@@ -4617,7 +5330,9 @@
      "12": "Em plantas adultas, em repouso e antes da subida da seiva, renove nas plantas femininas a madeira que frutificou, conservando ramos sãos de um ano, bem distribuídos. Nos machos, reserve a poda principal para depois da floração. Pode em tempo seco, deixando as plantas com PSA para o fim; retire a lenha doente e desinfete as ferramentas."
     },
     "plantar": {
-     "1": "Terra funda, fresca e bem drenada, de preferência ligeiramente ácida."
+     "3": "Escolha um local abrigado e bem drenado. Espere que o solo aqueça e passe o risco de geada sobre os rebentos.",
+     "4": "Escolha um local abrigado e bem drenado. Espere que o solo aqueça e passe o risco de geada sobre os rebentos.",
+     "5": "Escolha um local abrigado e bem drenado. Espere que o solo aqueça e passe o risco de geada sobre os rebentos."
     },
     "alp": {
      "4": "Alporque em ramos do ano anterior."
@@ -4770,6 +5485,45 @@
      "adaptacao_local": {
       "estado": "provisoria",
       "nota": "Meses indicativos para Sardoura, sem validação local. Ajustar ao estado vegetativo."
+     }
+    },
+    "plantacao": {
+     "estado": "parcial",
+     "data_revisao": "2026-12-17",
+     "alcance": {
+      "verificado": [
+       "tecnica",
+       "texto"
+      ],
+      "por_rever": [
+       "meses"
+      ]
+     },
+     "fontes": [
+      {
+       "titulo": "AJAP — Kiwi",
+       "seccao": "Plantação",
+       "url": "https://culturasemergentes.ajap.pt/assets/2019/01/Manual_Culturas_Emergentes_Kiwi_Digital-min.pdf",
+       "consultado": "2026-12-17",
+       "sustenta": [
+        "tecnica",
+        "texto"
+       ]
+      },
+      {
+       "titulo": "RHS — kiwi",
+       "seccao": "Planting",
+       "url": "https://www.rhs.org.uk/fruit/kiwi/grow-your-own",
+       "consultado": "2026-12-17",
+       "sustenta": [
+        "tecnica",
+        "texto"
+       ]
+      }
+     ],
+     "adaptacao_local": {
+      "estado": "provisoria",
+      "nota": "Janela indicativa para Sardoura. Ajuste à variedade, à drenagem da parcela e ao risco de geada."
      }
     }
    }
@@ -14308,27 +15062,22 @@
    "tipo_lua": "f",
    "sementeira": {
     "meses": [
-     2,
      3,
      4,
      5,
      6,
-     7,
-     8,
-     9
+     7
     ],
-    "modo": "alfobre"
+    "modo": "alfobre",
+    "nota": "Semeie em alvéolos."
    },
    "plantacao": {
     "meses": [
-     3,
      4,
      5,
      6,
      7,
-     8,
-     9,
-     10
+     8
     ],
     "o_que": null
    },
@@ -14353,8 +15102,72 @@
    "toxicidade": null,
    "notas": {
     "plantar": {
-     "3": "Sementeira ou transplante.",
-     "9": "Sementeira ou transplante."
+     "3": "Semeie em alvéolos.",
+     "4": "Semeie em alvéolos. Transplante com pelo menos 5 cm e raízes bem formadas.",
+     "5": "Semeie em alvéolos. Transplante com pelo menos 5 cm e raízes bem formadas.",
+     "6": "Semeie em alvéolos. Transplante com pelo menos 5 cm e raízes bem formadas.",
+     "7": "Semeie em alvéolos. Transplante com pelo menos 5 cm e raízes bem formadas.",
+     "8": "Transplante com pelo menos 5 cm e raízes bem formadas."
+    }
+   },
+   "revisao": {
+    "sementeira": {
+     "estado": "parcial",
+     "data_revisao": "2026-12-17",
+     "alcance": {
+      "verificado": [
+       "tecnica",
+       "texto"
+      ],
+      "por_rever": [
+       "meses"
+      ]
+     },
+     "fontes": [
+      {
+       "titulo": "RHS — chard",
+       "seccao": "Sowing / Planting",
+       "url": "https://www.rhs.org.uk/vegetables/chard/grow-your-own",
+       "consultado": "2026-12-17",
+       "sustenta": [
+        "tecnica",
+        "texto"
+       ]
+      }
+     ],
+     "adaptacao_local": {
+      "estado": "provisoria",
+      "nota": "Janela indicativa para Sardoura. Ajuste à variedade, à drenagem da parcela e ao risco de geada."
+     }
+    },
+    "plantacao": {
+     "estado": "parcial",
+     "data_revisao": "2026-12-17",
+     "alcance": {
+      "verificado": [
+       "tecnica",
+       "texto"
+      ],
+      "por_rever": [
+       "meses"
+      ]
+     },
+     "fontes": [
+      {
+       "titulo": "RHS — chard",
+       "seccao": "Sowing / Planting",
+       "url": "https://www.rhs.org.uk/vegetables/chard/grow-your-own",
+       "consultado": "2026-12-17",
+       "sustenta": [
+        "tecnica",
+        "texto"
+       ]
+      }
+     ],
+     "adaptacao_local": {
+      "estado": "provisoria",
+      "nota": "Janela indicativa para Sardoura. Ajuste à variedade, à drenagem da parcela e ao risco de geada."
+     }
     }
    }
   },
@@ -14377,7 +15190,8 @@
      9,
      10
     ],
-    "modo": "alfobre"
+    "modo": "alfobre",
+    "nota": "Proteja as primeiras sementeiras do frio. No verão escolha variedades resistentes ao calor. Em outubro semeie variedades de inverno sob proteção."
    },
    "plantacao": {
     "meses": [
@@ -14414,14 +15228,76 @@
    "toxicidade": null,
    "notas": {
     "plantar": {
-     "2": "Sementeira ou transplante.",
-     "3": "Sementeira ou transplante.",
-     "4": "Sementeira e transplante.",
-     "5": "Variedades resistentes ao calor.",
-     "6": "Em meia-sombra.",
-     "7": "Sementeira e transplante.",
-     "8": "Sementeira ou transplante.",
-     "9": "Sementeira ou transplante."
+     "2": "Proteja as primeiras sementeiras do frio. No verão escolha variedades resistentes ao calor. Em outubro semeie variedades de inverno sob proteção.",
+     "3": "Proteja as primeiras sementeiras do frio. No verão escolha variedades resistentes ao calor. Em outubro semeie variedades de inverno sob proteção. Proteja as mudas do frio. No fim do outono transplante apenas sob proteção.",
+     "4": "Proteja as primeiras sementeiras do frio. No verão escolha variedades resistentes ao calor. Em outubro semeie variedades de inverno sob proteção. Proteja as mudas do frio. No fim do outono transplante apenas sob proteção.",
+     "5": "Proteja as primeiras sementeiras do frio. No verão escolha variedades resistentes ao calor. Em outubro semeie variedades de inverno sob proteção. Proteja as mudas do frio. No fim do outono transplante apenas sob proteção.",
+     "6": "Proteja as primeiras sementeiras do frio. No verão escolha variedades resistentes ao calor. Em outubro semeie variedades de inverno sob proteção. Proteja as mudas do frio. No fim do outono transplante apenas sob proteção.",
+     "7": "Proteja as primeiras sementeiras do frio. No verão escolha variedades resistentes ao calor. Em outubro semeie variedades de inverno sob proteção. Proteja as mudas do frio. No fim do outono transplante apenas sob proteção.",
+     "8": "Proteja as primeiras sementeiras do frio. No verão escolha variedades resistentes ao calor. Em outubro semeie variedades de inverno sob proteção. Proteja as mudas do frio. No fim do outono transplante apenas sob proteção.",
+     "9": "Proteja as primeiras sementeiras do frio. No verão escolha variedades resistentes ao calor. Em outubro semeie variedades de inverno sob proteção. Proteja as mudas do frio. No fim do outono transplante apenas sob proteção.",
+     "10": "Proteja as primeiras sementeiras do frio. No verão escolha variedades resistentes ao calor. Em outubro semeie variedades de inverno sob proteção. Proteja as mudas do frio. No fim do outono transplante apenas sob proteção.",
+     "11": "Proteja as mudas do frio. No fim do outono transplante apenas sob proteção."
+    }
+   },
+   "revisao": {
+    "sementeira": {
+     "estado": "parcial",
+     "data_revisao": "2026-12-17",
+     "alcance": {
+      "verificado": [
+       "tecnica",
+       "texto"
+      ],
+      "por_rever": [
+       "meses"
+      ]
+     },
+     "fontes": [
+      {
+       "titulo": "RHS — lettuce",
+       "seccao": "Sowing / Planting",
+       "url": "https://www.rhs.org.uk/vegetables/lettuce/grow-your-own",
+       "consultado": "2026-12-17",
+       "sustenta": [
+        "tecnica",
+        "texto"
+       ]
+      }
+     ],
+     "adaptacao_local": {
+      "estado": "provisoria",
+      "nota": "Janela indicativa para Sardoura. Ajuste à variedade, à drenagem da parcela e ao risco de geada."
+     }
+    },
+    "plantacao": {
+     "estado": "parcial",
+     "data_revisao": "2026-12-17",
+     "alcance": {
+      "verificado": [
+       "tecnica",
+       "texto"
+      ],
+      "por_rever": [
+       "meses"
+      ]
+     },
+     "fontes": [
+      {
+       "titulo": "RHS — lettuce",
+       "seccao": "Sowing / Planting",
+       "url": "https://www.rhs.org.uk/vegetables/lettuce/grow-your-own",
+       "consultado": "2026-12-17",
+       "sustenta": [
+        "tecnica",
+        "texto"
+       ]
+      }
+     ],
+     "adaptacao_local": {
+      "estado": "provisoria",
+      "nota": "Janela indicativa para Sardoura. Ajuste à variedade, à drenagem da parcela e ao risco de geada."
+     }
     }
    }
   },
@@ -14456,8 +15332,42 @@
    "toxicidade": null,
    "notas": {
     "plantar": {
-     "1": "Plantar os dentes em terra bem drenada.",
-     "10": "Plantar os dentes."
+     "1": "Use dentes sãos em solo bem drenado. No fim do inverno escolha alho de plantação de primavera.",
+     "2": "Use dentes sãos em solo bem drenado. No fim do inverno escolha alho de plantação de primavera.",
+     "10": "Use dentes sãos em solo bem drenado. No fim do inverno escolha alho de plantação de primavera.",
+     "11": "Use dentes sãos em solo bem drenado. No fim do inverno escolha alho de plantação de primavera.",
+     "12": "Use dentes sãos em solo bem drenado. No fim do inverno escolha alho de plantação de primavera."
+    }
+   },
+   "revisao": {
+    "plantacao": {
+     "estado": "parcial",
+     "data_revisao": "2026-12-17",
+     "alcance": {
+      "verificado": [
+       "tecnica",
+       "texto"
+      ],
+      "por_rever": [
+       "meses"
+      ]
+     },
+     "fontes": [
+      {
+       "titulo": "RHS — garlic",
+       "seccao": "Sowing / Planting",
+       "url": "https://www.rhs.org.uk/vegetables/garlic/grow-your-own",
+       "consultado": "2026-12-17",
+       "sustenta": [
+        "tecnica",
+        "texto"
+       ]
+      }
+     ],
+     "adaptacao_local": {
+      "estado": "provisoria",
+      "nota": "Janela indicativa para Sardoura. Ajuste à variedade, à drenagem da parcela e ao risco de geada."
+     }
     }
    }
   },
@@ -14473,10 +15383,10 @@
      2,
      3,
      4,
-     5,
-     6
+     5
     ],
-    "modo": "alfobre"
+    "modo": "alfobre",
+    "nota": "Proteja as primeiras sementeiras do frio."
    },
    "plantacao": {
     "meses": [
@@ -14505,7 +15415,98 @@
    "resistencia_geada": "Cultivares de inverno toleram mais frio que as de verão.",
    "exposicao": "Sol pleno.",
    "autoctone": null,
-   "toxicidade": null
+   "toxicidade": null,
+   "revisao": {
+    "sementeira": {
+     "estado": "parcial",
+     "data_revisao": "2026-12-17",
+     "alcance": {
+      "verificado": [
+       "tecnica",
+       "texto"
+      ],
+      "por_rever": [
+       "meses"
+      ]
+     },
+     "fontes": [
+      {
+       "titulo": "RHS — leeks",
+       "seccao": "Sowing / Planting",
+       "url": "https://www.rhs.org.uk/vegetables/leeks/grow-your-own",
+       "consultado": "2026-12-17",
+       "sustenta": [
+        "tecnica",
+        "texto"
+       ]
+      },
+      {
+       "titulo": "Guimarães — ALHO_PORRO",
+       "seccao": "Sementeira",
+       "url": "https://www.cm-guimaraes.pt/uploads/document/file/6556/ALHO_PORRO.pdf",
+       "consultado": "2026-12-17",
+       "sustenta": [
+        "tecnica",
+        "texto"
+       ]
+      }
+     ],
+     "adaptacao_local": {
+      "estado": "provisoria",
+      "nota": "Janela indicativa para Sardoura. Ajuste à variedade, à drenagem da parcela e ao risco de geada."
+     }
+    },
+    "plantacao": {
+     "estado": "parcial",
+     "data_revisao": "2026-12-17",
+     "alcance": {
+      "verificado": [
+       "tecnica",
+       "texto"
+      ],
+      "por_rever": [
+       "meses"
+      ]
+     },
+     "fontes": [
+      {
+       "titulo": "RHS — leeks",
+       "seccao": "Sowing / Planting",
+       "url": "https://www.rhs.org.uk/vegetables/leeks/grow-your-own",
+       "consultado": "2026-12-17",
+       "sustenta": [
+        "tecnica",
+        "texto"
+       ]
+      },
+      {
+       "titulo": "Guimarães — ALHO_PORRO",
+       "seccao": "Sementeira",
+       "url": "https://www.cm-guimaraes.pt/uploads/document/file/6556/ALHO_PORRO.pdf",
+       "consultado": "2026-12-17",
+       "sustenta": [
+        "tecnica",
+        "texto"
+       ]
+      }
+     ],
+     "adaptacao_local": {
+      "estado": "provisoria",
+      "nota": "Janela indicativa para Sardoura. Ajuste à variedade, à drenagem da parcela e ao risco de geada."
+     }
+    }
+   },
+   "notas": {
+    "plantar": {
+     "2": "Proteja as primeiras sementeiras do frio.",
+     "3": "Proteja as primeiras sementeiras do frio.",
+     "4": "Proteja as primeiras sementeiras do frio. Transplante quando as mudas tiverem 15 a 20 cm.",
+     "5": "Proteja as primeiras sementeiras do frio. Transplante quando as mudas tiverem 15 a 20 cm.",
+     "6": "Transplante quando as mudas tiverem 15 a 20 cm.",
+     "7": "Transplante quando as mudas tiverem 15 a 20 cm.",
+     "8": "Transplante quando as mudas tiverem 15 a 20 cm."
+    }
+   }
   },
   {
    "id": "batata",
@@ -14516,7 +15517,6 @@
    "tipo_lua": "r",
    "plantacao": {
     "meses": [
-     2,
      3,
      4
     ],
@@ -14538,9 +15538,39 @@
    "toxicidade": null,
    "notas": {
     "plantar": {
-     "2": "Só em terreno abrigado, virado a sul e que não encharque; o normal aqui é março.",
-     "3": "Época principal de plantação em Castelo de Paiva (março e abril).",
-     "4": "Ainda a tempo, na primeira quinzena."
+     "3": "Use batata-semente certificada. Espere que a terra aqueça e drene. Faça a amontoa para proteger os rebentos de geadas tardias.",
+     "4": "Use batata-semente certificada. Espere que a terra aqueça e drene. Faça a amontoa para proteger os rebentos de geadas tardias."
+    }
+   },
+   "revisao": {
+    "plantacao": {
+     "estado": "parcial",
+     "data_revisao": "2026-12-17",
+     "alcance": {
+      "verificado": [
+       "tecnica",
+       "texto"
+      ],
+      "por_rever": [
+       "meses"
+      ]
+     },
+     "fontes": [
+      {
+       "titulo": "RHS — potatoes",
+       "seccao": "Sowing / Planting",
+       "url": "https://www.rhs.org.uk/vegetables/potatoes/grow-your-own",
+       "consultado": "2026-12-17",
+       "sustenta": [
+        "tecnica",
+        "texto"
+       ]
+      }
+     ],
+     "adaptacao_local": {
+      "estado": "provisoria",
+      "nota": "Janela indicativa para Sardoura. Ajuste à variedade, à drenagem da parcela e ao risco de geada."
+     }
     }
    }
   },
@@ -14721,26 +15751,22 @@
    "tipo_lua": "r",
    "sementeira": {
     "meses": [
-     2,
      3,
      4,
      5,
      6,
-     7,
-     8,
-     9
+     7
     ],
-    "modo": "alfobre"
+    "modo": "alfobre",
+    "nota": "Semeie em alvéolos para transplantar com torrão."
    },
    "plantacao": {
     "meses": [
-     3,
      4,
      5,
      6,
      7,
-     8,
-     9
+     8
     ],
     "o_que": null
    },
@@ -14763,10 +15789,72 @@
    "toxicidade": null,
    "notas": {
     "plantar": {
-     "2": "Sementeira direta ao ar livre.",
-     "3": "Sementeira direta.",
-     "4": "Sementeira direta.",
-     "6": "Sementeira direta, com rega."
+     "3": "Semeie em alvéolos para transplantar com torrão.",
+     "4": "Semeie em alvéolos para transplantar com torrão. Passe o torrão inteiro para a terra sem separar as plântulas.",
+     "5": "Semeie em alvéolos para transplantar com torrão. Passe o torrão inteiro para a terra sem separar as plântulas.",
+     "6": "Semeie em alvéolos para transplantar com torrão. Passe o torrão inteiro para a terra sem separar as plântulas.",
+     "7": "Semeie em alvéolos para transplantar com torrão. Passe o torrão inteiro para a terra sem separar as plântulas.",
+     "8": "Passe o torrão inteiro para a terra sem separar as plântulas."
+    }
+   },
+   "revisao": {
+    "sementeira": {
+     "estado": "parcial",
+     "data_revisao": "2026-12-17",
+     "alcance": {
+      "verificado": [
+       "tecnica",
+       "texto"
+      ],
+      "por_rever": [
+       "meses"
+      ]
+     },
+     "fontes": [
+      {
+       "titulo": "RHS — beetroot",
+       "seccao": "Sowing / Planting",
+       "url": "https://www.rhs.org.uk/vegetables/beetroot/grow-your-own",
+       "consultado": "2026-12-17",
+       "sustenta": [
+        "tecnica",
+        "texto"
+       ]
+      }
+     ],
+     "adaptacao_local": {
+      "estado": "provisoria",
+      "nota": "Janela indicativa para Sardoura. Ajuste à variedade, à drenagem da parcela e ao risco de geada."
+     }
+    },
+    "plantacao": {
+     "estado": "parcial",
+     "data_revisao": "2026-12-17",
+     "alcance": {
+      "verificado": [
+       "tecnica",
+       "texto"
+      ],
+      "por_rever": [
+       "meses"
+      ]
+     },
+     "fontes": [
+      {
+       "titulo": "RHS — beetroot",
+       "seccao": "Sowing / Planting",
+       "url": "https://www.rhs.org.uk/vegetables/beetroot/grow-your-own",
+       "consultado": "2026-12-17",
+       "sustenta": [
+        "tecnica",
+        "texto"
+       ]
+      }
+     ],
+     "adaptacao_local": {
+      "estado": "provisoria",
+      "nota": "Janela indicativa para Sardoura. Ajuste à variedade, à drenagem da parcela e ao risco de geada."
+     }
     }
    }
   },
@@ -14784,10 +15872,10 @@
      4,
      5,
      6,
-     7,
-     8
+     7
     ],
-    "modo": "alfobre"
+    "modo": "alfobre",
+    "nota": "Proteja as primeiras sementeiras do frio. Semeie por etapas."
    },
    "plantacao": {
     "meses": [
@@ -14823,7 +15911,74 @@
    "toxicidade": null,
    "notas": {
     "plantar": {
-     "6": "Para outono e inverno."
+     "2": "Proteja as primeiras sementeiras do frio. Semeie por etapas.",
+     "3": "Proteja as primeiras sementeiras do frio. Semeie por etapas. Use mudas de um alfobre anterior. Adie se o terreno estiver encharcado.",
+     "4": "Proteja as primeiras sementeiras do frio. Semeie por etapas. Use mudas de um alfobre anterior. Adie se o terreno estiver encharcado.",
+     "5": "Proteja as primeiras sementeiras do frio. Semeie por etapas. Use mudas de um alfobre anterior. Adie se o terreno estiver encharcado.",
+     "6": "Proteja as primeiras sementeiras do frio. Semeie por etapas. Use mudas de um alfobre anterior. Adie se o terreno estiver encharcado.",
+     "7": "Proteja as primeiras sementeiras do frio. Semeie por etapas. Use mudas de um alfobre anterior. Adie se o terreno estiver encharcado.",
+     "8": "Use mudas de um alfobre anterior. Adie se o terreno estiver encharcado.",
+     "9": "Use mudas de um alfobre anterior. Adie se o terreno estiver encharcado."
+    }
+   },
+   "revisao": {
+    "sementeira": {
+     "estado": "parcial",
+     "data_revisao": "2026-12-17",
+     "alcance": {
+      "verificado": [
+       "tecnica",
+       "texto"
+      ],
+      "por_rever": [
+       "meses"
+      ]
+     },
+     "fontes": [
+      {
+       "titulo": "RHS — broccoli",
+       "seccao": "Sowing / Planting",
+       "url": "https://www.rhs.org.uk/vegetables/broccoli/grow-your-own",
+       "consultado": "2026-12-17",
+       "sustenta": [
+        "tecnica",
+        "texto"
+       ]
+      }
+     ],
+     "adaptacao_local": {
+      "estado": "provisoria",
+      "nota": "Janela indicativa para Sardoura. Ajuste à variedade, à drenagem da parcela e ao risco de geada."
+     }
+    },
+    "plantacao": {
+     "estado": "parcial",
+     "data_revisao": "2026-12-17",
+     "alcance": {
+      "verificado": [
+       "tecnica",
+       "texto"
+      ],
+      "por_rever": [
+       "meses"
+      ]
+     },
+     "fontes": [
+      {
+       "titulo": "RHS — broccoli",
+       "seccao": "Sowing / Planting",
+       "url": "https://www.rhs.org.uk/vegetables/broccoli/grow-your-own",
+       "consultado": "2026-12-17",
+       "sustenta": [
+        "tecnica",
+        "texto"
+       ]
+      }
+     ],
+     "adaptacao_local": {
+      "estado": "provisoria",
+      "nota": "Janela indicativa para Sardoura. Ajuste à variedade, à drenagem da parcela e ao risco de geada."
+     }
     }
    }
   },
@@ -14844,18 +15999,15 @@
      2,
      3
     ],
-    "modo": "alfobre"
+    "modo": "alfobre",
+    "nota": "Para passar o inverno, escolha uma variedade de outono."
    },
    "plantacao": {
     "meses": [
-     11,
-     12,
-     1,
-     2,
      3,
      4
     ],
-    "o_que": "bolbilhos"
+    "o_que": "bolbilhos ou mudas de alfobre"
    },
    "colheita": [
     5,
@@ -14873,8 +16025,94 @@
    "toxicidade": null,
    "notas": {
     "plantar": {
-     "1": "Transplante para o terreno definitivo.",
-     "9": "Semeie em alfobre. Para passar o inverno no terreno, escolha uma variedade adequada à sementeira de outono."
+     "1": "Para passar o inverno, escolha uma variedade de outono.",
+     "2": "Para passar o inverno, escolha uma variedade de outono.",
+     "3": "Para passar o inverno, escolha uma variedade de outono. Use terra bem drenada. Os bolbilhos dispensam a passagem pelo alfobre.",
+     "4": "Use terra bem drenada. Os bolbilhos dispensam a passagem pelo alfobre.",
+     "9": "Para passar o inverno, escolha uma variedade de outono.",
+     "10": "Para passar o inverno, escolha uma variedade de outono.",
+     "11": "Para passar o inverno, escolha uma variedade de outono.",
+     "12": "Para passar o inverno, escolha uma variedade de outono."
+    }
+   },
+   "revisao": {
+    "sementeira": {
+     "estado": "parcial",
+     "data_revisao": "2026-12-17",
+     "alcance": {
+      "verificado": [
+       "tecnica",
+       "texto"
+      ],
+      "por_rever": [
+       "meses"
+      ]
+     },
+     "fontes": [
+      {
+       "titulo": "Guimarães — CEBOLA",
+       "seccao": "Sementeira",
+       "url": "https://www.cm-guimaraes.pt/uploads/document/file/6564/CEBOLA.pdf",
+       "consultado": "2026-12-17",
+       "sustenta": [
+        "tecnica",
+        "texto"
+       ]
+      },
+      {
+       "titulo": "RHS — onions",
+       "seccao": "Sowing / Planting",
+       "url": "https://www.rhs.org.uk/vegetables/onions/grow-your-own",
+       "consultado": "2026-12-17",
+       "sustenta": [
+        "tecnica",
+        "texto"
+       ]
+      }
+     ],
+     "adaptacao_local": {
+      "estado": "provisoria",
+      "nota": "Janela indicativa para Sardoura. Ajuste à variedade, à drenagem da parcela e ao risco de geada."
+     }
+    },
+    "plantacao": {
+     "estado": "parcial",
+     "data_revisao": "2026-12-17",
+     "alcance": {
+      "verificado": [
+       "tecnica",
+       "texto"
+      ],
+      "por_rever": [
+       "meses"
+      ]
+     },
+     "fontes": [
+      {
+       "titulo": "Guimarães — CEBOLA",
+       "seccao": "Sementeira",
+       "url": "https://www.cm-guimaraes.pt/uploads/document/file/6564/CEBOLA.pdf",
+       "consultado": "2026-12-17",
+       "sustenta": [
+        "tecnica",
+        "texto"
+       ]
+      },
+      {
+       "titulo": "RHS — onions",
+       "seccao": "Sowing / Planting",
+       "url": "https://www.rhs.org.uk/vegetables/onions/grow-your-own",
+       "consultado": "2026-12-17",
+       "sustenta": [
+        "tecnica",
+        "texto"
+       ]
+      }
+     ],
+     "adaptacao_local": {
+      "estado": "provisoria",
+      "nota": "Janela indicativa para Sardoura. Ajuste à variedade, à drenagem da parcela e ao risco de geada."
+     }
     }
    }
   },
@@ -14896,7 +16134,8 @@
      8,
      9
     ],
-    "modo": "direta"
+    "modo": "direta",
+    "nota": "Semeie pouco de cada vez em terra solta e sem pedras. Proteja as sementeiras precoces."
    },
    "colheita": [
     5,
@@ -14918,13 +16157,45 @@
    "toxicidade": null,
    "notas": {
     "plantar": {
-     "2": "Sementeira direta ao ar livre.",
-     "3": "Sementeira direta.",
-     "4": "Sementeira direta.",
-     "6": "Sementeira direta, com rega.",
-     "7": "Sementeira direta.",
-     "8": "Sementeira direta.",
-     "9": "Sementeira direta."
+     "2": "Semeie pouco de cada vez em terra solta e sem pedras. Proteja as sementeiras precoces.",
+     "3": "Semeie pouco de cada vez em terra solta e sem pedras. Proteja as sementeiras precoces.",
+     "4": "Semeie pouco de cada vez em terra solta e sem pedras. Proteja as sementeiras precoces.",
+     "5": "Semeie pouco de cada vez em terra solta e sem pedras. Proteja as sementeiras precoces.",
+     "6": "Semeie pouco de cada vez em terra solta e sem pedras. Proteja as sementeiras precoces.",
+     "7": "Semeie pouco de cada vez em terra solta e sem pedras. Proteja as sementeiras precoces.",
+     "8": "Semeie pouco de cada vez em terra solta e sem pedras. Proteja as sementeiras precoces.",
+     "9": "Semeie pouco de cada vez em terra solta e sem pedras. Proteja as sementeiras precoces."
+    }
+   },
+   "revisao": {
+    "sementeira": {
+     "estado": "parcial",
+     "data_revisao": "2026-12-17",
+     "alcance": {
+      "verificado": [
+       "tecnica",
+       "texto"
+      ],
+      "por_rever": [
+       "meses"
+      ]
+     },
+     "fontes": [
+      {
+       "titulo": "RHS — carrots",
+       "seccao": "Sowing / Planting",
+       "url": "https://www.rhs.org.uk/vegetables/carrots/grow-your-own",
+       "consultado": "2026-12-17",
+       "sustenta": [
+        "tecnica",
+        "texto"
+       ]
+      }
+     ],
+     "adaptacao_local": {
+      "estado": "provisoria",
+      "nota": "Janela indicativa para Sardoura. Ajuste à variedade, à drenagem da parcela e ao risco de geada."
+     }
     }
    }
   },
@@ -14937,23 +16208,16 @@
    "tipo_lua": "f",
    "sementeira": {
     "meses": [
-     3,
      4,
-     5,
-     6,
-     7,
-     8
+     5
     ],
-    "modo": "alfobre"
+    "modo": "alfobre",
+    "nota": "Para chicória de folha sem forçagem, semeie ao abrigo."
    },
    "plantacao": {
     "meses": [
-     4,
      5,
-     6,
-     7,
-     8,
-     9
+     6
     ],
     "o_que": null
    },
@@ -14975,7 +16239,69 @@
    "toxicidade": null,
    "notas": {
     "plantar": {
-     "8": "Sementeira ou transplante."
+     "4": "Para chicória de folha sem forçagem, semeie ao abrigo.",
+     "5": "Para chicória de folha sem forçagem, semeie ao abrigo. Espere por tempo ameno. O frio pode antecipar a subida à flor.",
+     "6": "Espere por tempo ameno. O frio pode antecipar a subida à flor."
+    }
+   },
+   "revisao": {
+    "sementeira": {
+     "estado": "parcial",
+     "data_revisao": "2026-12-17",
+     "alcance": {
+      "verificado": [
+       "tecnica",
+       "texto"
+      ],
+      "por_rever": [
+       "meses"
+      ]
+     },
+     "fontes": [
+      {
+       "titulo": "RHS — chicory",
+       "seccao": "Sowing / Planting",
+       "url": "https://www.rhs.org.uk/vegetables/chicory/grow-your-own",
+       "consultado": "2026-12-17",
+       "sustenta": [
+        "tecnica",
+        "texto"
+       ]
+      }
+     ],
+     "adaptacao_local": {
+      "estado": "provisoria",
+      "nota": "Janela indicativa para Sardoura. Ajuste à variedade, à drenagem da parcela e ao risco de geada."
+     }
+    },
+    "plantacao": {
+     "estado": "parcial",
+     "data_revisao": "2026-12-17",
+     "alcance": {
+      "verificado": [
+       "tecnica",
+       "texto"
+      ],
+      "por_rever": [
+       "meses"
+      ]
+     },
+     "fontes": [
+      {
+       "titulo": "RHS — chicory",
+       "seccao": "Sowing / Planting",
+       "url": "https://www.rhs.org.uk/vegetables/chicory/grow-your-own",
+       "consultado": "2026-12-17",
+       "sustenta": [
+        "tecnica",
+        "texto"
+       ]
+      }
+     ],
+     "adaptacao_local": {
+      "estado": "provisoria",
+      "nota": "Janela indicativa para Sardoura. Ajuste à variedade, à drenagem da parcela e ao risco de geada."
+     }
     }
    }
   },
@@ -14988,20 +16314,18 @@
    "tipo_lua": "f",
    "sementeira": {
     "meses": [
-     2,
      3,
      4,
      5,
      6,
      7,
-     8,
-     9
+     8
     ],
-    "modo": "alfobre"
+    "modo": "alfobre",
+    "nota": "Escolha uma variedade própria da época. Faça sementeiras escalonadas."
    },
    "plantacao": {
     "meses": [
-     3,
      4,
      5,
      6,
@@ -15034,9 +16358,94 @@
    "toxicidade": null,
    "notas": {
     "plantar": {
-     "4": "Sementeira e transplante.",
-     "6": "Para outono e inverno.",
-     "7": "Galega, tronchuda, lombarda, coração: transplante."
+     "3": "Escolha uma variedade própria da época. Faça sementeiras escalonadas.",
+     "4": "Escolha uma variedade própria da época. Faça sementeiras escalonadas. Use mudas de um alfobre anterior. Adie se o terreno estiver encharcado.",
+     "5": "Escolha uma variedade própria da época. Faça sementeiras escalonadas. Use mudas de um alfobre anterior. Adie se o terreno estiver encharcado.",
+     "6": "Escolha uma variedade própria da época. Faça sementeiras escalonadas. Use mudas de um alfobre anterior. Adie se o terreno estiver encharcado.",
+     "7": "Escolha uma variedade própria da época. Faça sementeiras escalonadas. Use mudas de um alfobre anterior. Adie se o terreno estiver encharcado.",
+     "8": "Escolha uma variedade própria da época. Faça sementeiras escalonadas. Use mudas de um alfobre anterior. Adie se o terreno estiver encharcado.",
+     "9": "Use mudas de um alfobre anterior. Adie se o terreno estiver encharcado.",
+     "10": "Use mudas de um alfobre anterior. Adie se o terreno estiver encharcado."
+    }
+   },
+   "revisao": {
+    "sementeira": {
+     "estado": "parcial",
+     "data_revisao": "2026-12-17",
+     "alcance": {
+      "verificado": [
+       "tecnica",
+       "texto"
+      ],
+      "por_rever": [
+       "meses"
+      ]
+     },
+     "fontes": [
+      {
+       "titulo": "RHS — cabbages",
+       "seccao": "Sowing / Planting",
+       "url": "https://www.rhs.org.uk/vegetables/cabbages/grow-your-own",
+       "consultado": "2026-12-17",
+       "sustenta": [
+        "tecnica",
+        "texto"
+       ]
+      },
+      {
+       "titulo": "Guimarães — COUVE_REPOLHO",
+       "seccao": "Sementeira",
+       "url": "https://www.cm-guimaraes.pt/uploads/document/file/6574/COUVE_REPOLHO.pdf",
+       "consultado": "2026-12-17",
+       "sustenta": [
+        "tecnica",
+        "texto"
+       ]
+      }
+     ],
+     "adaptacao_local": {
+      "estado": "provisoria",
+      "nota": "Janela indicativa para Sardoura. Ajuste à variedade, à drenagem da parcela e ao risco de geada."
+     }
+    },
+    "plantacao": {
+     "estado": "parcial",
+     "data_revisao": "2026-12-17",
+     "alcance": {
+      "verificado": [
+       "tecnica",
+       "texto"
+      ],
+      "por_rever": [
+       "meses"
+      ]
+     },
+     "fontes": [
+      {
+       "titulo": "RHS — cabbages",
+       "seccao": "Sowing / Planting",
+       "url": "https://www.rhs.org.uk/vegetables/cabbages/grow-your-own",
+       "consultado": "2026-12-17",
+       "sustenta": [
+        "tecnica",
+        "texto"
+       ]
+      },
+      {
+       "titulo": "Guimarães — COUVE_REPOLHO",
+       "seccao": "Sementeira",
+       "url": "https://www.cm-guimaraes.pt/uploads/document/file/6574/COUVE_REPOLHO.pdf",
+       "consultado": "2026-12-17",
+       "sustenta": [
+        "tecnica",
+        "texto"
+       ]
+      }
+     ],
+     "adaptacao_local": {
+      "estado": "provisoria",
+      "nota": "Janela indicativa para Sardoura. Ajuste à variedade, à drenagem da parcela e ao risco de geada."
+     }
     }
    }
   },
@@ -15049,25 +16458,20 @@
    "tipo_lua": "f",
    "sementeira": {
     "meses": [
-     2,
      3,
+     4,
+     5
+    ],
+    "modo": "alfobre",
+    "nota": "Escolha uma variedade própria da época. Faça sementeiras escalonadas."
+   },
+   "plantacao": {
+    "meses": [
      4,
      5,
      6,
      7,
      8
-    ],
-    "modo": "alfobre"
-   },
-   "plantacao": {
-    "meses": [
-     3,
-     4,
-     5,
-     6,
-     7,
-     8,
-     9
     ],
     "o_que": null
    },
@@ -15090,7 +16494,97 @@
    "resistencia_geada": "Tolera geadas ligeiras quando estabelecida; proteja mudas de frio forte.",
    "exposicao": "Sol pleno.",
    "autoctone": null,
-   "toxicidade": null
+   "toxicidade": null,
+   "revisao": {
+    "sementeira": {
+     "estado": "parcial",
+     "data_revisao": "2026-12-17",
+     "alcance": {
+      "verificado": [
+       "tecnica",
+       "texto"
+      ],
+      "por_rever": [
+       "meses"
+      ]
+     },
+     "fontes": [
+      {
+       "titulo": "RHS — cauliflower",
+       "seccao": "Sowing / Planting",
+       "url": "https://www.rhs.org.uk/vegetables/cauliflower/grow-your-own",
+       "consultado": "2026-12-17",
+       "sustenta": [
+        "tecnica",
+        "texto"
+       ]
+      },
+      {
+       "titulo": "Guimarães — COUVE_FLOR",
+       "seccao": "Sementeira",
+       "url": "https://www.cm-guimaraes.pt/uploads/document/file/6571/COUVE_FLOR.pdf",
+       "consultado": "2026-12-17",
+       "sustenta": [
+        "tecnica",
+        "texto"
+       ]
+      }
+     ],
+     "adaptacao_local": {
+      "estado": "provisoria",
+      "nota": "Janela indicativa para Sardoura. Ajuste à variedade, à drenagem da parcela e ao risco de geada."
+     }
+    },
+    "plantacao": {
+     "estado": "parcial",
+     "data_revisao": "2026-12-17",
+     "alcance": {
+      "verificado": [
+       "tecnica",
+       "texto"
+      ],
+      "por_rever": [
+       "meses"
+      ]
+     },
+     "fontes": [
+      {
+       "titulo": "RHS — cauliflower",
+       "seccao": "Sowing / Planting",
+       "url": "https://www.rhs.org.uk/vegetables/cauliflower/grow-your-own",
+       "consultado": "2026-12-17",
+       "sustenta": [
+        "tecnica",
+        "texto"
+       ]
+      },
+      {
+       "titulo": "Guimarães — COUVE_FLOR",
+       "seccao": "Sementeira",
+       "url": "https://www.cm-guimaraes.pt/uploads/document/file/6571/COUVE_FLOR.pdf",
+       "consultado": "2026-12-17",
+       "sustenta": [
+        "tecnica",
+        "texto"
+       ]
+      }
+     ],
+     "adaptacao_local": {
+      "estado": "provisoria",
+      "nota": "Janela indicativa para Sardoura. Ajuste à variedade, à drenagem da parcela e ao risco de geada."
+     }
+    }
+   },
+   "notas": {
+    "plantar": {
+     "3": "Escolha uma variedade própria da época. Faça sementeiras escalonadas.",
+     "4": "Escolha uma variedade própria da época. Faça sementeiras escalonadas. Transplante com três a cinco folhas verdadeiras.",
+     "5": "Escolha uma variedade própria da época. Faça sementeiras escalonadas. Transplante com três a cinco folhas verdadeiras.",
+     "6": "Transplante com três a cinco folhas verdadeiras.",
+     "7": "Transplante com três a cinco folhas verdadeiras.",
+     "8": "Transplante com três a cinco folhas verdadeiras."
+    }
+   }
   },
   {
    "id": "couve_galega",
@@ -15110,7 +16604,8 @@
      8,
      9
     ],
-    "modo": "alfobre"
+    "modo": "alfobre",
+    "nota": "Proteja as primeiras sementeiras do frio."
    },
    "plantacao": {
     "meses": [
@@ -15149,12 +16644,95 @@
    "toxicidade": null,
    "notas": {
     "plantar": {
-     "3": "Sementeira em alfobre ou transplante.",
-     "4": "Sementeira e transplante.",
-     "6": "Para outono e inverno.",
-     "7": "Galega, tronchuda, lombarda, coração: transplante.",
-     "9": "Transplante para o inverno.",
-     "10": "Transplante mudas de couve-galega já estabelecidas."
+     "2": "Proteja as primeiras sementeiras do frio.",
+     "3": "Proteja as primeiras sementeiras do frio. Use mudas de um alfobre anterior. Adie se o terreno estiver encharcado.",
+     "4": "Proteja as primeiras sementeiras do frio. Use mudas de um alfobre anterior. Adie se o terreno estiver encharcado.",
+     "5": "Proteja as primeiras sementeiras do frio. Use mudas de um alfobre anterior. Adie se o terreno estiver encharcado.",
+     "6": "Proteja as primeiras sementeiras do frio. Use mudas de um alfobre anterior. Adie se o terreno estiver encharcado.",
+     "7": "Proteja as primeiras sementeiras do frio. Use mudas de um alfobre anterior. Adie se o terreno estiver encharcado.",
+     "8": "Proteja as primeiras sementeiras do frio. Use mudas de um alfobre anterior. Adie se o terreno estiver encharcado.",
+     "9": "Proteja as primeiras sementeiras do frio. Use mudas de um alfobre anterior. Adie se o terreno estiver encharcado.",
+     "10": "Use mudas de um alfobre anterior. Adie se o terreno estiver encharcado."
+    }
+   },
+   "revisao": {
+    "sementeira": {
+     "estado": "parcial",
+     "data_revisao": "2026-12-17",
+     "alcance": {
+      "verificado": [
+       "tecnica",
+       "texto"
+      ],
+      "por_rever": [
+       "meses"
+      ]
+     },
+     "fontes": [
+      {
+       "titulo": "Guimarães — COUVE_GALEGA",
+       "seccao": "Sementeira",
+       "url": "https://www.cm-guimaraes.pt/uploads/document/file/6573/COUVE_GALEGA.pdf",
+       "consultado": "2026-12-17",
+       "sustenta": [
+        "tecnica",
+        "texto"
+       ]
+      },
+      {
+       "titulo": "RHS — kale",
+       "seccao": "Sowing / Planting",
+       "url": "https://www.rhs.org.uk/vegetables/kale/grow-your-own",
+       "consultado": "2026-12-17",
+       "sustenta": [
+        "tecnica",
+        "texto"
+       ]
+      }
+     ],
+     "adaptacao_local": {
+      "estado": "provisoria",
+      "nota": "Janela indicativa para Sardoura. Ajuste à variedade, à drenagem da parcela e ao risco de geada."
+     }
+    },
+    "plantacao": {
+     "estado": "parcial",
+     "data_revisao": "2026-12-17",
+     "alcance": {
+      "verificado": [
+       "tecnica",
+       "texto"
+      ],
+      "por_rever": [
+       "meses"
+      ]
+     },
+     "fontes": [
+      {
+       "titulo": "Guimarães — COUVE_GALEGA",
+       "seccao": "Sementeira",
+       "url": "https://www.cm-guimaraes.pt/uploads/document/file/6573/COUVE_GALEGA.pdf",
+       "consultado": "2026-12-17",
+       "sustenta": [
+        "tecnica",
+        "texto"
+       ]
+      },
+      {
+       "titulo": "RHS — kale",
+       "seccao": "Sowing / Planting",
+       "url": "https://www.rhs.org.uk/vegetables/kale/grow-your-own",
+       "consultado": "2026-12-17",
+       "sustenta": [
+        "tecnica",
+        "texto"
+       ]
+      }
+     ],
+     "adaptacao_local": {
+      "estado": "provisoria",
+      "nota": "Janela indicativa para Sardoura. Ajuste à variedade, à drenagem da parcela e ao risco de geada."
+     }
     }
    }
   },
@@ -15167,25 +16745,21 @@
    "tipo_lua": "f",
    "sementeira": {
     "meses": [
-     2,
      3,
+     4,
+     5,
+     6
+    ],
+    "modo": "alfobre",
+    "nota": "Escolha uma variedade própria da época. Faça sementeiras escalonadas."
+   },
+   "plantacao": {
+    "meses": [
      4,
      5,
      6,
      7,
      8
-    ],
-    "modo": "alfobre"
-   },
-   "plantacao": {
-    "meses": [
-     3,
-     4,
-     5,
-     6,
-     7,
-     8,
-     9
     ],
     "o_que": null
    },
@@ -15211,9 +16785,92 @@
    "toxicidade": null,
    "notas": {
     "plantar": {
-     "4": "Sementeira e transplante.",
-     "6": "Para outono e inverno.",
-     "7": "Galega, tronchuda, lombarda, coração: transplante."
+     "3": "Escolha uma variedade própria da época. Faça sementeiras escalonadas.",
+     "4": "Escolha uma variedade própria da época. Faça sementeiras escalonadas. Use mudas de um alfobre anterior. Adie se o terreno estiver encharcado.",
+     "5": "Escolha uma variedade própria da época. Faça sementeiras escalonadas. Use mudas de um alfobre anterior. Adie se o terreno estiver encharcado.",
+     "6": "Escolha uma variedade própria da época. Faça sementeiras escalonadas. Use mudas de um alfobre anterior. Adie se o terreno estiver encharcado.",
+     "7": "Use mudas de um alfobre anterior. Adie se o terreno estiver encharcado.",
+     "8": "Use mudas de um alfobre anterior. Adie se o terreno estiver encharcado."
+    }
+   },
+   "revisao": {
+    "sementeira": {
+     "estado": "parcial",
+     "data_revisao": "2026-12-17",
+     "alcance": {
+      "verificado": [
+       "tecnica",
+       "texto"
+      ],
+      "por_rever": [
+       "meses"
+      ]
+     },
+     "fontes": [
+      {
+       "titulo": "RHS — cabbages",
+       "seccao": "Sowing / Planting",
+       "url": "https://www.rhs.org.uk/vegetables/cabbages/grow-your-own",
+       "consultado": "2026-12-17",
+       "sustenta": [
+        "tecnica",
+        "texto"
+       ]
+      },
+      {
+       "titulo": "Guimarães — COUVE_REPOLHO",
+       "seccao": "Sementeira",
+       "url": "https://www.cm-guimaraes.pt/uploads/document/file/6574/COUVE_REPOLHO.pdf",
+       "consultado": "2026-12-17",
+       "sustenta": [
+        "tecnica",
+        "texto"
+       ]
+      }
+     ],
+     "adaptacao_local": {
+      "estado": "provisoria",
+      "nota": "Janela indicativa para Sardoura. Ajuste à variedade, à drenagem da parcela e ao risco de geada."
+     }
+    },
+    "plantacao": {
+     "estado": "parcial",
+     "data_revisao": "2026-12-17",
+     "alcance": {
+      "verificado": [
+       "tecnica",
+       "texto"
+      ],
+      "por_rever": [
+       "meses"
+      ]
+     },
+     "fontes": [
+      {
+       "titulo": "RHS — cabbages",
+       "seccao": "Sowing / Planting",
+       "url": "https://www.rhs.org.uk/vegetables/cabbages/grow-your-own",
+       "consultado": "2026-12-17",
+       "sustenta": [
+        "tecnica",
+        "texto"
+       ]
+      },
+      {
+       "titulo": "Guimarães — COUVE_REPOLHO",
+       "seccao": "Sementeira",
+       "url": "https://www.cm-guimaraes.pt/uploads/document/file/6574/COUVE_REPOLHO.pdf",
+       "consultado": "2026-12-17",
+       "sustenta": [
+        "tecnica",
+        "texto"
+       ]
+      }
+     ],
+     "adaptacao_local": {
+      "estado": "provisoria",
+      "nota": "Janela indicativa para Sardoura. Ajuste à variedade, à drenagem da parcela e ao risco de geada."
+     }
     }
    }
   },
@@ -15234,7 +16891,8 @@
      7,
      8
     ],
-    "modo": "alfobre"
+    "modo": "alfobre",
+    "nota": "Proteja as primeiras sementeiras do frio."
    },
    "plantacao": {
     "meses": [
@@ -15269,11 +16927,94 @@
    "toxicidade": null,
    "notas": {
     "plantar": {
-     "3": "Sementeira em alfobre ou transplante.",
-     "4": "Sementeira e transplante.",
-     "6": "Para outono e inverno.",
-     "7": "Galega, tronchuda, lombarda, coração: transplante.",
-     "9": "Transplante para o inverno."
+     "2": "Proteja as primeiras sementeiras do frio.",
+     "3": "Proteja as primeiras sementeiras do frio. Use mudas de um alfobre anterior. Adie se o terreno estiver encharcado.",
+     "4": "Proteja as primeiras sementeiras do frio. Use mudas de um alfobre anterior. Adie se o terreno estiver encharcado.",
+     "5": "Proteja as primeiras sementeiras do frio. Use mudas de um alfobre anterior. Adie se o terreno estiver encharcado.",
+     "6": "Proteja as primeiras sementeiras do frio. Use mudas de um alfobre anterior. Adie se o terreno estiver encharcado.",
+     "7": "Proteja as primeiras sementeiras do frio. Use mudas de um alfobre anterior. Adie se o terreno estiver encharcado.",
+     "8": "Proteja as primeiras sementeiras do frio. Use mudas de um alfobre anterior. Adie se o terreno estiver encharcado.",
+     "9": "Use mudas de um alfobre anterior. Adie se o terreno estiver encharcado."
+    }
+   },
+   "revisao": {
+    "sementeira": {
+     "estado": "parcial",
+     "data_revisao": "2026-12-17",
+     "alcance": {
+      "verificado": [
+       "tecnica",
+       "texto"
+      ],
+      "por_rever": [
+       "meses"
+      ]
+     },
+     "fontes": [
+      {
+       "titulo": "Guimarães — COUVE_TRONCHUDA",
+       "seccao": "Sementeira",
+       "url": "https://www.cm-guimaraes.pt/uploads/document/file/6576/COUVE_TRONCHUDA.pdf",
+       "consultado": "2026-12-17",
+       "sustenta": [
+        "tecnica",
+        "texto"
+       ]
+      },
+      {
+       "titulo": "RHS — cabbages",
+       "seccao": "Sowing / Planting",
+       "url": "https://www.rhs.org.uk/vegetables/cabbages/grow-your-own",
+       "consultado": "2026-12-17",
+       "sustenta": [
+        "tecnica",
+        "texto"
+       ]
+      }
+     ],
+     "adaptacao_local": {
+      "estado": "provisoria",
+      "nota": "Janela indicativa para Sardoura. Ajuste à variedade, à drenagem da parcela e ao risco de geada."
+     }
+    },
+    "plantacao": {
+     "estado": "parcial",
+     "data_revisao": "2026-12-17",
+     "alcance": {
+      "verificado": [
+       "tecnica",
+       "texto"
+      ],
+      "por_rever": [
+       "meses"
+      ]
+     },
+     "fontes": [
+      {
+       "titulo": "Guimarães — COUVE_TRONCHUDA",
+       "seccao": "Sementeira",
+       "url": "https://www.cm-guimaraes.pt/uploads/document/file/6576/COUVE_TRONCHUDA.pdf",
+       "consultado": "2026-12-17",
+       "sustenta": [
+        "tecnica",
+        "texto"
+       ]
+      },
+      {
+       "titulo": "RHS — cabbages",
+       "seccao": "Sowing / Planting",
+       "url": "https://www.rhs.org.uk/vegetables/cabbages/grow-your-own",
+       "consultado": "2026-12-17",
+       "sustenta": [
+        "tecnica",
+        "texto"
+       ]
+      }
+     ],
+     "adaptacao_local": {
+      "estado": "provisoria",
+      "nota": "Janela indicativa para Sardoura. Ajuste à variedade, à drenagem da parcela e ao risco de geada."
+     }
     }
    }
   },
@@ -15431,11 +17172,11 @@
      7,
      8
     ],
-    "modo": "alfobre"
+    "modo": "alfobre",
+    "nota": "Semeie ao abrigo do frio para reduzir a subida precoce à flor."
    },
    "plantacao": {
     "meses": [
-     4,
      5,
      6,
      7,
@@ -15462,7 +17203,73 @@
    "toxicidade": null,
    "notas": {
     "plantar": {
-     "8": "Sementeira ou transplante."
+     "3": "Semeie ao abrigo do frio para reduzir a subida precoce à flor.",
+     "4": "Semeie ao abrigo do frio para reduzir a subida precoce à flor.",
+     "5": "Semeie ao abrigo do frio para reduzir a subida precoce à flor. Transplante quando as noites já forem amenas.",
+     "6": "Semeie ao abrigo do frio para reduzir a subida precoce à flor. Transplante quando as noites já forem amenas.",
+     "7": "Semeie ao abrigo do frio para reduzir a subida precoce à flor. Transplante quando as noites já forem amenas.",
+     "8": "Semeie ao abrigo do frio para reduzir a subida precoce à flor. Transplante quando as noites já forem amenas.",
+     "9": "Transplante quando as noites já forem amenas."
+    }
+   },
+   "revisao": {
+    "sementeira": {
+     "estado": "parcial",
+     "data_revisao": "2026-12-17",
+     "alcance": {
+      "verificado": [
+       "tecnica",
+       "texto"
+      ],
+      "por_rever": [
+       "meses"
+      ]
+     },
+     "fontes": [
+      {
+       "titulo": "RHS — endive",
+       "seccao": "Sowing / Planting",
+       "url": "https://www.rhs.org.uk/vegetables/endive/grow-your-own",
+       "consultado": "2026-12-17",
+       "sustenta": [
+        "tecnica",
+        "texto"
+       ]
+      }
+     ],
+     "adaptacao_local": {
+      "estado": "provisoria",
+      "nota": "Janela indicativa para Sardoura. Ajuste à variedade, à drenagem da parcela e ao risco de geada."
+     }
+    },
+    "plantacao": {
+     "estado": "parcial",
+     "data_revisao": "2026-12-17",
+     "alcance": {
+      "verificado": [
+       "tecnica",
+       "texto"
+      ],
+      "por_rever": [
+       "meses"
+      ]
+     },
+     "fontes": [
+      {
+       "titulo": "RHS — endive",
+       "seccao": "Sowing / Planting",
+       "url": "https://www.rhs.org.uk/vegetables/endive/grow-your-own",
+       "consultado": "2026-12-17",
+       "sustenta": [
+        "tecnica",
+        "texto"
+       ]
+      }
+     ],
+     "adaptacao_local": {
+      "estado": "provisoria",
+      "nota": "Janela indicativa para Sardoura. Ajuste à variedade, à drenagem da parcela e ao risco de geada."
+     }
     }
    }
   },
@@ -15477,12 +17284,11 @@
     "meses": [
      10,
      11,
-     12,
-     1,
-     2,
-     3
+     3,
+     4
     ],
-    "modo": "direta"
+    "modo": "direta",
+    "nota": "No outono use variedades de inverno e evite solos encharcados."
    },
    "colheita": [
     3,
@@ -15500,9 +17306,51 @@
    "toxicidade": null,
    "notas": {
     "plantar": {
-     "1": "Sementeira direta.",
-     "2": "Últimas sementeiras do inverno.",
-     "10": "Sementeira direta."
+     "3": "No outono use variedades de inverno e evite solos encharcados.",
+     "4": "No outono use variedades de inverno e evite solos encharcados.",
+     "10": "No outono use variedades de inverno e evite solos encharcados.",
+     "11": "No outono use variedades de inverno e evite solos encharcados."
+    }
+   },
+   "revisao": {
+    "sementeira": {
+     "estado": "parcial",
+     "data_revisao": "2026-12-17",
+     "alcance": {
+      "verificado": [
+       "tecnica",
+       "texto"
+      ],
+      "por_rever": [
+       "meses"
+      ]
+     },
+     "fontes": [
+      {
+       "titulo": "Guimarães — ERVILHA",
+       "seccao": "Sementeira",
+       "url": "https://www.cm-guimaraes.pt/uploads/document/file/6577/ERVILHA.pdf",
+       "consultado": "2026-12-17",
+       "sustenta": [
+        "tecnica",
+        "texto"
+       ]
+      },
+      {
+       "titulo": "RHS — peas",
+       "seccao": "Sowing / Planting",
+       "url": "https://www.rhs.org.uk/vegetables/peas/grow-your-own",
+       "consultado": "2026-12-17",
+       "sustenta": [
+        "tecnica",
+        "texto"
+       ]
+      }
+     ],
+     "adaptacao_local": {
+      "estado": "provisoria",
+      "nota": "Janela indicativa para Sardoura. Ajuste à variedade, à drenagem da parcela e ao risco de geada."
+     }
     }
    }
   },
@@ -15515,14 +17363,14 @@
    "tipo_lua": "f",
    "sementeira": {
     "meses": [
-     3,
-     4
+     2,
+     3
     ],
-    "modo": "alfobre"
+    "modo": "alfobre",
+    "nota": "Para formar plantas, semeie em vasos ao abrigo."
    },
    "plantacao": {
     "meses": [
-     2,
      3
     ],
     "o_que": "garras (coroas)"
@@ -15552,7 +17400,68 @@
    "toxicidade": null,
    "notas": {
     "plantar": {
-     "2": "Plantar as garras."
+     "2": "Para formar plantas, semeie em vasos ao abrigo.",
+     "3": "Para formar plantas, semeie em vasos ao abrigo. As coroas em repouso são uma alternativa à sementeira. Não colha no ano de instalação."
+    }
+   },
+   "revisao": {
+    "sementeira": {
+     "estado": "parcial",
+     "data_revisao": "2026-12-17",
+     "alcance": {
+      "verificado": [
+       "tecnica",
+       "texto"
+      ],
+      "por_rever": [
+       "meses"
+      ]
+     },
+     "fontes": [
+      {
+       "titulo": "RHS — asparagus",
+       "seccao": "Sowing / Planting",
+       "url": "https://www.rhs.org.uk/vegetables/asparagus/grow-your-own",
+       "consultado": "2026-12-17",
+       "sustenta": [
+        "tecnica",
+        "texto"
+       ]
+      }
+     ],
+     "adaptacao_local": {
+      "estado": "provisoria",
+      "nota": "Janela indicativa para Sardoura. Ajuste à variedade, à drenagem da parcela e ao risco de geada."
+     }
+    },
+    "plantacao": {
+     "estado": "parcial",
+     "data_revisao": "2026-12-17",
+     "alcance": {
+      "verificado": [
+       "tecnica",
+       "texto"
+      ],
+      "por_rever": [
+       "meses"
+      ]
+     },
+     "fontes": [
+      {
+       "titulo": "RHS — asparagus",
+       "seccao": "Sowing / Planting",
+       "url": "https://www.rhs.org.uk/vegetables/asparagus/grow-your-own",
+       "consultado": "2026-12-17",
+       "sustenta": [
+        "tecnica",
+        "texto"
+       ]
+      }
+     ],
+     "adaptacao_local": {
+      "estado": "provisoria",
+      "nota": "Janela indicativa para Sardoura. Ajuste à variedade, à drenagem da parcela e ao risco de geada."
+     }
     }
    }
   },
@@ -15568,12 +17477,13 @@
      2,
      3,
      4,
+     8,
      9,
      10,
-     11,
-     8
+     11
     ],
-    "modo": "direta"
+    "modo": "direta",
+    "nota": "Evite calor ou frio intensos. No fim do verão espere que refresque."
    },
    "colheita": [
     10,
@@ -15595,10 +17505,54 @@
    "toxicidade": null,
    "notas": {
     "plantar": {
-     "2": "Sementeira ou transplante.",
-     "3": "Sementeira ou transplante.",
-     "8": "Semeie no fim de agosto se o tempo já tiver refrescado. Se continuar calor, espere por setembro.",
-     "9": "Sementeira ou transplante."
+     "2": "Evite calor ou frio intensos. No fim do verão espere que refresque.",
+     "3": "Evite calor ou frio intensos. No fim do verão espere que refresque.",
+     "4": "Evite calor ou frio intensos. No fim do verão espere que refresque.",
+     "8": "Evite calor ou frio intensos. No fim do verão espere que refresque.",
+     "9": "Evite calor ou frio intensos. No fim do verão espere que refresque.",
+     "10": "Evite calor ou frio intensos. No fim do verão espere que refresque.",
+     "11": "Evite calor ou frio intensos. No fim do verão espere que refresque."
+    }
+   },
+   "revisao": {
+    "sementeira": {
+     "estado": "parcial",
+     "data_revisao": "2026-12-17",
+     "alcance": {
+      "verificado": [
+       "tecnica",
+       "texto"
+      ],
+      "por_rever": [
+       "meses"
+      ]
+     },
+     "fontes": [
+      {
+       "titulo": "RHS — spinach",
+       "seccao": "Sowing / Planting",
+       "url": "https://www.rhs.org.uk/vegetables/spinach/grow-your-own",
+       "consultado": "2026-12-17",
+       "sustenta": [
+        "tecnica",
+        "texto"
+       ]
+      },
+      {
+       "titulo": "Guimarães — ESPINAFRE",
+       "seccao": "Sementeira",
+       "url": "https://www.cm-guimaraes.pt/uploads/document/file/6575/ESPINAFRE.pdf",
+       "consultado": "2026-12-17",
+       "sustenta": [
+        "tecnica",
+        "texto"
+       ]
+      }
+     ],
+     "adaptacao_local": {
+      "estado": "provisoria",
+      "nota": "Janela indicativa para Sardoura. Ajuste à variedade, à drenagem da parcela e ao risco de geada."
+     }
     }
    }
   },
@@ -15617,7 +17571,8 @@
      1,
      2
     ],
-    "modo": "direta"
+    "modo": "direta",
+    "nota": "Para o outono escolha variedades resistentes ao frio. Evite terra encharcada."
    },
    "colheita": [
     4,
@@ -15634,9 +17589,52 @@
    "toxicidade": null,
    "notas": {
     "plantar": {
-     "1": "Sementeira direta.",
-     "2": "Últimas sementeiras do inverno.",
-     "10": "Sementeira direta."
+     "1": "Para o outono escolha variedades resistentes ao frio. Evite terra encharcada.",
+     "2": "Para o outono escolha variedades resistentes ao frio. Evite terra encharcada.",
+     "10": "Para o outono escolha variedades resistentes ao frio. Evite terra encharcada.",
+     "11": "Para o outono escolha variedades resistentes ao frio. Evite terra encharcada.",
+     "12": "Para o outono escolha variedades resistentes ao frio. Evite terra encharcada."
+    }
+   },
+   "revisao": {
+    "sementeira": {
+     "estado": "parcial",
+     "data_revisao": "2026-12-17",
+     "alcance": {
+      "verificado": [
+       "tecnica",
+       "texto"
+      ],
+      "por_rever": [
+       "meses"
+      ]
+     },
+     "fontes": [
+      {
+       "titulo": "Guimarães — FAVA",
+       "seccao": "Sementeira",
+       "url": "https://www.cm-guimaraes.pt/uploads/document/file/6580/FAVA.pdf",
+       "consultado": "2026-12-17",
+       "sustenta": [
+        "tecnica",
+        "texto"
+       ]
+      },
+      {
+       "titulo": "RHS — broad-beans",
+       "seccao": "Sowing / Planting",
+       "url": "https://www.rhs.org.uk/vegetables/broad-beans/grow-your-own",
+       "consultado": "2026-12-17",
+       "sustenta": [
+        "tecnica",
+        "texto"
+       ]
+      }
+     ],
+     "adaptacao_local": {
+      "estado": "provisoria",
+      "nota": "Janela indicativa para Sardoura. Ajuste à variedade, à drenagem da parcela e ao risco de geada."
+     }
     }
    }
   },
@@ -16675,7 +18673,8 @@
      10,
      11
     ],
-    "modo": "direta"
+    "modo": "direta",
+    "nota": "Use variedades de todo o ano. Semeie pequenas quantidades de cada vez e proteja as primeiras do frio."
    },
    "colheita": [
     3,
@@ -16699,11 +18698,57 @@
    "toxicidade": null,
    "notas": {
     "plantar": {
-     "2": "Sementeira direta ao ar livre.",
-     "3": "Sementeira direta.",
-     "7": "Sementeira direta.",
-     "8": "Sementeira direta.",
-     "9": "Sementeira direta."
+     "2": "Use variedades de todo o ano. Semeie pequenas quantidades de cada vez e proteja as primeiras do frio.",
+     "3": "Use variedades de todo o ano. Semeie pequenas quantidades de cada vez e proteja as primeiras do frio.",
+     "4": "Use variedades de todo o ano. Semeie pequenas quantidades de cada vez e proteja as primeiras do frio.",
+     "5": "Use variedades de todo o ano. Semeie pequenas quantidades de cada vez e proteja as primeiras do frio.",
+     "6": "Use variedades de todo o ano. Semeie pequenas quantidades de cada vez e proteja as primeiras do frio.",
+     "7": "Use variedades de todo o ano. Semeie pequenas quantidades de cada vez e proteja as primeiras do frio.",
+     "8": "Use variedades de todo o ano. Semeie pequenas quantidades de cada vez e proteja as primeiras do frio.",
+     "9": "Use variedades de todo o ano. Semeie pequenas quantidades de cada vez e proteja as primeiras do frio.",
+     "10": "Use variedades de todo o ano. Semeie pequenas quantidades de cada vez e proteja as primeiras do frio.",
+     "11": "Use variedades de todo o ano. Semeie pequenas quantidades de cada vez e proteja as primeiras do frio."
+    }
+   },
+   "revisao": {
+    "sementeira": {
+     "estado": "parcial",
+     "data_revisao": "2026-12-17",
+     "alcance": {
+      "verificado": [
+       "tecnica",
+       "texto"
+      ],
+      "por_rever": [
+       "meses"
+      ]
+     },
+     "fontes": [
+      {
+       "titulo": "RHS — radishes",
+       "seccao": "Sowing / Planting",
+       "url": "https://www.rhs.org.uk/vegetables/radishes/grow-your-own",
+       "consultado": "2026-12-17",
+       "sustenta": [
+        "tecnica",
+        "texto"
+       ]
+      },
+      {
+       "titulo": "Guimarães — Rabanete",
+       "seccao": "Sementeira",
+       "url": "https://www.cm-guimaraes.pt/cmguimaraes/uploads/writer_file/document/443/RABANETE.pdf",
+       "consultado": "2026-12-17",
+       "sustenta": [
+        "tecnica",
+        "texto"
+       ]
+      }
+     ],
+     "adaptacao_local": {
+      "estado": "provisoria",
+      "nota": "Janela indicativa para Sardoura. Ajuste à variedade, à drenagem da parcela e ao risco de geada."
+     }
     }
    }
   },
