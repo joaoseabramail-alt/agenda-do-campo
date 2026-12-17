@@ -6029,7 +6029,7 @@
       5,
       6
      ],
-     "nota": null
+     "nota": "Semeie em vasos ao abrigo do frio. No exterior, espere pelo fim das geadas e por noites acima de 10 °C."
     }
    },
    "poda": [
@@ -6087,6 +6087,54 @@
       "estado": "provisoria",
       "nota": "Sem validação em Sardoura. Ajuste ao desenvolvimento da planta e ao risco de geada."
      }
+    },
+    "propagacao.sementeira": {
+     "estado": "parcial",
+     "data_revisao": "2026-12-17",
+     "alcance": {
+      "verificado": [
+       "tecnica",
+       "texto"
+      ],
+      "por_rever": [
+       "meses",
+       "dificuldade"
+      ]
+     },
+     "fontes": [
+      {
+       "titulo": "Município de Guimarães — MANJERICAO",
+       "seccao": "Sementeira e temperatura",
+       "url": "https://www.cm-guimaraes.pt/uploads/document/file/6581/MANJERICAO.pdf",
+       "consultado": "2026-12-17",
+       "sustenta": [
+        "tecnica",
+        "texto"
+       ]
+      },
+      {
+       "titulo": "RHS — basil",
+       "seccao": "Sowing / Growing",
+       "url": "https://www.rhs.org.uk/herbs/basil/grow-your-own",
+       "consultado": "2026-12-17",
+       "sustenta": [
+        "tecnica",
+        "texto"
+       ]
+      }
+     ],
+     "adaptacao_local": {
+      "estado": "provisoria",
+      "nota": "Em Sardoura, confirme o risco de geada na parcela. Meses indicativos, sem data local validada para a última geada."
+     }
+    }
+   },
+   "notas": {
+    "plantar": {
+     "3": "Semeie em vasos ao abrigo do frio. No exterior, espere pelo fim das geadas e por noites acima de 10 °C.",
+     "4": "Semeie em vasos ao abrigo do frio. No exterior, espere pelo fim das geadas e por noites acima de 10 °C.",
+     "5": "Semeie em vasos ao abrigo do frio. No exterior, espere pelo fim das geadas e por noites acima de 10 °C.",
+     "6": "Semeie em vasos ao abrigo do frio. No exterior, espere pelo fim das geadas e por noites acima de 10 °C."
     }
    }
   },
@@ -14147,15 +14195,14 @@
    "geada": true,
    "sementeira": {
     "meses": [
-     3,
      4,
      5
     ],
-    "modo": "alfobre"
+    "modo": "alfobre",
+    "nota": "Em vasos individuais, ao abrigo do frio. Use sementes de variedades adaptadas ao verão local."
    },
    "plantacao": {
     "meses": [
-     4,
      5,
      6
     ],
@@ -14176,9 +14223,79 @@
    "toxicidade": null,
    "notas": {
     "plantar": {
-     "3": "Protegido do frio.",
-     "4": "Sementeira em alfobre; ao ar livre só no fim do mês.",
-     "5": "Sementeira ou transplante."
+     "4": "Em vasos individuais, ao abrigo do frio. Use sementes de variedades adaptadas ao verão local.",
+     "5": "Em vasos individuais, ao abrigo do frio. Use sementes de variedades adaptadas ao verão local. Para transplantar, use mudas de uma sementeira anterior. Habitue as mudas ao exterior aos poucos. Transplante só depois de passar o risco de geada, com o solo quente. Mantenha o torrão inteiro.",
+     "6": "Habitue as mudas ao exterior aos poucos. Transplante só depois de passar o risco de geada, com o solo quente. Mantenha o torrão inteiro."
+    }
+   },
+   "revisao": {
+    "sementeira": {
+     "estado": "parcial",
+     "data_revisao": "2026-12-17",
+     "alcance": {
+      "verificado": [
+       "tecnica",
+       "texto"
+      ],
+      "por_rever": [
+       "meses"
+      ]
+     },
+     "fontes": [
+      {
+       "titulo": "RHS — pumpkins",
+       "seccao": "Sowing / Growing",
+       "url": "https://www.rhs.org.uk/vegetables/pumpkins/grow-your-own",
+       "consultado": "2026-12-17",
+       "sustenta": [
+        "tecnica",
+        "texto"
+       ]
+      }
+     ],
+     "adaptacao_local": {
+      "estado": "provisoria",
+      "nota": "Em Sardoura, confirme o risco de geada na parcela. Meses indicativos, sem data local validada para a última geada."
+     }
+    },
+    "plantacao": {
+     "estado": "parcial",
+     "data_revisao": "2026-12-17",
+     "alcance": {
+      "verificado": [
+       "tecnica",
+       "texto"
+      ],
+      "por_rever": [
+       "meses"
+      ]
+     },
+     "fontes": [
+      {
+       "titulo": "RHS — pumpkins",
+       "seccao": "Sowing / Growing",
+       "url": "https://www.rhs.org.uk/vegetables/pumpkins/grow-your-own",
+       "consultado": "2026-12-17",
+       "sustenta": [
+        "tecnica",
+        "texto"
+       ]
+      },
+      {
+       "titulo": "RHS — Hardening off tender plants",
+       "seccao": "When and how to harden off",
+       "url": "https://www.rhs.org.uk/prevention-protection/hardening-off-tender-plants",
+       "consultado": "2026-12-17",
+       "sustenta": [
+        "tecnica",
+        "texto"
+       ]
+      }
+     ],
+     "adaptacao_local": {
+      "estado": "provisoria",
+      "nota": "Em Sardoura, confirme o risco de geada na parcela. Meses indicativos, sem data local validada para a última geada."
+     }
     }
    }
   },
@@ -14471,11 +14588,10 @@
    "geada": true,
    "sementeira": {
     "meses": [
-     2,
-     3,
-     4
+     3
     ],
-    "modo": "alfobre"
+    "modo": "alfobre",
+    "nota": "Em abrigo quente e luminoso. Para germinar, pelo menos 21 °C."
    },
    "plantacao": {
     "meses": [
@@ -14500,9 +14616,99 @@
    "toxicidade": null,
    "notas": {
     "plantar": {
-     "2": "Em estufa ou junto a uma parede abrigada, para transplantar em maio.",
-     "4": "Só no fim do mês e em local abrigado; aqui ainda pode gear até meados de abril. O normal é maio.",
-     "5": "Época principal de transplante em Castelo de Paiva."
+     "3": "Em abrigo quente e luminoso. Para germinar, pelo menos 21 °C.",
+     "5": "Habitue as mudas ao exterior aos poucos. Transplante só depois de passar o risco de geada, com o solo quente. Escolha uma leira soalheira e abrigada.",
+     "6": "Habitue as mudas ao exterior aos poucos. Transplante só depois de passar o risco de geada, com o solo quente. Escolha uma leira soalheira e abrigada."
+    }
+   },
+   "revisao": {
+    "sementeira": {
+     "estado": "parcial",
+     "data_revisao": "2026-12-17",
+     "alcance": {
+      "verificado": [
+       "tecnica",
+       "texto"
+      ],
+      "por_rever": [
+       "meses"
+      ]
+     },
+     "fontes": [
+      {
+       "titulo": "Município de Guimarães — BERINGELA",
+       "seccao": "Sementeira e temperatura",
+       "url": "https://www.cm-guimaraes.pt/uploads/document/file/6559/BERINGELA.pdf",
+       "consultado": "2026-12-17",
+       "sustenta": [
+        "tecnica",
+        "texto"
+       ]
+      },
+      {
+       "titulo": "RHS — aubergines",
+       "seccao": "Sowing / Growing",
+       "url": "https://www.rhs.org.uk/vegetables/aubergines/grow-your-own",
+       "consultado": "2026-12-17",
+       "sustenta": [
+        "tecnica",
+        "texto"
+       ]
+      }
+     ],
+     "adaptacao_local": {
+      "estado": "provisoria",
+      "nota": "Em Sardoura, confirme o risco de geada na parcela. Meses indicativos, sem data local validada para a última geada."
+     }
+    },
+    "plantacao": {
+     "estado": "parcial",
+     "data_revisao": "2026-12-17",
+     "alcance": {
+      "verificado": [
+       "tecnica",
+       "texto"
+      ],
+      "por_rever": [
+       "meses"
+      ]
+     },
+     "fontes": [
+      {
+       "titulo": "Município de Guimarães — BERINGELA",
+       "seccao": "Sementeira e temperatura",
+       "url": "https://www.cm-guimaraes.pt/uploads/document/file/6559/BERINGELA.pdf",
+       "consultado": "2026-12-17",
+       "sustenta": [
+        "tecnica",
+        "texto"
+       ]
+      },
+      {
+       "titulo": "RHS — aubergines",
+       "seccao": "Sowing / Growing",
+       "url": "https://www.rhs.org.uk/vegetables/aubergines/grow-your-own",
+       "consultado": "2026-12-17",
+       "sustenta": [
+        "tecnica",
+        "texto"
+       ]
+      },
+      {
+       "titulo": "RHS — Hardening off tender plants",
+       "seccao": "When and how to harden off",
+       "url": "https://www.rhs.org.uk/prevention-protection/hardening-off-tender-plants",
+       "consultado": "2026-12-17",
+       "sustenta": [
+        "tecnica",
+        "texto"
+       ]
+      }
+     ],
+     "adaptacao_local": {
+      "estado": "provisoria",
+      "nota": "Em Sardoura, confirme o risco de geada na parcela. Meses indicativos, sem data local validada para a última geada."
+     }
     }
    }
   },
@@ -15081,16 +15287,14 @@
    "geada": true,
    "sementeira": {
     "meses": [
-     3,
      4,
-     5,
-     6
+     5
     ],
-    "modo": "alfobre"
+    "modo": "alfobre",
+    "nota": "Em vasos individuais, ao abrigo do frio. Semeie em abril ou no início de maio."
    },
    "plantacao": {
     "meses": [
-     4,
      5,
      6,
      7
@@ -15114,9 +15318,100 @@
    "toxicidade": null,
    "notas": {
     "plantar": {
-     "4": "Sementeira em alfobre; ao ar livre só no fim do mês.",
-     "5": "Sementeira ou transplante.",
-     "6": "Segunda sementeira."
+     "4": "Em vasos individuais, ao abrigo do frio. Semeie em abril ou no início de maio.",
+     "5": "Em vasos individuais, ao abrigo do frio. Semeie em abril ou no início de maio. Para transplantar, use mudas de uma sementeira anterior. Habitue as mudas ao exterior aos poucos. Transplante só depois de passar o risco de geada, com o solo quente. Mantenha o torrão inteiro.",
+     "6": "Habitue as mudas ao exterior aos poucos. Transplante só depois de passar o risco de geada, com o solo quente. Mantenha o torrão inteiro.",
+     "7": "Habitue as mudas ao exterior aos poucos. Transplante só depois de passar o risco de geada, com o solo quente. Mantenha o torrão inteiro."
+    }
+   },
+   "revisao": {
+    "sementeira": {
+     "estado": "parcial",
+     "data_revisao": "2026-12-17",
+     "alcance": {
+      "verificado": [
+       "tecnica",
+       "texto"
+      ],
+      "por_rever": [
+       "meses"
+      ]
+     },
+     "fontes": [
+      {
+       "titulo": "Município de Guimarães — COURGETTE",
+       "seccao": "Sementeira e temperatura",
+       "url": "https://www.cm-guimaraes.pt/uploads/document/file/6568/COURGETTE.pdf",
+       "consultado": "2026-12-17",
+       "sustenta": [
+        "tecnica",
+        "texto"
+       ]
+      },
+      {
+       "titulo": "RHS — courgettes",
+       "seccao": "Sowing / Growing",
+       "url": "https://www.rhs.org.uk/vegetables/courgettes/grow-your-own",
+       "consultado": "2026-12-17",
+       "sustenta": [
+        "tecnica",
+        "texto"
+       ]
+      }
+     ],
+     "adaptacao_local": {
+      "estado": "provisoria",
+      "nota": "Em Sardoura, confirme o risco de geada na parcela. Meses indicativos, sem data local validada para a última geada."
+     }
+    },
+    "plantacao": {
+     "estado": "parcial",
+     "data_revisao": "2026-12-17",
+     "alcance": {
+      "verificado": [
+       "tecnica",
+       "texto"
+      ],
+      "por_rever": [
+       "meses"
+      ]
+     },
+     "fontes": [
+      {
+       "titulo": "Município de Guimarães — COURGETTE",
+       "seccao": "Sementeira e temperatura",
+       "url": "https://www.cm-guimaraes.pt/uploads/document/file/6568/COURGETTE.pdf",
+       "consultado": "2026-12-17",
+       "sustenta": [
+        "tecnica",
+        "texto"
+       ]
+      },
+      {
+       "titulo": "RHS — courgettes",
+       "seccao": "Sowing / Growing",
+       "url": "https://www.rhs.org.uk/vegetables/courgettes/grow-your-own",
+       "consultado": "2026-12-17",
+       "sustenta": [
+        "tecnica",
+        "texto"
+       ]
+      },
+      {
+       "titulo": "RHS — Hardening off tender plants",
+       "seccao": "When and how to harden off",
+       "url": "https://www.rhs.org.uk/prevention-protection/hardening-off-tender-plants",
+       "consultado": "2026-12-17",
+       "sustenta": [
+        "tecnica",
+        "texto"
+       ]
+      }
+     ],
+     "adaptacao_local": {
+      "estado": "provisoria",
+      "nota": "Em Sardoura, confirme o risco de geada na parcela. Meses indicativos, sem data local validada para a última geada."
+     }
     }
    }
   },
@@ -15355,12 +15650,12 @@
    "geada": true,
    "sementeira": {
     "meses": [
-     4,
      5,
      6,
      7
     ],
-    "modo": "direta"
+    "modo": "direta",
+    "nota": "Depois das geadas, com a terra já quente."
    },
    "colheita": [
     6,
@@ -15379,10 +15674,60 @@
    "toxicidade": null,
    "notas": {
     "plantar": {
-     "4": "Sementeira direta.",
-     "5": "Todas as variedades, incluindo o feijão de trepar no milho.",
-     "6": "Últimas sementeiras até meados do mês.",
-     "7": "Só no início do mês."
+     "5": "Depois das geadas, com a terra já quente. O feijão de trepar pode usar o milho como tutor.",
+     "6": "Depois das geadas, com a terra já quente.",
+     "7": "Depois das geadas, com a terra já quente."
+    }
+   },
+   "revisao": {
+    "sementeira": {
+     "estado": "parcial",
+     "data_revisao": "2026-12-17",
+     "alcance": {
+      "verificado": [
+       "tecnica",
+       "texto"
+      ],
+      "por_rever": [
+       "meses"
+      ]
+     },
+     "fontes": [
+      {
+       "titulo": "Município de Guimarães — FEIJAO",
+       "seccao": "Sementeira e temperatura",
+       "url": "https://www.cm-guimaraes.pt/uploads/document/file/6578/FEIJAO.pdf",
+       "consultado": "2026-12-17",
+       "sustenta": [
+        "tecnica",
+        "texto"
+       ]
+      },
+      {
+       "titulo": "RHS — french-beans",
+       "seccao": "Sowing / Growing",
+       "url": "https://www.rhs.org.uk/vegetables/french-beans/grow-your-own",
+       "consultado": "2026-12-17",
+       "sustenta": [
+        "tecnica",
+        "texto"
+       ]
+      },
+      {
+       "titulo": "UF/IFAS — Three Sisters for Florida",
+       "seccao": "Trellis",
+       "url": "https://gardeningsolutions.ifas.ufl.edu/plants/edibles/vegetables/three-sisters-for-florida/",
+       "consultado": "2026-12-17",
+       "sustenta": [
+        "tecnica",
+        "texto"
+       ]
+      }
+     ],
+     "adaptacao_local": {
+      "estado": "provisoria",
+      "nota": "Em Sardoura, confirme o risco de geada na parcela. Meses indicativos, sem data local validada para a última geada."
+     }
     }
    }
   },
@@ -15396,11 +15741,11 @@
    "geada": true,
    "sementeira": {
     "meses": [
-     3,
      4,
      5
     ],
-    "modo": "alfobre"
+    "modo": "alfobre",
+    "nota": "Em vasos individuais, ao abrigo do frio. Conte cerca de três semanas até ao transplante."
    },
    "plantacao": {
     "meses": [
@@ -15424,7 +15769,99 @@
    "toxicidade": null,
    "notas": {
     "plantar": {
-     "5": "Transplante em terreno quente e abrigado, virado a sul."
+     "4": "Em vasos individuais, ao abrigo do frio. Conte cerca de três semanas até ao transplante.",
+     "5": "Em vasos individuais, ao abrigo do frio. Conte cerca de três semanas até ao transplante. Para transplantar, use mudas de uma sementeira anterior. Habitue as mudas ao exterior aos poucos. Transplante só depois de passar o risco de geada, com o solo quente. Espere que a terra ultrapasse 15 °C. Preserve o torrão.",
+     "6": "Habitue as mudas ao exterior aos poucos. Transplante só depois de passar o risco de geada, com o solo quente. Espere que a terra ultrapasse 15 °C. Preserve o torrão."
+    }
+   },
+   "revisao": {
+    "sementeira": {
+     "estado": "parcial",
+     "data_revisao": "2026-12-17",
+     "alcance": {
+      "verificado": [
+       "tecnica",
+       "texto"
+      ],
+      "por_rever": [
+       "meses"
+      ]
+     },
+     "fontes": [
+      {
+       "titulo": "Município de Guimarães — MELANCIA",
+       "seccao": "Sementeira e temperatura",
+       "url": "https://www.cm-guimaraes.pt/uploads/document/file/6582/MELANCIA.pdf",
+       "consultado": "2026-12-17",
+       "sustenta": [
+        "tecnica",
+        "texto"
+       ]
+      },
+      {
+       "titulo": "University of Maryland — Growing Melons in a Home Garden",
+       "seccao": "Planting",
+       "url": "https://www.extension.umd.edu/resource/growing-melons-home-garden",
+       "consultado": "2026-12-17",
+       "sustenta": [
+        "tecnica",
+        "texto"
+       ]
+      }
+     ],
+     "adaptacao_local": {
+      "estado": "provisoria",
+      "nota": "Em Sardoura, confirme o risco de geada na parcela. Meses indicativos, sem data local validada para a última geada."
+     }
+    },
+    "plantacao": {
+     "estado": "parcial",
+     "data_revisao": "2026-12-17",
+     "alcance": {
+      "verificado": [
+       "tecnica",
+       "texto"
+      ],
+      "por_rever": [
+       "meses"
+      ]
+     },
+     "fontes": [
+      {
+       "titulo": "Município de Guimarães — MELANCIA",
+       "seccao": "Sementeira e temperatura",
+       "url": "https://www.cm-guimaraes.pt/uploads/document/file/6582/MELANCIA.pdf",
+       "consultado": "2026-12-17",
+       "sustenta": [
+        "tecnica",
+        "texto"
+       ]
+      },
+      {
+       "titulo": "University of Maryland — Growing Melons in a Home Garden",
+       "seccao": "Planting",
+       "url": "https://www.extension.umd.edu/resource/growing-melons-home-garden",
+       "consultado": "2026-12-17",
+       "sustenta": [
+        "tecnica",
+        "texto"
+       ]
+      },
+      {
+       "titulo": "RHS — Hardening off tender plants",
+       "seccao": "When and how to harden off",
+       "url": "https://www.rhs.org.uk/prevention-protection/hardening-off-tender-plants",
+       "consultado": "2026-12-17",
+       "sustenta": [
+        "tecnica",
+        "texto"
+       ]
+      }
+     ],
+     "adaptacao_local": {
+      "estado": "provisoria",
+      "nota": "Em Sardoura, confirme o risco de geada na parcela. Meses indicativos, sem data local validada para a última geada."
+     }
     }
    }
   },
@@ -15438,11 +15875,11 @@
    "geada": true,
    "sementeira": {
     "meses": [
-     3,
      4,
      5
     ],
-    "modo": "alfobre"
+    "modo": "alfobre",
+    "nota": "Em abrigo quente e luminoso. Use vasos individuais a 18–21 °C."
    },
    "plantacao": {
     "meses": [
@@ -15466,8 +15903,99 @@
    "toxicidade": null,
    "notas": {
     "plantar": {
-     "3": "Protegido do frio.",
-     "5": "Transplante em terreno quente e abrigado, virado a sul."
+     "4": "Em abrigo quente e luminoso. Use vasos individuais a 18–21 °C.",
+     "5": "Em abrigo quente e luminoso. Use vasos individuais a 18–21 °C. Para transplantar, use mudas de uma sementeira anterior. Habitue as mudas ao exterior aos poucos. Transplante só depois de passar o risco de geada, com o solo quente. Escolha um local abrigado com noites quentes. Preserve o torrão.",
+     "6": "Habitue as mudas ao exterior aos poucos. Transplante só depois de passar o risco de geada, com o solo quente. Escolha um local abrigado com noites quentes. Preserve o torrão."
+    }
+   },
+   "revisao": {
+    "sementeira": {
+     "estado": "parcial",
+     "data_revisao": "2026-12-17",
+     "alcance": {
+      "verificado": [
+       "tecnica",
+       "texto"
+      ],
+      "por_rever": [
+       "meses"
+      ]
+     },
+     "fontes": [
+      {
+       "titulo": "Município de Guimarães — MELAO",
+       "seccao": "Sementeira e temperatura",
+       "url": "https://www.cm-guimaraes.pt/uploads/document/file/6583/MELAO.pdf",
+       "consultado": "2026-12-17",
+       "sustenta": [
+        "tecnica",
+        "texto"
+       ]
+      },
+      {
+       "titulo": "RHS — melons",
+       "seccao": "Sowing / Growing",
+       "url": "https://www.rhs.org.uk/fruit/melons/grow-your-own",
+       "consultado": "2026-12-17",
+       "sustenta": [
+        "tecnica",
+        "texto"
+       ]
+      }
+     ],
+     "adaptacao_local": {
+      "estado": "provisoria",
+      "nota": "Em Sardoura, confirme o risco de geada na parcela. Meses indicativos, sem data local validada para a última geada."
+     }
+    },
+    "plantacao": {
+     "estado": "parcial",
+     "data_revisao": "2026-12-17",
+     "alcance": {
+      "verificado": [
+       "tecnica",
+       "texto"
+      ],
+      "por_rever": [
+       "meses"
+      ]
+     },
+     "fontes": [
+      {
+       "titulo": "Município de Guimarães — MELAO",
+       "seccao": "Sementeira e temperatura",
+       "url": "https://www.cm-guimaraes.pt/uploads/document/file/6583/MELAO.pdf",
+       "consultado": "2026-12-17",
+       "sustenta": [
+        "tecnica",
+        "texto"
+       ]
+      },
+      {
+       "titulo": "RHS — melons",
+       "seccao": "Sowing / Growing",
+       "url": "https://www.rhs.org.uk/fruit/melons/grow-your-own",
+       "consultado": "2026-12-17",
+       "sustenta": [
+        "tecnica",
+        "texto"
+       ]
+      },
+      {
+       "titulo": "RHS — Hardening off tender plants",
+       "seccao": "When and how to harden off",
+       "url": "https://www.rhs.org.uk/prevention-protection/hardening-off-tender-plants",
+       "consultado": "2026-12-17",
+       "sustenta": [
+        "tecnica",
+        "texto"
+       ]
+      }
+     ],
+     "adaptacao_local": {
+      "estado": "provisoria",
+      "nota": "Em Sardoura, confirme o risco de geada na parcela. Meses indicativos, sem data local validada para a última geada."
+     }
     }
    }
   },
@@ -15485,7 +16013,8 @@
      5,
      6
     ],
-    "modo": "direta"
+    "modo": "direta",
+    "nota": "Adie se houver risco de geada. À profundidade da semente, espere por solo acima de 10 °C e a aquecer."
    },
    "colheita": [
     8,
@@ -15502,7 +16031,50 @@
    "toxicidade": null,
    "notas": {
     "plantar": {
-     "5": "Sementeira direta, com a terra já quente."
+     "4": "Adie se houver risco de geada. À profundidade da semente, espere por solo acima de 10 °C e a aquecer.",
+     "5": "Adie se houver risco de geada. À profundidade da semente, espere por solo acima de 10 °C e a aquecer.",
+     "6": "Adie se houver risco de geada. À profundidade da semente, espere por solo acima de 10 °C e a aquecer."
+    }
+   },
+   "revisao": {
+    "sementeira": {
+     "estado": "parcial",
+     "data_revisao": "2026-12-17",
+     "alcance": {
+      "verificado": [
+       "tecnica",
+       "texto"
+      ],
+      "por_rever": [
+       "meses"
+      ]
+     },
+     "fontes": [
+      {
+       "titulo": "University of Minnesota — Strategies for successful corn planting",
+       "seccao": "Germination",
+       "url": "https://extension.umn.edu/agriculture/crop-production/corn/strategies-for-successful-corn-planting",
+       "consultado": "2026-12-17",
+       "sustenta": [
+        "tecnica",
+        "texto"
+       ]
+      },
+      {
+       "titulo": "LG Portugal — Milho e Girassol",
+       "seccao": "Momento da sementeira, p. 17",
+       "url": "https://www.lgseeds.pt/media/MILHO-E-GIRASSOL.pdf#page=17",
+       "consultado": "2026-12-17",
+       "sustenta": [
+        "tecnica",
+        "texto"
+       ]
+      }
+     ],
+     "adaptacao_local": {
+      "estado": "provisoria",
+      "nota": "Em Sardoura, confirme o risco de geada na parcela. Meses indicativos, sem data local validada para a última geada."
+     }
     }
    }
   },
@@ -15557,19 +16129,16 @@
    "geada": true,
    "sementeira": {
     "meses": [
-     3,
      4,
-     5,
-     6
+     5
     ],
-    "modo": "alfobre"
+    "modo": "alfobre",
+    "nota": "Em vasos individuais, ao abrigo do frio. Para cultivo ao ar livre, comece no fim de abril."
    },
    "plantacao": {
     "meses": [
-     4,
      5,
-     6,
-     7
+     6
     ],
     "o_que": null
    },
@@ -15590,10 +16159,79 @@
    "toxicidade": null,
    "notas": {
     "plantar": {
-     "3": "Protegido do frio.",
-     "4": "Sementeira em alfobre; ao ar livre só no fim do mês.",
-     "5": "Sementeira ou transplante.",
-     "6": "Segunda sementeira."
+     "4": "Em vasos individuais, ao abrigo do frio. Para cultivo ao ar livre, comece no fim de abril.",
+     "5": "Em vasos individuais, ao abrigo do frio. Para cultivo ao ar livre, comece no fim de abril. Para transplantar, use mudas de uma sementeira anterior. Habitue as mudas ao exterior aos poucos. Transplante só depois de passar o risco de geada, com o solo quente. Espere por temperaturas acima de 12 °C, mesmo à noite.",
+     "6": "Habitue as mudas ao exterior aos poucos. Transplante só depois de passar o risco de geada, com o solo quente. Espere por temperaturas acima de 12 °C, mesmo à noite."
+    }
+   },
+   "revisao": {
+    "sementeira": {
+     "estado": "parcial",
+     "data_revisao": "2026-12-17",
+     "alcance": {
+      "verificado": [
+       "tecnica",
+       "texto"
+      ],
+      "por_rever": [
+       "meses"
+      ]
+     },
+     "fontes": [
+      {
+       "titulo": "RHS — cucumbers",
+       "seccao": "Sowing / Growing",
+       "url": "https://www.rhs.org.uk/vegetables/cucumbers/grow-your-own",
+       "consultado": "2026-12-17",
+       "sustenta": [
+        "tecnica",
+        "texto"
+       ]
+      }
+     ],
+     "adaptacao_local": {
+      "estado": "provisoria",
+      "nota": "Em Sardoura, confirme o risco de geada na parcela. Meses indicativos, sem data local validada para a última geada."
+     }
+    },
+    "plantacao": {
+     "estado": "parcial",
+     "data_revisao": "2026-12-17",
+     "alcance": {
+      "verificado": [
+       "tecnica",
+       "texto"
+      ],
+      "por_rever": [
+       "meses"
+      ]
+     },
+     "fontes": [
+      {
+       "titulo": "RHS — cucumbers",
+       "seccao": "Sowing / Growing",
+       "url": "https://www.rhs.org.uk/vegetables/cucumbers/grow-your-own",
+       "consultado": "2026-12-17",
+       "sustenta": [
+        "tecnica",
+        "texto"
+       ]
+      },
+      {
+       "titulo": "RHS — Hardening off tender plants",
+       "seccao": "When and how to harden off",
+       "url": "https://www.rhs.org.uk/prevention-protection/hardening-off-tender-plants",
+       "consultado": "2026-12-17",
+       "sustenta": [
+        "tecnica",
+        "texto"
+       ]
+      }
+     ],
+     "adaptacao_local": {
+      "estado": "provisoria",
+      "nota": "Em Sardoura, confirme o risco de geada na parcela. Meses indicativos, sem data local validada para a última geada."
+     }
     }
    }
   },
@@ -15607,11 +16245,11 @@
    "geada": true,
    "sementeira": {
     "meses": [
-     2,
      3,
      4
     ],
-    "modo": "alfobre"
+    "modo": "alfobre",
+    "nota": "Em abrigo quente e luminoso. Para germinar, 18 a 21 °C."
    },
    "plantacao": {
     "meses": [
@@ -15636,10 +16274,100 @@
    "toxicidade": null,
    "notas": {
     "plantar": {
-     "2": "Em estufa ou junto a uma parede abrigada, para transplantar em maio.",
-     "3": "Protegido do frio.",
-     "4": "Só no fim do mês e em local abrigado; aqui ainda pode gear até meados de abril. O normal é maio.",
-     "5": "Época principal de transplante em Castelo de Paiva."
+     "3": "Em abrigo quente e luminoso. Para germinar, 18 a 21 °C.",
+     "4": "Em abrigo quente e luminoso. Para germinar, 18 a 21 °C.",
+     "5": "Habitue as mudas ao exterior aos poucos. Transplante só depois de passar o risco de geada, com o solo quente. Espere por noites de pelo menos 12 °C.",
+     "6": "Habitue as mudas ao exterior aos poucos. Transplante só depois de passar o risco de geada, com o solo quente. Espere por noites de pelo menos 12 °C."
+    }
+   },
+   "revisao": {
+    "sementeira": {
+     "estado": "parcial",
+     "data_revisao": "2026-12-17",
+     "alcance": {
+      "verificado": [
+       "tecnica",
+       "texto"
+      ],
+      "por_rever": [
+       "meses"
+      ]
+     },
+     "fontes": [
+      {
+       "titulo": "RHS — peppers",
+       "seccao": "Sowing / Growing",
+       "url": "https://www.rhs.org.uk/vegetables/peppers/grow-your-own",
+       "consultado": "2026-12-17",
+       "sustenta": [
+        "tecnica",
+        "texto"
+       ]
+      },
+      {
+       "titulo": "Guimarães — Pimento",
+       "seccao": "Sementeira e transplantação",
+       "url": "https://www.cm-guimaraes.pt/cmguimaraes/uploads/writer_file/document/419/PIMENTO.pdf",
+       "consultado": "2026-12-17",
+       "sustenta": [
+        "tecnica",
+        "texto"
+       ]
+      }
+     ],
+     "adaptacao_local": {
+      "estado": "provisoria",
+      "nota": "Em Sardoura, confirme o risco de geada na parcela. Meses indicativos, sem data local validada para a última geada."
+     }
+    },
+    "plantacao": {
+     "estado": "parcial",
+     "data_revisao": "2026-12-17",
+     "alcance": {
+      "verificado": [
+       "tecnica",
+       "texto"
+      ],
+      "por_rever": [
+       "meses"
+      ]
+     },
+     "fontes": [
+      {
+       "titulo": "RHS — peppers",
+       "seccao": "Sowing / Growing",
+       "url": "https://www.rhs.org.uk/vegetables/peppers/grow-your-own",
+       "consultado": "2026-12-17",
+       "sustenta": [
+        "tecnica",
+        "texto"
+       ]
+      },
+      {
+       "titulo": "Guimarães — Pimento",
+       "seccao": "Sementeira e transplantação",
+       "url": "https://www.cm-guimaraes.pt/cmguimaraes/uploads/writer_file/document/419/PIMENTO.pdf",
+       "consultado": "2026-12-17",
+       "sustenta": [
+        "tecnica",
+        "texto"
+       ]
+      },
+      {
+       "titulo": "RHS — Hardening off tender plants",
+       "seccao": "When and how to harden off",
+       "url": "https://www.rhs.org.uk/prevention-protection/hardening-off-tender-plants",
+       "consultado": "2026-12-17",
+       "sustenta": [
+        "tecnica",
+        "texto"
+       ]
+      }
+     ],
+     "adaptacao_local": {
+      "estado": "provisoria",
+      "nota": "Em Sardoura, confirme o risco de geada na parcela. Meses indicativos, sem data local validada para a última geada."
+     }
     }
    }
   },
@@ -15993,11 +16721,11 @@
      3,
      4
     ],
-    "modo": "alfobre"
+    "modo": "alfobre",
+    "nota": "Em abrigo quente e luminoso. Para germinar, cerca de 18 °C."
    },
    "plantacao": {
     "meses": [
-     4,
      5,
      6
     ],
@@ -16042,10 +16770,11 @@
    "toxicidade": null,
    "notas": {
     "plantar": {
-     "2": "Semeie em abrigo aquecido, com boa luz, para manter as plantas protegidas até passar o frio.",
-     "3": "Protegido do frio.",
-     "4": "Só no fim do mês e em local abrigado; aqui ainda pode gear até meados de abril. O normal é maio.",
-     "5": "Época principal de transplante em Castelo de Paiva."
+     "2": "Em abrigo quente e luminoso. Para germinar, cerca de 18 °C.",
+     "3": "Em abrigo quente e luminoso. Para germinar, cerca de 18 °C.",
+     "4": "Em abrigo quente e luminoso. Para germinar, cerca de 18 °C.",
+     "5": "Habitue as mudas ao exterior aos poucos. Transplante só depois de passar o risco de geada, com o solo quente. Escolha mudas com cerca de quatro folhas verdadeiras.",
+     "6": "Habitue as mudas ao exterior aos poucos. Transplante só depois de passar o risco de geada, com o solo quente. Escolha mudas com cerca de quatro folhas verdadeiras."
     },
     "podas": {
      "5": "Tirar os ladrões (rebentos nas axilas).",
@@ -16083,6 +16812,94 @@
      "adaptacao_local": {
       "estado": "provisoria",
       "nota": "Sem validação em Sardoura. Ajuste ao desenvolvimento da planta e ao risco de geada."
+     }
+    },
+    "sementeira": {
+     "estado": "parcial",
+     "data_revisao": "2026-12-17",
+     "alcance": {
+      "verificado": [
+       "tecnica",
+       "texto"
+      ],
+      "por_rever": [
+       "meses"
+      ]
+     },
+     "fontes": [
+      {
+       "titulo": "Município de Guimarães — TOMATE",
+       "seccao": "Sementeira e temperatura",
+       "url": "https://www.cm-guimaraes.pt/uploads/document/file/6555/TOMATE.pdf",
+       "consultado": "2026-12-17",
+       "sustenta": [
+        "tecnica",
+        "texto"
+       ]
+      },
+      {
+       "titulo": "RHS — tomatoes",
+       "seccao": "Sowing / Growing",
+       "url": "https://www.rhs.org.uk/vegetables/tomatoes/grow-your-own",
+       "consultado": "2026-12-17",
+       "sustenta": [
+        "tecnica",
+        "texto"
+       ]
+      }
+     ],
+     "adaptacao_local": {
+      "estado": "provisoria",
+      "nota": "Em Sardoura, confirme o risco de geada na parcela. Meses indicativos, sem data local validada para a última geada."
+     }
+    },
+    "plantacao": {
+     "estado": "parcial",
+     "data_revisao": "2026-12-17",
+     "alcance": {
+      "verificado": [
+       "tecnica",
+       "texto"
+      ],
+      "por_rever": [
+       "meses"
+      ]
+     },
+     "fontes": [
+      {
+       "titulo": "Município de Guimarães — TOMATE",
+       "seccao": "Sementeira e temperatura",
+       "url": "https://www.cm-guimaraes.pt/uploads/document/file/6555/TOMATE.pdf",
+       "consultado": "2026-12-17",
+       "sustenta": [
+        "tecnica",
+        "texto"
+       ]
+      },
+      {
+       "titulo": "RHS — tomatoes",
+       "seccao": "Sowing / Growing",
+       "url": "https://www.rhs.org.uk/vegetables/tomatoes/grow-your-own",
+       "consultado": "2026-12-17",
+       "sustenta": [
+        "tecnica",
+        "texto"
+       ]
+      },
+      {
+       "titulo": "RHS — Hardening off tender plants",
+       "seccao": "When and how to harden off",
+       "url": "https://www.rhs.org.uk/prevention-protection/hardening-off-tender-plants",
+       "consultado": "2026-12-17",
+       "sustenta": [
+        "tecnica",
+        "texto"
+       ]
+      }
+     ],
+     "adaptacao_local": {
+      "estado": "provisoria",
+      "nota": "Em Sardoura, confirme o risco de geada na parcela. Meses indicativos, sem data local validada para a última geada."
      }
     }
    }
