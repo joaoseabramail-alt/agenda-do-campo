@@ -9436,11 +9436,10 @@
     "sementeira": {
      "dificuldade": 1,
      "meses": [
-      2,
       3,
       4
      ],
-     "nota": "Estratificar 90–120 dias no frio.",
+     "nota": "Semeie após estratificação em frio húmido. Prepare com antecedência (90 dias no protocolo do fornecedor, a ajustar ao lote).",
      "fiel_variedade": false
     },
     "enxertia": {
@@ -9490,11 +9489,6 @@
     11
    ],
    "notas": {
-    "sem": {
-     "2": "Sementes estratificadas 90–120 dias no frio (frigorífico).",
-     "3": "Sementes estratificadas 90–120 dias no frio (frigorífico).",
-     "4": "Sementes estratificadas 90–120 dias no frio (frigorífico)."
-    },
     "alp": {
      "4": "Melhor método de propagação: enraíza na mesma época e separa-se no outono.",
      "5": "Melhor método de propagação: enraíza na mesma época e separa-se no outono.",
@@ -9586,6 +9580,37 @@
       "nota": "Sem ensaio local. Ajuste ao lote, ao risco de geada e à drenagem em Sardoura."
      },
      "nota": "A revisão técnica não certifica meses locais nem variedades."
+    },
+    "propagacao.sementeira": {
+     "estado": "parcial",
+     "data_revisao": "2026-12-17",
+     "alcance": {
+      "verificado": [
+       "tecnica",
+       "texto"
+      ],
+      "por_rever": [
+       "meses",
+       "dificuldade"
+      ]
+     },
+     "fontes": [
+      {
+       "titulo": "sheffields.com — Acer palmatum",
+       "url": "https://sheffields.com/seeds-for-sale/Acer/palmatum///6064/Small-Seeded-Japanese-Maple/Small-Seeded-Japanese-Maple",
+       "seccao": "Growing Info",
+       "consultado": "2026-12-17",
+       "sustenta": [
+        "tecnica",
+        "texto"
+       ]
+      }
+     ],
+     "adaptacao_local": {
+      "estado": "provisoria",
+      "nota": "Sem validação na parcela. Ajuste ao abrigo e às geadas de Sardoura."
+     },
+     "nota": "Técnica de referência. Os meses e a dificuldade dependem do lote e das condições de cultivo."
     }
    }
   },
@@ -9788,7 +9813,7 @@
       3,
       4
      ],
-     "nota": "Semeie bolotas frescas no outono, para receberem frio húmido durante o inverno, ou semeie após estratificação em frio húmido."
+     "nota": "Semeie as bolotas no outono ou após 30–45 dias de frio húmido."
     },
     "enxertia": {
      "dificuldade": 3,
@@ -9948,6 +9973,37 @@
       "nota": "Sem ensaio local. Ajuste ao lote, ao risco de geada e à drenagem em Sardoura."
      },
      "nota": "Técnica geral de instalação. Falta validação específica da espécie e da época."
+    },
+    "propagacao.sementeira": {
+     "estado": "parcial",
+     "data_revisao": "2026-12-17",
+     "alcance": {
+      "verificado": [
+       "tecnica",
+       "texto"
+      ],
+      "por_rever": [
+       "meses",
+       "dificuldade"
+      ]
+     },
+     "fontes": [
+      {
+       "titulo": "yardandgarden.extension.iastate.edu — Quercus palustris",
+       "url": "https://yardandgarden.extension.iastate.edu/faq/how-do-i-germinate-acorns",
+       "seccao": "Pin oak",
+       "consultado": "2026-12-17",
+       "sustenta": [
+        "tecnica",
+        "texto"
+       ]
+      }
+     ],
+     "adaptacao_local": {
+      "estado": "provisoria",
+      "nota": "Sem validação na parcela. Ajuste ao abrigo e às geadas de Sardoura."
+     },
+     "nota": "Técnica de referência. Os meses e a dificuldade dependem do lote e das condições de cultivo."
     }
    }
   },
@@ -10319,10 +10375,9 @@
      "dificuldade": 3,
      "meses": [
       3,
-      4,
-      5
+      4
      ],
-     "nota": null,
+     "nota": "Semeie após estratificação em frio húmido. Prepare com antecedência (90 dias no protocolo do fornecedor, a ajustar ao lote).",
      "fiel_variedade": false
     },
     "enxertia": {
@@ -10377,10 +10432,6 @@
      "3": "Plante em repouso. Adie se o solo estiver gelado ou encharcado.",
      "11": "Plante em repouso. Adie se o solo estiver gelado ou encharcado.",
      "12": "Plante em repouso. Adie se o solo estiver gelado ou encharcado."
-    },
-    "sem": {
-     "3": "Estratificação quente e fria. As plantas de semente não saem iguais à variedade: servem de cavalo para enxertar.",
-     "4": "Estratificação quente e fria. As plantas de semente não saem iguais à variedade: servem de cavalo para enxertar."
     },
     "alp": {
      "4": "Alporque em ramos de 1 a 2 cm, com hormona.",
@@ -10503,6 +10554,37 @@
       "nota": "Sem ensaio local. Ajuste ao lote, ao risco de geada e à drenagem em Sardoura."
      },
      "nota": "Técnica geral de instalação. Falta validação específica da espécie e da época."
+    },
+    "propagacao.sementeira": {
+     "estado": "parcial",
+     "data_revisao": "2026-12-17",
+     "alcance": {
+      "verificado": [
+       "tecnica",
+       "texto"
+      ],
+      "por_rever": [
+       "meses",
+       "dificuldade"
+      ]
+     },
+     "fontes": [
+      {
+       "titulo": "sheffields.com — Prunus serrulata",
+       "url": "https://sheffields.com/seeds-for-sale/Prunus/serrulata/1149/East-Asian-Cherry%2C-Hill-Cherry%2C-Japanese-Flowering-Cherry%2C-Oriental-Cherry/East-Asian-Cherry%2C-Hill-Cherry%2C-Japanese-Flowering-Cherry%2C-Oriental-Cherry",
+       "seccao": "Growing Info",
+       "consultado": "2026-12-17",
+       "sustenta": [
+        "tecnica",
+        "texto"
+       ]
+      }
+     ],
+     "adaptacao_local": {
+      "estado": "provisoria",
+      "nota": "Sem validação na parcela. Ajuste ao abrigo e às geadas de Sardoura."
+     },
+     "nota": "Técnica de referência. Os meses e a dificuldade dependem do lote e das condições de cultivo."
     }
    }
   },
@@ -10898,7 +10980,7 @@
       4,
       5
      ],
-     "nota": null
+     "nota": "Um período curto de frio pode favorecer a germinação, mas nem todos os lotes precisam dele."
     },
     "alporquia": {
      "dificuldade": 1,
@@ -11006,6 +11088,37 @@
       "nota": "Sem ensaio local. Ajuste ao lote, ao risco de geada e à drenagem em Sardoura."
      },
      "nota": "Técnica geral de instalação. Falta validação específica da espécie e da época."
+    },
+    "propagacao.sementeira": {
+     "estado": "parcial",
+     "data_revisao": "2026-12-17",
+     "alcance": {
+      "verificado": [
+       "tecnica",
+       "texto"
+      ],
+      "por_rever": [
+       "meses",
+       "dificuldade"
+      ]
+     },
+     "fontes": [
+      {
+       "titulo": "sheffields.com — Lagerstroemia indica",
+       "url": "https://sheffields.com/seeds/Lagerstroemia/",
+       "seccao": "Growing Info",
+       "consultado": "2026-12-17",
+       "sustenta": [
+        "tecnica",
+        "texto"
+       ]
+      }
+     ],
+     "adaptacao_local": {
+      "estado": "provisoria",
+      "nota": "Sem validação na parcela. Ajuste ao abrigo e às geadas de Sardoura."
+     },
+     "nota": "Técnica de referência. Os meses e a dificuldade dependem do lote e das condições de cultivo."
     }
    }
   },
@@ -11209,7 +11322,7 @@
    "categoria": "ornamental",
    "folha": "caduca",
    "tipo_lua": "a",
-   "toxicidade": "A polpa das sementes cheira mal e irrita a pele.",
+   "toxicidade": "A polpa que reveste a semente pode irritar a pele e causar mal-estar por ingestão. Use luvas.",
    "propagacao": {
     "estacas": {
      "dificuldade": 2,
@@ -11223,11 +11336,10 @@
     "sementeira": {
      "dificuldade": 2,
      "meses": [
-      2,
       3,
       4
      ],
-     "nota": null
+     "nota": "Com luvas, retire a polpa e lave as sementes. Uma opção é refrigerá-las 30–60 dias antes de semear em recipientes."
     },
     "enxertia": {
      "dificuldade": 2,
@@ -11377,6 +11489,59 @@
       "nota": "Sem ensaio local. Ajuste ao lote, ao risco de geada e à drenagem em Sardoura."
      },
      "nota": "Técnica geral de instalação. Falta validação específica da espécie e da época."
+    },
+    "propagacao.sementeira": {
+     "estado": "parcial",
+     "data_revisao": "2026-12-17",
+     "alcance": {
+      "verificado": [
+       "tecnica",
+       "texto"
+      ],
+      "por_rever": [
+       "meses",
+       "dificuldade"
+      ]
+     },
+     "fontes": [
+      {
+       "titulo": "depts.washington.edu — Ginkgo biloba",
+       "url": "https://depts.washington.edu/hortlib/pal/page/29/",
+       "seccao": "How can I grow a ginkgo tree from seed?",
+       "consultado": "2026-12-17",
+       "sustenta": [
+        "tecnica",
+        "texto"
+       ]
+      }
+     ],
+     "adaptacao_local": {
+      "estado": "provisoria",
+      "nota": "Sem validação na parcela. Ajuste ao abrigo e às geadas de Sardoura."
+     },
+     "nota": "Técnica de referência. Os meses e a dificuldade dependem do lote e das condições de cultivo."
+    },
+    "toxicidade": {
+     "estado": "confirmado",
+     "data_revisao": "2026-12-17",
+     "alcance": {
+      "verificado": [
+       "texto"
+      ],
+      "por_rever": []
+     },
+     "fontes": [
+      {
+       "titulo": "plants.ces.ncsu.edu — Ginkgo biloba",
+       "url": "https://plants.ces.ncsu.edu/plants/ginkgo-biloba/",
+       "seccao": "Toxicidade e precauções",
+       "consultado": "2026-12-17",
+       "sustenta": [
+        "texto"
+       ]
+      }
+     ],
+     "nota": "Confirmação limitada ao texto do campo."
     }
    },
    "notas": {
@@ -11414,11 +11579,10 @@
     "sementeira": {
      "dificuldade": 1,
      "meses": [
-      2,
       3,
       4
      ],
-     "nota": "Estratificar 30–60 dias no frio."
+     "nota": "Semeie após estratificação em frio húmido. Prepare com antecedência (30 dias no protocolo do fornecedor, a ajustar ao lote)."
     },
     "enxertia": {
      "dificuldade": 2,
@@ -11472,11 +11636,6 @@
      "3": "Plante em repouso. Adie se o solo estiver gelado ou encharcado.",
      "11": "Plante em repouso. Adie se o solo estiver gelado ou encharcado.",
      "12": "Plante em repouso. Adie se o solo estiver gelado ou encharcado."
-    },
-    "sem": {
-     "2": "Sementes estratificadas 30–60 dias no frio.",
-     "3": "Sementes estratificadas 30–60 dias no frio.",
-     "4": "Sementes estratificadas 30–60 dias no frio."
     }
    },
    "revisao": {
@@ -11579,6 +11738,37 @@
       "nota": "Sem ensaio local. Ajuste ao lote, ao risco de geada e à drenagem em Sardoura."
      },
      "nota": "Técnica geral de instalação. Falta validação específica da espécie e da época."
+    },
+    "propagacao.sementeira": {
+     "estado": "parcial",
+     "data_revisao": "2026-12-17",
+     "alcance": {
+      "verificado": [
+       "tecnica",
+       "texto"
+      ],
+      "por_rever": [
+       "meses",
+       "dificuldade"
+      ]
+     },
+     "fontes": [
+      {
+       "titulo": "sheffields.com — Liquidambar styraciflua",
+       "url": "https://sheffields.com/seeds-for-sale/Liquidambar/styraciflua/Southern/2179/Redgum%2C-Sapgum%2C-Sweetgum/Redgum%2C-Sapgum%2C-Sweetgum",
+       "seccao": "Growing Info",
+       "consultado": "2026-12-17",
+       "sustenta": [
+        "tecnica",
+        "texto"
+       ]
+      }
+     ],
+     "adaptacao_local": {
+      "estado": "provisoria",
+      "nota": "Sem validação na parcela. Ajuste ao abrigo e às geadas de Sardoura."
+     },
+     "nota": "Técnica de referência. Os meses e a dificuldade dependem do lote e das condições de cultivo."
     }
    }
   },
@@ -11603,10 +11793,9 @@
      "dificuldade": 2,
      "meses": [
       3,
-      4,
-      5
+      4
      ],
-     "nota": null
+     "nota": "Semeie após estratificação em frio húmido. Prepare com antecedência (60 dias no protocolo do fornecedor, a ajustar ao lote)."
     },
     "enxertia": {
      "dificuldade": 2,
@@ -11739,6 +11928,37 @@
       "nota": "Sem ensaio local. Ajuste ao lote, ao risco de geada e à drenagem em Sardoura."
      },
      "nota": "A revisão técnica não certifica meses locais nem variedades."
+    },
+    "propagacao.sementeira": {
+     "estado": "parcial",
+     "data_revisao": "2026-12-17",
+     "alcance": {
+      "verificado": [
+       "tecnica",
+       "texto"
+      ],
+      "por_rever": [
+       "meses",
+       "dificuldade"
+      ]
+     },
+     "fontes": [
+      {
+       "titulo": "sheffields.com — Magnolia grandiflora",
+       "url": "https://sheffields.com/seeds/Magnolia/grandiflora",
+       "seccao": "Growing Info",
+       "consultado": "2026-12-17",
+       "sustenta": [
+        "tecnica",
+        "texto"
+       ]
+      }
+     ],
+     "adaptacao_local": {
+      "estado": "provisoria",
+      "nota": "Sem validação na parcela. Ajuste ao abrigo e às geadas de Sardoura."
+     },
+     "nota": "Técnica de referência. Os meses e a dificuldade dependem do lote e das condições de cultivo."
     }
    }
   },
@@ -11917,7 +12137,7 @@
       3,
       4
      ],
-     "nota": null
+     "nota": "Para amolecer a casca, comece com água morna e deixe de molho 24 horas. Semeie após estratificação em frio húmido. Prepare com antecedência (30–60 dias no protocolo do fornecedor, a ajustar ao lote)."
     },
     "enxertia": {
      "dificuldade": 3,
@@ -12043,6 +12263,37 @@
       "nota": "Sem ensaio local. Ajuste ao lote, ao risco de geada e à drenagem em Sardoura."
      },
      "nota": "Técnica geral de instalação. Falta validação específica da espécie e da época."
+    },
+    "propagacao.sementeira": {
+     "estado": "parcial",
+     "data_revisao": "2026-12-17",
+     "alcance": {
+      "verificado": [
+       "tecnica",
+       "texto"
+      ],
+      "por_rever": [
+       "meses",
+       "dificuldade"
+      ]
+     },
+     "fontes": [
+      {
+       "titulo": "sheffields.com — Cercis siliquastrum",
+       "url": "https://sheffields.com/seeds/Cercis/siliquastrum",
+       "seccao": "Growing Info",
+       "consultado": "2026-12-17",
+       "sustenta": [
+        "tecnica",
+        "texto"
+       ]
+      }
+     ],
+     "adaptacao_local": {
+      "estado": "provisoria",
+      "nota": "Sem validação na parcela. Ajuste ao abrigo e às geadas de Sardoura."
+     },
+     "nota": "Técnica de referência. Os meses e a dificuldade dependem do lote e das condições de cultivo."
     }
    }
   },
@@ -12474,7 +12725,7 @@
       3,
       4
      ],
-     "nota": null
+     "nota": "Semeie após estratificação em frio húmido. Prepare com antecedência (90 dias no protocolo do fornecedor, a ajustar ao lote)."
     },
     "enxertia": {
      "dificuldade": 2,
@@ -12672,6 +12923,37 @@
       "nota": "Sem ensaio local. Ajuste ao lote, ao risco de geada e à drenagem em Sardoura."
      },
      "nota": "Técnica geral de instalação. Falta validação específica da espécie e da época."
+    },
+    "propagacao.sementeira": {
+     "estado": "parcial",
+     "data_revisao": "2026-12-17",
+     "alcance": {
+      "verificado": [
+       "tecnica",
+       "texto"
+      ],
+      "por_rever": [
+       "meses",
+       "dificuldade"
+      ]
+     },
+     "fontes": [
+      {
+       "titulo": "sheffields.com — Platanus × hispanica",
+       "url": "https://sheffields.com/seeds/Platanus/acerifolia/",
+       "seccao": "Growing Info",
+       "consultado": "2026-12-17",
+       "sustenta": [
+        "tecnica",
+        "texto"
+       ]
+      }
+     ],
+     "adaptacao_local": {
+      "estado": "provisoria",
+      "nota": "Sem validação na parcela. Ajuste ao abrigo e às geadas de Sardoura."
+     },
+     "nota": "Técnica de referência. Os meses e a dificuldade dependem do lote e das condições de cultivo."
     }
    }
   },
@@ -14199,7 +14481,7 @@
    "categoria": "ornamental",
    "folha": "persistente",
    "tipo_lua": "a",
-   "toxicidade": "Toda a planta é tóxica.",
+   "toxicidade": "Várias partes, incluindo folhas e flores, são tóxicas por ingestão.",
    "propagacao": {
     "estacas": {
      "dificuldade": 2,
@@ -14217,7 +14499,7 @@
       4,
       5
      ],
-     "nota": null,
+     "nota": "Distribua as sementes à superfície, sem as cobrir. Precisam de luz para germinar.",
      "fiel_variedade": false
     },
     "enxertia": {
@@ -14258,11 +14540,11 @@
     "o_que": "em torrão"
    },
    "adubacao": "Use cobertura orgânica adequada a acidófilas. Em vaso ou perante carência, use adubo para acidófilas conforme o rótulo.",
-   "rega": "Mantenha humidade regular durante o crescimento, sem saturar o solo. Em vaso, verifique o substrato mais vezes.",
+   "rega": "Prefira água da chuva, sobretudo se a água da torneira for calcária. Não deixe secar.",
    "floracao": "Normalmente na primavera. A época varia com espécie e cultivar.",
-   "solo": "Solo ácido, rico em matéria orgânica, fresco e bem drenado.",
-   "resistencia_geada": "A tolerância varia entre espécies e cultivares. Confirme a rusticidade da planta identificada.",
-   "exposicao": "Meia-sombra, com abrigo do sol forte da tarde.",
+   "solo": "Solo ácido, fresco e bem drenado.",
+   "resistencia_geada": "A geada pode danificar as flores. Confirme a rusticidade da cultivar.",
+   "exposicao": "Luz filtrada, em local abrigado.",
    "autoctone": null,
    "notas": {
     "alp": {
@@ -14354,6 +14636,163 @@
       "nota": "Sem ensaio local. Ajuste ao lote, ao risco de geada e à drenagem em Sardoura."
      },
      "nota": "A revisão técnica não certifica meses locais nem variedades."
+    },
+    "propagacao.sementeira": {
+     "estado": "parcial",
+     "data_revisao": "2026-12-17",
+     "alcance": {
+      "verificado": [
+       "tecnica",
+       "texto"
+      ],
+      "por_rever": [
+       "meses",
+       "dificuldade"
+      ]
+     },
+     "fontes": [
+      {
+       "titulo": "www.rhodogroup-rhs.org — Rhododendron spp.",
+       "url": "https://www.rhodogroup-rhs.org/plants/cultivation/rhododendron",
+       "seccao": "Propagation",
+       "consultado": "2026-12-17",
+       "sustenta": [
+        "tecnica",
+        "texto"
+       ]
+      }
+     ],
+     "adaptacao_local": {
+      "estado": "provisoria",
+      "nota": "Sem validação na parcela. Ajuste ao abrigo e às geadas de Sardoura."
+     },
+     "nota": "Técnica de referência. Os meses e a dificuldade dependem do lote e das condições de cultivo."
+    },
+    "toxicidade": {
+     "estado": "confirmado",
+     "data_revisao": "2026-12-17",
+     "alcance": {
+      "verificado": [
+       "texto"
+      ],
+      "por_rever": []
+     },
+     "fontes": [
+      {
+       "titulo": "plants.ces.ncsu.edu — Rhododendron spp.",
+       "url": "https://plants.ces.ncsu.edu/plants/rhododendron/common-name/azalea/",
+       "seccao": "Toxicidade e precauções",
+       "consultado": "2026-12-17",
+       "sustenta": [
+        "texto"
+       ]
+      }
+     ],
+     "nota": "Confirmação limitada ao texto do campo."
+    },
+    "exposicao": {
+     "estado": "confirmado",
+     "data_revisao": "2026-12-17",
+     "alcance": {
+      "verificado": [
+       "texto"
+      ],
+      "por_rever": []
+     },
+     "fontes": [
+      {
+       "titulo": "www.rhs.org.uk — Rhododendron spp.",
+       "url": "https://www.rhs.org.uk/plants/rhododendron/growing-guide",
+       "seccao": "Cultivo — exposicao",
+       "consultado": "2026-12-17",
+       "sustenta": [
+        "texto"
+       ]
+      }
+     ],
+     "adaptacao_local": {
+      "estado": "provisoria",
+      "nota": "Sem validação na parcela. Ajuste ao abrigo e às geadas de Sardoura."
+     },
+     "nota": "Confirmação limitada ao texto do campo."
+    },
+    "solo": {
+     "estado": "confirmado",
+     "data_revisao": "2026-12-17",
+     "alcance": {
+      "verificado": [
+       "texto"
+      ],
+      "por_rever": []
+     },
+     "fontes": [
+      {
+       "titulo": "www.rhs.org.uk — Rhododendron spp.",
+       "url": "https://www.rhs.org.uk/plants/rhododendron/growing-guide",
+       "seccao": "Cultivo — solo",
+       "consultado": "2026-12-17",
+       "sustenta": [
+        "texto"
+       ]
+      }
+     ],
+     "adaptacao_local": {
+      "estado": "provisoria",
+      "nota": "Sem validação na parcela. Ajuste ao abrigo e às geadas de Sardoura."
+     },
+     "nota": "Confirmação limitada ao texto do campo."
+    },
+    "rega": {
+     "estado": "confirmado",
+     "data_revisao": "2026-12-17",
+     "alcance": {
+      "verificado": [
+       "texto"
+      ],
+      "por_rever": []
+     },
+     "fontes": [
+      {
+       "titulo": "www.rhs.org.uk — Rhododendron spp.",
+       "url": "https://www.rhs.org.uk/plants/rhododendron/growing-guide",
+       "seccao": "Cultivo — rega",
+       "consultado": "2026-12-17",
+       "sustenta": [
+        "texto"
+       ]
+      }
+     ],
+     "adaptacao_local": {
+      "estado": "provisoria",
+      "nota": "Sem validação na parcela. Ajuste ao abrigo e às geadas de Sardoura."
+     },
+     "nota": "Confirmação limitada ao texto do campo."
+    },
+    "resistencia_geada": {
+     "estado": "confirmado",
+     "data_revisao": "2026-12-17",
+     "alcance": {
+      "verificado": [
+       "texto"
+      ],
+      "por_rever": []
+     },
+     "fontes": [
+      {
+       "titulo": "www.rhs.org.uk — Rhododendron spp.",
+       "url": "https://www.rhs.org.uk/plants/rhododendron/growing-guide",
+       "seccao": "Cultivo — resistencia_geada",
+       "consultado": "2026-12-17",
+       "sustenta": [
+        "texto"
+       ]
+      }
+     ],
+     "adaptacao_local": {
+      "estado": "provisoria",
+      "nota": "Sem validação na parcela. Ajuste ao abrigo e às geadas de Sardoura."
+     },
+     "nota": "Confirmação limitada ao texto do campo."
     }
    }
   },
@@ -14383,7 +14822,7 @@
       3,
       4
      ],
-     "nota": null
+     "nota": "Semeie à superfície de substrato húmido e drenado. Evite a dispersão espontânea."
     },
     "alporquia": {
      "dificuldade": 1,
@@ -14677,6 +15116,37 @@
       "nota": "Sem ensaio local. Ajuste ao lote, ao risco de geada e à drenagem em Sardoura."
      },
      "nota": "A revisão técnica não certifica meses locais nem variedades."
+    },
+    "propagacao.sementeira": {
+     "estado": "parcial",
+     "data_revisao": "2026-12-17",
+     "alcance": {
+      "verificado": [
+       "tecnica",
+       "texto"
+      ],
+      "por_rever": [
+       "meses",
+       "dificuldade"
+      ]
+     },
+     "fontes": [
+      {
+       "titulo": "www.chilternseeds.co.uk — Buddleja davidii",
+       "url": "https://www.chilternseeds.co.uk/item_222A_buddleja_davidii_mixed_cultivars_seeds",
+       "seccao": "Germination Instructions",
+       "consultado": "2026-12-17",
+       "sustenta": [
+        "tecnica",
+        "texto"
+       ]
+      }
+     ],
+     "adaptacao_local": {
+      "estado": "provisoria",
+      "nota": "Sem validação na parcela. Ajuste ao abrigo e às geadas de Sardoura."
+     },
+     "nota": "Técnica de referência. Os meses e a dificuldade dependem do lote e das condições de cultivo."
     }
    },
    "notas": {
@@ -14708,12 +15178,8 @@
     },
     "sementeira": {
      "dificuldade": 3,
-     "meses": [
-      3,
-      4,
-      5
-     ],
-     "nota": null
+     "meses": [],
+     "nota": "Sem calendário seguro para o conjunto de espécies. Prefira estacas."
     },
     "enxertia": {
      "dificuldade": 2,
@@ -14751,11 +15217,11 @@
     "o_que": "em torrão"
    },
    "adubacao": "Em vaso, reforce a alimentação durante o crescimento seguindo o rótulo. No solo, ajuste ao vigor e à fertilidade.",
-   "rega": "Regue bem no crescimento, deixando o excesso escoar. Diminua bastante a rega no inverno.",
+   "rega": "Regue bem durante o crescimento. Reduza após a floração e regue apenas ocasionalmente no inverno.",
    "floracao": "As brácteas vistosas surgem nos meses quentes, com duração dependente da luz e da temperatura.",
-   "solo": "Substrato fértil e de drenagem rápida.",
-   "resistencia_geada": "Sensível a geadas. Proteja em local abrigado e mantenha os vasos sem geada no inverno.",
-   "exposicao": "Sol pleno, em local abrigado.",
+   "solo": "Solo bem drenado.",
+   "resistencia_geada": "Não tolera geada. Em vaso, recolha antes do frio.",
+   "exposicao": "Sol pleno no exterior. Sob vidro, proteja do sol direto.",
    "autoctone": null,
    "toxicidade": null,
    "notas": {
@@ -14869,6 +15335,139 @@
       "nota": "Sem ensaio local. Ajuste ao lote, ao risco de geada e à drenagem em Sardoura."
      },
      "nota": "A revisão técnica não certifica meses locais nem variedades."
+    },
+    "propagacao.sementeira": {
+     "estado": "suspenso",
+     "data_revisao": "2026-12-17",
+     "alcance": {
+      "verificado": [
+       "texto"
+      ],
+      "por_rever": [
+       "meses",
+       "dificuldade"
+      ]
+     },
+     "fontes": [
+      {
+       "titulo": "plants.ces.ncsu.edu — Bougainvillea spp.",
+       "url": "https://plants.ces.ncsu.edu/plants/bougainvillea/",
+       "seccao": "Stem cuttings",
+       "consultado": "2026-12-17",
+       "sustenta": [
+        "texto"
+       ]
+      }
+     ],
+     "adaptacao_local": {
+      "estado": "provisoria",
+      "nota": "Sem validação na parcela. Ajuste ao abrigo e às geadas de Sardoura."
+     },
+     "nota": "Sem calendário seguro para o conjunto de espécies. Prefira estacas."
+    },
+    "exposicao": {
+     "estado": "confirmado",
+     "data_revisao": "2026-12-17",
+     "alcance": {
+      "verificado": [
+       "texto"
+      ],
+      "por_rever": []
+     },
+     "fontes": [
+      {
+       "titulo": "www.rhs.org.uk — Bougainvillea spp.",
+       "url": "https://www.rhs.org.uk/plants/bougainvillea/growing-guide",
+       "seccao": "Cultivo — exposicao",
+       "consultado": "2026-12-17",
+       "sustenta": [
+        "texto"
+       ]
+      }
+     ],
+     "adaptacao_local": {
+      "estado": "provisoria",
+      "nota": "Sem validação na parcela. Ajuste ao abrigo e às geadas de Sardoura."
+     },
+     "nota": "Confirmação limitada ao texto do campo."
+    },
+    "solo": {
+     "estado": "confirmado",
+     "data_revisao": "2026-12-17",
+     "alcance": {
+      "verificado": [
+       "texto"
+      ],
+      "por_rever": []
+     },
+     "fontes": [
+      {
+       "titulo": "extension.illinois.edu — Bougainvillea spp.",
+       "url": "https://extension.illinois.edu/flowers/bougainvillea",
+       "seccao": "Cultivo — solo",
+       "consultado": "2026-12-17",
+       "sustenta": [
+        "texto"
+       ]
+      }
+     ],
+     "adaptacao_local": {
+      "estado": "provisoria",
+      "nota": "Sem validação na parcela. Ajuste ao abrigo e às geadas de Sardoura."
+     },
+     "nota": "Confirmação limitada ao texto do campo."
+    },
+    "rega": {
+     "estado": "confirmado",
+     "data_revisao": "2026-12-17",
+     "alcance": {
+      "verificado": [
+       "texto"
+      ],
+      "por_rever": []
+     },
+     "fontes": [
+      {
+       "titulo": "www.rhs.org.uk — Bougainvillea spp.",
+       "url": "https://www.rhs.org.uk/plants/bougainvillea/growing-guide",
+       "seccao": "Cultivo — rega",
+       "consultado": "2026-12-17",
+       "sustenta": [
+        "texto"
+       ]
+      }
+     ],
+     "adaptacao_local": {
+      "estado": "provisoria",
+      "nota": "Sem validação na parcela. Ajuste ao abrigo e às geadas de Sardoura."
+     },
+     "nota": "Confirmação limitada ao texto do campo."
+    },
+    "resistencia_geada": {
+     "estado": "confirmado",
+     "data_revisao": "2026-12-17",
+     "alcance": {
+      "verificado": [
+       "texto"
+      ],
+      "por_rever": []
+     },
+     "fontes": [
+      {
+       "titulo": "www.rhs.org.uk — Bougainvillea spp.",
+       "url": "https://www.rhs.org.uk/plants/bougainvillea/growing-guide",
+       "seccao": "Cultivo — resistencia_geada",
+       "consultado": "2026-12-17",
+       "sustenta": [
+        "texto"
+       ]
+      }
+     ],
+     "adaptacao_local": {
+      "estado": "provisoria",
+      "nota": "Sem validação na parcela. Ajuste ao abrigo e às geadas de Sardoura."
+     },
+     "nota": "Confirmação limitada ao texto do campo."
     }
    }
   },
@@ -15162,7 +15761,7 @@
       3,
       4
      ],
-     "nota": null
+     "nota": "Use uma linha vendida para sementeira. Para repetir uma planta escolhida, prefira divisão ou estacas."
     }
    },
    "poda": [
@@ -15269,6 +15868,37 @@
       "nota": "Sem ensaio local. Ajuste ao lote, ao risco de geada e à drenagem em Sardoura."
      },
      "nota": "A revisão técnica não certifica meses locais nem variedades."
+    },
+    "propagacao.sementeira": {
+     "estado": "parcial",
+     "data_revisao": "2026-12-17",
+     "alcance": {
+      "verificado": [
+       "tecnica",
+       "texto"
+      ],
+      "por_rever": [
+       "meses",
+       "dificuldade"
+      ]
+     },
+     "fontes": [
+      {
+       "titulo": "aggie-horticulture.tamu.edu — Chrysanthemum × morifolium",
+       "url": "https://aggie-horticulture.tamu.edu/ornamental/a-reference-guide-to-plant-care-handling-and-merchandising/selected-foliage-flowering-plants/flowering-plants/chrysanthemum/",
+       "seccao": "Methods of propagation",
+       "consultado": "2026-12-17",
+       "sustenta": [
+        "tecnica",
+        "texto"
+       ]
+      }
+     ],
+     "adaptacao_local": {
+      "estado": "provisoria",
+      "nota": "Sem validação na parcela. Ajuste ao abrigo e às geadas de Sardoura."
+     },
+     "nota": "Técnica de referência. Os meses e a dificuldade dependem do lote e das condições de cultivo."
     }
    },
    "notas": {
@@ -15392,12 +16022,8 @@
     },
     "sementeira": {
      "dificuldade": 2,
-     "meses": [
-      3,
-      4,
-      5
-     ],
-     "nota": null,
+     "meses": [],
+     "nota": "Sem época confirmada para este híbrido. Para conservar a cultivar, use estacas.",
      "fiel_variedade": false
     },
     "alporquia": {
@@ -15575,6 +16201,35 @@
       "nota": "Sem ensaio local. Ajuste ao lote, ao risco de geada e à drenagem em Sardoura."
      },
      "nota": "A revisão técnica não certifica meses locais nem variedades."
+    },
+    "propagacao.sementeira": {
+     "estado": "suspenso",
+     "data_revisao": "2026-12-17",
+     "alcance": {
+      "verificado": [
+       "texto"
+      ],
+      "por_rever": [
+       "meses",
+       "dificuldade"
+      ]
+     },
+     "fontes": [
+      {
+       "titulo": "www.rhs.org.uk — Forsythia × intermedia",
+       "url": "https://www.rhs.org.uk/plants/515209/forsythia-%C3%97-intermedia-john-mitchell/details",
+       "seccao": "Propagation",
+       "consultado": "2026-12-17",
+       "sustenta": [
+        "texto"
+       ]
+      }
+     ],
+     "adaptacao_local": {
+      "estado": "provisoria",
+      "nota": "Sem validação na parcela. Ajuste ao abrigo e às geadas de Sardoura."
+     },
+     "nota": "Sem época confirmada para este híbrido. Para conservar a cultivar, use estacas."
     }
    }
   },
@@ -15759,7 +16414,7 @@
       4,
       5
      ],
-     "nota": null
+     "nota": "Semeie à superfície em ambiente protegido, a cerca de 21–24 °C."
     },
     "alporquia": {
      "dificuldade": 1,
@@ -15905,6 +16560,37 @@
       "nota": "Sem ensaio local. Ajuste ao lote, ao risco de geada e à drenagem em Sardoura."
      },
      "nota": "A revisão técnica não certifica meses locais nem variedades."
+    },
+    "propagacao.sementeira": {
+     "estado": "parcial",
+     "data_revisao": "2026-12-17",
+     "alcance": {
+      "verificado": [
+       "tecnica",
+       "texto"
+      ],
+      "por_rever": [
+       "meses",
+       "dificuldade"
+      ]
+     },
+     "fontes": [
+      {
+       "titulo": "s3.amazonaws.com — Fuchsia spp.",
+       "url": "https://s3.amazonaws.com/assets.cce.cornell.edu/attachments/22632/Fuchsia.pdf?1493878161=#page=2",
+       "seccao": "Seed",
+       "consultado": "2026-12-17",
+       "sustenta": [
+        "tecnica",
+        "texto"
+       ]
+      }
+     ],
+     "adaptacao_local": {
+      "estado": "provisoria",
+      "nota": "Sem validação na parcela. Ajuste ao abrigo e às geadas de Sardoura."
+     },
+     "nota": "Técnica de referência. Os meses e a dificuldade dependem do lote e das condições de cultivo."
     }
    },
    "notas": {
@@ -15921,7 +16607,7 @@
    "categoria": "ornamental",
    "folha": "caduca",
    "tipo_lua": "a",
-   "toxicidade": "Sementes e vagens tóxicas.",
+   "toxicidade": "Não ingira nenhuma parte da planta. Atenção especial às sementes e vagens.",
    "propagacao": {
     "estacas": {
      "dificuldade": 2,
@@ -15938,10 +16624,10 @@
     "sementeira": {
      "dificuldade": 1,
      "meses": [
-      3,
-      4
+      11,
+      12
      ],
-     "nota": "As plantas de semente podem demorar muitos anos a florir.",
+     "nota": "Após a queda das folhas, deixe amadurecer as vagens. Semeie a semente fresca a 2 cm de profundidade. Pode demorar até 20 anos a florir.",
      "fiel_variedade": false
     },
     "enxertia": {
@@ -15978,11 +16664,11 @@
     "o_que": "em torrão"
    },
    "adubacao": "Evite excesso de azoto. Reforce apenas se o solo ou o vigor justificar.",
-   "rega": "Regue durante a instalação e em estiagem, sobretudo quando se formam os botões no verão.",
+   "rega": "Regue durante a instalação e em períodos secos, sobretudo em solos arenosos.",
    "floracao": "Cachos na primavera, em geral antes ou juntamente com as folhas.",
-   "solo": "Solo fértil, fresco e bem drenado.",
-   "resistencia_geada": "Tolera o frio em repouso. Geadas tardias podem danificar rebentos ou flores.",
-   "exposicao": "Sol pleno, em local abrigado.",
+   "solo": "Solo fértil e bem drenado.",
+   "resistencia_geada": "A geada de primavera pode danificar as flores e provocar a queda dos botões.",
+   "exposicao": "Sol pleno para favorecer a floração.",
    "autoctone": null,
    "notas": {
     "podas": {
@@ -16167,6 +16853,163 @@
       "nota": "Sem ensaio local. Ajuste ao lote, ao risco de geada e à drenagem em Sardoura."
      },
      "nota": "A revisão técnica não certifica meses locais nem variedades."
+    },
+    "propagacao.sementeira": {
+     "estado": "parcial",
+     "data_revisao": "2026-12-17",
+     "alcance": {
+      "verificado": [
+       "tecnica",
+       "texto"
+      ],
+      "por_rever": [
+       "meses",
+       "dificuldade"
+      ]
+     },
+     "fontes": [
+      {
+       "titulo": "www.rhs.org.uk — Wisteria sinensis",
+       "url": "https://www.rhs.org.uk/plants/wisteria/growing-guide",
+       "seccao": "Propagating",
+       "consultado": "2026-12-17",
+       "sustenta": [
+        "tecnica",
+        "texto"
+       ]
+      }
+     ],
+     "adaptacao_local": {
+      "estado": "provisoria",
+      "nota": "Sem validação na parcela. Ajuste ao abrigo e às geadas de Sardoura."
+     },
+     "nota": "Técnica de referência. Os meses e a dificuldade dependem do lote e das condições de cultivo."
+    },
+    "toxicidade": {
+     "estado": "confirmado",
+     "data_revisao": "2026-12-17",
+     "alcance": {
+      "verificado": [
+       "texto"
+      ],
+      "por_rever": []
+     },
+     "fontes": [
+      {
+       "titulo": "www.poison.org — Wisteria sinensis",
+       "url": "https://www.poison.org/articles/virginia-creeper-and-wisteria-toxicity-192",
+       "seccao": "Toxicidade e precauções",
+       "consultado": "2026-12-17",
+       "sustenta": [
+        "texto"
+       ]
+      }
+     ],
+     "nota": "Confirmação limitada ao texto do campo."
+    },
+    "exposicao": {
+     "estado": "confirmado",
+     "data_revisao": "2026-12-17",
+     "alcance": {
+      "verificado": [
+       "texto"
+      ],
+      "por_rever": []
+     },
+     "fontes": [
+      {
+       "titulo": "www.rhs.org.uk — Wisteria sinensis",
+       "url": "https://www.rhs.org.uk/plants/wisteria/growing-guide",
+       "seccao": "Cultivo — exposicao",
+       "consultado": "2026-12-17",
+       "sustenta": [
+        "texto"
+       ]
+      }
+     ],
+     "adaptacao_local": {
+      "estado": "provisoria",
+      "nota": "Sem validação na parcela. Ajuste ao abrigo e às geadas de Sardoura."
+     },
+     "nota": "Confirmação limitada ao texto do campo."
+    },
+    "solo": {
+     "estado": "confirmado",
+     "data_revisao": "2026-12-17",
+     "alcance": {
+      "verificado": [
+       "texto"
+      ],
+      "por_rever": []
+     },
+     "fontes": [
+      {
+       "titulo": "www.rhs.org.uk — Wisteria sinensis",
+       "url": "https://www.rhs.org.uk/plants/wisteria/growing-guide",
+       "seccao": "Cultivo — solo",
+       "consultado": "2026-12-17",
+       "sustenta": [
+        "texto"
+       ]
+      }
+     ],
+     "adaptacao_local": {
+      "estado": "provisoria",
+      "nota": "Sem validação na parcela. Ajuste ao abrigo e às geadas de Sardoura."
+     },
+     "nota": "Confirmação limitada ao texto do campo."
+    },
+    "rega": {
+     "estado": "confirmado",
+     "data_revisao": "2026-12-17",
+     "alcance": {
+      "verificado": [
+       "texto"
+      ],
+      "por_rever": []
+     },
+     "fontes": [
+      {
+       "titulo": "www.rhs.org.uk — Wisteria sinensis",
+       "url": "https://www.rhs.org.uk/plants/wisteria/growing-guide",
+       "seccao": "Cultivo — rega",
+       "consultado": "2026-12-17",
+       "sustenta": [
+        "texto"
+       ]
+      }
+     ],
+     "adaptacao_local": {
+      "estado": "provisoria",
+      "nota": "Sem validação na parcela. Ajuste ao abrigo e às geadas de Sardoura."
+     },
+     "nota": "Confirmação limitada ao texto do campo."
+    },
+    "resistencia_geada": {
+     "estado": "confirmado",
+     "data_revisao": "2026-12-17",
+     "alcance": {
+      "verificado": [
+       "texto"
+      ],
+      "por_rever": []
+     },
+     "fontes": [
+      {
+       "titulo": "www.rhs.org.uk — Wisteria sinensis",
+       "url": "https://www.rhs.org.uk/plants/wisteria/growing-guide",
+       "seccao": "Cultivo — resistencia_geada",
+       "consultado": "2026-12-17",
+       "sustenta": [
+        "texto"
+       ]
+      }
+     ],
+     "adaptacao_local": {
+      "estado": "provisoria",
+      "nota": "Sem validação na parcela. Ajuste ao abrigo e às geadas de Sardoura."
+     },
+     "nota": "Confirmação limitada ao texto do campo."
     }
    }
   },
@@ -16393,7 +17236,7 @@
       3,
       4
      ],
-     "nota": null
+     "nota": "Deixe de molho em água 24 horas. O protocolo consultado dispensa estratificação."
     },
     "enxertia": {
      "dificuldade": 2,
@@ -16570,6 +17413,37 @@
       "nota": "Sem ensaio local. Ajuste ao lote, ao risco de geada e à drenagem em Sardoura."
      },
      "nota": "Técnica geral de instalação. Falta validação específica da espécie e da época."
+    },
+    "propagacao.sementeira": {
+     "estado": "parcial",
+     "data_revisao": "2026-12-17",
+     "alcance": {
+      "verificado": [
+       "tecnica",
+       "texto"
+      ],
+      "por_rever": [
+       "meses",
+       "dificuldade"
+      ]
+     },
+     "fontes": [
+      {
+       "titulo": "sheffields.com — Hibiscus syriacus",
+       "url": "https://sheffields.com/seeds/Hibiscus/syriacus",
+       "seccao": "Growing Info",
+       "consultado": "2026-12-17",
+       "sustenta": [
+        "tecnica",
+        "texto"
+       ]
+      }
+     ],
+     "adaptacao_local": {
+      "estado": "provisoria",
+      "nota": "Sem validação na parcela. Ajuste ao abrigo e às geadas de Sardoura."
+     },
+     "nota": "Técnica de referência. Os meses e a dificuldade dependem do lote e das condições de cultivo."
     }
    }
   },
@@ -16580,7 +17454,7 @@
    "categoria": "ornamental",
    "folha": "caduca",
    "tipo_lua": "a",
-   "toxicidade": "Tóxica se ingerida.",
+   "toxicidade": "Não ingerir. Pode causar alergia cutânea. Use luvas. A ingestão é nociva para cães e gatos.",
    "propagacao": {
     "estacas": {
      "dificuldade": 1,
@@ -16598,7 +17472,7 @@
       4,
       5
      ],
-     "nota": null,
+     "nota": "Semeie à superfície em tabuleiro protegido. Mantenha a humidade. Em geral dispensa frio prévio.",
      "fiel_variedade": false
     },
     "alporquia": {
@@ -16639,11 +17513,11 @@
     }
    ],
    "adubacao": "Use cobertura orgânica afastada do tronco. Só reforce a adubação se o crescimento ou uma análise indicar necessidade.",
-   "rega": "Mantenha humidade regular durante o crescimento, sem saturar o solo. Em vaso, verifique o substrato mais vezes.",
+   "rega": "Mantenha a humidade no primeiro ano. Regue também as plantas adultas em tempo quente e seco.",
    "floracao": "Em geral do verão ao início do outono.",
-   "solo": "Solo rico em matéria orgânica, fresco e bem drenado. O pH pode influenciar a cor em certas cultivares.",
-   "resistencia_geada": "Tolera o frio em repouso. Geadas tardias podem danificar rebentos ou flores.",
-   "exposicao": "Meia-sombra, com abrigo do sol forte da tarde.",
+   "solo": "Solo fresco e drenado. O pH pode afetar a cor em certas cultivares.",
+   "resistencia_geada": "Evite baixas onde se acumula ar frio. A geada tardia pode queimar os novos rebentos.",
+   "exposicao": "Meia-sombra. Aceita sol se a terra não secar.",
    "autoctone": false,
    "notas": {
     "podas": {},
@@ -16815,6 +17689,172 @@
       "nota": "Sem ensaio local. Ajuste ao lote, ao risco de geada e à drenagem em Sardoura."
      },
      "nota": "A revisão técnica não certifica meses locais nem variedades."
+    },
+    "propagacao.sementeira": {
+     "estado": "parcial",
+     "data_revisao": "2026-12-17",
+     "alcance": {
+      "verificado": [
+       "tecnica",
+       "texto"
+      ],
+      "por_rever": [
+       "meses",
+       "dificuldade"
+      ]
+     },
+     "fontes": [
+      {
+       "titulo": "plantsciences.tennessee.edu — Hydrangea macrophylla",
+       "url": "https://plantsciences.tennessee.edu/wp-content/uploads/sites/25/2021/11/Hydrangea-Production_Cultivar-Selection-and-General-Practices-to-Consider-When-Propagating-and-Growing-Hydrangea-PB1840-A.pdf#page=6",
+       "seccao": "Seed",
+       "consultado": "2026-12-17",
+       "sustenta": [
+        "tecnica",
+        "texto"
+       ]
+      }
+     ],
+     "adaptacao_local": {
+      "estado": "provisoria",
+      "nota": "Sem validação na parcela. Ajuste ao abrigo e às geadas de Sardoura."
+     },
+     "nota": "Técnica de referência. Os meses e a dificuldade dependem do lote e das condições de cultivo."
+    },
+    "toxicidade": {
+     "estado": "confirmado",
+     "data_revisao": "2026-12-17",
+     "alcance": {
+      "verificado": [
+       "texto"
+      ],
+      "por_rever": []
+     },
+     "fontes": [
+      {
+       "titulo": "www.rhs.org.uk — Hydrangea macrophylla",
+       "url": "https://www.rhs.org.uk/plants/40792/hydrangea-macrophylla-h/details",
+       "seccao": "Toxicidade e precauções",
+       "consultado": "2026-12-17",
+       "sustenta": [
+        "texto"
+       ]
+      }
+     ],
+     "nota": "Confirmação limitada ao texto do campo."
+    },
+    "exposicao": {
+     "estado": "confirmado",
+     "data_revisao": "2026-12-17",
+     "alcance": {
+      "verificado": [
+       "texto"
+      ],
+      "por_rever": []
+     },
+     "fontes": [
+      {
+       "titulo": "www.rhs.org.uk — Hydrangea macrophylla",
+       "url": "https://www.rhs.org.uk/plants/hydrangea/shrubby/growing-guide",
+       "seccao": "Cultivo — exposicao",
+       "consultado": "2026-12-17",
+       "sustenta": [
+        "texto"
+       ]
+      }
+     ],
+     "adaptacao_local": {
+      "estado": "provisoria",
+      "nota": "Sem validação na parcela. Ajuste ao abrigo e às geadas de Sardoura."
+     },
+     "nota": "Confirmação limitada ao texto do campo."
+    },
+    "solo": {
+     "estado": "confirmado",
+     "data_revisao": "2026-12-17",
+     "alcance": {
+      "verificado": [
+       "texto"
+      ],
+      "por_rever": []
+     },
+     "fontes": [
+      {
+       "titulo": "www.rhs.org.uk — Hydrangea macrophylla",
+       "url": "https://www.rhs.org.uk/plants/40792/hydrangea-macrophylla-h/details",
+       "seccao": "Cultivo — solo",
+       "consultado": "2026-12-17",
+       "sustenta": [
+        "texto"
+       ]
+      },
+      {
+       "titulo": "www.rhs.org.uk — Hydrangea macrophylla",
+       "url": "https://www.rhs.org.uk/plants/hydrangea/shrubby/growing-guide",
+       "seccao": "Cultivo — solo",
+       "consultado": "2026-12-17",
+       "sustenta": [
+        "texto"
+       ]
+      }
+     ],
+     "adaptacao_local": {
+      "estado": "provisoria",
+      "nota": "Sem validação na parcela. Ajuste ao abrigo e às geadas de Sardoura."
+     },
+     "nota": "Confirmação limitada ao texto do campo."
+    },
+    "rega": {
+     "estado": "confirmado",
+     "data_revisao": "2026-12-17",
+     "alcance": {
+      "verificado": [
+       "texto"
+      ],
+      "por_rever": []
+     },
+     "fontes": [
+      {
+       "titulo": "www.rhs.org.uk — Hydrangea macrophylla",
+       "url": "https://www.rhs.org.uk/plants/hydrangea/shrubby/growing-guide",
+       "seccao": "Cultivo — rega",
+       "consultado": "2026-12-17",
+       "sustenta": [
+        "texto"
+       ]
+      }
+     ],
+     "adaptacao_local": {
+      "estado": "provisoria",
+      "nota": "Sem validação na parcela. Ajuste ao abrigo e às geadas de Sardoura."
+     },
+     "nota": "Confirmação limitada ao texto do campo."
+    },
+    "resistencia_geada": {
+     "estado": "confirmado",
+     "data_revisao": "2026-12-17",
+     "alcance": {
+      "verificado": [
+       "texto"
+      ],
+      "por_rever": []
+     },
+     "fontes": [
+      {
+       "titulo": "www.rhs.org.uk — Hydrangea macrophylla",
+       "url": "https://www.rhs.org.uk/plants/hydrangea/shrubby/growing-guide",
+       "seccao": "Cultivo — resistencia_geada",
+       "consultado": "2026-12-17",
+       "sustenta": [
+        "texto"
+       ]
+      }
+     ],
+     "adaptacao_local": {
+      "estado": "provisoria",
+      "nota": "Sem validação na parcela. Ajuste ao abrigo e às geadas de Sardoura."
+     },
+     "nota": "Confirmação limitada ao texto do campo."
     }
    }
   },
@@ -16825,7 +17865,7 @@
    "categoria": "ornamental",
    "folha": "caduca",
    "tipo_lua": "a",
-   "toxicidade": "Tóxica se ingerida.",
+   "toxicidade": "Não ingerir. Pode causar alergia cutânea. Use luvas. A ingestão é nociva para cães e gatos.",
    "propagacao": {
     "estacas": {
      "dificuldade": 1,
@@ -16843,7 +17883,7 @@
       4,
       5
      ],
-     "nota": null,
+     "nota": "Semeie à superfície em tabuleiro protegido. Mantenha a humidade. Em geral dispensa frio prévio.",
      "fiel_variedade": false
     },
     "alporquia": {
@@ -16875,11 +17915,11 @@
     "o_que": "em torrão"
    },
    "adubacao": "Use cobertura orgânica afastada do tronco. Só reforce a adubação se o crescimento ou uma análise indicar necessidade.",
-   "rega": "Mantenha humidade regular durante o crescimento, sem saturar o solo. Em vaso, verifique o substrato mais vezes.",
+   "rega": "Mantenha a humidade no primeiro ano. Regue também as plantas adultas em tempo quente e seco.",
    "floracao": "Inflorescências sobretudo do início a meados do verão.",
-   "solo": "Solo rico em matéria orgânica, fresco e drenado.",
-   "resistencia_geada": "Tolera o frio em repouso. Geadas tardias podem danificar rebentos ou flores.",
-   "exposicao": "Meia-sombra, com abrigo do sol forte da tarde.",
+   "solo": "Solo fresco e bem drenado.",
+   "resistencia_geada": "Evite baixas onde se acumula ar frio. A geada tardia pode queimar os novos rebentos.",
+   "exposicao": "Meia-sombra. Aceita sol se a terra não secar.",
    "autoctone": null,
    "metodo_recomendado": [
     "estacas"
@@ -16974,6 +18014,163 @@
       "nota": "Sem ensaio local. Ajuste ao lote, ao risco de geada e à drenagem em Sardoura."
      },
      "nota": "A revisão técnica não certifica meses locais nem variedades."
+    },
+    "propagacao.sementeira": {
+     "estado": "parcial",
+     "data_revisao": "2026-12-17",
+     "alcance": {
+      "verificado": [
+       "tecnica",
+       "texto"
+      ],
+      "por_rever": [
+       "meses",
+       "dificuldade"
+      ]
+     },
+     "fontes": [
+      {
+       "titulo": "plantsciences.tennessee.edu — Hydrangea quercifolia",
+       "url": "https://plantsciences.tennessee.edu/wp-content/uploads/sites/25/2021/11/Hydrangea-Production_Cultivar-Selection-and-General-Practices-to-Consider-When-Propagating-and-Growing-Hydrangea-PB1840-A.pdf#page=6",
+       "seccao": "Seed",
+       "consultado": "2026-12-17",
+       "sustenta": [
+        "tecnica",
+        "texto"
+       ]
+      }
+     ],
+     "adaptacao_local": {
+      "estado": "provisoria",
+      "nota": "Sem validação na parcela. Ajuste ao abrigo e às geadas de Sardoura."
+     },
+     "nota": "Técnica de referência. Os meses e a dificuldade dependem do lote e das condições de cultivo."
+    },
+    "toxicidade": {
+     "estado": "confirmado",
+     "data_revisao": "2026-12-17",
+     "alcance": {
+      "verificado": [
+       "texto"
+      ],
+      "por_rever": []
+     },
+     "fontes": [
+      {
+       "titulo": "www.rhs.org.uk — Hydrangea quercifolia",
+       "url": "https://www.rhs.org.uk/plants/8949/hydrangea-quercifolia/details/",
+       "seccao": "Toxicidade e precauções",
+       "consultado": "2026-12-17",
+       "sustenta": [
+        "texto"
+       ]
+      }
+     ],
+     "nota": "Confirmação limitada ao texto do campo."
+    },
+    "exposicao": {
+     "estado": "confirmado",
+     "data_revisao": "2026-12-17",
+     "alcance": {
+      "verificado": [
+       "texto"
+      ],
+      "por_rever": []
+     },
+     "fontes": [
+      {
+       "titulo": "www.rhs.org.uk — Hydrangea quercifolia",
+       "url": "https://www.rhs.org.uk/plants/hydrangea/shrubby/growing-guide",
+       "seccao": "Cultivo — exposicao",
+       "consultado": "2026-12-17",
+       "sustenta": [
+        "texto"
+       ]
+      }
+     ],
+     "adaptacao_local": {
+      "estado": "provisoria",
+      "nota": "Sem validação na parcela. Ajuste ao abrigo e às geadas de Sardoura."
+     },
+     "nota": "Confirmação limitada ao texto do campo."
+    },
+    "solo": {
+     "estado": "confirmado",
+     "data_revisao": "2026-12-17",
+     "alcance": {
+      "verificado": [
+       "texto"
+      ],
+      "por_rever": []
+     },
+     "fontes": [
+      {
+       "titulo": "www.rhs.org.uk — Hydrangea quercifolia",
+       "url": "https://www.rhs.org.uk/plants/8949/hydrangea-quercifolia/details/",
+       "seccao": "Cultivo — solo",
+       "consultado": "2026-12-17",
+       "sustenta": [
+        "texto"
+       ]
+      }
+     ],
+     "adaptacao_local": {
+      "estado": "provisoria",
+      "nota": "Sem validação na parcela. Ajuste ao abrigo e às geadas de Sardoura."
+     },
+     "nota": "Confirmação limitada ao texto do campo."
+    },
+    "rega": {
+     "estado": "confirmado",
+     "data_revisao": "2026-12-17",
+     "alcance": {
+      "verificado": [
+       "texto"
+      ],
+      "por_rever": []
+     },
+     "fontes": [
+      {
+       "titulo": "www.rhs.org.uk — Hydrangea quercifolia",
+       "url": "https://www.rhs.org.uk/plants/hydrangea/shrubby/growing-guide",
+       "seccao": "Cultivo — rega",
+       "consultado": "2026-12-17",
+       "sustenta": [
+        "texto"
+       ]
+      }
+     ],
+     "adaptacao_local": {
+      "estado": "provisoria",
+      "nota": "Sem validação na parcela. Ajuste ao abrigo e às geadas de Sardoura."
+     },
+     "nota": "Confirmação limitada ao texto do campo."
+    },
+    "resistencia_geada": {
+     "estado": "confirmado",
+     "data_revisao": "2026-12-17",
+     "alcance": {
+      "verificado": [
+       "texto"
+      ],
+      "por_rever": []
+     },
+     "fontes": [
+      {
+       "titulo": "www.rhs.org.uk — Hydrangea quercifolia",
+       "url": "https://www.rhs.org.uk/plants/hydrangea/shrubby/growing-guide",
+       "seccao": "Cultivo — resistencia_geada",
+       "consultado": "2026-12-17",
+       "sustenta": [
+        "texto"
+       ]
+      }
+     ],
+     "adaptacao_local": {
+      "estado": "provisoria",
+      "nota": "Sem validação na parcela. Ajuste ao abrigo e às geadas de Sardoura."
+     },
+     "nota": "Confirmação limitada ao texto do campo."
     }
    },
    "notas": {
@@ -17006,12 +18203,8 @@
     },
     "sementeira": {
      "dificuldade": 2,
-     "meses": [
-      3,
-      4,
-      5
-     ],
-     "nota": null
+     "meses": [],
+     "nota": "Sem época de sementeira confirmada. Prefira estacas ou mergulhia."
     },
     "alporquia": {
      "dificuldade": 1,
@@ -17093,6 +18286,35 @@
       "nota": "Sem ensaio local. Ajuste ao lote, ao risco de geada e à drenagem em Sardoura."
      },
      "nota": "A revisão técnica não certifica meses locais nem variedades."
+    },
+    "propagacao.sementeira": {
+     "estado": "suspenso",
+     "data_revisao": "2026-12-17",
+     "alcance": {
+      "verificado": [
+       "texto"
+      ],
+      "por_rever": [
+       "meses",
+       "dificuldade"
+      ]
+     },
+     "fontes": [
+      {
+       "titulo": "www.rhs.org.uk — Jasminum officinale",
+       "url": "https://www.rhs.org.uk/plants/9454/jasminum-officinale/details",
+       "seccao": "Propagation",
+       "consultado": "2026-12-17",
+       "sustenta": [
+        "texto"
+       ]
+      }
+     ],
+     "adaptacao_local": {
+      "estado": "provisoria",
+      "nota": "Sem validação na parcela. Ajuste ao abrigo e às geadas de Sardoura."
+     },
+     "nota": "Sem época de sementeira confirmada. Prefira estacas ou mergulhia."
     }
    }
   },
@@ -17189,10 +18411,9 @@
      "dificuldade": 2,
      "meses": [
       3,
-      4,
-      5
+      4
      ],
-     "nota": null,
+     "nota": "Semeie após estratificação em frio húmido. Prepare com antecedência (30–90 dias no protocolo do fornecedor, a ajustar ao lote).",
      "fiel_variedade": false
     },
     "enxertia": {
@@ -17328,6 +18549,37 @@
       "nota": "Sem ensaio local. Ajuste ao lote, ao risco de geada e à drenagem em Sardoura."
      },
      "nota": "A revisão técnica não certifica meses locais nem variedades."
+    },
+    "propagacao.sementeira": {
+     "estado": "parcial",
+     "data_revisao": "2026-12-17",
+     "alcance": {
+      "verificado": [
+       "tecnica",
+       "texto"
+      ],
+      "por_rever": [
+       "meses",
+       "dificuldade"
+      ]
+     },
+     "fontes": [
+      {
+       "titulo": "sheffields.com — Syringa vulgaris",
+       "url": "https://sheffields.com/seeds-for-sale/Syringa/vulgaris/1432/Common-Lilac%2C-Lilac/Common-Lilac%2C-Lilac",
+       "seccao": "Growing Info",
+       "consultado": "2026-12-17",
+       "sustenta": [
+        "tecnica",
+        "texto"
+       ]
+      }
+     ],
+     "adaptacao_local": {
+      "estado": "provisoria",
+      "nota": "Sem validação na parcela. Ajuste ao abrigo e às geadas de Sardoura."
+     },
+     "nota": "Técnica de referência. Os meses e a dificuldade dependem do lote e das condições de cultivo."
     }
    }
   },
@@ -17358,7 +18610,7 @@
       4,
       5
      ],
-     "nota": "Sementes finas à superfície, sem estratificação."
+     "nota": "Semeie à superfície, com uma camada muito ligeira de gravilha."
     },
     "alporquia": {
      "dificuldade": 2,
@@ -17397,11 +18649,6 @@
     11
    ],
    "notas": {
-    "sem": {
-     "3": "Sementes finas à superfície da terra, sem estratificação.",
-     "4": "Sementes finas à superfície da terra, sem estratificação.",
-     "5": "Sementes finas à superfície da terra, sem estratificação."
-    },
     "plantar": {
      "5": "Aclimate ao exterior e espere que passe o risco de geada. Em locais frios prefira vaso com abrigo no inverno.",
      "6": "Aclimate ao exterior e espere que passe o risco de geada. Em locais frios prefira vaso com abrigo no inverno."
@@ -17447,6 +18694,37 @@
       "nota": "Sem ensaio local. Ajuste ao lote, ao risco de geada e à drenagem em Sardoura."
      },
      "nota": "A revisão técnica não certifica meses locais nem variedades."
+    },
+    "propagacao.sementeira": {
+     "estado": "parcial",
+     "data_revisao": "2026-12-17",
+     "alcance": {
+      "verificado": [
+       "tecnica",
+       "texto"
+      ],
+      "por_rever": [
+       "meses",
+       "dificuldade"
+      ]
+     },
+     "fontes": [
+      {
+       "titulo": "treeproject.org.au — Callistemon citrinus",
+       "url": "https://treeproject.org.au/seedlings/crimson-bottlebrush/",
+       "seccao": "Sowing",
+       "consultado": "2026-12-17",
+       "sustenta": [
+        "tecnica",
+        "texto"
+       ]
+      }
+     ],
+     "adaptacao_local": {
+      "estado": "provisoria",
+      "nota": "Sem validação na parcela. Ajuste ao abrigo e às geadas de Sardoura."
+     },
+     "nota": "Técnica de referência. Os meses e a dificuldade dependem do lote e das condições de cultivo."
     }
    }
   },
@@ -17457,9 +18735,9 @@
    "categoria": "ornamental",
    "folha": "persistente",
    "tipo_lua": "a",
-   "exposicao": "Sol",
+   "exposicao": "Sol pleno, ao abrigo.",
    "autoctone": true,
-   "toxicidade": "Toda a planta é muito tóxica: use luvas.",
+   "toxicidade": "Toda a planta é muito tóxica por ingestão, mesmo seca. Use luvas. Não queime os ramos, pois o fumo é nocivo.",
    "propagacao": {
     "estacas": {
      "dificuldade": 1,
@@ -17480,7 +18758,7 @@
       4,
       5
      ],
-     "nota": "Sem estratificação."
+     "nota": "Semeie na primavera, ao abrigo do frio."
     },
     "alporquia": {
      "dificuldade": 1,
@@ -17509,16 +18787,11 @@
     "o_que": "em torrão"
    },
    "adubacao": "Em vaso, reforce a alimentação durante o crescimento seguindo o rótulo. No solo, ajuste ao vigor e à fertilidade.",
-   "rega": "Regue enquanto enraíza. Depois regue em secas prolongadas; em vaso, deixe a superfície do substrato secar entre regas.",
+   "rega": "Regue em tempo seco durante a instalação. Depois de instalado, tolera seca e beneficia de regas profundas ocasionais.",
    "floracao": "Flores do verão ao início do outono, com calor suficiente.",
-   "solo": "Solo drenado. Em vaso, use substrato que não fique encharcado.",
-   "resistencia_geada": "Sensível a geadas. Proteja em local abrigado e mantenha os vasos sem geada no inverno.",
+   "solo": "Solo fresco e bem drenado.",
+   "resistencia_geada": "Escolha um local sem geadas. Proteja os vasos no inverno.",
    "notas": {
-    "sem": {
-     "3": "Sem estratificação. Planta tóxica: use luvas.",
-     "4": "Sem estratificação. Planta tóxica: use luvas.",
-     "5": "Sem estratificação. Planta tóxica: use luvas."
-    },
     "estacas": {
      "1": "Use estacas lenhosas de 15 a 20 cm da base ou da parte intermédia do ramo.",
      "2": "Use estacas lenhosas de 15 a 20 cm da base ou da parte intermédia do ramo.",
@@ -17603,6 +18876,181 @@
       "nota": "Sem ensaio local. Ajuste ao lote, ao risco de geada e à drenagem em Sardoura."
      },
      "nota": "A revisão técnica não certifica meses locais nem variedades."
+    },
+    "propagacao.sementeira": {
+     "estado": "parcial",
+     "data_revisao": "2026-12-17",
+     "alcance": {
+      "verificado": [
+       "tecnica",
+       "texto"
+      ],
+      "por_rever": [
+       "meses",
+       "dificuldade"
+      ]
+     },
+     "fontes": [
+      {
+       "titulo": "www.rhs.org.uk — Nerium oleander",
+       "url": "https://www.rhs.org.uk/plants/98456/nerium-oleander-l/details",
+       "seccao": "Propagation",
+       "consultado": "2026-12-17",
+       "sustenta": [
+        "tecnica",
+        "texto"
+       ]
+      }
+     ],
+     "adaptacao_local": {
+      "estado": "provisoria",
+      "nota": "Sem validação na parcela. Ajuste ao abrigo e às geadas de Sardoura."
+     },
+     "nota": "Técnica de referência. Os meses e a dificuldade dependem do lote e das condições de cultivo."
+    },
+    "toxicidade": {
+     "estado": "confirmado",
+     "data_revisao": "2026-12-17",
+     "alcance": {
+      "verificado": [
+       "texto"
+      ],
+      "por_rever": []
+     },
+     "fontes": [
+      {
+       "titulo": "www.rhs.org.uk — Nerium oleander",
+       "url": "https://www.rhs.org.uk/plants/98456/nerium-oleander-l/details",
+       "seccao": "Toxicidade e precauções",
+       "consultado": "2026-12-17",
+       "sustenta": [
+        "texto"
+       ]
+      },
+      {
+       "titulo": "plants.ces.ncsu.edu — Nerium oleander",
+       "url": "https://plants.ces.ncsu.edu/plants/nerium-oleander/",
+       "seccao": "Toxicidade e precauções",
+       "consultado": "2026-12-17",
+       "sustenta": [
+        "texto"
+       ]
+      }
+     ],
+     "nota": "Confirmação limitada ao texto do campo."
+    },
+    "exposicao": {
+     "estado": "confirmado",
+     "data_revisao": "2026-12-17",
+     "alcance": {
+      "verificado": [
+       "texto"
+      ],
+      "por_rever": []
+     },
+     "fontes": [
+      {
+       "titulo": "www.rhs.org.uk — Nerium oleander",
+       "url": "https://www.rhs.org.uk/plants/98456/nerium-oleander-l/details",
+       "seccao": "Cultivo — exposicao",
+       "consultado": "2026-12-17",
+       "sustenta": [
+        "texto"
+       ]
+      }
+     ],
+     "adaptacao_local": {
+      "estado": "provisoria",
+      "nota": "Sem validação na parcela. Ajuste ao abrigo e às geadas de Sardoura."
+     },
+     "nota": "Confirmação limitada ao texto do campo."
+    },
+    "solo": {
+     "estado": "confirmado",
+     "data_revisao": "2026-12-17",
+     "alcance": {
+      "verificado": [
+       "texto"
+      ],
+      "por_rever": []
+     },
+     "fontes": [
+      {
+       "titulo": "www.rhs.org.uk — Nerium oleander",
+       "url": "https://www.rhs.org.uk/plants/98456/nerium-oleander-l/details",
+       "seccao": "Cultivo — solo",
+       "consultado": "2026-12-17",
+       "sustenta": [
+        "texto"
+       ]
+      }
+     ],
+     "adaptacao_local": {
+      "estado": "provisoria",
+      "nota": "Sem validação na parcela. Ajuste ao abrigo e às geadas de Sardoura."
+     },
+     "nota": "Confirmação limitada ao texto do campo."
+    },
+    "rega": {
+     "estado": "confirmado",
+     "data_revisao": "2026-12-17",
+     "alcance": {
+      "verificado": [
+       "texto"
+      ],
+      "por_rever": []
+     },
+     "fontes": [
+      {
+       "titulo": "hgic.clemson.edu — Nerium oleander",
+       "url": "https://hgic.clemson.edu/factsheet/oleander/",
+       "seccao": "Cultivo — rega",
+       "consultado": "2026-12-17",
+       "sustenta": [
+        "texto"
+       ]
+      },
+      {
+       "titulo": "www.rhs.org.uk — Nerium oleander",
+       "url": "https://www.rhs.org.uk/garden-jobs/garden-watering-methods",
+       "seccao": "Cultivo — rega",
+       "consultado": "2026-12-17",
+       "sustenta": [
+        "texto"
+       ]
+      }
+     ],
+     "adaptacao_local": {
+      "estado": "provisoria",
+      "nota": "Sem validação na parcela. Ajuste ao abrigo e às geadas de Sardoura."
+     },
+     "nota": "Confirmação limitada ao texto do campo."
+    },
+    "resistencia_geada": {
+     "estado": "confirmado",
+     "data_revisao": "2026-12-17",
+     "alcance": {
+      "verificado": [
+       "texto"
+      ],
+      "por_rever": []
+     },
+     "fontes": [
+      {
+       "titulo": "www.rhs.org.uk — Nerium oleander",
+       "url": "https://www.rhs.org.uk/plants/98456/nerium-oleander-l/details",
+       "seccao": "Cultivo — resistencia_geada",
+       "consultado": "2026-12-17",
+       "sustenta": [
+        "texto"
+       ]
+      }
+     ],
+     "adaptacao_local": {
+      "estado": "provisoria",
+      "nota": "Sem validação na parcela. Ajuste ao abrigo e às geadas de Sardoura."
+     },
+     "nota": "Confirmação limitada ao texto do campo."
     }
    }
   },
@@ -18057,7 +19505,7 @@
       4,
       5
      ],
-     "nota": null
+     "nota": "Um protocolo de viveiro usa duas semanas de estratificação quente e duas de frio antes da sementeira."
     },
     "alporquia": {
      "dificuldade": 1,
@@ -18207,6 +19655,37 @@
       "nota": "Sem ensaio local. Ajuste ao lote, ao risco de geada e à drenagem em Sardoura."
      },
      "nota": "A revisão técnica não certifica meses locais nem variedades."
+    },
+    "propagacao.sementeira": {
+     "estado": "parcial",
+     "data_revisao": "2026-12-17",
+     "alcance": {
+      "verificado": [
+       "tecnica",
+       "texto"
+      ],
+      "por_rever": [
+       "meses",
+       "dificuldade"
+      ]
+     },
+     "fontes": [
+      {
+       "titulo": "sheffields.com — Pittosporum tobira",
+       "url": "https://sheffields.com/seed_genus_species_lot/pittosporum/",
+       "seccao": "Growing Info",
+       "consultado": "2026-12-17",
+       "sustenta": [
+        "tecnica",
+        "texto"
+       ]
+      }
+     ],
+     "adaptacao_local": {
+      "estado": "provisoria",
+      "nota": "Sem validação na parcela. Ajuste ao abrigo e às geadas de Sardoura."
+     },
+     "nota": "Técnica de referência. Os meses e a dificuldade dependem do lote e das condições de cultivo."
     }
    }
   },
@@ -18239,7 +19718,7 @@
       4,
       5
      ],
-     "nota": "Sem estratificação; em abrigo."
+     "nota": "Semeie à superfície, com luz e calor (22–25 °C). Mantenha húmido sem encharcar."
     },
     "alporquia": {
      "dificuldade": 1,
@@ -18274,11 +19753,6 @@
    "resistencia_geada": "Sensível a geadas. Proteja em local abrigado e mantenha os vasos sem geada no inverno.",
    "toxicidade": null,
    "notas": {
-    "sem": {
-     "3": "Sem estratificação; em estufa ou abrigo.",
-     "4": "Sem estratificação; em estufa ou abrigo.",
-     "5": "Sem estratificação; em estufa ou abrigo."
-    },
     "plantar": {
      "5": "Aclimate ao exterior e espere que passe o risco de geada. Em locais frios prefira vaso com abrigo no inverno.",
      "6": "Aclimate ao exterior e espere que passe o risco de geada. Em locais frios prefira vaso com abrigo no inverno."
@@ -18364,6 +19838,37 @@
       "nota": "Sem ensaio local. Ajuste ao lote, ao risco de geada e à drenagem em Sardoura."
      },
      "nota": "A revisão técnica não certifica meses locais nem variedades."
+    },
+    "propagacao.sementeira": {
+     "estado": "parcial",
+     "data_revisao": "2026-12-17",
+     "alcance": {
+      "verificado": [
+       "tecnica",
+       "texto"
+      ],
+      "por_rever": [
+       "meses",
+       "dificuldade"
+      ]
+     },
+     "fontes": [
+      {
+       "titulo": "www.sunshine-seeds.de — Tibouchina urvilleana",
+       "url": "https://www.sunshine-seeds.de/Tibouchina-urvilleana-57210p.html?language=en",
+       "seccao": "Sowing Instruction",
+       "consultado": "2026-12-17",
+       "sustenta": [
+        "tecnica",
+        "texto"
+       ]
+      }
+     ],
+     "adaptacao_local": {
+      "estado": "provisoria",
+      "nota": "Sem validação na parcela. Ajuste ao abrigo e às geadas de Sardoura."
+     },
+     "nota": "Técnica de referência. Os meses e a dificuldade dependem do lote e das condições de cultivo."
     }
    }
   },
@@ -18396,7 +19901,7 @@
       4,
       5
      ],
-     "nota": null,
+     "nota": "Muitas roseiras precisam de estratificação. Confirme a preparação para a espécie antes de semear.",
      "fiel_variedade": false
     },
     "enxertia": {
@@ -18665,6 +20170,37 @@
       "nota": "Sem ensaio local. Ajuste ao lote, ao risco de geada e à drenagem em Sardoura."
      },
      "nota": "A revisão técnica não certifica meses locais nem variedades."
+    },
+    "propagacao.sementeira": {
+     "estado": "parcial",
+     "data_revisao": "2026-12-17",
+     "alcance": {
+      "verificado": [
+       "tecnica",
+       "texto"
+      ],
+      "por_rever": [
+       "meses",
+       "dificuldade"
+      ]
+     },
+     "fontes": [
+      {
+       "titulo": "yardandgarden.extension.iastate.edu — Rosa spp.",
+       "url": "https://yardandgarden.extension.iastate.edu/how-to/how-propagate-roses",
+       "seccao": "Seeds",
+       "consultado": "2026-12-17",
+       "sustenta": [
+        "tecnica",
+        "texto"
+       ]
+      }
+     ],
+     "adaptacao_local": {
+      "estado": "provisoria",
+      "nota": "Sem validação na parcela. Ajuste ao abrigo e às geadas de Sardoura."
+     },
+     "nota": "Técnica de referência. Os meses e a dificuldade dependem do lote e das condições de cultivo."
     }
    }
   },
@@ -18693,10 +20229,9 @@
      "dificuldade": 1,
      "meses": [
       2,
-      3,
-      4
+      3
      ],
-     "nota": null
+     "nota": "Para séries de semente, semeie no interior. A floração pode demorar 13–15 semanas."
     }
    },
    "poda": [
@@ -18824,6 +20359,37 @@
       "nota": "Sem ensaio local. Ajuste ao lote, ao risco de geada e à drenagem em Sardoura."
      },
      "nota": "A revisão técnica não certifica meses locais nem variedades."
+    },
+    "propagacao.sementeira": {
+     "estado": "parcial",
+     "data_revisao": "2026-12-17",
+     "alcance": {
+      "verificado": [
+       "tecnica",
+       "texto"
+      ],
+      "por_rever": [
+       "meses",
+       "dificuldade"
+      ]
+     },
+     "fontes": [
+      {
+       "titulo": "yardandgarden.extension.iastate.edu — Pelargonium spp.",
+       "url": "https://yardandgarden.extension.iastate.edu/faq/when-should-i-sow-geranium-seeds-indoors",
+       "seccao": "Answer",
+       "consultado": "2026-12-17",
+       "sustenta": [
+        "tecnica",
+        "texto"
+       ]
+      }
+     ],
+     "adaptacao_local": {
+      "estado": "provisoria",
+      "nota": "Sem validação na parcela. Ajuste ao abrigo e às geadas de Sardoura."
+     },
+     "nota": "Técnica de referência. Os meses e a dificuldade dependem do lote e das condições de cultivo."
     }
    },
    "notas": {
@@ -18852,12 +20418,8 @@
     },
     "sementeira": {
      "dificuldade": 2,
-     "meses": [
-      3,
-      4,
-      5
-     ],
-     "nota": null
+     "meses": [],
+     "nota": "Falta identificar a espécie. Em T. tetrandra semeia-se na maturação da semente, sem fixar um mês para todo o género."
     },
     "alporquia": {
      "dificuldade": 1,
@@ -19042,6 +20604,35 @@
       "nota": "Sem ensaio local. Ajuste ao lote, ao risco de geada e à drenagem em Sardoura."
      },
      "nota": "Técnica geral de instalação. Falta validação específica da espécie e da época."
+    },
+    "propagacao.sementeira": {
+     "estado": "suspenso",
+     "data_revisao": "2026-12-17",
+     "alcance": {
+      "verificado": [
+       "texto"
+      ],
+      "por_rever": [
+       "meses",
+       "dificuldade"
+      ]
+     },
+     "fontes": [
+      {
+       "titulo": "www.rhs.org.uk — Tamarix spp.",
+       "url": "https://www.rhs.org.uk/plants/58409/tamarix-tetrandra/details",
+       "seccao": "Propagation",
+       "consultado": "2026-12-17",
+       "sustenta": [
+        "texto"
+       ]
+      }
+     ],
+     "adaptacao_local": {
+      "estado": "provisoria",
+      "nota": "Sem validação na parcela. Ajuste ao abrigo e às geadas de Sardoura."
+     },
+     "nota": "Falta identificar a espécie. Em T. tetrandra semeia-se na maturação da semente, sem fixar um mês para todo o género."
     }
    }
   },
@@ -23289,7 +24880,7 @@
       1,
       2
      ],
-     "nota": "Sementeira em abrigo aquecido a 20–24 °C. As plantas de semente podem demorar anos a florir."
+     "nota": "Semeie em abrigo aquecido a 20–24 °C. Não exponha as plântulas à geada."
     },
     "estacas": {
      "dificuldade": 2,
@@ -23317,11 +24908,11 @@
     "o_que": "em torrão"
    },
    "adubacao": "Use cobertura orgânica. Evite excesso de azoto, que favorece folhas em vez de flores.",
-   "rega": "Regue na instalação e nos primeiros verões. Árvores estabelecidas toleram alguma seca.",
+   "rega": "No solo, regue em tempo seco durante a instalação. Em vaso, deixe secar entre regas. No inverno só regue com o substrato seco.",
    "floracao": "Flores azul-violeta no fim da primavera, por vezes de novo no fim do verão.",
-   "solo": "Solo bem drenado, de preferência leve. Evite encharcamento.",
-   "resistencia_geada": "Sensível à geada, sobretudo em jovem. Proteja nos primeiros invernos.",
-   "exposicao": "Sol pleno, em local abrigado.",
+   "solo": "Solo leve e bem drenado. Evite encharcamento.",
+   "resistencia_geada": "Sensível à geada. Abrigue os vasos no inverno.",
+   "exposicao": "Sol pleno no exterior. Muita luz sob abrigo.",
    "notas": {
     "plantar": {
      "4": "Prefira maio. Antecipe apenas em local abrigado e sem risco de geada.",
@@ -23415,13 +25006,157 @@
       "nota": "Sem ensaio local. Ajuste ao lote, ao risco de geada e à drenagem em Sardoura."
      },
      "nota": "Técnica geral de instalação. Falta validação específica da espécie e da época."
+    },
+    "propagacao.sementeira": {
+     "estado": "parcial",
+     "data_revisao": "2026-12-17",
+     "alcance": {
+      "verificado": [
+       "tecnica",
+       "texto"
+      ],
+      "por_rever": [
+       "meses",
+       "dificuldade"
+      ]
+     },
+     "fontes": [
+      {
+       "titulo": "www.rhs.org.uk — Jacaranda mimosifolia",
+       "url": "https://www.rhs.org.uk/plants/jacaranda/growing-guide",
+       "seccao": "Propagation",
+       "consultado": "2026-12-17",
+       "sustenta": [
+        "tecnica",
+        "texto"
+       ]
+      }
+     ],
+     "adaptacao_local": {
+      "estado": "provisoria",
+      "nota": "Sem validação na parcela. Ajuste ao abrigo e às geadas de Sardoura."
+     },
+     "nota": "Técnica de referência. Os meses e a dificuldade dependem do lote e das condições de cultivo."
+    },
+    "exposicao": {
+     "estado": "confirmado",
+     "data_revisao": "2026-12-17",
+     "alcance": {
+      "verificado": [
+       "texto"
+      ],
+      "por_rever": []
+     },
+     "fontes": [
+      {
+       "titulo": "www.rhs.org.uk — Jacaranda mimosifolia",
+       "url": "https://www.rhs.org.uk/plants/jacaranda/growing-guide",
+       "seccao": "Cultivo — exposicao",
+       "consultado": "2026-12-17",
+       "sustenta": [
+        "texto"
+       ]
+      }
+     ],
+     "adaptacao_local": {
+      "estado": "provisoria",
+      "nota": "Sem validação na parcela. Ajuste ao abrigo e às geadas de Sardoura."
+     },
+     "nota": "Confirmação limitada ao texto do campo."
+    },
+    "solo": {
+     "estado": "confirmado",
+     "data_revisao": "2026-12-17",
+     "alcance": {
+      "verificado": [
+       "texto"
+      ],
+      "por_rever": []
+     },
+     "fontes": [
+      {
+       "titulo": "plants.ces.ncsu.edu — Jacaranda mimosifolia",
+       "url": "https://plants.ces.ncsu.edu/plants/jacaranda-mimosifolia/",
+       "seccao": "Cultivo — solo",
+       "consultado": "2026-12-17",
+       "sustenta": [
+        "texto"
+       ]
+      }
+     ],
+     "adaptacao_local": {
+      "estado": "provisoria",
+      "nota": "Sem validação na parcela. Ajuste ao abrigo e às geadas de Sardoura."
+     },
+     "nota": "Confirmação limitada ao texto do campo."
+    },
+    "rega": {
+     "estado": "confirmado",
+     "data_revisao": "2026-12-17",
+     "alcance": {
+      "verificado": [
+       "texto"
+      ],
+      "por_rever": []
+     },
+     "fontes": [
+      {
+       "titulo": "www.rhs.org.uk — Jacaranda mimosifolia",
+       "url": "https://www.rhs.org.uk/plants/jacaranda/growing-guide",
+       "seccao": "Cultivo — rega",
+       "consultado": "2026-12-17",
+       "sustenta": [
+        "texto"
+       ]
+      },
+      {
+       "titulo": "www.rhs.org.uk — Jacaranda mimosifolia",
+       "url": "https://www.rhs.org.uk/garden-jobs/garden-watering-methods",
+       "seccao": "Cultivo — rega",
+       "consultado": "2026-12-17",
+       "sustenta": [
+        "texto"
+       ]
+      }
+     ],
+     "adaptacao_local": {
+      "estado": "provisoria",
+      "nota": "Sem validação na parcela. Ajuste ao abrigo e às geadas de Sardoura."
+     },
+     "nota": "Confirmação limitada ao texto do campo."
+    },
+    "resistencia_geada": {
+     "estado": "confirmado",
+     "data_revisao": "2026-12-17",
+     "alcance": {
+      "verificado": [
+       "texto"
+      ],
+      "por_rever": []
+     },
+     "fontes": [
+      {
+       "titulo": "www.rhs.org.uk — Jacaranda mimosifolia",
+       "url": "https://www.rhs.org.uk/plants/jacaranda/growing-guide",
+       "seccao": "Cultivo — resistencia_geada",
+       "consultado": "2026-12-17",
+       "sustenta": [
+        "texto"
+       ]
+      }
+     ],
+     "adaptacao_local": {
+      "estado": "provisoria",
+      "nota": "Sem validação na parcela. Ajuste ao abrigo e às geadas de Sardoura."
+     },
+     "nota": "Confirmação limitada ao texto do campo."
     }
    }
   },
   {
    "tipo_lua": "a",
    "autoctone": false,
-   "toxicidade": "Tóxica por ingestão, sobretudo os frutos. Mantenha fora do alcance de crianças e animais.",
+   "toxicidade": "Frutos e casca são tóxicos por ingestão. Mantenha-os fora do alcance de crianças e animais.",
    "id": "melia",
    "nome": "Mélia (amargoseira)",
    "nome_cientifico": "Melia azedarach",
@@ -23441,7 +25176,7 @@
       4,
       5
      ],
-     "nota": "Na primavera, semeie caroços de frutos maduros depois de retirar a polpa com luvas. Não precisam de estratificação."
+     "nota": "Semeie os caroços com luvas. O protocolo consultado dispensa tratamento prévio. Um caroço pode dar várias plântulas."
     },
     "estacas": {
      "dificuldade": 2,
@@ -23552,6 +25287,68 @@
       "nota": "Sem ensaio local. Ajuste ao lote, ao risco de geada e à drenagem em Sardoura."
      },
      "nota": "Técnica geral de instalação. Falta validação específica da espécie e da época."
+    },
+    "propagacao.sementeira": {
+     "estado": "parcial",
+     "data_revisao": "2026-12-17",
+     "alcance": {
+      "verificado": [
+       "tecnica",
+       "texto"
+      ],
+      "por_rever": [
+       "meses",
+       "dificuldade"
+      ]
+     },
+     "fontes": [
+      {
+       "titulo": "apps.worldagroforestry.org — Melia azedarach",
+       "url": "https://apps.worldagroforestry.org/usefultrees/pdflib/Melia_azedarach_ERI.pdf#page=1",
+       "seccao": "Seed",
+       "consultado": "2026-12-17",
+       "sustenta": [
+        "tecnica",
+        "texto"
+       ]
+      }
+     ],
+     "adaptacao_local": {
+      "estado": "provisoria",
+      "nota": "Sem validação na parcela. Ajuste ao abrigo e às geadas de Sardoura."
+     },
+     "nota": "Técnica de referência. Os meses e a dificuldade dependem do lote e das condições de cultivo."
+    },
+    "toxicidade": {
+     "estado": "confirmado",
+     "data_revisao": "2026-12-17",
+     "alcance": {
+      "verificado": [
+       "texto"
+      ],
+      "por_rever": []
+     },
+     "fontes": [
+      {
+       "titulo": "ucanr.edu — Melia azedarach",
+       "url": "https://ucanr.edu/site/plant-safely-drought-tolerant-landscapes/melia-azedarach",
+       "seccao": "Toxicidade e precauções",
+       "consultado": "2026-12-17",
+       "sustenta": [
+        "texto"
+       ]
+      },
+      {
+       "titulo": "plants.ces.ncsu.edu — Melia azedarach",
+       "url": "https://plants.ces.ncsu.edu/plants/melia-azedarach/",
+       "seccao": "Toxicidade e precauções",
+       "consultado": "2026-12-17",
+       "sustenta": [
+        "texto"
+       ]
+      }
+     ],
+     "nota": "Confirmação limitada ao texto do campo."
     }
    },
    "notas": {
@@ -23581,7 +25378,7 @@
       3,
       4
      ],
-     "nota": "Retire a polpa da semente madura e estratifique em frio húmido durante vários meses antes de semear no fim do inverno ou na primavera.",
+     "nota": "Semeie após estratificação em frio húmido. Prepare com antecedência (120 dias no protocolo do fornecedor, a ajustar ao lote).",
      "fiel_variedade": false
     },
     "estacas": {
@@ -23719,6 +25516,37 @@
       "nota": "Sem ensaio local. Ajuste ao lote, ao risco de geada e à drenagem em Sardoura."
      },
      "nota": "A revisão técnica não certifica meses locais nem variedades."
+    },
+    "propagacao.sementeira": {
+     "estado": "parcial",
+     "data_revisao": "2026-12-17",
+     "alcance": {
+      "verificado": [
+       "tecnica",
+       "texto"
+      ],
+      "por_rever": [
+       "meses",
+       "dificuldade"
+      ]
+     },
+     "fontes": [
+      {
+       "titulo": "sheffields.com — Magnolia acuminata",
+       "url": "https://sheffields.com/inventory/view/3013",
+       "seccao": "Growing Info",
+       "consultado": "2026-12-17",
+       "sustenta": [
+        "tecnica",
+        "texto"
+       ]
+      }
+     ],
+     "adaptacao_local": {
+      "estado": "provisoria",
+      "nota": "Sem validação na parcela. Ajuste ao abrigo e às geadas de Sardoura."
+     },
+     "nota": "Técnica de referência. Os meses e a dificuldade dependem do lote e das condições de cultivo."
     }
    }
   },
@@ -23742,7 +25570,7 @@
       3,
       4
      ],
-     "nota": "Sementes das pinhas maduras; estratificação fria curta (cerca de 1 mês) melhora a germinação.",
+     "nota": "Semeie após estratificação em frio húmido. Prepare com antecedência (30 dias no protocolo do fornecedor, a ajustar ao lote).",
      "fiel_variedade": false
     },
     "estacas": {
@@ -23825,6 +25653,37 @@
       "nota": "Sem ensaio local. Ajuste ao lote, ao risco de geada e à drenagem em Sardoura."
      },
      "nota": "Técnica geral de instalação. Falta validação específica da espécie e da época."
+    },
+    "propagacao.sementeira": {
+     "estado": "parcial",
+     "data_revisao": "2026-12-17",
+     "alcance": {
+      "verificado": [
+       "tecnica",
+       "texto"
+      ],
+      "por_rever": [
+       "meses",
+       "dificuldade"
+      ]
+     },
+     "fontes": [
+      {
+       "titulo": "sheffields.com — Cupressus macrocarpa",
+       "url": "https://sheffields.com/seeds/Hesperocyparis/macrocarpa",
+       "seccao": "Growing Info",
+       "consultado": "2026-12-17",
+       "sustenta": [
+        "tecnica",
+        "texto"
+       ]
+      }
+     ],
+     "adaptacao_local": {
+      "estado": "provisoria",
+      "nota": "Sem validação na parcela. Ajuste ao abrigo e às geadas de Sardoura."
+     },
+     "nota": "Técnica de referência. Os meses e a dificuldade dependem do lote e das condições de cultivo."
     }
    }
   },
@@ -23844,7 +25703,7 @@
       3,
       4
      ],
-     "nota": "Escarifique ligeiramente o tegumento duro antes de semear. A necessidade de frio após a escarificação é variável."
+     "nota": "Para amolecer a casca, comece com água morna e deixe de molho 24 horas. Semeie após estratificação em frio húmido. Prepare com antecedência (90 dias no protocolo do fornecedor, a ajustar ao lote)."
     },
     "estacas": {
      "dificuldade": 3,
@@ -23962,6 +25821,37 @@
       "nota": "Sem ensaio local. Ajuste ao lote, ao risco de geada e à drenagem em Sardoura."
      },
      "nota": "Técnica geral de instalação. Falta validação específica da espécie e da época."
+    },
+    "propagacao.sementeira": {
+     "estado": "parcial",
+     "data_revisao": "2026-12-17",
+     "alcance": {
+      "verificado": [
+       "tecnica",
+       "texto"
+      ],
+      "por_rever": [
+       "meses",
+       "dificuldade"
+      ]
+     },
+     "fontes": [
+      {
+       "titulo": "sheffields.com — Cladrastis kentukea",
+       "url": "https://sheffields.com/seeds/Cladrastis/kentukea",
+       "seccao": "Growing Info",
+       "consultado": "2026-12-17",
+       "sustenta": [
+        "tecnica",
+        "texto"
+       ]
+      }
+     ],
+     "adaptacao_local": {
+      "estado": "provisoria",
+      "nota": "Sem validação na parcela. Ajuste ao abrigo e às geadas de Sardoura."
+     },
+     "nota": "Técnica de referência. Os meses e a dificuldade dependem do lote e das condições de cultivo."
     }
    }
   },

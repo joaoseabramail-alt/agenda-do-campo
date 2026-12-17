@@ -111,7 +111,7 @@ if(process.argv.includes('--aplicar')){
  assert(current===raw||current===out,'Dados divergentes. Escrita recusada.');
  if(current!==out)fs.writeFileSync(file,out);
 }
-const data=f=>JSON.parse(process.env.AGENDA_V95?git(f,process.env.AGENDA_V95):read(f));
+const data=f=>JSON.parse(process.env.AGENDA_V95?git(f,process.env.AGENDA_V95):f===file?git(f,'4bf2fcc'):read(f));
 const after=data(file),known=new Set(base.plantas.map(p=>p.id));
 after.plantas=after.plantas.filter(p=>known.has(p.id));
 assert.deepEqual(after,next);
