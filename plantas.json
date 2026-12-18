@@ -2559,20 +2559,31 @@
      "nota": "Estatuto herdado mantido, mas ainda não demonstrado ao nível taxonómico indicado na ficha. Flora-On distingue espécies autóctones de naturalizadas; consultar a ficha taxonómica antes de usar este campo para decidir plantações ou enquadramento legal."
     },
     "recolha_sementes": {
-     "estado": "provisorio",
+     "estado": "parcial",
      "data_revisao": "2026-12-18",
      "alcance": {
-      "verificado": [],
-      "por_rever": [
-       "meses",
+      "verificado": [
        "tecnica"
+      ],
+      "por_rever": [
+       "meses"
       ]
      },
-     "fontes": [],
-     "nota": "Datas de recolha herdadas; confirmar maturidade da semente, identidade da árvore e eventual restrição de recolha antes de intervir.",
+     "fontes": [
+      {
+       "titulo": "RHS — Seed: collecting and storing",
+       "url": "https://www.rhs.org.uk/propagation/seed-collecting-storing",
+       "seccao": "Recolher sementes maduras, frutos secos e frutos de casca; seleção e conservação",
+       "consultado": "2026-12-18",
+       "sustenta": [
+        "tecnica"
+       ]
+      }
+     ],
+     "nota": "A fonte documenta recolha pela maturidade e sanidade da semente, não confirma os meses exatos da ficha em Sardoura.",
      "adaptacao_local": {
       "estado": "provisoria",
-      "nota": "Sem validação documental e observação datada na parcela de Santa Maria de Sardoura."
+      "nota": "Confirmar a maturação, meteorologia e condições de Sardoura antes de qualquer operação; o princípio geral não fixa um calendário local."
      }
     },
     "toxicidade": {
@@ -20183,19 +20194,31 @@
      "nota": "Estatuto ao nível da espécie na Flora-On; não prova identidade nem proveniência de exemplares cultivados."
     },
     "legal": {
-     "estado": "provisorio",
+     "estado": "parcial",
      "data_revisao": "2026-12-18",
      "alcance": {
-      "verificado": [],
-      "por_rever": [
+      "verificado": [
        "texto"
+      ],
+      "por_rever": [
+       "tecnica"
       ]
      },
-     "fontes": [],
-     "nota": "Aviso legal existente ainda sem reconfirmação em fonte normativa atual. Antes de intervir, consultar a legislação aplicável e as entidades competentes.",
+     "fontes": [
+      {
+       "titulo": "ICNF — Proteção legal do azevinho",
+       "url": "https://www.icnf.pt/noticias/azevinho",
+       "seccao": "Decreto-Lei 423/89 e distinção entre espontâneo e produção cultivada",
+       "consultado": "2026-12-18",
+       "sustenta": [
+        "texto"
+       ]
+      }
+     ],
+     "nota": "O ICNF confirma proteção do azevinho espontâneo, com enquadramento específico dos produtores cultivados; ver origem do exemplar antes de qualquer colheita ou corte.",
      "adaptacao_local": {
       "estado": "provisoria",
-      "nota": "Sardoura: confirmação local pendente; não generalizar os parâmetros herdados."
+      "nota": "Confirmar a maturação, meteorologia e condições de Sardoura antes de qualquer operação; o princípio geral não fixa um calendário local."
      }
     },
     "propagacao.estacas": {
@@ -20661,20 +20684,31 @@
      }
     },
     "recolha_sementes": {
-     "estado": "provisorio",
+     "estado": "parcial",
      "data_revisao": "2026-12-18",
      "alcance": {
-      "verificado": [],
-      "por_rever": [
-       "meses",
+      "verificado": [
        "tecnica"
+      ],
+      "por_rever": [
+       "meses"
       ]
      },
-     "fontes": [],
-     "nota": "Datas de recolha herdadas; confirmar maturidade da semente, identidade da árvore e eventual restrição de recolha antes de intervir.",
+     "fontes": [
+      {
+       "titulo": "RHS — Seed: collecting and storing",
+       "url": "https://www.rhs.org.uk/propagation/seed-collecting-storing",
+       "seccao": "Recolher sementes maduras, frutos secos e frutos de casca; seleção e conservação",
+       "consultado": "2026-12-18",
+       "sustenta": [
+        "tecnica"
+       ]
+      }
+     ],
+     "nota": "A fonte documenta recolha pela maturidade e sanidade da semente, não confirma os meses exatos da ficha em Sardoura.",
      "adaptacao_local": {
       "estado": "provisoria",
-      "nota": "Sem validação documental e observação datada na parcela de Santa Maria de Sardoura."
+      "nota": "Confirmar a maturação, meteorologia e condições de Sardoura antes de qualquer operação; o princípio geral não fixa um calendário local."
      }
     },
     "toxicidade": {
@@ -21121,20 +21155,31 @@
      "nota": "Estatuto ao nível da espécie na Flora-On; não prova identidade nem proveniência de exemplares cultivados."
     },
     "recolha_sementes": {
-     "estado": "provisorio",
+     "estado": "parcial",
      "data_revisao": "2026-12-18",
      "alcance": {
-      "verificado": [],
-      "por_rever": [
-       "meses",
+      "verificado": [
        "tecnica"
+      ],
+      "por_rever": [
+       "meses"
       ]
      },
-     "fontes": [],
-     "nota": "Datas de recolha herdadas; confirmar maturidade da semente, identidade da árvore e eventual restrição de recolha antes de intervir.",
+     "fontes": [
+      {
+       "titulo": "RHS — Classroom growing: planting acorns",
+       "url": "https://www.rhs.org.uk/education-learning/school-gardening/resources/gardening-club/planting-acorns",
+       "seccao": "Recolher bolotas maduras, sem danos, no outono",
+       "consultado": "2026-12-18",
+       "sustenta": [
+        "tecnica"
+       ]
+      }
+     ],
+     "nota": "A fonte documenta recolha pela maturidade e sanidade da semente, não confirma os meses exatos da ficha em Sardoura.",
      "adaptacao_local": {
       "estado": "provisoria",
-      "nota": "Sem validação documental e observação datada na parcela de Santa Maria de Sardoura."
+      "nota": "Confirmar a maturação, meteorologia e condições de Sardoura antes de qualquer operação; o princípio geral não fixa um calendário local."
      }
     },
     "toxicidade": {
@@ -21591,20 +21636,31 @@
      }
     },
     "recolha_sementes": {
-     "estado": "provisorio",
+     "estado": "parcial",
      "data_revisao": "2026-12-18",
      "alcance": {
-      "verificado": [],
-      "por_rever": [
-       "meses",
+      "verificado": [
        "tecnica"
+      ],
+      "por_rever": [
+       "meses"
       ]
      },
-     "fontes": [],
-     "nota": "Datas de recolha herdadas; confirmar maturidade da semente, identidade da árvore e eventual restrição de recolha antes de intervir.",
+     "fontes": [
+      {
+       "titulo": "RHS — Classroom growing: planting acorns",
+       "url": "https://www.rhs.org.uk/education-learning/school-gardening/resources/gardening-club/planting-acorns",
+       "seccao": "Recolher bolotas maduras, sem danos, no outono",
+       "consultado": "2026-12-18",
+       "sustenta": [
+        "tecnica"
+       ]
+      }
+     ],
+     "nota": "A fonte documenta recolha pela maturidade e sanidade da semente, não confirma os meses exatos da ficha em Sardoura.",
      "adaptacao_local": {
       "estado": "provisoria",
-      "nota": "Sem validação documental e observação datada na parcela de Santa Maria de Sardoura."
+      "nota": "Confirmar a maturação, meteorologia e condições de Sardoura antes de qualquer operação; o princípio geral não fixa um calendário local."
      }
     },
     "toxicidade": {
@@ -22025,20 +22081,31 @@
      "nota": "Estatuto ao nível da espécie na Flora-On; não prova identidade nem proveniência de exemplares cultivados."
     },
     "recolha_sementes": {
-     "estado": "provisorio",
+     "estado": "parcial",
      "data_revisao": "2026-12-18",
      "alcance": {
-      "verificado": [],
-      "por_rever": [
-       "meses",
+      "verificado": [
        "tecnica"
+      ],
+      "por_rever": [
+       "meses"
       ]
      },
-     "fontes": [],
-     "nota": "Datas de recolha herdadas; confirmar maturidade da semente, identidade da árvore e eventual restrição de recolha antes de intervir.",
+     "fontes": [
+      {
+       "titulo": "RHS — Classroom growing: planting acorns",
+       "url": "https://www.rhs.org.uk/education-learning/school-gardening/resources/gardening-club/planting-acorns",
+       "seccao": "Recolher bolotas maduras, sem danos, no outono",
+       "consultado": "2026-12-18",
+       "sustenta": [
+        "tecnica"
+       ]
+      }
+     ],
+     "nota": "A fonte documenta recolha pela maturidade e sanidade da semente, não confirma os meses exatos da ficha em Sardoura.",
      "adaptacao_local": {
       "estado": "provisoria",
-      "nota": "Sem validação documental e observação datada na parcela de Santa Maria de Sardoura."
+      "nota": "Confirmar a maturação, meteorologia e condições de Sardoura antes de qualquer operação; o princípio geral não fixa um calendário local."
      }
     },
     "toxicidade": {
@@ -25595,20 +25662,31 @@
      }
     },
     "recolha_sementes": {
-     "estado": "provisorio",
+     "estado": "parcial",
      "data_revisao": "2026-12-18",
      "alcance": {
-      "verificado": [],
-      "por_rever": [
-       "meses",
+      "verificado": [
        "tecnica"
+      ],
+      "por_rever": [
+       "meses"
       ]
      },
-     "fontes": [],
-     "nota": "Datas de recolha herdadas; confirmar maturidade da semente, identidade da árvore e eventual restrição de recolha antes de intervir.",
+     "fontes": [
+      {
+       "titulo": "RHS — Seed: collecting and storing",
+       "url": "https://www.rhs.org.uk/propagation/seed-collecting-storing",
+       "seccao": "Recolher sementes maduras, frutos secos e frutos de casca; seleção e conservação",
+       "consultado": "2026-12-18",
+       "sustenta": [
+        "tecnica"
+       ]
+      }
+     ],
+     "nota": "A fonte documenta recolha pela maturidade e sanidade da semente, não confirma os meses exatos da ficha em Sardoura.",
      "adaptacao_local": {
       "estado": "provisoria",
-      "nota": "Sem validação documental e observação datada na parcela de Santa Maria de Sardoura."
+      "nota": "Confirmar a maturação, meteorologia e condições de Sardoura antes de qualquer operação; o princípio geral não fixa um calendário local."
      }
     },
     "toxicidade": {
@@ -29496,20 +29574,31 @@
      }
     },
     "recolha_sementes": {
-     "estado": "provisorio",
+     "estado": "parcial",
      "data_revisao": "2026-12-18",
      "alcance": {
-      "verificado": [],
-      "por_rever": [
-       "meses",
+      "verificado": [
        "tecnica"
+      ],
+      "por_rever": [
+       "meses"
       ]
      },
-     "fontes": [],
-     "nota": "Datas de recolha herdadas; confirmar maturidade da semente, identidade da árvore e eventual restrição de recolha antes de intervir.",
+     "fontes": [
+      {
+       "titulo": "RHS — Classroom growing: planting acorns",
+       "url": "https://www.rhs.org.uk/education-learning/school-gardening/resources/gardening-club/planting-acorns",
+       "seccao": "Recolher bolotas maduras, sem danos, no outono",
+       "consultado": "2026-12-18",
+       "sustenta": [
+        "tecnica"
+       ]
+      }
+     ],
+     "nota": "A fonte documenta recolha pela maturidade e sanidade da semente, não confirma os meses exatos da ficha em Sardoura.",
      "adaptacao_local": {
       "estado": "provisoria",
-      "nota": "Sem validação documental e observação datada na parcela de Santa Maria de Sardoura."
+      "nota": "Confirmar a maturação, meteorologia e condições de Sardoura antes de qualquer operação; o princípio geral não fixa um calendário local."
      }
     },
     "toxicidade": {
@@ -31217,20 +31306,32 @@
      }
     },
     "recolha_sementes": {
-     "estado": "provisorio",
-     "data_revisao": "2026-11-26",
+     "estado": "parcial",
+     "data_revisao": "2026-12-18",
      "alcance": {
-      "verificado": [],
+      "verificado": [
+       "tecnica"
+      ],
       "por_rever": [
        "meses"
       ]
      },
-     "fontes": [],
+     "fontes": [
+      {
+       "titulo": "RHS — Seed: collecting and storing",
+       "url": "https://www.rhs.org.uk/propagation/seed-collecting-storing",
+       "seccao": "Recolher sementes maduras, frutos secos e frutos de casca; seleção e conservação",
+       "consultado": "2026-12-18",
+       "sustenta": [
+        "tecnica"
+       ]
+      }
+     ],
+     "nota": "A fonte documenta recolha pela maturidade e sanidade da semente, não confirma os meses exatos da ficha em Sardoura.",
      "adaptacao_local": {
       "estado": "provisoria",
-      "nota": "Referência técnica geral; não confirma os meses nem o comportamento desta planta em Sardoura."
-     },
-     "nota": "Setembro–outubro mantém-se como orientação, dependente da maturação e queda observadas."
+      "nota": "Confirmar a maturação, meteorologia e condições de Sardoura antes de qualquer operação; o princípio geral não fixa um calendário local."
+     }
     },
     "floracao": {
      "estado": "parcial",
@@ -38887,42 +38988,25 @@
    "toxicidade": "Não ingira as bagas nem outras partes da planta. Mantenha crianças e animais afastados.",
    "propagacao": {
     "estacas": {
-     "dificuldade": 1,
-     "meses": [
-      5,
-      6,
-      7,
-      8,
-      9
-     ],
-     "nota": null
+     "dificuldade": 4,
+     "meses": [],
+     "nota": "Não propagar: espécie invasora (DL 92/2019, anexo II)."
     },
     "sementeira": {
-     "dificuldade": 1,
-     "meses": [
-      3,
-      4,
-      5
-     ],
-     "nota": null
+     "dificuldade": 4,
+     "meses": [],
+     "nota": "Não propagar: espécie invasora (DL 92/2019, anexo II)."
     },
     "alporquia": {
-     "dificuldade": 1,
-     "meses": [
-      4,
-      5,
-      6
-     ],
-     "nota": null
+     "dificuldade": 4,
+     "meses": [],
+     "nota": "Não propagar: espécie invasora (DL 92/2019, anexo II)."
     }
    },
    "poda": [],
    "plantacao": {
-    "meses": [
-     4,
-     5
-    ],
-    "o_que": "em torrão"
+    "meses": [],
+    "o_que": "Não plantar: espécie invasora, cultivo interdito (DL 92/2019, Anexo II)."
    },
    "adubacao": null,
    "rega": null,
@@ -39048,51 +39132,83 @@
      }
     },
     "plantacao": {
-     "estado": "provisorio",
+     "estado": "suspenso",
      "data_revisao": "2026-12-18",
      "alcance": {
-      "verificado": [],
-      "por_rever": [
+      "verificado": [
        "texto"
+      ],
+      "por_rever": [
+       "meses"
       ]
      },
-     "fontes": [],
-     "nota": "Campo presente sem registo documental suficiente; não considerar validado ou não aplicável por ausência de fonte.",
+     "fontes": [
+      {
+       "titulo": "Diário da República — Decreto-Lei 92/2019 (texto consolidado), artigos 16.º-17.º e anexo II",
+       "url": "https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2019-124568069",
+       "seccao": "Interdição de invasoras e Lantana camara no Anexo II",
+       "consultado": "2026-12-18",
+       "sustenta": [
+        "texto"
+       ]
+      }
+     ],
+     "nota": "Operação desativada na Agenda: espécie incluída na lista nacional de invasoras; não plantar nem propagar.",
      "adaptacao_local": {
       "estado": "provisoria",
-      "nota": "Sardoura: confirmação local pendente; não generalizar os parâmetros herdados."
+      "nota": "Confirmar a maturação, meteorologia e condições de Sardoura antes de qualquer operação; o princípio geral não fixa um calendário local."
      }
     },
     "legal": {
-     "estado": "provisorio",
+     "estado": "confirmado",
      "data_revisao": "2026-12-18",
      "alcance": {
-      "verificado": [],
-      "por_rever": [
+      "verificado": [
        "texto"
-      ]
+      ],
+      "por_rever": []
      },
-     "fontes": [],
-     "nota": "Aviso legal existente ainda sem reconfirmação em fonte normativa atual. Antes de intervir, consultar a legislação aplicável e as entidades competentes.",
+     "fontes": [
+      {
+       "titulo": "Diário da República — Decreto-Lei 92/2019 (texto consolidado), artigos 16.º-17.º e anexo II",
+       "url": "https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2019-124568069",
+       "seccao": "Interdição de invasoras e Lantana camara no Anexo II",
+       "consultado": "2026-12-18",
+       "sustenta": [
+        "texto"
+       ]
+      }
+     ],
+     "nota": "O regime nacional inclui Lantana camara no anexo II e interdita o cultivo ordinário; eventuais exceções legais carecem de verificação específica.",
      "adaptacao_local": {
       "estado": "provisoria",
-      "nota": "Sardoura: confirmação local pendente; não generalizar os parâmetros herdados."
+      "nota": "A classificação legal é nacional; condições de exceção e origem concreta carecem de avaliação individual."
      }
     },
     "invasora": {
-     "estado": "provisorio",
+     "estado": "confirmado",
      "data_revisao": "2026-12-18",
      "alcance": {
-      "verificado": [],
-      "por_rever": [
+      "verificado": [
        "texto"
-      ]
+      ],
+      "por_rever": []
      },
-     "fontes": [],
-     "nota": "Campo presente sem registo documental suficiente; não considerar validado ou não aplicável por ausência de fonte.",
+     "fontes": [
+      {
+       "titulo": "Diário da República — Decreto-Lei 92/2019 (texto consolidado), artigos 16.º-17.º e anexo II",
+       "url": "https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2019-124568069",
+       "seccao": "Interdição de invasoras e Lantana camara no Anexo II",
+       "consultado": "2026-12-18",
+       "sustenta": [
+        "texto"
+       ]
+      }
+     ],
+     "nota": "O regime nacional inclui Lantana camara no anexo II e interdita o cultivo ordinário; eventuais exceções legais carecem de verificação específica.",
      "adaptacao_local": {
       "estado": "provisoria",
-      "nota": "Sardoura: confirmação local pendente; não generalizar os parâmetros herdados."
+      "nota": "A classificação legal é nacional; condições de exceção e origem concreta carecem de avaliação individual."
      }
     },
     "exposicao": {
@@ -39160,51 +39276,87 @@
      }
     },
     "propagacao.estacas": {
-     "estado": "provisorio",
+     "estado": "suspenso",
      "data_revisao": "2026-12-18",
      "alcance": {
-      "verificado": [],
-      "por_rever": [
+      "verificado": [
        "texto"
+      ],
+      "por_rever": [
+       "meses"
       ]
      },
-     "fontes": [],
-     "nota": "Método com parâmetros herdados sem validação documental individual de época e dificuldade. Não tomar os meses ou grau de facilidade como garantia.",
+     "fontes": [
+      {
+       "titulo": "Diário da República — Decreto-Lei 92/2019 (texto consolidado), artigos 16.º-17.º e anexo II",
+       "url": "https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2019-124568069",
+       "seccao": "Interdição de invasoras e Lantana camara no Anexo II",
+       "consultado": "2026-12-18",
+       "sustenta": [
+        "texto"
+       ]
+      }
+     ],
+     "nota": "Operação desativada na Agenda: espécie incluída na lista nacional de invasoras; não plantar nem propagar.",
      "adaptacao_local": {
       "estado": "provisoria",
-      "nota": "Sardoura: confirmação local pendente; não generalizar os parâmetros herdados."
+      "nota": "Confirmar a maturação, meteorologia e condições de Sardoura antes de qualquer operação; o princípio geral não fixa um calendário local."
      }
     },
     "propagacao.sementeira": {
-     "estado": "provisorio",
+     "estado": "suspenso",
      "data_revisao": "2026-12-18",
      "alcance": {
-      "verificado": [],
-      "por_rever": [
+      "verificado": [
        "texto"
+      ],
+      "por_rever": [
+       "meses"
       ]
      },
-     "fontes": [],
-     "nota": "Método com parâmetros herdados sem validação documental individual de época e dificuldade. Não tomar os meses ou grau de facilidade como garantia.",
+     "fontes": [
+      {
+       "titulo": "Diário da República — Decreto-Lei 92/2019 (texto consolidado), artigos 16.º-17.º e anexo II",
+       "url": "https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2019-124568069",
+       "seccao": "Interdição de invasoras e Lantana camara no Anexo II",
+       "consultado": "2026-12-18",
+       "sustenta": [
+        "texto"
+       ]
+      }
+     ],
+     "nota": "Operação desativada na Agenda: espécie incluída na lista nacional de invasoras; não plantar nem propagar.",
      "adaptacao_local": {
       "estado": "provisoria",
-      "nota": "Sardoura: confirmação local pendente; não generalizar os parâmetros herdados."
+      "nota": "Confirmar a maturação, meteorologia e condições de Sardoura antes de qualquer operação; o princípio geral não fixa um calendário local."
      }
     },
     "propagacao.alporquia": {
-     "estado": "provisorio",
+     "estado": "suspenso",
      "data_revisao": "2026-12-18",
      "alcance": {
-      "verificado": [],
-      "por_rever": [
+      "verificado": [
        "texto"
+      ],
+      "por_rever": [
+       "meses"
       ]
      },
-     "fontes": [],
-     "nota": "Método com parâmetros herdados sem validação documental individual de época e dificuldade. Não tomar os meses ou grau de facilidade como garantia.",
+     "fontes": [
+      {
+       "titulo": "Diário da República — Decreto-Lei 92/2019 (texto consolidado), artigos 16.º-17.º e anexo II",
+       "url": "https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2019-124568069",
+       "seccao": "Interdição de invasoras e Lantana camara no Anexo II",
+       "consultado": "2026-12-18",
+       "sustenta": [
+        "texto"
+       ]
+      }
+     ],
+     "nota": "Operação desativada na Agenda: espécie incluída na lista nacional de invasoras; não plantar nem propagar.",
      "adaptacao_local": {
       "estado": "provisoria",
-      "nota": "Sardoura: confirmação local pendente; não generalizar os parâmetros herdados."
+      "nota": "Confirmar a maturação, meteorologia e condições de Sardoura antes de qualquer operação; o princípio geral não fixa um calendário local."
      }
     }
    }
@@ -40004,20 +40156,31 @@
      }
     },
     "recolha_sementes": {
-     "estado": "provisorio",
+     "estado": "parcial",
      "data_revisao": "2026-12-18",
      "alcance": {
-      "verificado": [],
-      "por_rever": [
-       "meses",
+      "verificado": [
        "tecnica"
+      ],
+      "por_rever": [
+       "meses"
       ]
      },
-     "fontes": [],
-     "nota": "Datas de recolha herdadas; confirmar maturidade da semente, identidade da árvore e eventual restrição de recolha antes de intervir.",
+     "fontes": [
+      {
+       "titulo": "RHS — Seed: collecting and storing",
+       "url": "https://www.rhs.org.uk/propagation/seed-collecting-storing",
+       "seccao": "Recolher sementes maduras, frutos secos e frutos de casca; seleção e conservação",
+       "consultado": "2026-12-18",
+       "sustenta": [
+        "tecnica"
+       ]
+      }
+     ],
+     "nota": "A fonte documenta recolha pela maturidade e sanidade da semente, não confirma os meses exatos da ficha em Sardoura.",
      "adaptacao_local": {
       "estado": "provisoria",
-      "nota": "Sem validação documental e observação datada na parcela de Santa Maria de Sardoura."
+      "nota": "Confirmar a maturação, meteorologia e condições de Sardoura antes de qualquer operação; o princípio geral não fixa um calendário local."
      }
     },
     "toxicidade": {
@@ -44947,38 +45110,31 @@
      }
     },
     "resistencia_geada": {
-     "estado": "provisorio",
-     "data_revisao": "2026-12-17",
+     "estado": "parcial",
+     "data_revisao": "2026-12-18",
      "alcance": {
       "verificado": [
        "texto"
       ],
-      "por_rever": []
+      "por_rever": [
+       "tecnica"
+      ]
      },
      "fontes": [
       {
-       "titulo": "www.rhs.org.uk — garlic/grow-your-own",
-       "url": "https://www.rhs.org.uk/vegetables/garlic/grow-your-own",
-       "seccao": "Hardiness / frio",
-       "consultado": "2026-12-17",
-       "sustenta": [
-        "texto"
-       ]
-      },
-      {
-       "titulo": "fieldreport.caes.uga.edu — B1011/growing-vegetables-organically",
-       "url": "https://fieldreport.caes.uga.edu/publications/B1011/growing-vegetables-organically/",
-       "seccao": "Hardiness / frio",
-       "consultado": "2026-12-17",
+       "titulo": "RHS — Frost damage",
+       "url": "https://www.rhs.org.uk/prevention-protection/frost-damage",
+       "seccao": "Danos em hortícolas sensíveis; proteção e manejo",
+       "consultado": "2026-12-18",
        "sustenta": [
         "texto"
        ]
       }
      ],
-     "nota": "Precaução de cultivo. Não há limiar local de dano validado para esta fase.",
+     "nota": "O princípio de observar geada e proteger tecidos suscetíveis está documentado. Não há limiar de dano validado para a variedade e parcela.",
      "adaptacao_local": {
       "estado": "provisoria",
-      "nota": "A exposição à geada varia entre parcelas de Sardoura."
+      "nota": "Confirmar a maturação, meteorologia e condições de Sardoura antes de qualquer operação; o princípio geral não fixa um calendário local."
      }
     },
     "rega": {
@@ -50267,38 +50423,31 @@
      }
     },
     "resistencia_geada": {
-     "estado": "provisorio",
-     "data_revisao": "2026-12-17",
+     "estado": "parcial",
+     "data_revisao": "2026-12-18",
      "alcance": {
       "verificado": [
        "texto"
       ],
-      "por_rever": []
+      "por_rever": [
+       "tecnica"
+      ]
      },
      "fontes": [
       {
-       "titulo": "www.rhs.org.uk — peas/grow-your-own",
-       "url": "https://www.rhs.org.uk/vegetables/peas/grow-your-own",
-       "seccao": "Hardiness / frio",
-       "consultado": "2026-12-17",
-       "sustenta": [
-        "texto"
-       ]
-      },
-      {
-       "titulo": "fieldreport.caes.uga.edu — B1011/growing-vegetables-organically",
-       "url": "https://fieldreport.caes.uga.edu/publications/B1011/growing-vegetables-organically/",
-       "seccao": "Hardiness / frio",
-       "consultado": "2026-12-17",
+       "titulo": "RHS — Frost damage",
+       "url": "https://www.rhs.org.uk/prevention-protection/frost-damage",
+       "seccao": "Danos em hortícolas sensíveis; proteção e manejo",
+       "consultado": "2026-12-18",
        "sustenta": [
         "texto"
        ]
       }
      ],
-     "nota": "Precaução de cultivo. Não há limiar local de dano validado para esta fase.",
+     "nota": "O princípio de observar geada e proteger tecidos suscetíveis está documentado. Não há limiar de dano validado para a variedade e parcela.",
      "adaptacao_local": {
       "estado": "provisoria",
-      "nota": "A exposição à geada varia entre parcelas de Sardoura."
+      "nota": "Confirmar a maturação, meteorologia e condições de Sardoura antes de qualquer operação; o princípio geral não fixa um calendário local."
      }
     },
     "rega": {
@@ -51156,38 +51305,31 @@
      }
     },
     "resistencia_geada": {
-     "estado": "provisorio",
-     "data_revisao": "2026-12-17",
+     "estado": "parcial",
+     "data_revisao": "2026-12-18",
      "alcance": {
       "verificado": [
        "texto"
       ],
-      "por_rever": []
+      "por_rever": [
+       "tecnica"
+      ]
      },
      "fontes": [
       {
-       "titulo": "www.rhs.org.uk — broad-beans/grow-your-own",
-       "url": "https://www.rhs.org.uk/vegetables/broad-beans/grow-your-own",
-       "seccao": "Hardiness / frio",
-       "consultado": "2026-12-17",
-       "sustenta": [
-        "texto"
-       ]
-      },
-      {
-       "titulo": "fieldreport.caes.uga.edu — B1011/growing-vegetables-organically",
-       "url": "https://fieldreport.caes.uga.edu/publications/B1011/growing-vegetables-organically/",
-       "seccao": "Hardiness / frio",
-       "consultado": "2026-12-17",
+       "titulo": "RHS — Frost damage",
+       "url": "https://www.rhs.org.uk/prevention-protection/frost-damage",
+       "seccao": "Danos em hortícolas sensíveis; proteção e manejo",
+       "consultado": "2026-12-18",
        "sustenta": [
         "texto"
        ]
       }
      ],
-     "nota": "Precaução de cultivo. Não há limiar local de dano validado para esta fase.",
+     "nota": "O princípio de observar geada e proteger tecidos suscetíveis está documentado. Não há limiar de dano validado para a variedade e parcela.",
      "adaptacao_local": {
       "estado": "provisoria",
-      "nota": "A exposição à geada varia entre parcelas de Sardoura."
+      "nota": "Confirmar a maturação, meteorologia e condições de Sardoura antes de qualquer operação; o princípio geral não fixa um calendário local."
      }
     },
     "rega": {
@@ -53726,38 +53868,31 @@
      "nota": "Capsicum annuum é de origem americana; Padrón é uma seleção cultivada, não uma planta autóctone portuguesa."
     },
     "resistencia_geada": {
-     "estado": "provisorio",
-     "data_revisao": "2026-12-17",
+     "estado": "parcial",
+     "data_revisao": "2026-12-18",
      "alcance": {
       "verificado": [
        "texto"
       ],
-      "por_rever": []
+      "por_rever": [
+       "tecnica"
+      ]
      },
      "fontes": [
       {
-       "titulo": "www.rhs.org.uk — peppers/grow-your-own",
-       "url": "https://www.rhs.org.uk/vegetables/peppers/grow-your-own",
-       "seccao": "Hardiness / frio",
-       "consultado": "2026-12-17",
-       "sustenta": [
-        "texto"
-       ]
-      },
-      {
-       "titulo": "fieldreport.caes.uga.edu — B1011/growing-vegetables-organically",
-       "url": "https://fieldreport.caes.uga.edu/publications/B1011/growing-vegetables-organically/",
-       "seccao": "Hardiness / frio",
-       "consultado": "2026-12-17",
+       "titulo": "RHS — When to plant out tender plants avoiding late frosts",
+       "url": "https://www.rhs.org.uk/garden-jobs/when-to-plant-out-tender-plants-avoiding-late-frosts",
+       "seccao": "Previsão meteorológica e microclima, geada tardia",
+       "consultado": "2026-12-18",
        "sustenta": [
         "texto"
        ]
       }
      ],
-     "nota": "Referência geral para o grupo. Confirme a espécie ou cultivar antes de aplicar.",
+     "nota": "O princípio de observar geada e proteger tecidos suscetíveis está documentado. Não há limiar de dano validado para a variedade e parcela.",
      "adaptacao_local": {
       "estado": "provisoria",
-      "nota": "A exposição à geada varia entre parcelas de Sardoura."
+      "nota": "Confirmar a maturação, meteorologia e condições de Sardoura antes de qualquer operação; o princípio geral não fixa um calendário local."
      }
     },
     "solo": {
@@ -56931,20 +57066,31 @@
      }
     },
     "recolha_sementes": {
-     "estado": "provisorio",
+     "estado": "parcial",
      "data_revisao": "2026-12-18",
      "alcance": {
-      "verificado": [],
-      "por_rever": [
-       "meses",
+      "verificado": [
        "tecnica"
+      ],
+      "por_rever": [
+       "meses"
       ]
      },
-     "fontes": [],
-     "nota": "Datas de recolha herdadas; confirmar maturidade da semente, identidade da árvore e eventual restrição de recolha antes de intervir.",
+     "fontes": [
+      {
+       "titulo": "RHS — Seed: collecting and storing",
+       "url": "https://www.rhs.org.uk/propagation/seed-collecting-storing",
+       "seccao": "Recolher sementes maduras, frutos secos e frutos de casca; seleção e conservação",
+       "consultado": "2026-12-18",
+       "sustenta": [
+        "tecnica"
+       ]
+      }
+     ],
+     "nota": "A fonte documenta recolha pela maturidade e sanidade da semente, não confirma os meses exatos da ficha em Sardoura.",
      "adaptacao_local": {
       "estado": "provisoria",
-      "nota": "Sem validação documental e observação datada na parcela de Santa Maria de Sardoura."
+      "nota": "Confirmar a maturação, meteorologia e condições de Sardoura antes de qualquer operação; o princípio geral não fixa um calendário local."
      }
     },
     "toxicidade": {
@@ -57735,20 +57881,31 @@
      }
     },
     "recolha_sementes": {
-     "estado": "provisorio",
+     "estado": "parcial",
      "data_revisao": "2026-12-18",
      "alcance": {
-      "verificado": [],
-      "por_rever": [
-       "meses",
+      "verificado": [
        "tecnica"
+      ],
+      "por_rever": [
+       "meses"
       ]
      },
-     "fontes": [],
-     "nota": "Datas de recolha herdadas; confirmar maturidade da semente, identidade da árvore e eventual restrição de recolha antes de intervir.",
+     "fontes": [
+      {
+       "titulo": "RHS — Seed: collecting and storing",
+       "url": "https://www.rhs.org.uk/propagation/seed-collecting-storing",
+       "seccao": "Recolher sementes maduras, frutos secos e frutos de casca; seleção e conservação",
+       "consultado": "2026-12-18",
+       "sustenta": [
+        "tecnica"
+       ]
+      }
+     ],
+     "nota": "A fonte documenta recolha pela maturidade e sanidade da semente, não confirma os meses exatos da ficha em Sardoura.",
      "adaptacao_local": {
       "estado": "provisoria",
-      "nota": "Sem validação documental e observação datada na parcela de Santa Maria de Sardoura."
+      "nota": "Confirmar a maturação, meteorologia e condições de Sardoura antes de qualquer operação; o princípio geral não fixa um calendário local."
      }
     },
     "toxicidade": {
@@ -59369,20 +59526,31 @@
      }
     },
     "recolha_sementes": {
-     "estado": "provisorio",
+     "estado": "parcial",
      "data_revisao": "2026-12-18",
      "alcance": {
-      "verificado": [],
-      "por_rever": [
-       "meses",
+      "verificado": [
        "tecnica"
+      ],
+      "por_rever": [
+       "meses"
       ]
      },
-     "fontes": [],
-     "nota": "Datas de recolha herdadas; confirmar maturidade da semente, identidade da árvore e eventual restrição de recolha antes de intervir.",
+     "fontes": [
+      {
+       "titulo": "RHS — Classroom growing: planting acorns",
+       "url": "https://www.rhs.org.uk/education-learning/school-gardening/resources/gardening-club/planting-acorns",
+       "seccao": "Recolher bolotas maduras, sem danos, no outono",
+       "consultado": "2026-12-18",
+       "sustenta": [
+        "tecnica"
+       ]
+      }
+     ],
+     "nota": "A fonte documenta recolha pela maturidade e sanidade da semente, não confirma os meses exatos da ficha em Sardoura.",
      "adaptacao_local": {
       "estado": "provisoria",
-      "nota": "Sem validação documental e observação datada na parcela de Santa Maria de Sardoura."
+      "nota": "Confirmar a maturação, meteorologia e condições de Sardoura antes de qualquer operação; o princípio geral não fixa um calendário local."
      }
     },
     "toxicidade": {
@@ -59773,20 +59941,31 @@
      }
     },
     "recolha_sementes": {
-     "estado": "provisorio",
+     "estado": "parcial",
      "data_revisao": "2026-12-18",
      "alcance": {
-      "verificado": [],
-      "por_rever": [
-       "meses",
+      "verificado": [
        "tecnica"
+      ],
+      "por_rever": [
+       "meses"
       ]
      },
-     "fontes": [],
-     "nota": "Datas de recolha herdadas; confirmar maturidade da semente, identidade da árvore e eventual restrição de recolha antes de intervir.",
+     "fontes": [
+      {
+       "titulo": "RHS — Classroom growing: planting acorns",
+       "url": "https://www.rhs.org.uk/education-learning/school-gardening/resources/gardening-club/planting-acorns",
+       "seccao": "Recolher bolotas maduras, sem danos, no outono",
+       "consultado": "2026-12-18",
+       "sustenta": [
+        "tecnica"
+       ]
+      }
+     ],
+     "nota": "A fonte documenta recolha pela maturidade e sanidade da semente, não confirma os meses exatos da ficha em Sardoura.",
      "adaptacao_local": {
       "estado": "provisoria",
-      "nota": "Sem validação documental e observação datada na parcela de Santa Maria de Sardoura."
+      "nota": "Confirmar a maturação, meteorologia e condições de Sardoura antes de qualquer operação; o princípio geral não fixa um calendário local."
      }
     },
     "toxicidade": {
@@ -60344,20 +60523,31 @@
      "nota": "Estatuto ao nível da espécie na Flora-On; não prova identidade nem proveniência de exemplares cultivados."
     },
     "recolha_sementes": {
-     "estado": "provisorio",
+     "estado": "parcial",
      "data_revisao": "2026-12-18",
      "alcance": {
-      "verificado": [],
-      "por_rever": [
-       "meses",
+      "verificado": [
        "tecnica"
+      ],
+      "por_rever": [
+       "meses"
       ]
      },
-     "fontes": [],
-     "nota": "Datas de recolha herdadas; confirmar maturidade da semente, identidade da árvore e eventual restrição de recolha antes de intervir.",
+     "fontes": [
+      {
+       "titulo": "RHS — Seed: collecting and storing",
+       "url": "https://www.rhs.org.uk/propagation/seed-collecting-storing",
+       "seccao": "Recolher sementes maduras, frutos secos e frutos de casca; seleção e conservação",
+       "consultado": "2026-12-18",
+       "sustenta": [
+        "tecnica"
+       ]
+      }
+     ],
+     "nota": "A fonte documenta recolha pela maturidade e sanidade da semente, não confirma os meses exatos da ficha em Sardoura.",
      "adaptacao_local": {
       "estado": "provisoria",
-      "nota": "Sem validação documental e observação datada na parcela de Santa Maria de Sardoura."
+      "nota": "Confirmar a maturação, meteorologia e condições de Sardoura antes de qualquer operação; o princípio geral não fixa um calendário local."
      }
     },
     "propagacao.estacas": {
@@ -60754,20 +60944,31 @@
      "nota": "Estatuto ao nível da espécie na Flora-On; não prova identidade nem proveniência de exemplares cultivados. Autóctone no continente, mas a distribuição documentada restringe-se sobretudo a serras do nordeste; não pressupor ocorrência natural em Sardoura."
     },
     "recolha_sementes": {
-     "estado": "provisorio",
+     "estado": "parcial",
      "data_revisao": "2026-12-18",
      "alcance": {
-      "verificado": [],
-      "por_rever": [
-       "meses",
+      "verificado": [
        "tecnica"
+      ],
+      "por_rever": [
+       "meses"
       ]
      },
-     "fontes": [],
-     "nota": "Datas de recolha herdadas; confirmar maturidade da semente, identidade da árvore e eventual restrição de recolha antes de intervir.",
+     "fontes": [
+      {
+       "titulo": "RHS — Seed: collecting and storing",
+       "url": "https://www.rhs.org.uk/propagation/seed-collecting-storing",
+       "seccao": "Recolher sementes maduras, frutos secos e frutos de casca; seleção e conservação",
+       "consultado": "2026-12-18",
+       "sustenta": [
+        "tecnica"
+       ]
+      }
+     ],
+     "nota": "A fonte documenta recolha pela maturidade e sanidade da semente, não confirma os meses exatos da ficha em Sardoura.",
      "adaptacao_local": {
       "estado": "provisoria",
-      "nota": "Sem validação documental e observação datada na parcela de Santa Maria de Sardoura."
+      "nota": "Confirmar a maturação, meteorologia e condições de Sardoura antes de qualquer operação; o princípio geral não fixa um calendário local."
      }
     },
     "toxicidade": {
@@ -61951,20 +62152,31 @@
      "nota": "Estatuto ao nível da espécie na Flora-On; não prova identidade nem proveniência de exemplares cultivados."
     },
     "recolha_sementes": {
-     "estado": "provisorio",
+     "estado": "parcial",
      "data_revisao": "2026-12-18",
      "alcance": {
-      "verificado": [],
-      "por_rever": [
-       "meses",
+      "verificado": [
        "tecnica"
+      ],
+      "por_rever": [
+       "meses"
       ]
      },
-     "fontes": [],
-     "nota": "Datas de recolha herdadas; confirmar maturidade da semente, identidade da árvore e eventual restrição de recolha antes de intervir.",
+     "fontes": [
+      {
+       "titulo": "RHS — Seed: collecting and storing",
+       "url": "https://www.rhs.org.uk/propagation/seed-collecting-storing",
+       "seccao": "Recolher sementes maduras, frutos secos e frutos de casca; seleção e conservação",
+       "consultado": "2026-12-18",
+       "sustenta": [
+        "tecnica"
+       ]
+      }
+     ],
+     "nota": "A fonte documenta recolha pela maturidade e sanidade da semente, não confirma os meses exatos da ficha em Sardoura.",
      "adaptacao_local": {
       "estado": "provisoria",
-      "nota": "Sem validação documental e observação datada na parcela de Santa Maria de Sardoura."
+      "nota": "Confirmar a maturação, meteorologia e condições de Sardoura antes de qualquer operação; o princípio geral não fixa um calendário local."
      }
     },
     "toxicidade": {
@@ -63503,21 +63715,32 @@
      "nota": "A fonte sustenta poda ligeira; a época australiana não valida março–maio em Sardoura."
     },
     "plantacao": {
-     "estado": "provisorio",
-     "data_revisao": "2026-11-26",
+     "estado": "parcial",
+     "data_revisao": "2026-12-18",
      "alcance": {
-      "verificado": [],
+      "verificado": [
+       "texto"
+      ],
       "por_rever": [
-       "meses",
-       "tecnica"
+       "meses"
       ]
      },
-     "fontes": [],
+     "fontes": [
+      {
+       "titulo": "RHS — How to grow citrus",
+       "url": "https://www.rhs.org.uk/fruit/citrus/grow-your-own",
+       "seccao": "Proteção invernal depende do citrino e temperatura",
+       "consultado": "2026-12-18",
+       "sustenta": [
+        "texto"
+       ]
+      }
+     ],
+     "nota": "A fonte sustenta a necessidade de proteção e a escolha do momento conforme a tolerância ao frio; não valida a janela mensal de Sardoura.",
      "adaptacao_local": {
       "estado": "provisoria",
-      "nota": "Referência técnica geral; não confirma os meses nem o comportamento desta planta em Sardoura."
-     },
-     "nota": "Abril–maio mantém-se condicionado ao fim do risco de geada; não há ensaio local que valide estes meses."
+      "nota": "Confirmar a maturação, meteorologia e condições de Sardoura antes de qualquer operação; o princípio geral não fixa um calendário local."
+     }
     },
     "colheita": {
      "estado": "parcial",

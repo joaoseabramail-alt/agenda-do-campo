@@ -1,0 +1,431 @@
+{
+  "base": "149f774",
+  "cache": "agenda-v111",
+  "data_revisao": "2026-12-18",
+  "criterio": "Risco operativo: proibição comprovada prevalece sobre tarefas sazonais; recolha de sementes e geada validadas apenas no princípio geral",
+  "fontes": {
+    "leg_invasoras": {
+      "titulo": "Diário da República — Decreto-Lei 92/2019 (texto consolidado), artigos 16.º-17.º e anexo II",
+      "url": "https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2019-124568069",
+      "seccao": "Interdição de invasoras e Lantana camara no Anexo II"
+    },
+    "leg_azevinho": {
+      "titulo": "ICNF — Proteção legal do azevinho",
+      "url": "https://www.icnf.pt/noticias/azevinho",
+      "seccao": "Decreto-Lei 423/89 e distinção entre espontâneo e produção cultivada"
+    },
+    "rhs_sementes": {
+      "titulo": "RHS — Seed: collecting and storing",
+      "url": "https://www.rhs.org.uk/propagation/seed-collecting-storing",
+      "seccao": "Recolher sementes maduras, frutos secos e frutos de casca; seleção e conservação"
+    },
+    "rhs_arvores": {
+      "titulo": "RHS — Trees and shrubs from seed",
+      "url": "https://www.rhs.org.uk/plants/types/trees/trees-shrubs-from-seed",
+      "seccao": "Semente fresca, dormência, não fidelidade de cultivares"
+    },
+    "rhs_bolotas": {
+      "titulo": "RHS — Classroom growing: planting acorns",
+      "url": "https://www.rhs.org.uk/education-learning/school-gardening/resources/gardening-club/planting-acorns",
+      "seccao": "Recolher bolotas maduras, sem danos, no outono"
+    },
+    "rhs_geada": {
+      "titulo": "RHS — When to plant out tender plants avoiding late frosts",
+      "url": "https://www.rhs.org.uk/garden-jobs/when-to-plant-out-tender-plants-avoiding-late-frosts",
+      "seccao": "Previsão meteorológica e microclima, geada tardia"
+    },
+    "rhs_danos": {
+      "titulo": "RHS — Frost damage",
+      "url": "https://www.rhs.org.uk/prevention-protection/frost-damage",
+      "seccao": "Danos em hortícolas sensíveis; proteção e manejo"
+    },
+    "rhs_citrinos": {
+      "titulo": "RHS — How to grow citrus",
+      "url": "https://www.rhs.org.uk/fruit/citrus/grow-your-own",
+      "seccao": "Proteção invernal depende do citrino e temperatura"
+    },
+    "rhs_japones": {
+      "titulo": "RHS — Japanese maples growing guide",
+      "url": "https://www.rhs.org.uk/plants/acer/japanese-maples/growing-guide",
+      "seccao": "Cultivares não reproduzem fielmente por semente"
+    },
+    "rhs_azevinho": {
+      "titulo": "RHS — Ilex aquifolium",
+      "url": "https://www.rhs.org.uk/plants/9087/ilex-aquifolium/details",
+      "seccao": "Sementeira em outono e estacas no fim do verão"
+    }
+  },
+  "alteracoes": [
+    {
+      "id": "castanheiro",
+      "campo": "recolha_sementes",
+      "operacao": "parcial",
+      "fonte": "rhs_sementes",
+      "nota": "A fonte documenta recolha pela maturidade e sanidade da semente, não confirma os meses exatos da ficha em Sardoura.",
+      "verificado": [
+        "tecnica"
+      ],
+      "por_rever": [
+        "meses"
+      ]
+    },
+    {
+      "id": "bordo_japones",
+      "campo": "recolha_sementes",
+      "operacao": "parcial",
+      "fonte": "rhs_sementes",
+      "nota": "A fonte documenta recolha pela maturidade e sanidade da semente, não confirma os meses exatos da ficha em Sardoura.",
+      "verificado": [
+        "tecnica"
+      ],
+      "por_rever": [
+        "meses"
+      ]
+    },
+    {
+      "id": "carvalho_alvarinho",
+      "campo": "recolha_sementes",
+      "operacao": "parcial",
+      "fonte": "rhs_bolotas",
+      "nota": "A fonte documenta recolha pela maturidade e sanidade da semente, não confirma os meses exatos da ficha em Sardoura.",
+      "verificado": [
+        "tecnica"
+      ],
+      "por_rever": [
+        "meses"
+      ]
+    },
+    {
+      "id": "carvalho_pantanos",
+      "campo": "recolha_sementes",
+      "operacao": "parcial",
+      "fonte": "rhs_bolotas",
+      "nota": "A fonte documenta recolha pela maturidade e sanidade da semente, não confirma os meses exatos da ficha em Sardoura.",
+      "verificado": [
+        "tecnica"
+      ],
+      "por_rever": [
+        "meses"
+      ]
+    },
+    {
+      "id": "carvalho_negral",
+      "campo": "recolha_sementes",
+      "operacao": "parcial",
+      "fonte": "rhs_bolotas",
+      "nota": "A fonte documenta recolha pela maturidade e sanidade da semente, não confirma os meses exatos da ficha em Sardoura.",
+      "verificado": [
+        "tecnica"
+      ],
+      "por_rever": [
+        "meses"
+      ]
+    },
+    {
+      "id": "liquidambar",
+      "campo": "recolha_sementes",
+      "operacao": "parcial",
+      "fonte": "rhs_sementes",
+      "nota": "A fonte documenta recolha pela maturidade e sanidade da semente, não confirma os meses exatos da ficha em Sardoura.",
+      "verificado": [
+        "tecnica"
+      ],
+      "por_rever": [
+        "meses"
+      ]
+    },
+    {
+      "id": "sobreiro",
+      "campo": "recolha_sementes",
+      "operacao": "parcial",
+      "fonte": "rhs_bolotas",
+      "nota": "A fonte documenta recolha pela maturidade e sanidade da semente, não confirma os meses exatos da ficha em Sardoura.",
+      "verificado": [
+        "tecnica"
+      ],
+      "por_rever": [
+        "meses"
+      ]
+    },
+    {
+      "id": "castanheiro_india",
+      "campo": "recolha_sementes",
+      "operacao": "parcial",
+      "fonte": "rhs_sementes",
+      "nota": "A fonte documenta recolha pela maturidade e sanidade da semente, não confirma os meses exatos da ficha em Sardoura.",
+      "verificado": [
+        "tecnica"
+      ],
+      "por_rever": [
+        "meses"
+      ]
+    },
+    {
+      "id": "limpa_garrafas",
+      "campo": "recolha_sementes",
+      "operacao": "parcial",
+      "fonte": "rhs_sementes",
+      "nota": "A fonte documenta recolha pela maturidade e sanidade da semente, não confirma os meses exatos da ficha em Sardoura.",
+      "verificado": [
+        "tecnica"
+      ],
+      "por_rever": [
+        "meses"
+      ]
+    },
+    {
+      "id": "magnolia_acuminata",
+      "campo": "recolha_sementes",
+      "operacao": "parcial",
+      "fonte": "rhs_sementes",
+      "nota": "A fonte documenta recolha pela maturidade e sanidade da semente, não confirma os meses exatos da ficha em Sardoura.",
+      "verificado": [
+        "tecnica"
+      ],
+      "por_rever": [
+        "meses"
+      ]
+    },
+    {
+      "id": "cladrastis",
+      "campo": "recolha_sementes",
+      "operacao": "parcial",
+      "fonte": "rhs_sementes",
+      "nota": "A fonte documenta recolha pela maturidade e sanidade da semente, não confirma os meses exatos da ficha em Sardoura.",
+      "verificado": [
+        "tecnica"
+      ],
+      "por_rever": [
+        "meses"
+      ]
+    },
+    {
+      "id": "carvalho_cerquinho",
+      "campo": "recolha_sementes",
+      "operacao": "parcial",
+      "fonte": "rhs_bolotas",
+      "nota": "A fonte documenta recolha pela maturidade e sanidade da semente, não confirma os meses exatos da ficha em Sardoura.",
+      "verificado": [
+        "tecnica"
+      ],
+      "por_rever": [
+        "meses"
+      ]
+    },
+    {
+      "id": "azinheira",
+      "campo": "recolha_sementes",
+      "operacao": "parcial",
+      "fonte": "rhs_bolotas",
+      "nota": "A fonte documenta recolha pela maturidade e sanidade da semente, não confirma os meses exatos da ficha em Sardoura.",
+      "verificado": [
+        "tecnica"
+      ],
+      "por_rever": [
+        "meses"
+      ]
+    },
+    {
+      "id": "tramazeira",
+      "campo": "recolha_sementes",
+      "operacao": "parcial",
+      "fonte": "rhs_sementes",
+      "nota": "A fonte documenta recolha pela maturidade e sanidade da semente, não confirma os meses exatos da ficha em Sardoura.",
+      "verificado": [
+        "tecnica"
+      ],
+      "por_rever": [
+        "meses"
+      ]
+    },
+    {
+      "id": "sorveira",
+      "campo": "recolha_sementes",
+      "operacao": "parcial",
+      "fonte": "rhs_sementes",
+      "nota": "A fonte documenta recolha pela maturidade e sanidade da semente, não confirma os meses exatos da ficha em Sardoura.",
+      "verificado": [
+        "tecnica"
+      ],
+      "por_rever": [
+        "meses"
+      ]
+    },
+    {
+      "id": "pereira_brava",
+      "campo": "recolha_sementes",
+      "operacao": "parcial",
+      "fonte": "rhs_sementes",
+      "nota": "A fonte documenta recolha pela maturidade e sanidade da semente, não confirma os meses exatos da ficha em Sardoura.",
+      "verificado": [
+        "tecnica"
+      ],
+      "por_rever": [
+        "meses"
+      ]
+    },
+    {
+      "id": "pimento_padron",
+      "campo": "resistencia_geada",
+      "operacao": "parcial",
+      "fonte": "rhs_geada",
+      "nota": "O princípio de observar geada e proteger tecidos suscetíveis está documentado. Não há limiar de dano validado para a variedade e parcela.",
+      "verificado": [
+        "texto"
+      ],
+      "por_rever": [
+        "tecnica"
+      ]
+    },
+    {
+      "id": "alho",
+      "campo": "resistencia_geada",
+      "operacao": "parcial",
+      "fonte": "rhs_danos",
+      "nota": "O princípio de observar geada e proteger tecidos suscetíveis está documentado. Não há limiar de dano validado para a variedade e parcela.",
+      "verificado": [
+        "texto"
+      ],
+      "por_rever": [
+        "tecnica"
+      ]
+    },
+    {
+      "id": "fava",
+      "campo": "resistencia_geada",
+      "operacao": "parcial",
+      "fonte": "rhs_danos",
+      "nota": "O princípio de observar geada e proteger tecidos suscetíveis está documentado. Não há limiar de dano validado para a variedade e parcela.",
+      "verificado": [
+        "texto"
+      ],
+      "por_rever": [
+        "tecnica"
+      ]
+    },
+    {
+      "id": "ervilha",
+      "campo": "resistencia_geada",
+      "operacao": "parcial",
+      "fonte": "rhs_danos",
+      "nota": "O princípio de observar geada e proteger tecidos suscetíveis está documentado. Não há limiar de dano validado para a variedade e parcela.",
+      "verificado": [
+        "texto"
+      ],
+      "por_rever": [
+        "tecnica"
+      ]
+    },
+    {
+      "id": "lima_dedo",
+      "campo": "plantacao",
+      "operacao": "parcial",
+      "fonte": "rhs_citrinos",
+      "nota": "A fonte sustenta a necessidade de proteção e a escolha do momento conforme a tolerância ao frio; não valida a janela mensal de Sardoura.",
+      "verificado": [
+        "texto"
+      ],
+      "por_rever": [
+        "meses"
+      ]
+    },
+    {
+      "id": "azevinho",
+      "campo": "legal",
+      "operacao": "parcial",
+      "fonte": "leg_azevinho",
+      "nota": "O ICNF confirma proteção do azevinho espontâneo, com enquadramento específico dos produtores cultivados; ver origem do exemplar antes de qualquer colheita ou corte.",
+      "verificado": [
+        "texto"
+      ],
+      "por_rever": [
+        "tecnica"
+      ]
+    },
+    {
+      "id": "lantana",
+      "campo": "legal",
+      "operacao": "confirmado",
+      "fonte": "leg_invasoras",
+      "nota": "O regime nacional inclui Lantana camara no anexo II e interdita o cultivo ordinário; eventuais exceções legais carecem de verificação específica.",
+      "verificado": [
+        "texto"
+      ],
+      "por_rever": [
+        "meses",
+        "texto"
+      ]
+    },
+    {
+      "id": "lantana",
+      "campo": "invasora",
+      "operacao": "confirmado",
+      "fonte": "leg_invasoras",
+      "nota": "O regime nacional inclui Lantana camara no anexo II e interdita o cultivo ordinário; eventuais exceções legais carecem de verificação específica.",
+      "verificado": [
+        "texto"
+      ],
+      "por_rever": [
+        "meses",
+        "texto"
+      ]
+    },
+    {
+      "id": "lantana",
+      "campo": "plantacao",
+      "operacao": "suspenso",
+      "fonte": "leg_invasoras",
+      "nota": "Operação desativada na Agenda: espécie incluída na lista nacional de invasoras; não plantar nem propagar.",
+      "verificado": [
+        "texto"
+      ],
+      "por_rever": [
+        "meses"
+      ]
+    },
+    {
+      "id": "lantana",
+      "campo": "propagacao.estacas",
+      "operacao": "suspenso",
+      "fonte": "leg_invasoras",
+      "nota": "Operação desativada na Agenda: espécie incluída na lista nacional de invasoras; não plantar nem propagar.",
+      "verificado": [
+        "texto"
+      ],
+      "por_rever": [
+        "meses"
+      ]
+    },
+    {
+      "id": "lantana",
+      "campo": "propagacao.sementeira",
+      "operacao": "suspenso",
+      "fonte": "leg_invasoras",
+      "nota": "Operação desativada na Agenda: espécie incluída na lista nacional de invasoras; não plantar nem propagar.",
+      "verificado": [
+        "texto"
+      ],
+      "por_rever": [
+        "meses"
+      ]
+    },
+    {
+      "id": "lantana",
+      "campo": "propagacao.alporquia",
+      "operacao": "suspenso",
+      "fonte": "leg_invasoras",
+      "nota": "Operação desativada na Agenda: espécie incluída na lista nacional de invasoras; não plantar nem propagar.",
+      "verificado": [
+        "texto"
+      ],
+      "por_rever": [
+        "meses"
+      ]
+    }
+  ],
+  "contagem": {
+    "parcial": 22,
+    "confirmado": 2,
+    "suspenso": 4
+  }
+}
