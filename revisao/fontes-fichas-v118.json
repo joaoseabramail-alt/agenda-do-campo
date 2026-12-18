@@ -1,0 +1,185 @@
+{
+  "base": "81398d3",
+  "cache": "agenda-v118",
+  "data_revisao": "2026-12-18",
+  "criterio": "22 critérios de colheita observáveis, verificados em guias RHS e extensão universitária. Não se validam os meses ou variedades locais; nenhum calendário alterado.",
+  "alteracoes": [
+    {
+      "id": "acelga",
+      "campo": "colheita",
+      "nota_visivel": "Colher as folhas exteriores com pecíolo pela base; preservar o coração para novas folhas.",
+      "fonte": "https://www.rhs.org.uk/vegetables/chard/grow-your-own",
+      "seccao": "Harvesting"
+    },
+    {
+      "id": "alho_frances",
+      "campo": "colheita",
+      "nota_visivel": "Colher quando atingir a grossura desejada; também pode colher alhos-franceses jovens.",
+      "fonte": "https://www.rhs.org.uk/vegetables/leeks/grow-your-own",
+      "seccao": "Harvesting"
+    },
+    {
+      "id": "batata_doce",
+      "campo": "colheita",
+      "nota_visivel": "Colher quando a folhagem começar a amarelecer, antes de qualquer geada; evitar ferir os tubérculos.",
+      "fonte": "https://www.rhs.org.uk/vegetables/sweet-potatoes/grow-your-own",
+      "seccao": "Harvesting"
+    },
+    {
+      "id": "beringela",
+      "campo": "colheita",
+      "nota_visivel": "Cortar frutos bem coloridos, firmes e brilhantes, ainda sem perder o brilho; deixar um pouco de pedúnculo.",
+      "fonte": "https://www.rhs.org.uk/vegetables/aubergines/grow-your-own",
+      "seccao": "Harvesting"
+    },
+    {
+      "id": "beterraba",
+      "campo": "colheita",
+      "nota_visivel": "Colher raízes tenras, habitualmente com 4–7 cm de diâmetro, antes de ficarem fibrosas.",
+      "fonte": "https://www.rhs.org.uk/vegetables/beetroot/grow-your-own",
+      "seccao": "Harvesting"
+    },
+    {
+      "id": "brocolos",
+      "campo": "colheita",
+      "nota_visivel": "Cortar as cabeças ou rebentos quando os botões estiverem fechados, antes de abrirem flores.",
+      "fonte": "https://www.rhs.org.uk/vegetables/broccoli/grow-your-own",
+      "seccao": "Harvesting"
+    },
+    {
+      "id": "chicoria",
+      "campo": "colheita",
+      "nota_visivel": "Nas variedades de folhas, colher folhas tenras; nas de cabeça, cortar quando a cabeça estiver formada, antes de espigar.",
+      "fonte": "https://www.rhs.org.uk/vegetables/chicory/grow-your-own",
+      "seccao": "Harvesting"
+    },
+    {
+      "id": "couve_coracao",
+      "campo": "colheita",
+      "nota_visivel": "Colher a cabeça firme e formada, do tamanho pretendido, antes de abrir ou rachar.",
+      "fonte": "https://www.rhs.org.uk/vegetables/cabbages/grow-your-own",
+      "seccao": "Harvesting"
+    },
+    {
+      "id": "couve_flor",
+      "campo": "colheita",
+      "nota_visivel": "Colher a cabeça compacta, com os botões ainda fechados, antes de se soltar ou descolorir.",
+      "fonte": "https://www.rhs.org.uk/vegetables/cauliflower/grow-your-own",
+      "seccao": "Harvesting"
+    },
+    {
+      "id": "couve_galega",
+      "campo": "colheita",
+      "nota_visivel": "Colher gradualmente folhas exteriores tenras, mantendo o centro a crescer.",
+      "fonte": "https://www.rhs.org.uk/vegetables/kale/grow-your-own",
+      "seccao": "Harvesting / leaf harvesting (kale group)"
+    },
+    {
+      "id": "couve_lombarda",
+      "campo": "colheita",
+      "nota_visivel": "Colher quando a cabeça enrugada estiver firme e formada; não esperar que rache.",
+      "fonte": "https://www.rhs.org.uk/vegetables/cabbages/grow-your-own",
+      "seccao": "Harvesting (cabbages group)"
+    },
+    {
+      "id": "couve_tronchuda",
+      "campo": "colheita",
+      "nota_visivel": "Colher folhas exteriores jovens, conservando o centro de crescimento; ajustar à variedade.",
+      "fonte": "https://www.rhs.org.uk/advice/grow-your-own/features/kale-the-wonder-vegetable",
+      "seccao": "Leaf harvest (general brassica leaves)"
+    },
+    {
+      "id": "endivia",
+      "campo": "colheita",
+      "nota_visivel": "Colher folhas tenras ou a roseta formada antes de espigar; em variedades de corte, repetir a apanha.",
+      "fonte": "https://www.rhs.org.uk/vegetables/endive/grow-your-own",
+      "seccao": "Harvesting"
+    },
+    {
+      "id": "espargo",
+      "campo": "colheita",
+      "nota_visivel": "Cortar turiões quando atingirem tamanho útil; em plantas novas, deixar estabelecer antes de iniciar a colheita.",
+      "fonte": "https://www.rhs.org.uk/vegetables/asparagus/grow-your-own",
+      "seccao": "Harvesting"
+    },
+    {
+      "id": "espinafre",
+      "campo": "colheita",
+      "nota_visivel": "Colher folhas exteriores tenras antes de espigar, deixando o centro para rebentar de novo.",
+      "fonte": "https://www.rhs.org.uk/vegetables/spinach/grow-your-own",
+      "seccao": "Harvesting"
+    },
+    {
+      "id": "fava",
+      "campo": "colheita",
+      "nota_visivel": "Para grão tenro, colher vagens cheias ainda relativamente pequenas; não deixar endurecer os grãos.",
+      "fonte": "https://www.rhs.org.uk/vegetables/broad-beans/grow-your-own",
+      "seccao": "Harvesting"
+    },
+    {
+      "id": "feijao",
+      "campo": "colheita",
+      "nota_visivel": "Para vagem verde, colher vagens tenras antes de o grão avolumar; para feijão seco, esperar que as vagens sequem.",
+      "fonte": "https://www.rhs.org.uk/vegetables/french-beans/grow-your-own",
+      "seccao": "Harvesting (green and dry beans)"
+    },
+    {
+      "id": "melancia",
+      "campo": "colheita",
+      "nota_visivel": "Colher madura na planta: observar mancha de contacto amarelada e gavinha próxima seca; sinais variam com a cultivar.",
+      "fonte": "https://extension.umn.edu/agriculture/specialty-crops/commercial-fruit-production/harvesting-and-storing-melons-squash-and-pumpkins",
+      "seccao": "Harvest signs"
+    },
+    {
+      "id": "melao",
+      "campo": "colheita",
+      "nota_visivel": "Verificar aroma característico e início de separação do pedúnculo nos tipos que se soltam; varia com a cultivar.",
+      "fonte": "https://www.rhs.org.uk/fruit/melons/grow-your-own",
+      "seccao": "Harvesting"
+    },
+    {
+      "id": "milho",
+      "campo": "colheita",
+      "nota_visivel": "Se for milho-doce, colher espigas quando os estigmas escurecem e os grãos libertam sumo leitoso; não aplicar ao milho para grão seco.",
+      "fonte": "https://www.rhs.org.uk/vegetables/sweetcorn/grow-your-own",
+      "seccao": "Harvesting sweetcorn"
+    },
+    {
+      "id": "nabo",
+      "campo": "colheita",
+      "nota_visivel": "Colher raízes ainda novas e tenras, antes de ficarem duras ou fibrosas; avaliar tamanho da variedade.",
+      "fonte": "https://www.rhs.org.uk/vegetables/turnips/grow-your-own",
+      "seccao": "Harvesting"
+    },
+    {
+      "id": "pimento",
+      "campo": "colheita",
+      "nota_visivel": "Colher frutos firmes e brilhantes; a cor e a maturação dependem da variedade e do uso pretendido.",
+      "fonte": "https://www.rhs.org.uk/vegetables/peppers/grow-your-own",
+      "seccao": "Harvesting"
+    }
+  ],
+  "propagacao": [
+    {
+      "id": "laranjeira",
+      "campo": "propagacao.estacas",
+      "nota_visivel": "Preferir estacas semilenhosas de material saudável; o enraizamento não é garantido. Em planta enxertada, a estaca cresce nas próprias raízes, sem o porta-enxerto.",
+      "fonte": "https://www.rhs.org.uk/fruit/citrus/grow-your-own",
+      "seccao": "Propagating"
+    },
+    {
+      "id": "limoeiro",
+      "campo": "propagacao.estacas",
+      "nota_visivel": "Preferir estacas semilenhosas de material saudável; o enraizamento não é garantido. Em planta enxertada, a estaca cresce nas próprias raízes, sem o porta-enxerto.",
+      "fonte": "https://www.rhs.org.uk/fruit/citrus/grow-your-own",
+      "seccao": "Propagating"
+    },
+    {
+      "id": "tangerineira",
+      "campo": "propagacao.estacas",
+      "nota_visivel": "Preferir estacas semilenhosas de material saudável; o enraizamento não é garantido. Em planta enxertada, a estaca cresce nas próprias raízes, sem o porta-enxerto.",
+      "fonte": "https://www.rhs.org.uk/fruit/citrus/grow-your-own",
+      "seccao": "Propagating"
+    }
+  ]
+}

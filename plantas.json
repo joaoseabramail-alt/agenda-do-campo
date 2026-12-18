@@ -3251,7 +3251,7 @@
       7,
       8
      ],
-     "nota": null
+     "nota": "Preferir estacas semilenhosas de material saudável; o enraizamento não é garantido. Em planta enxertada, a estaca cresce nas próprias raízes, sem o porta-enxerto."
     },
     "sementeira": {
      "dificuldade": 1,
@@ -3722,19 +3722,34 @@
      }
     },
     "propagacao.estacas": {
-     "estado": "provisorio",
+     "estado": "parcial",
      "data_revisao": "2026-12-18",
      "alcance": {
-      "verificado": [],
-      "por_rever": [
+      "verificado": [
+       "tecnica",
        "texto"
+      ],
+      "por_rever": [
+       "meses",
+       "dificuldade"
       ]
      },
-     "fontes": [],
-     "nota": "Método com parâmetros herdados sem validação documental individual de época e dificuldade. Não tomar os meses ou grau de facilidade como garantia.",
+     "fontes": [
+      {
+       "titulo": "Royal Horticultural Society",
+       "url": "https://www.rhs.org.uk/fruit/citrus/grow-your-own",
+       "seccao": "Propagating",
+       "consultado": "2026-12-18",
+       "sustenta": [
+        "tecnica",
+        "texto"
+       ]
+      }
+     ],
+     "nota": "A RHS sustenta estacas semilenhosas em citrinos, não a época concreta nem a taxa de pega desta espécie em Sardoura.",
      "adaptacao_local": {
       "estado": "provisoria",
-      "nota": "Sardoura: confirmação local pendente; não generalizar os parâmetros herdados."
+      "nota": "Verificar condição fisiológica do ramo e proteção após corte. Enraizamento nas próprias raízes, sem porta-enxerto."
      }
     },
     "propagacao.alporquia": {
@@ -3787,7 +3802,7 @@
       7,
       8
      ],
-     "nota": null
+     "nota": "Preferir estacas semilenhosas de material saudável; o enraizamento não é garantido. Em planta enxertada, a estaca cresce nas próprias raízes, sem o porta-enxerto."
     },
     "sementeira": {
      "dificuldade": 1,
@@ -4277,19 +4292,34 @@
      }
     },
     "propagacao.estacas": {
-     "estado": "provisorio",
+     "estado": "parcial",
      "data_revisao": "2026-12-18",
      "alcance": {
-      "verificado": [],
-      "por_rever": [
+      "verificado": [
+       "tecnica",
        "texto"
+      ],
+      "por_rever": [
+       "meses",
+       "dificuldade"
       ]
      },
-     "fontes": [],
-     "nota": "Método com parâmetros herdados sem validação documental individual de época e dificuldade. Não tomar os meses ou grau de facilidade como garantia.",
+     "fontes": [
+      {
+       "titulo": "Royal Horticultural Society",
+       "url": "https://www.rhs.org.uk/fruit/citrus/grow-your-own",
+       "seccao": "Propagating",
+       "consultado": "2026-12-18",
+       "sustenta": [
+        "tecnica",
+        "texto"
+       ]
+      }
+     ],
+     "nota": "A RHS sustenta estacas semilenhosas em citrinos, não a época concreta nem a taxa de pega desta espécie em Sardoura.",
      "adaptacao_local": {
       "estado": "provisoria",
-      "nota": "Sardoura: confirmação local pendente; não generalizar os parâmetros herdados."
+      "nota": "Verificar condição fisiológica do ramo e proteção após corte. Enraizamento nas próprias raízes, sem porta-enxerto."
      }
     },
     "propagacao.alporquia": {
@@ -4342,7 +4372,7 @@
       7,
       8
      ],
-     "nota": null
+     "nota": "Preferir estacas semilenhosas de material saudável; o enraizamento não é garantido. Em planta enxertada, a estaca cresce nas próprias raízes, sem o porta-enxerto."
     },
     "sementeira": {
      "dificuldade": 1,
@@ -4803,19 +4833,34 @@
      }
     },
     "propagacao.estacas": {
-     "estado": "provisorio",
+     "estado": "parcial",
      "data_revisao": "2026-12-18",
      "alcance": {
-      "verificado": [],
-      "por_rever": [
+      "verificado": [
+       "tecnica",
        "texto"
+      ],
+      "por_rever": [
+       "meses",
+       "dificuldade"
       ]
      },
-     "fontes": [],
-     "nota": "Método com parâmetros herdados sem validação documental individual de época e dificuldade. Não tomar os meses ou grau de facilidade como garantia.",
+     "fontes": [
+      {
+       "titulo": "Royal Horticultural Society",
+       "url": "https://www.rhs.org.uk/fruit/citrus/grow-your-own",
+       "seccao": "Propagating",
+       "consultado": "2026-12-18",
+       "sustenta": [
+        "tecnica",
+        "texto"
+       ]
+      }
+     ],
+     "nota": "A RHS sustenta estacas semilenhosas em citrinos, não a época concreta nem a taxa de pega desta espécie em Sardoura.",
      "adaptacao_local": {
       "estado": "provisoria",
-      "nota": "Sardoura: confirmação local pendente; não generalizar os parâmetros herdados."
+      "nota": "Verificar condição fisiológica do ramo e proteção após corte. Enraizamento nas próprias raízes, sem porta-enxerto."
      }
     },
     "propagacao.alporquia": {
@@ -44846,6 +44891,17 @@
      "6": "Semeie em alvéolos. Transplante com pelo menos 5 cm e raízes bem formadas.",
      "7": "Semeie em alvéolos. Transplante com pelo menos 5 cm e raízes bem formadas.",
      "8": "Transplante com pelo menos 5 cm e raízes bem formadas."
+    },
+    "colheita": {
+     "4": "Colher as folhas exteriores com pecíolo pela base; preservar o coração para novas folhas.",
+     "5": "Colher as folhas exteriores com pecíolo pela base; preservar o coração para novas folhas.",
+     "6": "Colher as folhas exteriores com pecíolo pela base; preservar o coração para novas folhas.",
+     "7": "Colher as folhas exteriores com pecíolo pela base; preservar o coração para novas folhas.",
+     "8": "Colher as folhas exteriores com pecíolo pela base; preservar o coração para novas folhas.",
+     "9": "Colher as folhas exteriores com pecíolo pela base; preservar o coração para novas folhas.",
+     "10": "Colher as folhas exteriores com pecíolo pela base; preservar o coração para novas folhas.",
+     "11": "Colher as folhas exteriores com pecíolo pela base; preservar o coração para novas folhas.",
+     "12": "Colher as folhas exteriores com pecíolo pela base; preservar o coração para novas folhas."
     }
    },
    "revisao": {
@@ -45005,19 +45061,31 @@
      ]
     },
     "colheita": {
-     "estado": "provisorio",
+     "estado": "parcial",
      "data_revisao": "2026-12-18",
      "alcance": {
-      "verificado": [],
+      "verificado": [
+       "texto"
+      ],
       "por_rever": [
        "meses"
       ]
      },
-     "fontes": [],
-     "nota": "Meses de colheita herdados, não validados por cultivar, escalonamento, estado de maturação ou observações locais; confirmar na planta antes de colher.",
+     "fontes": [
+      {
+       "titulo": "Royal Horticultural Society",
+       "url": "https://www.rhs.org.uk/vegetables/chard/grow-your-own",
+       "seccao": "Harvesting",
+       "consultado": "2026-12-18",
+       "sustenta": [
+        "texto"
+       ]
+      }
+     ],
+     "nota": "Fonte confirma somente o critério visível de maturação/colheita; meses, cultivares e condições locais não confirmados.",
      "adaptacao_local": {
       "estado": "provisoria",
-      "nota": "Sem validação documental e observação datada na parcela de Santa Maria de Sardoura."
+      "nota": "Confirmar maturação real, cultivar e condições de Sardoura; a data do calendário é apenas indicativa."
      }
     },
     "adubacao": {
@@ -45943,19 +46011,31 @@
      ]
     },
     "colheita": {
-     "estado": "provisorio",
+     "estado": "parcial",
      "data_revisao": "2026-12-18",
      "alcance": {
-      "verificado": [],
+      "verificado": [
+       "texto"
+      ],
       "por_rever": [
        "meses"
       ]
      },
-     "fontes": [],
-     "nota": "Meses de colheita herdados, não validados por cultivar, escalonamento, estado de maturação ou observações locais; confirmar na planta antes de colher.",
+     "fontes": [
+      {
+       "titulo": "Royal Horticultural Society",
+       "url": "https://www.rhs.org.uk/vegetables/leeks/grow-your-own",
+       "seccao": "Harvesting",
+       "consultado": "2026-12-18",
+       "sustenta": [
+        "texto"
+       ]
+      }
+     ],
+     "nota": "Fonte confirma somente o critério visível de maturação/colheita; meses, cultivares e condições locais não confirmados.",
      "adaptacao_local": {
       "estado": "provisoria",
-      "nota": "Sem validação documental e observação datada na parcela de Santa Maria de Sardoura."
+      "nota": "Confirmar maturação real, cultivar e condições de Sardoura; a data do calendário é apenas indicativa."
      }
     },
     "adubacao": {
@@ -46044,6 +46124,16 @@
      "6": "Transplante quando as mudas tiverem 15 a 20 cm.",
      "7": "Transplante quando as mudas tiverem 15 a 20 cm.",
      "8": "Transplante quando as mudas tiverem 15 a 20 cm."
+    },
+    "colheita": {
+     "1": "Colher quando atingir a grossura desejada; também pode colher alhos-franceses jovens.",
+     "2": "Colher quando atingir a grossura desejada; também pode colher alhos-franceses jovens.",
+     "3": "Colher quando atingir a grossura desejada; também pode colher alhos-franceses jovens.",
+     "8": "Colher quando atingir a grossura desejada; também pode colher alhos-franceses jovens.",
+     "9": "Colher quando atingir a grossura desejada; também pode colher alhos-franceses jovens.",
+     "10": "Colher quando atingir a grossura desejada; também pode colher alhos-franceses jovens.",
+     "11": "Colher quando atingir a grossura desejada; também pode colher alhos-franceses jovens.",
+     "12": "Colher quando atingir a grossura desejada; também pode colher alhos-franceses jovens."
     }
    }
   },
@@ -46357,6 +46447,11 @@
    "notas": {
     "plantar": {
      "5": "Plantar as ramas."
+    },
+    "colheita": {
+     "9": "Colher quando a folhagem começar a amarelecer, antes de qualquer geada; evitar ferir os tubérculos.",
+     "10": "Colher quando a folhagem começar a amarelecer, antes de qualquer geada; evitar ferir os tubérculos.",
+     "11": "Colher quando a folhagem começar a amarelecer, antes de qualquer geada; evitar ferir os tubérculos."
     }
    },
    "revisao": {
@@ -46458,19 +46553,31 @@
      ]
     },
     "colheita": {
-     "estado": "provisorio",
+     "estado": "parcial",
      "data_revisao": "2026-12-18",
      "alcance": {
-      "verificado": [],
+      "verificado": [
+       "texto"
+      ],
       "por_rever": [
        "meses"
       ]
      },
-     "fontes": [],
-     "nota": "Meses de colheita herdados, não validados por cultivar, escalonamento, estado de maturação ou observações locais; confirmar na planta antes de colher.",
+     "fontes": [
+      {
+       "titulo": "Royal Horticultural Society",
+       "url": "https://www.rhs.org.uk/vegetables/sweet-potatoes/grow-your-own",
+       "seccao": "Harvesting",
+       "consultado": "2026-12-18",
+       "sustenta": [
+        "texto"
+       ]
+      }
+     ],
+     "nota": "Fonte confirma somente o critério visível de maturação/colheita; meses, cultivares e condições locais não confirmados.",
      "adaptacao_local": {
       "estado": "provisoria",
-      "nota": "Sem validação documental e observação datada na parcela de Santa Maria de Sardoura."
+      "nota": "Confirmar maturação real, cultivar e condições de Sardoura; a data do calendário é apenas indicativa."
      }
     },
     "adubacao": {
@@ -46621,6 +46728,12 @@
      "3": "Em abrigo quente e luminoso. Para germinar, pelo menos 21 °C.",
      "5": "Habitue as mudas ao exterior aos poucos. Transplante só depois de passar o risco de geada, com o solo quente. Escolha uma leira soalheira e abrigada.",
      "6": "Habitue as mudas ao exterior aos poucos. Transplante só depois de passar o risco de geada, com o solo quente. Escolha uma leira soalheira e abrigada."
+    },
+    "colheita": {
+     "7": "Cortar frutos bem coloridos, firmes e brilhantes, ainda sem perder o brilho; deixar um pouco de pedúnculo.",
+     "8": "Cortar frutos bem coloridos, firmes e brilhantes, ainda sem perder o brilho; deixar um pouco de pedúnculo.",
+     "9": "Cortar frutos bem coloridos, firmes e brilhantes, ainda sem perder o brilho; deixar um pouco de pedúnculo.",
+     "10": "Cortar frutos bem coloridos, firmes e brilhantes, ainda sem perder o brilho; deixar um pouco de pedúnculo."
     }
    },
    "revisao": {
@@ -46810,19 +46923,31 @@
      ]
     },
     "colheita": {
-     "estado": "provisorio",
+     "estado": "parcial",
      "data_revisao": "2026-12-18",
      "alcance": {
-      "verificado": [],
+      "verificado": [
+       "texto"
+      ],
       "por_rever": [
        "meses"
       ]
      },
-     "fontes": [],
-     "nota": "Meses de colheita herdados, não validados por cultivar, escalonamento, estado de maturação ou observações locais; confirmar na planta antes de colher.",
+     "fontes": [
+      {
+       "titulo": "Royal Horticultural Society",
+       "url": "https://www.rhs.org.uk/vegetables/aubergines/grow-your-own",
+       "seccao": "Harvesting",
+       "consultado": "2026-12-18",
+       "sustenta": [
+        "texto"
+       ]
+      }
+     ],
+     "nota": "Fonte confirma somente o critério visível de maturação/colheita; meses, cultivares e condições locais não confirmados.",
      "adaptacao_local": {
       "estado": "provisoria",
-      "nota": "Sem validação documental e observação datada na parcela de Santa Maria de Sardoura."
+      "nota": "Confirmar maturação real, cultivar e condições de Sardoura; a data do calendário é apenas indicativa."
      }
     },
     "adubacao": {
@@ -46956,6 +47081,15 @@
      "6": "Semeie em alvéolos para transplantar com torrão. Passe o torrão inteiro para a terra sem separar as plântulas.",
      "7": "Semeie em alvéolos para transplantar com torrão. Passe o torrão inteiro para a terra sem separar as plântulas.",
      "8": "Passe o torrão inteiro para a terra sem separar as plântulas."
+    },
+    "colheita": {
+     "5": "Colher raízes tenras, habitualmente com 4–7 cm de diâmetro, antes de ficarem fibrosas.",
+     "6": "Colher raízes tenras, habitualmente com 4–7 cm de diâmetro, antes de ficarem fibrosas.",
+     "7": "Colher raízes tenras, habitualmente com 4–7 cm de diâmetro, antes de ficarem fibrosas.",
+     "8": "Colher raízes tenras, habitualmente com 4–7 cm de diâmetro, antes de ficarem fibrosas.",
+     "9": "Colher raízes tenras, habitualmente com 4–7 cm de diâmetro, antes de ficarem fibrosas.",
+     "10": "Colher raízes tenras, habitualmente com 4–7 cm de diâmetro, antes de ficarem fibrosas.",
+     "11": "Colher raízes tenras, habitualmente com 4–7 cm de diâmetro, antes de ficarem fibrosas."
     }
    },
    "revisao": {
@@ -47115,19 +47249,31 @@
      ]
     },
     "colheita": {
-     "estado": "provisorio",
+     "estado": "parcial",
      "data_revisao": "2026-12-18",
      "alcance": {
-      "verificado": [],
+      "verificado": [
+       "texto"
+      ],
       "por_rever": [
        "meses"
       ]
      },
-     "fontes": [],
-     "nota": "Meses de colheita herdados, não validados por cultivar, escalonamento, estado de maturação ou observações locais; confirmar na planta antes de colher.",
+     "fontes": [
+      {
+       "titulo": "Royal Horticultural Society",
+       "url": "https://www.rhs.org.uk/vegetables/beetroot/grow-your-own",
+       "seccao": "Harvesting",
+       "consultado": "2026-12-18",
+       "sustenta": [
+        "texto"
+       ]
+      }
+     ],
+     "nota": "Fonte confirma somente o critério visível de maturação/colheita; meses, cultivares e condições locais não confirmados.",
      "adaptacao_local": {
       "estado": "provisoria",
-      "nota": "Sem validação documental e observação datada na parcela de Santa Maria de Sardoura."
+      "nota": "Confirmar maturação real, cultivar e condições de Sardoura; a data do calendário é apenas indicativa."
      }
     },
     "adubacao": {
@@ -47269,6 +47415,18 @@
      "7": "Proteja as primeiras sementeiras do frio. Semeie por etapas. Use mudas de um alfobre anterior. Adie se o terreno estiver encharcado.",
      "8": "Use mudas de um alfobre anterior. Adie se o terreno estiver encharcado.",
      "9": "Use mudas de um alfobre anterior. Adie se o terreno estiver encharcado."
+    },
+    "colheita": {
+     "1": "Cortar as cabeças ou rebentos quando os botões estiverem fechados, antes de abrirem flores.",
+     "2": "Cortar as cabeças ou rebentos quando os botões estiverem fechados, antes de abrirem flores.",
+     "3": "Cortar as cabeças ou rebentos quando os botões estiverem fechados, antes de abrirem flores.",
+     "6": "Cortar as cabeças ou rebentos quando os botões estiverem fechados, antes de abrirem flores.",
+     "7": "Cortar as cabeças ou rebentos quando os botões estiverem fechados, antes de abrirem flores.",
+     "8": "Cortar as cabeças ou rebentos quando os botões estiverem fechados, antes de abrirem flores.",
+     "9": "Cortar as cabeças ou rebentos quando os botões estiverem fechados, antes de abrirem flores.",
+     "10": "Cortar as cabeças ou rebentos quando os botões estiverem fechados, antes de abrirem flores.",
+     "11": "Cortar as cabeças ou rebentos quando os botões estiverem fechados, antes de abrirem flores.",
+     "12": "Cortar as cabeças ou rebentos quando os botões estiverem fechados, antes de abrirem flores."
     }
    },
    "revisao": {
@@ -47428,19 +47586,31 @@
      ]
     },
     "colheita": {
-     "estado": "provisorio",
+     "estado": "parcial",
      "data_revisao": "2026-12-18",
      "alcance": {
-      "verificado": [],
+      "verificado": [
+       "texto"
+      ],
       "por_rever": [
        "meses"
       ]
      },
-     "fontes": [],
-     "nota": "Meses de colheita herdados, não validados por cultivar, escalonamento, estado de maturação ou observações locais; confirmar na planta antes de colher.",
+     "fontes": [
+      {
+       "titulo": "Royal Horticultural Society",
+       "url": "https://www.rhs.org.uk/vegetables/broccoli/grow-your-own",
+       "seccao": "Harvesting",
+       "consultado": "2026-12-18",
+       "sustenta": [
+        "texto"
+       ]
+      }
+     ],
+     "nota": "Fonte confirma somente o critério visível de maturação/colheita; meses, cultivares e condições locais não confirmados.",
      "adaptacao_local": {
       "estado": "provisoria",
-      "nota": "Sem validação documental e observação datada na parcela de Santa Maria de Sardoura."
+      "nota": "Confirmar maturação real, cultivar e condições de Sardoura; a data do calendário é apenas indicativa."
      }
     },
     "adubacao": {
@@ -48201,6 +48371,14 @@
      "4": "Para chicória de folha sem forçagem, semeie ao abrigo.",
      "5": "Para chicória de folha sem forçagem, semeie ao abrigo. Espere por tempo ameno. O frio pode antecipar a subida à flor.",
      "6": "Espere por tempo ameno. O frio pode antecipar a subida à flor."
+    },
+    "colheita": {
+     "6": "Nas variedades de folhas, colher folhas tenras; nas de cabeça, cortar quando a cabeça estiver formada, antes de espigar.",
+     "7": "Nas variedades de folhas, colher folhas tenras; nas de cabeça, cortar quando a cabeça estiver formada, antes de espigar.",
+     "8": "Nas variedades de folhas, colher folhas tenras; nas de cabeça, cortar quando a cabeça estiver formada, antes de espigar.",
+     "9": "Nas variedades de folhas, colher folhas tenras; nas de cabeça, cortar quando a cabeça estiver formada, antes de espigar.",
+     "10": "Nas variedades de folhas, colher folhas tenras; nas de cabeça, cortar quando a cabeça estiver formada, antes de espigar.",
+     "11": "Nas variedades de folhas, colher folhas tenras; nas de cabeça, cortar quando a cabeça estiver formada, antes de espigar."
     }
    },
    "revisao": {
@@ -48361,19 +48539,31 @@
      ]
     },
     "colheita": {
-     "estado": "provisorio",
+     "estado": "parcial",
      "data_revisao": "2026-12-18",
      "alcance": {
-      "verificado": [],
+      "verificado": [
+       "texto"
+      ],
       "por_rever": [
        "meses"
       ]
      },
-     "fontes": [],
-     "nota": "Meses de colheita herdados, não validados por cultivar, escalonamento, estado de maturação ou observações locais; confirmar na planta antes de colher.",
+     "fontes": [
+      {
+       "titulo": "Royal Horticultural Society",
+       "url": "https://www.rhs.org.uk/vegetables/chicory/grow-your-own",
+       "seccao": "Harvesting",
+       "consultado": "2026-12-18",
+       "sustenta": [
+        "texto"
+       ]
+      }
+     ],
+     "nota": "Fonte confirma somente o critério visível de maturação/colheita; meses, cultivares e condições locais não confirmados.",
      "adaptacao_local": {
       "estado": "provisoria",
-      "nota": "Sem validação documental e observação datada na parcela de Santa Maria de Sardoura."
+      "nota": "Confirmar maturação real, cultivar e condições de Sardoura; a data do calendário é apenas indicativa."
      }
     },
     "adubacao": {
@@ -48515,6 +48705,18 @@
      "8": "Escolha uma variedade própria da época. Faça sementeiras escalonadas. Use mudas de um alfobre anterior. Adie se o terreno estiver encharcado.",
      "9": "Use mudas de um alfobre anterior. Adie se o terreno estiver encharcado.",
      "10": "Use mudas de um alfobre anterior. Adie se o terreno estiver encharcado."
+    },
+    "colheita": {
+     "1": "Colher a cabeça firme e formada, do tamanho pretendido, antes de abrir ou rachar.",
+     "2": "Colher a cabeça firme e formada, do tamanho pretendido, antes de abrir ou rachar.",
+     "5": "Colher a cabeça firme e formada, do tamanho pretendido, antes de abrir ou rachar.",
+     "6": "Colher a cabeça firme e formada, do tamanho pretendido, antes de abrir ou rachar.",
+     "7": "Colher a cabeça firme e formada, do tamanho pretendido, antes de abrir ou rachar.",
+     "8": "Colher a cabeça firme e formada, do tamanho pretendido, antes de abrir ou rachar.",
+     "9": "Colher a cabeça firme e formada, do tamanho pretendido, antes de abrir ou rachar.",
+     "10": "Colher a cabeça firme e formada, do tamanho pretendido, antes de abrir ou rachar.",
+     "11": "Colher a cabeça firme e formada, do tamanho pretendido, antes de abrir ou rachar.",
+     "12": "Colher a cabeça firme e formada, do tamanho pretendido, antes de abrir ou rachar."
     }
    },
    "revisao": {
@@ -48694,19 +48896,31 @@
      ]
     },
     "colheita": {
-     "estado": "provisorio",
+     "estado": "parcial",
      "data_revisao": "2026-12-18",
      "alcance": {
-      "verificado": [],
+      "verificado": [
+       "texto"
+      ],
       "por_rever": [
        "meses"
       ]
      },
-     "fontes": [],
-     "nota": "Meses de colheita herdados, não validados por cultivar, escalonamento, estado de maturação ou observações locais; confirmar na planta antes de colher.",
+     "fontes": [
+      {
+       "titulo": "Royal Horticultural Society",
+       "url": "https://www.rhs.org.uk/vegetables/cabbages/grow-your-own",
+       "seccao": "Harvesting",
+       "consultado": "2026-12-18",
+       "sustenta": [
+        "texto"
+       ]
+      }
+     ],
+     "nota": "Fonte confirma somente o critério visível de maturação/colheita; meses, cultivares e condições locais não confirmados.",
      "adaptacao_local": {
       "estado": "provisoria",
-      "nota": "Sem validação documental e observação datada na parcela de Santa Maria de Sardoura."
+      "nota": "Confirmar maturação real, cultivar e condições de Sardoura; a data do calendário é apenas indicativa."
      }
     },
     "adubacao": {
@@ -49010,19 +49224,31 @@
      ]
     },
     "colheita": {
-     "estado": "provisorio",
+     "estado": "parcial",
      "data_revisao": "2026-12-18",
      "alcance": {
-      "verificado": [],
+      "verificado": [
+       "texto"
+      ],
       "por_rever": [
        "meses"
       ]
      },
-     "fontes": [],
-     "nota": "Meses de colheita herdados, não validados por cultivar, escalonamento, estado de maturação ou observações locais; confirmar na planta antes de colher.",
+     "fontes": [
+      {
+       "titulo": "Royal Horticultural Society",
+       "url": "https://www.rhs.org.uk/vegetables/cauliflower/grow-your-own",
+       "seccao": "Harvesting",
+       "consultado": "2026-12-18",
+       "sustenta": [
+        "texto"
+       ]
+      }
+     ],
+     "nota": "Fonte confirma somente o critério visível de maturação/colheita; meses, cultivares e condições locais não confirmados.",
      "adaptacao_local": {
       "estado": "provisoria",
-      "nota": "Sem validação documental e observação datada na parcela de Santa Maria de Sardoura."
+      "nota": "Confirmar maturação real, cultivar e condições de Sardoura; a data do calendário é apenas indicativa."
      }
     },
     "adubacao": {
@@ -49110,6 +49336,18 @@
      "6": "Transplante com três a cinco folhas verdadeiras.",
      "7": "Transplante com três a cinco folhas verdadeiras.",
      "8": "Transplante com três a cinco folhas verdadeiras."
+    },
+    "colheita": {
+     "1": "Colher a cabeça compacta, com os botões ainda fechados, antes de se soltar ou descolorir.",
+     "2": "Colher a cabeça compacta, com os botões ainda fechados, antes de se soltar ou descolorir.",
+     "3": "Colher a cabeça compacta, com os botões ainda fechados, antes de se soltar ou descolorir.",
+     "6": "Colher a cabeça compacta, com os botões ainda fechados, antes de se soltar ou descolorir.",
+     "7": "Colher a cabeça compacta, com os botões ainda fechados, antes de se soltar ou descolorir.",
+     "8": "Colher a cabeça compacta, com os botões ainda fechados, antes de se soltar ou descolorir.",
+     "9": "Colher a cabeça compacta, com os botões ainda fechados, antes de se soltar ou descolorir.",
+     "10": "Colher a cabeça compacta, com os botões ainda fechados, antes de se soltar ou descolorir.",
+     "11": "Colher a cabeça compacta, com os botões ainda fechados, antes de se soltar ou descolorir.",
+     "12": "Colher a cabeça compacta, com os botões ainda fechados, antes de se soltar ou descolorir."
     }
    }
   },
@@ -49180,6 +49418,20 @@
      "8": "Proteja as primeiras sementeiras do frio. Use mudas de um alfobre anterior. Adie se o terreno estiver encharcado.",
      "9": "Proteja as primeiras sementeiras do frio. Use mudas de um alfobre anterior. Adie se o terreno estiver encharcado.",
      "10": "Use mudas de um alfobre anterior. Adie se o terreno estiver encharcado."
+    },
+    "colheita": {
+     "1": "Colher gradualmente folhas exteriores tenras, mantendo o centro a crescer.",
+     "2": "Colher gradualmente folhas exteriores tenras, mantendo o centro a crescer.",
+     "3": "Colher gradualmente folhas exteriores tenras, mantendo o centro a crescer.",
+     "4": "Colher gradualmente folhas exteriores tenras, mantendo o centro a crescer.",
+     "5": "Colher gradualmente folhas exteriores tenras, mantendo o centro a crescer.",
+     "6": "Colher gradualmente folhas exteriores tenras, mantendo o centro a crescer.",
+     "7": "Colher gradualmente folhas exteriores tenras, mantendo o centro a crescer.",
+     "8": "Colher gradualmente folhas exteriores tenras, mantendo o centro a crescer.",
+     "9": "Colher gradualmente folhas exteriores tenras, mantendo o centro a crescer.",
+     "10": "Colher gradualmente folhas exteriores tenras, mantendo o centro a crescer.",
+     "11": "Colher gradualmente folhas exteriores tenras, mantendo o centro a crescer.",
+     "12": "Colher gradualmente folhas exteriores tenras, mantendo o centro a crescer."
     }
    },
    "revisao": {
@@ -49369,19 +49621,31 @@
      "nota": "Referência geral para o grupo. Confirme a espécie ou cultivar antes de aplicar."
     },
     "colheita": {
-     "estado": "provisorio",
+     "estado": "parcial",
      "data_revisao": "2026-12-18",
      "alcance": {
-      "verificado": [],
+      "verificado": [
+       "texto"
+      ],
       "por_rever": [
        "meses"
       ]
      },
-     "fontes": [],
-     "nota": "Meses de colheita herdados, não validados por cultivar, escalonamento, estado de maturação ou observações locais; confirmar na planta antes de colher.",
+     "fontes": [
+      {
+       "titulo": "Royal Horticultural Society",
+       "url": "https://www.rhs.org.uk/vegetables/kale/grow-your-own",
+       "seccao": "Harvesting / leaf harvesting (kale group)",
+       "consultado": "2026-12-18",
+       "sustenta": [
+        "texto"
+       ]
+      }
+     ],
+     "nota": "Fonte confirma somente o critério visível de maturação/colheita; meses, cultivares e condições locais não confirmados.",
      "adaptacao_local": {
       "estado": "provisoria",
-      "nota": "Sem validação documental e observação datada na parcela de Santa Maria de Sardoura."
+      "nota": "Confirmar maturação real, cultivar e condições de Sardoura; a data do calendário é apenas indicativa."
      }
     },
     "adubacao": {
@@ -49517,6 +49781,18 @@
      "6": "Escolha uma variedade própria da época. Faça sementeiras escalonadas. Use mudas de um alfobre anterior. Adie se o terreno estiver encharcado.",
      "7": "Use mudas de um alfobre anterior. Adie se o terreno estiver encharcado.",
      "8": "Use mudas de um alfobre anterior. Adie se o terreno estiver encharcado."
+    },
+    "colheita": {
+     "1": "Colher quando a cabeça enrugada estiver firme e formada; não esperar que rache.",
+     "2": "Colher quando a cabeça enrugada estiver firme e formada; não esperar que rache.",
+     "3": "Colher quando a cabeça enrugada estiver firme e formada; não esperar que rache.",
+     "6": "Colher quando a cabeça enrugada estiver firme e formada; não esperar que rache.",
+     "7": "Colher quando a cabeça enrugada estiver firme e formada; não esperar que rache.",
+     "8": "Colher quando a cabeça enrugada estiver firme e formada; não esperar que rache.",
+     "9": "Colher quando a cabeça enrugada estiver firme e formada; não esperar que rache.",
+     "10": "Colher quando a cabeça enrugada estiver firme e formada; não esperar que rache.",
+     "11": "Colher quando a cabeça enrugada estiver firme e formada; não esperar que rache.",
+     "12": "Colher quando a cabeça enrugada estiver firme e formada; não esperar que rache."
     }
    },
    "revisao": {
@@ -49696,19 +49972,31 @@
      ]
     },
     "colheita": {
-     "estado": "provisorio",
+     "estado": "parcial",
      "data_revisao": "2026-12-18",
      "alcance": {
-      "verificado": [],
+      "verificado": [
+       "texto"
+      ],
       "por_rever": [
        "meses"
       ]
      },
-     "fontes": [],
-     "nota": "Meses de colheita herdados, não validados por cultivar, escalonamento, estado de maturação ou observações locais; confirmar na planta antes de colher.",
+     "fontes": [
+      {
+       "titulo": "Royal Horticultural Society",
+       "url": "https://www.rhs.org.uk/vegetables/cabbages/grow-your-own",
+       "seccao": "Harvesting (cabbages group)",
+       "consultado": "2026-12-18",
+       "sustenta": [
+        "texto"
+       ]
+      }
+     ],
+     "nota": "Fonte confirma somente o critério visível de maturação/colheita; meses, cultivares e condições locais não confirmados.",
      "adaptacao_local": {
       "estado": "provisoria",
-      "nota": "Sem validação documental e observação datada na parcela de Santa Maria de Sardoura."
+      "nota": "Confirmar maturação real, cultivar e condições de Sardoura; a data do calendário é apenas indicativa."
      }
     },
     "adubacao": {
@@ -49850,6 +50138,17 @@
      "7": "Proteja as primeiras sementeiras do frio. Use mudas de um alfobre anterior. Adie se o terreno estiver encharcado.",
      "8": "Proteja as primeiras sementeiras do frio. Use mudas de um alfobre anterior. Adie se o terreno estiver encharcado.",
      "9": "Use mudas de um alfobre anterior. Adie se o terreno estiver encharcado."
+    },
+    "colheita": {
+     "1": "Colher folhas exteriores jovens, conservando o centro de crescimento; ajustar à variedade.",
+     "2": "Colher folhas exteriores jovens, conservando o centro de crescimento; ajustar à variedade.",
+     "6": "Colher folhas exteriores jovens, conservando o centro de crescimento; ajustar à variedade.",
+     "7": "Colher folhas exteriores jovens, conservando o centro de crescimento; ajustar à variedade.",
+     "8": "Colher folhas exteriores jovens, conservando o centro de crescimento; ajustar à variedade.",
+     "9": "Colher folhas exteriores jovens, conservando o centro de crescimento; ajustar à variedade.",
+     "10": "Colher folhas exteriores jovens, conservando o centro de crescimento; ajustar à variedade.",
+     "11": "Colher folhas exteriores jovens, conservando o centro de crescimento; ajustar à variedade.",
+     "12": "Colher folhas exteriores jovens, conservando o centro de crescimento; ajustar à variedade."
     }
    },
    "revisao": {
@@ -50039,19 +50338,31 @@
      "nota": "Referência geral para o grupo. Confirme a espécie ou cultivar antes de aplicar."
     },
     "colheita": {
-     "estado": "provisorio",
+     "estado": "parcial",
      "data_revisao": "2026-12-18",
      "alcance": {
-      "verificado": [],
+      "verificado": [
+       "texto"
+      ],
       "por_rever": [
        "meses"
       ]
      },
-     "fontes": [],
-     "nota": "Meses de colheita herdados, não validados por cultivar, escalonamento, estado de maturação ou observações locais; confirmar na planta antes de colher.",
+     "fontes": [
+      {
+       "titulo": "Royal Horticultural Society",
+       "url": "https://www.rhs.org.uk/advice/grow-your-own/features/kale-the-wonder-vegetable",
+       "seccao": "Leaf harvest (general brassica leaves)",
+       "consultado": "2026-12-18",
+       "sustenta": [
+        "texto"
+       ]
+      }
+     ],
+     "nota": "Fonte confirma somente o critério visível de maturação/colheita; meses, cultivares e condições locais não confirmados.",
      "adaptacao_local": {
       "estado": "provisoria",
-      "nota": "Sem validação documental e observação datada na parcela de Santa Maria de Sardoura."
+      "nota": "Confirmar maturação real, cultivar e condições de Sardoura; a data do calendário é apenas indicativa."
      }
     },
     "adubacao": {
@@ -50537,6 +50848,14 @@
      "7": "Semeie ao abrigo do frio para reduzir a subida precoce à flor. Transplante quando as noites já forem amenas.",
      "8": "Semeie ao abrigo do frio para reduzir a subida precoce à flor. Transplante quando as noites já forem amenas.",
      "9": "Transplante quando as noites já forem amenas."
+    },
+    "colheita": {
+     "6": "Colher folhas tenras ou a roseta formada antes de espigar; em variedades de corte, repetir a apanha.",
+     "7": "Colher folhas tenras ou a roseta formada antes de espigar; em variedades de corte, repetir a apanha.",
+     "8": "Colher folhas tenras ou a roseta formada antes de espigar; em variedades de corte, repetir a apanha.",
+     "9": "Colher folhas tenras ou a roseta formada antes de espigar; em variedades de corte, repetir a apanha.",
+     "10": "Colher folhas tenras ou a roseta formada antes de espigar; em variedades de corte, repetir a apanha.",
+     "11": "Colher folhas tenras ou a roseta formada antes de espigar; em variedades de corte, repetir a apanha."
     }
    },
    "revisao": {
@@ -50696,19 +51015,31 @@
      ]
     },
     "colheita": {
-     "estado": "provisorio",
+     "estado": "parcial",
      "data_revisao": "2026-12-18",
      "alcance": {
-      "verificado": [],
+      "verificado": [
+       "texto"
+      ],
       "por_rever": [
        "meses"
       ]
      },
-     "fontes": [],
-     "nota": "Meses de colheita herdados, não validados por cultivar, escalonamento, estado de maturação ou observações locais; confirmar na planta antes de colher.",
+     "fontes": [
+      {
+       "titulo": "Royal Horticultural Society",
+       "url": "https://www.rhs.org.uk/vegetables/endive/grow-your-own",
+       "seccao": "Harvesting",
+       "consultado": "2026-12-18",
+       "sustenta": [
+        "texto"
+       ]
+      }
+     ],
+     "nota": "Fonte confirma somente o critério visível de maturação/colheita; meses, cultivares e condições locais não confirmados.",
      "adaptacao_local": {
       "estado": "provisoria",
-      "nota": "Sem validação documental e observação datada na parcela de Santa Maria de Sardoura."
+      "nota": "Confirmar maturação real, cultivar e condições de Sardoura; a data do calendário é apenas indicativa."
      }
     },
     "adubacao": {
@@ -51119,6 +51450,12 @@
     "plantar": {
      "2": "Para formar plantas, semeie em vasos ao abrigo.",
      "3": "Para formar plantas, semeie em vasos ao abrigo. As coroas em repouso são uma alternativa à sementeira. Não colha no ano de instalação."
+    },
+    "colheita": {
+     "3": "Cortar turiões quando atingirem tamanho útil; em plantas novas, deixar estabelecer antes de iniciar a colheita.",
+     "4": "Cortar turiões quando atingirem tamanho útil; em plantas novas, deixar estabelecer antes de iniciar a colheita.",
+     "5": "Cortar turiões quando atingirem tamanho útil; em plantas novas, deixar estabelecer antes de iniciar a colheita.",
+     "6": "Cortar turiões quando atingirem tamanho útil; em plantas novas, deixar estabelecer antes de iniciar a colheita."
     }
    },
    "revisao": {
@@ -51287,19 +51624,31 @@
      ]
     },
     "colheita": {
-     "estado": "provisorio",
+     "estado": "parcial",
      "data_revisao": "2026-12-18",
      "alcance": {
-      "verificado": [],
+      "verificado": [
+       "texto"
+      ],
       "por_rever": [
        "meses"
       ]
      },
-     "fontes": [],
-     "nota": "Meses de colheita herdados, não validados por cultivar, escalonamento, estado de maturação ou observações locais; confirmar na planta antes de colher.",
+     "fontes": [
+      {
+       "titulo": "Royal Horticultural Society",
+       "url": "https://www.rhs.org.uk/vegetables/asparagus/grow-your-own",
+       "seccao": "Harvesting",
+       "consultado": "2026-12-18",
+       "sustenta": [
+        "texto"
+       ]
+      }
+     ],
+     "nota": "Fonte confirma somente o critério visível de maturação/colheita; meses, cultivares e condições locais não confirmados.",
      "adaptacao_local": {
       "estado": "provisoria",
-      "nota": "Sem validação documental e observação datada na parcela de Santa Maria de Sardoura."
+      "nota": "Confirmar maturação real, cultivar e condições de Sardoura; a data do calendário é apenas indicativa."
      }
     },
     "adubacao": {
@@ -51455,6 +51804,16 @@
      "9": "Evite calor ou frio intensos. No fim do verão espere que refresque.",
      "10": "Evite calor ou frio intensos. No fim do verão espere que refresque.",
      "11": "Evite calor ou frio intensos. No fim do verão espere que refresque."
+    },
+    "colheita": {
+     "1": "Colher folhas exteriores tenras antes de espigar, deixando o centro para rebentar de novo.",
+     "2": "Colher folhas exteriores tenras antes de espigar, deixando o centro para rebentar de novo.",
+     "3": "Colher folhas exteriores tenras antes de espigar, deixando o centro para rebentar de novo.",
+     "4": "Colher folhas exteriores tenras antes de espigar, deixando o centro para rebentar de novo.",
+     "5": "Colher folhas exteriores tenras antes de espigar, deixando o centro para rebentar de novo.",
+     "10": "Colher folhas exteriores tenras antes de espigar, deixando o centro para rebentar de novo.",
+     "11": "Colher folhas exteriores tenras antes de espigar, deixando o centro para rebentar de novo.",
+     "12": "Colher folhas exteriores tenras antes de espigar, deixando o centro para rebentar de novo."
     }
    },
    "revisao": {
@@ -51595,19 +51954,31 @@
      ]
     },
     "colheita": {
-     "estado": "provisorio",
+     "estado": "parcial",
      "data_revisao": "2026-12-18",
      "alcance": {
-      "verificado": [],
+      "verificado": [
+       "texto"
+      ],
       "por_rever": [
        "meses"
       ]
      },
-     "fontes": [],
-     "nota": "Meses de colheita herdados, não validados por cultivar, escalonamento, estado de maturação ou observações locais; confirmar na planta antes de colher.",
+     "fontes": [
+      {
+       "titulo": "Royal Horticultural Society",
+       "url": "https://www.rhs.org.uk/vegetables/spinach/grow-your-own",
+       "seccao": "Harvesting",
+       "consultado": "2026-12-18",
+       "sustenta": [
+        "texto"
+       ]
+      }
+     ],
+     "nota": "Fonte confirma somente o critério visível de maturação/colheita; meses, cultivares e condições locais não confirmados.",
      "adaptacao_local": {
       "estado": "provisoria",
-      "nota": "Sem validação documental e observação datada na parcela de Santa Maria de Sardoura."
+      "nota": "Confirmar maturação real, cultivar e condições de Sardoura; a data do calendário é apenas indicativa."
      }
     },
     "adubacao": {
@@ -51726,6 +52097,11 @@
      "10": "Para o outono escolha variedades resistentes ao frio. Evite terra encharcada.",
      "11": "Para o outono escolha variedades resistentes ao frio. Evite terra encharcada.",
      "12": "Para o outono escolha variedades resistentes ao frio. Evite terra encharcada."
+    },
+    "colheita": {
+     "4": "Para grão tenro, colher vagens cheias ainda relativamente pequenas; não deixar endurecer os grãos.",
+     "5": "Para grão tenro, colher vagens cheias ainda relativamente pequenas; não deixar endurecer os grãos.",
+     "6": "Para grão tenro, colher vagens cheias ainda relativamente pequenas; não deixar endurecer os grãos."
     }
    },
    "revisao": {
@@ -51860,19 +52236,31 @@
      ]
     },
     "colheita": {
-     "estado": "provisorio",
+     "estado": "parcial",
      "data_revisao": "2026-12-18",
      "alcance": {
-      "verificado": [],
+      "verificado": [
+       "texto"
+      ],
       "por_rever": [
        "meses"
       ]
      },
-     "fontes": [],
-     "nota": "Meses de colheita herdados, não validados por cultivar, escalonamento, estado de maturação ou observações locais; confirmar na planta antes de colher.",
+     "fontes": [
+      {
+       "titulo": "Royal Horticultural Society",
+       "url": "https://www.rhs.org.uk/vegetables/broad-beans/grow-your-own",
+       "seccao": "Harvesting",
+       "consultado": "2026-12-18",
+       "sustenta": [
+        "texto"
+       ]
+      }
+     ],
+     "nota": "Fonte confirma somente o critério visível de maturação/colheita; meses, cultivares e condições locais não confirmados.",
      "adaptacao_local": {
       "estado": "provisoria",
-      "nota": "Sem validação documental e observação datada na parcela de Santa Maria de Sardoura."
+      "nota": "Confirmar maturação real, cultivar e condições de Sardoura; a data do calendário é apenas indicativa."
      }
     },
     "adubacao": {
@@ -51990,6 +52378,13 @@
      "5": "Depois das geadas, com a terra já quente. O feijão de trepar pode usar o milho como tutor.",
      "6": "Depois das geadas, com a terra já quente.",
      "7": "Depois das geadas, com a terra já quente."
+    },
+    "colheita": {
+     "6": "Para vagem verde, colher vagens tenras antes de o grão avolumar; para feijão seco, esperar que as vagens sequem.",
+     "7": "Para vagem verde, colher vagens tenras antes de o grão avolumar; para feijão seco, esperar que as vagens sequem.",
+     "8": "Para vagem verde, colher vagens tenras antes de o grão avolumar; para feijão seco, esperar que as vagens sequem.",
+     "9": "Para vagem verde, colher vagens tenras antes de o grão avolumar; para feijão seco, esperar que as vagens sequem.",
+     "10": "Para vagem verde, colher vagens tenras antes de o grão avolumar; para feijão seco, esperar que as vagens sequem."
     }
    },
    "revisao": {
@@ -52140,19 +52535,31 @@
      ]
     },
     "colheita": {
-     "estado": "provisorio",
+     "estado": "parcial",
      "data_revisao": "2026-12-18",
      "alcance": {
-      "verificado": [],
+      "verificado": [
+       "texto"
+      ],
       "por_rever": [
        "meses"
       ]
      },
-     "fontes": [],
-     "nota": "Meses de colheita herdados, não validados por cultivar, escalonamento, estado de maturação ou observações locais; confirmar na planta antes de colher.",
+     "fontes": [
+      {
+       "titulo": "Royal Horticultural Society",
+       "url": "https://www.rhs.org.uk/vegetables/french-beans/grow-your-own",
+       "seccao": "Harvesting (green and dry beans)",
+       "consultado": "2026-12-18",
+       "sustenta": [
+        "texto"
+       ]
+      }
+     ],
+     "nota": "Fonte confirma somente o critério visível de maturação/colheita; meses, cultivares e condições locais não confirmados.",
      "adaptacao_local": {
       "estado": "provisoria",
-      "nota": "Sem validação documental e observação datada na parcela de Santa Maria de Sardoura."
+      "nota": "Confirmar maturação real, cultivar e condições de Sardoura; a data do calendário é apenas indicativa."
      }
     },
     "adubacao": {
@@ -52286,6 +52693,11 @@
      "4": "Em vasos individuais, ao abrigo do frio. Conte cerca de três semanas até ao transplante.",
      "5": "Em vasos individuais, ao abrigo do frio. Conte cerca de três semanas até ao transplante. Para transplantar, use mudas de uma sementeira anterior. Habitue as mudas ao exterior aos poucos. Transplante só depois de passar o risco de geada, com o solo quente. Espere que a terra ultrapasse 15 °C. Preserve o torrão.",
      "6": "Habitue as mudas ao exterior aos poucos. Transplante só depois de passar o risco de geada, com o solo quente. Espere que a terra ultrapasse 15 °C. Preserve o torrão."
+    },
+    "colheita": {
+     "7": "Colher madura na planta: observar mancha de contacto amarelada e gavinha próxima seca; sinais variam com a cultivar.",
+     "8": "Colher madura na planta: observar mancha de contacto amarelada e gavinha próxima seca; sinais variam com a cultivar.",
+     "9": "Colher madura na planta: observar mancha de contacto amarelada e gavinha próxima seca; sinais variam com a cultivar."
     }
    },
    "revisao": {
@@ -52475,19 +52887,31 @@
      ]
     },
     "colheita": {
-     "estado": "provisorio",
+     "estado": "parcial",
      "data_revisao": "2026-12-18",
      "alcance": {
-      "verificado": [],
+      "verificado": [
+       "texto"
+      ],
       "por_rever": [
        "meses"
       ]
      },
-     "fontes": [],
-     "nota": "Meses de colheita herdados, não validados por cultivar, escalonamento, estado de maturação ou observações locais; confirmar na planta antes de colher.",
+     "fontes": [
+      {
+       "titulo": "University of Minnesota Extension",
+       "url": "https://extension.umn.edu/agriculture/specialty-crops/commercial-fruit-production/harvesting-and-storing-melons-squash-and-pumpkins",
+       "seccao": "Harvest signs",
+       "consultado": "2026-12-18",
+       "sustenta": [
+        "texto"
+       ]
+      }
+     ],
+     "nota": "Fonte confirma somente o critério visível de maturação/colheita; meses, cultivares e condições locais não confirmados.",
      "adaptacao_local": {
       "estado": "provisoria",
-      "nota": "Sem validação documental e observação datada na parcela de Santa Maria de Sardoura."
+      "nota": "Confirmar maturação real, cultivar e condições de Sardoura; a data do calendário é apenas indicativa."
      }
     },
     "adubacao": {
@@ -52609,6 +53033,11 @@
      "4": "Em abrigo quente e luminoso. Use vasos individuais a 18–21 °C.",
      "5": "Em abrigo quente e luminoso. Use vasos individuais a 18–21 °C. Para transplantar, use mudas de uma sementeira anterior. Habitue as mudas ao exterior aos poucos. Transplante só depois de passar o risco de geada, com o solo quente. Escolha um local abrigado com noites quentes. Preserve o torrão.",
      "6": "Habitue as mudas ao exterior aos poucos. Transplante só depois de passar o risco de geada, com o solo quente. Escolha um local abrigado com noites quentes. Preserve o torrão."
+    },
+    "colheita": {
+     "7": "Verificar aroma característico e início de separação do pedúnculo nos tipos que se soltam; varia com a cultivar.",
+     "8": "Verificar aroma característico e início de separação do pedúnculo nos tipos que se soltam; varia com a cultivar.",
+     "9": "Verificar aroma característico e início de separação do pedúnculo nos tipos que se soltam; varia com a cultivar."
     }
    },
    "revisao": {
@@ -52826,19 +53255,31 @@
      }
     },
     "colheita": {
-     "estado": "provisorio",
+     "estado": "parcial",
      "data_revisao": "2026-12-18",
      "alcance": {
-      "verificado": [],
+      "verificado": [
+       "texto"
+      ],
       "por_rever": [
        "meses"
       ]
      },
-     "fontes": [],
-     "nota": "Meses de colheita herdados, não validados por cultivar, escalonamento, estado de maturação ou observações locais; confirmar na planta antes de colher.",
+     "fontes": [
+      {
+       "titulo": "Royal Horticultural Society",
+       "url": "https://www.rhs.org.uk/fruit/melons/grow-your-own",
+       "seccao": "Harvesting",
+       "consultado": "2026-12-18",
+       "sustenta": [
+        "texto"
+       ]
+      }
+     ],
+     "nota": "Fonte confirma somente o critério visível de maturação/colheita; meses, cultivares e condições locais não confirmados.",
      "adaptacao_local": {
       "estado": "provisoria",
-      "nota": "Sem validação documental e observação datada na parcela de Santa Maria de Sardoura."
+      "nota": "Confirmar maturação real, cultivar e condições de Sardoura; a data do calendário é apenas indicativa."
      }
     },
     "adubacao": {
@@ -52938,6 +53379,11 @@
      "4": "Adie se houver risco de geada. À profundidade da semente, espere por solo acima de 10 °C e a aquecer.",
      "5": "Adie se houver risco de geada. À profundidade da semente, espere por solo acima de 10 °C e a aquecer.",
      "6": "Adie se houver risco de geada. À profundidade da semente, espere por solo acima de 10 °C e a aquecer."
+    },
+    "colheita": {
+     "8": "Se for milho-doce, colher espigas quando os estigmas escurecem e os grãos libertam sumo leitoso; não aplicar ao milho para grão seco.",
+     "9": "Se for milho-doce, colher espigas quando os estigmas escurecem e os grãos libertam sumo leitoso; não aplicar ao milho para grão seco.",
+     "10": "Se for milho-doce, colher espigas quando os estigmas escurecem e os grãos libertam sumo leitoso; não aplicar ao milho para grão seco."
     }
    },
    "revisao": {
@@ -53078,19 +53524,31 @@
      ]
     },
     "colheita": {
-     "estado": "provisorio",
+     "estado": "parcial",
      "data_revisao": "2026-12-18",
      "alcance": {
-      "verificado": [],
+      "verificado": [
+       "texto"
+      ],
       "por_rever": [
        "meses"
       ]
      },
-     "fontes": [],
-     "nota": "Meses de colheita herdados, não validados por cultivar, escalonamento, estado de maturação ou observações locais; confirmar na planta antes de colher.",
+     "fontes": [
+      {
+       "titulo": "Royal Horticultural Society",
+       "url": "https://www.rhs.org.uk/vegetables/sweetcorn/grow-your-own",
+       "seccao": "Harvesting sweetcorn",
+       "consultado": "2026-12-18",
+       "sustenta": [
+        "texto"
+       ]
+      }
+     ],
+     "nota": "Fonte confirma somente o critério visível de maturação/colheita; meses, cultivares e condições locais não confirmados.",
      "adaptacao_local": {
       "estado": "provisoria",
-      "nota": "Sem validação documental e observação datada na parcela de Santa Maria de Sardoura."
+      "nota": "Confirmar maturação real, cultivar e condições de Sardoura; a data do calendário é apenas indicativa."
      }
     },
     "adubacao": {
@@ -53209,6 +53667,14 @@
      "7": "Para colheita de outono, semeie variedades de época se conseguir manter o solo fresco e húmido.",
      "8": "Sementeira direta.",
      "9": "Sementeira direta."
+    },
+    "colheita": {
+     "1": "Colher raízes ainda novas e tenras, antes de ficarem duras ou fibrosas; avaliar tamanho da variedade.",
+     "2": "Colher raízes ainda novas e tenras, antes de ficarem duras ou fibrosas; avaliar tamanho da variedade.",
+     "3": "Colher raízes ainda novas e tenras, antes de ficarem duras ou fibrosas; avaliar tamanho da variedade.",
+     "10": "Colher raízes ainda novas e tenras, antes de ficarem duras ou fibrosas; avaliar tamanho da variedade.",
+     "11": "Colher raízes ainda novas e tenras, antes de ficarem duras ou fibrosas; avaliar tamanho da variedade.",
+     "12": "Colher raízes ainda novas e tenras, antes de ficarem duras ou fibrosas; avaliar tamanho da variedade."
     }
    },
    "revisao": {
@@ -53310,19 +53776,31 @@
      ]
     },
     "colheita": {
-     "estado": "provisorio",
+     "estado": "parcial",
      "data_revisao": "2026-12-18",
      "alcance": {
-      "verificado": [],
+      "verificado": [
+       "texto"
+      ],
       "por_rever": [
        "meses"
       ]
      },
-     "fontes": [],
-     "nota": "Meses de colheita herdados, não validados por cultivar, escalonamento, estado de maturação ou observações locais; confirmar na planta antes de colher.",
+     "fontes": [
+      {
+       "titulo": "Royal Horticultural Society",
+       "url": "https://www.rhs.org.uk/vegetables/turnips/grow-your-own",
+       "seccao": "Harvesting",
+       "consultado": "2026-12-18",
+       "sustenta": [
+        "texto"
+       ]
+      }
+     ],
+     "nota": "Fonte confirma somente o critério visível de maturação/colheita; meses, cultivares e condições locais não confirmados.",
      "adaptacao_local": {
       "estado": "provisoria",
-      "nota": "Sem validação documental e observação datada na parcela de Santa Maria de Sardoura."
+      "nota": "Confirmar maturação real, cultivar e condições de Sardoura; a data do calendário é apenas indicativa."
      }
     },
     "adubacao": {
@@ -53786,6 +54264,12 @@
      "4": "Em abrigo quente e luminoso. Para germinar, 18 a 21 °C.",
      "5": "Habitue as mudas ao exterior aos poucos. Transplante só depois de passar o risco de geada, com o solo quente. Espere por noites de pelo menos 12 °C.",
      "6": "Habitue as mudas ao exterior aos poucos. Transplante só depois de passar o risco de geada, com o solo quente. Espere por noites de pelo menos 12 °C."
+    },
+    "colheita": {
+     "7": "Colher frutos firmes e brilhantes; a cor e a maturação dependem da variedade e do uso pretendido.",
+     "8": "Colher frutos firmes e brilhantes; a cor e a maturação dependem da variedade e do uso pretendido.",
+     "9": "Colher frutos firmes e brilhantes; a cor e a maturação dependem da variedade e do uso pretendido.",
+     "10": "Colher frutos firmes e brilhantes; a cor e a maturação dependem da variedade e do uso pretendido."
     }
    },
    "revisao": {
@@ -53975,19 +54459,31 @@
      ]
     },
     "colheita": {
-     "estado": "provisorio",
+     "estado": "parcial",
      "data_revisao": "2026-12-18",
      "alcance": {
-      "verificado": [],
+      "verificado": [
+       "texto"
+      ],
       "por_rever": [
        "meses"
       ]
      },
-     "fontes": [],
-     "nota": "Meses de colheita herdados, não validados por cultivar, escalonamento, estado de maturação ou observações locais; confirmar na planta antes de colher.",
+     "fontes": [
+      {
+       "titulo": "Royal Horticultural Society",
+       "url": "https://www.rhs.org.uk/vegetables/peppers/grow-your-own",
+       "seccao": "Harvesting",
+       "consultado": "2026-12-18",
+       "sustenta": [
+        "texto"
+       ]
+      }
+     ],
+     "nota": "Fonte confirma somente o critério visível de maturação/colheita; meses, cultivares e condições locais não confirmados.",
      "adaptacao_local": {
       "estado": "provisoria",
-      "nota": "Sem validação documental e observação datada na parcela de Santa Maria de Sardoura."
+      "nota": "Confirmar maturação real, cultivar e condições de Sardoura; a data do calendário é apenas indicativa."
      }
     },
     "adubacao": {
