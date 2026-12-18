@@ -347,9 +347,18 @@
        "sustenta": [
         "tecnica"
        ]
+      },
+      {
+       "titulo": "RHS — guia da cultura / alimentação e cobertura do solo",
+       "url": "https://www.rhs.org.uk/fruit/plums/grow-your-own",
+       "seccao": "Growing guide; feeding and/or mulching",
+       "consultado": "2026-12-18",
+       "sustenta": [
+        "tecnica"
+       ]
       }
      ],
-     "nota": "A fonte é uma orientação para o grupo, não uma prescrição de dose para esta espécie. Mantêm-se por validar a necessidade, a dose e a análise de solo da parcela."
+     "nota": "Documentação mais específica da cultura acrescentada à fonte geral. Valida apenas a técnica genérica de gestão da fertilidade/cobertura do solo, NÃO a necessidade concreta de adubo, doses, calendário nem todos os pormenores do texto herdado. Exige análise do solo e verificação das condições de Sardoura."
     },
     "floracao": {
      "estado": "parcial",
@@ -822,34 +831,34 @@
        ]
       }
      ],
-     "nota": "A fonte é uma orientação para o grupo, não uma prescrição de dose para esta espécie. Mantêm-se por validar a necessidade, a dose e a análise de solo da parcela."
+     "nota": "Documentação mais específica da cultura acrescentada à fonte geral. Valida apenas a técnica genérica de gestão da fertilidade/cobertura do solo, NÃO a necessidade concreta de adubo, doses, calendário nem todos os pormenores do texto herdado. Exige análise do solo e verificação das condições de Sardoura."
     },
     "floracao": {
-     "estado": "provisorio",
+     "estado": "parcial",
      "data_revisao": "2026-12-18",
      "alcance": {
       "verificado": [
-       "identificacao"
+       "texto"
       ],
       "por_rever": [
-       "texto"
+       "meses"
       ]
      },
      "fontes": [
       {
-       "titulo": "RHS — Prunus communis (sinónimo de Prunus dulcis)",
+       "titulo": "Perfil botânico/guia de cultivo — Prunus dulcis",
        "url": "https://www.rhs.org.uk/plants/323239/prunus-communis/details",
-       "seccao": "Plant profile / descrição e época de floração — requer consulta específica",
-       "consultado": "2026-11-20",
+       "seccao": "Fenologia geral, período ou características reprodutivas (não valida todos os pormenores por cultivar)",
+       "consultado": "2026-12-18",
        "sustenta": [
-        "identificacao"
+        "texto"
        ]
       }
      ],
-     "nota": "Referência de época/classe botânica sem comprovação da data ou da duração da floração em Sardoura; o texto herdado não foi alterado. A referência específica provém da v97; não se presume que tenha validado este campo.",
+     "nota": "Fonte dedicada ao táxon ou à cultura. Só sustenta a descrição fenológica geral; pormenores não expressos na fonte, cultivares, duração e datas locais exigem confirmação separada. A fonte não converte esta ficha em calendário validado para Sardoura.",
      "adaptacao_local": {
       "estado": "provisoria",
-      "nota": "Não há observações fenológicas datadas nesta parcela de Sardoura; a época pode variar com o ano e a cultivar."
+      "nota": "A fenologia na parcela depende de cultivar, exposição, altitude e ano; registar observações datadas antes de usar como previsão local."
      }
     },
     "colheita": {
@@ -1274,36 +1283,45 @@
        "sustenta": [
         "tecnica"
        ]
+      },
+      {
+       "titulo": "RHS — guia da cultura / alimentação e cobertura do solo",
+       "url": "https://www.rhs.org.uk/fruit/mulberries/grow-your-own",
+       "seccao": "Growing guide; feeding and/or mulching",
+       "consultado": "2026-12-18",
+       "sustenta": [
+        "tecnica"
+       ]
       }
      ],
-     "nota": "A fonte é uma orientação para o grupo, não uma prescrição de dose para esta espécie. Mantêm-se por validar a necessidade, a dose e a análise de solo da parcela."
+     "nota": "Documentação mais específica da cultura acrescentada à fonte geral. Valida apenas a técnica genérica de gestão da fertilidade/cobertura do solo, NÃO a necessidade concreta de adubo, doses, calendário nem todos os pormenores do texto herdado. Exige análise do solo e verificação das condições de Sardoura."
     },
     "floracao": {
-     "estado": "provisorio",
+     "estado": "parcial",
      "data_revisao": "2026-12-18",
      "alcance": {
       "verificado": [
-       "identificacao"
+       "texto"
       ],
       "por_rever": [
-       "texto"
+       "meses"
       ]
      },
      "fontes": [
       {
-       "titulo": "RHS — How to grow mulberries",
+       "titulo": "Perfil botânico/guia de cultivo — Morus nigra / Morus alba",
        "url": "https://www.rhs.org.uk/fruit/mulberries/grow-your-own",
-       "seccao": "Plant profile / descrição e época de floração — requer consulta específica",
-       "consultado": "2026-11-20",
+       "seccao": "Fenologia geral, período ou características reprodutivas (não valida todos os pormenores por cultivar)",
+       "consultado": "2026-12-18",
        "sustenta": [
-        "identificacao"
+        "texto"
        ]
       }
      ],
-     "nota": "Referência de época/classe botânica sem comprovação da data ou da duração da floração em Sardoura; o texto herdado não foi alterado. A referência específica provém da v97; não se presume que tenha validado este campo.",
+     "nota": "Fonte dedicada ao táxon ou à cultura. Só sustenta a descrição fenológica geral; pormenores não expressos na fonte, cultivares, duração e datas locais exigem confirmação separada. A fonte não converte esta ficha em calendário validado para Sardoura.",
      "adaptacao_local": {
       "estado": "provisoria",
-      "nota": "Não há observações fenológicas datadas nesta parcela de Sardoura; a época pode variar com o ano e a cultivar."
+      "nota": "A fenologia na parcela depende de cultivar, exposição, altitude e ano; registar observações datadas antes de usar como previsão local."
      }
     },
     "colheita": {
@@ -1729,36 +1747,45 @@
        "sustenta": [
         "tecnica"
        ]
+      },
+      {
+       "titulo": "RHS — guia da cultura / alimentação e cobertura do solo",
+       "url": "https://www.rhs.org.uk/nuts/cobnuts-filberts",
+       "seccao": "Growing guide; feeding and/or mulching",
+       "consultado": "2026-12-18",
+       "sustenta": [
+        "tecnica"
+       ]
       }
      ],
-     "nota": "A fonte é uma orientação para o grupo, não uma prescrição de dose para esta espécie. Mantêm-se por validar a necessidade, a dose e a análise de solo da parcela."
+     "nota": "Documentação mais específica da cultura acrescentada à fonte geral. Valida apenas a técnica genérica de gestão da fertilidade/cobertura do solo, NÃO a necessidade concreta de adubo, doses, calendário nem todos os pormenores do texto herdado. Exige análise do solo e verificação das condições de Sardoura."
     },
     "floracao": {
-     "estado": "provisorio",
+     "estado": "parcial",
      "data_revisao": "2026-12-18",
      "alcance": {
       "verificado": [
-       "identificacao"
+       "texto"
       ],
       "por_rever": [
-       "texto"
+       "meses"
       ]
      },
      "fontes": [
       {
-       "titulo": "RHS — Cobnuts and filberts",
+       "titulo": "Perfil botânico/guia de cultivo — Corylus avellana",
        "url": "https://www.rhs.org.uk/nuts/cobnuts-filberts",
-       "seccao": "Plant profile / descrição e época de floração — requer consulta específica",
-       "consultado": "2026-11-20",
+       "seccao": "Fenologia geral, período ou características reprodutivas (não valida todos os pormenores por cultivar)",
+       "consultado": "2026-12-18",
        "sustenta": [
-        "identificacao"
+        "texto"
        ]
       }
      ],
-     "nota": "Referência de época/classe botânica sem comprovação da data ou da duração da floração em Sardoura; o texto herdado não foi alterado. A referência específica provém da v97; não se presume que tenha validado este campo.",
+     "nota": "Fonte dedicada ao táxon ou à cultura. Só sustenta a descrição fenológica geral; pormenores não expressos na fonte, cultivares, duração e datas locais exigem confirmação separada. A fonte não converte esta ficha em calendário validado para Sardoura.",
      "adaptacao_local": {
       "estado": "provisoria",
-      "nota": "Não há observações fenológicas datadas nesta parcela de Sardoura; a época pode variar com o ano e a cultivar."
+      "nota": "A fenologia na parcela depende de cultivar, exposição, altitude e ano; registar observações datadas antes de usar como previsão local."
      }
     },
     "colheita": {
@@ -2197,31 +2224,31 @@
      "nota": "A fonte é uma orientação para o grupo, não uma prescrição de dose para esta espécie. Mantêm-se por validar a necessidade, a dose e a análise de solo da parcela."
     },
     "floracao": {
-     "estado": "provisorio",
+     "estado": "parcial",
      "data_revisao": "2026-12-18",
      "alcance": {
       "verificado": [
-       "identificacao"
+       "texto"
       ],
       "por_rever": [
-       "texto"
+       "meses"
       ]
      },
      "fontes": [
       {
-       "titulo": "www.rhs.org.uk — fruit-trees/frost-protection",
-       "url": "https://www.rhs.org.uk/fruit/fruit-trees/frost-protection",
-       "seccao": "Plant profile / descrição e época de floração — requer consulta específica",
-       "consultado": "2026-12-17",
+       "titulo": "Perfil botânico/guia de cultivo — Castanea sativa",
+       "url": "https://www.rhs.org.uk/science/help-our-research/check-a-sweet-chestnut",
+       "seccao": "Fenologia geral, período ou características reprodutivas (não valida todos os pormenores por cultivar)",
+       "consultado": "2026-12-18",
        "sustenta": [
-        "identificacao"
+        "texto"
        ]
       }
      ],
-     "nota": "Referência de época/classe botânica sem comprovação da data ou da duração da floração em Sardoura; o texto herdado não foi alterado. A referência específica provém da v97; não se presume que tenha validado este campo.",
+     "nota": "Fonte dedicada ao táxon ou à cultura. Só sustenta a descrição fenológica geral; pormenores não expressos na fonte, cultivares, duração e datas locais exigem confirmação separada. A fonte não converte esta ficha em calendário validado para Sardoura.",
      "adaptacao_local": {
       "estado": "provisoria",
-      "nota": "Não há observações fenológicas datadas nesta parcela de Sardoura; a época pode variar com o ano e a cultivar."
+      "nota": "A fenologia na parcela depende de cultivar, exposição, altitude e ano; registar observações datadas antes de usar como previsão local."
      }
     },
     "colheita": {
@@ -2596,9 +2623,18 @@
        "sustenta": [
         "tecnica"
        ]
+      },
+      {
+       "titulo": "RHS — guia da cultura / alimentação e cobertura do solo",
+       "url": "https://www.rhs.org.uk/fruit/cherries/grow-your-own",
+       "seccao": "Growing guide; feeding and/or mulching",
+       "consultado": "2026-12-18",
+       "sustenta": [
+        "tecnica"
+       ]
       }
      ],
-     "nota": "A fonte é uma orientação para o grupo, não uma prescrição de dose para esta espécie. Mantêm-se por validar a necessidade, a dose e a análise de solo da parcela."
+     "nota": "Documentação mais específica da cultura acrescentada à fonte geral. Valida apenas a técnica genérica de gestão da fertilidade/cobertura do solo, NÃO a necessidade concreta de adubo, doses, calendário nem todos os pormenores do texto herdado. Exige análise do solo e verificação das condições de Sardoura."
     },
     "floracao": {
      "estado": "parcial",
@@ -3067,36 +3103,45 @@
        "sustenta": [
         "tecnica"
        ]
+      },
+      {
+       "titulo": "RHS — guia da cultura / alimentação e cobertura do solo",
+       "url": "https://www.rhs.org.uk/fruit/citrus/grow-your-own",
+       "seccao": "Growing guide; feeding and/or mulching",
+       "consultado": "2026-12-18",
+       "sustenta": [
+        "tecnica"
+       ]
       }
      ],
-     "nota": "A fonte é uma orientação para o grupo, não uma prescrição de dose para esta espécie. Mantêm-se por validar a necessidade, a dose e a análise de solo da parcela."
+     "nota": "Documentação mais específica da cultura acrescentada à fonte geral. Valida apenas a técnica genérica de gestão da fertilidade/cobertura do solo, NÃO a necessidade concreta de adubo, doses, calendário nem todos os pormenores do texto herdado. Exige análise do solo e verificação das condições de Sardoura."
     },
     "floracao": {
-     "estado": "provisorio",
+     "estado": "parcial",
      "data_revisao": "2026-12-18",
      "alcance": {
       "verificado": [
-       "identificacao"
+       "texto"
       ],
       "por_rever": [
-       "texto"
+       "meses"
       ]
      },
      "fontes": [
       {
-       "titulo": "www.rhs.org.uk — citrus/grow-your-own",
-       "url": "https://www.rhs.org.uk/fruit/citrus/grow-your-own",
-       "seccao": "Plant profile / descrição e época de floração — requer consulta específica",
-       "consultado": "2026-12-17",
+       "titulo": "Perfil botânico/guia de cultivo — Citrus × sinensis",
+       "url": "https://www.rhs.org.uk/plants/55274/citrus-sinensis/details",
+       "seccao": "Fenologia geral, período ou características reprodutivas (não valida todos os pormenores por cultivar)",
+       "consultado": "2026-12-18",
        "sustenta": [
-        "identificacao"
+        "texto"
        ]
       }
      ],
-     "nota": "Referência de época/classe botânica sem comprovação da data ou da duração da floração em Sardoura; o texto herdado não foi alterado. A referência específica provém da v97; não se presume que tenha validado este campo.",
+     "nota": "Fonte dedicada ao táxon ou à cultura. Só sustenta a descrição fenológica geral; pormenores não expressos na fonte, cultivares, duração e datas locais exigem confirmação separada. A fonte não converte esta ficha em calendário validado para Sardoura.",
      "adaptacao_local": {
       "estado": "provisoria",
-      "nota": "Não há observações fenológicas datadas nesta parcela de Sardoura; a época pode variar com o ano e a cultivar."
+      "nota": "A fenologia na parcela depende de cultivar, exposição, altitude e ano; registar observações datadas antes de usar como previsão local."
      }
     },
     "colheita": {
@@ -3523,36 +3568,45 @@
        "sustenta": [
         "tecnica"
        ]
+      },
+      {
+       "titulo": "RHS — guia da cultura / alimentação e cobertura do solo",
+       "url": "https://www.rhs.org.uk/fruit/citrus/grow-your-own",
+       "seccao": "Growing guide; feeding and/or mulching",
+       "consultado": "2026-12-18",
+       "sustenta": [
+        "tecnica"
+       ]
       }
      ],
-     "nota": "A fonte é uma orientação para o grupo, não uma prescrição de dose para esta espécie. Mantêm-se por validar a necessidade, a dose e a análise de solo da parcela."
+     "nota": "Documentação mais específica da cultura acrescentada à fonte geral. Valida apenas a técnica genérica de gestão da fertilidade/cobertura do solo, NÃO a necessidade concreta de adubo, doses, calendário nem todos os pormenores do texto herdado. Exige análise do solo e verificação das condições de Sardoura."
     },
     "floracao": {
-     "estado": "provisorio",
+     "estado": "parcial",
      "data_revisao": "2026-12-18",
      "alcance": {
       "verificado": [
-       "identificacao"
+       "texto"
       ],
       "por_rever": [
-       "texto"
+       "meses"
       ]
      },
      "fontes": [
       {
-       "titulo": "www.rhs.org.uk — citrus/grow-your-own",
-       "url": "https://www.rhs.org.uk/fruit/citrus/grow-your-own",
-       "seccao": "Plant profile / descrição e época de floração — requer consulta específica",
-       "consultado": "2026-12-17",
+       "titulo": "Perfil botânico/guia de cultivo — Citrus × limon",
+       "url": "https://www.rhs.org.uk/plants/384894/citrus-limon/details",
+       "seccao": "Fenologia geral, período ou características reprodutivas (não valida todos os pormenores por cultivar)",
+       "consultado": "2026-12-18",
        "sustenta": [
-        "identificacao"
+        "texto"
        ]
       }
      ],
-     "nota": "Referência de época/classe botânica sem comprovação da data ou da duração da floração em Sardoura; o texto herdado não foi alterado. A referência específica provém da v97; não se presume que tenha validado este campo.",
+     "nota": "Fonte dedicada ao táxon ou à cultura. Só sustenta a descrição fenológica geral; pormenores não expressos na fonte, cultivares, duração e datas locais exigem confirmação separada. A fonte não converte esta ficha em calendário validado para Sardoura.",
      "adaptacao_local": {
       "estado": "provisoria",
-      "nota": "Não há observações fenológicas datadas nesta parcela de Sardoura; a época pode variar com o ano e a cultivar."
+      "nota": "A fenologia na parcela depende de cultivar, exposição, altitude e ano; registar observações datadas antes de usar como previsão local."
      }
     },
     "colheita": {
@@ -4358,36 +4412,45 @@
        "sustenta": [
         "tecnica"
        ]
+      },
+      {
+       "titulo": "RHS — guia da cultura / alimentação e cobertura do solo",
+       "url": "https://www.rhs.org.uk/fruit/apricots/grow-your-own",
+       "seccao": "Growing guide; feeding and/or mulching",
+       "consultado": "2026-12-18",
+       "sustenta": [
+        "tecnica"
+       ]
       }
      ],
-     "nota": "A fonte é uma orientação para o grupo, não uma prescrição de dose para esta espécie. Mantêm-se por validar a necessidade, a dose e a análise de solo da parcela."
+     "nota": "Documentação mais específica da cultura acrescentada à fonte geral. Valida apenas a técnica genérica de gestão da fertilidade/cobertura do solo, NÃO a necessidade concreta de adubo, doses, calendário nem todos os pormenores do texto herdado. Exige análise do solo e verificação das condições de Sardoura."
     },
     "floracao": {
-     "estado": "provisorio",
+     "estado": "parcial",
      "data_revisao": "2026-12-18",
      "alcance": {
       "verificado": [
-       "identificacao"
+       "texto"
       ],
       "por_rever": [
-       "texto"
+       "meses"
       ]
      },
      "fontes": [
       {
-       "titulo": "RHS — apricots",
+       "titulo": "Perfil botânico/guia de cultivo — Prunus armeniaca",
        "url": "https://www.rhs.org.uk/fruit/apricots/grow-your-own",
-       "seccao": "Plant profile / descrição e época de floração — requer consulta específica",
-       "consultado": "2026-12-17",
+       "seccao": "Fenologia geral, período ou características reprodutivas (não valida todos os pormenores por cultivar)",
+       "consultado": "2026-12-18",
        "sustenta": [
-        "identificacao"
+        "texto"
        ]
       }
      ],
-     "nota": "Referência de época/classe botânica sem comprovação da data ou da duração da floração em Sardoura; o texto herdado não foi alterado. A referência específica provém da v97; não se presume que tenha validado este campo.",
+     "nota": "Fonte dedicada ao táxon ou à cultura. Só sustenta a descrição fenológica geral; pormenores não expressos na fonte, cultivares, duração e datas locais exigem confirmação separada. A fonte não converte esta ficha em calendário validado para Sardoura.",
      "adaptacao_local": {
       "estado": "provisoria",
-      "nota": "Não há observações fenológicas datadas nesta parcela de Sardoura; a época pode variar com o ano e a cultivar."
+      "nota": "A fenologia na parcela depende de cultivar, exposição, altitude e ano; registar observações datadas antes de usar como previsão local."
      }
     },
     "colheita": {
@@ -5230,31 +5293,31 @@
      "nota": "A fonte é uma orientação para o grupo, não uma prescrição de dose para esta espécie. Mantêm-se por validar a necessidade, a dose e a análise de solo da parcela."
     },
     "floracao": {
-     "estado": "provisorio",
+     "estado": "parcial",
      "data_revisao": "2026-12-18",
      "alcance": {
       "verificado": [
-       "identificacao"
+       "texto"
       ],
       "por_rever": [
-       "texto"
+       "meses"
       ]
      },
      "fontes": [
       {
-       "titulo": "RHS — Acca sellowiana",
+       "titulo": "Perfil botânico/guia de cultivo — Acca sellowiana",
        "url": "https://www.rhs.org.uk/plants/26630/acca-sellowiana/details",
-       "seccao": "Plant profile / descrição e época de floração — requer consulta específica",
-       "consultado": "2026-11-20",
+       "seccao": "Fenologia geral, período ou características reprodutivas (não valida todos os pormenores por cultivar)",
+       "consultado": "2026-12-18",
        "sustenta": [
-        "identificacao"
+        "texto"
        ]
       }
      ],
-     "nota": "Referência de época/classe botânica sem comprovação da data ou da duração da floração em Sardoura; o texto herdado não foi alterado. A referência específica provém da v97; não se presume que tenha validado este campo.",
+     "nota": "Fonte dedicada ao táxon ou à cultura. Só sustenta a descrição fenológica geral; pormenores não expressos na fonte, cultivares, duração e datas locais exigem confirmação separada. A fonte não converte esta ficha em calendário validado para Sardoura.",
      "adaptacao_local": {
       "estado": "provisoria",
-      "nota": "Não há observações fenológicas datadas nesta parcela de Sardoura; a época pode variar com o ano e a cultivar."
+      "nota": "A fenologia na parcela depende de cultivar, exposição, altitude e ano; registar observações datadas antes de usar como previsão local."
      }
     },
     "colheita": {
@@ -5645,9 +5708,18 @@
        "sustenta": [
         "tecnica"
        ]
+      },
+      {
+       "titulo": "RHS — guia da cultura / alimentação e cobertura do solo",
+       "url": "https://www.rhs.org.uk/fruit/figs/grow-your-own",
+       "seccao": "Growing guide; feeding and/or mulching",
+       "consultado": "2026-12-18",
+       "sustenta": [
+        "tecnica"
+       ]
       }
      ],
-     "nota": "A fonte é uma orientação para o grupo, não uma prescrição de dose para esta espécie. Mantêm-se por validar a necessidade, a dose e a análise de solo da parcela."
+     "nota": "Documentação mais específica da cultura acrescentada à fonte geral. Valida apenas a técnica genérica de gestão da fertilidade/cobertura do solo, NÃO a necessidade concreta de adubo, doses, calendário nem todos os pormenores do texto herdado. Exige análise do solo e verificação das condições de Sardoura."
     },
     "floracao": {
      "estado": "parcial",
@@ -6111,9 +6183,18 @@
        "sustenta": [
         "tecnica"
        ]
+      },
+      {
+       "titulo": "RHS — guia da cultura / alimentação e cobertura do solo",
+       "url": "https://www.rhs.org.uk/fruit/apples/grow-your-own",
+       "seccao": "Growing guide; feeding and/or mulching",
+       "consultado": "2026-12-18",
+       "sustenta": [
+        "tecnica"
+       ]
       }
      ],
-     "nota": "A fonte é uma orientação para o grupo, não uma prescrição de dose para esta espécie. Mantêm-se por validar a necessidade, a dose e a análise de solo da parcela."
+     "nota": "Documentação mais específica da cultura acrescentada à fonte geral. Valida apenas a técnica genérica de gestão da fertilidade/cobertura do solo, NÃO a necessidade concreta de adubo, doses, calendário nem todos os pormenores do texto herdado. Exige análise do solo e verificação das condições de Sardoura."
     },
     "floracao": {
      "estado": "parcial",
@@ -6566,36 +6647,45 @@
        "sustenta": [
         "tecnica"
        ]
+      },
+      {
+       "titulo": "RHS — guia da cultura / alimentação e cobertura do solo",
+       "url": "https://www.rhs.org.uk/fruit/quince/grow-your-own",
+       "seccao": "Growing guide; feeding and/or mulching",
+       "consultado": "2026-12-18",
+       "sustenta": [
+        "tecnica"
+       ]
       }
      ],
-     "nota": "A fonte é uma orientação para o grupo, não uma prescrição de dose para esta espécie. Mantêm-se por validar a necessidade, a dose e a análise de solo da parcela."
+     "nota": "Documentação mais específica da cultura acrescentada à fonte geral. Valida apenas a técnica genérica de gestão da fertilidade/cobertura do solo, NÃO a necessidade concreta de adubo, doses, calendário nem todos os pormenores do texto herdado. Exige análise do solo e verificação das condições de Sardoura."
     },
     "floracao": {
-     "estado": "provisorio",
+     "estado": "parcial",
      "data_revisao": "2026-12-18",
      "alcance": {
       "verificado": [
-       "identificacao"
+       "texto"
       ],
       "por_rever": [
-       "texto"
+       "meses"
       ]
      },
      "fontes": [
       {
-       "titulo": "RHS — How to grow quinces",
+       "titulo": "Perfil botânico/guia de cultivo — Cydonia oblonga",
        "url": "https://www.rhs.org.uk/fruit/quince/grow-your-own",
-       "seccao": "Plant profile / descrição e época de floração — requer consulta específica",
-       "consultado": "2026-11-20",
+       "seccao": "Fenologia geral, período ou características reprodutivas (não valida todos os pormenores por cultivar)",
+       "consultado": "2026-12-18",
        "sustenta": [
-        "identificacao"
+        "texto"
        ]
       }
      ],
-     "nota": "Referência de época/classe botânica sem comprovação da data ou da duração da floração em Sardoura; o texto herdado não foi alterado. A referência específica provém da v97; não se presume que tenha validado este campo.",
+     "nota": "Fonte dedicada ao táxon ou à cultura. Só sustenta a descrição fenológica geral; pormenores não expressos na fonte, cultivares, duração e datas locais exigem confirmação separada. A fonte não converte esta ficha em calendário validado para Sardoura.",
      "adaptacao_local": {
       "estado": "provisoria",
-      "nota": "Não há observações fenológicas datadas nesta parcela de Sardoura; a época pode variar com o ano e a cultivar."
+      "nota": "A fenologia na parcela depende de cultivar, exposição, altitude e ano; registar observações datadas antes de usar como previsão local."
      }
     },
     "colheita": {
@@ -7366,36 +7456,45 @@
        "sustenta": [
         "tecnica"
        ]
+      },
+      {
+       "titulo": "RHS — guia da cultura / alimentação e cobertura do solo",
+       "url": "https://www.rhs.org.uk/fruit/nectarines/grow-your-own",
+       "seccao": "Growing guide; feeding and/or mulching",
+       "consultado": "2026-12-18",
+       "sustenta": [
+        "tecnica"
+       ]
       }
      ],
-     "nota": "A fonte é uma orientação para o grupo, não uma prescrição de dose para esta espécie. Mantêm-se por validar a necessidade, a dose e a análise de solo da parcela."
+     "nota": "Documentação mais específica da cultura acrescentada à fonte geral. Valida apenas a técnica genérica de gestão da fertilidade/cobertura do solo, NÃO a necessidade concreta de adubo, doses, calendário nem todos os pormenores do texto herdado. Exige análise do solo e verificação das condições de Sardoura."
     },
     "floracao": {
-     "estado": "provisorio",
+     "estado": "parcial",
      "data_revisao": "2026-12-18",
      "alcance": {
       "verificado": [
-       "identificacao"
+       "texto"
       ],
       "por_rever": [
-       "texto"
+       "meses"
       ]
      },
      "fontes": [
       {
-       "titulo": "RHS — nectarines",
+       "titulo": "Perfil botânico/guia de cultivo — Prunus persica var. nucipersica",
        "url": "https://www.rhs.org.uk/fruit/nectarines/grow-your-own",
-       "seccao": "Plant profile / descrição e época de floração — requer consulta específica",
-       "consultado": "2026-12-17",
+       "seccao": "Fenologia geral, período ou características reprodutivas (não valida todos os pormenores por cultivar)",
+       "consultado": "2026-12-18",
        "sustenta": [
-        "identificacao"
+        "texto"
        ]
       }
      ],
-     "nota": "Referência de época/classe botânica sem comprovação da data ou da duração da floração em Sardoura; o texto herdado não foi alterado. A referência específica provém da v97; não se presume que tenha validado este campo.",
+     "nota": "Fonte dedicada ao táxon ou à cultura. Só sustenta a descrição fenológica geral; pormenores não expressos na fonte, cultivares, duração e datas locais exigem confirmação separada. A fonte não converte esta ficha em calendário validado para Sardoura.",
      "adaptacao_local": {
       "estado": "provisoria",
-      "nota": "Não há observações fenológicas datadas nesta parcela de Sardoura; a época pode variar com o ano e a cultivar."
+      "nota": "A fenologia na parcela depende de cultivar, exposição, altitude e ano; registar observações datadas antes de usar como previsão local."
      }
     },
     "colheita": {
@@ -8145,31 +8244,31 @@
      "nota": "A fonte é uma orientação para o grupo, não uma prescrição de dose para esta espécie. Mantêm-se por validar a necessidade, a dose e a análise de solo da parcela."
     },
     "floracao": {
-     "estado": "provisorio",
+     "estado": "parcial",
      "data_revisao": "2026-12-18",
      "alcance": {
       "verificado": [
-       "identificacao"
+       "texto"
       ],
       "por_rever": [
-       "texto"
+       "meses"
       ]
      },
      "fontes": [
       {
-       "titulo": "RHS — walnuts",
+       "titulo": "Perfil botânico/guia de cultivo — Juglans regia",
        "url": "https://www.rhs.org.uk/nuts/walnuts",
-       "seccao": "Plant profile / descrição e época de floração — requer consulta específica",
-       "consultado": "2026-12-17",
+       "seccao": "Fenologia geral, período ou características reprodutivas (não valida todos os pormenores por cultivar)",
+       "consultado": "2026-12-18",
        "sustenta": [
-        "identificacao"
+        "texto"
        ]
       }
      ],
-     "nota": "Referência de época/classe botânica sem comprovação da data ou da duração da floração em Sardoura; o texto herdado não foi alterado. A referência específica provém da v97; não se presume que tenha validado este campo.",
+     "nota": "Fonte dedicada ao táxon ou à cultura. Só sustenta a descrição fenológica geral; pormenores não expressos na fonte, cultivares, duração e datas locais exigem confirmação separada. A fonte não converte esta ficha em calendário validado para Sardoura.",
      "adaptacao_local": {
       "estado": "provisoria",
-      "nota": "Não há observações fenológicas datadas nesta parcela de Sardoura; a época pode variar com o ano e a cultivar."
+      "nota": "A fenologia na parcela depende de cultivar, exposição, altitude e ano; registar observações datadas antes de usar como previsão local."
      }
     },
     "colheita": {
@@ -8617,36 +8716,45 @@
        "sustenta": [
         "tecnica"
        ]
+      },
+      {
+       "titulo": "RHS — guia da cultura / alimentação e cobertura do solo",
+       "url": "https://www.rhs.org.uk/fruit/olives/grow-your-own",
+       "seccao": "Growing guide; feeding and/or mulching",
+       "consultado": "2026-12-18",
+       "sustenta": [
+        "tecnica"
+       ]
       }
      ],
-     "nota": "A fonte é uma orientação para o grupo, não uma prescrição de dose para esta espécie. Mantêm-se por validar a necessidade, a dose e a análise de solo da parcela."
+     "nota": "Documentação mais específica da cultura acrescentada à fonte geral. Valida apenas a técnica genérica de gestão da fertilidade/cobertura do solo, NÃO a necessidade concreta de adubo, doses, calendário nem todos os pormenores do texto herdado. Exige análise do solo e verificação das condições de Sardoura."
     },
     "floracao": {
-     "estado": "provisorio",
+     "estado": "parcial",
      "data_revisao": "2026-12-18",
      "alcance": {
       "verificado": [
-       "identificacao"
+       "texto"
       ],
       "por_rever": [
-       "texto"
+       "meses"
       ]
      },
      "fontes": [
       {
-       "titulo": "RHS — olives",
-       "url": "https://www.rhs.org.uk/fruit/olives/grow-your-own",
-       "seccao": "Plant profile / descrição e época de floração — requer consulta específica",
-       "consultado": "2026-12-17",
+       "titulo": "Perfil botânico/guia de cultivo — Olea europaea",
+       "url": "https://www.rhs.org.uk/plants/olives/how-to-grow-olives",
+       "seccao": "Fenologia geral, período ou características reprodutivas (não valida todos os pormenores por cultivar)",
+       "consultado": "2026-12-18",
        "sustenta": [
-        "identificacao"
+        "texto"
        ]
       }
      ],
-     "nota": "Referência de época/classe botânica sem comprovação da data ou da duração da floração em Sardoura; o texto herdado não foi alterado. A referência específica provém da v97; não se presume que tenha validado este campo.",
+     "nota": "Fonte dedicada ao táxon ou à cultura. Só sustenta a descrição fenológica geral; pormenores não expressos na fonte, cultivares, duração e datas locais exigem confirmação separada. A fonte não converte esta ficha em calendário validado para Sardoura.",
      "adaptacao_local": {
       "estado": "provisoria",
-      "nota": "Não há observações fenológicas datadas nesta parcela de Sardoura; a época pode variar com o ano e a cultivar."
+      "nota": "A fenologia na parcela depende de cultivar, exposição, altitude e ano; registar observações datadas antes de usar como previsão local."
      }
     },
     "colheita": {
@@ -10315,31 +10423,31 @@
      "nota": "A fonte é uma orientação para o grupo, não uma prescrição de dose para esta espécie. Mantêm-se por validar a necessidade, a dose e a análise de solo da parcela."
     },
     "floracao": {
-     "estado": "provisorio",
+     "estado": "parcial",
      "data_revisao": "2026-12-18",
      "alcance": {
       "verificado": [
-       "identificacao"
+       "texto"
       ],
       "por_rever": [
-       "texto"
+       "meses"
       ]
      },
      "fontes": [
       {
-       "titulo": "www.rhs.org.uk — punica-granatum/details",
+       "titulo": "Perfil botânico/guia de cultivo — Punica granatum",
        "url": "https://www.rhs.org.uk/plants/14189/punica-granatum/details",
-       "seccao": "Plant profile / descrição e época de floração — requer consulta específica",
-       "consultado": "2026-12-17",
+       "seccao": "Fenologia geral, período ou características reprodutivas (não valida todos os pormenores por cultivar)",
+       "consultado": "2026-12-18",
        "sustenta": [
-        "identificacao"
+        "texto"
        ]
       }
      ],
-     "nota": "Referência de época/classe botânica sem comprovação da data ou da duração da floração em Sardoura; o texto herdado não foi alterado. A referência específica provém da v97; não se presume que tenha validado este campo.",
+     "nota": "Fonte dedicada ao táxon ou à cultura. Só sustenta a descrição fenológica geral; pormenores não expressos na fonte, cultivares, duração e datas locais exigem confirmação separada. A fonte não converte esta ficha em calendário validado para Sardoura.",
      "adaptacao_local": {
       "estado": "provisoria",
-      "nota": "Não há observações fenológicas datadas nesta parcela de Sardoura; a época pode variar com o ano e a cultivar."
+      "nota": "A fenologia na parcela depende de cultivar, exposição, altitude e ano; registar observações datadas antes de usar como previsão local."
      }
     },
     "colheita": {
@@ -10718,36 +10826,45 @@
        "sustenta": [
         "tecnica"
        ]
+      },
+      {
+       "titulo": "RHS — guia da cultura / alimentação e cobertura do solo",
+       "url": "https://www.rhs.org.uk/fruit/raspberries/grow-your-own",
+       "seccao": "Growing guide; feeding and/or mulching",
+       "consultado": "2026-12-18",
+       "sustenta": [
+        "tecnica"
+       ]
       }
      ],
-     "nota": "A fonte é uma orientação para o grupo, não uma prescrição de dose para esta espécie. Mantêm-se por validar a necessidade, a dose e a análise de solo da parcela."
+     "nota": "Documentação mais específica da cultura acrescentada à fonte geral. Valida apenas a técnica genérica de gestão da fertilidade/cobertura do solo, NÃO a necessidade concreta de adubo, doses, calendário nem todos os pormenores do texto herdado. Exige análise do solo e verificação das condições de Sardoura."
     },
     "floracao": {
-     "estado": "provisorio",
+     "estado": "parcial",
      "data_revisao": "2026-12-18",
      "alcance": {
       "verificado": [
-       "identificacao"
+       "texto"
       ],
       "por_rever": [
-       "texto"
+       "meses"
       ]
      },
      "fontes": [
       {
-       "titulo": "RHS — How to grow raspberries",
+       "titulo": "Perfil botânico/guia de cultivo — Rubus idaeus",
        "url": "https://www.rhs.org.uk/fruit/raspberries/grow-your-own",
-       "seccao": "Plant profile / descrição e época de floração — requer consulta específica",
-       "consultado": "2026-11-20",
+       "seccao": "Fenologia geral, período ou características reprodutivas (não valida todos os pormenores por cultivar)",
+       "consultado": "2026-12-18",
        "sustenta": [
-        "identificacao"
+        "texto"
        ]
       }
      ],
-     "nota": "Referência de época/classe botânica sem comprovação da data ou da duração da floração em Sardoura; o texto herdado não foi alterado. A referência específica provém da v97; não se presume que tenha validado este campo.",
+     "nota": "Fonte dedicada ao táxon ou à cultura. Só sustenta a descrição fenológica geral; pormenores não expressos na fonte, cultivares, duração e datas locais exigem confirmação separada. A fonte não converte esta ficha em calendário validado para Sardoura.",
      "adaptacao_local": {
       "estado": "provisoria",
-      "nota": "Não há observações fenológicas datadas nesta parcela de Sardoura; a época pode variar com o ano e a cultivar."
+      "nota": "A fenologia na parcela depende de cultivar, exposição, altitude e ano; registar observações datadas antes de usar como previsão local."
      }
     },
     "colheita": {
@@ -11105,31 +11222,31 @@
      "nota": "A fonte é uma orientação para o grupo, não uma prescrição de dose para esta espécie. Mantêm-se por validar a necessidade, a dose e a análise de solo da parcela."
     },
     "floracao": {
-     "estado": "provisorio",
+     "estado": "parcial",
      "data_revisao": "2026-12-18",
      "alcance": {
       "verificado": [
-       "identificacao"
+       "texto"
       ],
       "por_rever": [
-       "texto"
+       "meses"
       ]
      },
      "fontes": [
       {
-       "titulo": "RHS — Redcurrants and whitecurrants: pruning and training",
-       "url": "https://www.rhs.org.uk/fruit/redcurrants/redcurrant-pruning-and-training",
-       "seccao": "Plant profile / descrição e época de floração — requer consulta específica",
-       "consultado": "2026-11-20",
+       "titulo": "Perfil botânico/guia de cultivo — Ribes rubrum",
+       "url": "https://www.rhs.org.uk/fruit/redcurrants/grow-your-own",
+       "seccao": "Fenologia geral, período ou características reprodutivas (não valida todos os pormenores por cultivar)",
+       "consultado": "2026-12-18",
        "sustenta": [
-        "identificacao"
+        "texto"
        ]
       }
      ],
-     "nota": "Referência de época/classe botânica sem comprovação da data ou da duração da floração em Sardoura; o texto herdado não foi alterado. A referência específica provém da v97; não se presume que tenha validado este campo.",
+     "nota": "Fonte dedicada ao táxon ou à cultura. Só sustenta a descrição fenológica geral; pormenores não expressos na fonte, cultivares, duração e datas locais exigem confirmação separada. A fonte não converte esta ficha em calendário validado para Sardoura.",
      "adaptacao_local": {
       "estado": "provisoria",
-      "nota": "Não há observações fenológicas datadas nesta parcela de Sardoura; a época pode variar com o ano e a cultivar."
+      "nota": "A fenologia na parcela depende de cultivar, exposição, altitude e ano; registar observações datadas antes de usar como previsão local."
      }
     },
     "colheita": {
@@ -11607,36 +11724,45 @@
        "sustenta": [
         "tecnica"
        ]
+      },
+      {
+       "titulo": "RHS — guia da cultura / alimentação e cobertura do solo",
+       "url": "https://www.rhs.org.uk/fruit/kiwi/grow-your-own",
+       "seccao": "Growing guide; feeding and/or mulching",
+       "consultado": "2026-12-18",
+       "sustenta": [
+        "tecnica"
+       ]
       }
      ],
-     "nota": "A fonte é uma orientação para o grupo, não uma prescrição de dose para esta espécie. Mantêm-se por validar a necessidade, a dose e a análise de solo da parcela."
+     "nota": "Documentação mais específica da cultura acrescentada à fonte geral. Valida apenas a técnica genérica de gestão da fertilidade/cobertura do solo, NÃO a necessidade concreta de adubo, doses, calendário nem todos os pormenores do texto herdado. Exige análise do solo e verificação das condições de Sardoura."
     },
     "floracao": {
-     "estado": "provisorio",
+     "estado": "parcial",
      "data_revisao": "2026-12-18",
      "alcance": {
       "verificado": [
-       "identificacao"
+       "texto"
       ],
       "por_rever": [
-       "texto"
+       "meses"
       ]
      },
      "fontes": [
       {
-       "titulo": "RHS — kiwi",
+       "titulo": "Perfil botânico/guia de cultivo — Actinidia deliciosa",
        "url": "https://www.rhs.org.uk/fruit/kiwi/grow-your-own",
-       "seccao": "Plant profile / descrição e época de floração — requer consulta específica",
-       "consultado": "2026-12-17",
+       "seccao": "Fenologia geral, período ou características reprodutivas (não valida todos os pormenores por cultivar)",
+       "consultado": "2026-12-18",
        "sustenta": [
-        "identificacao"
+        "texto"
        ]
       }
      ],
-     "nota": "Referência de época/classe botânica sem comprovação da data ou da duração da floração em Sardoura; o texto herdado não foi alterado. A referência específica provém da v97; não se presume que tenha validado este campo.",
+     "nota": "Fonte dedicada ao táxon ou à cultura. Só sustenta a descrição fenológica geral; pormenores não expressos na fonte, cultivares, duração e datas locais exigem confirmação separada. A fonte não converte esta ficha em calendário validado para Sardoura.",
      "adaptacao_local": {
       "estado": "provisoria",
-      "nota": "Não há observações fenológicas datadas nesta parcela de Sardoura; a época pode variar com o ano e a cultivar."
+      "nota": "A fenologia na parcela depende de cultivar, exposição, altitude e ano; registar observações datadas antes de usar como previsão local."
      }
     },
     "colheita": {
@@ -11973,36 +12099,45 @@
        "sustenta": [
         "tecnica"
        ]
+      },
+      {
+       "titulo": "RHS — guia da cultura / alimentação e cobertura do solo",
+       "url": "https://www.rhs.org.uk/fruit/blueberries/grow-your-own",
+       "seccao": "Growing guide; feeding and/or mulching",
+       "consultado": "2026-12-18",
+       "sustenta": [
+        "tecnica"
+       ]
       }
      ],
-     "nota": "A fonte é uma orientação para o grupo, não uma prescrição de dose para esta espécie. Mantêm-se por validar a necessidade, a dose e a análise de solo da parcela."
+     "nota": "Documentação mais específica da cultura acrescentada à fonte geral. Valida apenas a técnica genérica de gestão da fertilidade/cobertura do solo, NÃO a necessidade concreta de adubo, doses, calendário nem todos os pormenores do texto herdado. Exige análise do solo e verificação das condições de Sardoura."
     },
     "floracao": {
-     "estado": "provisorio",
+     "estado": "parcial",
      "data_revisao": "2026-12-18",
      "alcance": {
       "verificado": [
-       "identificacao"
+       "texto"
       ],
       "por_rever": [
-       "texto"
+       "meses"
       ]
      },
      "fontes": [
       {
-       "titulo": "RHS — How to grow blueberries",
+       "titulo": "Perfil botânico/guia de cultivo — Vaccinium corymbosum",
        "url": "https://www.rhs.org.uk/fruit/blueberries/grow-your-own",
-       "seccao": "Plant profile / descrição e época de floração — requer consulta específica",
-       "consultado": "2026-11-20",
+       "seccao": "Fenologia geral, período ou características reprodutivas (não valida todos os pormenores por cultivar)",
+       "consultado": "2026-12-18",
        "sustenta": [
-        "identificacao"
+        "texto"
        ]
       }
      ],
-     "nota": "Referência de época/classe botânica sem comprovação da data ou da duração da floração em Sardoura; o texto herdado não foi alterado. A referência específica provém da v97; não se presume que tenha validado este campo.",
+     "nota": "Fonte dedicada ao táxon ou à cultura. Só sustenta a descrição fenológica geral; pormenores não expressos na fonte, cultivares, duração e datas locais exigem confirmação separada. A fonte não converte esta ficha em calendário validado para Sardoura.",
      "adaptacao_local": {
       "estado": "provisoria",
-      "nota": "Não há observações fenológicas datadas nesta parcela de Sardoura; a época pode variar com o ano e a cultivar."
+      "nota": "A fenologia na parcela depende de cultivar, exposição, altitude e ano; registar observações datadas antes de usar como previsão local."
      }
     },
     "colheita": {
@@ -12294,36 +12429,45 @@
        "sustenta": [
         "tecnica"
        ]
+      },
+      {
+       "titulo": "RHS — guia da cultura / alimentação e cobertura do solo",
+       "url": "https://www.rhs.org.uk/fruit/strawberries/grow-your-own",
+       "seccao": "Growing guide; feeding and/or mulching",
+       "consultado": "2026-12-18",
+       "sustenta": [
+        "tecnica"
+       ]
       }
      ],
-     "nota": "A fonte é uma orientação para o grupo, não uma prescrição de dose para esta espécie. Mantêm-se por validar a necessidade, a dose e a análise de solo da parcela."
+     "nota": "Documentação mais específica da cultura acrescentada à fonte geral. Valida apenas a técnica genérica de gestão da fertilidade/cobertura do solo, NÃO a necessidade concreta de adubo, doses, calendário nem todos os pormenores do texto herdado. Exige análise do solo e verificação das condições de Sardoura."
     },
     "floracao": {
-     "estado": "provisorio",
+     "estado": "parcial",
      "data_revisao": "2026-12-18",
      "alcance": {
       "verificado": [
-       "identificacao"
+       "texto"
       ],
       "por_rever": [
-       "texto"
+       "meses"
       ]
      },
      "fontes": [
       {
-       "titulo": "RHS — strawberries",
+       "titulo": "Perfil botânico/guia de cultivo — Fragaria × ananassa",
        "url": "https://www.rhs.org.uk/fruit/strawberries/grow-your-own",
-       "seccao": "Plant profile / descrição e época de floração — requer consulta específica",
-       "consultado": "2026-12-17",
+       "seccao": "Fenologia geral, período ou características reprodutivas (não valida todos os pormenores por cultivar)",
+       "consultado": "2026-12-18",
        "sustenta": [
-        "identificacao"
+        "texto"
        ]
       }
      ],
-     "nota": "Referência de época/classe botânica sem comprovação da data ou da duração da floração em Sardoura; o texto herdado não foi alterado. A referência específica provém da v97; não se presume que tenha validado este campo.",
+     "nota": "Fonte dedicada ao táxon ou à cultura. Só sustenta a descrição fenológica geral; pormenores não expressos na fonte, cultivares, duração e datas locais exigem confirmação separada. A fonte não converte esta ficha em calendário validado para Sardoura.",
      "adaptacao_local": {
       "estado": "provisoria",
-      "nota": "Não há observações fenológicas datadas nesta parcela de Sardoura; a época pode variar com o ano e a cultivar."
+      "nota": "A fenologia na parcela depende de cultivar, exposição, altitude e ano; registar observações datadas antes de usar como previsão local."
      }
     },
     "colheita": {
@@ -12760,9 +12904,18 @@
        "sustenta": [
         "tecnica"
        ]
+      },
+      {
+       "titulo": "RHS — guia da cultura / alimentação e cobertura do solo",
+       "url": "https://www.rhs.org.uk/fruit/grapes/grow-your-own",
+       "seccao": "Growing guide; feeding and/or mulching",
+       "consultado": "2026-12-18",
+       "sustenta": [
+        "tecnica"
+       ]
       }
      ],
-     "nota": "A fonte é uma orientação para o grupo, não uma prescrição de dose para esta espécie. Mantêm-se por validar a necessidade, a dose e a análise de solo da parcela."
+     "nota": "Documentação mais específica da cultura acrescentada à fonte geral. Valida apenas a técnica genérica de gestão da fertilidade/cobertura do solo, NÃO a necessidade concreta de adubo, doses, calendário nem todos os pormenores do texto herdado. Exige análise do solo e verificação das condições de Sardoura."
     },
     "floracao": {
      "estado": "parcial",
@@ -13222,9 +13375,18 @@
        "sustenta": [
         "tecnica"
        ]
+      },
+      {
+       "titulo": "RHS — guia da cultura / alimentação e cobertura do solo",
+       "url": "https://www.rhs.org.uk/fruit/grapes/grow-your-own",
+       "seccao": "Growing guide; feeding and/or mulching",
+       "consultado": "2026-12-18",
+       "sustenta": [
+        "tecnica"
+       ]
       }
      ],
-     "nota": "A fonte é uma orientação para o grupo, não uma prescrição de dose para esta espécie. Mantêm-se por validar a necessidade, a dose e a análise de solo da parcela."
+     "nota": "Documentação mais específica da cultura acrescentada à fonte geral. Valida apenas a técnica genérica de gestão da fertilidade/cobertura do solo, NÃO a necessidade concreta de adubo, doses, calendário nem todos os pormenores do texto herdado. Exige análise do solo e verificação das condições de Sardoura."
     },
     "floracao": {
      "estado": "parcial",
@@ -14215,31 +14377,31 @@
      "nota": "A fonte é uma orientação para o grupo, não uma prescrição de dose para esta espécie. Mantêm-se por validar a necessidade, a dose e a análise de solo da parcela."
     },
     "floracao": {
-     "estado": "provisorio",
+     "estado": "parcial",
      "data_revisao": "2026-12-18",
      "alcance": {
       "verificado": [
-       "identificacao"
+       "texto"
       ],
       "por_rever": [
-       "texto"
+       "meses"
       ]
      },
      "fontes": [
       {
-       "titulo": "RHS — Lavandula angustifolia",
+       "titulo": "Perfil botânico/guia de cultivo — Lavandula spp.",
        "url": "https://www.rhs.org.uk/plants/91398/lavandula-angustifolia/details",
-       "seccao": "Plant profile / descrição e época de floração — requer consulta específica",
-       "consultado": "2026-11-20",
+       "seccao": "Fenologia geral, período ou características reprodutivas (não valida todos os pormenores por cultivar)",
+       "consultado": "2026-12-18",
        "sustenta": [
-        "identificacao"
+        "texto"
        ]
       }
      ],
-     "nota": "Referência de época/classe botânica sem comprovação da data ou da duração da floração em Sardoura; o texto herdado não foi alterado. A referência específica provém da v97; não se presume que tenha validado este campo.",
+     "nota": "Fonte dedicada ao táxon ou à cultura. Só sustenta a descrição fenológica geral; pormenores não expressos na fonte, cultivares, duração e datas locais exigem confirmação separada. A fonte não converte esta ficha em calendário validado para Sardoura.",
      "adaptacao_local": {
       "estado": "provisoria",
-      "nota": "Não há observações fenológicas datadas nesta parcela de Sardoura; a época pode variar com o ano e a cultivar."
+      "nota": "A fenologia na parcela depende de cultivar, exposição, altitude e ano; registar observações datadas antes de usar como previsão local."
      }
     }
    }
@@ -15965,31 +16127,31 @@
      "nota": "A fonte é uma orientação para o grupo, não uma prescrição de dose para esta espécie. Mantêm-se por validar a necessidade, a dose e a análise de solo da parcela."
     },
     "floracao": {
-     "estado": "provisorio",
+     "estado": "parcial",
      "data_revisao": "2026-12-18",
      "alcance": {
       "verificado": [
-       "identificacao"
+       "texto"
       ],
       "por_rever": [
-       "texto"
+       "meses"
       ]
      },
      "fontes": [
       {
-       "titulo": "www.rhs.org.uk — alnus-glutinosa/details",
+       "titulo": "Perfil botânico/guia de cultivo — Alnus glutinosa",
        "url": "https://www.rhs.org.uk/plants/897/alnus-glutinosa/details",
-       "seccao": "Plant profile / descrição e época de floração — requer consulta específica",
-       "consultado": "2026-12-17",
+       "seccao": "Fenologia geral, período ou características reprodutivas (não valida todos os pormenores por cultivar)",
+       "consultado": "2026-12-18",
        "sustenta": [
-        "identificacao"
+        "texto"
        ]
       }
      ],
-     "nota": "Referência de época/classe botânica sem comprovação da data ou da duração da floração em Sardoura; o texto herdado não foi alterado. A referência específica provém da v97; não se presume que tenha validado este campo.",
+     "nota": "Fonte dedicada ao táxon ou à cultura. Só sustenta a descrição fenológica geral; pormenores não expressos na fonte, cultivares, duração e datas locais exigem confirmação separada. A fonte não converte esta ficha em calendário validado para Sardoura.",
      "adaptacao_local": {
       "estado": "provisoria",
-      "nota": "Não há observações fenológicas datadas nesta parcela de Sardoura; a época pode variar com o ano e a cultivar."
+      "nota": "A fenologia na parcela depende de cultivar, exposição, altitude e ano; registar observações datadas antes de usar como previsão local."
      }
     },
     "autoctone": {
@@ -16338,31 +16500,31 @@
      "nota": "A fonte é uma orientação para o grupo, não uma prescrição de dose para esta espécie. Mantêm-se por validar a necessidade, a dose e a análise de solo da parcela."
     },
     "floracao": {
-     "estado": "provisorio",
+     "estado": "parcial",
      "data_revisao": "2026-12-18",
      "alcance": {
       "verificado": [
-       "identificacao"
+       "texto"
       ],
       "por_rever": [
-       "texto"
+       "meses"
       ]
      },
      "fontes": [
       {
-       "titulo": "www.rhs.org.uk — parrotia-persica/details",
+       "titulo": "Perfil botânico/guia de cultivo — Parrotia persica",
        "url": "https://www.rhs.org.uk/plants/12341/parrotia-persica/details",
-       "seccao": "Plant profile / descrição e época de floração — requer consulta específica",
-       "consultado": "2026-12-17",
+       "seccao": "Fenologia geral, período ou características reprodutivas (não valida todos os pormenores por cultivar)",
+       "consultado": "2026-12-18",
        "sustenta": [
-        "identificacao"
+        "texto"
        ]
       }
      ],
-     "nota": "Referência de época/classe botânica sem comprovação da data ou da duração da floração em Sardoura; o texto herdado não foi alterado. A referência específica provém da v97; não se presume que tenha validado este campo.",
+     "nota": "Fonte dedicada ao táxon ou à cultura. Só sustenta a descrição fenológica geral; pormenores não expressos na fonte, cultivares, duração e datas locais exigem confirmação separada. A fonte não converte esta ficha em calendário validado para Sardoura.",
      "adaptacao_local": {
       "estado": "provisoria",
-      "nota": "Não há observações fenológicas datadas nesta parcela de Sardoura; a época pode variar com o ano e a cultivar."
+      "nota": "A fenologia na parcela depende de cultivar, exposição, altitude e ano; registar observações datadas antes de usar como previsão local."
      }
     }
    }
@@ -17500,31 +17662,31 @@
      "nota": "A fonte é uma orientação para o grupo, não uma prescrição de dose para esta espécie. Mantêm-se por validar a necessidade, a dose e a análise de solo da parcela."
     },
     "floracao": {
-     "estado": "provisorio",
+     "estado": "parcial",
      "data_revisao": "2026-12-18",
      "alcance": {
       "verificado": [
-       "identificacao"
+       "texto"
       ],
       "por_rever": [
-       "texto"
+       "meses"
       ]
      },
      "fontes": [
       {
-       "titulo": "RHS — Grafting ornamental plants and fruit trees",
-       "url": "https://www.rhs.org.uk/fruit/fruit-trees/grafting-ornamental",
-       "seccao": "Plant profile / descrição e época de floração — requer consulta específica",
-       "consultado": "2026-11-23",
+       "titulo": "Perfil botânico/guia de cultivo — Acer palmatum",
+       "url": "https://www.rhs.org.uk/plants/225/acer-palmatum/details",
+       "seccao": "Fenologia geral, período ou características reprodutivas (não valida todos os pormenores por cultivar)",
+       "consultado": "2026-12-18",
        "sustenta": [
-        "identificacao"
+        "texto"
        ]
       }
      ],
-     "nota": "Referência de época/classe botânica sem comprovação da data ou da duração da floração em Sardoura; o texto herdado não foi alterado. A referência específica provém da v97; não se presume que tenha validado este campo.",
+     "nota": "Fonte dedicada ao táxon ou à cultura. Só sustenta a descrição fenológica geral; pormenores não expressos na fonte, cultivares, duração e datas locais exigem confirmação separada. A fonte não converte esta ficha em calendário validado para Sardoura.",
      "adaptacao_local": {
       "estado": "provisoria",
-      "nota": "Não há observações fenológicas datadas nesta parcela de Sardoura; a época pode variar com o ano e a cultivar."
+      "nota": "A fenologia na parcela depende de cultivar, exposição, altitude e ano; registar observações datadas antes de usar como previsão local."
      }
     }
    }
@@ -18253,31 +18415,31 @@
      "nota": "A fonte é uma orientação para o grupo, não uma prescrição de dose para esta espécie. Mantêm-se por validar a necessidade, a dose e a análise de solo da parcela."
     },
     "floracao": {
-     "estado": "provisorio",
+     "estado": "parcial",
      "data_revisao": "2026-12-18",
      "alcance": {
       "verificado": [
-       "identificacao"
+       "texto"
       ],
       "por_rever": [
-       "texto"
+       "meses"
       ]
      },
      "fontes": [
       {
-       "titulo": "www.rhs.org.uk — quercus-palustris/details",
+       "titulo": "Perfil botânico/guia de cultivo — Quercus palustris",
        "url": "https://www.rhs.org.uk/plants/14279/quercus-palustris/details",
-       "seccao": "Plant profile / descrição e época de floração — requer consulta específica",
-       "consultado": "2026-12-17",
+       "seccao": "Fenologia geral, período ou características reprodutivas (não valida todos os pormenores por cultivar)",
+       "consultado": "2026-12-18",
        "sustenta": [
-        "identificacao"
+        "texto"
        ]
       }
      ],
-     "nota": "Referência de época/classe botânica sem comprovação da data ou da duração da floração em Sardoura; o texto herdado não foi alterado. A referência específica provém da v97; não se presume que tenha validado este campo.",
+     "nota": "Fonte dedicada ao táxon ou à cultura. Só sustenta a descrição fenológica geral; pormenores não expressos na fonte, cultivares, duração e datas locais exigem confirmação separada. A fonte não converte esta ficha em calendário validado para Sardoura.",
      "adaptacao_local": {
       "estado": "provisoria",
-      "nota": "Não há observações fenológicas datadas nesta parcela de Sardoura; a época pode variar com o ano e a cultivar."
+      "nota": "A fenologia na parcela depende de cultivar, exposição, altitude e ano; registar observações datadas antes de usar como previsão local."
      }
     }
    }
@@ -18596,31 +18758,31 @@
      "nota": "A fonte é uma orientação para o grupo, não uma prescrição de dose para esta espécie. Mantêm-se por validar a necessidade, a dose e a análise de solo da parcela."
     },
     "floracao": {
-     "estado": "provisorio",
+     "estado": "parcial",
      "data_revisao": "2026-12-18",
      "alcance": {
       "verificado": [
-       "identificacao"
+       "texto"
       ],
       "por_rever": [
-       "texto"
+       "meses"
       ]
      },
      "fontes": [
       {
-       "titulo": "www.rhs.org.uk — quercus-pyrenaica/details",
+       "titulo": "Perfil botânico/guia de cultivo — Quercus pyrenaica",
        "url": "https://www.rhs.org.uk/plants/14290/quercus-pyrenaica/details",
-       "seccao": "Plant profile / descrição e época de floração — requer consulta específica",
-       "consultado": "2026-12-17",
+       "seccao": "Fenologia geral, período ou características reprodutivas (não valida todos os pormenores por cultivar)",
+       "consultado": "2026-12-18",
        "sustenta": [
-        "identificacao"
+        "texto"
        ]
       }
      ],
-     "nota": "Referência de época/classe botânica sem comprovação da data ou da duração da floração em Sardoura; o texto herdado não foi alterado. A referência específica provém da v97; não se presume que tenha validado este campo.",
+     "nota": "Fonte dedicada ao táxon ou à cultura. Só sustenta a descrição fenológica geral; pormenores não expressos na fonte, cultivares, duração e datas locais exigem confirmação separada. A fonte não converte esta ficha em calendário validado para Sardoura.",
      "adaptacao_local": {
       "estado": "provisoria",
-      "nota": "Não há observações fenológicas datadas nesta parcela de Sardoura; a época pode variar com o ano e a cultivar."
+      "nota": "A fenologia na parcela depende de cultivar, exposição, altitude e ano; registar observações datadas antes de usar como previsão local."
      }
     },
     "autoctone": {
@@ -18957,31 +19119,31 @@
      "nota": "A fonte é uma orientação para o grupo, não uma prescrição de dose para esta espécie. Mantêm-se por validar a necessidade, a dose e a análise de solo da parcela."
     },
     "floracao": {
-     "estado": "provisorio",
+     "estado": "parcial",
      "data_revisao": "2026-12-18",
      "alcance": {
       "verificado": [
-       "identificacao"
+       "texto"
       ],
       "por_rever": [
-       "texto"
+       "meses"
       ]
      },
      "fontes": [
       {
-       "titulo": "www.rhs.org.uk — prunus-avium/details",
+       "titulo": "Perfil botânico/guia de cultivo — Prunus avium (silvestre)",
        "url": "https://www.rhs.org.uk/plants/13950/prunus-avium/details",
-       "seccao": "Plant profile / descrição e época de floração — requer consulta específica",
-       "consultado": "2026-12-17",
+       "seccao": "Fenologia geral, período ou características reprodutivas (não valida todos os pormenores por cultivar)",
+       "consultado": "2026-12-18",
        "sustenta": [
-        "identificacao"
+        "texto"
        ]
       }
      ],
-     "nota": "Referência de época/classe botânica sem comprovação da data ou da duração da floração em Sardoura; o texto herdado não foi alterado. A referência específica provém da v97; não se presume que tenha validado este campo.",
+     "nota": "Fonte dedicada ao táxon ou à cultura. Só sustenta a descrição fenológica geral; pormenores não expressos na fonte, cultivares, duração e datas locais exigem confirmação separada. A fonte não converte esta ficha em calendário validado para Sardoura.",
      "adaptacao_local": {
       "estado": "provisoria",
-      "nota": "Não há observações fenológicas datadas nesta parcela de Sardoura; a época pode variar com o ano e a cultivar."
+      "nota": "A fenologia na parcela depende de cultivar, exposição, altitude e ano; registar observações datadas antes de usar como previsão local."
      }
     }
    }
@@ -19361,31 +19523,31 @@
      "nota": "A fonte é uma orientação para o grupo, não uma prescrição de dose para esta espécie. Mantêm-se por validar a necessidade, a dose e a análise de solo da parcela."
     },
     "floracao": {
-     "estado": "provisorio",
+     "estado": "parcial",
      "data_revisao": "2026-12-18",
      "alcance": {
       "verificado": [
-       "identificacao"
+       "texto"
       ],
       "por_rever": [
-       "texto"
+       "meses"
       ]
      },
      "fontes": [
       {
-       "titulo": "RHS — Prunus serrulata 'Kanzan'",
-       "url": "https://www.rhs.org.uk/plants/151367/prunus-serrulata-kanzan/details",
-       "seccao": "Plant profile / descrição e época de floração — requer consulta específica",
-       "consultado": "2026-11-23",
+       "titulo": "Perfil botânico/guia de cultivo — Prunus serrulata",
+       "url": "https://www.rhs.org.uk/plants/14026/prunus-serrulata-d/details",
+       "seccao": "Fenologia geral, período ou características reprodutivas (não valida todos os pormenores por cultivar)",
+       "consultado": "2026-12-18",
        "sustenta": [
-        "identificacao"
+        "texto"
        ]
       }
      ],
-     "nota": "Referência de época/classe botânica sem comprovação da data ou da duração da floração em Sardoura; o texto herdado não foi alterado. A referência específica provém da v97; não se presume que tenha validado este campo.",
+     "nota": "Fonte dedicada ao táxon ou à cultura. Só sustenta a descrição fenológica geral; pormenores não expressos na fonte, cultivares, duração e datas locais exigem confirmação separada. A fonte não converte esta ficha em calendário validado para Sardoura.",
      "adaptacao_local": {
       "estado": "provisoria",
-      "nota": "Não há observações fenológicas datadas nesta parcela de Sardoura; a época pode variar com o ano e a cultivar."
+      "nota": "A fenologia na parcela depende de cultivar, exposição, altitude e ano; registar observações datadas antes de usar como previsão local."
      }
     }
    }
@@ -19777,31 +19939,31 @@
      "nota": "A fonte é uma orientação para o grupo, não uma prescrição de dose para esta espécie. Mantêm-se por validar a necessidade, a dose e a análise de solo da parcela."
     },
     "floracao": {
-     "estado": "provisorio",
+     "estado": "parcial",
      "data_revisao": "2026-12-18",
      "alcance": {
       "verificado": [
-       "identificacao"
+       "texto"
       ],
       "por_rever": [
-       "texto"
+       "meses"
       ]
      },
      "fontes": [
       {
-       "titulo": "www.rhs.org.uk — populus-nigra/details",
+       "titulo": "Perfil botânico/guia de cultivo — Populus spp.",
        "url": "https://www.rhs.org.uk/plants/13512/populus-nigra/details",
-       "seccao": "Plant profile / descrição e época de floração — requer consulta específica",
-       "consultado": "2026-12-17",
+       "seccao": "Fenologia geral, período ou características reprodutivas (não valida todos os pormenores por cultivar)",
+       "consultado": "2026-12-18",
        "sustenta": [
-        "identificacao"
+        "texto"
        ]
       }
      ],
-     "nota": "Referência de época/classe botânica sem comprovação da data ou da duração da floração em Sardoura; o texto herdado não foi alterado. A referência específica provém da v97; não se presume que tenha validado este campo.",
+     "nota": "Fonte dedicada ao táxon ou à cultura. Só sustenta a descrição fenológica geral; pormenores não expressos na fonte, cultivares, duração e datas locais exigem confirmação separada. A fonte não converte esta ficha em calendário validado para Sardoura.",
      "adaptacao_local": {
       "estado": "provisoria",
-      "nota": "Não há observações fenológicas datadas nesta parcela de Sardoura; a época pode variar com o ano e a cultivar."
+      "nota": "A fenologia na parcela depende de cultivar, exposição, altitude e ano; registar observações datadas antes de usar como previsão local."
      }
     }
    }
@@ -20129,31 +20291,31 @@
      "nota": "A fonte é uma orientação para o grupo, não uma prescrição de dose para esta espécie. Mantêm-se por validar a necessidade, a dose e a análise de solo da parcela."
     },
     "floracao": {
-     "estado": "provisorio",
+     "estado": "parcial",
      "data_revisao": "2026-12-18",
      "alcance": {
       "verificado": [
-       "identificacao"
+       "texto"
       ],
       "por_rever": [
-       "texto"
+       "meses"
       ]
      },
      "fontes": [
       {
-       "titulo": "www.rhs.org.uk — cornus-kousa/details",
-       "url": "https://www.rhs.org.uk/plants/4391/cornus-kousa/details",
-       "seccao": "Plant profile / descrição e época de floração — requer consulta específica",
-       "consultado": "2026-12-17",
+       "titulo": "Perfil botânico/guia de cultivo — Cornus kousa",
+       "url": "https://www.rhs.org.uk/plants/horticulture-hub/national-plant-collections/cornus",
+       "seccao": "Fenologia geral, período ou características reprodutivas (não valida todos os pormenores por cultivar)",
+       "consultado": "2026-12-18",
        "sustenta": [
-        "identificacao"
+        "texto"
        ]
       }
      ],
-     "nota": "Referência de época/classe botânica sem comprovação da data ou da duração da floração em Sardoura; o texto herdado não foi alterado. A referência específica provém da v97; não se presume que tenha validado este campo.",
+     "nota": "Fonte dedicada ao táxon ou à cultura. Só sustenta a descrição fenológica geral; pormenores não expressos na fonte, cultivares, duração e datas locais exigem confirmação separada. A fonte não converte esta ficha em calendário validado para Sardoura.",
      "adaptacao_local": {
       "estado": "provisoria",
-      "nota": "Não há observações fenológicas datadas nesta parcela de Sardoura; a época pode variar com o ano e a cultivar."
+      "nota": "A fenologia na parcela depende de cultivar, exposição, altitude e ano; registar observações datadas antes de usar como previsão local."
      }
     }
    },
@@ -20465,31 +20627,31 @@
      "nota": "A fonte é uma orientação para o grupo, não uma prescrição de dose para esta espécie. Mantêm-se por validar a necessidade, a dose e a análise de solo da parcela."
     },
     "floracao": {
-     "estado": "provisorio",
+     "estado": "parcial",
      "data_revisao": "2026-12-18",
      "alcance": {
       "verificado": [
-       "identificacao"
+       "texto"
       ],
       "por_rever": [
-       "texto"
+       "meses"
       ]
      },
      "fontes": [
       {
-       "titulo": "www.rhs.org.uk — lagerstroemia-indica/details",
+       "titulo": "Perfil botânico/guia de cultivo — Lagerstroemia indica",
        "url": "https://www.rhs.org.uk/plants/100448/lagerstroemia-indica/details",
-       "seccao": "Plant profile / descrição e época de floração — requer consulta específica",
-       "consultado": "2026-12-17",
+       "seccao": "Fenologia geral, período ou características reprodutivas (não valida todos os pormenores por cultivar)",
+       "consultado": "2026-12-18",
        "sustenta": [
-        "identificacao"
+        "texto"
        ]
       }
      ],
-     "nota": "Referência de época/classe botânica sem comprovação da data ou da duração da floração em Sardoura; o texto herdado não foi alterado. A referência específica provém da v97; não se presume que tenha validado este campo.",
+     "nota": "Fonte dedicada ao táxon ou à cultura. Só sustenta a descrição fenológica geral; pormenores não expressos na fonte, cultivares, duração e datas locais exigem confirmação separada. A fonte não converte esta ficha em calendário validado para Sardoura.",
      "adaptacao_local": {
       "estado": "provisoria",
-      "nota": "Não há observações fenológicas datadas nesta parcela de Sardoura; a época pode variar com o ano e a cultivar."
+      "nota": "A fenologia na parcela depende de cultivar, exposição, altitude e ano; registar observações datadas antes de usar como previsão local."
      }
     }
    }
@@ -20826,31 +20988,31 @@
      "nota": "A fonte é uma orientação para o grupo, não uma prescrição de dose para esta espécie. Mantêm-se por validar a necessidade, a dose e a análise de solo da parcela."
     },
     "floracao": {
-     "estado": "provisorio",
+     "estado": "parcial",
      "data_revisao": "2026-12-18",
      "alcance": {
       "verificado": [
-       "identificacao"
+       "texto"
       ],
       "por_rever": [
-       "texto"
+       "meses"
       ]
      },
      "fontes": [
       {
-       "titulo": "RHS, Fraxinus angustifolia",
+       "titulo": "Perfil botânico/guia de cultivo — Fraxinus angustifolia",
        "url": "https://www.rhs.org.uk/plants/7300/fraxinus-angustifolia/details",
-       "seccao": "Plant profile / descrição e época de floração — requer consulta específica",
-       "consultado": "2026-12-16",
+       "seccao": "Fenologia geral, período ou características reprodutivas (não valida todos os pormenores por cultivar)",
+       "consultado": "2026-12-18",
        "sustenta": [
-        "identificacao"
+        "texto"
        ]
       }
      ],
-     "nota": "Referência de época/classe botânica sem comprovação da data ou da duração da floração em Sardoura; o texto herdado não foi alterado. A referência específica provém da v97; não se presume que tenha validado este campo.",
+     "nota": "Fonte dedicada ao táxon ou à cultura. Só sustenta a descrição fenológica geral; pormenores não expressos na fonte, cultivares, duração e datas locais exigem confirmação separada. A fonte não converte esta ficha em calendário validado para Sardoura.",
      "adaptacao_local": {
       "estado": "provisoria",
-      "nota": "Não há observações fenológicas datadas nesta parcela de Sardoura; a época pode variar com o ano e a cultivar."
+      "nota": "A fenologia na parcela depende de cultivar, exposição, altitude e ano; registar observações datadas antes de usar como previsão local."
      }
     },
     "autoctone": {
@@ -21246,31 +21408,31 @@
      "nota": "A fonte é uma orientação para o grupo, não uma prescrição de dose para esta espécie. Mantêm-se por validar a necessidade, a dose e a análise de solo da parcela."
     },
     "floracao": {
-     "estado": "provisorio",
+     "estado": "parcial",
      "data_revisao": "2026-12-18",
      "alcance": {
       "verificado": [
-       "identificacao"
+       "texto"
       ],
       "por_rever": [
-       "texto"
+       "meses"
       ]
      },
      "fontes": [
       {
-       "titulo": "plants.ces.ncsu.edu — Ginkgo biloba",
+       "titulo": "Perfil botânico/guia de cultivo — Ginkgo biloba",
        "url": "https://plants.ces.ncsu.edu/plants/ginkgo-biloba/",
-       "seccao": "Plant profile / descrição e época de floração — requer consulta específica",
-       "consultado": "2026-12-17",
+       "seccao": "Fenologia geral, período ou características reprodutivas (não valida todos os pormenores por cultivar)",
+       "consultado": "2026-12-18",
        "sustenta": [
-        "identificacao"
+        "texto"
        ]
       }
      ],
-     "nota": "Referência de época/classe botânica sem comprovação da data ou da duração da floração em Sardoura; o texto herdado não foi alterado. A referência específica provém da v97; não se presume que tenha validado este campo.",
+     "nota": "Fonte dedicada ao táxon ou à cultura. Só sustenta a descrição fenológica geral; pormenores não expressos na fonte, cultivares, duração e datas locais exigem confirmação separada. A fonte não converte esta ficha em calendário validado para Sardoura.",
      "adaptacao_local": {
       "estado": "provisoria",
-      "nota": "Não há observações fenológicas datadas nesta parcela de Sardoura; a época pode variar com o ano e a cultivar."
+      "nota": "A fenologia na parcela depende de cultivar, exposição, altitude e ano; registar observações datadas antes de usar como previsão local."
      }
     }
    },
@@ -21641,31 +21803,31 @@
      "nota": "A fonte é uma orientação para o grupo, não uma prescrição de dose para esta espécie. Mantêm-se por validar a necessidade, a dose e a análise de solo da parcela."
     },
     "floracao": {
-     "estado": "provisorio",
+     "estado": "parcial",
      "data_revisao": "2026-12-18",
      "alcance": {
       "verificado": [
-       "identificacao"
+       "texto"
       ],
       "por_rever": [
-       "texto"
+       "meses"
       ]
      },
      "fontes": [
       {
-       "titulo": "www.rhs.org.uk — liquidambar-styraciflua/details",
+       "titulo": "Perfil botânico/guia de cultivo — Liquidambar styraciflua",
        "url": "https://www.rhs.org.uk/plants/10334/liquidambar-styraciflua/details",
-       "seccao": "Plant profile / descrição e época de floração — requer consulta específica",
-       "consultado": "2026-12-17",
+       "seccao": "Fenologia geral, período ou características reprodutivas (não valida todos os pormenores por cultivar)",
+       "consultado": "2026-12-18",
        "sustenta": [
-        "identificacao"
+        "texto"
        ]
       }
      ],
-     "nota": "Referência de época/classe botânica sem comprovação da data ou da duração da floração em Sardoura; o texto herdado não foi alterado. A referência específica provém da v97; não se presume que tenha validado este campo.",
+     "nota": "Fonte dedicada ao táxon ou à cultura. Só sustenta a descrição fenológica geral; pormenores não expressos na fonte, cultivares, duração e datas locais exigem confirmação separada. A fonte não converte esta ficha em calendário validado para Sardoura.",
      "adaptacao_local": {
       "estado": "provisoria",
-      "nota": "Não há observações fenológicas datadas nesta parcela de Sardoura; a época pode variar com o ano e a cultivar."
+      "nota": "A fenologia na parcela depende de cultivar, exposição, altitude e ano; registar observações datadas antes de usar como previsão local."
      }
     }
    }
@@ -21999,31 +22161,31 @@
      "nota": "A fonte é uma orientação para o grupo, não uma prescrição de dose para esta espécie. Mantêm-se por validar a necessidade, a dose e a análise de solo da parcela."
     },
     "floracao": {
-     "estado": "provisorio",
+     "estado": "parcial",
      "data_revisao": "2026-12-18",
      "alcance": {
       "verificado": [
-       "identificacao"
+       "texto"
       ],
       "por_rever": [
-       "texto"
+       "meses"
       ]
      },
      "fontes": [
       {
-       "titulo": "www.rhs.org.uk — magnolia-grandiflora/details",
+       "titulo": "Perfil botânico/guia de cultivo — Magnolia grandiflora",
        "url": "https://www.rhs.org.uk/plants/10699/magnolia-grandiflora/details",
-       "seccao": "Plant profile / descrição e época de floração — requer consulta específica",
-       "consultado": "2026-12-17",
+       "seccao": "Fenologia geral, período ou características reprodutivas (não valida todos os pormenores por cultivar)",
+       "consultado": "2026-12-18",
        "sustenta": [
-        "identificacao"
+        "texto"
        ]
       }
      ],
-     "nota": "Referência de época/classe botânica sem comprovação da data ou da duração da floração em Sardoura; o texto herdado não foi alterado. A referência específica provém da v97; não se presume que tenha validado este campo.",
+     "nota": "Fonte dedicada ao táxon ou à cultura. Só sustenta a descrição fenológica geral; pormenores não expressos na fonte, cultivares, duração e datas locais exigem confirmação separada. A fonte não converte esta ficha em calendário validado para Sardoura.",
      "adaptacao_local": {
       "estado": "provisoria",
-      "nota": "Não há observações fenológicas datadas nesta parcela de Sardoura; a época pode variar com o ano e a cultivar."
+      "nota": "A fenologia na parcela depende de cultivar, exposição, altitude e ano; registar observações datadas antes de usar como previsão local."
      }
     }
    }
@@ -22320,31 +22482,31 @@
      "nota": "A fonte é uma orientação para o grupo, não uma prescrição de dose para esta espécie. Mantêm-se por validar a necessidade, a dose e a análise de solo da parcela."
     },
     "floracao": {
-     "estado": "provisorio",
+     "estado": "parcial",
      "data_revisao": "2026-12-18",
      "alcance": {
       "verificado": [
-       "identificacao"
+       "texto"
       ],
       "por_rever": [
-       "texto"
+       "meses"
       ]
      },
      "fontes": [
       {
-       "titulo": "www.rhs.org.uk — magnolia-stellata/details",
+       "titulo": "Perfil botânico/guia de cultivo — Magnolia stellata",
        "url": "https://www.rhs.org.uk/plants/10721/magnolia-stellata/details",
-       "seccao": "Plant profile / descrição e época de floração — requer consulta específica",
-       "consultado": "2026-12-17",
+       "seccao": "Fenologia geral, período ou características reprodutivas (não valida todos os pormenores por cultivar)",
+       "consultado": "2026-12-18",
        "sustenta": [
-        "identificacao"
+        "texto"
        ]
       }
      ],
-     "nota": "Referência de época/classe botânica sem comprovação da data ou da duração da floração em Sardoura; o texto herdado não foi alterado. A referência específica provém da v97; não se presume que tenha validado este campo.",
+     "nota": "Fonte dedicada ao táxon ou à cultura. Só sustenta a descrição fenológica geral; pormenores não expressos na fonte, cultivares, duração e datas locais exigem confirmação separada. A fonte não converte esta ficha em calendário validado para Sardoura.",
      "adaptacao_local": {
       "estado": "provisoria",
-      "nota": "Não há observações fenológicas datadas nesta parcela de Sardoura; a época pode variar com o ano e a cultivar."
+      "nota": "A fenologia na parcela depende de cultivar, exposição, altitude e ano; registar observações datadas antes de usar como previsão local."
      }
     }
    }
@@ -22670,31 +22832,31 @@
      "nota": "A fonte é uma orientação para o grupo, não uma prescrição de dose para esta espécie. Mantêm-se por validar a necessidade, a dose e a análise de solo da parcela."
     },
     "floracao": {
-     "estado": "provisorio",
+     "estado": "parcial",
      "data_revisao": "2026-12-18",
      "alcance": {
       "verificado": [
-       "identificacao"
+       "texto"
       ],
       "por_rever": [
-       "texto"
+       "meses"
       ]
      },
      "fontes": [
       {
-       "titulo": "www.rhs.org.uk — cercis-siliquastrum/details",
+       "titulo": "Perfil botânico/guia de cultivo — Cercis siliquastrum",
        "url": "https://www.rhs.org.uk/plants/24283/cercis-siliquastrum/details",
-       "seccao": "Plant profile / descrição e época de floração — requer consulta específica",
-       "consultado": "2026-12-17",
+       "seccao": "Fenologia geral, período ou características reprodutivas (não valida todos os pormenores por cultivar)",
+       "consultado": "2026-12-18",
        "sustenta": [
-        "identificacao"
+        "texto"
        ]
       }
      ],
-     "nota": "Referência de época/classe botânica sem comprovação da data ou da duração da floração em Sardoura; o texto herdado não foi alterado. A referência específica provém da v97; não se presume que tenha validado este campo.",
+     "nota": "Fonte dedicada ao táxon ou à cultura. Só sustenta a descrição fenológica geral; pormenores não expressos na fonte, cultivares, duração e datas locais exigem confirmação separada. A fonte não converte esta ficha em calendário validado para Sardoura.",
      "adaptacao_local": {
       "estado": "provisoria",
-      "nota": "Não há observações fenológicas datadas nesta parcela de Sardoura; a época pode variar com o ano e a cultivar."
+      "nota": "A fenologia na parcela depende de cultivar, exposição, altitude e ano; registar observações datadas antes de usar como previsão local."
      }
     }
    }
@@ -23433,31 +23595,31 @@
      "nota": "A fonte é uma orientação para o grupo, não uma prescrição de dose para esta espécie. Mantêm-se por validar a necessidade, a dose e a análise de solo da parcela."
     },
     "floracao": {
-     "estado": "provisorio",
+     "estado": "parcial",
      "data_revisao": "2026-12-18",
      "alcance": {
       "verificado": [
-       "identificacao"
+       "texto"
       ],
       "por_rever": [
-       "texto"
+       "meses"
       ]
      },
      "fontes": [
       {
-       "titulo": "www.rhs.org.uk — pinus-pinea/details",
+       "titulo": "Perfil botânico/guia de cultivo — Pinus pinea",
        "url": "https://www.rhs.org.uk/plants/13122/pinus-pinea/details",
-       "seccao": "Plant profile / descrição e época de floração — requer consulta específica",
-       "consultado": "2026-12-17",
+       "seccao": "Fenologia geral, período ou características reprodutivas (não valida todos os pormenores por cultivar)",
+       "consultado": "2026-12-18",
        "sustenta": [
-        "identificacao"
+        "texto"
        ]
       }
      ],
-     "nota": "Referência de época/classe botânica sem comprovação da data ou da duração da floração em Sardoura; o texto herdado não foi alterado. A referência específica provém da v97; não se presume que tenha validado este campo.",
+     "nota": "Fonte dedicada ao táxon ou à cultura. Só sustenta a descrição fenológica geral; pormenores não expressos na fonte, cultivares, duração e datas locais exigem confirmação separada. A fonte não converte esta ficha em calendário validado para Sardoura.",
      "adaptacao_local": {
       "estado": "provisoria",
-      "nota": "Não há observações fenológicas datadas nesta parcela de Sardoura; a época pode variar com o ano e a cultivar."
+      "nota": "A fenologia na parcela depende de cultivar, exposição, altitude e ano; registar observações datadas antes de usar como previsão local."
      }
     },
     "autoctone": {
@@ -23869,31 +24031,31 @@
      "nota": "A fonte é uma orientação para o grupo, não uma prescrição de dose para esta espécie. Mantêm-se por validar a necessidade, a dose e a análise de solo da parcela."
     },
     "floracao": {
-     "estado": "provisorio",
+     "estado": "parcial",
      "data_revisao": "2026-12-18",
      "alcance": {
       "verificado": [
-       "identificacao"
+       "texto"
       ],
       "por_rever": [
-       "texto"
+       "meses"
       ]
      },
      "fontes": [
       {
-       "titulo": "RHS — Platanus × hispanica",
+       "titulo": "Perfil botânico/guia de cultivo — Platanus × hispanica",
        "url": "https://www.rhs.org.uk/plants/96764/platanus-%C3%97-hispanica/details",
-       "seccao": "Plant profile / descrição e época de floração — requer consulta específica",
-       "consultado": "2026-12-16",
+       "seccao": "Fenologia geral, período ou características reprodutivas (não valida todos os pormenores por cultivar)",
+       "consultado": "2026-12-18",
        "sustenta": [
-        "identificacao"
+        "texto"
        ]
       }
      ],
-     "nota": "Referência de época/classe botânica sem comprovação da data ou da duração da floração em Sardoura; o texto herdado não foi alterado. A referência específica provém da v97; não se presume que tenha validado este campo.",
+     "nota": "Fonte dedicada ao táxon ou à cultura. Só sustenta a descrição fenológica geral; pormenores não expressos na fonte, cultivares, duração e datas locais exigem confirmação separada. A fonte não converte esta ficha em calendário validado para Sardoura.",
      "adaptacao_local": {
       "estado": "provisoria",
-      "nota": "Não há observações fenológicas datadas nesta parcela de Sardoura; a época pode variar com o ano e a cultivar."
+      "nota": "A fenologia na parcela depende de cultivar, exposição, altitude e ano; registar observações datadas antes de usar como previsão local."
      }
     }
    }
@@ -24204,31 +24366,31 @@
      "nota": "A fonte é uma orientação para o grupo, não uma prescrição de dose para esta espécie. Mantêm-se por validar a necessidade, a dose e a análise de solo da parcela."
     },
     "floracao": {
-     "estado": "provisorio",
+     "estado": "parcial",
      "data_revisao": "2026-12-18",
      "alcance": {
       "verificado": [
-       "identificacao"
+       "texto"
       ],
       "por_rever": [
-       "texto"
+       "meses"
       ]
      },
      "fontes": [
       {
-       "titulo": "RHS — Salix atrocinerea",
+       "titulo": "Perfil botânico/guia de cultivo — Salix atrocinerea",
        "url": "https://www.rhs.org.uk/plants/324269/salix-atrocinerea/details",
-       "seccao": "Plant profile / descrição e época de floração — requer consulta específica",
-       "consultado": "2026-11-20",
+       "seccao": "Fenologia geral, período ou características reprodutivas (não valida todos os pormenores por cultivar)",
+       "consultado": "2026-12-18",
        "sustenta": [
-        "identificacao"
+        "texto"
        ]
       }
      ],
-     "nota": "Referência de época/classe botânica sem comprovação da data ou da duração da floração em Sardoura; o texto herdado não foi alterado. A referência específica provém da v97; não se presume que tenha validado este campo.",
+     "nota": "Fonte dedicada ao táxon ou à cultura. Só sustenta a descrição fenológica geral; pormenores não expressos na fonte, cultivares, duração e datas locais exigem confirmação separada. A fonte não converte esta ficha em calendário validado para Sardoura.",
      "adaptacao_local": {
       "estado": "provisoria",
-      "nota": "Não há observações fenológicas datadas nesta parcela de Sardoura; a época pode variar com o ano e a cultivar."
+      "nota": "A fenologia na parcela depende de cultivar, exposição, altitude e ano; registar observações datadas antes de usar como previsão local."
      }
     },
     "autoctone": {
@@ -24557,31 +24719,31 @@
      "nota": "A fonte é uma orientação para o grupo, não uma prescrição de dose para esta espécie. Mantêm-se por validar a necessidade, a dose e a análise de solo da parcela."
     },
     "floracao": {
-     "estado": "provisorio",
+     "estado": "parcial",
      "data_revisao": "2026-12-18",
      "alcance": {
       "verificado": [
-       "identificacao"
+       "texto"
       ],
       "por_rever": [
-       "texto"
+       "meses"
       ]
      },
      "fontes": [
       {
-       "titulo": "RHS — Frangula alnus",
+       "titulo": "Perfil botânico/guia de cultivo — Frangula alnus",
        "url": "https://www.rhs.org.uk/plants/158867/frangula-alnus/details",
-       "seccao": "Plant profile / descrição e época de floração — requer consulta específica",
-       "consultado": "2026-11-20",
+       "seccao": "Fenologia geral, período ou características reprodutivas (não valida todos os pormenores por cultivar)",
+       "consultado": "2026-12-18",
        "sustenta": [
-        "identificacao"
+        "texto"
        ]
       }
      ],
-     "nota": "Referência de época/classe botânica sem comprovação da data ou da duração da floração em Sardoura; o texto herdado não foi alterado. A referência específica provém da v97; não se presume que tenha validado este campo.",
+     "nota": "Fonte dedicada ao táxon ou à cultura. Só sustenta a descrição fenológica geral; pormenores não expressos na fonte, cultivares, duração e datas locais exigem confirmação separada. A fonte não converte esta ficha em calendário validado para Sardoura.",
      "adaptacao_local": {
       "estado": "provisoria",
-      "nota": "Não há observações fenológicas datadas nesta parcela de Sardoura; a época pode variar com o ano e a cultivar."
+      "nota": "A fenologia na parcela depende de cultivar, exposição, altitude e ano; registar observações datadas antes de usar como previsão local."
      }
     },
     "autoctone": {
@@ -24922,31 +25084,31 @@
      "nota": "A fonte é uma orientação para o grupo, não uma prescrição de dose para esta espécie. Mantêm-se por validar a necessidade, a dose e a análise de solo da parcela."
     },
     "floracao": {
-     "estado": "provisorio",
+     "estado": "parcial",
      "data_revisao": "2026-12-18",
      "alcance": {
       "verificado": [
-       "identificacao"
+       "texto"
       ],
       "por_rever": [
-       "texto"
+       "meses"
       ]
      },
      "fontes": [
       {
-       "titulo": "www.rhs.org.uk — quercus-suber/details",
+       "titulo": "Perfil botânico/guia de cultivo — Quercus suber",
        "url": "https://www.rhs.org.uk/plants/14309/quercus-suber/details",
-       "seccao": "Plant profile / descrição e época de floração — requer consulta específica",
-       "consultado": "2026-12-17",
+       "seccao": "Fenologia geral, período ou características reprodutivas (não valida todos os pormenores por cultivar)",
+       "consultado": "2026-12-18",
        "sustenta": [
-        "identificacao"
+        "texto"
        ]
       }
      ],
-     "nota": "Referência de época/classe botânica sem comprovação da data ou da duração da floração em Sardoura; o texto herdado não foi alterado. A referência específica provém da v97; não se presume que tenha validado este campo.",
+     "nota": "Fonte dedicada ao táxon ou à cultura. Só sustenta a descrição fenológica geral; pormenores não expressos na fonte, cultivares, duração e datas locais exigem confirmação separada. A fonte não converte esta ficha em calendário validado para Sardoura.",
      "adaptacao_local": {
       "estado": "provisoria",
-      "nota": "Não há observações fenológicas datadas nesta parcela de Sardoura; a época pode variar com o ano e a cultivar."
+      "nota": "A fenologia na parcela depende de cultivar, exposição, altitude e ano; registar observações datadas antes de usar como previsão local."
      }
     },
     "autoctone": {
@@ -25298,31 +25460,31 @@
      "nota": "A fonte é uma orientação para o grupo, não uma prescrição de dose para esta espécie. Mantêm-se por validar a necessidade, a dose e a análise de solo da parcela."
     },
     "floracao": {
-     "estado": "provisorio",
+     "estado": "parcial",
      "data_revisao": "2026-12-18",
      "alcance": {
       "verificado": [
-       "identificacao"
+       "texto"
       ],
       "por_rever": [
-       "texto"
+       "meses"
       ]
      },
      "fontes": [
       {
-       "titulo": "RHS — Stewartia pseudocamellia",
+       "titulo": "Perfil botânico/guia de cultivo — Stewartia pseudocamellia",
        "url": "https://www.rhs.org.uk/plants/17794/stewartia-pseudocamellia/details",
-       "seccao": "Plant profile / descrição e época de floração — requer consulta específica",
-       "consultado": "2026-11-20",
+       "seccao": "Fenologia geral, período ou características reprodutivas (não valida todos os pormenores por cultivar)",
+       "consultado": "2026-12-18",
        "sustenta": [
-        "identificacao"
+        "texto"
        ]
       }
      ],
-     "nota": "Referência de época/classe botânica sem comprovação da data ou da duração da floração em Sardoura; o texto herdado não foi alterado. A referência específica provém da v97; não se presume que tenha validado este campo.",
+     "nota": "Fonte dedicada ao táxon ou à cultura. Só sustenta a descrição fenológica geral; pormenores não expressos na fonte, cultivares, duração e datas locais exigem confirmação separada. A fonte não converte esta ficha em calendário validado para Sardoura.",
      "adaptacao_local": {
       "estado": "provisoria",
-      "nota": "Não há observações fenológicas datadas nesta parcela de Sardoura; a época pode variar com o ano e a cultivar."
+      "nota": "A fenologia na parcela depende de cultivar, exposição, altitude e ano; registar observações datadas antes de usar como previsão local."
      }
     }
    }
@@ -25691,31 +25853,31 @@
      "nota": "A fonte é uma orientação para o grupo, não uma prescrição de dose para esta espécie. Mantêm-se por validar a necessidade, a dose e a análise de solo da parcela."
     },
     "floracao": {
-     "estado": "provisorio",
+     "estado": "parcial",
      "data_revisao": "2026-12-18",
      "alcance": {
       "verificado": [
-       "identificacao"
+       "texto"
       ],
       "por_rever": [
-       "texto"
+       "meses"
       ]
      },
      "fontes": [
       {
-       "titulo": "RHS — Tilia × europaea",
-       "url": "https://www.rhs.org.uk/plants/93218/tilia-%C3%97-europaea/details",
-       "seccao": "Plant profile / descrição e época de floração — requer consulta específica",
-       "consultado": "2026-11-20",
+       "titulo": "Perfil botânico/guia de cultivo — Tilia platyphyllos",
+       "url": "https://www.rhs.org.uk/plants/18239/tilia-platyphyllos/details",
+       "seccao": "Fenologia geral, período ou características reprodutivas (não valida todos os pormenores por cultivar)",
+       "consultado": "2026-12-18",
        "sustenta": [
-        "identificacao"
+        "texto"
        ]
       }
      ],
-     "nota": "Referência de época/classe botânica sem comprovação da data ou da duração da floração em Sardoura; o texto herdado não foi alterado. A referência específica provém da v97; não se presume que tenha validado este campo.",
+     "nota": "Fonte dedicada ao táxon ou à cultura. Só sustenta a descrição fenológica geral; pormenores não expressos na fonte, cultivares, duração e datas locais exigem confirmação separada. A fonte não converte esta ficha em calendário validado para Sardoura.",
      "adaptacao_local": {
       "estado": "provisoria",
-      "nota": "Não há observações fenológicas datadas nesta parcela de Sardoura; a época pode variar com o ano e a cultivar."
+      "nota": "A fenologia na parcela depende de cultivar, exposição, altitude e ano; registar observações datadas antes de usar como previsão local."
      }
     }
    }
@@ -26034,31 +26196,31 @@
      "nota": "A fonte é uma orientação para o grupo, não uma prescrição de dose para esta espécie. Mantêm-se por validar a necessidade, a dose e a análise de solo da parcela."
     },
     "floracao": {
-     "estado": "provisorio",
+     "estado": "parcial",
      "data_revisao": "2026-12-18",
      "alcance": {
       "verificado": [
-       "identificacao"
+       "texto"
       ],
       "por_rever": [
-       "texto"
+       "meses"
       ]
      },
      "fontes": [
       {
-       "titulo": "www.rhs.org.uk — betula-pubescens/details",
+       "titulo": "Perfil botânico/guia de cultivo — Betula pubescens",
        "url": "https://www.rhs.org.uk/plants/2269/betula-pubescens/details",
-       "seccao": "Plant profile / descrição e época de floração — requer consulta específica",
-       "consultado": "2026-12-17",
+       "seccao": "Fenologia geral, período ou características reprodutivas (não valida todos os pormenores por cultivar)",
+       "consultado": "2026-12-18",
        "sustenta": [
-        "identificacao"
+        "texto"
        ]
       }
      ],
-     "nota": "Referência de época/classe botânica sem comprovação da data ou da duração da floração em Sardoura; o texto herdado não foi alterado. A referência específica provém da v97; não se presume que tenha validado este campo.",
+     "nota": "Fonte dedicada ao táxon ou à cultura. Só sustenta a descrição fenológica geral; pormenores não expressos na fonte, cultivares, duração e datas locais exigem confirmação separada. A fonte não converte esta ficha em calendário validado para Sardoura.",
      "adaptacao_local": {
       "estado": "provisoria",
-      "nota": "Não há observações fenológicas datadas nesta parcela de Sardoura; a época pode variar com o ano e a cultivar."
+      "nota": "A fenologia na parcela depende de cultivar, exposição, altitude e ano; registar observações datadas antes de usar como previsão local."
      }
     },
     "autoctone": {
@@ -26388,21 +26550,32 @@
      "nota": "Setembro–outubro mantém-se como orientação, dependente da maturação e queda observadas."
     },
     "floracao": {
-     "estado": "provisorio",
-     "data_revisao": "2026-11-26",
+     "estado": "parcial",
+     "data_revisao": "2026-12-18",
      "alcance": {
-      "verificado": [],
-      "por_rever": [
-       "meses",
+      "verificado": [
        "texto"
+      ],
+      "por_rever": [
+       "meses"
       ]
      },
-     "fontes": [],
+     "fontes": [
+      {
+       "titulo": "Perfil botânico/guia de cultivo — Aesculus hippocastanum",
+       "url": "https://www.rhs.org.uk/plants/585/aesculus-hippocastanum/details",
+       "seccao": "Fenologia geral, período ou características reprodutivas (não valida todos os pormenores por cultivar)",
+       "consultado": "2026-12-18",
+       "sustenta": [
+        "texto"
+       ]
+      }
+     ],
+     "nota": "Fonte dedicada ao táxon ou à cultura. Só sustenta a descrição fenológica geral; pormenores não expressos na fonte, cultivares, duração e datas locais exigem confirmação separada. A fonte não converte esta ficha em calendário validado para Sardoura.",
      "adaptacao_local": {
       "estado": "provisoria",
-      "nota": "Não há validação local deste campo para Sardoura."
-     },
-     "nota": "Época herdada mantida; falta confirmação fenológica para esta planta e local. Não foi convertida uma estação estrangeira num calendário local."
+      "nota": "A fenologia na parcela depende de cultivar, exposição, altitude e ano; registar observações datadas antes de usar como previsão local."
+     }
     },
     "resistencia_geada": {
      "estado": "confirmado",
@@ -26842,31 +27015,31 @@
      "nota": "A fonte é uma orientação para o grupo, não uma prescrição de dose para esta espécie. Mantêm-se por validar a necessidade, a dose e a análise de solo da parcela."
     },
     "floracao": {
-     "estado": "provisorio",
+     "estado": "parcial",
      "data_revisao": "2026-12-18",
      "alcance": {
       "verificado": [
-       "identificacao"
+       "texto"
       ],
       "por_rever": [
-       "texto"
+       "meses"
       ]
      },
      "fontes": [
       {
-       "titulo": "plants.ces.ncsu.edu — plants/aucuba-japonica",
+       "titulo": "Perfil botânico/guia de cultivo — Aucuba japonica",
        "url": "https://plants.ces.ncsu.edu/plants/aucuba-japonica/",
-       "seccao": "Plant profile / descrição e época de floração — requer consulta específica",
-       "consultado": "2026-12-17",
+       "seccao": "Fenologia geral, período ou características reprodutivas (não valida todos os pormenores por cultivar)",
+       "consultado": "2026-12-18",
        "sustenta": [
-        "identificacao"
+        "texto"
        ]
       }
      ],
-     "nota": "Referência de época/classe botânica sem comprovação da data ou da duração da floração em Sardoura; o texto herdado não foi alterado. A referência específica provém da v97; não se presume que tenha validado este campo.",
+     "nota": "Fonte dedicada ao táxon ou à cultura. Só sustenta a descrição fenológica geral; pormenores não expressos na fonte, cultivares, duração e datas locais exigem confirmação separada. A fonte não converte esta ficha em calendário validado para Sardoura.",
      "adaptacao_local": {
       "estado": "provisoria",
-      "nota": "Não há observações fenológicas datadas nesta parcela de Sardoura; a época pode variar com o ano e a cultivar."
+      "nota": "A fenologia na parcela depende de cultivar, exposição, altitude e ano; registar observações datadas antes de usar como previsão local."
      }
     }
    }
@@ -27216,31 +27389,31 @@
      "nota": "A fonte é uma orientação para o grupo, não uma prescrição de dose para esta espécie. Mantêm-se por validar a necessidade, a dose e a análise de solo da parcela."
     },
     "floracao": {
-     "estado": "provisorio",
+     "estado": "parcial",
      "data_revisao": "2026-12-18",
      "alcance": {
       "verificado": [
-       "identificacao"
+       "texto"
       ],
       "por_rever": [
-       "texto"
+       "meses"
       ]
      },
      "fontes": [
       {
-       "titulo": "plants.ces.ncsu.edu — Rhododendron spp.",
+       "titulo": "Perfil botânico/guia de cultivo — Rhododendron spp.",
        "url": "https://plants.ces.ncsu.edu/plants/rhododendron/common-name/azalea/",
-       "seccao": "Plant profile / descrição e época de floração — requer consulta específica",
-       "consultado": "2026-12-17",
+       "seccao": "Fenologia geral, período ou características reprodutivas (não valida todos os pormenores por cultivar)",
+       "consultado": "2026-12-18",
        "sustenta": [
-        "identificacao"
+        "texto"
        ]
       }
      ],
-     "nota": "Referência de época/classe botânica sem comprovação da data ou da duração da floração em Sardoura; o texto herdado não foi alterado. A referência específica provém da v97; não se presume que tenha validado este campo.",
+     "nota": "Fonte dedicada ao táxon ou à cultura. Só sustenta a descrição fenológica geral; pormenores não expressos na fonte, cultivares, duração e datas locais exigem confirmação separada. A fonte não converte esta ficha em calendário validado para Sardoura.",
      "adaptacao_local": {
       "estado": "provisoria",
-      "nota": "Não há observações fenológicas datadas nesta parcela de Sardoura; a época pode variar com o ano e a cultivar."
+      "nota": "A fenologia na parcela depende de cultivar, exposição, altitude e ano; registar observações datadas antes de usar como previsão local."
      }
     }
    }
@@ -27598,31 +27771,31 @@
      "nota": "Técnica de referência. Os meses e a dificuldade dependem do lote e das condições de cultivo."
     },
     "floracao": {
-     "estado": "provisorio",
+     "estado": "parcial",
      "data_revisao": "2026-12-18",
      "alcance": {
       "verificado": [
-       "identificacao"
+       "texto"
       ],
       "por_rever": [
-       "texto"
+       "meses"
       ]
      },
      "fontes": [
       {
-       "titulo": "NC State Extension — Buddleja davidii",
+       "titulo": "Perfil botânico/guia de cultivo — Buddleja davidii",
        "url": "https://plants.ces.ncsu.edu/plants/buddleja-davidii/",
-       "seccao": "Plant profile / descrição e época de floração — requer consulta específica",
-       "consultado": "2026-12-16",
+       "seccao": "Fenologia geral, período ou características reprodutivas (não valida todos os pormenores por cultivar)",
+       "consultado": "2026-12-18",
        "sustenta": [
-        "identificacao"
+        "texto"
        ]
       }
      ],
-     "nota": "Referência de época/classe botânica sem comprovação da data ou da duração da floração em Sardoura; o texto herdado não foi alterado. A referência específica provém da v97; não se presume que tenha validado este campo.",
+     "nota": "Fonte dedicada ao táxon ou à cultura. Só sustenta a descrição fenológica geral; pormenores não expressos na fonte, cultivares, duração e datas locais exigem confirmação separada. A fonte não converte esta ficha em calendário validado para Sardoura.",
      "adaptacao_local": {
       "estado": "provisoria",
-      "nota": "Não há observações fenológicas datadas nesta parcela de Sardoura; a época pode variar com o ano e a cultivar."
+      "nota": "A fenologia na parcela depende de cultivar, exposição, altitude e ano; registar observações datadas antes de usar como previsão local."
      }
     }
    },
@@ -27971,31 +28144,31 @@
      "nota": "A fonte é uma orientação para o grupo, não uma prescrição de dose para esta espécie. Mantêm-se por validar a necessidade, a dose e a análise de solo da parcela."
     },
     "floracao": {
-     "estado": "provisorio",
+     "estado": "parcial",
      "data_revisao": "2026-12-18",
      "alcance": {
       "verificado": [
-       "identificacao"
+       "texto"
       ],
       "por_rever": [
-       "texto"
+       "meses"
       ]
      },
      "fontes": [
       {
-       "titulo": "plants.ces.ncsu.edu — Bougainvillea spp.",
+       "titulo": "Perfil botânico/guia de cultivo — Bougainvillea spp.",
        "url": "https://plants.ces.ncsu.edu/plants/bougainvillea/",
-       "seccao": "Plant profile / descrição e época de floração — requer consulta específica",
-       "consultado": "2026-12-17",
+       "seccao": "Fenologia geral, período ou características reprodutivas (não valida todos os pormenores por cultivar)",
+       "consultado": "2026-12-18",
        "sustenta": [
-        "identificacao"
+        "texto"
        ]
       }
      ],
-     "nota": "Referência de época/classe botânica sem comprovação da data ou da duração da floração em Sardoura; o texto herdado não foi alterado. A referência específica provém da v97; não se presume que tenha validado este campo.",
+     "nota": "Fonte dedicada ao táxon ou à cultura. Só sustenta a descrição fenológica geral; pormenores não expressos na fonte, cultivares, duração e datas locais exigem confirmação separada. A fonte não converte esta ficha em calendário validado para Sardoura.",
      "adaptacao_local": {
       "estado": "provisoria",
-      "nota": "Não há observações fenológicas datadas nesta parcela de Sardoura; a época pode variar com o ano e a cultivar."
+      "nota": "A fenologia na parcela depende de cultivar, exposição, altitude e ano; registar observações datadas antes de usar como previsão local."
      }
     }
    }
@@ -28279,31 +28452,31 @@
      "nota": "A fonte é uma orientação para o grupo, não uma prescrição de dose para esta espécie. Mantêm-se por validar a necessidade, a dose e a análise de solo da parcela."
     },
     "floracao": {
-     "estado": "provisorio",
+     "estado": "parcial",
      "data_revisao": "2026-12-18",
      "alcance": {
       "verificado": [
-       "identificacao"
+       "texto"
       ],
       "por_rever": [
-       "texto"
+       "meses"
       ]
      },
      "fontes": [
       {
-       "titulo": "plants.ces.ncsu.edu — plants/buxus-sempervirens",
+       "titulo": "Perfil botânico/guia de cultivo — Buxus sempervirens",
        "url": "https://plants.ces.ncsu.edu/plants/buxus-sempervirens/",
-       "seccao": "Plant profile / descrição e época de floração — requer consulta específica",
-       "consultado": "2026-12-17",
+       "seccao": "Fenologia geral, período ou características reprodutivas (não valida todos os pormenores por cultivar)",
+       "consultado": "2026-12-18",
        "sustenta": [
-        "identificacao"
+        "texto"
        ]
       }
      ],
-     "nota": "Referência de época/classe botânica sem comprovação da data ou da duração da floração em Sardoura; o texto herdado não foi alterado. A referência específica provém da v97; não se presume que tenha validado este campo.",
+     "nota": "Fonte dedicada ao táxon ou à cultura. Só sustenta a descrição fenológica geral; pormenores não expressos na fonte, cultivares, duração e datas locais exigem confirmação separada. A fonte não converte esta ficha em calendário validado para Sardoura.",
      "adaptacao_local": {
       "estado": "provisoria",
-      "nota": "Não há observações fenológicas datadas nesta parcela de Sardoura; a época pode variar com o ano e a cultivar."
+      "nota": "A fenologia na parcela depende de cultivar, exposição, altitude e ano; registar observações datadas antes de usar como previsão local."
      }
     }
    }
@@ -28594,31 +28767,31 @@
      "nota": "A fonte é uma orientação para o grupo, não uma prescrição de dose para esta espécie. Mantêm-se por validar a necessidade, a dose e a análise de solo da parcela."
     },
     "floracao": {
-     "estado": "provisorio",
+     "estado": "parcial",
      "data_revisao": "2026-12-18",
      "alcance": {
       "verificado": [
-       "identificacao"
+       "texto"
       ],
       "por_rever": [
-       "texto"
+       "meses"
       ]
      },
      "fontes": [
       {
-       "titulo": "www.rhs.org.uk — camellia-japonica/details",
+       "titulo": "Perfil botânico/guia de cultivo — Camellia japonica",
        "url": "https://www.rhs.org.uk/plants/2845/camellia-japonica/details",
-       "seccao": "Plant profile / descrição e época de floração — requer consulta específica",
-       "consultado": "2026-12-17",
+       "seccao": "Fenologia geral, período ou características reprodutivas (não valida todos os pormenores por cultivar)",
+       "consultado": "2026-12-18",
        "sustenta": [
-        "identificacao"
+        "texto"
        ]
       }
      ],
-     "nota": "Referência de época/classe botânica sem comprovação da data ou da duração da floração em Sardoura; o texto herdado não foi alterado. A referência específica provém da v97; não se presume que tenha validado este campo.",
+     "nota": "Fonte dedicada ao táxon ou à cultura. Só sustenta a descrição fenológica geral; pormenores não expressos na fonte, cultivares, duração e datas locais exigem confirmação separada. A fonte não converte esta ficha em calendário validado para Sardoura.",
      "adaptacao_local": {
       "estado": "provisoria",
-      "nota": "Não há observações fenológicas datadas nesta parcela de Sardoura; a época pode variar com o ano e a cultivar."
+      "nota": "A fenologia na parcela depende de cultivar, exposição, altitude e ano; registar observações datadas antes de usar como previsão local."
      }
     }
    }
@@ -29146,31 +29319,31 @@
      "nota": "A fonte é uma orientação para o grupo, não uma prescrição de dose para esta espécie. Mantêm-se por validar a necessidade, a dose e a análise de solo da parcela."
     },
     "floracao": {
-     "estado": "provisorio",
+     "estado": "parcial",
      "data_revisao": "2026-12-18",
      "alcance": {
       "verificado": [
-       "identificacao"
+       "texto"
       ],
       "por_rever": [
-       "texto"
+       "meses"
       ]
      },
      "fontes": [
       {
-       "titulo": "www.rhs.org.uk — viburnum-tinus/details",
+       "titulo": "Perfil botânico/guia de cultivo — Viburnum tinus",
        "url": "https://www.rhs.org.uk/plants/18950/viburnum-tinus/details",
-       "seccao": "Plant profile / descrição e época de floração — requer consulta específica",
-       "consultado": "2026-12-17",
+       "seccao": "Fenologia geral, período ou características reprodutivas (não valida todos os pormenores por cultivar)",
+       "consultado": "2026-12-18",
        "sustenta": [
-        "identificacao"
+        "texto"
        ]
       }
      ],
-     "nota": "Referência de época/classe botânica sem comprovação da data ou da duração da floração em Sardoura; o texto herdado não foi alterado. A referência específica provém da v97; não se presume que tenha validado este campo.",
+     "nota": "Fonte dedicada ao táxon ou à cultura. Só sustenta a descrição fenológica geral; pormenores não expressos na fonte, cultivares, duração e datas locais exigem confirmação separada. A fonte não converte esta ficha em calendário validado para Sardoura.",
      "adaptacao_local": {
       "estado": "provisoria",
-      "nota": "Não há observações fenológicas datadas nesta parcela de Sardoura; a época pode variar com o ano e a cultivar."
+      "nota": "A fenologia na parcela depende de cultivar, exposição, altitude e ano; registar observações datadas antes de usar como previsão local."
      }
     }
    }
@@ -29546,31 +29719,31 @@
      "nota": "A fonte é uma orientação para o grupo, não uma prescrição de dose para esta espécie. Mantêm-se por validar a necessidade, a dose e a análise de solo da parcela."
     },
     "floracao": {
-     "estado": "provisorio",
+     "estado": "parcial",
      "data_revisao": "2026-12-18",
      "alcance": {
       "verificado": [
-       "identificacao"
+       "texto"
       ],
       "por_rever": [
-       "texto"
+       "meses"
       ]
      },
      "fontes": [
       {
-       "titulo": "www.rhs.org.uk — Forsythia × intermedia",
-       "url": "https://www.rhs.org.uk/plants/515209/forsythia-%C3%97-intermedia-john-mitchell/details",
-       "seccao": "Plant profile / descrição e época de floração — requer consulta específica",
-       "consultado": "2026-12-17",
+       "titulo": "Perfil botânico/guia de cultivo — Forsythia × intermedia",
+       "url": "https://www.rhs.org.uk/plants/94712/forsythia-%C3%97-intermedia/details",
+       "seccao": "Fenologia geral, período ou características reprodutivas (não valida todos os pormenores por cultivar)",
+       "consultado": "2026-12-18",
        "sustenta": [
-        "identificacao"
+        "texto"
        ]
       }
      ],
-     "nota": "Referência de época/classe botânica sem comprovação da data ou da duração da floração em Sardoura; o texto herdado não foi alterado. A referência específica provém da v97; não se presume que tenha validado este campo.",
+     "nota": "Fonte dedicada ao táxon ou à cultura. Só sustenta a descrição fenológica geral; pormenores não expressos na fonte, cultivares, duração e datas locais exigem confirmação separada. A fonte não converte esta ficha em calendário validado para Sardoura.",
      "adaptacao_local": {
       "estado": "provisoria",
-      "nota": "Não há observações fenológicas datadas nesta parcela de Sardoura; a época pode variar com o ano e a cultivar."
+      "nota": "A fenologia na parcela depende de cultivar, exposição, altitude e ano; registar observações datadas antes de usar como previsão local."
      }
     }
    }
@@ -29869,31 +30042,31 @@
      "nota": "A fonte é uma orientação para o grupo, não uma prescrição de dose para esta espécie. Mantêm-se por validar a necessidade, a dose e a análise de solo da parcela."
     },
     "floracao": {
-     "estado": "provisorio",
+     "estado": "parcial",
      "data_revisao": "2026-12-18",
      "alcance": {
       "verificado": [
-       "identificacao"
+       "texto"
       ],
       "por_rever": [
-       "texto"
+       "meses"
       ]
      },
      "fontes": [
       {
-       "titulo": "www.rhs.org.uk — photinia-%C3%97-fraseri/details",
+       "titulo": "Perfil botânico/guia de cultivo — Photinia × fraseri",
        "url": "https://www.rhs.org.uk/plants/99292/photinia-%C3%97-fraseri/details",
-       "seccao": "Plant profile / descrição e época de floração — requer consulta específica",
-       "consultado": "2026-12-17",
+       "seccao": "Fenologia geral, período ou características reprodutivas (não valida todos os pormenores por cultivar)",
+       "consultado": "2026-12-18",
        "sustenta": [
-        "identificacao"
+        "texto"
        ]
       }
      ],
-     "nota": "Referência de época/classe botânica sem comprovação da data ou da duração da floração em Sardoura; o texto herdado não foi alterado. A referência específica provém da v97; não se presume que tenha validado este campo.",
+     "nota": "Fonte dedicada ao táxon ou à cultura. Só sustenta a descrição fenológica geral; pormenores não expressos na fonte, cultivares, duração e datas locais exigem confirmação separada. A fonte não converte esta ficha em calendário validado para Sardoura.",
      "adaptacao_local": {
       "estado": "provisoria",
-      "nota": "Não há observações fenológicas datadas nesta parcela de Sardoura; a época pode variar com o ano e a cultivar."
+      "nota": "A fenologia na parcela depende de cultivar, exposição, altitude e ano; registar observações datadas antes de usar como previsão local."
      }
     }
    }
@@ -31017,31 +31190,31 @@
      "nota": "A fonte é uma orientação para o grupo, não uma prescrição de dose para esta espécie. Mantêm-se por validar a necessidade, a dose e a análise de solo da parcela."
     },
     "floracao": {
-     "estado": "provisorio",
+     "estado": "parcial",
      "data_revisao": "2026-12-18",
      "alcance": {
       "verificado": [
-       "identificacao"
+       "texto"
       ],
       "por_rever": [
-       "texto"
+       "meses"
       ]
      },
      "fontes": [
       {
-       "titulo": "RHS — Hamamelis virginiana",
-       "url": "https://www.rhs.org.uk/plants/21628/hamamelis-virginiana/details",
-       "seccao": "Plant profile / descrição e época de floração — requer consulta específica",
-       "consultado": "2026-11-20",
+       "titulo": "Perfil botânico/guia de cultivo — Hamamelis spp.",
+       "url": "https://www.rhs.org.uk/plants/witch-hazel",
+       "seccao": "Fenologia geral, período ou características reprodutivas (não valida todos os pormenores por cultivar)",
+       "consultado": "2026-12-18",
        "sustenta": [
-        "identificacao"
+        "texto"
        ]
       }
      ],
-     "nota": "Referência de época/classe botânica sem comprovação da data ou da duração da floração em Sardoura; o texto herdado não foi alterado. A referência específica provém da v97; não se presume que tenha validado este campo.",
+     "nota": "Fonte dedicada ao táxon ou à cultura. Só sustenta a descrição fenológica geral; pormenores não expressos na fonte, cultivares, duração e datas locais exigem confirmação separada. A fonte não converte esta ficha em calendário validado para Sardoura.",
      "adaptacao_local": {
       "estado": "provisoria",
-      "nota": "Não há observações fenológicas datadas nesta parcela de Sardoura; a época pode variar com o ano e a cultivar."
+      "nota": "A fenologia na parcela depende de cultivar, exposição, altitude e ano; registar observações datadas antes de usar como previsão local."
      }
     }
    },
@@ -31427,31 +31600,31 @@
      "nota": "A fonte é uma orientação para o grupo, não uma prescrição de dose para esta espécie. Mantêm-se por validar a necessidade, a dose e a análise de solo da parcela."
     },
     "floracao": {
-     "estado": "provisorio",
+     "estado": "parcial",
      "data_revisao": "2026-12-18",
      "alcance": {
       "verificado": [
-       "identificacao"
+       "texto"
       ],
       "por_rever": [
-       "texto"
+       "meses"
       ]
      },
      "fontes": [
       {
-       "titulo": "RHS — Hibiscus syriacus",
+       "titulo": "Perfil botânico/guia de cultivo — Hibiscus syriacus",
        "url": "https://www.rhs.org.uk/plants/40530/hibiscus-syriacus/details",
-       "seccao": "Plant profile / descrição e época de floração — requer consulta específica",
-       "consultado": "2026-11-20",
+       "seccao": "Fenologia geral, período ou características reprodutivas (não valida todos os pormenores por cultivar)",
+       "consultado": "2026-12-18",
        "sustenta": [
-        "identificacao"
+        "texto"
        ]
       }
      ],
-     "nota": "Referência de época/classe botânica sem comprovação da data ou da duração da floração em Sardoura; o texto herdado não foi alterado. A referência específica provém da v97; não se presume que tenha validado este campo.",
+     "nota": "Fonte dedicada ao táxon ou à cultura. Só sustenta a descrição fenológica geral; pormenores não expressos na fonte, cultivares, duração e datas locais exigem confirmação separada. A fonte não converte esta ficha em calendário validado para Sardoura.",
      "adaptacao_local": {
       "estado": "provisoria",
-      "nota": "Não há observações fenológicas datadas nesta parcela de Sardoura; a época pode variar com o ano e a cultivar."
+      "nota": "A fenologia na parcela depende de cultivar, exposição, altitude e ano; registar observações datadas antes de usar como previsão local."
      }
     }
    }
@@ -31890,31 +32063,31 @@
      "nota": "A fonte é uma orientação para o grupo, não uma prescrição de dose para esta espécie. Mantêm-se por validar a necessidade, a dose e a análise de solo da parcela."
     },
     "floracao": {
-     "estado": "provisorio",
+     "estado": "parcial",
      "data_revisao": "2026-12-18",
      "alcance": {
       "verificado": [
-       "identificacao"
+       "texto"
       ],
       "por_rever": [
-       "texto"
+       "meses"
       ]
      },
      "fontes": [
       {
-       "titulo": "RHS — Hydrangea macrophylla",
+       "titulo": "Perfil botânico/guia de cultivo — Hydrangea macrophylla",
        "url": "https://www.rhs.org.uk/plants/40792/hydrangea-macrophylla-h/details",
-       "seccao": "Plant profile / descrição e época de floração — requer consulta específica",
-       "consultado": "2026-12-16",
+       "seccao": "Fenologia geral, período ou características reprodutivas (não valida todos os pormenores por cultivar)",
+       "consultado": "2026-12-18",
        "sustenta": [
-        "identificacao"
+        "texto"
        ]
       }
      ],
-     "nota": "Referência de época/classe botânica sem comprovação da data ou da duração da floração em Sardoura; o texto herdado não foi alterado. A referência específica provém da v97; não se presume que tenha validado este campo.",
+     "nota": "Fonte dedicada ao táxon ou à cultura. Só sustenta a descrição fenológica geral; pormenores não expressos na fonte, cultivares, duração e datas locais exigem confirmação separada. A fonte não converte esta ficha em calendário validado para Sardoura.",
      "adaptacao_local": {
       "estado": "provisoria",
-      "nota": "Não há observações fenológicas datadas nesta parcela de Sardoura; a época pode variar com o ano e a cultivar."
+      "nota": "A fenologia na parcela depende de cultivar, exposição, altitude e ano; registar observações datadas antes de usar como previsão local."
      }
     }
    }
@@ -32258,31 +32431,31 @@
      "nota": "A fonte é uma orientação para o grupo, não uma prescrição de dose para esta espécie. Mantêm-se por validar a necessidade, a dose e a análise de solo da parcela."
     },
     "floracao": {
-     "estado": "provisorio",
+     "estado": "parcial",
      "data_revisao": "2026-12-18",
      "alcance": {
       "verificado": [
-       "identificacao"
+       "texto"
       ],
       "por_rever": [
-       "texto"
+       "meses"
       ]
      },
      "fontes": [
       {
-       "titulo": "www.rhs.org.uk — Hydrangea quercifolia",
+       "titulo": "Perfil botânico/guia de cultivo — Hydrangea quercifolia",
        "url": "https://www.rhs.org.uk/plants/8949/hydrangea-quercifolia/details/",
-       "seccao": "Plant profile / descrição e época de floração — requer consulta específica",
-       "consultado": "2026-12-17",
+       "seccao": "Fenologia geral, período ou características reprodutivas (não valida todos os pormenores por cultivar)",
+       "consultado": "2026-12-18",
        "sustenta": [
-        "identificacao"
+        "texto"
        ]
       }
      ],
-     "nota": "Referência de época/classe botânica sem comprovação da data ou da duração da floração em Sardoura; o texto herdado não foi alterado. A referência específica provém da v97; não se presume que tenha validado este campo.",
+     "nota": "Fonte dedicada ao táxon ou à cultura. Só sustenta a descrição fenológica geral; pormenores não expressos na fonte, cultivares, duração e datas locais exigem confirmação separada. A fonte não converte esta ficha em calendário validado para Sardoura.",
      "adaptacao_local": {
       "estado": "provisoria",
-      "nota": "Não há observações fenológicas datadas nesta parcela de Sardoura; a época pode variar com o ano e a cultivar."
+      "nota": "A fenologia na parcela depende de cultivar, exposição, altitude e ano; registar observações datadas antes de usar como previsão local."
      }
     }
    },
@@ -32570,31 +32743,31 @@
      "nota": "A fonte é uma orientação para o grupo, não uma prescrição de dose para esta espécie. Mantêm-se por validar a necessidade, a dose e a análise de solo da parcela."
     },
     "floracao": {
-     "estado": "provisorio",
+     "estado": "parcial",
      "data_revisao": "2026-12-18",
      "alcance": {
       "verificado": [
-       "identificacao"
+       "texto"
       ],
       "por_rever": [
-       "texto"
+       "meses"
       ]
      },
      "fontes": [
       {
-       "titulo": "www.rhs.org.uk — Jasminum officinale",
+       "titulo": "Perfil botânico/guia de cultivo — Jasminum officinale",
        "url": "https://www.rhs.org.uk/plants/9454/jasminum-officinale/details",
-       "seccao": "Plant profile / descrição e época de floração — requer consulta específica",
-       "consultado": "2026-12-17",
+       "seccao": "Fenologia geral, período ou características reprodutivas (não valida todos os pormenores por cultivar)",
+       "consultado": "2026-12-18",
        "sustenta": [
-        "identificacao"
+        "texto"
        ]
       }
      ],
-     "nota": "Referência de época/classe botânica sem comprovação da data ou da duração da floração em Sardoura; o texto herdado não foi alterado. A referência específica provém da v97; não se presume que tenha validado este campo.",
+     "nota": "Fonte dedicada ao táxon ou à cultura. Só sustenta a descrição fenológica geral; pormenores não expressos na fonte, cultivares, duração e datas locais exigem confirmação separada. A fonte não converte esta ficha em calendário validado para Sardoura.",
      "adaptacao_local": {
       "estado": "provisoria",
-      "nota": "Não há observações fenológicas datadas nesta parcela de Sardoura; a época pode variar com o ano e a cultivar."
+      "nota": "A fenologia na parcela depende de cultivar, exposição, altitude e ano; registar observações datadas antes de usar como previsão local."
      }
     }
    }
@@ -32694,31 +32867,31 @@
      ]
     },
     "floracao": {
-     "estado": "provisorio",
+     "estado": "parcial",
      "data_revisao": "2026-12-18",
      "alcance": {
       "verificado": [
-       "identificacao"
+       "texto"
       ],
       "por_rever": [
-       "texto"
+       "meses"
       ]
      },
      "fontes": [
       {
-       "titulo": "plants.ces.ncsu.edu — plants/lantana-camara",
+       "titulo": "Perfil botânico/guia de cultivo — Lantana camara",
        "url": "https://plants.ces.ncsu.edu/plants/lantana-camara/",
-       "seccao": "Plant profile / descrição e época de floração — requer consulta específica",
-       "consultado": "2026-12-17",
+       "seccao": "Fenologia geral, período ou características reprodutivas (não valida todos os pormenores por cultivar)",
+       "consultado": "2026-12-18",
        "sustenta": [
-        "identificacao"
+        "texto"
        ]
       }
      ],
-     "nota": "Referência de época/classe botânica sem comprovação da data ou da duração da floração em Sardoura; o texto herdado não foi alterado. A referência específica provém da v97; não se presume que tenha validado este campo.",
+     "nota": "Fonte dedicada ao táxon ou à cultura. Só sustenta a descrição fenológica geral; pormenores não expressos na fonte, cultivares, duração e datas locais exigem confirmação separada. A fonte não converte esta ficha em calendário validado para Sardoura.",
      "adaptacao_local": {
       "estado": "provisoria",
-      "nota": "Não há observações fenológicas datadas nesta parcela de Sardoura; a época pode variar com o ano e a cultivar."
+      "nota": "A fenologia na parcela depende de cultivar, exposição, altitude e ano; registar observações datadas antes de usar como previsão local."
      }
     }
    }
@@ -33054,31 +33227,31 @@
      "nota": "A fonte é uma orientação para o grupo, não uma prescrição de dose para esta espécie. Mantêm-se por validar a necessidade, a dose e a análise de solo da parcela."
     },
     "floracao": {
-     "estado": "provisorio",
+     "estado": "parcial",
      "data_revisao": "2026-12-18",
      "alcance": {
       "verificado": [
-       "identificacao"
+       "texto"
       ],
       "por_rever": [
-       "texto"
+       "meses"
       ]
      },
      "fontes": [
       {
-       "titulo": "www.rhs.org.uk — syringa-vulgaris/details",
+       "titulo": "Perfil botânico/guia de cultivo — Syringa vulgaris",
        "url": "https://www.rhs.org.uk/plants/99011/syringa-vulgaris/details",
-       "seccao": "Plant profile / descrição e época de floração — requer consulta específica",
-       "consultado": "2026-12-17",
+       "seccao": "Fenologia geral, período ou características reprodutivas (não valida todos os pormenores por cultivar)",
+       "consultado": "2026-12-18",
        "sustenta": [
-        "identificacao"
+        "texto"
        ]
       }
      ],
-     "nota": "Referência de época/classe botânica sem comprovação da data ou da duração da floração em Sardoura; o texto herdado não foi alterado. A referência específica provém da v97; não se presume que tenha validado este campo.",
+     "nota": "Fonte dedicada ao táxon ou à cultura. Só sustenta a descrição fenológica geral; pormenores não expressos na fonte, cultivares, duração e datas locais exigem confirmação separada. A fonte não converte esta ficha em calendário validado para Sardoura.",
      "adaptacao_local": {
       "estado": "provisoria",
-      "nota": "Não há observações fenológicas datadas nesta parcela de Sardoura; a época pode variar com o ano e a cultivar."
+      "nota": "A fenologia na parcela depende de cultivar, exposição, altitude e ano; registar observações datadas antes de usar como previsão local."
      }
     }
    }
@@ -33367,31 +33540,31 @@
      "nota": "A fonte é uma orientação para o grupo, não uma prescrição de dose para esta espécie. Mantêm-se por validar a necessidade, a dose e a análise de solo da parcela."
     },
     "floracao": {
-     "estado": "provisorio",
+     "estado": "parcial",
      "data_revisao": "2026-12-18",
      "alcance": {
       "verificado": [
-       "identificacao"
+       "texto"
       ],
       "por_rever": [
-       "texto"
+       "meses"
       ]
      },
      "fontes": [
       {
-       "titulo": "RHS — callistemon-citrinus",
+       "titulo": "Perfil botânico/guia de cultivo — Callistemon citrinus",
        "url": "https://www.rhs.org.uk/plants/2687/callistemon-citrinus/details",
-       "seccao": "Plant profile / descrição e época de floração — requer consulta específica",
-       "consultado": "2026-12-17",
+       "seccao": "Fenologia geral, período ou características reprodutivas (não valida todos os pormenores por cultivar)",
+       "consultado": "2026-12-18",
        "sustenta": [
-        "identificacao"
+        "texto"
        ]
       }
      ],
-     "nota": "Referência de época/classe botânica sem comprovação da data ou da duração da floração em Sardoura; o texto herdado não foi alterado. A referência específica provém da v97; não se presume que tenha validado este campo.",
+     "nota": "Fonte dedicada ao táxon ou à cultura. Só sustenta a descrição fenológica geral; pormenores não expressos na fonte, cultivares, duração e datas locais exigem confirmação separada. A fonte não converte esta ficha em calendário validado para Sardoura.",
      "adaptacao_local": {
       "estado": "provisoria",
-      "nota": "Não há observações fenológicas datadas nesta parcela de Sardoura; a época pode variar com o ano e a cultivar."
+      "nota": "A fenologia na parcela depende de cultivar, exposição, altitude e ano; registar observações datadas antes de usar como previsão local."
      }
     }
    }
@@ -33745,31 +33918,31 @@
      "nota": "A fonte é uma orientação para o grupo, não uma prescrição de dose para esta espécie. Mantêm-se por validar a necessidade, a dose e a análise de solo da parcela."
     },
     "floracao": {
-     "estado": "provisorio",
+     "estado": "parcial",
      "data_revisao": "2026-12-18",
      "alcance": {
       "verificado": [
-       "identificacao"
+       "texto"
       ],
       "por_rever": [
-       "texto"
+       "meses"
       ]
      },
      "fontes": [
       {
-       "titulo": "RHS — nerium-oleander-l",
+       "titulo": "Perfil botânico/guia de cultivo — Nerium oleander",
        "url": "https://www.rhs.org.uk/plants/98456/nerium-oleander-l/details",
-       "seccao": "Plant profile / descrição e época de floração — requer consulta específica",
-       "consultado": "2026-12-17",
+       "seccao": "Fenologia geral, período ou características reprodutivas (não valida todos os pormenores por cultivar)",
+       "consultado": "2026-12-18",
        "sustenta": [
-        "identificacao"
+        "texto"
        ]
       }
      ],
-     "nota": "Referência de época/classe botânica sem comprovação da data ou da duração da floração em Sardoura; o texto herdado não foi alterado. A referência específica provém da v97; não se presume que tenha validado este campo.",
+     "nota": "Fonte dedicada ao táxon ou à cultura. Só sustenta a descrição fenológica geral; pormenores não expressos na fonte, cultivares, duração e datas locais exigem confirmação separada. A fonte não converte esta ficha em calendário validado para Sardoura.",
      "adaptacao_local": {
       "estado": "provisoria",
-      "nota": "Não há observações fenológicas datadas nesta parcela de Sardoura; a época pode variar com o ano e a cultivar."
+      "nota": "A fenologia na parcela depende de cultivar, exposição, altitude e ano; registar observações datadas antes de usar como previsão local."
      }
     }
    }
@@ -34055,31 +34228,31 @@
      "nota": "A fonte é uma orientação para o grupo, não uma prescrição de dose para esta espécie. Mantêm-se por validar a necessidade, a dose e a análise de solo da parcela."
     },
     "floracao": {
-     "estado": "provisorio",
+     "estado": "parcial",
      "data_revisao": "2026-12-18",
      "alcance": {
       "verificado": [
-       "identificacao"
+       "texto"
       ],
       "por_rever": [
-       "texto"
+       "meses"
       ]
      },
      "fontes": [
       {
-       "titulo": "plants.ces.ncsu.edu — plants/prunus-laurocerasus",
+       "titulo": "Perfil botânico/guia de cultivo — Prunus laurocerasus",
        "url": "https://plants.ces.ncsu.edu/plants/prunus-laurocerasus/",
-       "seccao": "Plant profile / descrição e época de floração — requer consulta específica",
-       "consultado": "2026-12-17",
+       "seccao": "Fenologia geral, período ou características reprodutivas (não valida todos os pormenores por cultivar)",
+       "consultado": "2026-12-18",
        "sustenta": [
-        "identificacao"
+        "texto"
        ]
       }
      ],
-     "nota": "Referência de época/classe botânica sem comprovação da data ou da duração da floração em Sardoura; o texto herdado não foi alterado. A referência específica provém da v97; não se presume que tenha validado este campo.",
+     "nota": "Fonte dedicada ao táxon ou à cultura. Só sustenta a descrição fenológica geral; pormenores não expressos na fonte, cultivares, duração e datas locais exigem confirmação separada. A fonte não converte esta ficha em calendário validado para Sardoura.",
      "adaptacao_local": {
       "estado": "provisoria",
-      "nota": "Não há observações fenológicas datadas nesta parcela de Sardoura; a época pode variar com o ano e a cultivar."
+      "nota": "A fenologia na parcela depende de cultivar, exposição, altitude e ano; registar observações datadas antes de usar como previsão local."
      }
     }
    }
@@ -34368,31 +34541,31 @@
      "nota": "A fonte é uma orientação para o grupo, não uma prescrição de dose para esta espécie. Mantêm-se por validar a necessidade, a dose e a análise de solo da parcela."
     },
     "floracao": {
-     "estado": "provisorio",
+     "estado": "parcial",
      "data_revisao": "2026-12-18",
      "alcance": {
       "verificado": [
-       "identificacao"
+       "texto"
       ],
       "por_rever": [
-       "texto"
+       "meses"
       ]
      },
      "fontes": [
       {
-       "titulo": "RHS — Aloysia citrodora",
+       "titulo": "Perfil botânico/guia de cultivo — Aloysia citrodora",
        "url": "https://www.rhs.org.uk/plants/284648/aloysia-citrodora/details",
-       "seccao": "Plant profile / descrição e época de floração — requer consulta específica",
-       "consultado": "2026-11-20",
+       "seccao": "Fenologia geral, período ou características reprodutivas (não valida todos os pormenores por cultivar)",
+       "consultado": "2026-12-18",
        "sustenta": [
-        "identificacao"
+        "texto"
        ]
       }
      ],
-     "nota": "Referência de época/classe botânica sem comprovação da data ou da duração da floração em Sardoura; o texto herdado não foi alterado. A referência específica provém da v97; não se presume que tenha validado este campo.",
+     "nota": "Fonte dedicada ao táxon ou à cultura. Só sustenta a descrição fenológica geral; pormenores não expressos na fonte, cultivares, duração e datas locais exigem confirmação separada. A fonte não converte esta ficha em calendário validado para Sardoura.",
      "adaptacao_local": {
       "estado": "provisoria",
-      "nota": "Não há observações fenológicas datadas nesta parcela de Sardoura; a época pode variar com o ano e a cultivar."
+      "nota": "A fenologia na parcela depende de cultivar, exposição, altitude e ano; registar observações datadas antes de usar como previsão local."
      }
     }
    },
@@ -35084,31 +35257,31 @@
      "nota": "A fonte é uma orientação para o grupo, não uma prescrição de dose para esta espécie. Mantêm-se por validar a necessidade, a dose e a análise de solo da parcela."
     },
     "floracao": {
-     "estado": "provisorio",
+     "estado": "parcial",
      "data_revisao": "2026-12-18",
      "alcance": {
       "verificado": [
-       "identificacao"
+       "texto"
       ],
       "por_rever": [
-       "texto"
+       "meses"
       ]
      },
      "fontes": [
       {
-       "titulo": "RHS — Pittosporum tobira",
+       "titulo": "Perfil botânico/guia de cultivo — Pittosporum tobira",
        "url": "https://www.rhs.org.uk/plants/13205/pittosporum-tobira/details",
-       "seccao": "Plant profile / descrição e época de floração — requer consulta específica",
-       "consultado": "2026-11-20",
+       "seccao": "Fenologia geral, período ou características reprodutivas (não valida todos os pormenores por cultivar)",
+       "consultado": "2026-12-18",
        "sustenta": [
-        "identificacao"
+        "texto"
        ]
       }
      ],
-     "nota": "Referência de época/classe botânica sem comprovação da data ou da duração da floração em Sardoura; o texto herdado não foi alterado. A referência específica provém da v97; não se presume que tenha validado este campo.",
+     "nota": "Fonte dedicada ao táxon ou à cultura. Só sustenta a descrição fenológica geral; pormenores não expressos na fonte, cultivares, duração e datas locais exigem confirmação separada. A fonte não converte esta ficha em calendário validado para Sardoura.",
      "adaptacao_local": {
       "estado": "provisoria",
-      "nota": "Não há observações fenológicas datadas nesta parcela de Sardoura; a época pode variar com o ano e a cultivar."
+      "nota": "A fenologia na parcela depende de cultivar, exposição, altitude e ano; registar observações datadas antes de usar como previsão local."
      }
     }
    }
@@ -35435,31 +35608,31 @@
      "nota": "A fonte é uma orientação para o grupo, não uma prescrição de dose para esta espécie. Mantêm-se por validar a necessidade, a dose e a análise de solo da parcela."
     },
     "floracao": {
-     "estado": "provisorio",
+     "estado": "parcial",
      "data_revisao": "2026-12-18",
      "alcance": {
       "verificado": [
-       "identificacao"
+       "texto"
       ],
       "por_rever": [
-       "texto"
+       "meses"
       ]
      },
      "fontes": [
       {
-       "titulo": "RHS — Tibouchina urvilleana",
+       "titulo": "Perfil botânico/guia de cultivo — Tibouchina urvilleana",
        "url": "https://www.rhs.org.uk/plants/18220/tibouchina-urvilleana/details",
-       "seccao": "Plant profile / descrição e época de floração — requer consulta específica",
-       "consultado": "2026-11-20",
+       "seccao": "Fenologia geral, período ou características reprodutivas (não valida todos os pormenores por cultivar)",
+       "consultado": "2026-12-18",
        "sustenta": [
-        "identificacao"
+        "texto"
        ]
       }
      ],
-     "nota": "Referência de época/classe botânica sem comprovação da data ou da duração da floração em Sardoura; o texto herdado não foi alterado. A referência específica provém da v97; não se presume que tenha validado este campo.",
+     "nota": "Fonte dedicada ao táxon ou à cultura. Só sustenta a descrição fenológica geral; pormenores não expressos na fonte, cultivares, duração e datas locais exigem confirmação separada. A fonte não converte esta ficha em calendário validado para Sardoura.",
      "adaptacao_local": {
       "estado": "provisoria",
-      "nota": "Não há observações fenológicas datadas nesta parcela de Sardoura; a época pode variar com o ano e a cultivar."
+      "nota": "A fenologia na parcela depende de cultivar, exposição, altitude e ano; registar observações datadas antes de usar como previsão local."
      }
     }
    }
@@ -35911,9 +36084,18 @@
        "sustenta": [
         "tecnica"
        ]
+      },
+      {
+       "titulo": "RHS — guia da cultura / alimentação e cobertura do solo",
+       "url": "https://www.rhs.org.uk/plants/roses/growing-guide",
+       "seccao": "Growing guide; feeding and/or mulching",
+       "consultado": "2026-12-18",
+       "sustenta": [
+        "tecnica"
+       ]
       }
      ],
-     "nota": "A fonte é uma orientação para o grupo, não uma prescrição de dose para esta espécie. Mantêm-se por validar a necessidade, a dose e a análise de solo da parcela."
+     "nota": "Documentação mais específica da cultura acrescentada à fonte geral. Valida apenas a técnica genérica de gestão da fertilidade/cobertura do solo, NÃO a necessidade concreta de adubo, doses, calendário nem todos os pormenores do texto herdado. Exige análise do solo e verificação das condições de Sardoura."
     }
    }
   },
@@ -36639,31 +36821,31 @@
      "nota": "A fonte é uma orientação para o grupo, não uma prescrição de dose para esta espécie. Mantêm-se por validar a necessidade, a dose e a análise de solo da parcela."
     },
     "floracao": {
-     "estado": "provisorio",
+     "estado": "parcial",
      "data_revisao": "2026-12-18",
      "alcance": {
       "verificado": [
-       "identificacao"
+       "texto"
       ],
       "por_rever": [
-       "texto"
+       "meses"
       ]
      },
      "fontes": [
       {
-       "titulo": "RHS — Tamarix gallica",
+       "titulo": "Perfil botânico/guia de cultivo — Tamarix spp.",
        "url": "https://www.rhs.org.uk/plants/56738/tamarix-gallica/details",
-       "seccao": "Plant profile / descrição e época de floração — requer consulta específica",
-       "consultado": "2026-11-20",
+       "seccao": "Fenologia geral, período ou características reprodutivas (não valida todos os pormenores por cultivar)",
+       "consultado": "2026-12-18",
        "sustenta": [
-        "identificacao"
+        "texto"
        ]
       }
      ],
-     "nota": "Referência de época/classe botânica sem comprovação da data ou da duração da floração em Sardoura; o texto herdado não foi alterado. A referência específica provém da v97; não se presume que tenha validado este campo.",
+     "nota": "Fonte dedicada ao táxon ou à cultura. Só sustenta a descrição fenológica geral; pormenores não expressos na fonte, cultivares, duração e datas locais exigem confirmação separada. A fonte não converte esta ficha em calendário validado para Sardoura.",
      "adaptacao_local": {
       "estado": "provisoria",
-      "nota": "Não há observações fenológicas datadas nesta parcela de Sardoura; a época pode variar com o ano e a cultivar."
+      "nota": "A fenologia na parcela depende de cultivar, exposição, altitude e ano; registar observações datadas antes de usar como previsão local."
      }
     }
    }
@@ -42367,31 +42549,31 @@
      ]
     },
     "floracao": {
-     "estado": "provisorio",
+     "estado": "parcial",
      "data_revisao": "2026-12-18",
      "alcance": {
       "verificado": [
-       "identificacao"
+       "texto"
       ],
       "por_rever": [
-       "texto"
+       "meses"
       ]
      },
      "fontes": [
       {
-       "titulo": "RHS — melons",
+       "titulo": "Perfil botânico/guia de cultivo — Cucumis melo",
        "url": "https://www.rhs.org.uk/fruit/melons/grow-your-own",
-       "seccao": "Plant profile / descrição e época de floração — requer consulta específica",
-       "consultado": "2026-12-17",
+       "seccao": "Fenologia geral, período ou características reprodutivas (não valida todos os pormenores por cultivar)",
+       "consultado": "2026-12-18",
        "sustenta": [
-        "identificacao"
+        "texto"
        ]
       }
      ],
-     "nota": "Referência de época/classe botânica sem comprovação da data ou da duração da floração em Sardoura; o texto herdado não foi alterado. A referência específica provém da v97; não se presume que tenha validado este campo.",
+     "nota": "Fonte dedicada ao táxon ou à cultura. Só sustenta a descrição fenológica geral; pormenores não expressos na fonte, cultivares, duração e datas locais exigem confirmação separada. A fonte não converte esta ficha em calendário validado para Sardoura.",
      "adaptacao_local": {
       "estado": "provisoria",
-      "nota": "Não há observações fenológicas datadas nesta parcela de Sardoura; a época pode variar com o ano e a cultivar."
+      "nota": "A fenologia na parcela depende de cultivar, exposição, altitude e ano; registar observações datadas antes de usar como previsão local."
      }
     }
    }
@@ -44185,31 +44367,31 @@
      ]
     },
     "floracao": {
-     "estado": "provisorio",
+     "estado": "parcial",
      "data_revisao": "2026-12-18",
      "alcance": {
       "verificado": [
-       "identificacao"
+       "texto"
       ],
       "por_rever": [
-       "texto"
+       "meses"
       ]
      },
      "fontes": [
       {
-       "titulo": "plants.ces.ncsu.edu — plants/hyacinthus-orientalis",
+       "titulo": "Perfil botânico/guia de cultivo — Hyacinthus orientalis",
        "url": "https://plants.ces.ncsu.edu/plants/hyacinthus-orientalis/",
-       "seccao": "Plant profile / descrição e época de floração — requer consulta específica",
-       "consultado": "2026-12-17",
+       "seccao": "Fenologia geral, período ou características reprodutivas (não valida todos os pormenores por cultivar)",
+       "consultado": "2026-12-18",
        "sustenta": [
-        "identificacao"
+        "texto"
        ]
       }
      ],
-     "nota": "Referência de época/classe botânica sem comprovação da data ou da duração da floração em Sardoura; o texto herdado não foi alterado. A referência específica provém da v97; não se presume que tenha validado este campo.",
+     "nota": "Fonte dedicada ao táxon ou à cultura. Só sustenta a descrição fenológica geral; pormenores não expressos na fonte, cultivares, duração e datas locais exigem confirmação separada. A fonte não converte esta ficha em calendário validado para Sardoura.",
      "adaptacao_local": {
       "estado": "provisoria",
-      "nota": "Não há observações fenológicas datadas nesta parcela de Sardoura; a época pode variar com o ano e a cultivar."
+      "nota": "A fenologia na parcela depende de cultivar, exposição, altitude e ano; registar observações datadas antes de usar como previsão local."
      }
     }
    }
@@ -45028,31 +45210,31 @@
      "nota": "A fonte é uma orientação para o grupo, não uma prescrição de dose para esta espécie. Mantêm-se por validar a necessidade, a dose e a análise de solo da parcela."
     },
     "floracao": {
-     "estado": "provisorio",
+     "estado": "parcial",
      "data_revisao": "2026-12-18",
      "alcance": {
       "verificado": [
-       "identificacao"
+       "texto"
       ],
       "por_rever": [
-       "texto"
+       "meses"
       ]
      },
      "fontes": [
       {
-       "titulo": "plants.ces.ncsu.edu — Jacaranda mimosifolia",
+       "titulo": "Perfil botânico/guia de cultivo — Jacaranda mimosifolia",
        "url": "https://plants.ces.ncsu.edu/plants/jacaranda-mimosifolia/",
-       "seccao": "Plant profile / descrição e época de floração — requer consulta específica",
-       "consultado": "2026-12-17",
+       "seccao": "Fenologia geral, período ou características reprodutivas (não valida todos os pormenores por cultivar)",
+       "consultado": "2026-12-18",
        "sustenta": [
-        "identificacao"
+        "texto"
        ]
       }
      ],
-     "nota": "Referência de época/classe botânica sem comprovação da data ou da duração da floração em Sardoura; o texto herdado não foi alterado. A referência específica provém da v97; não se presume que tenha validado este campo.",
+     "nota": "Fonte dedicada ao táxon ou à cultura. Só sustenta a descrição fenológica geral; pormenores não expressos na fonte, cultivares, duração e datas locais exigem confirmação separada. A fonte não converte esta ficha em calendário validado para Sardoura.",
      "adaptacao_local": {
       "estado": "provisoria",
-      "nota": "Não há observações fenológicas datadas nesta parcela de Sardoura; a época pode variar com o ano e a cultivar."
+      "nota": "A fenologia na parcela depende de cultivar, exposição, altitude e ano; registar observações datadas antes de usar como previsão local."
      }
     }
    }
@@ -45395,31 +45577,31 @@
      "nota": "A fonte é uma orientação para o grupo, não uma prescrição de dose para esta espécie. Mantêm-se por validar a necessidade, a dose e a análise de solo da parcela."
     },
     "floracao": {
-     "estado": "provisorio",
+     "estado": "parcial",
      "data_revisao": "2026-12-18",
      "alcance": {
       "verificado": [
-       "identificacao"
+       "texto"
       ],
       "por_rever": [
-       "texto"
+       "meses"
       ]
      },
      "fontes": [
       {
-       "titulo": "plants.ces.ncsu.edu — Melia azedarach",
+       "titulo": "Perfil botânico/guia de cultivo — Melia azedarach",
        "url": "https://plants.ces.ncsu.edu/plants/melia-azedarach/",
-       "seccao": "Plant profile / descrição e época de floração — requer consulta específica",
-       "consultado": "2026-12-17",
+       "seccao": "Fenologia geral, período ou características reprodutivas (não valida todos os pormenores por cultivar)",
+       "consultado": "2026-12-18",
        "sustenta": [
-        "identificacao"
+        "texto"
        ]
       }
      ],
-     "nota": "Referência de época/classe botânica sem comprovação da data ou da duração da floração em Sardoura; o texto herdado não foi alterado. A referência específica provém da v97; não se presume que tenha validado este campo.",
+     "nota": "Fonte dedicada ao táxon ou à cultura. Só sustenta a descrição fenológica geral; pormenores não expressos na fonte, cultivares, duração e datas locais exigem confirmação separada. A fonte não converte esta ficha em calendário validado para Sardoura.",
      "adaptacao_local": {
       "estado": "provisoria",
-      "nota": "Não há observações fenológicas datadas nesta parcela de Sardoura; a época pode variar com o ano e a cultivar."
+      "nota": "A fenologia na parcela depende de cultivar, exposição, altitude e ano; registar observações datadas antes de usar como previsão local."
      }
     }
    },
@@ -45761,31 +45943,31 @@
      "nota": "A fonte é uma orientação para o grupo, não uma prescrição de dose para esta espécie. Mantêm-se por validar a necessidade, a dose e a análise de solo da parcela."
     },
     "floracao": {
-     "estado": "provisorio",
+     "estado": "parcial",
      "data_revisao": "2026-12-18",
      "alcance": {
       "verificado": [
-       "identificacao"
+       "texto"
       ],
       "por_rever": [
-       "texto"
+       "meses"
       ]
      },
      "fontes": [
       {
-       "titulo": "www.rhs.org.uk — magnolia-acuminata/details",
+       "titulo": "Perfil botânico/guia de cultivo — Magnolia acuminata",
        "url": "https://www.rhs.org.uk/plants/10687/magnolia-acuminata/details",
-       "seccao": "Plant profile / descrição e época de floração — requer consulta específica",
-       "consultado": "2026-12-17",
+       "seccao": "Fenologia geral, período ou características reprodutivas (não valida todos os pormenores por cultivar)",
+       "consultado": "2026-12-18",
        "sustenta": [
-        "identificacao"
+        "texto"
        ]
       }
      ],
-     "nota": "Referência de época/classe botânica sem comprovação da data ou da duração da floração em Sardoura; o texto herdado não foi alterado. A referência específica provém da v97; não se presume que tenha validado este campo.",
+     "nota": "Fonte dedicada ao táxon ou à cultura. Só sustenta a descrição fenológica geral; pormenores não expressos na fonte, cultivares, duração e datas locais exigem confirmação separada. A fonte não converte esta ficha em calendário validado para Sardoura.",
      "adaptacao_local": {
       "estado": "provisoria",
-      "nota": "Não há observações fenológicas datadas nesta parcela de Sardoura; a época pode variar com o ano e a cultivar."
+      "nota": "A fenologia na parcela depende de cultivar, exposição, altitude e ano; registar observações datadas antes de usar como previsão local."
      }
     }
    }
@@ -46066,31 +46248,31 @@
      "nota": "A fonte é uma orientação para o grupo, não uma prescrição de dose para esta espécie. Mantêm-se por validar a necessidade, a dose e a análise de solo da parcela."
     },
     "floracao": {
-     "estado": "provisorio",
+     "estado": "parcial",
      "data_revisao": "2026-12-18",
      "alcance": {
       "verificado": [
-       "identificacao"
+       "texto"
       ],
       "por_rever": [
-       "texto"
+       "meses"
       ]
      },
      "fontes": [
       {
-       "titulo": "www.rhs.org.uk — cupressus-macrocarpa/details",
+       "titulo": "Perfil botânico/guia de cultivo — Cupressus macrocarpa",
        "url": "https://www.rhs.org.uk/plants/5074/cupressus-macrocarpa/details",
-       "seccao": "Plant profile / descrição e época de floração — requer consulta específica",
-       "consultado": "2026-12-17",
+       "seccao": "Fenologia geral, período ou características reprodutivas (não valida todos os pormenores por cultivar)",
+       "consultado": "2026-12-18",
        "sustenta": [
-        "identificacao"
+        "texto"
        ]
       }
      ],
-     "nota": "Referência de época/classe botânica sem comprovação da data ou da duração da floração em Sardoura; o texto herdado não foi alterado. A referência específica provém da v97; não se presume que tenha validado este campo.",
+     "nota": "Fonte dedicada ao táxon ou à cultura. Só sustenta a descrição fenológica geral; pormenores não expressos na fonte, cultivares, duração e datas locais exigem confirmação separada. A fonte não converte esta ficha em calendário validado para Sardoura.",
      "adaptacao_local": {
       "estado": "provisoria",
-      "nota": "Não há observações fenológicas datadas nesta parcela de Sardoura; a época pode variar com o ano e a cultivar."
+      "nota": "A fenologia na parcela depende de cultivar, exposição, altitude e ano; registar observações datadas antes de usar como previsão local."
      }
     }
    }
@@ -46402,31 +46584,31 @@
      "nota": "A fonte é uma orientação para o grupo, não uma prescrição de dose para esta espécie. Mantêm-se por validar a necessidade, a dose e a análise de solo da parcela."
     },
     "floracao": {
-     "estado": "provisorio",
+     "estado": "parcial",
      "data_revisao": "2026-12-18",
      "alcance": {
       "verificado": [
-       "identificacao"
+       "texto"
       ],
       "por_rever": [
-       "texto"
+       "meses"
       ]
      },
      "fontes": [
       {
-       "titulo": "RHS — Cladrastis kentukea",
+       "titulo": "Perfil botânico/guia de cultivo — Cladrastis kentukea",
        "url": "https://www.rhs.org.uk/plants/3898/cladrastis-kentukea/details",
-       "seccao": "Plant profile / descrição e época de floração — requer consulta específica",
-       "consultado": "2026-12-16",
+       "seccao": "Fenologia geral, período ou características reprodutivas (não valida todos os pormenores por cultivar)",
+       "consultado": "2026-12-18",
        "sustenta": [
-        "identificacao"
+        "texto"
        ]
       }
      ],
-     "nota": "Referência de época/classe botânica sem comprovação da data ou da duração da floração em Sardoura; o texto herdado não foi alterado. A referência específica provém da v97; não se presume que tenha validado este campo.",
+     "nota": "Fonte dedicada ao táxon ou à cultura. Só sustenta a descrição fenológica geral; pormenores não expressos na fonte, cultivares, duração e datas locais exigem confirmação separada. A fonte não converte esta ficha em calendário validado para Sardoura.",
      "adaptacao_local": {
       "estado": "provisoria",
-      "nota": "Não há observações fenológicas datadas nesta parcela de Sardoura; a época pode variar com o ano e a cultivar."
+      "nota": "A fenologia na parcela depende de cultivar, exposição, altitude e ano; registar observações datadas antes de usar como previsão local."
      }
     }
    }
@@ -46769,31 +46951,31 @@
      "nota": "A fonte é uma orientação para o grupo, não uma prescrição de dose para esta espécie. Mantêm-se por validar a necessidade, a dose e a análise de solo da parcela."
     },
     "floracao": {
-     "estado": "provisorio",
+     "estado": "parcial",
      "data_revisao": "2026-12-18",
      "alcance": {
       "verificado": [
-       "identificacao"
+       "texto"
       ],
       "por_rever": [
-       "texto"
+       "meses"
       ]
      },
      "fontes": [
       {
-       "titulo": "www.rhs.org.uk — populus-nigra/details",
+       "titulo": "Perfil botânico/guia de cultivo — Populus nigra",
        "url": "https://www.rhs.org.uk/plants/13512/populus-nigra/details",
-       "seccao": "Plant profile / descrição e época de floração — requer consulta específica",
-       "consultado": "2026-12-17",
+       "seccao": "Fenologia geral, período ou características reprodutivas (não valida todos os pormenores por cultivar)",
+       "consultado": "2026-12-18",
        "sustenta": [
-        "identificacao"
+        "texto"
        ]
       }
      ],
-     "nota": "Referência de época/classe botânica sem comprovação da data ou da duração da floração em Sardoura; o texto herdado não foi alterado. A referência específica provém da v97; não se presume que tenha validado este campo.",
+     "nota": "Fonte dedicada ao táxon ou à cultura. Só sustenta a descrição fenológica geral; pormenores não expressos na fonte, cultivares, duração e datas locais exigem confirmação separada. A fonte não converte esta ficha em calendário validado para Sardoura.",
      "adaptacao_local": {
       "estado": "provisoria",
-      "nota": "Não há observações fenológicas datadas nesta parcela de Sardoura; a época pode variar com o ano e a cultivar."
+      "nota": "A fenologia na parcela depende de cultivar, exposição, altitude e ano; registar observações datadas antes de usar como previsão local."
      }
     },
     "autoctone": {
@@ -47164,31 +47346,31 @@
      "nota": "A fonte é uma orientação para o grupo, não uma prescrição de dose para esta espécie. Mantêm-se por validar a necessidade, a dose e a análise de solo da parcela."
     },
     "floracao": {
-     "estado": "provisorio",
+     "estado": "parcial",
      "data_revisao": "2026-12-18",
      "alcance": {
       "verificado": [
-       "identificacao"
+       "texto"
       ],
       "por_rever": [
-       "texto"
+       "meses"
       ]
      },
      "fontes": [
       {
-       "titulo": "www.rhs.org.uk — populus-alba/details",
+       "titulo": "Perfil botânico/guia de cultivo — Populus alba",
        "url": "https://www.rhs.org.uk/plants/13503/populus-alba/details",
-       "seccao": "Plant profile / descrição e época de floração — requer consulta específica",
-       "consultado": "2026-12-17",
+       "seccao": "Fenologia geral, período ou características reprodutivas (não valida todos os pormenores por cultivar)",
+       "consultado": "2026-12-18",
        "sustenta": [
-        "identificacao"
+        "texto"
        ]
       }
      ],
-     "nota": "Referência de época/classe botânica sem comprovação da data ou da duração da floração em Sardoura; o texto herdado não foi alterado. A referência específica provém da v97; não se presume que tenha validado este campo.",
+     "nota": "Fonte dedicada ao táxon ou à cultura. Só sustenta a descrição fenológica geral; pormenores não expressos na fonte, cultivares, duração e datas locais exigem confirmação separada. A fonte não converte esta ficha em calendário validado para Sardoura.",
      "adaptacao_local": {
       "estado": "provisoria",
-      "nota": "Não há observações fenológicas datadas nesta parcela de Sardoura; a época pode variar com o ano e a cultivar."
+      "nota": "A fenologia na parcela depende de cultivar, exposição, altitude e ano; registar observações datadas antes de usar como previsão local."
      }
     },
     "autoctone": {
@@ -47568,31 +47750,31 @@
      "nota": "A fonte é uma orientação para o grupo, não uma prescrição de dose para esta espécie. Mantêm-se por validar a necessidade, a dose e a análise de solo da parcela."
     },
     "floracao": {
-     "estado": "provisorio",
+     "estado": "parcial",
      "data_revisao": "2026-12-18",
      "alcance": {
       "verificado": [
-       "identificacao"
+       "texto"
       ],
       "por_rever": [
-       "texto"
+       "meses"
       ]
      },
      "fontes": [
       {
-       "titulo": "www.rhs.org.uk — populus-tremula/details",
+       "titulo": "Perfil botânico/guia de cultivo — Populus tremula",
        "url": "https://www.rhs.org.uk/plants/13520/populus-tremula/details",
-       "seccao": "Plant profile / descrição e época de floração — requer consulta específica",
-       "consultado": "2026-12-17",
+       "seccao": "Fenologia geral, período ou características reprodutivas (não valida todos os pormenores por cultivar)",
+       "consultado": "2026-12-18",
        "sustenta": [
-        "identificacao"
+        "texto"
        ]
       }
      ],
-     "nota": "Referência de época/classe botânica sem comprovação da data ou da duração da floração em Sardoura; o texto herdado não foi alterado. A referência específica provém da v97; não se presume que tenha validado este campo.",
+     "nota": "Fonte dedicada ao táxon ou à cultura. Só sustenta a descrição fenológica geral; pormenores não expressos na fonte, cultivares, duração e datas locais exigem confirmação separada. A fonte não converte esta ficha em calendário validado para Sardoura.",
      "adaptacao_local": {
       "estado": "provisoria",
-      "nota": "Não há observações fenológicas datadas nesta parcela de Sardoura; a época pode variar com o ano e a cultivar."
+      "nota": "A fenologia na parcela depende de cultivar, exposição, altitude e ano; registar observações datadas antes de usar como previsão local."
      }
     },
     "autoctone": {
@@ -48628,31 +48810,31 @@
      "nota": "A fonte é uma orientação para o grupo, não uma prescrição de dose para esta espécie. Mantêm-se por validar a necessidade, a dose e a análise de solo da parcela."
     },
     "floracao": {
-     "estado": "provisorio",
+     "estado": "parcial",
      "data_revisao": "2026-12-18",
      "alcance": {
       "verificado": [
-       "identificacao"
+       "texto"
       ],
       "por_rever": [
-       "texto"
+       "meses"
       ]
      },
      "fontes": [
       {
-       "titulo": "RHS, Sorbus aucuparia Fifeana",
-       "url": "https://www.rhs.org.uk/plants/332263/sorbus-aucuparia-fifeana/details",
-       "seccao": "Plant profile / descrição e época de floração — requer consulta específica",
-       "consultado": "2026-12-16",
+       "titulo": "Perfil botânico/guia de cultivo — Sorbus aucuparia",
+       "url": "https://www.rhs.org.uk/plants/17539/sorbus-aucuparia/details",
+       "seccao": "Fenologia geral, período ou características reprodutivas (não valida todos os pormenores por cultivar)",
+       "consultado": "2026-12-18",
        "sustenta": [
-        "identificacao"
+        "texto"
        ]
       }
      ],
-     "nota": "Referência de época/classe botânica sem comprovação da data ou da duração da floração em Sardoura; o texto herdado não foi alterado. A referência específica provém da v97; não se presume que tenha validado este campo.",
+     "nota": "Fonte dedicada ao táxon ou à cultura. Só sustenta a descrição fenológica geral; pormenores não expressos na fonte, cultivares, duração e datas locais exigem confirmação separada. A fonte não converte esta ficha em calendário validado para Sardoura.",
      "adaptacao_local": {
       "estado": "provisoria",
-      "nota": "Não há observações fenológicas datadas nesta parcela de Sardoura; a época pode variar com o ano e a cultivar."
+      "nota": "A fenologia na parcela depende de cultivar, exposição, altitude e ano; registar observações datadas antes de usar como previsão local."
      }
     },
     "autoctone": {
@@ -49017,31 +49199,31 @@
      "nota": "A fonte é uma orientação para o grupo, não uma prescrição de dose para esta espécie. Mantêm-se por validar a necessidade, a dose e a análise de solo da parcela."
     },
     "floracao": {
-     "estado": "provisorio",
+     "estado": "parcial",
      "data_revisao": "2026-12-18",
      "alcance": {
       "verificado": [
-       "identificacao"
+       "texto"
       ],
       "por_rever": [
-       "texto"
+       "meses"
       ]
      },
      "fontes": [
       {
-       "titulo": "www.rhs.org.uk — sorbus-torminalis/details",
+       "titulo": "Perfil botânico/guia de cultivo — Sorbus torminalis",
        "url": "https://www.rhs.org.uk/plants/17606/sorbus-torminalis/details",
-       "seccao": "Plant profile / descrição e época de floração — requer consulta específica",
-       "consultado": "2026-12-17",
+       "seccao": "Fenologia geral, período ou características reprodutivas (não valida todos os pormenores por cultivar)",
+       "consultado": "2026-12-18",
        "sustenta": [
-        "identificacao"
+        "texto"
        ]
       }
      ],
-     "nota": "Referência de época/classe botânica sem comprovação da data ou da duração da floração em Sardoura; o texto herdado não foi alterado. A referência específica provém da v97; não se presume que tenha validado este campo.",
+     "nota": "Fonte dedicada ao táxon ou à cultura. Só sustenta a descrição fenológica geral; pormenores não expressos na fonte, cultivares, duração e datas locais exigem confirmação separada. A fonte não converte esta ficha em calendário validado para Sardoura.",
      "adaptacao_local": {
       "estado": "provisoria",
-      "nota": "Não há observações fenológicas datadas nesta parcela de Sardoura; a época pode variar com o ano e a cultivar."
+      "nota": "A fenologia na parcela depende de cultivar, exposição, altitude e ano; registar observações datadas antes de usar como previsão local."
      }
     },
     "autoctone": {
@@ -49372,31 +49554,31 @@
      "nota": "A fonte é uma orientação para o grupo, não uma prescrição de dose para esta espécie. Mantêm-se por validar a necessidade, a dose e a análise de solo da parcela."
     },
     "floracao": {
-     "estado": "provisorio",
+     "estado": "parcial",
      "data_revisao": "2026-12-18",
      "alcance": {
       "verificado": [
-       "identificacao"
+       "texto"
       ],
       "por_rever": [
-       "texto"
+       "meses"
       ]
      },
      "fontes": [
       {
-       "titulo": "plants.ces.ncsu.edu — plants/taxus-baccata",
-       "url": "https://plants.ces.ncsu.edu/plants/taxus-baccata/",
-       "seccao": "Plant profile / descrição e época de floração — requer consulta específica",
-       "consultado": "2026-12-17",
+       "titulo": "Perfil botânico/guia de cultivo — Taxus baccata",
+       "url": "https://www.rhs.org.uk/plants/18001/taxus-baccata/details",
+       "seccao": "Fenologia geral, período ou características reprodutivas (não valida todos os pormenores por cultivar)",
+       "consultado": "2026-12-18",
        "sustenta": [
-        "identificacao"
+        "texto"
        ]
       }
      ],
-     "nota": "Referência de época/classe botânica sem comprovação da data ou da duração da floração em Sardoura; o texto herdado não foi alterado. A referência específica provém da v97; não se presume que tenha validado este campo.",
+     "nota": "Fonte dedicada ao táxon ou à cultura. Só sustenta a descrição fenológica geral; pormenores não expressos na fonte, cultivares, duração e datas locais exigem confirmação separada. A fonte não converte esta ficha em calendário validado para Sardoura.",
      "adaptacao_local": {
       "estado": "provisoria",
-      "nota": "Não há observações fenológicas datadas nesta parcela de Sardoura; a época pode variar com o ano e a cultivar."
+      "nota": "A fenologia na parcela depende de cultivar, exposição, altitude e ano; registar observações datadas antes de usar como previsão local."
      }
     },
     "autoctone": {
@@ -49774,31 +49956,31 @@
      "nota": "A fonte é uma orientação para o grupo, não uma prescrição de dose para esta espécie. Mantêm-se por validar a necessidade, a dose e a análise de solo da parcela."
     },
     "floracao": {
-     "estado": "provisorio",
+     "estado": "parcial",
      "data_revisao": "2026-12-18",
      "alcance": {
       "verificado": [
-       "identificacao"
+       "texto"
       ],
       "por_rever": [
-       "texto"
+       "meses"
       ]
      },
      "fontes": [
       {
-       "titulo": "www.rhs.org.uk — ulmus-minor/details",
+       "titulo": "Perfil botânico/guia de cultivo — Ulmus minor",
        "url": "https://www.rhs.org.uk/plants/164598/ulmus-minor/details",
-       "seccao": "Plant profile / descrição e época de floração — requer consulta específica",
-       "consultado": "2026-12-17",
+       "seccao": "Fenologia geral, período ou características reprodutivas (não valida todos os pormenores por cultivar)",
+       "consultado": "2026-12-18",
        "sustenta": [
-        "identificacao"
+        "texto"
        ]
       }
      ],
-     "nota": "Referência de época/classe botânica sem comprovação da data ou da duração da floração em Sardoura; o texto herdado não foi alterado. A referência específica provém da v97; não se presume que tenha validado este campo.",
+     "nota": "Fonte dedicada ao táxon ou à cultura. Só sustenta a descrição fenológica geral; pormenores não expressos na fonte, cultivares, duração e datas locais exigem confirmação separada. A fonte não converte esta ficha em calendário validado para Sardoura.",
      "adaptacao_local": {
       "estado": "provisoria",
-      "nota": "Não há observações fenológicas datadas nesta parcela de Sardoura; a época pode variar com o ano e a cultivar."
+      "nota": "A fenologia na parcela depende de cultivar, exposição, altitude e ano; registar observações datadas antes de usar como previsão local."
      }
     },
     "autoctone": {
@@ -50105,31 +50287,31 @@
      "nota": "A fonte é uma orientação para o grupo, não uma prescrição de dose para esta espécie. Mantêm-se por validar a necessidade, a dose e a análise de solo da parcela."
     },
     "floracao": {
-     "estado": "provisorio",
+     "estado": "parcial",
      "data_revisao": "2026-12-18",
      "alcance": {
       "verificado": [
-       "identificacao"
+       "texto"
       ],
       "por_rever": [
-       "texto"
+       "meses"
       ]
      },
      "fontes": [
       {
-       "titulo": "www.rhs.org.uk — pyrus-cordata/details",
+       "titulo": "Perfil botânico/guia de cultivo — Pyrus cordata",
        "url": "https://www.rhs.org.uk/plants/80716/pyrus-cordata/details",
-       "seccao": "Plant profile / descrição e época de floração — requer consulta específica",
-       "consultado": "2026-12-17",
+       "seccao": "Fenologia geral, período ou características reprodutivas (não valida todos os pormenores por cultivar)",
+       "consultado": "2026-12-18",
        "sustenta": [
-        "identificacao"
+        "texto"
        ]
       }
      ],
-     "nota": "Referência de época/classe botânica sem comprovação da data ou da duração da floração em Sardoura; o texto herdado não foi alterado. A referência específica provém da v97; não se presume que tenha validado este campo.",
+     "nota": "Fonte dedicada ao táxon ou à cultura. Só sustenta a descrição fenológica geral; pormenores não expressos na fonte, cultivares, duração e datas locais exigem confirmação separada. A fonte não converte esta ficha em calendário validado para Sardoura.",
      "adaptacao_local": {
       "estado": "provisoria",
-      "nota": "Não há observações fenológicas datadas nesta parcela de Sardoura; a época pode variar com o ano e a cultivar."
+      "nota": "A fenologia na parcela depende de cultivar, exposição, altitude e ano; registar observações datadas antes de usar como previsão local."
      }
     },
     "autoctone": {
@@ -50475,31 +50657,31 @@
      "nota": "A fonte é uma orientação para o grupo, não uma prescrição de dose para esta espécie. Mantêm-se por validar a necessidade, a dose e a análise de solo da parcela."
     },
     "floracao": {
-     "estado": "provisorio",
+     "estado": "parcial",
      "data_revisao": "2026-12-18",
      "alcance": {
       "verificado": [
-       "identificacao"
+       "texto"
       ],
       "por_rever": [
-       "texto"
+       "meses"
       ]
      },
      "fontes": [
       {
-       "titulo": "www.rhs.org.uk — pinus-pinaster/details",
+       "titulo": "Perfil botânico/guia de cultivo — Pinus pinaster",
        "url": "https://www.rhs.org.uk/plants/13119/pinus-pinaster/details",
-       "seccao": "Plant profile / descrição e época de floração — requer consulta específica",
-       "consultado": "2026-12-17",
+       "seccao": "Fenologia geral, período ou características reprodutivas (não valida todos os pormenores por cultivar)",
+       "consultado": "2026-12-18",
        "sustenta": [
-        "identificacao"
+        "texto"
        ]
       }
      ],
-     "nota": "Referência de época/classe botânica sem comprovação da data ou da duração da floração em Sardoura; o texto herdado não foi alterado. A referência específica provém da v97; não se presume que tenha validado este campo.",
+     "nota": "Fonte dedicada ao táxon ou à cultura. Só sustenta a descrição fenológica geral; pormenores não expressos na fonte, cultivares, duração e datas locais exigem confirmação separada. A fonte não converte esta ficha em calendário validado para Sardoura.",
      "adaptacao_local": {
       "estado": "provisoria",
-      "nota": "Não há observações fenológicas datadas nesta parcela de Sardoura; a época pode variar com o ano e a cultivar."
+      "nota": "A fenologia na parcela depende de cultivar, exposição, altitude e ano; registar observações datadas antes de usar como previsão local."
      }
     },
     "autoctone": {
@@ -52037,31 +52219,31 @@
      "nota": "A fonte é uma orientação para o grupo, não uma prescrição de dose para esta espécie. Mantêm-se por validar a necessidade, a dose e a análise de solo da parcela."
     },
     "floracao": {
-     "estado": "provisorio",
+     "estado": "parcial",
      "data_revisao": "2026-12-18",
      "alcance": {
       "verificado": [
-       "identificacao"
+       "texto"
       ],
       "por_rever": [
-       "texto"
+       "meses"
       ]
      },
      "fontes": [
       {
-       "titulo": "RHS — Thuja plicata",
+       "titulo": "Perfil botânico/guia de cultivo — Thuja plicata",
        "url": "https://www.rhs.org.uk/plants/18154/thuja-plicata/details",
-       "seccao": "Plant profile / descrição e época de floração — requer consulta específica",
-       "consultado": "2026-11-26",
+       "seccao": "Fenologia geral, período ou características reprodutivas (não valida todos os pormenores por cultivar)",
+       "consultado": "2026-12-18",
        "sustenta": [
-        "identificacao"
+        "texto"
        ]
       }
      ],
-     "nota": "Referência de época/classe botânica sem comprovação da data ou da duração da floração em Sardoura; o texto herdado não foi alterado. A referência específica provém da v97; não se presume que tenha validado este campo.",
+     "nota": "Fonte dedicada ao táxon ou à cultura. Só sustenta a descrição fenológica geral; pormenores não expressos na fonte, cultivares, duração e datas locais exigem confirmação separada. A fonte não converte esta ficha em calendário validado para Sardoura.",
      "adaptacao_local": {
       "estado": "provisoria",
-      "nota": "Não há observações fenológicas datadas nesta parcela de Sardoura; a época pode variar com o ano e a cultivar."
+      "nota": "A fenologia na parcela depende de cultivar, exposição, altitude e ano; registar observações datadas antes de usar como previsão local."
      }
     }
    }
@@ -52403,31 +52585,31 @@
      "nota": "A fonte é uma orientação para o grupo, não uma prescrição de dose para esta espécie. Mantêm-se por validar a necessidade, a dose e a análise de solo da parcela."
     },
     "floracao": {
-     "estado": "provisorio",
+     "estado": "parcial",
      "data_revisao": "2026-12-18",
      "alcance": {
       "verificado": [
-       "identificacao"
+       "texto"
       ],
       "por_rever": [
-       "texto"
+       "meses"
       ]
      },
      "fontes": [
       {
-       "titulo": "RHS — Cupressus sempervirens",
+       "titulo": "Perfil botânico/guia de cultivo — Cupressus sempervirens",
        "url": "https://www.rhs.org.uk/plants/5079/cupressus-sempervirens/details",
-       "seccao": "Plant profile / descrição e época de floração — requer consulta específica",
-       "consultado": "2026-11-26",
+       "seccao": "Fenologia geral, período ou características reprodutivas (não valida todos os pormenores por cultivar)",
+       "consultado": "2026-12-18",
        "sustenta": [
-        "identificacao"
+        "texto"
        ]
       }
      ],
-     "nota": "Referência de época/classe botânica sem comprovação da data ou da duração da floração em Sardoura; o texto herdado não foi alterado. A referência específica provém da v97; não se presume que tenha validado este campo.",
+     "nota": "Fonte dedicada ao táxon ou à cultura. Só sustenta a descrição fenológica geral; pormenores não expressos na fonte, cultivares, duração e datas locais exigem confirmação separada. A fonte não converte esta ficha em calendário validado para Sardoura.",
      "adaptacao_local": {
       "estado": "provisoria",
-      "nota": "Não há observações fenológicas datadas nesta parcela de Sardoura; a época pode variar com o ano e a cultivar."
+      "nota": "A fenologia na parcela depende de cultivar, exposição, altitude e ano; registar observações datadas antes de usar como previsão local."
      }
     }
    }

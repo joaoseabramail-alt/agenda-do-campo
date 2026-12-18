@@ -1,0 +1,453 @@
+{
+  "base": "877de15",
+  "date": "2026-12-18",
+  "flower": {
+    "amendoeira": {
+      "taxon": "Prunus dulcis",
+      "url": "https://www.rhs.org.uk/plants/323239/prunus-communis/details",
+      "texto": "Floresce cedo, normalmente no fim do inverno. A época depende muito da cultivar."
+    },
+    "amoreira": {
+      "taxon": "Morus nigra / Morus alba",
+      "url": "https://www.rhs.org.uk/fruit/mulberries/grow-your-own",
+      "texto": "Flores discretas na primavera. A expressão das flores masculinas e femininas varia com a espécie e a cultivar."
+    },
+    "aveleira": {
+      "taxon": "Corylus avellana",
+      "url": "https://www.rhs.org.uk/nuts/cobnuts-filberts",
+      "texto": "Amentilhos masculinos e pequenas flores femininas no inverno ou início da primavera. Escolha polinizadores compatíveis com calendários coincidentes."
+    },
+    "castanheiro": {
+      "taxon": "Castanea sativa",
+      "url": "https://www.rhs.org.uk/science/help-our-research/check-a-sweet-chestnut",
+      "texto": "Em geral do fim da primavera ao início do verão. Combine cultivares compatíveis com sobreposição de floração."
+    },
+    "laranjeira": {
+      "taxon": "Citrus × sinensis",
+      "url": "https://www.rhs.org.uk/plants/55274/citrus-sinensis/details",
+      "texto": "A principal floração costuma ocorrer na primavera. Alguns citrinos, sobretudo limoeiros, podem voltar a florescer noutras épocas."
+    },
+    "limoeiro": {
+      "taxon": "Citrus × limon",
+      "url": "https://www.rhs.org.uk/plants/384894/citrus-limon/details",
+      "texto": "A principal floração costuma ocorrer na primavera. Alguns citrinos, sobretudo limoeiros, podem voltar a florescer noutras épocas."
+    },
+    "damasqueiro": {
+      "taxon": "Prunus armeniaca",
+      "url": "https://www.rhs.org.uk/fruit/apricots/grow-your-own",
+      "texto": "Floresce muito cedo, no fim do inverno ou início da primavera. Em sítios frios, procure abrigo para as flores."
+    },
+    "feijoa": {
+      "taxon": "Acca sellowiana",
+      "url": "https://www.rhs.org.uk/plants/26630/acca-sellowiana/details",
+      "texto": "Floresce geralmente do fim da primavera ao início do verão. A necessidade de polinização cruzada varia com a cultivar."
+    },
+    "marmeleiro": {
+      "taxon": "Cydonia oblonga",
+      "url": "https://www.rhs.org.uk/fruit/quince/grow-your-own",
+      "texto": "Floresce na primavera, nas pontas de rebentos curtos."
+    },
+    "nectarina": {
+      "taxon": "Prunus persica var. nucipersica",
+      "url": "https://www.rhs.org.uk/fruit/nectarines/grow-your-own",
+      "texto": "Floração precoce, no fim do inverno ou início da primavera, conforme a cultivar e o local."
+    },
+    "nogueira": {
+      "taxon": "Juglans regia",
+      "url": "https://www.rhs.org.uk/nuts/walnuts",
+      "texto": "Flores masculinas em amentilhos e femininas na primavera. A libertação de pólen e a recetividade nem sempre coincidem."
+    },
+    "oliveira": {
+      "taxon": "Olea europaea",
+      "url": "https://www.rhs.org.uk/plants/olives/how-to-grow-olives",
+      "texto": "Em Portugal ocorre geralmente de abril a junho, consoante região, cultivar e ano."
+    },
+    "romazeira": {
+      "taxon": "Punica granatum",
+      "url": "https://www.rhs.org.uk/plants/14189/punica-granatum/details",
+      "texto": "Floresce do fim da primavera ao verão, variando com a cultivar e as condições."
+    },
+    "framboeseira": {
+      "taxon": "Rubus idaeus",
+      "url": "https://www.rhs.org.uk/fruit/raspberries/grow-your-own",
+      "texto": "As variedades de verão florescem nas varas do ano anterior. As remontantes também florescem nas varas do próprio ano."
+    },
+    "groselheira": {
+      "taxon": "Ribes rubrum",
+      "url": "https://www.rhs.org.uk/fruit/redcurrants/grow-your-own",
+      "texto": "Floração primaveril em cachos, em ramos curtos e madeira produtiva."
+    },
+    "kiwi": {
+      "taxon": "Actinidia deliciosa",
+      "url": "https://www.rhs.org.uk/fruit/kiwi/grow-your-own",
+      "texto": "Fim da primavera. Nas variedades dioicas, o polinizador masculino deve florescer ao mesmo tempo que as plantas femininas."
+    },
+    "mirtilo": {
+      "taxon": "Vaccinium corymbosum",
+      "url": "https://www.rhs.org.uk/fruit/blueberries/grow-your-own",
+      "texto": "Floresce na primavera. A época varia com a variedade; cultivares de floração coincidente favorecem a polinização cruzada."
+    },
+    "morangueiro": {
+      "taxon": "Fragaria × ananassa",
+      "url": "https://www.rhs.org.uk/fruit/strawberries/grow-your-own",
+      "texto": "Floração principal na primavera nas variedades de uma colheita. As remontantes podem voltar a florir durante a estação."
+    },
+    "lavanda": {
+      "taxon": "Lavandula spp.",
+      "url": "https://www.rhs.org.uk/plants/91398/lavandula-angustifolia/details",
+      "texto": "Da primavera ao verão, conforme a espécie."
+    },
+    "amieiro": {
+      "taxon": "Alnus glutinosa",
+      "url": "https://www.rhs.org.uk/plants/897/alnus-glutinosa/details",
+      "texto": "Amentilhos no fim do inverno ou início da primavera."
+    },
+    "arvore_ferro": {
+      "taxon": "Parrotia persica",
+      "url": "https://www.rhs.org.uk/plants/12341/parrotia-persica/details",
+      "texto": "Flores vermelhas discretas no fim do inverno ou início da primavera."
+    },
+    "bordo_japones": {
+      "taxon": "Acer palmatum",
+      "url": "https://www.rhs.org.uk/plants/225/acer-palmatum/details",
+      "texto": "Flores pequenas na primavera, habitualmente discretas."
+    },
+    "carvalho_pantanos": {
+      "taxon": "Quercus palustris",
+      "url": "https://www.rhs.org.uk/plants/14279/quercus-palustris/details",
+      "texto": "Flores discretas na primavera, com amentilhos masculinos."
+    },
+    "carvalho_negral": {
+      "taxon": "Quercus pyrenaica",
+      "url": "https://www.rhs.org.uk/plants/14290/quercus-pyrenaica/details",
+      "texto": "Flores discretas na primavera."
+    },
+    "cerejeira_brava": {
+      "taxon": "Prunus avium (silvestre)",
+      "url": "https://www.rhs.org.uk/plants/13950/prunus-avium/details",
+      "texto": "Flores brancas na primavera, habitualmente antes ou junto das folhas."
+    },
+    "cerejeira_japao": {
+      "taxon": "Prunus serrulata",
+      "url": "https://www.rhs.org.uk/plants/14026/prunus-serrulata-d/details",
+      "texto": "Flores na primavera; a data varia com a cultivar."
+    },
+    "choupo": {
+      "taxon": "Populus spp.",
+      "url": "https://www.rhs.org.uk/plants/13512/populus-nigra/details",
+      "texto": "Amentilhos no fim do inverno ou primavera, conforme a espécie."
+    },
+    "cornus_kousa": {
+      "taxon": "Cornus kousa",
+      "url": "https://www.rhs.org.uk/plants/horticulture-hub/national-plant-collections/cornus",
+      "texto": "Brácteas vistosas do fim da primavera ao início do verão."
+    },
+    "extremosa": {
+      "taxon": "Lagerstroemia indica",
+      "url": "https://www.rhs.org.uk/plants/100448/lagerstroemia-indica/details",
+      "texto": "Flores no verão e, com calor suficiente, até ao outono."
+    },
+    "freixo": {
+      "taxon": "Fraxinus angustifolia",
+      "url": "https://www.rhs.org.uk/plants/7300/fraxinus-angustifolia/details",
+      "texto": "Flores discretas antes ou perto da abertura das folhas."
+    },
+    "ginkgo": {
+      "taxon": "Ginkgo biloba",
+      "url": "https://plants.ces.ncsu.edu/plants/ginkgo-biloba/",
+      "texto": "Estruturas reprodutivas discretas na primavera; a espécie é gimnospérmica e não produz flores verdadeiras."
+    },
+    "liquidambar": {
+      "taxon": "Liquidambar styraciflua",
+      "url": "https://www.rhs.org.uk/plants/10334/liquidambar-styraciflua/details",
+      "texto": "Flores discretas na primavera."
+    },
+    "magnolia_grandiflora": {
+      "taxon": "Magnolia grandiflora",
+      "url": "https://www.rhs.org.uk/plants/10699/magnolia-grandiflora/details",
+      "texto": "Flores brancas durante o verão, podendo prolongar-se para o outono."
+    },
+    "magnolia_stellata": {
+      "taxon": "Magnolia stellata",
+      "url": "https://www.rhs.org.uk/plants/10721/magnolia-stellata/details",
+      "texto": "Flores antes das folhas, no fim do inverno ou início da primavera."
+    },
+    "olaia": {
+      "taxon": "Cercis siliquastrum",
+      "url": "https://www.rhs.org.uk/plants/24283/cercis-siliquastrum/details",
+      "texto": "Flores rosadas na primavera, em ramos antigos e por vezes no tronco."
+    },
+    "pinheiro_manso": {
+      "taxon": "Pinus pinea",
+      "url": "https://www.rhs.org.uk/plants/13122/pinus-pinea/details",
+      "texto": "Estróbilos masculinos e femininos na primavera; não tem flores verdadeiras."
+    },
+    "platano": {
+      "taxon": "Platanus × hispanica",
+      "url": "https://www.rhs.org.uk/plants/96764/platanus-%C3%97-hispanica/details",
+      "texto": "Inflorescências globosas discretas na primavera."
+    },
+    "salgueiro_cinzento": {
+      "taxon": "Salix atrocinerea",
+      "url": "https://www.rhs.org.uk/plants/324269/salix-atrocinerea/details",
+      "texto": "Amentilhos no fim do inverno ou início da primavera."
+    },
+    "sanguinho": {
+      "taxon": "Frangula alnus",
+      "url": "https://www.rhs.org.uk/plants/158867/frangula-alnus/details",
+      "texto": "Flores pequenas do fim da primavera ao verão."
+    },
+    "sobreiro": {
+      "taxon": "Quercus suber",
+      "url": "https://www.rhs.org.uk/plants/14309/quercus-suber/details",
+      "texto": "Flores discretas na primavera, incluindo amentilhos masculinos."
+    },
+    "stewartia": {
+      "taxon": "Stewartia pseudocamellia",
+      "url": "https://www.rhs.org.uk/plants/17794/stewartia-pseudocamellia/details",
+      "texto": "Flores brancas no verão."
+    },
+    "tilia": {
+      "taxon": "Tilia platyphyllos",
+      "url": "https://www.rhs.org.uk/plants/18239/tilia-platyphyllos/details",
+      "texto": "Flores geralmente no verão, com variação entre espécies."
+    },
+    "vidoeiro": {
+      "taxon": "Betula pubescens",
+      "url": "https://www.rhs.org.uk/plants/2269/betula-pubescens/details",
+      "texto": "Amentilhos que libertam pólen na primavera."
+    },
+    "castanheiro_india": {
+      "taxon": "Aesculus hippocastanum",
+      "url": "https://www.rhs.org.uk/plants/585/aesculus-hippocastanum/details",
+      "texto": "Cachos erguidos de flores brancas na primavera (abril–maio)."
+    },
+    "aucuba": {
+      "taxon": "Aucuba japonica",
+      "url": "https://plants.ces.ncsu.edu/plants/aucuba-japonica/",
+      "texto": "Flores pequenas na primavera. Os frutos surgem nas plantas femininas polinizadas."
+    },
+    "azalea": {
+      "taxon": "Rhododendron spp.",
+      "url": "https://plants.ces.ncsu.edu/plants/rhododendron/common-name/azalea/",
+      "texto": "Normalmente na primavera. A época varia com espécie e cultivar."
+    },
+    "budleia": {
+      "taxon": "Buddleja davidii",
+      "url": "https://plants.ces.ncsu.edu/plants/buddleja-davidii/",
+      "texto": "Flores geralmente no verão e até ao início do outono. Evite a dispersão de sementes."
+    },
+    "buganvilia": {
+      "taxon": "Bougainvillea spp.",
+      "url": "https://plants.ces.ncsu.edu/plants/bougainvillea/",
+      "texto": "As brácteas vistosas surgem nos meses quentes, com duração dependente da luz e da temperatura."
+    },
+    "buxo": {
+      "taxon": "Buxus sempervirens",
+      "url": "https://plants.ces.ncsu.edu/plants/buxus-sempervirens/",
+      "texto": "Pequenas flores claras na primavera."
+    },
+    "camelia": {
+      "taxon": "Camellia japonica",
+      "url": "https://www.rhs.org.uk/plants/2845/camellia-japonica/details",
+      "texto": "Do fim do inverno à primavera, conforme a cultivar."
+    },
+    "folhado": {
+      "taxon": "Viburnum tinus",
+      "url": "https://www.rhs.org.uk/plants/18950/viburnum-tinus/details",
+      "texto": "Flores do inverno à primavera."
+    },
+    "forsitia": {
+      "taxon": "Forsythia × intermedia",
+      "url": "https://www.rhs.org.uk/plants/94712/forsythia-%C3%97-intermedia/details",
+      "texto": "Flores amarelas no início da primavera, antes das folhas."
+    },
+    "fotinia": {
+      "taxon": "Photinia × fraseri",
+      "url": "https://www.rhs.org.uk/plants/99292/photinia-%C3%97-fraseri/details",
+      "texto": "Cachos brancos na primavera se o aparo não retirar os botões."
+    },
+    "hamamelis": {
+      "taxon": "Hamamelis spp.",
+      "url": "https://www.rhs.org.uk/plants/witch-hazel",
+      "texto": "Em muitos cultivares, do fim do outono ao fim do inverno; confirme a espécie."
+    },
+    "hibisco": {
+      "taxon": "Hibiscus syriacus",
+      "url": "https://www.rhs.org.uk/plants/40530/hibiscus-syriacus/details",
+      "texto": "Flores no verão e início do outono."
+    },
+    "hortensia": {
+      "taxon": "Hydrangea macrophylla",
+      "url": "https://www.rhs.org.uk/plants/40792/hydrangea-macrophylla-h/details",
+      "texto": "Em geral do verão ao início do outono."
+    },
+    "hortensia_carvalho": {
+      "taxon": "Hydrangea quercifolia",
+      "url": "https://www.rhs.org.uk/plants/8949/hydrangea-quercifolia/details/",
+      "texto": "Inflorescências sobretudo do início a meados do verão."
+    },
+    "jasmim": {
+      "taxon": "Jasminum officinale",
+      "url": "https://www.rhs.org.uk/plants/9454/jasminum-officinale/details",
+      "texto": "Flores perfumadas no verão, podendo prolongar-se no início do outono."
+    },
+    "lantana": {
+      "taxon": "Lantana camara",
+      "url": "https://plants.ces.ncsu.edu/plants/lantana-camara/",
+      "texto": "Flores do fim da primavera ao outono. Espécie invasora: não cultivar nem propagar."
+    },
+    "lilas": {
+      "taxon": "Syringa vulgaris",
+      "url": "https://www.rhs.org.uk/plants/99011/syringa-vulgaris/details",
+      "texto": "Inflorescências perfumadas na primavera."
+    },
+    "limpa_garrafas": {
+      "taxon": "Callistemon citrinus",
+      "url": "https://www.rhs.org.uk/plants/2687/callistemon-citrinus/details",
+      "texto": "Inflorescências cilíndricas sobretudo do fim da primavera ao verão."
+    },
+    "loendro": {
+      "taxon": "Nerium oleander",
+      "url": "https://www.rhs.org.uk/plants/98456/nerium-oleander-l/details",
+      "texto": "Flores do verão ao início do outono, com calor suficiente."
+    },
+    "louro_cerejo": {
+      "taxon": "Prunus laurocerasus",
+      "url": "https://plants.ces.ncsu.edu/plants/prunus-laurocerasus/",
+      "texto": "Cachos brancos na primavera, se não tiverem sido retirados no aparo."
+    },
+    "lucia_lima": {
+      "taxon": "Aloysia citrodora",
+      "url": "https://www.rhs.org.uk/plants/284648/aloysia-citrodora/details",
+      "texto": "Pequenas flores claras no verão ou início do outono."
+    },
+    "pitosporo": {
+      "taxon": "Pittosporum tobira",
+      "url": "https://www.rhs.org.uk/plants/13205/pittosporum-tobira/details",
+      "texto": "Flores perfumadas na primavera ou início do verão."
+    },
+    "quaresmeira": {
+      "taxon": "Tibouchina urvilleana",
+      "url": "https://www.rhs.org.uk/plants/18220/tibouchina-urvilleana/details",
+      "texto": "Flores roxas habitualmente do fim do verão ao outono."
+    },
+    "tamargueira": {
+      "taxon": "Tamarix spp.",
+      "url": "https://www.rhs.org.uk/plants/56738/tamarix-gallica/details",
+      "texto": "Pode florir na primavera ou no verão, conforme a espécie."
+    },
+    "melao": {
+      "taxon": "Cucumis melo",
+      "url": "https://www.rhs.org.uk/fruit/melons/grow-your-own",
+      "texto": "Floresce durante o crescimento. A necessidade de polinização depende da cultura e da variedade."
+    },
+    "jacinto": {
+      "taxon": "Hyacinthus orientalis",
+      "url": "https://plants.ces.ncsu.edu/plants/hyacinthus-orientalis/",
+      "texto": "Na primavera ao ar livre; o forçamento em vaso pode antecipar a floração."
+    },
+    "jacaranda": {
+      "taxon": "Jacaranda mimosifolia",
+      "url": "https://plants.ces.ncsu.edu/plants/jacaranda-mimosifolia/",
+      "texto": "Flores azul-violeta no fim da primavera, por vezes de novo no fim do verão."
+    },
+    "melia": {
+      "taxon": "Melia azedarach",
+      "url": "https://plants.ces.ncsu.edu/plants/melia-azedarach/",
+      "texto": "Cachos lilás perfumados na primavera."
+    },
+    "magnolia_acuminata": {
+      "taxon": "Magnolia acuminata",
+      "url": "https://www.rhs.org.uk/plants/10687/magnolia-acuminata/details",
+      "texto": "Flores verde-amareladas, discretas, no fim da primavera, depois das folhas."
+    },
+    "cipreste_macrocarpa": {
+      "taxon": "Cupressus macrocarpa",
+      "url": "https://www.rhs.org.uk/plants/5074/cupressus-macrocarpa/details",
+      "texto": "Não tem flores verdadeiras; forma pinhas que amadurecem no segundo ano."
+    },
+    "cladrastis": {
+      "taxon": "Cladrastis kentukea",
+      "url": "https://www.rhs.org.uk/plants/3898/cladrastis-kentukea/details",
+      "texto": "Cachos brancos perfumados no fim da primavera; floresce melhor em anos alternados."
+    },
+    "choupo_negro": {
+      "taxon": "Populus nigra",
+      "url": "https://www.rhs.org.uk/plants/13512/populus-nigra/details",
+      "texto": "Amentilhos no fim do inverno ou início da primavera, antes das folhas; há árvores masculinas e femininas."
+    },
+    "choupo_branco": {
+      "taxon": "Populus alba",
+      "url": "https://www.rhs.org.uk/plants/13503/populus-alba/details",
+      "texto": "Amentilhos no fim do inverno ou início da primavera, antes das folhas."
+    },
+    "choupo_tremedor": {
+      "taxon": "Populus tremula",
+      "url": "https://www.rhs.org.uk/plants/13520/populus-tremula/details",
+      "texto": "Amentilhos no fim do inverno, antes das folhas."
+    },
+    "tramazeira": {
+      "taxon": "Sorbus aucuparia",
+      "url": "https://www.rhs.org.uk/plants/17539/sorbus-aucuparia/details",
+      "texto": "Corimbos de flores brancas no fim da primavera; frutos vermelhos no fim do verão, muito procurados pelas aves."
+    },
+    "sorveira": {
+      "taxon": "Sorbus torminalis",
+      "url": "https://www.rhs.org.uk/plants/17606/sorbus-torminalis/details",
+      "texto": "Flores brancas no fim da primavera; frutos castanhos comestíveis depois de amolecerem."
+    },
+    "teixo": {
+      "taxon": "Taxus baccata",
+      "url": "https://www.rhs.org.uk/plants/18001/taxus-baccata/details",
+      "texto": "Flores discretas no fim do inverno; há plantas masculinas e femininas."
+    },
+    "ulmeiro": {
+      "taxon": "Ulmus minor",
+      "url": "https://www.rhs.org.uk/plants/164598/ulmus-minor/details",
+      "texto": "Flores discretas no fim do inverno, antes das folhas."
+    },
+    "pereira_brava": {
+      "taxon": "Pyrus cordata",
+      "url": "https://www.rhs.org.uk/plants/80716/pyrus-cordata/details",
+      "texto": "Flores brancas na primavera; pequenos frutos procurados pela fauna."
+    },
+    "pinheiro_bravo": {
+      "taxon": "Pinus pinaster",
+      "url": "https://www.rhs.org.uk/plants/13119/pinus-pinaster/details",
+      "texto": "Pinhas masculinas na primavera; não tem flores verdadeiras."
+    },
+    "tuia_gigante": {
+      "taxon": "Thuja plicata",
+      "url": "https://www.rhs.org.uk/plants/18154/thuja-plicata/details",
+      "texto": "Conífera, sem flores vistosas."
+    },
+    "cipreste_comum": {
+      "taxon": "Cupressus sempervirens",
+      "url": "https://www.rhs.org.uk/plants/5079/cupressus-sempervirens/details",
+      "texto": "Conífera, sem flores vistosas."
+    }
+  },
+  "feeding": {
+    "ameixeira": "https://www.rhs.org.uk/fruit/plums/grow-your-own",
+    "amendoeira": "https://www.rhs.org.uk/fruit/fruit-trees/feeding-and-mulching",
+    "amoreira": "https://www.rhs.org.uk/fruit/mulberries/grow-your-own",
+    "aveleira": "https://www.rhs.org.uk/nuts/cobnuts-filberts",
+    "laranjeira": "https://www.rhs.org.uk/fruit/citrus/grow-your-own",
+    "limoeiro": "https://www.rhs.org.uk/fruit/citrus/grow-your-own",
+    "damasqueiro": "https://www.rhs.org.uk/fruit/apricots/grow-your-own",
+    "figueira": "https://www.rhs.org.uk/fruit/figs/grow-your-own",
+    "macieira": "https://www.rhs.org.uk/fruit/apples/grow-your-own",
+    "marmeleiro": "https://www.rhs.org.uk/fruit/quince/grow-your-own",
+    "kiwi": "https://www.rhs.org.uk/fruit/kiwi/grow-your-own",
+    "framboeseira": "https://www.rhs.org.uk/fruit/raspberries/grow-your-own",
+    "mirtilo": "https://www.rhs.org.uk/fruit/blueberries/grow-your-own",
+    "morangueiro": "https://www.rhs.org.uk/fruit/strawberries/grow-your-own",
+    "uva_mesa": "https://www.rhs.org.uk/fruit/grapes/grow-your-own",
+    "videira": "https://www.rhs.org.uk/fruit/grapes/grow-your-own",
+    "roseira": "https://www.rhs.org.uk/plants/roses/growing-guide",
+    "oliveira": "https://www.rhs.org.uk/fruit/olives/grow-your-own",
+    "nectarina": "https://www.rhs.org.uk/fruit/nectarines/grow-your-own",
+    "cerejeira": "https://www.rhs.org.uk/fruit/cherries/grow-your-own"
+  }
+}

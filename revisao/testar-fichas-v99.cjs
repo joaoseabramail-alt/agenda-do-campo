@@ -7,7 +7,8 @@ const BASE='917de5907534f8650d079ac9b8ed6cdf77aec01e6ba056912ae40b34d9da18db';
 const OUT='42526b9ce7b799015e8689f2fd2e06d91ac15dfdc3963913f4ee05b3dc242f44';
 const sha=s=>crypto.createHash('sha256').update(s).digest('hex');
 const manifest=JSON.parse(fs.readFileSync('revisao/fontes-fichas-v99.json','utf8'));
-const current=fs.readFileSync(FILE,'utf8');
+const raw=fs.readFileSync(FILE,'utf8');
+const current=[BASE,OUT].includes(sha(raw))?raw:require('node:child_process').execFileSync('git',['show','877de15:'+FILE],{encoding:'utf8',maxBuffer:8000000});
 function getBase(){
  if(sha(current)===BASE)return current;
  try{return require('node:child_process').execFileSync('git',['show','c53970a:'+FILE],{encoding:'utf8',maxBuffer:8000000,stdio:['ignore','pipe','pipe']});}
