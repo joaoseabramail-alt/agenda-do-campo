@@ -10199,19 +10199,31 @@
      }
     },
     "legal": {
-     "estado": "provisorio",
+     "estado": "parcial",
      "data_revisao": "2026-12-18",
      "alcance": {
-      "verificado": [],
-      "por_rever": [
+      "verificado": [
        "texto"
+      ],
+      "por_rever": [
+       "tecnica"
       ]
      },
-     "fontes": [],
-     "nota": "Aviso legal existente ainda sem reconfirmação em fonte normativa atual. Antes de intervir, consultar a legislação aplicável e as entidades competentes.",
+     "fontes": [
+      {
+       "titulo": "Diário da República — legislação consolidada",
+       "url": "https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/1986-207628496",
+       "seccao": "Âmbito taxonómico e condições jurídicas da operação",
+       "consultado": "2026-12-18",
+       "sustenta": [
+        "texto"
+       ]
+      }
+     ],
+     "nota": "O DL 120/86 sujeita o arranque/corte raso ao controlo legal; a exceção de oliveiras isoladas e as exceções específicas exigem apreciação do caso. Plantar ou propagar oliveiras não fica por isso proibido.",
      "adaptacao_local": {
       "estado": "provisoria",
-      "nota": "Sardoura: confirmação local pendente; não generalizar os parâmetros herdados."
+      "nota": "Confirmar taxonomia, proveniência e eventual autorização aplicável ao caso concreto antes de intervir; não pressupor proibição geral a partir de uma ficha de grupo."
      }
     },
     "propagacao.alporquia": {
@@ -18475,19 +18487,31 @@
      }
     },
     "legal": {
-     "estado": "provisorio",
+     "estado": "parcial",
      "data_revisao": "2026-12-18",
      "alcance": {
-      "verificado": [],
-      "por_rever": [
+      "verificado": [
        "texto"
+      ],
+      "por_rever": [
+       "tecnica"
       ]
      },
-     "fontes": [],
-     "nota": "Aviso legal existente ainda sem reconfirmação em fonte normativa atual. Antes de intervir, consultar a legislação aplicável e as entidades competentes.",
+     "fontes": [
+      {
+       "titulo": "Diário da República — legislação consolidada",
+       "url": "https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/1999-34527675",
+       "seccao": "Âmbito taxonómico e condições jurídicas da operação",
+       "consultado": "2026-12-18",
+       "sustenta": [
+        "texto"
+       ]
+      }
+     ],
+     "nota": "A proteção referida incide sobre Thymus capitellatus e outros táxones listados; a ficha genérica «Tomilho» não equivale a uma identificação protegida. Não suspender todo o cultivo por analogia.",
      "adaptacao_local": {
       "estado": "provisoria",
-      "nota": "Sardoura: confirmação local pendente; não generalizar os parâmetros herdados."
+      "nota": "Confirmar taxonomia, proveniência e eventual autorização aplicável ao caso concreto antes de intervir; não pressupor proibição geral a partir de uma ficha de grupo."
      }
     },
     "propagacao.alporquia": {
@@ -19717,19 +19741,31 @@
      }
     },
     "legal": {
-     "estado": "provisorio",
+     "estado": "parcial",
      "data_revisao": "2026-12-18",
      "alcance": {
-      "verificado": [],
-      "por_rever": [
+      "verificado": [
        "texto"
+      ],
+      "por_rever": [
+       "tecnica"
       ]
      },
-     "fontes": [],
-     "nota": "Aviso legal existente ainda sem reconfirmação em fonte normativa atual. Antes de intervir, consultar a legislação aplicável e as entidades competentes.",
+     "fontes": [
+      {
+       "titulo": "Diário da República — legislação consolidada",
+       "url": "https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/1999-34527675",
+       "seccao": "Âmbito taxonómico e condições jurídicas da operação",
+       "consultado": "2026-12-18",
+       "sustenta": [
+        "texto"
+       ]
+      }
+     ],
+     "nota": "O regime específico abrange Prunus lusitanica subsp. azorica. A ficha genérica não identifica esse táxon; confirmar material e origem antes de recolher em populações naturais.",
      "adaptacao_local": {
       "estado": "provisoria",
-      "nota": "Sardoura: confirmação local pendente; não generalizar os parâmetros herdados."
+      "nota": "Confirmar taxonomia, proveniência e eventual autorização aplicável ao caso concreto antes de intervir; não pressupor proibição geral a partir de uma ficha de grupo."
      }
     },
     "propagacao.estacas": {
@@ -42263,19 +42299,31 @@
      }
     },
     "legal": {
-     "estado": "provisorio",
+     "estado": "parcial",
      "data_revisao": "2026-12-18",
      "alcance": {
-      "verificado": [],
-      "por_rever": [
+      "verificado": [
        "texto"
+      ],
+      "por_rever": [
+       "tecnica"
       ]
      },
-     "fontes": [],
-     "nota": "Aviso legal existente ainda sem reconfirmação em fonte normativa atual. Antes de intervir, consultar a legislação aplicável e as entidades competentes.",
+     "fontes": [
+      {
+       "titulo": "Diário da República — legislação consolidada",
+       "url": "https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2019-124568069",
+       "seccao": "Âmbito taxonómico e condições jurídicas da operação",
+       "consultado": "2026-12-18",
+       "sustenta": [
+        "texto"
+       ]
+      }
+     ],
+     "nota": "O anexo II lista Pittosporum undulatum, não Pittosporum tobira (táxon indicado nesta ficha). As operações só devem ser suspensas se a identificação revelar espécie proibida.",
      "adaptacao_local": {
       "estado": "provisoria",
-      "nota": "Sardoura: confirmação local pendente; não generalizar os parâmetros herdados."
+      "nota": "Confirmar taxonomia, proveniência e eventual autorização aplicável ao caso concreto antes de intervir; não pressupor proibição geral a partir de uma ficha de grupo."
      }
     },
     "propagacao.estacas": {
@@ -55250,19 +55298,31 @@
      }
     },
     "legal": {
-     "estado": "provisorio",
+     "estado": "parcial",
      "data_revisao": "2026-12-18",
      "alcance": {
-      "verificado": [],
-      "por_rever": [
+      "verificado": [
        "texto"
+      ],
+      "por_rever": [
+       "tecnica"
       ]
      },
-     "fontes": [],
-     "nota": "Aviso legal existente ainda sem reconfirmação em fonte normativa atual. Antes de intervir, consultar a legislação aplicável e as entidades competentes.",
+     "fontes": [
+      {
+       "titulo": "Diário da República — legislação consolidada",
+       "url": "https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/1999-34527675",
+       "seccao": "Âmbito taxonómico e condições jurídicas da operação",
+       "consultado": "2026-12-18",
+       "sustenta": [
+        "texto"
+       ]
+      }
+     ],
+     "nota": "Narcissus triandrus e táxones identificados nos anexos são protegidos; um narciso hortícola de origem legal não é, por esse facto, de plantação interdita.",
      "adaptacao_local": {
       "estado": "provisoria",
-      "nota": "Sardoura: confirmação local pendente; não generalizar os parâmetros herdados."
+      "nota": "Confirmar taxonomia, proveniência e eventual autorização aplicável ao caso concreto antes de intervir; não pressupor proibição geral a partir de uma ficha de grupo."
      }
     }
    }
@@ -55830,19 +55890,31 @@
      }
     },
     "legal": {
-     "estado": "provisorio",
+     "estado": "parcial",
      "data_revisao": "2026-12-18",
      "alcance": {
-      "verificado": [],
-      "por_rever": [
+      "verificado": [
        "texto"
+      ],
+      "por_rever": [
+       "tecnica"
       ]
      },
-     "fontes": [],
-     "nota": "Aviso legal existente ainda sem reconfirmação em fonte normativa atual. Antes de intervir, consultar a legislação aplicável e as entidades competentes.",
+     "fontes": [
+      {
+       "titulo": "Diário da República — legislação consolidada",
+       "url": "https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2019-124568069",
+       "seccao": "Âmbito taxonómico e condições jurídicas da operação",
+       "consultado": "2026-12-18",
+       "sustenta": [
+        "texto"
+       ]
+      }
+     ],
+     "nota": "O grupo contém espécies distintas: Carpobrotus edulis e Opuntia subulata constam do anexo II; Opuntia ficus-indica consta do anexo III. Não é correto interditar todas as suculentas.",
      "adaptacao_local": {
       "estado": "provisoria",
-      "nota": "Sardoura: confirmação local pendente; não generalizar os parâmetros herdados."
+      "nota": "Confirmar taxonomia, proveniência e eventual autorização aplicável ao caso concreto antes de intervir; não pressupor proibição geral a partir de uma ficha de grupo."
      }
     },
     "exposicao": {

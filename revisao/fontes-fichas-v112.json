@@ -1,0 +1,49 @@
+{
+  "base": "568d8e1",
+  "cache": "agenda-v112",
+  "data_revisao": "2026-12-18",
+  "criterio": "Separar proibição por táxon de proteção de exemplares silvestres, controlo administrativo e avisos a nível de grupo; não desativar calendários sem proibição aplicável ao táxon.",
+  "fontes": {
+    "oliv": "https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/1986-207628496",
+    "natura": "https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/1999-34527675",
+    "invas": "https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2019-124568069"
+  },
+  "alteracoes": [
+    {
+      "id": "oliveira",
+      "campo": "legal",
+      "fonte": "oliv",
+      "nota": "O DL 120/86 sujeita o arranque/corte raso ao controlo legal; a exceção de oliveiras isoladas e as exceções específicas exigem apreciação do caso. Plantar ou propagar oliveiras não fica por isso proibido."
+    },
+    {
+      "id": "tomilho",
+      "campo": "legal",
+      "fonte": "natura",
+      "nota": "A proteção referida incide sobre Thymus capitellatus e outros táxones listados; a ficha genérica «Tomilho» não equivale a uma identificação protegida. Não suspender todo o cultivo por analogia."
+    },
+    {
+      "id": "azereiro",
+      "campo": "legal",
+      "fonte": "natura",
+      "nota": "O regime específico abrange Prunus lusitanica subsp. azorica. A ficha genérica não identifica esse táxon; confirmar material e origem antes de recolher em populações naturais."
+    },
+    {
+      "id": "narciso",
+      "campo": "legal",
+      "fonte": "natura",
+      "nota": "Narcissus triandrus e táxones identificados nos anexos são protegidos; um narciso hortícola de origem legal não é, por esse facto, de plantação interdita."
+    },
+    {
+      "id": "pitosporo",
+      "campo": "legal",
+      "fonte": "invas",
+      "nota": "O anexo II lista Pittosporum undulatum, não Pittosporum tobira (táxon indicado nesta ficha). As operações só devem ser suspensas se a identificação revelar espécie proibida."
+    },
+    {
+      "id": "suculentas",
+      "campo": "legal",
+      "fonte": "invas",
+      "nota": "O grupo contém espécies distintas: Carpobrotus edulis e Opuntia subulata constam do anexo II; Opuntia ficus-indica consta do anexo III. Não é correto interditar todas as suculentas."
+    }
+  ]
+}

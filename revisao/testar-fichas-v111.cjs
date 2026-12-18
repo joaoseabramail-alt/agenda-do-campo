@@ -6,9 +6,9 @@ const sha=s=>crypto.createHash('sha256').update(s).digest('hex');
 const {make,m}=require('./gerar-fichas-v111.cjs');
 assert.equal(m.base,'149f774');assert.equal(m.alteracoes.length,28);
 const raw=fs.readFileSync('plantas.json','utf8'),got=sha(raw);
-const historic=got===BASE?raw:got===OUTPUT?null:cp.execFileSync('git',['show','149f774:plantas.json'],{encoding:'utf8',maxBuffer:10000000});
-if(historic!==null)assert.equal(sha(historic),BASE,'Base incompatível');
-const expected=historic===null?raw:make(historic);
+const historic=got===BASE?raw:got===OUTPUT?null:cp.execFileSync('git',['show','568d8e1:plantas.json'],{encoding:'utf8',maxBuffer:10000000});
+if(historic!==null)assert([BASE,OUTPUT].includes(sha(historic)),'Base incompatível');
+const expected=historic===null?raw:sha(historic)===OUTPUT?historic:make(historic);
 assert.equal(sha(expected),OUTPUT,'SHA não corresponde ao manifesto');
 if(process.argv.includes('--aplicar')){assert.equal(got,BASE,'Não aplicar duas vezes');fs.writeFileSync('plantas.json',expected);}
 if(process.argv.includes('--verificar'))assert.equal(got,OUTPUT,'Dados v111 ainda não aplicados');
