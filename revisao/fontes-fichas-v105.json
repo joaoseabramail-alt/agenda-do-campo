@@ -1,0 +1,168 @@
+{
+  "versao": "v105",
+  "base": "cf66d94",
+  "data": "2026-12-18",
+  "avisos": [
+    {
+      "id": "ameixeira",
+      "texto": "Não mastigue nem coma a amêndoa do interior do caroço da ameixa; retire os caroços ao preparar alimentos.",
+      "fonte": {
+        "titulo": "Poison Control — Are peach pits poisonous?",
+        "url": "https://www.poison.org/articles/are-peach-pits-poisonous-224",
+        "seccao": "Prevention tips; What is in a peach pit? — sementes de pêssegos, cerejas, ameixas e alperces",
+        "consultado": "2026-12-18",
+        "sustenta": [
+          "texto"
+        ]
+      }
+    },
+    {
+      "id": "cerejeira",
+      "texto": "Não mastigue nem triture os caroços das cerejas: a semente interior pode libertar compostos tóxicos.",
+      "fonte": {
+        "titulo": "Poison Control — Are peach pits poisonous?",
+        "url": "https://www.poison.org/articles/are-peach-pits-poisonous-224",
+        "seccao": "Prevention tips; What is in a peach pit? — sementes de pêssegos, cerejas, ameixas e alperces",
+        "consultado": "2026-12-18",
+        "sustenta": [
+          "texto"
+        ]
+      }
+    },
+    {
+      "id": "cerejeira_brava",
+      "texto": "Não mastigue nem triture os caroços das cerejas: a semente interior pode libertar compostos tóxicos.",
+      "fonte": {
+        "titulo": "Poison Control — Are peach pits poisonous?",
+        "url": "https://www.poison.org/articles/are-peach-pits-poisonous-224",
+        "seccao": "Prevention tips; What is in a peach pit? — sementes de pêssegos, cerejas, ameixas e alperces",
+        "consultado": "2026-12-18",
+        "sustenta": [
+          "texto"
+        ]
+      }
+    },
+    {
+      "id": "pessegueiro",
+      "texto": "Não coma a amêndoa do interior do caroço do pêssego; retire o caroço antes de triturar o fruto.",
+      "fonte": {
+        "titulo": "Poison Control — Are peach pits poisonous?",
+        "url": "https://www.poison.org/articles/are-peach-pits-poisonous-224",
+        "seccao": "Prevention tips; What is in a peach pit? — sementes de pêssegos, cerejas, ameixas e alperces",
+        "consultado": "2026-12-18",
+        "sustenta": [
+          "texto"
+        ]
+      }
+    },
+    {
+      "id": "nectarina",
+      "texto": "Não coma a amêndoa do interior do caroço da nectarina; retire o caroço antes de triturar o fruto.",
+      "fonte": {
+        "titulo": "Poison Control — Are peach pits poisonous?",
+        "url": "https://www.poison.org/articles/are-peach-pits-poisonous-224",
+        "seccao": "Prevention tips; What is in a peach pit? — sementes de pêssegos, cerejas, ameixas e alperces",
+        "consultado": "2026-12-18",
+        "sustenta": [
+          "texto"
+        ]
+      }
+    },
+    {
+      "id": "pereira",
+      "texto": "Não mastigue nem triture sementes de pera. Retire o caroço central ao preparar alimentos para crianças.",
+      "fonte": {
+        "titulo": "Poison Control — Are pear, plum and prune seeds toxic?",
+        "url": "https://www.poison.org/articles/are-pear-plum-and-prune-seeds-toxic",
+        "seccao": "Prevention tips — não triturar, mastigar ou consumir sementes",
+        "consultado": "2026-12-18",
+        "sustenta": [
+          "texto"
+        ]
+      }
+    },
+    {
+      "id": "macieira",
+      "texto": "Não mastigue nem triture sementes de maçã. Retire o caroço central ao preparar alimentos para crianças.",
+      "fonte": {
+        "titulo": "Poison Control — An apple a day... what about the seeds?",
+        "url": "https://www.poison.org/articles/an-apple-a-day-keeps-the-doctor-away-but-what-about-the-seeds",
+        "seccao": "Amygdalin and seeds of apples",
+        "consultado": "2026-12-18",
+        "sustenta": [
+          "texto"
+        ]
+      }
+    },
+    {
+      "id": "folhado",
+      "texto": "As bagas do folhado são ornamentais e não devem ser comidas. Mantenha-as fora do alcance das crianças.",
+      "fonte": {
+        "titulo": "RHS — Viburnum tinus",
+        "url": "https://www.rhs.org.uk/plants/18950/viburnum-tinus/details",
+        "seccao": "Potentially harmful: ornamental fruit, not to be eaten",
+        "consultado": "2026-12-18",
+        "sustenta": [
+          "texto"
+        ]
+      }
+    },
+    {
+      "id": "fotinia",
+      "texto": "Os pequenos frutos da fotínia são ornamentais: não os coma nem os use em preparações alimentares.",
+      "fonte": {
+        "titulo": "RHS — Photinia × fraseri",
+        "url": "https://www.rhs.org.uk/plants/99292/photinia-%C3%97-fraseri/details",
+        "seccao": "Potentially harmful: ornamental fruit, not to be eaten",
+        "consultado": "2026-12-18",
+        "sustenta": [
+          "texto"
+        ]
+      }
+    }
+  ],
+  "intervencoes": [
+    {
+      "grupo": "Macieira e pereira",
+      "indice": 1,
+      "acrescento": " Observe também frutos e folhas caídas; recolha os materiais afetados pelo pedrado para reduzir a fonte de infeção no ciclo seguinte.",
+      "fonte": {
+        "titulo": "RHS — Apple and pear scab",
+        "url": "https://www.rhs.org.uk/disease/apple-and-pear-scab",
+        "seccao": "Non-chemical control: retirar folhas caídas, frutos afetados e ramos com sintomas",
+        "consultado": "2026-12-18",
+        "sustenta": [
+          "texto"
+        ]
+      }
+    },
+    {
+      "grupo": "Pessegueiro e nectarina",
+      "indice": 0,
+      "acrescento": " Em plantas conduzidas junto de uma parede, a cobertura temporária contra a chuva pode ajudar a prevenir a lepra; remova folhas deformadas antes de produzirem esporos.",
+      "fonte": {
+        "titulo": "RHS — Peach leaf curl",
+        "url": "https://www.rhs.org.uk/disease/peach-leaf-curl",
+        "seccao": "Non-chemical control: proteger da chuva antes da infeção; remover folhas infetadas antes dos esporos",
+        "consultado": "2026-12-18",
+        "sustenta": [
+          "texto"
+        ]
+      }
+    },
+    {
+      "grupo": "Videira e uva de mesa",
+      "indice": 1,
+      "acrescento": " Para reduzir o risco de doenças, evite rebentos muito congestionados e mantenha uma copa arejada, sem desfolhas excessivas.",
+      "fonte": {
+        "titulo": "RHS — Grapevine diseases",
+        "url": "https://www.rhs.org.uk/disease/grapevine-diseases",
+        "seccao": "Non-chemical control: retirar rebentos excessivos, favorecendo a circulação de ar",
+        "consultado": "2026-12-18",
+        "sustenta": [
+          "texto"
+        ]
+      }
+    }
+  ]
+}

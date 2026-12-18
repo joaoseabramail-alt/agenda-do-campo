@@ -79,7 +79,7 @@
    "resistencia_geada": "Flores e frutos recém-formados são sensíveis às geadas tardias. Evite fundos onde se acumule ar frio.",
    "exposicao": "Sol pleno, em local abrigado.",
    "autoctone": null,
-   "toxicidade": null,
+   "toxicidade": "Não mastigue nem coma a amêndoa do interior do caroço da ameixa; retire os caroços ao preparar alimentos.",
    "notas": {
     "enx": {
      "2": "À inglesa em porta-enxerto jovem ainda dormente, com garfo também em repouso.",
@@ -446,19 +446,31 @@
      }
     },
     "toxicidade": {
-     "estado": "provisorio",
+     "estado": "parcial",
      "data_revisao": "2026-12-18",
      "alcance": {
-      "verificado": [],
-      "por_rever": [
+      "verificado": [
        "texto"
+      ],
+      "por_rever": [
+       "identificacao"
       ]
      },
-     "fontes": [],
-     "nota": "Campo sem avaliação documentada de toxicidade. Um valor nulo NÃO significa que a planta seja inofensiva. Verificar órgão vegetal, ingestão/contacto e risco para crianças e animais antes de qualquer uso.",
+     "fontes": [
+      {
+       "titulo": "Poison Control — Are peach pits poisonous?",
+       "url": "https://www.poison.org/articles/are-peach-pits-poisonous-224",
+       "seccao": "Prevention tips; What is in a peach pit? — sementes de pêssegos, cerejas, ameixas e alperces",
+       "consultado": "2026-12-18",
+       "sustenta": [
+        "texto"
+       ]
+      }
+     ],
+     "nota": "Fonte delimita o risco descrito. Não constitui análise integral da toxicidade da espécie, nem comprova risco para todos os animais.",
      "adaptacao_local": {
       "estado": "provisoria",
-      "nota": "Sem validação documental e observação datada na parcela de Santa Maria de Sardoura."
+      "nota": "Confirmar a identificação da planta e a exposição real em Sardoura."
      }
     },
     "autoctone": {
@@ -2529,7 +2541,7 @@
    "resistencia_geada": "Flores e frutos recém-formados são sensíveis às geadas tardias. Evite fundos onde se acumule ar frio.",
    "exposicao": "Sol pleno, em local abrigado.",
    "autoctone": true,
-   "toxicidade": null,
+   "toxicidade": "Não mastigue nem triture os caroços das cerejas: a semente interior pode libertar compostos tóxicos.",
    "notas": {
     "enx": {
      "3": "No fim do mês, se o porta-enxerto já estiver ativo, use garfos do ano anterior colhidos em repouso e conservados no frio.",
@@ -2902,19 +2914,31 @@
      }
     },
     "toxicidade": {
-     "estado": "provisorio",
+     "estado": "parcial",
      "data_revisao": "2026-12-18",
      "alcance": {
-      "verificado": [],
-      "por_rever": [
+      "verificado": [
        "texto"
+      ],
+      "por_rever": [
+       "identificacao"
       ]
      },
-     "fontes": [],
-     "nota": "Campo sem avaliação documentada de toxicidade. Um valor nulo NÃO significa que a planta seja inofensiva. Verificar órgão vegetal, ingestão/contacto e risco para crianças e animais antes de qualquer uso.",
+     "fontes": [
+      {
+       "titulo": "Poison Control — Are peach pits poisonous?",
+       "url": "https://www.poison.org/articles/are-peach-pits-poisonous-224",
+       "seccao": "Prevention tips; What is in a peach pit? — sementes de pêssegos, cerejas, ameixas e alperces",
+       "consultado": "2026-12-18",
+       "sustenta": [
+        "texto"
+       ]
+      }
+     ],
+     "nota": "Fonte delimita o risco descrito. Não constitui análise integral da toxicidade da espécie, nem comprova risco para todos os animais.",
      "adaptacao_local": {
       "estado": "provisoria",
-      "nota": "Sem validação documental e observação datada na parcela de Santa Maria de Sardoura."
+      "nota": "Confirmar a identificação da planta e a exposição real em Sardoura."
      }
     }
    }
@@ -6363,7 +6387,7 @@
    "resistencia_geada": "A árvore em repouso tolera frio. Flores abertas e frutos recém-formados são vulneráveis a geadas tardias.",
    "exposicao": "Sol, em local abrigado, fora dos pontos onde o ar frio se acumula.",
    "autoctone": false,
-   "toxicidade": null,
+   "toxicidade": "Não mastigue nem triture sementes de maçã. Retire o caroço central ao preparar alimentos para crianças.",
    "notas": {
     "podas": {
      "1": "Em árvores adultas de copa livre e em repouso, após a queda da folha e antes do abrolhamento, retire ramos mortos e cruzados e desbaste a copa. Preserve a madeira de frutificação; não encurte todos os rebentos, sobretudo nas variedades que frutificam nas pontas. Evite poda severa.",
@@ -6742,19 +6766,31 @@
      "nota": "Estatuto herdado mantido, mas ainda não demonstrado ao nível taxonómico indicado na ficha. Flora-On distingue espécies autóctones de naturalizadas; consultar a ficha taxonómica antes de usar este campo para decidir plantações ou enquadramento legal."
     },
     "toxicidade": {
-     "estado": "provisorio",
+     "estado": "parcial",
      "data_revisao": "2026-12-18",
      "alcance": {
-      "verificado": [],
-      "por_rever": [
+      "verificado": [
        "texto"
+      ],
+      "por_rever": [
+       "identificacao"
       ]
      },
-     "fontes": [],
-     "nota": "Campo sem avaliação documentada de toxicidade. Um valor nulo NÃO significa que a planta seja inofensiva. Verificar órgão vegetal, ingestão/contacto e risco para crianças e animais antes de qualquer uso.",
+     "fontes": [
+      {
+       "titulo": "Poison Control — An apple a day... what about the seeds?",
+       "url": "https://www.poison.org/articles/an-apple-a-day-keeps-the-doctor-away-but-what-about-the-seeds",
+       "seccao": "Amygdalin and seeds of apples",
+       "consultado": "2026-12-18",
+       "sustenta": [
+        "texto"
+       ]
+      }
+     ],
+     "nota": "Fonte delimita o risco descrito. Não constitui análise integral da toxicidade da espécie, nem comprova risco para todos os animais.",
      "adaptacao_local": {
       "estado": "provisoria",
-      "nota": "Sem validação documental e observação datada na parcela de Santa Maria de Sardoura."
+      "nota": "Confirmar a identificação da planta e a exposição real em Sardoura."
      }
     }
    }
@@ -7749,7 +7785,7 @@
    "resistencia_geada": "Flores e frutos recém-formados são sensíveis às geadas tardias. Evite fundos onde se acumule ar frio.",
    "exposicao": "Sol pleno, em local abrigado.",
    "autoctone": null,
-   "toxicidade": null,
+   "toxicidade": "Não coma a amêndoa do interior do caroço da nectarina; retire o caroço antes de triturar o fruto.",
    "metodo_recomendado": [
     "enxertia"
    ],
@@ -8079,19 +8115,31 @@
      }
     },
     "toxicidade": {
-     "estado": "provisorio",
+     "estado": "parcial",
      "data_revisao": "2026-12-18",
      "alcance": {
-      "verificado": [],
-      "por_rever": [
+      "verificado": [
        "texto"
+      ],
+      "por_rever": [
+       "identificacao"
       ]
      },
-     "fontes": [],
-     "nota": "Campo sem avaliação documentada de toxicidade. Um valor nulo NÃO significa que a planta seja inofensiva. Verificar órgão vegetal, ingestão/contacto e risco para crianças e animais antes de qualquer uso.",
+     "fontes": [
+      {
+       "titulo": "Poison Control — Are peach pits poisonous?",
+       "url": "https://www.poison.org/articles/are-peach-pits-poisonous-224",
+       "seccao": "Prevention tips; What is in a peach pit? — sementes de pêssegos, cerejas, ameixas e alperces",
+       "consultado": "2026-12-18",
+       "sustenta": [
+        "texto"
+       ]
+      }
+     ],
+     "nota": "Fonte delimita o risco descrito. Não constitui análise integral da toxicidade da espécie, nem comprova risco para todos os animais.",
      "adaptacao_local": {
       "estado": "provisoria",
-      "nota": "Sem validação documental e observação datada na parcela de Santa Maria de Sardoura."
+      "nota": "Confirmar a identificação da planta e a exposição real em Sardoura."
      }
     },
     "autoctone": {
@@ -9566,7 +9614,7 @@
    "resistencia_geada": "A árvore suporta frio em repouso. A floração precoce fica exposta a geadas tardias.",
    "exposicao": "Sol e abrigo do vento frio. Em locais frios, uma parede soalheira favorece o amadurecimento.",
    "autoctone": null,
-   "toxicidade": null,
+   "toxicidade": "Não mastigue nem triture sementes de pera. Retire o caroço central ao preparar alimentos para crianças.",
    "notas": {
     "podas": {
      "1": "Em árvores adultas de copa livre e em repouso, após a queda da folha e antes do abrolhamento, retire ramos mortos e cruzados e desbaste a copa. Preserve a madeira de frutificação; não encurte todos os rebentos, sobretudo nas variedades que frutificam nas pontas. Evite poda severa.",
@@ -9910,19 +9958,31 @@
      }
     },
     "toxicidade": {
-     "estado": "provisorio",
+     "estado": "parcial",
      "data_revisao": "2026-12-18",
      "alcance": {
-      "verificado": [],
-      "por_rever": [
+      "verificado": [
        "texto"
+      ],
+      "por_rever": [
+       "identificacao"
       ]
      },
-     "fontes": [],
-     "nota": "Campo sem avaliação documentada de toxicidade. Um valor nulo NÃO significa que a planta seja inofensiva. Verificar órgão vegetal, ingestão/contacto e risco para crianças e animais antes de qualquer uso.",
+     "fontes": [
+      {
+       "titulo": "Poison Control — Are pear, plum and prune seeds toxic?",
+       "url": "https://www.poison.org/articles/are-pear-plum-and-prune-seeds-toxic",
+       "seccao": "Prevention tips — não triturar, mastigar ou consumir sementes",
+       "consultado": "2026-12-18",
+       "sustenta": [
+        "texto"
+       ]
+      }
+     ],
+     "nota": "Fonte delimita o risco descrito. Não constitui análise integral da toxicidade da espécie, nem comprova risco para todos os animais.",
      "adaptacao_local": {
       "estado": "provisoria",
-      "nota": "Sem validação documental e observação datada na parcela de Santa Maria de Sardoura."
+      "nota": "Confirmar a identificação da planta e a exposição real em Sardoura."
      }
     },
     "autoctone": {
@@ -10022,7 +10082,7 @@
    "resistencia_geada": "Flores e frutos recém-formados são sensíveis às geadas tardias. Evite fundos onde se acumule ar frio.",
    "exposicao": "Sol pleno, em local abrigado.",
    "autoctone": null,
-   "toxicidade": null,
+   "toxicidade": "Não coma a amêndoa do interior do caroço do pêssego; retire o caroço antes de triturar o fruto.",
    "notas": {
     "podas": {},
     "enx": {
@@ -10351,19 +10411,31 @@
      }
     },
     "toxicidade": {
-     "estado": "provisorio",
+     "estado": "parcial",
      "data_revisao": "2026-12-18",
      "alcance": {
-      "verificado": [],
-      "por_rever": [
+      "verificado": [
        "texto"
+      ],
+      "por_rever": [
+       "identificacao"
       ]
      },
-     "fontes": [],
-     "nota": "Campo sem avaliação documentada de toxicidade. Um valor nulo NÃO significa que a planta seja inofensiva. Verificar órgão vegetal, ingestão/contacto e risco para crianças e animais antes de qualquer uso.",
+     "fontes": [
+      {
+       "titulo": "Poison Control — Are peach pits poisonous?",
+       "url": "https://www.poison.org/articles/are-peach-pits-poisonous-224",
+       "seccao": "Prevention tips; What is in a peach pit? — sementes de pêssegos, cerejas, ameixas e alperces",
+       "consultado": "2026-12-18",
+       "sustenta": [
+        "texto"
+       ]
+      }
+     ],
+     "nota": "Fonte delimita o risco descrito. Não constitui análise integral da toxicidade da espécie, nem comprova risco para todos os animais.",
      "adaptacao_local": {
       "estado": "provisoria",
-      "nota": "Sem validação documental e observação datada na parcela de Santa Maria de Sardoura."
+      "nota": "Confirmar a identificação da planta e a exposição real em Sardoura."
      }
     },
     "autoctone": {
@@ -20664,7 +20736,7 @@
    "solo": "Solo profundo, fértil e drenado.",
    "resistencia_geada": "Tolera o frio em repouso. Geadas tardias podem danificar rebentos ou flores.",
    "exposicao": "Sol pleno.",
-   "toxicidade": null,
+   "toxicidade": "Não mastigue nem triture os caroços das cerejas: a semente interior pode libertar compostos tóxicos.",
    "notas": {
     "podas": {
      "7": "Poda de formação no verão (menos risco de cancro); evite podar no inverno."
@@ -20950,19 +21022,31 @@
      }
     },
     "toxicidade": {
-     "estado": "provisorio",
+     "estado": "parcial",
      "data_revisao": "2026-12-18",
      "alcance": {
-      "verificado": [],
-      "por_rever": [
+      "verificado": [
        "texto"
+      ],
+      "por_rever": [
+       "identificacao"
       ]
      },
-     "fontes": [],
-     "nota": "Campo sem avaliação documentada de toxicidade. Um valor nulo NÃO significa que a planta seja inofensiva. Verificar órgão vegetal, ingestão/contacto e risco para crianças e animais antes de qualquer uso.",
+     "fontes": [
+      {
+       "titulo": "Poison Control — Are peach pits poisonous?",
+       "url": "https://www.poison.org/articles/are-peach-pits-poisonous-224",
+       "seccao": "Prevention tips; What is in a peach pit? — sementes de pêssegos, cerejas, ameixas e alperces",
+       "consultado": "2026-12-18",
+       "sustenta": [
+        "texto"
+       ]
+      }
+     ],
+     "nota": "Fonte delimita o risco descrito. Não constitui análise integral da toxicidade da espécie, nem comprova risco para todos os animais.",
      "adaptacao_local": {
       "estado": "provisoria",
-      "nota": "Sem validação documental e observação datada na parcela de Santa Maria de Sardoura."
+      "nota": "Confirmar a identificação da planta e a exposição real em Sardoura."
      }
     },
     "autoctone": {
@@ -31963,7 +32047,7 @@
    "solo": "Solo bem drenado. Evite zonas encharcadas.",
    "resistencia_geada": "Em geral tolera frio moderado; flores e pontas podem sofrer com geadas fortes.",
    "exposicao": "Sol ou meia-sombra.",
-   "toxicidade": null,
+   "toxicidade": "As bagas do folhado são ornamentais e não devem ser comidas. Mantenha-as fora do alcance das crianças.",
    "revisao": {
     "plantacao": {
      "estado": "parcial",
@@ -32192,19 +32276,31 @@
      }
     },
     "toxicidade": {
-     "estado": "provisorio",
+     "estado": "parcial",
      "data_revisao": "2026-12-18",
      "alcance": {
-      "verificado": [],
-      "por_rever": [
+      "verificado": [
        "texto"
+      ],
+      "por_rever": [
+       "identificacao"
       ]
      },
-     "fontes": [],
-     "nota": "Campo sem avaliação documentada de toxicidade. Um valor nulo NÃO significa que a planta seja inofensiva. Verificar órgão vegetal, ingestão/contacto e risco para crianças e animais antes de qualquer uso.",
+     "fontes": [
+      {
+       "titulo": "RHS — Viburnum tinus",
+       "url": "https://www.rhs.org.uk/plants/18950/viburnum-tinus/details",
+       "seccao": "Potentially harmful: ornamental fruit, not to be eaten",
+       "consultado": "2026-12-18",
+       "sustenta": [
+        "texto"
+       ]
+      }
+     ],
+     "nota": "Fonte delimita o risco descrito. Não constitui análise integral da toxicidade da espécie, nem comprova risco para todos os animais.",
      "adaptacao_local": {
       "estado": "provisoria",
-      "nota": "Sem validação documental e observação datada na parcela de Santa Maria de Sardoura."
+      "nota": "Confirmar a identificação da planta e a exposição real em Sardoura."
      }
     },
     "autoctone": {
@@ -32749,7 +32845,7 @@
    "resistencia_geada": "Os rebentos jovens podem sofrer geadas tardias; escolha lugar abrigado.",
    "exposicao": "Sol ou meia-sombra.",
    "autoctone": null,
-   "toxicidade": null,
+   "toxicidade": "Os pequenos frutos da fotínia são ornamentais: não os coma nem os use em preparações alimentares.",
    "notas": {
     "plantar": {
      "3": "Mantenha o torrão intacto. Evite plantar em terra gelada ou encharcada.",
@@ -33007,19 +33103,31 @@
      }
     },
     "toxicidade": {
-     "estado": "provisorio",
+     "estado": "parcial",
      "data_revisao": "2026-12-18",
      "alcance": {
-      "verificado": [],
-      "por_rever": [
+      "verificado": [
        "texto"
+      ],
+      "por_rever": [
+       "identificacao"
       ]
      },
-     "fontes": [],
-     "nota": "Campo sem avaliação documentada de toxicidade. Um valor nulo NÃO significa que a planta seja inofensiva. Verificar órgão vegetal, ingestão/contacto e risco para crianças e animais antes de qualquer uso.",
+     "fontes": [
+      {
+       "titulo": "RHS — Photinia × fraseri",
+       "url": "https://www.rhs.org.uk/plants/99292/photinia-%C3%97-fraseri/details",
+       "seccao": "Potentially harmful: ornamental fruit, not to be eaten",
+       "consultado": "2026-12-18",
+       "sustenta": [
+        "texto"
+       ]
+      }
+     ],
+     "nota": "Fonte delimita o risco descrito. Não constitui análise integral da toxicidade da espécie, nem comprova risco para todos os animais.",
      "adaptacao_local": {
       "estado": "provisoria",
-      "nota": "Sem validação documental e observação datada na parcela de Santa Maria de Sardoura."
+      "nota": "Confirmar a identificação da planta e a exposição real em Sardoura."
      }
     },
     "autoctone": {

@@ -73,10 +73,10 @@
       3
      ],
      "tipo": "fitofarmaco",
-     "texto": "Pedrado: acompanhe a rebentação e a previsão de chuva, sobretudo nas variedades sensíveis. A proteção deve anteceder as infeções; não espere por manchas nas folhas. A sensibilidade começa em fases diferentes na macieira e na pereira. Siga o aviso agrícola para posicionar uma eventual intervenção. Só com finalidade cultura/inimigo autorizada no SIFITO e nas condições do rótulo.",
+     "texto": "Pedrado: acompanhe a rebentação e a previsão de chuva, sobretudo nas variedades sensíveis. A proteção deve anteceder as infeções; não espere por manchas nas folhas. A sensibilidade começa em fases diferentes na macieira e na pereira. Siga o aviso agrícola para posicionar uma eventual intervenção. Só com finalidade cultura/inimigo autorizada no SIFITO e nas condições do rótulo. Observe também frutos e folhas caídas; recolha os materiais afetados pelo pedrado para reduzir a fonte de infeção no ciclo seguinte.",
      "revisao": {
       "estado": "parcial",
-      "data_revisao": "2026-11-20",
+      "data_revisao": "2026-12-18",
       "alcance": {
        "verificado": [
         "texto",
@@ -106,13 +106,22 @@
         "sustenta": [
          "texto"
         ]
+       },
+       {
+        "titulo": "RHS — Apple and pear scab",
+        "url": "https://www.rhs.org.uk/disease/apple-and-pear-scab",
+        "seccao": "Non-chemical control: retirar folhas caídas, frutos afetados e ramos com sintomas",
+        "consultado": "2026-12-18",
+        "sustenta": [
+         "texto"
+        ]
        }
       ],
       "adaptacao_local": {
        "estado": "provisoria",
        "nota": "Janela indicativa; falta observar a fenologia e o risco na parcela de Sardoura."
       },
-      "nota": "Confirmados o fundamento e o momento biológico; os meses não constituem uma ordem de aplicação. Nenhum produto comercial ou rótulo foi validado para a parcela."
+      "nota": "Confirmados o fundamento e o momento biológico; os meses não constituem uma ordem de aplicação. Nenhum produto comercial ou rótulo foi validado para a parcela. Adição v105: apenas medida cultural documentada; não altera a decisão de tratar nem os meses."
      }
     },
     {
@@ -259,10 +268,10 @@
       3
      ],
      "tipo": "fitofarmaco",
-     "texto": "Lepra do pessegueiro e da nectarina: observe os gomos foliares; a oportunidade preventiva é nos primeiros sinais de inchamento e abertura, antes de as folhas se desenvolverem. Não espere pelos sintomas. Ajuste a decisão à fenologia, ao historial da doença e ao aviso agrícola. Só com finalidade cultura/inimigo autorizada no SIFITO e nas condições do rótulo.",
+     "texto": "Lepra do pessegueiro e da nectarina: observe os gomos foliares; a oportunidade preventiva é nos primeiros sinais de inchamento e abertura, antes de as folhas se desenvolverem. Não espere pelos sintomas. Ajuste a decisão à fenologia, ao historial da doença e ao aviso agrícola. Só com finalidade cultura/inimigo autorizada no SIFITO e nas condições do rótulo. Em plantas conduzidas junto de uma parede, a cobertura temporária contra a chuva pode ajudar a prevenir a lepra; remova folhas deformadas antes de produzirem esporos.",
      "revisao": {
       "estado": "parcial",
-      "data_revisao": "2026-11-20",
+      "data_revisao": "2026-12-18",
       "alcance": {
        "verificado": [
         "texto",
@@ -302,13 +311,22 @@
         "sustenta": [
          "texto"
         ]
+       },
+       {
+        "titulo": "RHS — Peach leaf curl",
+        "url": "https://www.rhs.org.uk/disease/peach-leaf-curl",
+        "seccao": "Non-chemical control: proteger da chuva antes da infeção; remover folhas infetadas antes dos esporos",
+        "consultado": "2026-12-18",
+        "sustenta": [
+         "texto"
+        ]
        }
       ],
       "adaptacao_local": {
        "estado": "provisoria",
        "nota": "Janela indicativa; falta observar a fenologia e o risco na parcela de Sardoura."
       },
-      "nota": "Inclui março para variedades ou locais mais tardios, como janela provisória. O aviso regional descreve pessegueiro; a nectarina pertence à mesma espécie, mas a finalidade autorizada tem de ser confirmada para a cultura indicada no rótulo. Não generalizar cobre a folhas já abertas."
+      "nota": "Inclui março para variedades ou locais mais tardios, como janela provisória. O aviso regional descreve pessegueiro; a nectarina pertence à mesma espécie, mas a finalidade autorizada tem de ser confirmada para a cultura indicada no rótulo. Não generalizar cobre a folhas já abertas. Adição v105: apenas medida cultural documentada; não altera a decisão de tratar nem os meses."
      }
     },
     {
@@ -1266,10 +1284,10 @@
       7
      ],
      "tipo": "fitofarmaco",
-     "texto": "Oídio: vigie folhas, rebentos e cachos, com atenção à pré-floração, floração e desenvolvimento dos bagos até ao pintor. Pode desenvolver-se sem chuva; favoreça o arejamento e evite excesso de vigor. Siga o aviso agrícola para decidir a proteção, sem esperar pelo pó branco nos cachos. Só pondere um fitofármaco com finalidade autorizada no SIFITO para a cultura e o inimigo identificados, nas condições atuais do rótulo e da categoria de utilizador.",
+     "texto": "Oídio: vigie folhas, rebentos e cachos, com atenção à pré-floração, floração e desenvolvimento dos bagos até ao pintor. Pode desenvolver-se sem chuva; favoreça o arejamento e evite excesso de vigor. Siga o aviso agrícola para decidir a proteção, sem esperar pelo pó branco nos cachos. Só pondere um fitofármaco com finalidade autorizada no SIFITO para a cultura e o inimigo identificados, nas condições atuais do rótulo e da categoria de utilizador. Para reduzir o risco de doenças, evite rebentos muito congestionados e mantenha uma copa arejada, sem desfolhas excessivas.",
      "revisao": {
       "estado": "parcial",
-      "data_revisao": "2026-11-20",
+      "data_revisao": "2026-12-18",
       "alcance": {
        "verificado": [
         "texto",
@@ -1310,13 +1328,22 @@
         "sustenta": [
          "texto"
         ]
+       },
+       {
+        "titulo": "RHS — Grapevine diseases",
+        "url": "https://www.rhs.org.uk/disease/grapevine-diseases",
+        "seccao": "Non-chemical control: retirar rebentos excessivos, favorecendo a circulação de ar",
+        "consultado": "2026-12-18",
+        "sustenta": [
+         "texto"
+        ]
        }
       ],
       "adaptacao_local": {
        "estado": "provisoria",
        "nota": "Lembrete para Sardoura; ajustar à fenologia, ao ciclo da cultura, ao tempo e aos avisos atuais de Entre Douro e Minho. Não há validação mensal local."
       },
-      "nota": "Verificação da finalidade limitada à existência de usos; nenhum produto comercial, dose, intervalo ou programa de aplicações foi validado. Acrescenta abril: a pré-floração e os avisos regionais de abril já exigem acompanhamento. O pintor e a casta, não julho, determinam o fim do período sensível."
+      "nota": "Verificação da finalidade limitada à existência de usos; nenhum produto comercial, dose, intervalo ou programa de aplicações foi validado. Acrescenta abril: a pré-floração e os avisos regionais de abril já exigem acompanhamento. O pintor e a casta, não julho, determinam o fim do período sensível. Adição v105: apenas medida cultural documentada; não altera a decisão de tratar nem os meses."
      }
     },
     {
