@@ -12,7 +12,7 @@ x.revisao[campo]={estado:'parcial',data_revisao:'2026-12-18',alcance:{verificado
 }
 return JSON.stringify(p,null,1)+'\n';}
 const raw=fs.readFileSync('plantas.json','utf8'),h=hash(raw);
-const base=[PBASE,POUT].includes(h)?raw:cp.execFileSync('git',['show','a0073e5:plantas.json'],{encoding:'utf8',maxBuffer:10000000});
+const base=[PBASE,POUT].includes(h)?raw:cp.execFileSync('git',['show','ccf5c55:plantas.json'],{encoding:'utf8',maxBuffer:10000000});
 assert([PBASE,POUT].includes(hash(base)),'Dados base inesperados');
 if(hash(base)===POUT){console.log('plantas.json v107 já aplicada');}
 else{const next=gen(base);assert.equal(hash(next),POUT,'SHA divergente em plantas.json');

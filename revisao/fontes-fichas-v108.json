@@ -1,0 +1,373 @@
+{
+  "versao": "v108",
+  "base": "ccf5c55",
+  "data": "2026-12-18",
+  "fontes": {
+    "arvores": {
+      "titulo": "RHS — Planting trees and shrubs",
+      "url": "https://www.rhs.org.uk/plants/types/trees/planting-trees-shrubs",
+      "seccao": "estabelecimento; decidir rega pela humidade na zona radicular em tempo seco",
+      "consultado": "2026-12-18",
+      "sustenta": [
+        "tecnica"
+      ]
+    },
+    "coniferas": {
+      "titulo": "RHS — How to grow conifers",
+      "url": "https://www.rhs.org.uk/plants/types/conifers/growing-guide",
+      "seccao": "rega regular nos dois primeiros anos; depois sobretudo seca prolongada",
+      "consultado": "2026-12-18",
+      "sustenta": [
+        "tecnica"
+      ]
+    },
+    "pinheiros": {
+      "titulo": "RHS — Pine",
+      "url": "https://www.rhs.org.uk/plants/pine",
+      "seccao": "pinheiros estabelecidos toleram a seca; vigiar a instalação",
+      "consultado": "2026-12-18",
+      "sustenta": [
+        "tecnica"
+      ]
+    },
+    "bordo": {
+      "titulo": "RHS — Japanese maples",
+      "url": "https://www.rhs.org.uk/plants/acer/japanese-maples/growing-guide",
+      "seccao": "rega no primeiro ano e manter substrato de vasos sem secar por completo",
+      "consultado": "2026-12-18",
+      "sustenta": [
+        "tecnica"
+      ]
+    },
+    "buxo": {
+      "titulo": "RHS — Box",
+      "url": "https://www.rhs.org.uk/plants/box/growing-guide",
+      "seccao": "instalação e vasos precisam de água; no solo estabelecido apenas secas prolongadas",
+      "consultado": "2026-12-18",
+      "sustenta": [
+        "tecnica"
+      ]
+    },
+    "horta": {
+      "titulo": "RHS — Watering vegetables",
+      "url": "https://www.rhs.org.uk/vegetables/watering",
+      "seccao": "priorizar legumes na floração, folhas antes de murcharem",
+      "consultado": "2026-12-18",
+      "sustenta": [
+        "tecnica"
+      ]
+    },
+    "ervilha": {
+      "titulo": "RHS — Grow peas",
+      "url": "https://www.rhs.org.uk/vegetables/peas/grow-your-own",
+      "seccao": "após instalação pouca rega salvo seca; reforçar floração e vagens",
+      "consultado": "2026-12-18",
+      "sustenta": [
+        "tecnica"
+      ]
+    },
+    "fava": {
+      "titulo": "RHS — Grow broad beans",
+      "url": "https://www.rhs.org.uk/vegetables/broad-beans/grow-your-own",
+      "seccao": "rega durante estiagem na floração e enchimento de vagens",
+      "consultado": "2026-12-18",
+      "sustenta": [
+        "tecnica"
+      ]
+    },
+    "feijao": {
+      "titulo": "RHS — Grow French beans",
+      "url": "https://www.rhs.org.uk/vegetables/french-beans/grow-your-own",
+      "seccao": "rega em estiagem especialmente floração e formação de vagens",
+      "consultado": "2026-12-18",
+      "sustenta": [
+        "tecnica"
+      ]
+    },
+    "alho": {
+      "titulo": "RHS — Grow garlic",
+      "url": "https://www.rhs.org.uk/vegetables/garlic/grow-your-own",
+      "seccao": "regar em períodos secos de crescimento, sem manter encharcado",
+      "consultado": "2026-12-18",
+      "sustenta": [
+        "tecnica"
+      ]
+    },
+    "cebola": {
+      "titulo": "RHS — Grow onions",
+      "url": "https://www.rhs.org.uk/vegetables/onions/grow-your-own",
+      "seccao": "rega em secura no crescimento; suspender quando bolbos amadurecem",
+      "consultado": "2026-12-18",
+      "sustenta": [
+        "tecnica"
+      ]
+    },
+    "batata_doce": {
+      "titulo": "RHS — Grow sweet potatoes",
+      "url": "https://www.rhs.org.uk/vegetables/sweet-potatoes/grow-your-own",
+      "seccao": "rega regular na fase ativa e sem saturação; em vaso secagem acelerada",
+      "consultado": "2026-12-18",
+      "sustenta": [
+        "tecnica"
+      ]
+    },
+    "suculentas": {
+      "titulo": "RHS — Cacti and succulents",
+      "url": "https://www.rhs.org.uk/plants/types/cacti-succulents/houseplants/growing-guide",
+      "seccao": "muitas suculentas de interior precisam de menos água no repouso; exceções segundo grupo",
+      "consultado": "2026-12-18",
+      "sustenta": [
+        "tecnica"
+      ]
+    },
+    "bolbos": {
+      "titulo": "RHS — How to grow bulbs",
+      "url": "https://www.rhs.org.uk/plants/types/bulbs/growing-guide",
+      "seccao": "humidade durante crescimento ativo; evitar saturação",
+      "consultado": "2026-12-18",
+      "sustenta": [
+        "tecnica"
+      ]
+    },
+    "cebola_ad": {
+      "titulo": "RHS — Grow onions",
+      "url": "https://www.rhs.org.uk/vegetables/onions/grow-your-own",
+      "seccao": "preparação de solo fértil; doses não inferidas",
+      "consultado": "2026-12-18",
+      "sustenta": [
+        "tecnica"
+      ]
+    },
+    "alho_ad": {
+      "titulo": "RHS — Grow garlic",
+      "url": "https://www.rhs.org.uk/vegetables/garlic/grow-your-own",
+      "seccao": "solo bem drenado e fértil; doses não inferidas",
+      "consultado": "2026-12-18",
+      "sustenta": [
+        "tecnica"
+      ]
+    },
+    "batata_doce_ad": {
+      "titulo": "RHS — Grow sweet potatoes",
+      "url": "https://www.rhs.org.uk/vegetables/sweet-potatoes/grow-your-own",
+      "seccao": "solo com matéria orgânica normalmente não requer adubação suplementar; em vaso usar alimentação rica em potássio",
+      "consultado": "2026-12-18",
+      "sustenta": [
+        "tecnica"
+      ]
+    },
+    "cenoura_ad": {
+      "titulo": "RHS — Grow carrots",
+      "url": "https://www.rhs.org.uk/vegetables/carrots/grow-your-own",
+      "seccao": "preparação de solo leve; não inferir fertilizante extra",
+      "consultado": "2026-12-18",
+      "sustenta": [
+        "tecnica"
+      ]
+    },
+    "ervilha_ad": {
+      "titulo": "RHS — Grow peas",
+      "url": "https://www.rhs.org.uk/vegetables/peas/grow-your-own",
+      "seccao": "leguminosa com fixação de azoto; em recipientes alimentação a partir da floração",
+      "consultado": "2026-12-18",
+      "sustenta": [
+        "tecnica"
+      ]
+    },
+    "fava_ad": {
+      "titulo": "RHS — Grow broad beans",
+      "url": "https://www.rhs.org.uk/vegetables/broad-beans/grow-your-own",
+      "seccao": "leguminosa; em vasos de variedades anãs alimentação potássica na floração",
+      "consultado": "2026-12-18",
+      "sustenta": [
+        "tecnica"
+      ]
+    },
+    "feijao_ad": {
+      "titulo": "RHS — Grow French beans",
+      "url": "https://www.rhs.org.uk/vegetables/french-beans/grow-your-own",
+      "seccao": "feijão no solo não exige adubação de rotina; em vaso alimentar desde a floração",
+      "consultado": "2026-12-18",
+      "sustenta": [
+        "tecnica"
+      ]
+    }
+  },
+  "alteracoes": [
+    {
+      "id": "diospireiro",
+      "campo": "rega",
+      "fonte": "arvores",
+      "antes": null,
+      "depois": null
+    },
+    {
+      "id": "amieiro",
+      "campo": "rega",
+      "fonte": "arvores",
+      "antes": null,
+      "depois": null
+    },
+    {
+      "id": "bordo_japones",
+      "campo": "rega",
+      "fonte": "bordo",
+      "antes": "Mantenha humidade regular, sobretudo durante o calor e em vasos.",
+      "depois": "No primeiro ano regue em estiagem e verifique a humidade junto às raízes. Em vaso, mantenha o substrato húmido mas não encharcado."
+    },
+    {
+      "id": "carvalho_pantanos",
+      "campo": "rega",
+      "fonte": "arvores",
+      "antes": null,
+      "depois": null
+    },
+    {
+      "id": "pinheiro_manso",
+      "campo": "rega",
+      "fonte": "coniferas",
+      "antes": null,
+      "depois": null
+    },
+    {
+      "id": "salgueiro_cinzento",
+      "campo": "rega",
+      "fonte": "arvores",
+      "antes": null,
+      "depois": null
+    },
+    {
+      "id": "sobreiro",
+      "campo": "rega",
+      "fonte": "arvores",
+      "antes": null,
+      "depois": null
+    },
+    {
+      "id": "buxo",
+      "campo": "rega",
+      "fonte": "buxo",
+      "antes": "Regue junto ao solo em seca, especialmente na instalação e em vasos.",
+      "depois": "Regue durante o estabelecimento. No solo e já estabelecido, apenas em secas longas; vasos precisam de vigilância frequente, mesmo no inverno."
+    },
+    {
+      "id": "pitosporo",
+      "campo": "rega",
+      "fonte": "arvores",
+      "antes": null,
+      "depois": null
+    },
+    {
+      "id": "couve_galega",
+      "campo": "rega",
+      "fonte": "horta",
+      "antes": null,
+      "depois": null
+    },
+    {
+      "id": "couve_tronchuda",
+      "campo": "rega",
+      "fonte": "horta",
+      "antes": null,
+      "depois": null
+    },
+    {
+      "id": "jacinto",
+      "campo": "rega",
+      "fonte": "bolbos",
+      "antes": null,
+      "depois": null
+    },
+    {
+      "id": "suculentas",
+      "campo": "rega",
+      "fonte": "suculentas",
+      "antes": null,
+      "depois": null
+    },
+    {
+      "id": "magnolia_acuminata",
+      "campo": "rega",
+      "fonte": "arvores",
+      "antes": null,
+      "depois": null
+    },
+    {
+      "id": "azinheira",
+      "campo": "rega",
+      "fonte": "arvores",
+      "antes": null,
+      "depois": null
+    },
+    {
+      "id": "pinheiro_bravo",
+      "campo": "rega",
+      "fonte": "coniferas",
+      "antes": null,
+      "depois": null
+    },
+    {
+      "id": "tuia_gigante",
+      "campo": "rega",
+      "fonte": "coniferas",
+      "antes": null,
+      "depois": null
+    },
+    {
+      "id": "cipreste_comum",
+      "campo": "rega",
+      "fonte": "coniferas",
+      "antes": null,
+      "depois": null
+    },
+    {
+      "id": "alho",
+      "campo": "adubacao",
+      "fonte": "alho_ad",
+      "antes": null,
+      "depois": null
+    },
+    {
+      "id": "batata_doce",
+      "campo": "adubacao",
+      "fonte": "batata_doce_ad",
+      "antes": "Baseie a adubação na análise do solo. Evite excesso de azoto, que favorece a rama em detrimento das raízes.",
+      "depois": "Em solo previamente enriquecido com matéria orgânica, não adube por rotina. Em vaso, alimente no verão com adubo rico em potássio seguindo o rótulo."
+    },
+    {
+      "id": "cebola",
+      "campo": "adubacao",
+      "fonte": "cebola_ad",
+      "antes": null,
+      "depois": null
+    },
+    {
+      "id": "cenoura",
+      "campo": "adubacao",
+      "fonte": "cenoura_ad",
+      "antes": null,
+      "depois": null
+    },
+    {
+      "id": "ervilha",
+      "campo": "adubacao",
+      "fonte": "ervilha_ad",
+      "antes": null,
+      "depois": null
+    },
+    {
+      "id": "fava",
+      "campo": "adubacao",
+      "fonte": "fava_ad",
+      "antes": null,
+      "depois": null
+    },
+    {
+      "id": "feijao",
+      "campo": "adubacao",
+      "fonte": "feijao_ad",
+      "antes": "Ajuste a adubação à análise do solo. Evite doses elevadas de azoto, sobretudo quando há boa nodulação.",
+      "depois": "No solo preparado, não adube por rotina. Em vaso, use adubo líquido rico em potássio após o início da floração, seguindo o rótulo."
+    }
+  ]
+}

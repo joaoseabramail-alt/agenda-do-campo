@@ -5135,44 +5135,32 @@
      "nota": "Nuance fenológica reposta na v98. A tolerância de cada cultivar e as datas efetivas das geadas em Sardoura não foram validadas."
     },
     "rega": {
-     "estado": "provisorio",
-     "data_revisao": "2026-12-17",
+     "estado": "parcial",
+     "data_revisao": "2026-12-18",
      "alcance": {
       "verificado": [
-       "texto"
+       "tecnica"
       ],
-      "por_rever": []
+      "por_rever": [
+       "texto"
+      ]
      },
      "fontes": [
       {
-       "titulo": "www.rhs.org.uk — diospyros-kaki-f/details",
-       "url": "https://www.rhs.org.uk/plants/5919/diospyros-kaki-f/details",
-       "seccao": "Watering / rega",
-       "consultado": "2026-12-17",
-       "sustenta": [
-        "texto"
-       ]
-      },
-      {
-       "titulo": "www.rhs.org.uk — trees/planting-trees-shrubs",
+       "titulo": "RHS — Planting trees and shrubs",
        "url": "https://www.rhs.org.uk/plants/types/trees/planting-trees-shrubs",
-       "seccao": "Watering / rega",
-       "consultado": "2026-12-17",
+       "seccao": "estabelecimento; decidir rega pela humidade na zona radicular em tempo seco",
+       "consultado": "2026-12-18",
        "sustenta": [
-        "texto"
-       ]
-      },
-      {
-       "titulo": "www.rhs.org.uk — garden-jobs/garden-watering-methods",
-       "url": "https://www.rhs.org.uk/garden-jobs/garden-watering-methods",
-       "seccao": "Watering / rega",
-       "consultado": "2026-12-17",
-       "sustenta": [
-        "texto"
+        "tecnica"
        ]
       }
      ],
-     "nota": "Orientação de instalação. Ajuste a rega à chuva, à drenagem e ao enraizamento."
+     "nota": "A fonte sustenta apenas o princípio de gestão assinalado, para a cultura ou grupo. Não valida integralmente o texto herdado, doses, calendário ou condições locais. A decisão deve partir da humidade/estado da planta e do solo.",
+     "adaptacao_local": {
+      "estado": "provisoria",
+      "nota": "Sardoura: observar humidade junto às raízes e a previsão de chuva; suspender rega se o solo estiver saturado."
+     }
     },
     "solo": {
      "estado": "confirmado",
@@ -17594,44 +17582,32 @@
      }
     },
     "rega": {
-     "estado": "provisorio",
-     "data_revisao": "2026-12-17",
+     "estado": "parcial",
+     "data_revisao": "2026-12-18",
      "alcance": {
       "verificado": [
-       "texto"
+       "tecnica"
       ],
-      "por_rever": []
+      "por_rever": [
+       "texto"
+      ]
      },
      "fontes": [
       {
-       "titulo": "www.rhs.org.uk — alnus-glutinosa/details",
-       "url": "https://www.rhs.org.uk/plants/897/alnus-glutinosa/details",
-       "seccao": "Watering / rega",
-       "consultado": "2026-12-17",
-       "sustenta": [
-        "texto"
-       ]
-      },
-      {
-       "titulo": "www.rhs.org.uk — trees/planting-trees-shrubs",
+       "titulo": "RHS — Planting trees and shrubs",
        "url": "https://www.rhs.org.uk/plants/types/trees/planting-trees-shrubs",
-       "seccao": "Watering / rega",
-       "consultado": "2026-12-17",
+       "seccao": "estabelecimento; decidir rega pela humidade na zona radicular em tempo seco",
+       "consultado": "2026-12-18",
        "sustenta": [
-        "texto"
-       ]
-      },
-      {
-       "titulo": "www.rhs.org.uk — garden-jobs/garden-watering-methods",
-       "url": "https://www.rhs.org.uk/garden-jobs/garden-watering-methods",
-       "seccao": "Watering / rega",
-       "consultado": "2026-12-17",
-       "sustenta": [
-        "texto"
+        "tecnica"
        ]
       }
      ],
-     "nota": "Orientação de instalação. Ajuste a rega à chuva, à drenagem e ao enraizamento."
+     "nota": "A fonte sustenta apenas o princípio de gestão assinalado, para a cultura ou grupo. Não valida integralmente o texto herdado, doses, calendário ou condições locais. A decisão deve partir da humidade/estado da planta e do solo.",
+     "adaptacao_local": {
+      "estado": "provisoria",
+      "nota": "Sardoura: observar humidade junto às raízes e a previsão de chuva; suspender rega se o solo estiver saturado."
+     }
     },
     "solo": {
      "estado": "confirmado",
@@ -19001,7 +18977,7 @@
     "o_que": "em torrão, em solo drenado e sem geada"
    },
    "adubacao": "Use cobertura orgânica afastada do tronco. Só reforce a adubação se o crescimento ou uma análise indicar necessidade.",
-   "rega": "Mantenha humidade regular, sobretudo durante o calor e em vasos.",
+   "rega": "No primeiro ano regue em estiagem e verifique a humidade junto às raízes. Em vaso, mantenha o substrato húmido mas não encharcado.",
    "floracao": "Flores pequenas na primavera, habitualmente discretas.",
    "solo": "Solo rico em matéria orgânica, fresco e bem drenado. Evite solos muito alcalinos.",
    "resistencia_geada": "Tolera o frio em repouso. Geadas tardias podem danificar rebentos ou flores.",
@@ -19169,44 +19145,32 @@
      }
     },
     "rega": {
-     "estado": "provisorio",
-     "data_revisao": "2026-12-17",
+     "estado": "parcial",
+     "data_revisao": "2026-12-18",
      "alcance": {
       "verificado": [
-       "texto"
+       "tecnica"
       ],
-      "por_rever": []
+      "por_rever": [
+       "texto"
+      ]
      },
      "fontes": [
       {
-       "titulo": "www.rhs.org.uk — acer-palmatum/details",
-       "url": "https://www.rhs.org.uk/plants/225/acer-palmatum/details",
-       "seccao": "Watering / rega",
-       "consultado": "2026-12-17",
+       "titulo": "RHS — Japanese maples",
+       "url": "https://www.rhs.org.uk/plants/acer/japanese-maples/growing-guide",
+       "seccao": "rega no primeiro ano e manter substrato de vasos sem secar por completo",
+       "consultado": "2026-12-18",
        "sustenta": [
-        "texto"
-       ]
-      },
-      {
-       "titulo": "www.rhs.org.uk — trees/planting-trees-shrubs",
-       "url": "https://www.rhs.org.uk/plants/types/trees/planting-trees-shrubs",
-       "seccao": "Watering / rega",
-       "consultado": "2026-12-17",
-       "sustenta": [
-        "texto"
-       ]
-      },
-      {
-       "titulo": "www.rhs.org.uk — garden-jobs/garden-watering-methods",
-       "url": "https://www.rhs.org.uk/garden-jobs/garden-watering-methods",
-       "seccao": "Watering / rega",
-       "consultado": "2026-12-17",
-       "sustenta": [
-        "texto"
+        "tecnica"
        ]
       }
      ],
-     "nota": "Orientação de instalação. Ajuste a rega à chuva, à drenagem e ao enraizamento."
+     "nota": "A fonte sustenta apenas o princípio de gestão assinalado, para a cultura ou grupo. Não valida integralmente o texto herdado, doses, calendário ou condições locais. A decisão deve partir da humidade/estado da planta e do solo.",
+     "adaptacao_local": {
+      "estado": "provisoria",
+      "nota": "Sardoura: observar humidade junto às raízes e a previsão de chuva; suspender rega se o solo estiver saturado."
+     }
     },
     "solo": {
      "estado": "confirmado",
@@ -20023,44 +19987,32 @@
      }
     },
     "rega": {
-     "estado": "provisorio",
-     "data_revisao": "2026-12-17",
+     "estado": "parcial",
+     "data_revisao": "2026-12-18",
      "alcance": {
       "verificado": [
-       "texto"
+       "tecnica"
       ],
-      "por_rever": []
+      "por_rever": [
+       "texto"
+      ]
      },
      "fontes": [
       {
-       "titulo": "www.rhs.org.uk — quercus-palustris/details",
-       "url": "https://www.rhs.org.uk/plants/14279/quercus-palustris/details",
-       "seccao": "Watering / rega",
-       "consultado": "2026-12-17",
-       "sustenta": [
-        "texto"
-       ]
-      },
-      {
-       "titulo": "www.rhs.org.uk — trees/planting-trees-shrubs",
+       "titulo": "RHS — Planting trees and shrubs",
        "url": "https://www.rhs.org.uk/plants/types/trees/planting-trees-shrubs",
-       "seccao": "Watering / rega",
-       "consultado": "2026-12-17",
+       "seccao": "estabelecimento; decidir rega pela humidade na zona radicular em tempo seco",
+       "consultado": "2026-12-18",
        "sustenta": [
-        "texto"
-       ]
-      },
-      {
-       "titulo": "www.rhs.org.uk — garden-jobs/garden-watering-methods",
-       "url": "https://www.rhs.org.uk/garden-jobs/garden-watering-methods",
-       "seccao": "Watering / rega",
-       "consultado": "2026-12-17",
-       "sustenta": [
-        "texto"
+        "tecnica"
        ]
       }
      ],
-     "nota": "Orientação de instalação. Ajuste a rega à chuva, à drenagem e ao enraizamento."
+     "nota": "A fonte sustenta apenas o princípio de gestão assinalado, para a cultura ou grupo. Não valida integralmente o texto herdado, doses, calendário ou condições locais. A decisão deve partir da humidade/estado da planta e do solo.",
+     "adaptacao_local": {
+      "estado": "provisoria",
+      "nota": "Sardoura: observar humidade junto às raízes e a previsão de chuva; suspender rega se o solo estiver saturado."
+     }
     },
     "solo": {
      "estado": "provisorio",
@@ -25619,44 +25571,32 @@
      }
     },
     "rega": {
-     "estado": "provisorio",
-     "data_revisao": "2026-12-17",
+     "estado": "parcial",
+     "data_revisao": "2026-12-18",
      "alcance": {
       "verificado": [
-       "texto"
+       "tecnica"
       ],
-      "por_rever": []
+      "por_rever": [
+       "texto"
+      ]
      },
      "fontes": [
       {
-       "titulo": "www.rhs.org.uk — pinus-pinea/details",
-       "url": "https://www.rhs.org.uk/plants/13122/pinus-pinea/details",
-       "seccao": "Watering / rega",
-       "consultado": "2026-12-17",
+       "titulo": "RHS — How to grow conifers",
+       "url": "https://www.rhs.org.uk/plants/types/conifers/growing-guide",
+       "seccao": "rega regular nos dois primeiros anos; depois sobretudo seca prolongada",
+       "consultado": "2026-12-18",
        "sustenta": [
-        "texto"
-       ]
-      },
-      {
-       "titulo": "www.rhs.org.uk — trees/planting-trees-shrubs",
-       "url": "https://www.rhs.org.uk/plants/types/trees/planting-trees-shrubs",
-       "seccao": "Watering / rega",
-       "consultado": "2026-12-17",
-       "sustenta": [
-        "texto"
-       ]
-      },
-      {
-       "titulo": "www.rhs.org.uk — garden-jobs/garden-watering-methods",
-       "url": "https://www.rhs.org.uk/garden-jobs/garden-watering-methods",
-       "seccao": "Watering / rega",
-       "consultado": "2026-12-17",
-       "sustenta": [
-        "texto"
+        "tecnica"
        ]
       }
      ],
-     "nota": "Orientação de instalação. Ajuste a rega à chuva, à drenagem e ao enraizamento."
+     "nota": "A fonte sustenta apenas o princípio de gestão assinalado, para a cultura ou grupo. Não valida integralmente o texto herdado, doses, calendário ou condições locais. A decisão deve partir da humidade/estado da planta e do solo.",
+     "adaptacao_local": {
+      "estado": "provisoria",
+      "nota": "Sardoura: observar humidade junto às raízes e a previsão de chuva; suspender rega se o solo estiver saturado."
+     }
     },
     "solo": {
      "estado": "confirmado",
@@ -26426,44 +26366,32 @@
      }
     },
     "rega": {
-     "estado": "provisorio",
-     "data_revisao": "2026-12-17",
+     "estado": "parcial",
+     "data_revisao": "2026-12-18",
      "alcance": {
       "verificado": [
-       "texto"
+       "tecnica"
       ],
-      "por_rever": []
+      "por_rever": [
+       "texto"
+      ]
      },
      "fontes": [
       {
-       "titulo": "www.rhs.org.uk — salix-atrocinerea/details",
-       "url": "https://www.rhs.org.uk/plants/324269/salix-atrocinerea/details",
-       "seccao": "Watering / rega",
-       "consultado": "2026-12-17",
-       "sustenta": [
-        "texto"
-       ]
-      },
-      {
-       "titulo": "www.rhs.org.uk — trees/planting-trees-shrubs",
+       "titulo": "RHS — Planting trees and shrubs",
        "url": "https://www.rhs.org.uk/plants/types/trees/planting-trees-shrubs",
-       "seccao": "Watering / rega",
-       "consultado": "2026-12-17",
+       "seccao": "estabelecimento; decidir rega pela humidade na zona radicular em tempo seco",
+       "consultado": "2026-12-18",
        "sustenta": [
-        "texto"
-       ]
-      },
-      {
-       "titulo": "www.rhs.org.uk — garden-jobs/garden-watering-methods",
-       "url": "https://www.rhs.org.uk/garden-jobs/garden-watering-methods",
-       "seccao": "Watering / rega",
-       "consultado": "2026-12-17",
-       "sustenta": [
-        "texto"
+        "tecnica"
        ]
       }
      ],
-     "nota": "Orientação de instalação. Ajuste a rega à chuva, à drenagem e ao enraizamento."
+     "nota": "A fonte sustenta apenas o princípio de gestão assinalado, para a cultura ou grupo. Não valida integralmente o texto herdado, doses, calendário ou condições locais. A decisão deve partir da humidade/estado da planta e do solo.",
+     "adaptacao_local": {
+      "estado": "provisoria",
+      "nota": "Sardoura: observar humidade junto às raízes e a previsão de chuva; suspender rega se o solo estiver saturado."
+     }
     },
     "solo": {
      "estado": "confirmado",
@@ -27147,44 +27075,32 @@
      }
     },
     "rega": {
-     "estado": "provisorio",
-     "data_revisao": "2026-12-17",
+     "estado": "parcial",
+     "data_revisao": "2026-12-18",
      "alcance": {
       "verificado": [
-       "texto"
+       "tecnica"
       ],
-      "por_rever": []
+      "por_rever": [
+       "texto"
+      ]
      },
      "fontes": [
       {
-       "titulo": "www.rhs.org.uk — quercus-suber/details",
-       "url": "https://www.rhs.org.uk/plants/14309/quercus-suber/details",
-       "seccao": "Watering / rega",
-       "consultado": "2026-12-17",
-       "sustenta": [
-        "texto"
-       ]
-      },
-      {
-       "titulo": "www.rhs.org.uk — trees/planting-trees-shrubs",
+       "titulo": "RHS — Planting trees and shrubs",
        "url": "https://www.rhs.org.uk/plants/types/trees/planting-trees-shrubs",
-       "seccao": "Watering / rega",
-       "consultado": "2026-12-17",
+       "seccao": "estabelecimento; decidir rega pela humidade na zona radicular em tempo seco",
+       "consultado": "2026-12-18",
        "sustenta": [
-        "texto"
-       ]
-      },
-      {
-       "titulo": "www.rhs.org.uk — garden-jobs/garden-watering-methods",
-       "url": "https://www.rhs.org.uk/garden-jobs/garden-watering-methods",
-       "seccao": "Watering / rega",
-       "consultado": "2026-12-17",
-       "sustenta": [
-        "texto"
+        "tecnica"
        ]
       }
      ],
-     "nota": "Orientação de instalação. Ajuste a rega à chuva, à drenagem e ao enraizamento."
+     "nota": "A fonte sustenta apenas o princípio de gestão assinalado, para a cultura ou grupo. Não valida integralmente o texto herdado, doses, calendário ou condições locais. A decisão deve partir da humidade/estado da planta e do solo.",
+     "adaptacao_local": {
+      "estado": "provisoria",
+      "nota": "Sardoura: observar humidade junto às raízes e a previsão de chuva; suspender rega se o solo estiver saturado."
+     }
     },
     "solo": {
      "estado": "provisorio",
@@ -30640,7 +30556,7 @@
     "o_que": "em torrão"
    },
    "adubacao": "Em vaso, reforce a alimentação durante o crescimento seguindo o rótulo. No solo, ajuste ao vigor e à fertilidade.",
-   "rega": "Regue junto ao solo em seca, especialmente na instalação e em vasos.",
+   "rega": "Regue durante o estabelecimento. No solo e já estabelecido, apenas em secas longas; vasos precisam de vigilância frequente, mesmo no inverno.",
    "floracao": "Pequenas flores claras na primavera.",
    "solo": "Solo bem drenado. Evite zonas encharcadas.",
    "resistencia_geada": "Em geral rústica no solo. Resguarde exemplares recém-plantados e vasos em períodos de geada forte.",
@@ -30745,44 +30661,32 @@
      }
     },
     "rega": {
-     "estado": "provisorio",
-     "data_revisao": "2026-12-17",
+     "estado": "parcial",
+     "data_revisao": "2026-12-18",
      "alcance": {
       "verificado": [
-       "texto"
+       "tecnica"
       ],
-      "por_rever": []
+      "por_rever": [
+       "texto"
+      ]
      },
      "fontes": [
       {
-       "titulo": "www.rhs.org.uk — buxus-sempervirens/details",
-       "url": "https://www.rhs.org.uk/plants/2579/buxus-sempervirens/details",
-       "seccao": "Watering / rega",
-       "consultado": "2026-12-17",
+       "titulo": "RHS — Box",
+       "url": "https://www.rhs.org.uk/plants/box/growing-guide",
+       "seccao": "instalação e vasos precisam de água; no solo estabelecido apenas secas prolongadas",
+       "consultado": "2026-12-18",
        "sustenta": [
-        "texto"
-       ]
-      },
-      {
-       "titulo": "www.rhs.org.uk — trees/planting-trees-shrubs",
-       "url": "https://www.rhs.org.uk/plants/types/trees/planting-trees-shrubs",
-       "seccao": "Watering / rega",
-       "consultado": "2026-12-17",
-       "sustenta": [
-        "texto"
-       ]
-      },
-      {
-       "titulo": "www.rhs.org.uk — garden-jobs/garden-watering-methods",
-       "url": "https://www.rhs.org.uk/garden-jobs/garden-watering-methods",
-       "seccao": "Watering / rega",
-       "consultado": "2026-12-17",
-       "sustenta": [
-        "texto"
+        "tecnica"
        ]
       }
      ],
-     "nota": "Orientação de instalação. Ajuste a rega à chuva, à drenagem e ao enraizamento."
+     "nota": "A fonte sustenta apenas o princípio de gestão assinalado, para a cultura ou grupo. Não valida integralmente o texto herdado, doses, calendário ou condições locais. A decisão deve partir da humidade/estado da planta e do solo.",
+     "adaptacao_local": {
+      "estado": "provisoria",
+      "nota": "Sardoura: observar humidade junto às raízes e a previsão de chuva; suspender rega se o solo estiver saturado."
+     }
     },
     "solo": {
      "estado": "confirmado",
@@ -38402,44 +38306,32 @@
      }
     },
     "rega": {
-     "estado": "provisorio",
-     "data_revisao": "2026-12-17",
+     "estado": "parcial",
+     "data_revisao": "2026-12-18",
      "alcance": {
       "verificado": [
-       "texto"
+       "tecnica"
       ],
-      "por_rever": []
+      "por_rever": [
+       "texto"
+      ]
      },
      "fontes": [
       {
-       "titulo": "www.rhs.org.uk — pittosporum-tobira/details",
-       "url": "https://www.rhs.org.uk/plants/13205/pittosporum-tobira/details",
-       "seccao": "Watering / rega",
-       "consultado": "2026-12-17",
-       "sustenta": [
-        "texto"
-       ]
-      },
-      {
-       "titulo": "www.rhs.org.uk — trees/planting-trees-shrubs",
+       "titulo": "RHS — Planting trees and shrubs",
        "url": "https://www.rhs.org.uk/plants/types/trees/planting-trees-shrubs",
-       "seccao": "Watering / rega",
-       "consultado": "2026-12-17",
+       "seccao": "estabelecimento; decidir rega pela humidade na zona radicular em tempo seco",
+       "consultado": "2026-12-18",
        "sustenta": [
-        "texto"
-       ]
-      },
-      {
-       "titulo": "www.rhs.org.uk — garden-jobs/garden-watering-methods",
-       "url": "https://www.rhs.org.uk/garden-jobs/garden-watering-methods",
-       "seccao": "Watering / rega",
-       "consultado": "2026-12-17",
-       "sustenta": [
-        "texto"
+        "tecnica"
        ]
       }
      ],
-     "nota": "Orientação de instalação. Ajuste a rega à chuva, à drenagem e ao enraizamento."
+     "nota": "A fonte sustenta apenas o princípio de gestão assinalado, para a cultura ou grupo. Não valida integralmente o texto herdado, doses, calendário ou condições locais. A decisão deve partir da humidade/estado da planta e do solo.",
+     "adaptacao_local": {
+      "estado": "provisoria",
+      "nota": "Sardoura: observar humidade junto às raízes e a previsão de chuva; suspender rega se o solo estiver saturado."
+     }
     },
     "solo": {
      "estado": "confirmado",
@@ -41417,19 +41309,31 @@
      }
     },
     "adubacao": {
-     "estado": "provisorio",
+     "estado": "parcial",
      "data_revisao": "2026-12-18",
      "alcance": {
-      "verificado": [],
+      "verificado": [
+       "tecnica"
+      ],
       "por_rever": [
        "texto"
       ]
      },
-     "fontes": [],
-     "nota": "Adubação herdada, sem análise de solo ou confirmação de necessidades para esta cultura e parcela; não aplicar fertilizante apenas por esta recomendação.",
+     "fontes": [
+      {
+       "titulo": "RHS — Grow garlic",
+       "url": "https://www.rhs.org.uk/vegetables/garlic/grow-your-own",
+       "seccao": "solo bem drenado e fértil; doses não inferidas",
+       "consultado": "2026-12-18",
+       "sustenta": [
+        "tecnica"
+       ]
+      }
+     ],
+     "nota": "A fonte sustenta o princípio cultural descrito para a cultura, mas não valida necessidades nutricionais específicas, doses, calendário nem análises do terreno.",
      "adaptacao_local": {
       "estado": "provisoria",
-      "nota": "Sem validação documental e observação datada na parcela de Santa Maria de Sardoura."
+      "nota": "Sardoura: avaliar vigor e condições do solo antes de fertilizar; sem dose automática."
      }
     },
     "floracao": {
@@ -42119,7 +42023,7 @@
     10,
     11
    ],
-   "adubacao": "Baseie a adubação na análise do solo. Evite excesso de azoto, que favorece a rama em detrimento das raízes.",
+   "adubacao": "Em solo previamente enriquecido com matéria orgânica, não adube por rotina. Em vaso, alimente no verão com adubo rico em potássio seguindo o rótulo.",
    "rega": "Regue na instalação e em seca sem deixar o terreno encharcado.",
    "floracao": null,
    "solo": "Solo quente, solto e bem drenado.",
@@ -42247,19 +42151,31 @@
      }
     },
     "adubacao": {
-     "estado": "provisorio",
+     "estado": "parcial",
      "data_revisao": "2026-12-18",
      "alcance": {
-      "verificado": [],
+      "verificado": [
+       "tecnica"
+      ],
       "por_rever": [
        "texto"
       ]
      },
-     "fontes": [],
-     "nota": "Adubação herdada, sem análise de solo ou confirmação de necessidades para esta cultura e parcela; não aplicar fertilizante apenas por esta recomendação.",
+     "fontes": [
+      {
+       "titulo": "RHS — Grow sweet potatoes",
+       "url": "https://www.rhs.org.uk/vegetables/sweet-potatoes/grow-your-own",
+       "seccao": "solo com matéria orgânica normalmente não requer adubação suplementar; em vaso usar alimentação rica em potássio",
+       "consultado": "2026-12-18",
+       "sustenta": [
+        "tecnica"
+       ]
+      }
+     ],
+     "nota": "A fonte sustenta o princípio cultural descrito para a cultura, mas não valida necessidades nutricionais específicas, doses, calendário nem análises do terreno.",
      "adaptacao_local": {
       "estado": "provisoria",
-      "nota": "Sem validação documental e observação datada na parcela de Santa Maria de Sardoura."
+      "nota": "Sardoura: avaliar vigor e condições do solo antes de fertilizar; sem dose automática."
      }
     },
     "floracao": {
@@ -43499,19 +43415,31 @@
      }
     },
     "adubacao": {
-     "estado": "provisorio",
+     "estado": "parcial",
      "data_revisao": "2026-12-18",
      "alcance": {
-      "verificado": [],
+      "verificado": [
+       "tecnica"
+      ],
       "por_rever": [
        "texto"
       ]
      },
-     "fontes": [],
-     "nota": "Adubação herdada, sem análise de solo ou confirmação de necessidades para esta cultura e parcela; não aplicar fertilizante apenas por esta recomendação.",
+     "fontes": [
+      {
+       "titulo": "RHS — Grow onions",
+       "url": "https://www.rhs.org.uk/vegetables/onions/grow-your-own",
+       "seccao": "preparação de solo fértil; doses não inferidas",
+       "consultado": "2026-12-18",
+       "sustenta": [
+        "tecnica"
+       ]
+      }
+     ],
+     "nota": "A fonte sustenta o princípio cultural descrito para a cultura, mas não valida necessidades nutricionais específicas, doses, calendário nem análises do terreno.",
      "adaptacao_local": {
       "estado": "provisoria",
-      "nota": "Sem validação documental e observação datada na parcela de Santa Maria de Sardoura."
+      "nota": "Sardoura: avaliar vigor e condições do solo antes de fertilizar; sem dose automática."
      }
     },
     "floracao": {
@@ -43783,19 +43711,31 @@
      }
     },
     "adubacao": {
-     "estado": "provisorio",
+     "estado": "parcial",
      "data_revisao": "2026-12-18",
      "alcance": {
-      "verificado": [],
+      "verificado": [
+       "tecnica"
+      ],
       "por_rever": [
        "texto"
       ]
      },
-     "fontes": [],
-     "nota": "Adubação herdada, sem análise de solo ou confirmação de necessidades para esta cultura e parcela; não aplicar fertilizante apenas por esta recomendação.",
+     "fontes": [
+      {
+       "titulo": "RHS — Grow carrots",
+       "url": "https://www.rhs.org.uk/vegetables/carrots/grow-your-own",
+       "seccao": "preparação de solo leve; não inferir fertilizante extra",
+       "consultado": "2026-12-18",
+       "sustenta": [
+        "tecnica"
+       ]
+      }
+     ],
+     "nota": "A fonte sustenta o princípio cultural descrito para a cultura, mas não valida necessidades nutricionais específicas, doses, calendário nem análises do terreno.",
      "adaptacao_local": {
       "estado": "provisoria",
-      "nota": "Sem validação documental e observação datada na parcela de Santa Maria de Sardoura."
+      "nota": "Sardoura: avaliar vigor e condições do solo antes de fertilizar; sem dose automática."
      }
     },
     "floracao": {
@@ -44987,26 +44927,32 @@
      }
     },
     "rega": {
-     "estado": "provisorio",
-     "data_revisao": "2026-12-17",
+     "estado": "parcial",
+     "data_revisao": "2026-12-18",
      "alcance": {
       "verificado": [
-       "texto"
+       "tecnica"
       ],
-      "por_rever": []
+      "por_rever": [
+       "texto"
+      ]
      },
      "fontes": [
       {
-       "titulo": "www.rhs.org.uk — kale/grow-your-own",
-       "url": "https://www.rhs.org.uk/vegetables/kale/grow-your-own",
-       "seccao": "Watering / rega",
-       "consultado": "2026-12-17",
+       "titulo": "RHS — Watering vegetables",
+       "url": "https://www.rhs.org.uk/vegetables/watering",
+       "seccao": "priorizar legumes na floração, folhas antes de murcharem",
+       "consultado": "2026-12-18",
        "sustenta": [
-        "texto"
+        "tecnica"
        ]
       }
      ],
-     "nota": "Referência geral para o grupo. Confirme a espécie ou cultivar antes de aplicar."
+     "nota": "A fonte sustenta apenas o princípio de gestão assinalado, para a cultura ou grupo. Não valida integralmente o texto herdado, doses, calendário ou condições locais. A decisão deve partir da humidade/estado da planta e do solo.",
+     "adaptacao_local": {
+      "estado": "provisoria",
+      "nota": "Sardoura: observar humidade junto às raízes e a previsão de chuva; suspender rega se o solo estiver saturado."
+     }
     },
     "solo": {
      "estado": "provisorio",
@@ -45651,26 +45597,32 @@
      }
     },
     "rega": {
-     "estado": "provisorio",
-     "data_revisao": "2026-12-17",
+     "estado": "parcial",
+     "data_revisao": "2026-12-18",
      "alcance": {
       "verificado": [
-       "texto"
+       "tecnica"
       ],
-      "por_rever": []
+      "por_rever": [
+       "texto"
+      ]
      },
      "fontes": [
       {
-       "titulo": "www.rhs.org.uk — cabbages/grow-your-own",
-       "url": "https://www.rhs.org.uk/vegetables/cabbages/grow-your-own",
-       "seccao": "Watering / rega",
-       "consultado": "2026-12-17",
+       "titulo": "RHS — Watering vegetables",
+       "url": "https://www.rhs.org.uk/vegetables/watering",
+       "seccao": "priorizar legumes na floração, folhas antes de murcharem",
+       "consultado": "2026-12-18",
        "sustenta": [
-        "texto"
+        "tecnica"
        ]
       }
      ],
-     "nota": "Referência geral para o grupo. Confirme a espécie ou cultivar antes de aplicar."
+     "nota": "A fonte sustenta apenas o princípio de gestão assinalado, para a cultura ou grupo. Não valida integralmente o texto herdado, doses, calendário ou condições locais. A decisão deve partir da humidade/estado da planta e do solo.",
+     "adaptacao_local": {
+      "estado": "provisoria",
+      "nota": "Sardoura: observar humidade junto às raízes e a previsão de chuva; suspender rega se o solo estiver saturado."
+     }
     },
     "solo": {
      "estado": "provisorio",
@@ -46661,19 +46613,31 @@
      }
     },
     "adubacao": {
-     "estado": "provisorio",
+     "estado": "parcial",
      "data_revisao": "2026-12-18",
      "alcance": {
-      "verificado": [],
+      "verificado": [
+       "tecnica"
+      ],
       "por_rever": [
        "texto"
       ]
      },
-     "fontes": [],
-     "nota": "Adubação herdada, sem análise de solo ou confirmação de necessidades para esta cultura e parcela; não aplicar fertilizante apenas por esta recomendação.",
+     "fontes": [
+      {
+       "titulo": "RHS — Grow peas",
+       "url": "https://www.rhs.org.uk/vegetables/peas/grow-your-own",
+       "seccao": "leguminosa com fixação de azoto; em recipientes alimentação a partir da floração",
+       "consultado": "2026-12-18",
+       "sustenta": [
+        "tecnica"
+       ]
+      }
+     ],
+     "nota": "A fonte sustenta o princípio cultural descrito para a cultura, mas não valida necessidades nutricionais específicas, doses, calendário nem análises do terreno.",
      "adaptacao_local": {
       "estado": "provisoria",
-      "nota": "Sem validação documental e observação datada na parcela de Santa Maria de Sardoura."
+      "nota": "Sardoura: avaliar vigor e condições do solo antes de fertilizar; sem dose automática."
      }
     },
     "floracao": {
@@ -47522,19 +47486,31 @@
      }
     },
     "adubacao": {
-     "estado": "provisorio",
+     "estado": "parcial",
      "data_revisao": "2026-12-18",
      "alcance": {
-      "verificado": [],
+      "verificado": [
+       "tecnica"
+      ],
       "por_rever": [
        "texto"
       ]
      },
-     "fontes": [],
-     "nota": "Adubação herdada, sem análise de solo ou confirmação de necessidades para esta cultura e parcela; não aplicar fertilizante apenas por esta recomendação.",
+     "fontes": [
+      {
+       "titulo": "RHS — Grow broad beans",
+       "url": "https://www.rhs.org.uk/vegetables/broad-beans/grow-your-own",
+       "seccao": "leguminosa; em vasos de variedades anãs alimentação potássica na floração",
+       "consultado": "2026-12-18",
+       "sustenta": [
+        "tecnica"
+       ]
+      }
+     ],
+     "nota": "A fonte sustenta o princípio cultural descrito para a cultura, mas não valida necessidades nutricionais específicas, doses, calendário nem análises do terreno.",
      "adaptacao_local": {
       "estado": "provisoria",
-      "nota": "Sem validação documental e observação datada na parcela de Santa Maria de Sardoura."
+      "nota": "Sardoura: avaliar vigor e condições do solo antes de fertilizar; sem dose automática."
      }
     },
     "floracao": {
@@ -47611,7 +47587,7 @@
     9,
     10
    ],
-   "adubacao": "Ajuste a adubação à análise do solo. Evite doses elevadas de azoto, sobretudo quando há boa nodulação.",
+   "adubacao": "No solo preparado, não adube por rotina. Em vaso, use adubo líquido rico em potássio após o início da floração, seguindo o rótulo.",
    "rega": "Regue em seca na floração e formação das vagens.",
    "floracao": "As flores desenvolvem-se antes das vagens durante o crescimento.",
    "solo": "Solo fértil e bem drenado.",
@@ -47790,19 +47766,31 @@
      }
     },
     "adubacao": {
-     "estado": "provisorio",
+     "estado": "parcial",
      "data_revisao": "2026-12-18",
      "alcance": {
-      "verificado": [],
+      "verificado": [
+       "tecnica"
+      ],
       "por_rever": [
        "texto"
       ]
      },
-     "fontes": [],
-     "nota": "Adubação herdada, sem análise de solo ou confirmação de necessidades para esta cultura e parcela; não aplicar fertilizante apenas por esta recomendação.",
+     "fontes": [
+      {
+       "titulo": "RHS — Grow French beans",
+       "url": "https://www.rhs.org.uk/vegetables/french-beans/grow-your-own",
+       "seccao": "feijão no solo não exige adubação de rotina; em vaso alimentar desde a floração",
+       "consultado": "2026-12-18",
+       "sustenta": [
+        "tecnica"
+       ]
+      }
+     ],
+     "nota": "A fonte sustenta o princípio cultural descrito para a cultura, mas não valida necessidades nutricionais específicas, doses, calendário nem análises do terreno.",
      "adaptacao_local": {
       "estado": "provisoria",
-      "nota": "Sem validação documental e observação datada na parcela de Santa Maria de Sardoura."
+      "nota": "Sardoura: avaliar vigor e condições do solo antes de fertilizar; sem dose automática."
      }
     },
     "floracao": {
@@ -50840,44 +50828,32 @@
      }
     },
     "rega": {
-     "estado": "provisorio",
-     "data_revisao": "2026-12-17",
+     "estado": "parcial",
+     "data_revisao": "2026-12-18",
      "alcance": {
       "verificado": [
-       "texto"
+       "tecnica"
       ],
-      "por_rever": []
+      "por_rever": [
+       "texto"
+      ]
      },
      "fontes": [
       {
-       "titulo": "www.rhs.org.uk — hyacinthus-orientalis/details",
-       "url": "https://www.rhs.org.uk/plants/53644/hyacinthus-orientalis/details",
-       "seccao": "Watering / rega",
-       "consultado": "2026-12-17",
+       "titulo": "RHS — How to grow bulbs",
+       "url": "https://www.rhs.org.uk/plants/types/bulbs/growing-guide",
+       "seccao": "humidade durante crescimento ativo; evitar saturação",
+       "consultado": "2026-12-18",
        "sustenta": [
-        "texto"
-       ]
-      },
-      {
-       "titulo": "www.rhs.org.uk — trees/planting-trees-shrubs",
-       "url": "https://www.rhs.org.uk/plants/types/trees/planting-trees-shrubs",
-       "seccao": "Watering / rega",
-       "consultado": "2026-12-17",
-       "sustenta": [
-        "texto"
-       ]
-      },
-      {
-       "titulo": "www.rhs.org.uk — garden-jobs/garden-watering-methods",
-       "url": "https://www.rhs.org.uk/garden-jobs/garden-watering-methods",
-       "seccao": "Watering / rega",
-       "consultado": "2026-12-17",
-       "sustenta": [
-        "texto"
+        "tecnica"
        ]
       }
      ],
-     "nota": "Orientação de instalação. Ajuste a rega à chuva, à drenagem e ao enraizamento."
+     "nota": "A fonte sustenta apenas o princípio de gestão assinalado, para a cultura ou grupo. Não valida integralmente o texto herdado, doses, calendário ou condições locais. A decisão deve partir da humidade/estado da planta e do solo.",
+     "adaptacao_local": {
+      "estado": "provisoria",
+      "nota": "Sardoura: observar humidade junto às raízes e a previsão de chuva; suspender rega se o solo estiver saturado."
+     }
     },
     "solo": {
      "estado": "confirmado",
@@ -51621,26 +51597,32 @@
      }
     },
     "rega": {
-     "estado": "provisorio",
-     "data_revisao": "2026-12-17",
+     "estado": "parcial",
+     "data_revisao": "2026-12-18",
      "alcance": {
       "verificado": [
-       "texto"
+       "tecnica"
       ],
-      "por_rever": []
+      "por_rever": [
+       "texto"
+      ]
      },
      "fontes": [
       {
-       "titulo": "www.rhs.org.uk — houseplants/growing-guide",
+       "titulo": "RHS — Cacti and succulents",
        "url": "https://www.rhs.org.uk/plants/types/cacti-succulents/houseplants/growing-guide",
-       "seccao": "Watering / rega",
-       "consultado": "2026-12-17",
+       "seccao": "muitas suculentas de interior precisam de menos água no repouso; exceções segundo grupo",
+       "consultado": "2026-12-18",
        "sustenta": [
-        "texto"
+        "tecnica"
        ]
       }
      ],
-     "nota": "Referência geral para o grupo. Confirme a espécie ou cultivar antes de aplicar."
+     "nota": "A fonte sustenta apenas o princípio de gestão assinalado, para a cultura ou grupo. Não valida integralmente o texto herdado, doses, calendário ou condições locais. A decisão deve partir da humidade/estado da planta e do solo.",
+     "adaptacao_local": {
+      "estado": "provisoria",
+      "nota": "Sardoura: observar humidade junto às raízes e a previsão de chuva; suspender rega se o solo estiver saturado."
+     }
     },
     "solo": {
      "estado": "provisorio",
@@ -52736,44 +52718,32 @@
      }
     },
     "rega": {
-     "estado": "provisorio",
-     "data_revisao": "2026-12-17",
+     "estado": "parcial",
+     "data_revisao": "2026-12-18",
      "alcance": {
       "verificado": [
-       "texto"
+       "tecnica"
       ],
-      "por_rever": []
+      "por_rever": [
+       "texto"
+      ]
      },
      "fontes": [
       {
-       "titulo": "www.rhs.org.uk — magnolia-acuminata/details",
-       "url": "https://www.rhs.org.uk/plants/10687/magnolia-acuminata/details",
-       "seccao": "Watering / rega",
-       "consultado": "2026-12-17",
-       "sustenta": [
-        "texto"
-       ]
-      },
-      {
-       "titulo": "www.rhs.org.uk — trees/planting-trees-shrubs",
+       "titulo": "RHS — Planting trees and shrubs",
        "url": "https://www.rhs.org.uk/plants/types/trees/planting-trees-shrubs",
-       "seccao": "Watering / rega",
-       "consultado": "2026-12-17",
+       "seccao": "estabelecimento; decidir rega pela humidade na zona radicular em tempo seco",
+       "consultado": "2026-12-18",
        "sustenta": [
-        "texto"
-       ]
-      },
-      {
-       "titulo": "www.rhs.org.uk — garden-jobs/garden-watering-methods",
-       "url": "https://www.rhs.org.uk/garden-jobs/garden-watering-methods",
-       "seccao": "Watering / rega",
-       "consultado": "2026-12-17",
-       "sustenta": [
-        "texto"
+        "tecnica"
        ]
       }
      ],
-     "nota": "Orientação de instalação. Ajuste a rega à chuva, à drenagem e ao enraizamento."
+     "nota": "A fonte sustenta apenas o princípio de gestão assinalado, para a cultura ou grupo. Não valida integralmente o texto herdado, doses, calendário ou condições locais. A decisão deve partir da humidade/estado da planta e do solo.",
+     "adaptacao_local": {
+      "estado": "provisoria",
+      "nota": "Sardoura: observar humidade junto às raízes e a previsão de chuva; suspender rega se o solo estiver saturado."
+     }
     },
     "solo": {
      "estado": "confirmado",
@@ -55417,35 +55387,32 @@
      }
     },
     "rega": {
-     "estado": "provisorio",
-     "data_revisao": "2026-12-17",
+     "estado": "parcial",
+     "data_revisao": "2026-12-18",
      "alcance": {
       "verificado": [
-       "texto"
+       "tecnica"
       ],
-      "por_rever": []
+      "por_rever": [
+       "texto"
+      ]
      },
      "fontes": [
       {
-       "titulo": "blogsaverroes.juntadeandalucia.es — jardin-botanico/23-quercus-rotundifolia",
-       "url": "https://blogsaverroes.juntadeandalucia.es/iesmarquesdecomares/jardin-botanico/23-quercus-rotundifolia/",
-       "seccao": "Watering / rega",
-       "consultado": "2026-12-17",
-       "sustenta": [
-        "texto"
-       ]
-      },
-      {
-       "titulo": "www.rhs.org.uk — trees/planting-trees-shrubs",
+       "titulo": "RHS — Planting trees and shrubs",
        "url": "https://www.rhs.org.uk/plants/types/trees/planting-trees-shrubs",
-       "seccao": "Watering / rega",
-       "consultado": "2026-12-17",
+       "seccao": "estabelecimento; decidir rega pela humidade na zona radicular em tempo seco",
+       "consultado": "2026-12-18",
        "sustenta": [
-        "texto"
+        "tecnica"
        ]
       }
      ],
-     "nota": "Referência geral para o grupo. Confirme a espécie ou cultivar antes de aplicar."
+     "nota": "A fonte sustenta apenas o princípio de gestão assinalado, para a cultura ou grupo. Não valida integralmente o texto herdado, doses, calendário ou condições locais. A decisão deve partir da humidade/estado da planta e do solo.",
+     "adaptacao_local": {
+      "estado": "provisoria",
+      "nota": "Sardoura: observar humidade junto às raízes e a previsão de chuva; suspender rega se o solo estiver saturado."
+     }
     },
     "solo": {
      "estado": "provisorio",
@@ -57774,44 +57741,32 @@
      }
     },
     "rega": {
-     "estado": "provisorio",
-     "data_revisao": "2026-12-17",
+     "estado": "parcial",
+     "data_revisao": "2026-12-18",
      "alcance": {
       "verificado": [
-       "texto"
+       "tecnica"
       ],
-      "por_rever": []
+      "por_rever": [
+       "texto"
+      ]
      },
      "fontes": [
       {
-       "titulo": "www.rhs.org.uk — pinus-pinaster/details",
-       "url": "https://www.rhs.org.uk/plants/13119/pinus-pinaster/details",
-       "seccao": "Watering / rega",
-       "consultado": "2026-12-17",
+       "titulo": "RHS — How to grow conifers",
+       "url": "https://www.rhs.org.uk/plants/types/conifers/growing-guide",
+       "seccao": "rega regular nos dois primeiros anos; depois sobretudo seca prolongada",
+       "consultado": "2026-12-18",
        "sustenta": [
-        "texto"
-       ]
-      },
-      {
-       "titulo": "www.rhs.org.uk — trees/planting-trees-shrubs",
-       "url": "https://www.rhs.org.uk/plants/types/trees/planting-trees-shrubs",
-       "seccao": "Watering / rega",
-       "consultado": "2026-12-17",
-       "sustenta": [
-        "texto"
-       ]
-      },
-      {
-       "titulo": "www.rhs.org.uk — garden-jobs/garden-watering-methods",
-       "url": "https://www.rhs.org.uk/garden-jobs/garden-watering-methods",
-       "seccao": "Watering / rega",
-       "consultado": "2026-12-17",
-       "sustenta": [
-        "texto"
+        "tecnica"
        ]
       }
      ],
-     "nota": "Orientação de instalação. Ajuste a rega à chuva, à drenagem e ao enraizamento."
+     "nota": "A fonte sustenta apenas o princípio de gestão assinalado, para a cultura ou grupo. Não valida integralmente o texto herdado, doses, calendário ou condições locais. A decisão deve partir da humidade/estado da planta e do solo.",
+     "adaptacao_local": {
+      "estado": "provisoria",
+      "nota": "Sardoura: observar humidade junto às raízes e a previsão de chuva; suspender rega se o solo estiver saturado."
+     }
     },
     "solo": {
      "estado": "provisorio",
@@ -59390,44 +59345,32 @@
      }
     },
     "rega": {
-     "estado": "provisorio",
-     "data_revisao": "2026-12-17",
+     "estado": "parcial",
+     "data_revisao": "2026-12-18",
      "alcance": {
       "verificado": [
-       "texto"
+       "tecnica"
       ],
-      "por_rever": []
+      "por_rever": [
+       "texto"
+      ]
      },
      "fontes": [
       {
-       "titulo": "www.rhs.org.uk — thuja-plicata/details",
-       "url": "https://www.rhs.org.uk/plants/18154/thuja-plicata/details",
-       "seccao": "Watering / rega",
-       "consultado": "2026-12-17",
+       "titulo": "RHS — How to grow conifers",
+       "url": "https://www.rhs.org.uk/plants/types/conifers/growing-guide",
+       "seccao": "rega regular nos dois primeiros anos; depois sobretudo seca prolongada",
+       "consultado": "2026-12-18",
        "sustenta": [
-        "texto"
-       ]
-      },
-      {
-       "titulo": "www.rhs.org.uk — trees/planting-trees-shrubs",
-       "url": "https://www.rhs.org.uk/plants/types/trees/planting-trees-shrubs",
-       "seccao": "Watering / rega",
-       "consultado": "2026-12-17",
-       "sustenta": [
-        "texto"
-       ]
-      },
-      {
-       "titulo": "www.rhs.org.uk — garden-jobs/garden-watering-methods",
-       "url": "https://www.rhs.org.uk/garden-jobs/garden-watering-methods",
-       "seccao": "Watering / rega",
-       "consultado": "2026-12-17",
-       "sustenta": [
-        "texto"
+        "tecnica"
        ]
       }
      ],
-     "nota": "Orientação de instalação. Ajuste a rega à chuva, à drenagem e ao enraizamento."
+     "nota": "A fonte sustenta apenas o princípio de gestão assinalado, para a cultura ou grupo. Não valida integralmente o texto herdado, doses, calendário ou condições locais. A decisão deve partir da humidade/estado da planta e do solo.",
+     "adaptacao_local": {
+      "estado": "provisoria",
+      "nota": "Sardoura: observar humidade junto às raízes e a previsão de chuva; suspender rega se o solo estiver saturado."
+     }
     },
     "solo": {
      "estado": "confirmado",
@@ -59772,44 +59715,32 @@
      }
     },
     "rega": {
-     "estado": "provisorio",
-     "data_revisao": "2026-12-17",
+     "estado": "parcial",
+     "data_revisao": "2026-12-18",
      "alcance": {
       "verificado": [
-       "texto"
+       "tecnica"
       ],
-      "por_rever": []
+      "por_rever": [
+       "texto"
+      ]
      },
      "fontes": [
       {
-       "titulo": "www.rhs.org.uk — cupressus-sempervirens/details",
-       "url": "https://www.rhs.org.uk/plants/5079/cupressus-sempervirens/details",
-       "seccao": "Watering / rega",
-       "consultado": "2026-12-17",
+       "titulo": "RHS — How to grow conifers",
+       "url": "https://www.rhs.org.uk/plants/types/conifers/growing-guide",
+       "seccao": "rega regular nos dois primeiros anos; depois sobretudo seca prolongada",
+       "consultado": "2026-12-18",
        "sustenta": [
-        "texto"
-       ]
-      },
-      {
-       "titulo": "www.rhs.org.uk — trees/planting-trees-shrubs",
-       "url": "https://www.rhs.org.uk/plants/types/trees/planting-trees-shrubs",
-       "seccao": "Watering / rega",
-       "consultado": "2026-12-17",
-       "sustenta": [
-        "texto"
-       ]
-      },
-      {
-       "titulo": "www.rhs.org.uk — garden-jobs/garden-watering-methods",
-       "url": "https://www.rhs.org.uk/garden-jobs/garden-watering-methods",
-       "seccao": "Watering / rega",
-       "consultado": "2026-12-17",
-       "sustenta": [
-        "texto"
+        "tecnica"
        ]
       }
      ],
-     "nota": "Orientação de instalação. Ajuste a rega à chuva, à drenagem e ao enraizamento."
+     "nota": "A fonte sustenta apenas o princípio de gestão assinalado, para a cultura ou grupo. Não valida integralmente o texto herdado, doses, calendário ou condições locais. A decisão deve partir da humidade/estado da planta e do solo.",
+     "adaptacao_local": {
+      "estado": "provisoria",
+      "nota": "Sardoura: observar humidade junto às raízes e a previsão de chuva; suspender rega se o solo estiver saturado."
+     }
     },
     "solo": {
      "estado": "confirmado",
