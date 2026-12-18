@@ -7,13 +7,14 @@ const {make,m}=require('./gerar-fichas-v114.cjs');
 assert.equal(m.base,COMMIT);assert.equal(m.cache,'agenda-v114');assert.equal(m.alteracoes.length,6);assert.equal(m.auditoria_80.length,80);
 const raw=fs.readFileSync('plantas.json','utf8'),got=sha(raw);
 const show=f=>cp.execFileSync('git',['show',COMMIT+':'+f],{encoding:'utf8',maxBuffer:10000000});
-const historic=got===BASE?raw:(process.env.AGENDA_V114_BASE?fs.readFileSync(process.env.AGENDA_V114_BASE,'utf8'):show('plantas.json'));
+const historic=got===BASE?raw:(process.env.AGENDA_V114_BASE?fs.readFileSync(process.env.AGENDA_V114_BASE,'utf8'):cp.execFileSync('git',['show','b4c2e07:plantas.json'],{encoding:'utf8',maxBuffer:10000000}));
+const after=f=>cp.execFileSync('git',['show','e7ad2e9:'+f],{encoding:'utf8',maxBuffer:10000000});
+if(![BASE,OUTPUT].includes(got))assert.equal(sha(after('plantas.json')),OUTPUT,'Dados v114 históricos inesperados');
 assert.equal(sha(historic),BASE,'Base histórica incorreta');
 const generated=make(historic);assert.equal(sha(generated),OUTPUT,'Geração não determinística');
 if(process.argv.includes('--aplicar')){assert.equal(got,BASE,'Não aplicar duas vezes');fs.writeFileSync('plantas.json',generated);}
 if(process.argv.includes('--verificar'))assert.equal(got,OUTPUT,'Ficheiro de dados v114 não aplicado');
-const historicalSW=()=>{const revs=cp.execFileSync('git',['log','--all','--format=%H','--','sw.js'],{encoding:'utf8',maxBuffer:10000000}).trim().split('\n');for(const rev of revs){const content=cp.execFileSync('git',['show',rev+':sw.js'],{encoding:'utf8',maxBuffer:10000000});if(/const C=["']agenda-v114["']/.test(content))return content;}throw Error('Cache histórica v114 não encontrada');};
-const sw=[BASE,OUTPUT].includes(got)?fs.readFileSync('sw.js','utf8'):historicalSW();
+const sw=[BASE,OUTPUT].includes(got)?fs.readFileSync('sw.js','utf8'):after('sw.js');
 assert.match(sw,/const C=["']agenda-v114["']/,'Cache v114 incorreta');
 const old=JSON.parse(historic),next=JSON.parse(generated);
 const orig=new Map(old.plantas.map(p=>[p.id,p]));

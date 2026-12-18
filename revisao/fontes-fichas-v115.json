@@ -1,0 +1,96 @@
+{
+  "base": "e7ad2e9",
+  "cache": "agenda-v115",
+  "data_revisao": "2026-12-18",
+  "criterio": "A alporquia aérea exige enraizamento do ramo acima do solo; a mergulhia comum enterra o ramo. Não se validam automaticamente meses e dificuldade.",
+  "fontes": {
+    "rhs_air": "https://www.rhs.org.uk/propagation/air-layering-plants",
+    "rhs_simple": "https://www.rhs.org.uk/propagation/layering",
+    "rhs_orange": "https://www.rhs.org.uk/plants/55274/citrus-sinensis/details",
+    "rhs_lemon": "https://www.rhs.org.uk/plants/384894/citrus-limon/details",
+    "rhs_mandarin": "https://www.rhs.org.uk/plants/105707/citrus-reticulata-mandarin-group-f/details",
+    "rhs_apple": "https://www.rhs.org.uk/plants/60558/malus-domestica-f/details",
+    "rhs_graft": "https://www.rhs.org.uk/fruit/fruit-trees/grafting-ornamental",
+    "tam_grape": "https://mytexas.ag.tamu.edu/publications/propagating-grapevines/",
+    "rhs_tech": "https://www.rhs.org.uk/propagation/techniques"
+  },
+  "alteracoes": [
+    {
+      "id": "videira",
+      "fonte": "tam_grape",
+      "estado": "parcial",
+      "prova": "A Texas A&M descreve alporquia aérea em videiras, mas assinala a utilização sobretudo em muscadíneas; não confirma a adequação de cada casta de Vitis vinifera.",
+      "nota": "Alporquia aérea: enraizar um ramo ainda ligado à videira num recipiente húmido acima do solo. Técnica documentada em videiras, sobretudo muscadíneas; não confundir com mergulhia enterrada. Época e sucesso na casta por confirmar."
+    },
+    {
+      "id": "uva_mesa",
+      "fonte": "tam_grape",
+      "estado": "parcial",
+      "prova": "A descrição de alporquia aérea abrange videiras, sobretudo muscadíneas, não todas as variedades de uva de mesa.",
+      "nota": "Alporquia aérea: ramo mantido ligado e envolvido em substrato húmido acima do solo. Não é mergulhia simples. Técnica documentada em videiras, sobretudo muscadíneas; testar a adequação à variedade antes de separar."
+    },
+    {
+      "id": "laranjeira",
+      "fonte": "rhs_orange",
+      "estado": "provisorio",
+      "prova": "A ficha da laranjeira refere layering no início da primavera, sem explicitar se é alporquia aérea. A enxertia comercial tem finalidade distinta.",
+      "nota": "A RHS refere mergulhia no início da primavera, mas não especifica alporquia aérea. Se experimentar alporquia aérea, confirmar enraizamento antes de cortar; planta resultante não conserva as características do porta-enxerto."
+    },
+    {
+      "id": "limoeiro",
+      "fonte": "rhs_lemon",
+      "estado": "provisorio",
+      "prova": "A ficha Citrus limon cita layering no início da primavera, sem identificar o subtipo; não confirma os meses abril–junho para alporquia aérea.",
+      "nota": "Mergulhia indicada pela RHS no início da primavera; alporquia aérea não especificada. Não separar antes de haver raízes. Em planta enxertada, a nova planta cresce nas próprias raízes, sem as vantagens do porta-enxerto."
+    },
+    {
+      "id": "tangerineira",
+      "fonte": "rhs_mandarin",
+      "estado": "provisorio",
+      "prova": "A ficha Citrus reticulata Mandarin Group cita layering no início da primavera, mas não identifica o método aéreo.",
+      "nota": "A RHS refere mergulhia no início da primavera, sem confirmar alporquia aérea. Se praticada, manter substrato húmido e verificar raízes antes de separar; perderá as características do porta-enxerto."
+    },
+    {
+      "id": "macieira",
+      "fonte": "rhs_apple",
+      "estado": "provisorio",
+      "prova": "A ficha de Malus domestica recomenda enxertia e borbulhia para propagação varietal, não valida alporquia aérea da copa.",
+      "nota": "A RHS recomenda enxertia ou borbulhia para conservar cultivares de macieira. A alporquia aérea da copa não preserva as características do porta-enxerto nem tem época validada nesta ficha."
+    },
+    {
+      "id": "pereira",
+      "fonte": "rhs_graft",
+      "estado": "provisorio",
+      "prova": "O guia de fruteiras da RHS explica a função dos porta-enxertos e não valida a alporquia aérea para a pereira.",
+      "nota": "Para conservar uma variedade frutífera, a enxertia em porta-enxerto apropriado é o método habitual. A alporquia aérea pode produzir planta nas próprias raízes; técnica e meses não confirmados para esta pereira."
+    },
+    {
+      "id": "ameixeira",
+      "fonte": "rhs_graft",
+      "estado": "provisorio",
+      "prova": "A RHS indica fruteiras enxertadas para controlar vigor e adaptação radicular, sem confirmar alporquia aérea em ameixeira.",
+      "nota": "A enxertia conserva o porta-enxerto selecionado; a alporquia aérea da copa não. Não assumir que os meses abril–junho ou a dificuldade indicada estão validados para ameixeira."
+    },
+    {
+      "id": "castanheiro",
+      "fonte": "rhs_tech",
+      "estado": "provisorio",
+      "prova": "O guia geral diferencia alporquia aérea de mergulhia e enxertia; não constitui validação específica para Castanea sativa.",
+      "nota": "Não confundir alporquia aérea com mergulhia no solo. A técnica, dificuldade e meses desta ficha de castanheiro ainda não foram validados para Castanea sativa."
+    },
+    {
+      "id": "aveleira",
+      "fonte": "rhs_air",
+      "estado": "parcial",
+      "prova": "A RHS nomeia expressamente aveleiras entre os candidatos à alporquia aérea, mas não confirma cada mês nem dificuldade local.",
+      "nota": "Alporquia aérea em ramo ainda preso à aveleira, com substrato húmido acima do solo. A RHS confirma a técnica; escolher ramo vigoroso e separar apenas depois de formar raízes. Meses indicativos."
+    },
+    {
+      "id": "figueira",
+      "fonte": "rhs_air",
+      "estado": "parcial",
+      "prova": "A RHS identifica Ficus entre os géneros aptos à alporquia aérea; confirmação a nível de género, não das datas de Sardoura.",
+      "nota": "Alporquia aérea: envolver o ramo ligado à figueira com substrato húmido e separar só após enraizar. A RHS inclui Ficus entre os géneros adequados; os meses dependem do crescimento e do clima."
+    }
+  ]
+}

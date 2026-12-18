@@ -46,7 +46,7 @@
       5,
       6
      ],
-     "nota": null
+     "nota": "A enxertia conserva o porta-enxerto selecionado; a alporquia aérea da copa não. Não assumir que os meses abril–junho ou a dificuldade indicada estão validados para ameixeira."
     }
    },
    "poda": [
@@ -493,16 +493,30 @@
      "estado": "provisorio",
      "data_revisao": "2026-12-18",
      "alcance": {
-      "verificado": [],
+      "verificado": [
+       "identificacao"
+      ],
       "por_rever": [
-       "texto"
+       "meses",
+       "dificuldade",
+       "tecnica"
       ]
      },
-     "fontes": [],
-     "nota": "Método com parâmetros herdados sem validação documental individual de época e dificuldade. Não tomar os meses ou grau de facilidade como garantia.",
+     "fontes": [
+      {
+       "titulo": "RHS — Propagação e técnicas",
+       "url": "https://www.rhs.org.uk/fruit/fruit-trees/grafting-ornamental",
+       "seccao": "Propagação / layering",
+       "consultado": "2026-12-18",
+       "sustenta": [
+        "identificacao"
+       ]
+      }
+     ],
+     "nota": "A RHS indica fruteiras enxertadas para controlar vigor e adaptação radicular, sem confirmar alporquia aérea em ameixeira. Os meses exatos e a dificuldade para Sardoura não foram validados.",
      "adaptacao_local": {
       "estado": "provisoria",
-      "nota": "Sardoura: confirmação local pendente; não generalizar os parâmetros herdados."
+      "nota": "Ajustar ao desenvolvimento do ramo, humidade e época local; verificar enraizamento antes da separação. Não tomar o calendário como garantia."
      }
     }
    }
@@ -1584,7 +1598,7 @@
       5,
       6
      ],
-     "nota": null
+     "nota": "Alporquia aérea em ramo ainda preso à aveleira, com substrato húmido acima do solo. A RHS confirma a técnica; escolher ramo vigoroso e separar apenas depois de formar raízes. Meses indicativos."
     }
    },
    "poda": [
@@ -2089,19 +2103,19 @@
      },
      "fontes": [
       {
-       "titulo": "RHS — Air layering of plants",
+       "titulo": "RHS — Propagação e técnicas",
        "url": "https://www.rhs.org.uk/propagation/air-layering-plants",
-       "seccao": "Suitable for...; Air layering is effective for Ficus, Acer, magnolias, hazel, camellias, Forsythia, jasmine and lilac",
+       "seccao": "Propagação / layering",
        "consultado": "2026-12-18",
        "sustenta": [
         "tecnica"
        ]
       }
      ],
-     "nota": "A fonte documenta a técnica para o táxon ou grupo indicado, não valida dificuldade, meses exatos nem taxa de sucesso. A aplicação local permanece por confirmar.",
+     "nota": "A RHS nomeia expressamente aveleiras entre os candidatos à alporquia aérea, mas não confirma cada mês nem dificuldade local. Os meses exatos e a dificuldade para Sardoura não foram validados.",
      "adaptacao_local": {
       "estado": "provisoria",
-      "nota": "Sardoura: confirmação local pendente; não generalizar os parâmetros herdados."
+      "nota": "Ajustar ao desenvolvimento do ramo, humidade e época local; verificar enraizamento antes da separação. Não tomar o calendário como garantia."
      }
     }
    }
@@ -2147,7 +2161,7 @@
       5,
       6
      ],
-     "nota": null
+     "nota": "Não confundir alporquia aérea com mergulhia no solo. A técnica, dificuldade e meses desta ficha de castanheiro ainda não foram validados para Castanea sativa."
     }
    },
    "poda": [
@@ -2667,16 +2681,30 @@
      "estado": "provisorio",
      "data_revisao": "2026-12-18",
      "alcance": {
-      "verificado": [],
+      "verificado": [
+       "identificacao"
+      ],
       "por_rever": [
-       "texto"
+       "meses",
+       "dificuldade",
+       "tecnica"
       ]
      },
-     "fontes": [],
-     "nota": "Método com parâmetros herdados sem validação documental individual de época e dificuldade. Não tomar os meses ou grau de facilidade como garantia.",
+     "fontes": [
+      {
+       "titulo": "RHS — Propagação e técnicas",
+       "url": "https://www.rhs.org.uk/propagation/techniques",
+       "seccao": "Propagação / layering",
+       "consultado": "2026-12-18",
+       "sustenta": [
+        "identificacao"
+       ]
+      }
+     ],
+     "nota": "O guia geral diferencia alporquia aérea de mergulhia e enxertia; não constitui validação específica para Castanea sativa. Os meses exatos e a dificuldade para Sardoura não foram validados.",
      "adaptacao_local": {
       "estado": "provisoria",
-      "nota": "Sardoura: confirmação local pendente; não generalizar os parâmetros herdados."
+      "nota": "Ajustar ao desenvolvimento do ramo, humidade e época local; verificar enraizamento antes da separação. Não tomar o calendário como garantia."
      }
     }
    }
@@ -3240,7 +3268,7 @@
       5,
       6
      ],
-     "nota": "A planta fica nas suas próprias raízes, sem as características que o porta-enxerto confere à planta enxertada."
+     "nota": "A RHS refere mergulhia no início da primavera, mas não especifica alporquia aérea. Se experimentar alporquia aérea, confirmar enraizamento antes de cortar; planta resultante não conserva as características do porta-enxerto."
     }
    },
    "poda": [
@@ -3700,16 +3728,30 @@
      "estado": "provisorio",
      "data_revisao": "2026-12-18",
      "alcance": {
-      "verificado": [],
+      "verificado": [
+       "identificacao"
+      ],
       "por_rever": [
-       "texto"
+       "meses",
+       "dificuldade",
+       "tecnica"
       ]
      },
-     "fontes": [],
-     "nota": "Método com parâmetros herdados sem validação documental individual de época e dificuldade. Não tomar os meses ou grau de facilidade como garantia.",
+     "fontes": [
+      {
+       "titulo": "RHS — Propagação e técnicas",
+       "url": "https://www.rhs.org.uk/plants/55274/citrus-sinensis/details",
+       "seccao": "Propagação / layering",
+       "consultado": "2026-12-18",
+       "sustenta": [
+        "identificacao"
+       ]
+      }
+     ],
+     "nota": "A ficha da laranjeira refere layering no início da primavera, sem explicitar se é alporquia aérea. A enxertia comercial tem finalidade distinta. Os meses exatos e a dificuldade para Sardoura não foram validados.",
      "adaptacao_local": {
       "estado": "provisoria",
-      "nota": "Sardoura: confirmação local pendente; não generalizar os parâmetros herdados."
+      "nota": "Ajustar ao desenvolvimento do ramo, humidade e época local; verificar enraizamento antes da separação. Não tomar o calendário como garantia."
      }
     }
    }
@@ -3762,7 +3804,7 @@
       5,
       6
      ],
-     "nota": "A planta fica nas suas próprias raízes, sem as características que o porta-enxerto confere à planta enxertada."
+     "nota": "Mergulhia indicada pela RHS no início da primavera; alporquia aérea não especificada. Não separar antes de haver raízes. Em planta enxertada, a nova planta cresce nas próprias raízes, sem as vantagens do porta-enxerto."
     }
    },
    "poda": [
@@ -4241,16 +4283,30 @@
      "estado": "provisorio",
      "data_revisao": "2026-12-18",
      "alcance": {
-      "verificado": [],
+      "verificado": [
+       "identificacao"
+      ],
       "por_rever": [
-       "texto"
+       "meses",
+       "dificuldade",
+       "tecnica"
       ]
      },
-     "fontes": [],
-     "nota": "Método com parâmetros herdados sem validação documental individual de época e dificuldade. Não tomar os meses ou grau de facilidade como garantia.",
+     "fontes": [
+      {
+       "titulo": "RHS — Propagação e técnicas",
+       "url": "https://www.rhs.org.uk/plants/384894/citrus-limon/details",
+       "seccao": "Propagação / layering",
+       "consultado": "2026-12-18",
+       "sustenta": [
+        "identificacao"
+       ]
+      }
+     ],
+     "nota": "A ficha Citrus limon cita layering no início da primavera, sem identificar o subtipo; não confirma os meses abril–junho para alporquia aérea. Os meses exatos e a dificuldade para Sardoura não foram validados.",
      "adaptacao_local": {
       "estado": "provisoria",
-      "nota": "Sardoura: confirmação local pendente; não generalizar os parâmetros herdados."
+      "nota": "Ajustar ao desenvolvimento do ramo, humidade e época local; verificar enraizamento antes da separação. Não tomar o calendário como garantia."
      }
     }
    }
@@ -4303,7 +4359,7 @@
       5,
       6
      ],
-     "nota": "A planta fica nas suas próprias raízes, sem as características que o porta-enxerto confere à planta enxertada."
+     "nota": "A RHS refere mergulhia no início da primavera, sem confirmar alporquia aérea. Se praticada, manter substrato húmido e verificar raízes antes de separar; perderá as características do porta-enxerto."
     }
    },
    "poda": [
@@ -4753,16 +4809,30 @@
      "estado": "provisorio",
      "data_revisao": "2026-12-18",
      "alcance": {
-      "verificado": [],
+      "verificado": [
+       "identificacao"
+      ],
       "por_rever": [
-       "texto"
+       "meses",
+       "dificuldade",
+       "tecnica"
       ]
      },
-     "fontes": [],
-     "nota": "Método com parâmetros herdados sem validação documental individual de época e dificuldade. Não tomar os meses ou grau de facilidade como garantia.",
+     "fontes": [
+      {
+       "titulo": "RHS — Propagação e técnicas",
+       "url": "https://www.rhs.org.uk/plants/105707/citrus-reticulata-mandarin-group-f/details",
+       "seccao": "Propagação / layering",
+       "consultado": "2026-12-18",
+       "sustenta": [
+        "identificacao"
+       ]
+      }
+     ],
+     "nota": "A ficha Citrus reticulata Mandarin Group cita layering no início da primavera, mas não identifica o método aéreo. Os meses exatos e a dificuldade para Sardoura não foram validados.",
      "adaptacao_local": {
       "estado": "provisoria",
-      "nota": "Sardoura: confirmação local pendente; não generalizar os parâmetros herdados."
+      "nota": "Ajustar ao desenvolvimento do ramo, humidade e época local; verificar enraizamento antes da separação. Não tomar o calendário como garantia."
      }
     }
    }
@@ -6301,7 +6371,7 @@
       6,
       3
      ],
-     "nota": null
+     "nota": "Alporquia aérea: envolver o ramo ligado à figueira com substrato húmido e separar só após enraizar. A RHS inclui Ficus entre os géneros adequados; os meses dependem do crescimento e do clima."
     }
    },
    "poda": [
@@ -6759,19 +6829,19 @@
      },
      "fontes": [
       {
-       "titulo": "RHS — Air layering of plants",
+       "titulo": "RHS — Propagação e técnicas",
        "url": "https://www.rhs.org.uk/propagation/air-layering-plants",
-       "seccao": "Suitable for...; Air layering is effective for Ficus, Acer, magnolias, hazel, camellias, Forsythia, jasmine and lilac",
+       "seccao": "Propagação / layering",
        "consultado": "2026-12-18",
        "sustenta": [
         "tecnica"
        ]
       }
      ],
-     "nota": "A fonte documenta a técnica para o táxon ou grupo indicado, não valida dificuldade, meses exatos nem taxa de sucesso. A aplicação local permanece por confirmar.",
+     "nota": "A RHS identifica Ficus entre os géneros aptos à alporquia aérea; confirmação a nível de género, não das datas de Sardoura. Os meses exatos e a dificuldade para Sardoura não foram validados.",
      "adaptacao_local": {
       "estado": "provisoria",
-      "nota": "Sardoura: confirmação local pendente; não generalizar os parâmetros herdados."
+      "nota": "Ajustar ao desenvolvimento do ramo, humidade e época local; verificar enraizamento antes da separação. Não tomar o calendário como garantia."
      }
     }
    }
@@ -6821,7 +6891,7 @@
       5,
       6
      ],
-     "nota": null
+     "nota": "A RHS recomenda enxertia ou borbulhia para conservar cultivares de macieira. A alporquia aérea da copa não preserva as características do porta-enxerto nem tem época validada nesta ficha."
     }
    },
    "poda": [
@@ -7288,16 +7358,30 @@
      "estado": "provisorio",
      "data_revisao": "2026-12-18",
      "alcance": {
-      "verificado": [],
+      "verificado": [
+       "identificacao"
+      ],
       "por_rever": [
-       "texto"
+       "meses",
+       "dificuldade",
+       "tecnica"
       ]
      },
-     "fontes": [],
-     "nota": "Método com parâmetros herdados sem validação documental individual de época e dificuldade. Não tomar os meses ou grau de facilidade como garantia.",
+     "fontes": [
+      {
+       "titulo": "RHS — Propagação e técnicas",
+       "url": "https://www.rhs.org.uk/plants/60558/malus-domestica-f/details",
+       "seccao": "Propagação / layering",
+       "consultado": "2026-12-18",
+       "sustenta": [
+        "identificacao"
+       ]
+      }
+     ],
+     "nota": "A ficha de Malus domestica recomenda enxertia e borbulhia para propagação varietal, não valida alporquia aérea da copa. Os meses exatos e a dificuldade para Sardoura não foram validados.",
      "adaptacao_local": {
       "estado": "provisoria",
-      "nota": "Sardoura: confirmação local pendente; não generalizar os parâmetros herdados."
+      "nota": "Ajustar ao desenvolvimento do ramo, humidade e época local; verificar enraizamento antes da separação. Não tomar o calendário como garantia."
      }
     }
    }
@@ -10288,7 +10372,7 @@
       5,
       6
      ],
-     "nota": null
+     "nota": "Para conservar uma variedade frutífera, a enxertia em porta-enxerto apropriado é o método habitual. A alporquia aérea pode produzir planta nas próprias raízes; técnica e meses não confirmados para esta pereira."
     }
    },
    "poda": [
@@ -10736,16 +10820,30 @@
      "estado": "provisorio",
      "data_revisao": "2026-12-18",
      "alcance": {
-      "verificado": [],
+      "verificado": [
+       "identificacao"
+      ],
       "por_rever": [
-       "texto"
+       "meses",
+       "dificuldade",
+       "tecnica"
       ]
      },
-     "fontes": [],
-     "nota": "Método com parâmetros herdados sem validação documental individual de época e dificuldade. Não tomar os meses ou grau de facilidade como garantia.",
+     "fontes": [
+      {
+       "titulo": "RHS — Propagação e técnicas",
+       "url": "https://www.rhs.org.uk/fruit/fruit-trees/grafting-ornamental",
+       "seccao": "Propagação / layering",
+       "consultado": "2026-12-18",
+       "sustenta": [
+        "identificacao"
+       ]
+      }
+     ],
+     "nota": "O guia de fruteiras da RHS explica a função dos porta-enxertos e não valida a alporquia aérea para a pereira. Os meses exatos e a dificuldade para Sardoura não foram validados.",
      "adaptacao_local": {
       "estado": "provisoria",
-      "nota": "Sardoura: confirmação local pendente; não generalizar os parâmetros herdados."
+      "nota": "Ajustar ao desenvolvimento do ramo, humidade e época local; verificar enraizamento antes da separação. Não tomar o calendário como garantia."
      }
     }
    }
@@ -14569,7 +14667,7 @@
       5,
       6
      ],
-     "nota": null
+     "nota": "Alporquia aérea: ramo mantido ligado e envolvido em substrato húmido acima do solo. Não é mergulhia simples. Técnica documentada em videiras, sobretudo muscadíneas; testar a adequação à variedade antes de separar."
     }
    },
    "poda": [
@@ -15040,21 +15138,32 @@
      }
     },
     "propagacao.alporquia": {
-     "estado": "provisorio",
+     "estado": "parcial",
      "data_revisao": "2026-12-18",
      "alcance": {
-      "verificado": [],
+      "verificado": [
+       "tecnica"
+      ],
       "por_rever": [
-       "tecnica",
        "meses",
        "dificuldade"
       ]
      },
-     "fontes": [],
-     "nota": "A RHS documenta mergulhia em Vitis vinifera, mas não permite promover a alporquia aérea de uva de mesa. Continua provisório.",
+     "fontes": [
+      {
+       "titulo": "Texas A&M — Propagating Grapevines",
+       "url": "https://mytexas.ag.tamu.edu/publications/propagating-grapevines/",
+       "seccao": "Propagação / layering",
+       "consultado": "2026-12-18",
+       "sustenta": [
+        "tecnica"
+       ]
+      }
+     ],
+     "nota": "A descrição de alporquia aérea abrange videiras, sobretudo muscadíneas, não todas as variedades de uva de mesa. Os meses exatos e a dificuldade para Sardoura não foram validados.",
      "adaptacao_local": {
       "estado": "provisoria",
-      "nota": "Sardoura: não separar antes de desenvolver raízes; adaptar à fenologia do ramo e evitar secagem do material. Épocas e taxas de sucesso locais não validadas."
+      "nota": "Ajustar ao desenvolvimento do ramo, humidade e época local; verificar enraizamento antes da separação. Não tomar o calendário como garantia."
      }
     }
    }
@@ -15094,7 +15203,7 @@
       5,
       6
      ],
-     "nota": null
+     "nota": "Alporquia aérea: enraizar um ramo ainda ligado à videira num recipiente húmido acima do solo. Técnica documentada em videiras, sobretudo muscadíneas; não confundir com mergulhia enterrada. Época e sucesso na casta por confirmar."
     }
    },
    "poda": [
@@ -15561,21 +15670,32 @@
      }
     },
     "propagacao.alporquia": {
-     "estado": "provisorio",
+     "estado": "parcial",
      "data_revisao": "2026-12-18",
      "alcance": {
-      "verificado": [],
+      "verificado": [
+       "tecnica"
+      ],
       "por_rever": [
-       "tecnica",
        "meses",
        "dificuldade"
       ]
      },
-     "fontes": [],
-     "nota": "A RHS identifica mergulhia em Vitis vinifera, não alporquia aérea para todas as castas. Permanece provisório até existir fonte para alporquia aérea na videira.",
+     "fontes": [
+      {
+       "titulo": "Texas A&M — Propagating Grapevines",
+       "url": "https://mytexas.ag.tamu.edu/publications/propagating-grapevines/",
+       "seccao": "Propagação / layering",
+       "consultado": "2026-12-18",
+       "sustenta": [
+        "tecnica"
+       ]
+      }
+     ],
+     "nota": "A Texas A&M descreve alporquia aérea em videiras, mas assinala a utilização sobretudo em muscadíneas; não confirma a adequação de cada casta de Vitis vinifera. Os meses exatos e a dificuldade para Sardoura não foram validados.",
      "adaptacao_local": {
       "estado": "provisoria",
-      "nota": "Sardoura: não separar antes de desenvolver raízes; adaptar à fenologia do ramo e evitar secagem do material. Épocas e taxas de sucesso locais não validadas."
+      "nota": "Ajustar ao desenvolvimento do ramo, humidade e época local; verificar enraizamento antes da separação. Não tomar o calendário como garantia."
      }
     }
    }
