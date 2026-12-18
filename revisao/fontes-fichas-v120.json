@@ -1,0 +1,80 @@
+{
+  "versao": "v120",
+  "base": "df42f76",
+  "cache": "agenda-v120",
+  "data_revisao": "2026-12-18",
+  "sementeira": [
+    {
+      "id": "macieira",
+      "fonte": "https://extension.psu.edu/growing-fruit-plants-from-seed",
+      "acrescento": " Se a muda for destinada a porta-enxerto, confirmar a compatibilidade com a cultivar e a sanidade do material antes de enxertar."
+    },
+    {
+      "id": "pereira",
+      "fonte": "https://extension.psu.edu/growing-fruit-plants-from-seed",
+      "acrescento": " Se a muda for destinada a porta-enxerto, confirmar a compatibilidade com a cultivar e a sanidade do material antes de enxertar."
+    },
+    {
+      "id": "ameixeira",
+      "fonte": "https://extension.okstate.edu/fact-sheets/propagation-of-fruit-and-nuts-by-seed",
+      "acrescento": " Se a muda for destinada a porta-enxerto, confirmar a compatibilidade com a cultivar e a sanidade do material antes de enxertar."
+    },
+    {
+      "id": "cerejeira",
+      "fonte": "https://extension.psu.edu/growing-fruit-plants-from-seed",
+      "acrescento": " Se a muda for destinada a porta-enxerto, confirmar a compatibilidade com a cultivar e a sanidade do material antes de enxertar."
+    },
+    {
+      "id": "pessegueiro",
+      "fonte": "https://extension.psu.edu/growing-fruit-plants-from-seed",
+      "acrescento": " Se a muda for destinada a porta-enxerto, confirmar a compatibilidade com a cultivar e a sanidade do material antes de enxertar."
+    },
+    {
+      "id": "nectarina",
+      "fonte": "https://extension.okstate.edu/fact-sheets/propagation-of-fruit-and-nuts-by-seed",
+      "acrescento": " Se a muda for destinada a porta-enxerto, confirmar a compatibilidade com a cultivar e a sanidade do material antes de enxertar."
+    },
+    {
+      "id": "damasqueiro",
+      "fonte": "https://extension.okstate.edu/fact-sheets/propagation-of-fruit-and-nuts-by-seed",
+      "acrescento": " Se a muda for destinada a porta-enxerto, confirmar a compatibilidade com a cultivar e a sanidade do material antes de enxertar."
+    },
+    {
+      "id": "amendoeira",
+      "fonte": "https://extension.okstate.edu/fact-sheets/propagation-of-fruit-and-nuts-by-seed",
+      "acrescento": " Se a muda for destinada a porta-enxerto, confirmar a compatibilidade com a cultivar e a sanidade do material antes de enxertar."
+    }
+  ],
+  "enxertia": [
+    {
+      "id": "macieira",
+      "fonte": "https://extension.unh.edu/resource/growing-fruit-grafting-fruit-trees-home-orchard-fact-sheet",
+      "nota": "Para manter a cultivar, enxertar garfo/gomo identificado em porta-enxerto de macieira compatível; escolher o porta-enxerto pelo vigor e adaptação ao solo. Não assumir compatibilidade com pereira."
+    },
+    {
+      "id": "pereira",
+      "fonte": "https://extension.unh.edu/resource/growing-fruit-grafting-fruit-trees-home-orchard-fact-sheet",
+      "nota": "Usar porta-enxerto de pereira ou marmeleiro comprovadamente compatível com a cultivar; alguns pares exigem intermediário. O vigor e a adaptação ao solo dependem do porta-enxerto."
+    },
+    {
+      "id": "ameixeira",
+      "fonte": "https://www.rhs.org.uk/fruit/fruit-trees/grafting-ornamental",
+      "nota": "Usar garfo ou borbulha da cultivar em porta-enxerto comprovadamente compatível; não assumir que qualquer Prunus serve. Confirmar época pela fase vegetativa."
+    },
+    {
+      "id": "cerejeira",
+      "fonte": "https://www.rhs.org.uk/fruit/fruit-trees/grafting-ornamental",
+      "nota": "Propagar a cultivar por enxertia ou borbulhia em porta-enxerto compatível de cerejeira; não assumir compatibilidade com outras fruteiras de caroço."
+    }
+  ],
+  "mirtilo": {
+    "fonte": "https://www.rhs.org.uk/fruit/blueberries/grow-your-own",
+    "fonte_condicoes": "https://www.extension.msstate.edu/publications/establishment-and-maintenance-blueberries",
+    "notas": {
+      "6": "Estacas de pontas jovens, ainda tenras, no fim da primavera/início do verão; manter humidade alta e substrato drenante.",
+      "7": "Estacas semilenhosas de rebentos saudáveis, já parcialmente firmes; evitar murchidão e encharcamento."
+    }
+  },
+  "mirtilo_nota_geral": "Selecionar ramos saudáveis e manter elevada humidade do ar, com substrato drenante; a pega não é garantida.",
+  "limites": "Fontes validam distinção entre reprodução por semente, enxertia e material de estacaria, não os meses nem a compatibilidade de um par concreto em Sardoura."
+}

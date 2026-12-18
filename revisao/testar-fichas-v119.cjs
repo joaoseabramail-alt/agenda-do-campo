@@ -11,7 +11,7 @@ assert.equal(sha(old),BASE,'Base histórica incorreta');assert.equal(m.base,BASE
 const expected=make(old);assert.equal(sha(expected),OUTPUT,'SHA de saída incorreto');
 if(process.argv.includes('--aplicar')){assert.equal(got,BASE,'Não aplicar segunda vez');fs.writeFileSync('plantas.json',expected);}
 if(process.argv.includes('--verificar'))assert.equal(got,OUTPUT,'v119 não aplicada');
-let cache;if(got===BASE||got===OUTPUT)cache=fs.readFileSync('sw.js','utf8');else{const revs=cp.execFileSync('git',['log','--all','--format=%H','--','sw.js'],{encoding:'utf8',maxBuffer:10000000}).trim().split('\n');cache=revs.map(r=>show(r,'sw.js')).find(s=>/const C=["']agenda-v119["']/.test(s));}
+let cache;if(got===BASE||got===OUTPUT)cache=fs.readFileSync('sw.js','utf8');else cache=show('df42f76','sw.js');
 assert(cache&&/const C=["']agenda-v119["']/.test(cache),'Cache v119 não encontrada');
 const prev=JSON.parse(old),next=JSON.parse(expected),before=new Map(prev.plantas.map(p=>[p.id,p]));
 const ids=new Set(m.alteracoes.map(a=>a.id));for(const p of next.plantas){const q=before.get(p.id);assert(q);if(!ids.has(p.id)){assert.deepEqual(p,q);continue;}const oldMonths=q.propagacao.estacas.meses,newMonths=p.propagacao.estacas.meses;assert.deepEqual(newMonths,oldMonths,'Meses mudados '+p.id);assert.equal(p.revisao['propagacao.estacas'].estado,'parcial');const x=structuredClone(p);x.propagacao.estacas.nota=q.propagacao.estacas.nota;x.revisao['propagacao.estacas']=q.revisao['propagacao.estacas'];assert.deepEqual(x,q,'Alteração fora do âmbito '+p.id);}
