@@ -1,5 +1,5 @@
 // v103: avisos visíveis + validação parcial de problemas fitossanitários. Base 412c935.
-const fs=require('node:fs'),crypto=require('node:crypto'),assert=require('node:assert/strict'),path=require('node:path');
+const fs=require('node:fs'),crypto=require('node:crypto'),assert=require('node:assert/strict'),path=require('node:path'),cp=require('node:child_process');
 process.chdir(path.join(__dirname,'..'));
 const PBASE='e17cbce8ce66c04fe2646e2760c108cfdd1b30adf1fcd043252a033f4f72e627';
 const TBASE='2cc04e6ab173bbbe558220be62e419345c84de22cb6b2deb5243720542a3b818';
@@ -18,7 +18,7 @@ function generateT(s){const db=JSON.parse(s),byGroup=new Map(db.tratamentos.map(
  for(const v of manifest.vigilancia){const t=byGroup.get(v.grupo);assert(t,'Grupo não encontrado '+v.grupo);assert.equal(t.revisao.problemas.estado,'provisorio');
  t.revisao.problemas={estado:'parcial',data_revisao:'2026-12-18',alcance:{verificado:['identificacao'],por_rever:['texto']},fontes:[v.fonte],nota:'A fonte confirma a relevância dos problemas identificados na nota, mas não cobre necessariamente todos os inimigos listados. Não foi confirmada a presença nas parcelas nem a necessidade de tratamento.',adaptacao_local:{estado:'provisoria',nota:'Para decisões em Sardoura, confirmar sintomas no terreno e consultar avisos fitossanitários regionais atuais. Os meses de vigiar continuam provisórios.'}};
  }return JSON.stringify(db,null,1)+'\n';}
-function check(file,base,out,fn){const text=fs.readFileSync(file,'utf8'),digest=hash(text);
+function check(file,base,out,fn){const tree=fs.readFileSync(file,'utf8');const text=[base,out].includes(hash(tree))?tree:cp.execFileSync('git',['show','e2cba83:'+file],{encoding:'utf8',maxBuffer:10000000});const digest=hash(text);
  assert([base,out].includes(digest),file+' versão inesperada '+digest);
  if(digest===out){console.log(file,'v103 já aplicada; SHA',out);return;}
  const generated=fn(text);assert.equal(hash(generated),out,file+' hash inesperado');

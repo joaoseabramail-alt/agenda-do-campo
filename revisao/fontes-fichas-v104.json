@@ -1,0 +1,172 @@
+{
+  "versao": "v104",
+  "base": "e2cba83",
+  "data": "2026-12-18",
+  "avisos": [
+    {
+      "id": "espargo",
+      "texto": "Os rebentos jovens são comestíveis; não coma as bagas vermelhas da planta adulta. Mantenha-as longe de crianças.",
+      "fonte": {
+        "titulo": "RHS — Potentially harmful garden plants",
+        "url": "https://www.rhs.org.uk/prevention-protection/potentially-harmful-garden-plants",
+        "seccao": "Categoria C: Asparagus; frutos prejudiciais se ingeridos",
+        "consultado": "2026-12-18",
+        "sustenta": [
+          "texto"
+        ]
+      }
+    }
+  ],
+  "poda": [
+    {
+      "id": "bordo_japones",
+      "fonte": {
+        "titulo": "RHS — How to grow Japanese maples",
+        "url": "https://www.rhs.org.uk/plants/acer/japanese-maples/growing-guide",
+        "seccao": "Pruning and Training: poda mínima, evitar sangramento e intervalo julho–janeiro",
+        "consultado": "2026-12-18",
+        "sustenta": [
+          "texto",
+          "tecnica",
+          "meses"
+        ]
+      },
+      "nota": "A poda é geralmente desnecessária; retire apenas ramos mal colocados, preferindo julho a janeiro. Meses atuais são uma janela parcial."
+    },
+    {
+      "id": "crisantemo",
+      "fonte": {
+        "titulo": "RHS — How to grow chrysanthemums",
+        "url": "https://www.rhs.org.uk/plants/chrysanthemum/growing-guide",
+        "seccao": "Ongoing Care — Pinching out em início a meados do verão",
+        "consultado": "2026-12-18",
+        "sustenta": [
+          "texto",
+          "tecnica"
+        ]
+      },
+      "nota": "A desponta favorece a ramificação; respeitar o estado vegetativo da planta, não usar julho como data obrigatória."
+    },
+    {
+      "id": "magnolia_stellata",
+      "fonte": {
+        "titulo": "RHS — Shrubs and trees: light pruning",
+        "url": "https://www.rhs.org.uk/plants/types/trees/trees-shrubs-light-pruning",
+        "seccao": "Grupo 1: magnólias caducas; poda leve e risco de sangramento",
+        "consultado": "2026-12-18",
+        "sustenta": [
+          "texto",
+          "tecnica"
+        ]
+      },
+      "nota": "A poda deve ser mínima. A fonte não sustenta de forma específica os meses abril–maio da ficha; evitar validá-los."
+    },
+    {
+      "id": "magnolia_grandiflora",
+      "fonte": {
+        "titulo": "RHS — How to grow magnolias",
+        "url": "https://www.rhs.org.uk/plants/magnolia/growing-guide",
+        "seccao": "Evergreen magnolias: poda ligeira; livres na primavera; conduzidas em parede no verão",
+        "consultado": "2026-12-18",
+        "sustenta": [
+          "texto",
+          "tecnica"
+        ]
+      },
+      "nota": "Para exemplares livres, poda mínima na primavera; na ficha persistem meses genéricos não totalmente documentados."
+    }
+  ],
+  "vigilancia": [
+    {
+      "grupo": "Oliveira",
+      "verificado": "mosca da azeitona e olho-de-pavão",
+      "fonte": {
+        "titulo": "CCDR-N — Avisos Agrícolas Entre Douro e Minho",
+        "url": "https://agricultura.ccdr-n.pt/avisos-agricolas/entre-douro-e-minho?start=63",
+        "seccao": "Circulares da oliveira: olho-de-pavão e mosca da azeitona",
+        "consultado": "2026-12-18",
+        "sustenta": [
+          "identificacao"
+        ]
+      }
+    },
+    {
+      "grupo": "Castanheiro",
+      "verificado": "tinta, cancro e vespa-das-galhas",
+      "fonte": {
+        "titulo": "CCDR-N — Circular 18/2024",
+        "url": "https://agricultura.ccdr-n.pt/divulgacao/centro-de-documentacao/2-estacao-de-avisos-agricolas-do-entre-douro-e-minho/272-circular-n-17-2025",
+        "seccao": "Castanheiro: tinta, cancro, vespa-das-galhas",
+        "consultado": "2026-12-18",
+        "sustenta": [
+          "identificacao"
+        ]
+      }
+    },
+    {
+      "grupo": "Kiwi",
+      "verificado": "cancro bacteriano (PSA)",
+      "fonte": {
+        "titulo": "CCDR-N — Circular 4/2026",
+        "url": "https://agricultura.ccdr-n.pt/avisos-agricolas/entre-douro-e-minho",
+        "seccao": "Circular 4/2026: actinídea, PSA",
+        "consultado": "2026-12-18",
+        "sustenta": [
+          "identificacao"
+        ]
+      }
+    },
+    {
+      "grupo": "Tomate",
+      "verificado": "míldio e tuta",
+      "fonte": {
+        "titulo": "CCDR-N — Circular 11/2025",
+        "url": "https://agricultura.ccdr-n.pt/divulgacao/centro-de-documentacao/2-estacao-de-avisos-agricolas-do-entre-douro-e-minho/307-circular-n-11-2025",
+        "seccao": "Hortícolas: míldio do tomateiro e traça-do-tomateiro",
+        "consultado": "2026-12-18",
+        "sustenta": [
+          "identificacao"
+        ]
+      }
+    },
+    {
+      "grupo": "Batata",
+      "verificado": "míldio",
+      "fonte": {
+        "titulo": "CCDR-N — Circular 8/2026",
+        "url": "https://agricultura.ccdr-n.pt/avisos-agricolas/entre-douro-e-minho",
+        "seccao": "Circular 8/2026: batateira, míldio",
+        "consultado": "2026-12-18",
+        "sustenta": [
+          "identificacao"
+        ]
+      }
+    },
+    {
+      "grupo": "Buxo",
+      "verificado": "traça-do-buxo",
+      "fonte": {
+        "titulo": "CCDR-N — Circular 3/2026",
+        "url": "https://agricultura.ccdr-n.pt/component/phocadownload/category/73-avisos-agricolas?download=870%3Acirc-03-13mar-2026",
+        "seccao": "página 8: Cydalima perspectalis, observação de larvas",
+        "consultado": "2026-12-18",
+        "sustenta": [
+          "identificacao"
+        ]
+      }
+    },
+    {
+      "grupo": "Nespereira",
+      "verificado": "pedrado da nespereira",
+      "fonte": {
+        "titulo": "CCDR-N — Circular 18/2024",
+        "url": "https://agricultura.ccdr-n.pt/divulgacao/centro-de-documentacao/2-estacao-de-avisos-agricolas-do-entre-douro-e-minho/272-circular-n-17-2025",
+        "seccao": "Pomóideas: pedrado da nespereira-do-Japão",
+        "consultado": "2026-12-18",
+        "sustenta": [
+          "identificacao"
+        ]
+      }
+    }
+  ]
+}

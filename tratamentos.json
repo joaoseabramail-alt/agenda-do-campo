@@ -1162,19 +1162,31 @@
      }
     },
     "problemas": {
-     "estado": "provisorio",
+     "estado": "parcial",
      "data_revisao": "2026-12-18",
      "alcance": {
-      "verificado": [],
+      "verificado": [
+       "identificacao"
+      ],
       "por_rever": [
        "texto"
       ]
      },
-     "fontes": [],
-     "nota": "Lista de problemas herdada; não confirma a presença, a identificação ou a pressão do inimigo nesta parcela. Diagnosticar sintomas e consultar avisos agrícolas antes de decidir intervir.",
+     "fontes": [
+      {
+       "titulo": "CCDR-N — Avisos Agrícolas Entre Douro e Minho",
+       "url": "https://agricultura.ccdr-n.pt/avisos-agricolas/entre-douro-e-minho?start=63",
+       "seccao": "Circulares da oliveira: olho-de-pavão e mosca da azeitona",
+       "consultado": "2026-12-18",
+       "sustenta": [
+        "identificacao"
+       ]
+      }
+     ],
+     "nota": "Fonte sustenta apenas: mosca da azeitona e olho-de-pavão. Não confirma os restantes problemas do campo, incidência local, meses ou decisão de tratar.",
      "adaptacao_local": {
       "estado": "provisoria",
-      "nota": "Verificar no terreno em Sardoura e consultar os avisos fitossanitários regionais atuais."
+      "nota": "Verificar sintomas na parcela e os avisos atuais da CCDR Norte; nenhuma aplicação é prescrita."
      }
     }
    }
@@ -2017,19 +2029,31 @@
      }
     },
     "problemas": {
-     "estado": "provisorio",
+     "estado": "parcial",
      "data_revisao": "2026-12-18",
      "alcance": {
-      "verificado": [],
+      "verificado": [
+       "identificacao"
+      ],
       "por_rever": [
        "texto"
       ]
      },
-     "fontes": [],
-     "nota": "Lista de problemas herdada; não confirma a presença, a identificação ou a pressão do inimigo nesta parcela. Diagnosticar sintomas e consultar avisos agrícolas antes de decidir intervir.",
+     "fontes": [
+      {
+       "titulo": "CCDR-N — Circular 18/2024",
+       "url": "https://agricultura.ccdr-n.pt/divulgacao/centro-de-documentacao/2-estacao-de-avisos-agricolas-do-entre-douro-e-minho/272-circular-n-17-2025",
+       "seccao": "Castanheiro: tinta, cancro, vespa-das-galhas",
+       "consultado": "2026-12-18",
+       "sustenta": [
+        "identificacao"
+       ]
+      }
+     ],
+     "nota": "Fonte sustenta apenas: tinta, cancro e vespa-das-galhas. Não confirma os restantes problemas do campo, incidência local, meses ou decisão de tratar.",
      "adaptacao_local": {
       "estado": "provisoria",
-      "nota": "Verificar no terreno em Sardoura e consultar os avisos fitossanitários regionais atuais."
+      "nota": "Verificar sintomas na parcela e os avisos atuais da CCDR Norte; nenhuma aplicação é prescrita."
      }
     }
    }
@@ -2759,19 +2783,31 @@
      }
     },
     "problemas": {
-     "estado": "provisorio",
+     "estado": "parcial",
      "data_revisao": "2026-12-18",
      "alcance": {
-      "verificado": [],
+      "verificado": [
+       "identificacao"
+      ],
       "por_rever": [
        "texto"
       ]
      },
-     "fontes": [],
-     "nota": "Lista de problemas herdada; não confirma a presença, a identificação ou a pressão do inimigo nesta parcela. Diagnosticar sintomas e consultar avisos agrícolas antes de decidir intervir.",
+     "fontes": [
+      {
+       "titulo": "CCDR-N — Circular 4/2026",
+       "url": "https://agricultura.ccdr-n.pt/avisos-agricolas/entre-douro-e-minho",
+       "seccao": "Circular 4/2026: actinídea, PSA",
+       "consultado": "2026-12-18",
+       "sustenta": [
+        "identificacao"
+       ]
+      }
+     ],
+     "nota": "Fonte sustenta apenas: cancro bacteriano (PSA). Não confirma os restantes problemas do campo, incidência local, meses ou decisão de tratar.",
      "adaptacao_local": {
       "estado": "provisoria",
-      "nota": "Verificar no terreno em Sardoura e consultar os avisos fitossanitários regionais atuais."
+      "nota": "Verificar sintomas na parcela e os avisos atuais da CCDR Norte; nenhuma aplicação é prescrita."
      }
     }
    }
@@ -3188,19 +3224,31 @@
      }
     },
     "problemas": {
-     "estado": "provisorio",
+     "estado": "parcial",
      "data_revisao": "2026-12-18",
      "alcance": {
-      "verificado": [],
+      "verificado": [
+       "identificacao"
+      ],
       "por_rever": [
        "texto"
       ]
      },
-     "fontes": [],
-     "nota": "Lista de problemas herdada; não confirma a presença, a identificação ou a pressão do inimigo nesta parcela. Diagnosticar sintomas e consultar avisos agrícolas antes de decidir intervir.",
+     "fontes": [
+      {
+       "titulo": "CCDR-N — Circular 11/2025",
+       "url": "https://agricultura.ccdr-n.pt/divulgacao/centro-de-documentacao/2-estacao-de-avisos-agricolas-do-entre-douro-e-minho/307-circular-n-11-2025",
+       "seccao": "Hortícolas: míldio do tomateiro e traça-do-tomateiro",
+       "consultado": "2026-12-18",
+       "sustenta": [
+        "identificacao"
+       ]
+      }
+     ],
+     "nota": "Fonte sustenta apenas: míldio e tuta. Não confirma os restantes problemas do campo, incidência local, meses ou decisão de tratar.",
      "adaptacao_local": {
       "estado": "provisoria",
-      "nota": "Verificar no terreno em Sardoura e consultar os avisos fitossanitários regionais atuais."
+      "nota": "Verificar sintomas na parcela e os avisos atuais da CCDR Norte; nenhuma aplicação é prescrita."
      }
     }
    }
@@ -3350,19 +3398,31 @@
      }
     },
     "problemas": {
-     "estado": "provisorio",
+     "estado": "parcial",
      "data_revisao": "2026-12-18",
      "alcance": {
-      "verificado": [],
+      "verificado": [
+       "identificacao"
+      ],
       "por_rever": [
        "texto"
       ]
      },
-     "fontes": [],
-     "nota": "Lista de problemas herdada; não confirma a presença, a identificação ou a pressão do inimigo nesta parcela. Diagnosticar sintomas e consultar avisos agrícolas antes de decidir intervir.",
+     "fontes": [
+      {
+       "titulo": "CCDR-N — Circular 8/2026",
+       "url": "https://agricultura.ccdr-n.pt/avisos-agricolas/entre-douro-e-minho",
+       "seccao": "Circular 8/2026: batateira, míldio",
+       "consultado": "2026-12-18",
+       "sustenta": [
+        "identificacao"
+       ]
+      }
+     ],
+     "nota": "Fonte sustenta apenas: míldio. Não confirma os restantes problemas do campo, incidência local, meses ou decisão de tratar.",
      "adaptacao_local": {
       "estado": "provisoria",
-      "nota": "Verificar no terreno em Sardoura e consultar os avisos fitossanitários regionais atuais."
+      "nota": "Verificar sintomas na parcela e os avisos atuais da CCDR Norte; nenhuma aplicação é prescrita."
      }
     }
    }
@@ -4403,19 +4463,31 @@
      }
     },
     "problemas": {
-     "estado": "provisorio",
+     "estado": "parcial",
      "data_revisao": "2026-12-18",
      "alcance": {
-      "verificado": [],
+      "verificado": [
+       "identificacao"
+      ],
       "por_rever": [
        "texto"
       ]
      },
-     "fontes": [],
-     "nota": "Lista de problemas herdada; não confirma a presença, a identificação ou a pressão do inimigo nesta parcela. Diagnosticar sintomas e consultar avisos agrícolas antes de decidir intervir.",
+     "fontes": [
+      {
+       "titulo": "CCDR-N — Circular 3/2026",
+       "url": "https://agricultura.ccdr-n.pt/component/phocadownload/category/73-avisos-agricolas?download=870%3Acirc-03-13mar-2026",
+       "seccao": "página 8: Cydalima perspectalis, observação de larvas",
+       "consultado": "2026-12-18",
+       "sustenta": [
+        "identificacao"
+       ]
+      }
+     ],
+     "nota": "Fonte sustenta apenas: traça-do-buxo. Não confirma os restantes problemas do campo, incidência local, meses ou decisão de tratar.",
      "adaptacao_local": {
       "estado": "provisoria",
-      "nota": "Verificar no terreno em Sardoura e consultar os avisos fitossanitários regionais atuais."
+      "nota": "Verificar sintomas na parcela e os avisos atuais da CCDR Norte; nenhuma aplicação é prescrita."
      }
     }
    }
@@ -6033,19 +6105,31 @@
      }
     },
     "problemas": {
-     "estado": "provisorio",
+     "estado": "parcial",
      "data_revisao": "2026-12-18",
      "alcance": {
-      "verificado": [],
+      "verificado": [
+       "identificacao"
+      ],
       "por_rever": [
        "texto"
       ]
      },
-     "fontes": [],
-     "nota": "Lista de problemas herdada; não confirma a presença, a identificação ou a pressão do inimigo nesta parcela. Diagnosticar sintomas e consultar avisos agrícolas antes de decidir intervir.",
+     "fontes": [
+      {
+       "titulo": "CCDR-N — Circular 18/2024",
+       "url": "https://agricultura.ccdr-n.pt/divulgacao/centro-de-documentacao/2-estacao-de-avisos-agricolas-do-entre-douro-e-minho/272-circular-n-17-2025",
+       "seccao": "Pomóideas: pedrado da nespereira-do-Japão",
+       "consultado": "2026-12-18",
+       "sustenta": [
+        "identificacao"
+       ]
+      }
+     ],
+     "nota": "Fonte sustenta apenas: pedrado da nespereira. Não confirma os restantes problemas do campo, incidência local, meses ou decisão de tratar.",
      "adaptacao_local": {
       "estado": "provisoria",
-      "nota": "Verificar no terreno em Sardoura e consultar os avisos fitossanitários regionais atuais."
+      "nota": "Verificar sintomas na parcela e os avisos atuais da CCDR Norte; nenhuma aplicação é prescrita."
      }
     }
    }

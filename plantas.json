@@ -19280,20 +19280,35 @@
      }
     },
     "poda": {
-     "estado": "provisorio",
+     "estado": "parcial",
      "data_revisao": "2026-12-18",
      "alcance": {
-      "verificado": [],
+      "verificado": [
+       "texto",
+       "tecnica",
+       "meses"
+      ],
       "por_rever": [
-       "meses",
-       "tecnica"
+       "identificacao"
       ]
      },
-     "fontes": [],
-     "nota": "Poda ainda sem validação bibliográfica específica; a espécie, a forma de condução, o estado vegetativo e o tempo seco devem determinar a intervenção. Não executar só por surgir no calendário.",
+     "fontes": [
+      {
+       "titulo": "RHS — How to grow Japanese maples",
+       "url": "https://www.rhs.org.uk/plants/acer/japanese-maples/growing-guide",
+       "seccao": "Pruning and Training: poda mínima, evitar sangramento e intervalo julho–janeiro",
+       "consultado": "2026-12-18",
+       "sustenta": [
+        "texto",
+        "tecnica",
+        "meses"
+       ]
+      }
+     ],
+     "nota": "A poda é geralmente desnecessária; retire apenas ramos mal colocados, preferindo julho a janeiro. Meses atuais são uma janela parcial.",
      "adaptacao_local": {
       "estado": "provisoria",
-      "nota": "Sem validação documental e observação datada na parcela de Santa Maria de Sardoura."
+      "nota": "Confirmar fase de desenvolvimento e tempo seco em Sardoura; não são datas prescritas para o local."
      }
     },
     "recolha_sementes": {
@@ -24246,20 +24261,33 @@
      }
     },
     "poda": {
-     "estado": "provisorio",
+     "estado": "parcial",
      "data_revisao": "2026-12-18",
      "alcance": {
-      "verificado": [],
-      "por_rever": [
-       "meses",
+      "verificado": [
+       "texto",
        "tecnica"
+      ],
+      "por_rever": [
+       "meses"
       ]
      },
-     "fontes": [],
-     "nota": "Poda ainda sem validação bibliográfica específica; a espécie, a forma de condução, o estado vegetativo e o tempo seco devem determinar a intervenção. Não executar só por surgir no calendário.",
+     "fontes": [
+      {
+       "titulo": "RHS — How to grow magnolias",
+       "url": "https://www.rhs.org.uk/plants/magnolia/growing-guide",
+       "seccao": "Evergreen magnolias: poda ligeira; livres na primavera; conduzidas em parede no verão",
+       "consultado": "2026-12-18",
+       "sustenta": [
+        "texto",
+        "tecnica"
+       ]
+      }
+     ],
+     "nota": "Para exemplares livres, poda mínima na primavera; na ficha persistem meses genéricos não totalmente documentados.",
      "adaptacao_local": {
       "estado": "provisoria",
-      "nota": "Sem validação documental e observação datada na parcela de Santa Maria de Sardoura."
+      "nota": "Confirmar fase de desenvolvimento e tempo seco em Sardoura; não são datas prescritas para o local."
      }
     },
     "toxicidade": {
@@ -24616,20 +24644,33 @@
      }
     },
     "poda": {
-     "estado": "provisorio",
+     "estado": "parcial",
      "data_revisao": "2026-12-18",
      "alcance": {
-      "verificado": [],
-      "por_rever": [
-       "meses",
+      "verificado": [
+       "texto",
        "tecnica"
+      ],
+      "por_rever": [
+       "meses"
       ]
      },
-     "fontes": [],
-     "nota": "Poda ainda sem validação bibliográfica específica; a espécie, a forma de condução, o estado vegetativo e o tempo seco devem determinar a intervenção. Não executar só por surgir no calendário.",
+     "fontes": [
+      {
+       "titulo": "RHS — Shrubs and trees: light pruning",
+       "url": "https://www.rhs.org.uk/plants/types/trees/trees-shrubs-light-pruning",
+       "seccao": "Grupo 1: magnólias caducas; poda leve e risco de sangramento",
+       "consultado": "2026-12-18",
+       "sustenta": [
+        "texto",
+        "tecnica"
+       ]
+      }
+     ],
+     "nota": "A poda deve ser mínima. A fonte não sustenta de forma específica os meses abril–maio da ficha; evitar validá-los.",
      "adaptacao_local": {
       "estado": "provisoria",
-      "nota": "Sem validação documental e observação datada na parcela de Santa Maria de Sardoura."
+      "nota": "Confirmar fase de desenvolvimento e tempo seco em Sardoura; não são datas prescritas para o local."
      }
     },
     "toxicidade": {
@@ -31766,20 +31807,33 @@
      "nota": "A fonte é uma orientação para o grupo, não uma prescrição de dose para esta espécie. Mantêm-se por validar a necessidade, a dose e a análise de solo da parcela."
     },
     "poda": {
-     "estado": "provisorio",
+     "estado": "parcial",
      "data_revisao": "2026-12-18",
      "alcance": {
-      "verificado": [],
-      "por_rever": [
-       "meses",
+      "verificado": [
+       "texto",
        "tecnica"
+      ],
+      "por_rever": [
+       "meses"
       ]
      },
-     "fontes": [],
-     "nota": "Poda ainda sem validação bibliográfica específica; a espécie, a forma de condução, o estado vegetativo e o tempo seco devem determinar a intervenção. Não executar só por surgir no calendário.",
+     "fontes": [
+      {
+       "titulo": "RHS — How to grow chrysanthemums",
+       "url": "https://www.rhs.org.uk/plants/chrysanthemum/growing-guide",
+       "seccao": "Ongoing Care — Pinching out em início a meados do verão",
+       "consultado": "2026-12-18",
+       "sustenta": [
+        "texto",
+        "tecnica"
+       ]
+      }
+     ],
+     "nota": "A desponta favorece a ramificação; respeitar o estado vegetativo da planta, não usar julho como data obrigatória.",
      "adaptacao_local": {
       "estado": "provisoria",
-      "nota": "Sem validação documental e observação datada na parcela de Santa Maria de Sardoura."
+      "nota": "Confirmar fase de desenvolvimento e tempo seco em Sardoura; não são datas prescritas para o local."
      }
     },
     "floracao": {
@@ -46822,7 +46876,7 @@
    "resistencia_geada": "As coroas em repouso toleram frio, mas os turões novos podem sofrer com a geada.",
    "exposicao": "Sol pleno.",
    "autoctone": null,
-   "toxicidade": null,
+   "toxicidade": "Os rebentos jovens são comestíveis; não coma as bagas vermelhas da planta adulta. Mantenha-as longe de crianças.",
    "notas": {
     "plantar": {
      "2": "Para formar plantas, semeie em vasos ao abrigo.",
@@ -47043,19 +47097,31 @@
      }
     },
     "toxicidade": {
-     "estado": "provisorio",
+     "estado": "parcial",
      "data_revisao": "2026-12-18",
      "alcance": {
-      "verificado": [],
-      "por_rever": [
+      "verificado": [
        "texto"
+      ],
+      "por_rever": [
+       "identificacao"
       ]
      },
-     "fontes": [],
-     "nota": "Campo sem avaliação documentada de toxicidade. Um valor nulo NÃO significa que a planta seja inofensiva. Verificar órgão vegetal, ingestão/contacto e risco para crianças e animais antes de qualquer uso.",
+     "fontes": [
+      {
+       "titulo": "RHS — Potentially harmful garden plants",
+       "url": "https://www.rhs.org.uk/prevention-protection/potentially-harmful-garden-plants",
+       "seccao": "Categoria C: Asparagus; frutos prejudiciais se ingeridos",
+       "consultado": "2026-12-18",
+       "sustenta": [
+        "texto"
+       ]
+      }
+     ],
+     "nota": "Aviso limitado às bagas e ao consumo de rebentos próprios para alimentação; não abrange avaliação toxicológica integral.",
      "adaptacao_local": {
       "estado": "provisoria",
-      "nota": "Sem validação documental e observação datada na parcela de Santa Maria de Sardoura."
+      "nota": "Confirmar a identificação da espécie e a presença de bagas antes de atuar."
      }
     },
     "autoctone": {
