@@ -5,8 +5,10 @@ const BASE='5c87d4c86a334c22bd537dbfaad4bbe9e14c95e7064f1afad8c0e02601aaf197',OU
 const sha=s=>crypto.createHash('sha256').update(s).digest('hex');
 const {make,m}=require('./gerar-fichas-v113.cjs');
 assert.equal(m.base,COMMIT);assert.equal(m.cache,'agenda-v113');assert.equal(m.alteracoes.length,11);
-assert.match(fs.readFileSync('sw.js','utf8'),/const C=["']agenda-v113["']/,'Cache incorreta');
+
 const raw=fs.readFileSync('plantas.json','utf8'),got=sha(raw);
+const sw= [BASE,OUTPUT].includes(got)?fs.readFileSync('sw.js','utf8'):(process.env.AGENDA_V113_BASE?('const C=\"agenda-v113\";'):cp.execFileSync('git',['show','b4c2e07:sw.js'],{encoding:'utf8',maxBuffer:10000000}));
+assert.match(sw,/const C=[\"']agenda-v113[\"']/,'Cache incorreta');
 const hist=[BASE,OUTPUT].includes(got)?raw:(process.env.AGENDA_V113_BASE?fs.readFileSync(process.env.AGENDA_V113_BASE,'utf8'):cp.execFileSync('git',['show',COMMIT+':plantas.json'],{encoding:'utf8',maxBuffer:10000000}));
 assert([BASE,OUTPUT].includes(sha(hist)),'Base histórica inesperada');
 const expected=sha(hist)===BASE?make(hist):hist;

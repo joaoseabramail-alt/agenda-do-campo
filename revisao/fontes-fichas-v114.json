@@ -1,0 +1,1022 @@
+{
+  "base": "b4c2e07",
+  "cache": "agenda-v114",
+  "data_revisao": "2026-12-18",
+  "fontes": {
+    "air": "https://www.rhs.org.uk/propagation/air-layering-plants",
+    "lilac": "https://www.rhs.org.uk/plants/lilac/how-to-grow-lilacs",
+    "pittosporum": "https://www.rhs.org.uk/plants/53823/pittosporum-tenuifolium-silver-sheen-m/details",
+    "grapes": "https://www.rhs.org.uk/plants/525667/vitis-vinifera-muscaris-w/details",
+    "aucuba": "https://www.rhs.org.uk/plants/aucuba/growing-guide",
+    "roses": "https://www.rhs.org.uk/plants/roses/growing-guide/"
+  },
+  "alteracoes": [
+    {
+      "id": "lilas",
+      "source": "air",
+      "source2": "lilac",
+      "change": "autumn",
+      "note": "A RHS nomeia Syringa entre os géneros adequados à alporquia aérea; o guia de lilases recomenda também mergulhia na primavera ou outono. Por prudência, o outono é acrescentado como janela indicativa para alporquia aérea; a fonte não valida meses individuais nem grau de dificuldade."
+    },
+    {
+      "id": "pitosporo",
+      "source": "pittosporum",
+      "change": "documentation",
+      "note": "A RHS documenta alporquia aérea na primavera em cultivares de Pittosporum; a extrapolação para P. tobira é limitada. Técnica plausível, mas meses, taxa de pega e adequação à cultivar permanecem por confirmar."
+    },
+    {
+      "id": "videira",
+      "source": "grapes",
+      "change": "documentation",
+      "note": "A RHS identifica mergulhia em Vitis vinifera, não alporquia aérea para todas as castas. Permanece provisório até existir fonte para alporquia aérea na videira."
+    },
+    {
+      "id": "uva_mesa",
+      "source": "grapes",
+      "change": "documentation",
+      "note": "A RHS documenta mergulhia em Vitis vinifera, mas não permite promover a alporquia aérea de uva de mesa. Continua provisório."
+    },
+    {
+      "id": "aucuba",
+      "source": "aucuba",
+      "change": "documentation",
+      "note": "O guia da RHS confirma mergulhia em primavera ou outono na Aucuba, não a alporquia aérea. Manter provisório, sem mudar os meses."
+    },
+    {
+      "id": "roseira",
+      "source": "roses",
+      "change": "documentation",
+      "note": "A RHS menciona mergulhia nas roseiras, mas como técnica difícil/pouco habitual e sem confirmar alporquia aérea. Mantém-se provisório e a dificuldade 1 herdada fica expressamente por rever."
+    }
+  ],
+  "auditoria": {
+    "80_entradas_ativas": 80,
+    "tipos_de_prova": "Alporquia aérea ≠ mergulhia normal. Só a primeira sustenta diretamente propagacao.alporquia.",
+    "politica": "Não apagar meses só por não constarem de uma fonte; não promover provisórios quando só há provas da mergulhia comum."
+  },
+  "auditoria_80": [
+    {
+      "id": "ameixeira",
+      "nome_cientifico": "Prunus domestica",
+      "meses_herdados": [
+        4,
+        5,
+        6
+      ],
+      "estado_inicial": "provisorio",
+      "resultado": "pendente_validacao_especifica",
+      "nota": "Não interpretar abril–junho como época confirmada apenas por repetição."
+    },
+    {
+      "id": "amendoeira",
+      "nome_cientifico": "Prunus dulcis",
+      "meses_herdados": [
+        4,
+        5,
+        6
+      ],
+      "estado_inicial": "provisorio",
+      "resultado": "pendente_validacao_especifica",
+      "nota": "Não interpretar abril–junho como época confirmada apenas por repetição."
+    },
+    {
+      "id": "amoreira",
+      "nome_cientifico": "Morus nigra / Morus alba",
+      "meses_herdados": [
+        4,
+        5,
+        6
+      ],
+      "estado_inicial": "provisorio",
+      "resultado": "pendente_validacao_especifica",
+      "nota": "Não interpretar abril–junho como época confirmada apenas por repetição."
+    },
+    {
+      "id": "aveleira",
+      "nome_cientifico": "Corylus avellana",
+      "meses_herdados": [
+        4,
+        5,
+        6
+      ],
+      "estado_inicial": "parcial",
+      "resultado": "pendente_validacao_especifica",
+      "nota": "Não interpretar abril–junho como época confirmada apenas por repetição."
+    },
+    {
+      "id": "castanheiro",
+      "nome_cientifico": "Castanea sativa",
+      "meses_herdados": [
+        4,
+        5,
+        6
+      ],
+      "estado_inicial": "provisorio",
+      "resultado": "pendente_validacao_especifica",
+      "nota": "Não interpretar abril–junho como época confirmada apenas por repetição."
+    },
+    {
+      "id": "cerejeira",
+      "nome_cientifico": "Prunus avium",
+      "meses_herdados": [
+        4,
+        5,
+        6
+      ],
+      "estado_inicial": "provisorio",
+      "resultado": "pendente_validacao_especifica",
+      "nota": "Não interpretar abril–junho como época confirmada apenas por repetição."
+    },
+    {
+      "id": "laranjeira",
+      "nome_cientifico": "Citrus × sinensis",
+      "meses_herdados": [
+        4,
+        5,
+        6
+      ],
+      "estado_inicial": "provisorio",
+      "resultado": "pendente_validacao_especifica",
+      "nota": "Não interpretar abril–junho como época confirmada apenas por repetição."
+    },
+    {
+      "id": "limoeiro",
+      "nome_cientifico": "Citrus × limon",
+      "meses_herdados": [
+        4,
+        5,
+        6
+      ],
+      "estado_inicial": "provisorio",
+      "resultado": "pendente_validacao_especifica",
+      "nota": "Não interpretar abril–junho como época confirmada apenas por repetição."
+    },
+    {
+      "id": "tangerineira",
+      "nome_cientifico": "Citrus reticulata",
+      "meses_herdados": [
+        4,
+        5,
+        6
+      ],
+      "estado_inicial": "provisorio",
+      "resultado": "pendente_validacao_especifica",
+      "nota": "Não interpretar abril–junho como época confirmada apenas por repetição."
+    },
+    {
+      "id": "damasqueiro",
+      "nome_cientifico": "Prunus armeniaca",
+      "meses_herdados": [
+        4,
+        5,
+        6
+      ],
+      "estado_inicial": "provisorio",
+      "resultado": "pendente_validacao_especifica",
+      "nota": "Não interpretar abril–junho como época confirmada apenas por repetição."
+    },
+    {
+      "id": "diospireiro",
+      "nome_cientifico": "Diospyros kaki",
+      "meses_herdados": [
+        4,
+        5,
+        6
+      ],
+      "estado_inicial": "provisorio",
+      "resultado": "pendente_validacao_especifica",
+      "nota": "Não interpretar abril–junho como época confirmada apenas por repetição."
+    },
+    {
+      "id": "feijoa",
+      "nome_cientifico": "Acca sellowiana",
+      "meses_herdados": [
+        4,
+        5,
+        6
+      ],
+      "estado_inicial": "provisorio",
+      "resultado": "pendente_validacao_especifica",
+      "nota": "Não interpretar abril–junho como época confirmada apenas por repetição."
+    },
+    {
+      "id": "figueira",
+      "nome_cientifico": "Ficus carica",
+      "meses_herdados": [
+        4,
+        5,
+        6,
+        3
+      ],
+      "estado_inicial": "parcial",
+      "resultado": "pendente_validacao_especifica",
+      "nota": "Não interpretar abril–junho como época confirmada apenas por repetição."
+    },
+    {
+      "id": "macieira",
+      "nome_cientifico": "Malus domestica",
+      "meses_herdados": [
+        4,
+        5,
+        6
+      ],
+      "estado_inicial": "provisorio",
+      "resultado": "pendente_validacao_especifica",
+      "nota": "Não interpretar abril–junho como época confirmada apenas por repetição."
+    },
+    {
+      "id": "marmeleiro",
+      "nome_cientifico": "Cydonia oblonga",
+      "meses_herdados": [
+        4,
+        5,
+        6
+      ],
+      "estado_inicial": "provisorio",
+      "resultado": "pendente_validacao_especifica",
+      "nota": "Não interpretar abril–junho como época confirmada apenas por repetição."
+    },
+    {
+      "id": "medronheiro",
+      "nome_cientifico": "Arbutus unedo",
+      "meses_herdados": [
+        4,
+        5,
+        6
+      ],
+      "estado_inicial": "provisorio",
+      "resultado": "pendente_validacao_especifica",
+      "nota": "Não interpretar abril–junho como época confirmada apenas por repetição."
+    },
+    {
+      "id": "nectarina",
+      "nome_cientifico": "Prunus persica var. nucipersica",
+      "meses_herdados": [
+        4,
+        5,
+        6
+      ],
+      "estado_inicial": "provisorio",
+      "resultado": "pendente_validacao_especifica",
+      "nota": "Não interpretar abril–junho como época confirmada apenas por repetição."
+    },
+    {
+      "id": "nespereira",
+      "nome_cientifico": "Eriobotrya japonica",
+      "meses_herdados": [
+        4,
+        5,
+        6
+      ],
+      "estado_inicial": "provisorio",
+      "resultado": "pendente_validacao_especifica",
+      "nota": "Não interpretar abril–junho como época confirmada apenas por repetição."
+    },
+    {
+      "id": "oliveira",
+      "nome_cientifico": "Olea europaea",
+      "meses_herdados": [
+        4,
+        5,
+        6
+      ],
+      "estado_inicial": "provisorio",
+      "resultado": "pendente_validacao_especifica",
+      "nota": "Não interpretar abril–junho como época confirmada apenas por repetição."
+    },
+    {
+      "id": "pereira",
+      "nome_cientifico": "Pyrus communis",
+      "meses_herdados": [
+        4,
+        5,
+        6
+      ],
+      "estado_inicial": "provisorio",
+      "resultado": "pendente_validacao_especifica",
+      "nota": "Não interpretar abril–junho como época confirmada apenas por repetição."
+    },
+    {
+      "id": "pessegueiro",
+      "nome_cientifico": "Prunus persica",
+      "meses_herdados": [
+        4,
+        5,
+        6
+      ],
+      "estado_inicial": "provisorio",
+      "resultado": "pendente_validacao_especifica",
+      "nota": "Não interpretar abril–junho como época confirmada apenas por repetição."
+    },
+    {
+      "id": "romazeira",
+      "nome_cientifico": "Punica granatum",
+      "meses_herdados": [
+        4,
+        5,
+        6
+      ],
+      "estado_inicial": "provisorio",
+      "resultado": "pendente_validacao_especifica",
+      "nota": "Não interpretar abril–junho como época confirmada apenas por repetição."
+    },
+    {
+      "id": "groselheira",
+      "nome_cientifico": "Ribes rubrum",
+      "meses_herdados": [
+        4,
+        5,
+        6
+      ],
+      "estado_inicial": "provisorio",
+      "resultado": "pendente_validacao_especifica",
+      "nota": "Não interpretar abril–junho como época confirmada apenas por repetição."
+    },
+    {
+      "id": "kiwi",
+      "nome_cientifico": "Actinidia deliciosa",
+      "meses_herdados": [
+        4,
+        5,
+        6
+      ],
+      "estado_inicial": "provisorio",
+      "resultado": "pendente_validacao_especifica",
+      "nota": "Não interpretar abril–junho como época confirmada apenas por repetição."
+    },
+    {
+      "id": "mirtilo",
+      "nome_cientifico": "Vaccinium corymbosum",
+      "meses_herdados": [
+        4,
+        5,
+        6
+      ],
+      "estado_inicial": "provisorio",
+      "resultado": "pendente_validacao_especifica",
+      "nota": "Não interpretar abril–junho como época confirmada apenas por repetição."
+    },
+    {
+      "id": "uva_mesa",
+      "nome_cientifico": "Vitis vinifera (uva de mesa)",
+      "meses_herdados": [
+        4,
+        5,
+        6
+      ],
+      "estado_inicial": "provisorio",
+      "resultado": "revisao_documental_delimitada",
+      "nota": "Não interpretar abril–junho como época confirmada apenas por repetição."
+    },
+    {
+      "id": "videira",
+      "nome_cientifico": "Vitis vinifera",
+      "meses_herdados": [
+        4,
+        5,
+        6
+      ],
+      "estado_inicial": "provisorio",
+      "resultado": "revisao_documental_delimitada",
+      "nota": "Não interpretar abril–junho como época confirmada apenas por repetição."
+    },
+    {
+      "id": "alecrim",
+      "nome_cientifico": "Salvia rosmarinus",
+      "meses_herdados": [
+        4,
+        5,
+        6
+      ],
+      "estado_inicial": "provisorio",
+      "resultado": "pendente_validacao_especifica",
+      "nota": "Não interpretar abril–junho como época confirmada apenas por repetição."
+    },
+    {
+      "id": "lavanda",
+      "nome_cientifico": "Lavandula spp.",
+      "meses_herdados": [
+        4,
+        5,
+        6
+      ],
+      "estado_inicial": "provisorio",
+      "resultado": "pendente_validacao_especifica",
+      "nota": "Não interpretar abril–junho como época confirmada apenas por repetição."
+    },
+    {
+      "id": "loureiro",
+      "nome_cientifico": "Laurus nobilis",
+      "meses_herdados": [
+        4,
+        5,
+        6
+      ],
+      "estado_inicial": "provisorio",
+      "resultado": "pendente_validacao_especifica",
+      "nota": "Não interpretar abril–junho como época confirmada apenas por repetição."
+    },
+    {
+      "id": "salva",
+      "nome_cientifico": "Salvia officinalis",
+      "meses_herdados": [
+        4,
+        5,
+        6
+      ],
+      "estado_inicial": "provisorio",
+      "resultado": "pendente_validacao_especifica",
+      "nota": "Não interpretar abril–junho como época confirmada apenas por repetição."
+    },
+    {
+      "id": "tomilho",
+      "nome_cientifico": "Thymus spp.",
+      "meses_herdados": [
+        4,
+        5,
+        6
+      ],
+      "estado_inicial": "provisorio",
+      "resultado": "pendente_validacao_especifica",
+      "nota": "Não interpretar abril–junho como época confirmada apenas por repetição."
+    },
+    {
+      "id": "amieiro",
+      "nome_cientifico": "Alnus glutinosa",
+      "meses_herdados": [
+        4,
+        5,
+        6
+      ],
+      "estado_inicial": "provisorio",
+      "resultado": "pendente_validacao_especifica",
+      "nota": "Não interpretar abril–junho como época confirmada apenas por repetição."
+    },
+    {
+      "id": "arvore_ferro",
+      "nome_cientifico": "Parrotia persica",
+      "meses_herdados": [
+        4,
+        5,
+        6
+      ],
+      "estado_inicial": "provisorio",
+      "resultado": "pendente_validacao_especifica",
+      "nota": "Não interpretar abril–junho como época confirmada apenas por repetição."
+    },
+    {
+      "id": "azereiro",
+      "nome_cientifico": "Prunus lusitanica",
+      "meses_herdados": [
+        4,
+        5,
+        6
+      ],
+      "estado_inicial": "provisorio",
+      "resultado": "pendente_validacao_especifica",
+      "nota": "Não interpretar abril–junho como época confirmada apenas por repetição."
+    },
+    {
+      "id": "azevinho",
+      "nome_cientifico": "Ilex aquifolium",
+      "meses_herdados": [
+        4,
+        5,
+        6
+      ],
+      "estado_inicial": "provisorio",
+      "resultado": "pendente_validacao_especifica",
+      "nota": "Não interpretar abril–junho como época confirmada apenas por repetição."
+    },
+    {
+      "id": "bordo_japones",
+      "nome_cientifico": "Acer palmatum",
+      "meses_herdados": [
+        4,
+        5,
+        6
+      ],
+      "estado_inicial": "parcial",
+      "resultado": "pendente_validacao_especifica",
+      "nota": "Não interpretar abril–junho como época confirmada apenas por repetição."
+    },
+    {
+      "id": "cerejeira_brava",
+      "nome_cientifico": "Prunus avium (silvestre)",
+      "meses_herdados": [
+        4,
+        5,
+        6
+      ],
+      "estado_inicial": "provisorio",
+      "resultado": "pendente_validacao_especifica",
+      "nota": "Não interpretar abril–junho como época confirmada apenas por repetição."
+    },
+    {
+      "id": "cerejeira_japao",
+      "nome_cientifico": "Prunus serrulata",
+      "meses_herdados": [
+        4,
+        5,
+        6
+      ],
+      "estado_inicial": "provisorio",
+      "resultado": "pendente_validacao_especifica",
+      "nota": "Não interpretar abril–junho como época confirmada apenas por repetição."
+    },
+    {
+      "id": "choupo",
+      "nome_cientifico": "Populus spp.",
+      "meses_herdados": [
+        4,
+        5,
+        6
+      ],
+      "estado_inicial": "provisorio",
+      "resultado": "pendente_validacao_especifica",
+      "nota": "Não interpretar abril–junho como época confirmada apenas por repetição."
+    },
+    {
+      "id": "cornus_kousa",
+      "nome_cientifico": "Cornus kousa",
+      "meses_herdados": [
+        4,
+        5,
+        6
+      ],
+      "estado_inicial": "parcial",
+      "resultado": "pendente_validacao_especifica",
+      "nota": "Não interpretar abril–junho como época confirmada apenas por repetição."
+    },
+    {
+      "id": "extremosa",
+      "nome_cientifico": "Lagerstroemia indica",
+      "meses_herdados": [
+        4,
+        5,
+        6
+      ],
+      "estado_inicial": "provisorio",
+      "resultado": "pendente_validacao_especifica",
+      "nota": "Não interpretar abril–junho como época confirmada apenas por repetição."
+    },
+    {
+      "id": "freixo",
+      "nome_cientifico": "Fraxinus angustifolia",
+      "meses_herdados": [
+        4,
+        5,
+        6
+      ],
+      "estado_inicial": "provisorio",
+      "resultado": "pendente_validacao_especifica",
+      "nota": "Não interpretar abril–junho como época confirmada apenas por repetição."
+    },
+    {
+      "id": "ginkgo",
+      "nome_cientifico": "Ginkgo biloba",
+      "meses_herdados": [
+        4,
+        5,
+        6
+      ],
+      "estado_inicial": "provisorio",
+      "resultado": "pendente_validacao_especifica",
+      "nota": "Não interpretar abril–junho como época confirmada apenas por repetição."
+    },
+    {
+      "id": "liquidambar",
+      "nome_cientifico": "Liquidambar styraciflua",
+      "meses_herdados": [
+        4,
+        5,
+        6
+      ],
+      "estado_inicial": "provisorio",
+      "resultado": "pendente_validacao_especifica",
+      "nota": "Não interpretar abril–junho como época confirmada apenas por repetição."
+    },
+    {
+      "id": "magnolia_grandiflora",
+      "nome_cientifico": "Magnolia grandiflora",
+      "meses_herdados": [
+        4,
+        5,
+        6
+      ],
+      "estado_inicial": "parcial",
+      "resultado": "pendente_validacao_especifica",
+      "nota": "Não interpretar abril–junho como época confirmada apenas por repetição."
+    },
+    {
+      "id": "magnolia_stellata",
+      "nome_cientifico": "Magnolia stellata",
+      "meses_herdados": [
+        4,
+        5,
+        6
+      ],
+      "estado_inicial": "parcial",
+      "resultado": "pendente_validacao_especifica",
+      "nota": "Não interpretar abril–junho como época confirmada apenas por repetição."
+    },
+    {
+      "id": "olaia",
+      "nome_cientifico": "Cercis siliquastrum",
+      "meses_herdados": [
+        4,
+        5,
+        6
+      ],
+      "estado_inicial": "provisorio",
+      "resultado": "pendente_validacao_especifica",
+      "nota": "Não interpretar abril–junho como época confirmada apenas por repetição."
+    },
+    {
+      "id": "pilriteiro",
+      "nome_cientifico": "Crataegus monogyna",
+      "meses_herdados": [
+        4,
+        5,
+        6
+      ],
+      "estado_inicial": "provisorio",
+      "resultado": "pendente_validacao_especifica",
+      "nota": "Não interpretar abril–junho como época confirmada apenas por repetição."
+    },
+    {
+      "id": "platano",
+      "nome_cientifico": "Platanus × hispanica",
+      "meses_herdados": [
+        4,
+        5,
+        6
+      ],
+      "estado_inicial": "provisorio",
+      "resultado": "pendente_validacao_especifica",
+      "nota": "Não interpretar abril–junho como época confirmada apenas por repetição."
+    },
+    {
+      "id": "salgueiro_cinzento",
+      "nome_cientifico": "Salix atrocinerea",
+      "meses_herdados": [
+        4,
+        5,
+        6
+      ],
+      "estado_inicial": "provisorio",
+      "resultado": "pendente_validacao_especifica",
+      "nota": "Não interpretar abril–junho como época confirmada apenas por repetição."
+    },
+    {
+      "id": "sanguinho",
+      "nome_cientifico": "Frangula alnus",
+      "meses_herdados": [
+        4,
+        5,
+        6
+      ],
+      "estado_inicial": "provisorio",
+      "resultado": "pendente_validacao_especifica",
+      "nota": "Não interpretar abril–junho como época confirmada apenas por repetição."
+    },
+    {
+      "id": "stewartia",
+      "nome_cientifico": "Stewartia pseudocamellia",
+      "meses_herdados": [
+        4,
+        5,
+        6
+      ],
+      "estado_inicial": "provisorio",
+      "resultado": "pendente_validacao_especifica",
+      "nota": "Não interpretar abril–junho como época confirmada apenas por repetição."
+    },
+    {
+      "id": "tilia",
+      "nome_cientifico": "Tilia platyphyllos",
+      "meses_herdados": [
+        4,
+        5,
+        6
+      ],
+      "estado_inicial": "provisorio",
+      "resultado": "pendente_validacao_especifica",
+      "nota": "Não interpretar abril–junho como época confirmada apenas por repetição."
+    },
+    {
+      "id": "vidoeiro",
+      "nome_cientifico": "Betula pubescens",
+      "meses_herdados": [
+        4,
+        5,
+        6
+      ],
+      "estado_inicial": "provisorio",
+      "resultado": "pendente_validacao_especifica",
+      "nota": "Não interpretar abril–junho como época confirmada apenas por repetição."
+    },
+    {
+      "id": "aucuba",
+      "nome_cientifico": "Aucuba japonica",
+      "meses_herdados": [
+        4,
+        5,
+        6
+      ],
+      "estado_inicial": "provisorio",
+      "resultado": "revisao_documental_delimitada",
+      "nota": "Não interpretar abril–junho como época confirmada apenas por repetição."
+    },
+    {
+      "id": "azalea",
+      "nome_cientifico": "Rhododendron spp.",
+      "meses_herdados": [
+        4,
+        5,
+        6,
+        3
+      ],
+      "estado_inicial": "parcial",
+      "resultado": "pendente_validacao_especifica",
+      "nota": "Não interpretar abril–junho como época confirmada apenas por repetição."
+    },
+    {
+      "id": "budleia",
+      "nome_cientifico": "Buddleja davidii",
+      "meses_herdados": [
+        4,
+        5,
+        6
+      ],
+      "estado_inicial": "provisorio",
+      "resultado": "pendente_validacao_especifica",
+      "nota": "Não interpretar abril–junho como época confirmada apenas por repetição."
+    },
+    {
+      "id": "buganvilia",
+      "nome_cientifico": "Bougainvillea spp.",
+      "meses_herdados": [
+        4,
+        5,
+        6
+      ],
+      "estado_inicial": "provisorio",
+      "resultado": "pendente_validacao_especifica",
+      "nota": "Não interpretar abril–junho como época confirmada apenas por repetição."
+    },
+    {
+      "id": "buxo",
+      "nome_cientifico": "Buxus sempervirens",
+      "meses_herdados": [
+        4,
+        5,
+        6
+      ],
+      "estado_inicial": "provisorio",
+      "resultado": "pendente_validacao_especifica",
+      "nota": "Não interpretar abril–junho como época confirmada apenas por repetição."
+    },
+    {
+      "id": "camelia",
+      "nome_cientifico": "Camellia japonica",
+      "meses_herdados": [
+        4,
+        5,
+        6,
+        3
+      ],
+      "estado_inicial": "parcial",
+      "resultado": "pendente_validacao_especifica",
+      "nota": "Não interpretar abril–junho como época confirmada apenas por repetição."
+    },
+    {
+      "id": "folhado",
+      "nome_cientifico": "Viburnum tinus",
+      "meses_herdados": [
+        4,
+        5,
+        6
+      ],
+      "estado_inicial": "parcial",
+      "resultado": "pendente_validacao_especifica",
+      "nota": "Não interpretar abril–junho como época confirmada apenas por repetição."
+    },
+    {
+      "id": "forsitia",
+      "nome_cientifico": "Forsythia × intermedia",
+      "meses_herdados": [
+        4,
+        5,
+        6
+      ],
+      "estado_inicial": "parcial",
+      "resultado": "pendente_validacao_especifica",
+      "nota": "Não interpretar abril–junho como época confirmada apenas por repetição."
+    },
+    {
+      "id": "fotinia",
+      "nome_cientifico": "Photinia × fraseri",
+      "meses_herdados": [
+        4,
+        5,
+        6
+      ],
+      "estado_inicial": "provisorio",
+      "resultado": "pendente_validacao_especifica",
+      "nota": "Não interpretar abril–junho como época confirmada apenas por repetição."
+    },
+    {
+      "id": "fucsia",
+      "nome_cientifico": "Fuchsia spp.",
+      "meses_herdados": [
+        4,
+        5,
+        6
+      ],
+      "estado_inicial": "provisorio",
+      "resultado": "pendente_validacao_especifica",
+      "nota": "Não interpretar abril–junho como época confirmada apenas por repetição."
+    },
+    {
+      "id": "hamamelis",
+      "nome_cientifico": "Hamamelis spp.",
+      "meses_herdados": [
+        4,
+        5,
+        6
+      ],
+      "estado_inicial": "parcial",
+      "resultado": "pendente_validacao_especifica",
+      "nota": "Não interpretar abril–junho como época confirmada apenas por repetição."
+    },
+    {
+      "id": "hibisco",
+      "nome_cientifico": "Hibiscus syriacus",
+      "meses_herdados": [
+        4,
+        5,
+        6
+      ],
+      "estado_inicial": "provisorio",
+      "resultado": "pendente_validacao_especifica",
+      "nota": "Não interpretar abril–junho como época confirmada apenas por repetição."
+    },
+    {
+      "id": "hortensia",
+      "nome_cientifico": "Hydrangea macrophylla",
+      "meses_herdados": [
+        4,
+        5,
+        6
+      ],
+      "estado_inicial": "parcial",
+      "resultado": "pendente_validacao_especifica",
+      "nota": "Não interpretar abril–junho como época confirmada apenas por repetição."
+    },
+    {
+      "id": "hortensia_carvalho",
+      "nome_cientifico": "Hydrangea quercifolia",
+      "meses_herdados": [
+        4,
+        5,
+        6
+      ],
+      "estado_inicial": "parcial",
+      "resultado": "pendente_validacao_especifica",
+      "nota": "Não interpretar abril–junho como época confirmada apenas por repetição."
+    },
+    {
+      "id": "jasmim",
+      "nome_cientifico": "Jasminum officinale",
+      "meses_herdados": [
+        4,
+        5,
+        6
+      ],
+      "estado_inicial": "parcial",
+      "resultado": "pendente_validacao_especifica",
+      "nota": "Não interpretar abril–junho como época confirmada apenas por repetição."
+    },
+    {
+      "id": "lilas",
+      "nome_cientifico": "Syringa vulgaris",
+      "meses_herdados": [
+        4,
+        5,
+        6
+      ],
+      "estado_inicial": "parcial",
+      "resultado": "revisao_documental_delimitada",
+      "nota": "Não interpretar abril–junho como época confirmada apenas por repetição."
+    },
+    {
+      "id": "limpa_garrafas",
+      "nome_cientifico": "Callistemon citrinus",
+      "meses_herdados": [
+        4,
+        5,
+        6
+      ],
+      "estado_inicial": "provisorio",
+      "resultado": "pendente_validacao_especifica",
+      "nota": "Não interpretar abril–junho como época confirmada apenas por repetição."
+    },
+    {
+      "id": "loendro",
+      "nome_cientifico": "Nerium oleander",
+      "meses_herdados": [
+        4,
+        5,
+        6
+      ],
+      "estado_inicial": "provisorio",
+      "resultado": "pendente_validacao_especifica",
+      "nota": "Não interpretar abril–junho como época confirmada apenas por repetição."
+    },
+    {
+      "id": "louro_cerejo",
+      "nome_cientifico": "Prunus laurocerasus",
+      "meses_herdados": [
+        4,
+        5,
+        6
+      ],
+      "estado_inicial": "provisorio",
+      "resultado": "pendente_validacao_especifica",
+      "nota": "Não interpretar abril–junho como época confirmada apenas por repetição."
+    },
+    {
+      "id": "lucia_lima",
+      "nome_cientifico": "Aloysia citrodora",
+      "meses_herdados": [
+        4,
+        5,
+        6
+      ],
+      "estado_inicial": "provisorio",
+      "resultado": "pendente_validacao_especifica",
+      "nota": "Não interpretar abril–junho como época confirmada apenas por repetição."
+    },
+    {
+      "id": "osmanto",
+      "nome_cientifico": "Osmanthus spp.",
+      "meses_herdados": [
+        4,
+        5,
+        6
+      ],
+      "estado_inicial": "provisorio",
+      "resultado": "pendente_validacao_especifica",
+      "nota": "Não interpretar abril–junho como época confirmada apenas por repetição."
+    },
+    {
+      "id": "pitosporo",
+      "nome_cientifico": "Pittosporum tobira",
+      "meses_herdados": [
+        4,
+        5,
+        6
+      ],
+      "estado_inicial": "provisorio",
+      "resultado": "revisao_documental_delimitada",
+      "nota": "Não interpretar abril–junho como época confirmada apenas por repetição."
+    },
+    {
+      "id": "quaresmeira",
+      "nome_cientifico": "Tibouchina urvilleana",
+      "meses_herdados": [
+        4,
+        5,
+        6
+      ],
+      "estado_inicial": "provisorio",
+      "resultado": "pendente_validacao_especifica",
+      "nota": "Não interpretar abril–junho como época confirmada apenas por repetição."
+    },
+    {
+      "id": "roseira",
+      "nome_cientifico": "Rosa spp.",
+      "meses_herdados": [
+        4,
+        5,
+        6
+      ],
+      "estado_inicial": "provisorio",
+      "resultado": "revisao_documental_delimitada",
+      "nota": "Não interpretar abril–junho como época confirmada apenas por repetição."
+    },
+    {
+      "id": "tamargueira",
+      "nome_cientifico": "Tamarix spp.",
+      "meses_herdados": [
+        4,
+        5,
+        6
+      ],
+      "estado_inicial": "provisorio",
+      "resultado": "pendente_validacao_especifica",
+      "nota": "Não interpretar abril–junho como época confirmada apenas por repetição."
+    }
+  ]
+}

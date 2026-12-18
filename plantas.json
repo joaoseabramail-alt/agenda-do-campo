@@ -15045,14 +15045,16 @@
      "alcance": {
       "verificado": [],
       "por_rever": [
-       "texto"
+       "tecnica",
+       "meses",
+       "dificuldade"
       ]
      },
      "fontes": [],
-     "nota": "Método com parâmetros herdados sem validação documental individual de época e dificuldade. Não tomar os meses ou grau de facilidade como garantia.",
+     "nota": "A RHS documenta mergulhia em Vitis vinifera, mas não permite promover a alporquia aérea de uva de mesa. Continua provisório.",
      "adaptacao_local": {
       "estado": "provisoria",
-      "nota": "Sardoura: confirmação local pendente; não generalizar os parâmetros herdados."
+      "nota": "Sardoura: não separar antes de desenvolver raízes; adaptar à fenologia do ramo e evitar secagem do material. Épocas e taxas de sucesso locais não validadas."
      }
     }
    }
@@ -15564,14 +15566,16 @@
      "alcance": {
       "verificado": [],
       "por_rever": [
-       "texto"
+       "tecnica",
+       "meses",
+       "dificuldade"
       ]
      },
      "fontes": [],
-     "nota": "Método com parâmetros herdados sem validação documental individual de época e dificuldade. Não tomar os meses ou grau de facilidade como garantia.",
+     "nota": "A RHS identifica mergulhia em Vitis vinifera, não alporquia aérea para todas as castas. Permanece provisório até existir fonte para alporquia aérea na videira.",
      "adaptacao_local": {
       "estado": "provisoria",
-      "nota": "Sardoura: confirmação local pendente; não generalizar os parâmetros herdados."
+      "nota": "Sardoura: não separar antes de desenvolver raízes; adaptar à fenologia do ramo e evitar secagem do material. Épocas e taxas de sucesso locais não validadas."
      }
     }
    }
@@ -31932,14 +31936,16 @@
      "alcance": {
       "verificado": [],
       "por_rever": [
-       "texto"
+       "tecnica",
+       "meses",
+       "dificuldade"
       ]
      },
      "fontes": [],
-     "nota": "Método com parâmetros herdados sem validação documental individual de época e dificuldade. Não tomar os meses ou grau de facilidade como garantia.",
+     "nota": "O guia da RHS confirma mergulhia em primavera ou outono na Aucuba, não a alporquia aérea. Manter provisório, sem mudar os meses.",
      "adaptacao_local": {
       "estado": "provisoria",
-      "nota": "Sardoura: confirmação local pendente; não generalizar os parâmetros herdados."
+      "nota": "Sardoura: não separar antes de desenvolver raízes; adaptar à fenologia do ramo e evitar secagem do material. Épocas e taxas de sucesso locais não validadas."
      }
     }
    }
@@ -39471,9 +39477,12 @@
      "meses": [
       4,
       5,
-      6
+      6,
+      9,
+      10,
+      11
      ],
-     "nota": null
+     "nota": "Alporquia aérea: primavera ou outono, em ramo saudável; envolver o local com musgo húmido e verificar raízes antes de separar. Os meses são indicativos."
     }
    },
    "poda": [
@@ -39885,17 +39894,26 @@
       {
        "titulo": "RHS — Air layering of plants",
        "url": "https://www.rhs.org.uk/propagation/air-layering-plants",
-       "seccao": "Suitable for...; Air layering is effective for Ficus, Acer, magnolias, hazel, camellias, Forsythia, jasmine and lilac",
+       "seccao": "Suitable for; When to air layer",
+       "consultado": "2026-12-18",
+       "sustenta": [
+        "tecnica"
+       ]
+      },
+      {
+       "titulo": "RHS — How to grow lilac",
+       "url": "https://www.rhs.org.uk/plants/lilac/how-to-grow-lilacs",
+       "seccao": "Propagation",
        "consultado": "2026-12-18",
        "sustenta": [
         "tecnica"
        ]
       }
      ],
-     "nota": "A fonte documenta a técnica para o táxon ou grupo indicado, não valida dificuldade, meses exatos nem taxa de sucesso. A aplicação local permanece por confirmar.",
+     "nota": "A RHS nomeia Syringa entre os géneros adequados à alporquia aérea; o guia de lilases recomenda também mergulhia na primavera ou outono. Por prudência, o outono é acrescentado como janela indicativa para alporquia aérea; a fonte não valida meses individuais nem grau de dificuldade.",
      "adaptacao_local": {
       "estado": "provisoria",
-      "nota": "Sardoura: confirmação local pendente; não generalizar os parâmetros herdados."
+      "nota": "Sardoura: não separar antes de desenvolver raízes; adaptar à fenologia do ramo e evitar secagem do material. Épocas e taxas de sucesso locais não validadas."
      }
     }
    }
@@ -42385,14 +42403,16 @@
      "alcance": {
       "verificado": [],
       "por_rever": [
-       "texto"
+       "tecnica",
+       "meses",
+       "dificuldade"
       ]
      },
      "fontes": [],
-     "nota": "Método com parâmetros herdados sem validação documental individual de época e dificuldade. Não tomar os meses ou grau de facilidade como garantia.",
+     "nota": "A RHS documenta alporquia aérea na primavera em cultivares de Pittosporum; a extrapolação para P. tobira é limitada. Técnica plausível, mas meses, taxa de pega e adequação à cultivar permanecem por confirmar.",
      "adaptacao_local": {
       "estado": "provisoria",
-      "nota": "Sardoura: confirmação local pendente; não generalizar os parâmetros herdados."
+      "nota": "Sardoura: não separar antes de desenvolver raízes; adaptar à fenologia do ramo e evitar secagem do material. Épocas e taxas de sucesso locais não validadas."
      }
     }
    }
@@ -43326,14 +43346,16 @@
      "alcance": {
       "verificado": [],
       "por_rever": [
-       "texto"
+       "tecnica",
+       "meses",
+       "dificuldade"
       ]
      },
      "fontes": [],
-     "nota": "Método com parâmetros herdados sem validação documental individual de época e dificuldade. Não tomar os meses ou grau de facilidade como garantia.",
+     "nota": "A RHS menciona mergulhia nas roseiras, mas como técnica difícil/pouco habitual e sem confirmar alporquia aérea. Mantém-se provisório e a dificuldade 1 herdada fica expressamente por rever.",
      "adaptacao_local": {
       "estado": "provisoria",
-      "nota": "Sardoura: confirmação local pendente; não generalizar os parâmetros herdados."
+      "nota": "Sardoura: não separar antes de desenvolver raízes; adaptar à fenologia do ramo e evitar secagem do material. Épocas e taxas de sucesso locais não validadas."
      }
     }
    }
