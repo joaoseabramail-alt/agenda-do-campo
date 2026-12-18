@@ -1,0 +1,72 @@
+{
+  "versao": "v119",
+  "base": "d6a4e76",
+  "data_revisao": "2026-12-18",
+  "cache": "agenda-v119",
+  "alteracoes": [
+    {
+      "id": "macieira",
+      "campo": "propagacao.estacas",
+      "fonte": "https://extension.unh.edu/resource/growing-fruit-grafting-fruit-trees-home-orchard-fact-sheet",
+      "seccao": "Grafting fruit trees",
+      "nota_visivel": "Para conservar a variedade e controlar o vigor, preferir enxertia em porta-enxerto adequado; estacas de macieira são difíceis de enraizar."
+    },
+    {
+      "id": "pereira",
+      "campo": "propagacao.estacas",
+      "fonte": "https://fruitsandnuts.ucdavis.edu/pear-propagation",
+      "seccao": "Pear propagation",
+      "nota_visivel": "Estacas não substituem o porta-enxerto: a pereira nas próprias raízes pode ter vigor diferente. Para conservar a cultivar, preferir enxertia."
+    },
+    {
+      "id": "cerejeira",
+      "campo": "propagacao.estacas",
+      "fonte": "https://ucanr.edu/sites/default/files/2026-03/Propagation%20of%20Temperate-Zone%20Fruit%20Plants_21103.pdf",
+      "seccao": "Summary of methods of propagating various fruit plants",
+      "nota_visivel": "Para reproduzir uma cerejeira de variedade conhecida, é preferível a borbulhia ou enxertia em porta-enxerto compatível; estacaria tem sucesso incerto."
+    },
+    {
+      "id": "pessegueiro",
+      "campo": "propagacao.estacas",
+      "fonte": "https://ucanr.edu/sites/default/files/2026-03/Propagation%20of%20Temperate-Zone%20Fruit%20Plants_21103.pdf",
+      "seccao": "Summary of methods of propagating various fruit plants",
+      "nota_visivel": "A propagação varietal faz-se habitualmente por borbulhia em porta-enxerto compatível; estacas de pessegueiro não garantem enraizamento."
+    },
+    {
+      "id": "nectarina",
+      "campo": "propagacao.estacas",
+      "fonte": "https://ucanr.edu/sites/default/files/2026-03/Propagation%20of%20Temperate-Zone%20Fruit%20Plants_21103.pdf",
+      "seccao": "Summary of methods of propagating various fruit plants",
+      "nota_visivel": "Para manter a variedade, usar borbulhia ou enxertia em porta-enxerto compatível; não assumir pega fácil por estaca."
+    },
+    {
+      "id": "damasqueiro",
+      "campo": "propagacao.estacas",
+      "fonte": "https://ucanr.edu/sites/default/files/2026-03/Propagation%20of%20Temperate-Zone%20Fruit%20Plants_21103.pdf",
+      "seccao": "Summary of methods of propagating various fruit plants",
+      "nota_visivel": "A multiplicação de variedades faz-se em regra por borbulhia/enxertia; estacas podem falhar e não conservam as vantagens do porta-enxerto."
+    },
+    {
+      "id": "amendoeira",
+      "campo": "propagacao.estacas",
+      "fonte": "https://www.rhs.org.uk/plants/323239/prunus-communis/details",
+      "seccao": "Propagation",
+      "nota_visivel": "Para conservar a variedade, preferir enxertia; a RHS indica enxertia no fim do inverno. Estacaria não é método de referência."
+    },
+    {
+      "id": "mirtilo",
+      "campo": "propagacao.estacas",
+      "fonte": "https://www.rhs.org.uk/fruit/blueberries/grow-your-own",
+      "seccao": "Propagating",
+      "nota_visivel": "Usar pontas jovens na primavera/fim da primavera ou estacas semilenhosas no verão; evitar ramos a murchar e conservar humidade elevada sem encharcar."
+    },
+    {
+      "id": "cerejeira_japao",
+      "campo": "propagacao.estacas",
+      "fonte": "https://www.rhs.org.uk/plants/14026/prunus-serrulata-d/details",
+      "seccao": "Propagation",
+      "nota_visivel": "Usar estacas herbáceas no início do verão, com calor de fundo; o enraizamento não é garantido. O tempo de pega varia."
+    }
+  ],
+  "politica": "Fonte sustenta o método preferencial, a dificuldade ou o tipo de material apenas no âmbito indicado; meses e desempenho local não confirmados."
+}

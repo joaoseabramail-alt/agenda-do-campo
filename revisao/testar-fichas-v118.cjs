@@ -12,7 +12,7 @@ const expected=make(old);assert.equal(sha(expected),OUTPUT,'SHA de saída incorr
 if(process.argv.includes('--aplicar')){assert.equal(got,BASE,'Não aplicar segunda vez');fs.writeFileSync('plantas.json',expected);}
 if(process.argv.includes('--verificar'))assert.equal(got,OUTPUT,'v118 não aplicada');
 // Na ronda seguinte, a cache e os dados OUTPUT vêm do commit publicado, nunca do commit BASE.
-let cache;if(got===BASE||got===OUTPUT)cache=fs.readFileSync('sw.js','utf8');else{const revs=cp.execFileSync('git',['log','--all','--format=%H','--','sw.js'],{encoding:'utf8',maxBuffer:10000000}).trim().split('\n');cache=revs.map(r=>show(r,'sw.js')).find(s=>/const C=["']agenda-v118["']/.test(s));}
+let cache;if(got===BASE||got===OUTPUT)cache=fs.readFileSync('sw.js','utf8');else cache=show('d6a4e76','sw.js');
 assert(cache&&/const C=["']agenda-v118["']/.test(cache),'Cache v118 não encontrada');
 const prev=JSON.parse(old),next=JSON.parse(expected),before=new Map(prev.plantas.map(p=>[p.id,p]));
 const byId=new Map(m.alteracoes.map(a=>[a.id,a]));const byProp=new Map(m.propagacao.map(a=>[a.id,a]));

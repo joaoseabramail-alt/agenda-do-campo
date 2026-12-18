@@ -536,7 +536,7 @@
       6,
       7
      ],
-     "nota": null
+     "nota": "Para conservar a variedade, preferir enxertia; a RHS indica enxertia no fim do inverno. Estacaria não é método de referência."
     },
     "sementeira": {
      "dificuldade": 1,
@@ -1026,19 +1026,34 @@
      }
     },
     "propagacao.estacas": {
-     "estado": "provisorio",
+     "estado": "parcial",
      "data_revisao": "2026-12-18",
      "alcance": {
-      "verificado": [],
-      "por_rever": [
+      "verificado": [
+       "tecnica",
        "texto"
+      ],
+      "por_rever": [
+       "meses",
+       "dificuldade"
       ]
      },
-     "fontes": [],
-     "nota": "Método com parâmetros herdados sem validação documental individual de época e dificuldade. Não tomar os meses ou grau de facilidade como garantia.",
+     "fontes": [
+      {
+       "titulo": "Royal Horticultural Society",
+       "url": "https://www.rhs.org.uk/plants/323239/prunus-communis/details",
+       "seccao": "Propagation",
+       "consultado": "2026-12-18",
+       "sustenta": [
+        "tecnica",
+        "texto"
+       ]
+      }
+     ],
+     "nota": "Fonte identifica método/limitações da propagação; não prova os meses herdados, dificuldade quantitativa ou sucesso em Sardoura.",
      "adaptacao_local": {
       "estado": "provisoria",
-      "nota": "Sardoura: confirmação local pendente; não generalizar os parâmetros herdados."
+      "nota": "Confirmar material vegetal sadio, cultivar, porta-enxerto e condições de enraizamento; calendário indicativo."
      }
     },
     "propagacao.alporquia": {
@@ -2737,7 +2752,7 @@
       6,
       7
      ],
-     "nota": null
+     "nota": "Para reproduzir uma cerejeira de variedade conhecida, é preferível a borbulhia ou enxertia em porta-enxerto compatível; estacaria tem sucesso incerto."
     },
     "sementeira": {
      "dificuldade": 2,
@@ -3200,19 +3215,34 @@
      }
     },
     "propagacao.estacas": {
-     "estado": "provisorio",
+     "estado": "parcial",
      "data_revisao": "2026-12-18",
      "alcance": {
-      "verificado": [],
-      "por_rever": [
+      "verificado": [
+       "tecnica",
        "texto"
+      ],
+      "por_rever": [
+       "meses",
+       "dificuldade"
       ]
      },
-     "fontes": [],
-     "nota": "Método com parâmetros herdados sem validação documental individual de época e dificuldade. Não tomar os meses ou grau de facilidade como garantia.",
+     "fontes": [
+      {
+       "titulo": "University of California Agriculture and Natural Resources",
+       "url": "https://ucanr.edu/sites/default/files/2026-03/Propagation%20of%20Temperate-Zone%20Fruit%20Plants_21103.pdf",
+       "seccao": "Summary of methods of propagating various fruit plants",
+       "consultado": "2026-12-18",
+       "sustenta": [
+        "tecnica",
+        "texto"
+       ]
+      }
+     ],
+     "nota": "Fonte identifica método/limitações da propagação; não prova os meses herdados, dificuldade quantitativa ou sucesso em Sardoura.",
      "adaptacao_local": {
       "estado": "provisoria",
-      "nota": "Sardoura: confirmação local pendente; não generalizar os parâmetros herdados."
+      "nota": "Confirmar material vegetal sadio, cultivar, porta-enxerto e condições de enraizamento; calendário indicativo."
      }
     },
     "propagacao.alporquia": {
@@ -4910,7 +4940,7 @@
       6,
       7
      ],
-     "nota": null
+     "nota": "A multiplicação de variedades faz-se em regra por borbulhia/enxertia; estacas podem falhar e não conservam as vantagens do porta-enxerto."
     },
     "sementeira": {
      "dificuldade": 2,
@@ -5363,19 +5393,34 @@
      }
     },
     "propagacao.estacas": {
-     "estado": "provisorio",
+     "estado": "parcial",
      "data_revisao": "2026-12-18",
      "alcance": {
-      "verificado": [],
-      "por_rever": [
+      "verificado": [
+       "tecnica",
        "texto"
+      ],
+      "por_rever": [
+       "meses",
+       "dificuldade"
       ]
      },
-     "fontes": [],
-     "nota": "Método com parâmetros herdados sem validação documental individual de época e dificuldade. Não tomar os meses ou grau de facilidade como garantia.",
+     "fontes": [
+      {
+       "titulo": "University of California Agriculture and Natural Resources",
+       "url": "https://ucanr.edu/sites/default/files/2026-03/Propagation%20of%20Temperate-Zone%20Fruit%20Plants_21103.pdf",
+       "seccao": "Summary of methods of propagating various fruit plants",
+       "consultado": "2026-12-18",
+       "sustenta": [
+        "tecnica",
+        "texto"
+       ]
+      }
+     ],
+     "nota": "Fonte identifica método/limitações da propagação; não prova os meses herdados, dificuldade quantitativa ou sucesso em Sardoura.",
      "adaptacao_local": {
       "estado": "provisoria",
-      "nota": "Sardoura: confirmação local pendente; não generalizar os parâmetros herdados."
+      "nota": "Confirmar material vegetal sadio, cultivar, porta-enxerto e condições de enraizamento; calendário indicativo."
      }
     },
     "propagacao.alporquia": {
@@ -6918,7 +6963,7 @@
       6,
       7
      ],
-     "nota": null
+     "nota": "Para conservar a variedade e controlar o vigor, preferir enxertia em porta-enxerto adequado; estacas de macieira são difíceis de enraizar."
     },
     "sementeira": {
      "dificuldade": 1,
@@ -7397,19 +7442,34 @@
      }
     },
     "propagacao.estacas": {
-     "estado": "provisorio",
+     "estado": "parcial",
      "data_revisao": "2026-12-18",
      "alcance": {
-      "verificado": [],
-      "por_rever": [
+      "verificado": [
+       "tecnica",
        "texto"
+      ],
+      "por_rever": [
+       "meses",
+       "dificuldade"
       ]
      },
-     "fontes": [],
-     "nota": "Método com parâmetros herdados sem validação documental individual de época e dificuldade. Não tomar os meses ou grau de facilidade como garantia.",
+     "fontes": [
+      {
+       "titulo": "University of New Hampshire Extension",
+       "url": "https://extension.unh.edu/resource/growing-fruit-grafting-fruit-trees-home-orchard-fact-sheet",
+       "seccao": "Grafting fruit trees",
+       "consultado": "2026-12-18",
+       "sustenta": [
+        "tecnica",
+        "texto"
+       ]
+      }
+     ],
+     "nota": "Fonte identifica método/limitações da propagação; não prova os meses herdados, dificuldade quantitativa ou sucesso em Sardoura.",
      "adaptacao_local": {
       "estado": "provisoria",
-      "nota": "Sardoura: confirmação local pendente; não generalizar os parâmetros herdados."
+      "nota": "Confirmar material vegetal sadio, cultivar, porta-enxerto e condições de enraizamento; calendário indicativo."
      }
     },
     "propagacao.alporquia": {
@@ -8408,7 +8468,7 @@
       6,
       7
      ],
-     "nota": null
+     "nota": "Para manter a variedade, usar borbulhia ou enxertia em porta-enxerto compatível; não assumir pega fácil por estaca."
     },
     "sementeira": {
      "dificuldade": 2,
@@ -8844,19 +8904,34 @@
      }
     },
     "propagacao.estacas": {
-     "estado": "provisorio",
+     "estado": "parcial",
      "data_revisao": "2026-12-18",
      "alcance": {
-      "verificado": [],
-      "por_rever": [
+      "verificado": [
+       "tecnica",
        "texto"
+      ],
+      "por_rever": [
+       "meses",
+       "dificuldade"
       ]
      },
-     "fontes": [],
-     "nota": "Método com parâmetros herdados sem validação documental individual de época e dificuldade. Não tomar os meses ou grau de facilidade como garantia.",
+     "fontes": [
+      {
+       "titulo": "University of California Agriculture and Natural Resources",
+       "url": "https://ucanr.edu/sites/default/files/2026-03/Propagation%20of%20Temperate-Zone%20Fruit%20Plants_21103.pdf",
+       "seccao": "Summary of methods of propagating various fruit plants",
+       "consultado": "2026-12-18",
+       "sustenta": [
+        "tecnica",
+        "texto"
+       ]
+      }
+     ],
+     "nota": "Fonte identifica método/limitações da propagação; não prova os meses herdados, dificuldade quantitativa ou sucesso em Sardoura.",
      "adaptacao_local": {
       "estado": "provisoria",
-      "nota": "Sardoura: confirmação local pendente; não generalizar os parâmetros herdados."
+      "nota": "Confirmar material vegetal sadio, cultivar, porta-enxerto e condições de enraizamento; calendário indicativo."
      }
     },
     "propagacao.alporquia": {
@@ -10413,7 +10488,7 @@
       6,
       7
      ],
-     "nota": null
+     "nota": "Estacas não substituem o porta-enxerto: a pereira nas próprias raízes pode ter vigor diferente. Para conservar a cultivar, preferir enxertia."
     },
     "sementeira": {
      "dificuldade": 1,
@@ -10872,19 +10947,34 @@
      }
     },
     "propagacao.estacas": {
-     "estado": "provisorio",
+     "estado": "parcial",
      "data_revisao": "2026-12-18",
      "alcance": {
-      "verificado": [],
-      "por_rever": [
+      "verificado": [
+       "tecnica",
        "texto"
+      ],
+      "por_rever": [
+       "meses",
+       "dificuldade"
       ]
      },
-     "fontes": [],
-     "nota": "Método com parâmetros herdados sem validação documental individual de época e dificuldade. Não tomar os meses ou grau de facilidade como garantia.",
+     "fontes": [
+      {
+       "titulo": "University of California Davis",
+       "url": "https://fruitsandnuts.ucdavis.edu/pear-propagation",
+       "seccao": "Pear propagation",
+       "consultado": "2026-12-18",
+       "sustenta": [
+        "tecnica",
+        "texto"
+       ]
+      }
+     ],
+     "nota": "Fonte identifica método/limitações da propagação; não prova os meses herdados, dificuldade quantitativa ou sucesso em Sardoura.",
      "adaptacao_local": {
       "estado": "provisoria",
-      "nota": "Sardoura: confirmação local pendente; não generalizar os parâmetros herdados."
+      "nota": "Confirmar material vegetal sadio, cultivar, porta-enxerto e condições de enraizamento; calendário indicativo."
      }
     },
     "propagacao.alporquia": {
@@ -10934,7 +11024,7 @@
       6,
       7
      ],
-     "nota": null
+     "nota": "A propagação varietal faz-se habitualmente por borbulhia em porta-enxerto compatível; estacas de pessegueiro não garantem enraizamento."
     },
     "sementeira": {
      "dificuldade": 2,
@@ -11371,19 +11461,34 @@
      }
     },
     "propagacao.estacas": {
-     "estado": "provisorio",
+     "estado": "parcial",
      "data_revisao": "2026-12-18",
      "alcance": {
-      "verificado": [],
-      "por_rever": [
+      "verificado": [
+       "tecnica",
        "texto"
+      ],
+      "por_rever": [
+       "meses",
+       "dificuldade"
       ]
      },
-     "fontes": [],
-     "nota": "Método com parâmetros herdados sem validação documental individual de época e dificuldade. Não tomar os meses ou grau de facilidade como garantia.",
+     "fontes": [
+      {
+       "titulo": "University of California Agriculture and Natural Resources",
+       "url": "https://ucanr.edu/sites/default/files/2026-03/Propagation%20of%20Temperate-Zone%20Fruit%20Plants_21103.pdf",
+       "seccao": "Summary of methods of propagating various fruit plants",
+       "consultado": "2026-12-18",
+       "sustenta": [
+        "tecnica",
+        "texto"
+       ]
+      }
+     ],
+     "nota": "Fonte identifica método/limitações da propagação; não prova os meses herdados, dificuldade quantitativa ou sucesso em Sardoura.",
      "adaptacao_local": {
       "estado": "provisoria",
-      "nota": "Sardoura: confirmação local pendente; não generalizar os parâmetros herdados."
+      "nota": "Confirmar material vegetal sadio, cultivar, porta-enxerto e condições de enraizamento; calendário indicativo."
      }
     },
     "propagacao.alporquia": {
@@ -13874,7 +13979,7 @@
       7,
       8
      ],
-     "nota": null
+     "nota": "Usar pontas jovens na primavera/fim da primavera ou estacas semilenhosas no verão; evitar ramos a murchar e conservar humidade elevada sem encharcar."
     },
     "sementeira": {
      "dificuldade": 3,
@@ -14264,19 +14369,34 @@
      }
     },
     "propagacao.estacas": {
-     "estado": "provisorio",
+     "estado": "parcial",
      "data_revisao": "2026-12-18",
      "alcance": {
-      "verificado": [],
-      "por_rever": [
+      "verificado": [
+       "tecnica",
        "texto"
+      ],
+      "por_rever": [
+       "meses",
+       "dificuldade"
       ]
      },
-     "fontes": [],
-     "nota": "Método com parâmetros herdados sem validação documental individual de época e dificuldade. Não tomar os meses ou grau de facilidade como garantia.",
+     "fontes": [
+      {
+       "titulo": "Royal Horticultural Society",
+       "url": "https://www.rhs.org.uk/fruit/blueberries/grow-your-own",
+       "seccao": "Propagating",
+       "consultado": "2026-12-18",
+       "sustenta": [
+        "tecnica",
+        "texto"
+       ]
+      }
+     ],
+     "nota": "Fonte identifica método/limitações da propagação; não prova os meses herdados, dificuldade quantitativa ou sucesso em Sardoura.",
      "adaptacao_local": {
       "estado": "provisoria",
-      "nota": "Sardoura: confirmação local pendente; não generalizar os parâmetros herdados."
+      "nota": "Confirmar material vegetal sadio, cultivar, porta-enxerto e condições de enraizamento; calendário indicativo."
      }
     },
     "propagacao.alporquia": {
@@ -22949,7 +23069,7 @@
       6,
       7
      ],
-     "nota": "Com hormona; 6–12 semanas."
+     "nota": "Usar estacas herbáceas no início do verão, com calor de fundo; o enraizamento não é garantido. O tempo de pega varia."
     },
     "sementeira": {
      "dificuldade": 3,
@@ -23383,19 +23503,34 @@
      }
     },
     "propagacao.estacas": {
-     "estado": "provisorio",
+     "estado": "parcial",
      "data_revisao": "2026-12-18",
      "alcance": {
-      "verificado": [],
-      "por_rever": [
+      "verificado": [
+       "tecnica",
        "texto"
+      ],
+      "por_rever": [
+       "meses",
+       "dificuldade"
       ]
      },
-     "fontes": [],
-     "nota": "Método com parâmetros herdados sem validação documental individual de época e dificuldade. Não tomar os meses ou grau de facilidade como garantia.",
+     "fontes": [
+      {
+       "titulo": "Royal Horticultural Society",
+       "url": "https://www.rhs.org.uk/plants/14026/prunus-serrulata-d/details",
+       "seccao": "Propagation",
+       "consultado": "2026-12-18",
+       "sustenta": [
+        "tecnica",
+        "texto"
+       ]
+      }
+     ],
+     "nota": "Fonte identifica método/limitações da propagação; não prova os meses herdados, dificuldade quantitativa ou sucesso em Sardoura.",
      "adaptacao_local": {
       "estado": "provisoria",
-      "nota": "Sardoura: confirmação local pendente; não generalizar os parâmetros herdados."
+      "nota": "Confirmar material vegetal sadio, cultivar, porta-enxerto e condições de enraizamento; calendário indicativo."
      }
     },
     "propagacao.alporquia": {
