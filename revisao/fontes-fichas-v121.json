@@ -1,0 +1,41 @@
+{
+  "versao": "v121",
+  "base": "8cb7bf6",
+  "cache": "agenda-v121",
+  "data_revisao": "2026-12-18",
+  "enxertias": [
+    {
+      "id": "castanheiro",
+      "fonte": "https://lourizan.xunta.gal/en/departments/department-silviculture-and-improvement/propagating-material/rootstocks",
+      "nota": "Enxertar a variedade em porta-enxerto de castanheiro com compatibilidade comprovada; certos híbridos asiático-europeus são incompatíveis com algumas variedades de Castanea sativa. Usar garfos sãos ainda dormentes e ajustar a operação ao estado do porta-enxerto; os meses são indicativos."
+    },
+    {
+      "id": "nogueira",
+      "fonte": "https://fruitsandnuts.ucdavis.edu/walnut-propagation",
+      "nota": "Preferir material varietal sadio e porta-enxerto de Juglans comprovadamente compatível. A enxertia de primavera exige condições adequadas de cicatrização; excesso de seiva e frio podem impedir a pega. A borbulhia de placa é alternativa em época de crescimento, quando a casca descola. Meses indicativos."
+    },
+    {
+      "id": "oliveira",
+      "fonte": "https://www.internationaloliveoil.org/?download_publication=17265",
+      "nota": "Para enxertia de coroa sob a casca, esperar pelo início da circulação da seiva e confirmar que a casca descola facilmente. Utilizar material sadio de variedade identificada e porta-enxerto compatível; não executar com casca presa nem assumir março/abril como datas fixas."
+    },
+    {
+      "id": "videira",
+      "fonte": "https://extension.okstate.edu/fact-sheets/rootstocks-for-grape-production",
+      "nota": "Enxertar garfo ou gomo de casta identificada em porta-enxerto vitícola compatível, escolhido pela resistência à filoxera e adaptação ao solo. As épocas dependem da técnica (bancada ou campo), temperatura e estado vegetativo; não tratar todos os meses indicados como intercambiáveis."
+    },
+    {
+      "id": "uva_mesa",
+      "fonte": "https://mytexas.ag.tamu.edu/publications/propagating-grapevines/",
+      "nota": "Para conservar uma casta de uva de mesa, usar garfo ou gomo sadio em porta-enxerto vitícola compatível e adequado ao terreno. Enxertia de bancada e reenxertia em campo têm condições distintas; confirmar a fase do porta-enxerto, não apenas o mês."
+    }
+  ],
+  "mirtilo": {
+    "fonte": "https://www.rhs.org.uk/fruit/blueberries/grow-your-own",
+    "notas": {
+      "6": "Usar pontas jovens, ainda tenras, no fim da primavera/início do verão.",
+      "7": "Usar rebentos saudáveis, já parcialmente firmes (estacas semilenhosas)."
+    }
+  },
+  "limites": "Fontes confirmam princípios técnicos e riscos de incompatibilidade, mas não calibram épocas de enxertia ou porta-enxertos comerciais para parcelas de Sardoura; os meses e as dificuldades mantêm-se por rever."
+}

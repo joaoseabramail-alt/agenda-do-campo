@@ -8,10 +8,10 @@ const {make,m}=require('./gerar-fichas-v120.cjs');
 const data=fs.readFileSync('plantas.json','utf8'),got=sha(data);
 const old=got===BASE?data:(process.env.AGENDA_V120_BASE?fs.readFileSync(process.env.AGENDA_V120_BASE,'utf8'):show(COMMIT,'plantas.json'));
 assert.equal(sha(old),BASE,'Base histórica incorreta');assert.equal(m.base,COMMIT);assert.equal(m.cache,'agenda-v120');
-const expected=make(old);assert.equal(sha(expected),OUTPUT,'SHA de saída incorreto');
+const expected=make(old);assert.equal(sha(expected),OUTPUT,'SHA de saída incorreto');if(![BASE,OUTPUT].includes(got))assert.equal(sha(show('8cb7bf6','plantas.json')),OUTPUT,'OUTPUT publicado da v120 incorreto');
 if(process.argv.includes('--aplicar')){assert.equal(got,BASE,'Não aplicar segunda vez');fs.writeFileSync('plantas.json',expected);}
 if(process.argv.includes('--verificar'))assert.equal(got,OUTPUT,'v120 não aplicada');
-let cache;if(got===BASE||got===OUTPUT)cache=fs.readFileSync('sw.js','utf8');else{const revs=cp.execFileSync('git',['log','--all','--format=%H','--','sw.js'],{encoding:'utf8',maxBuffer:10000000}).trim().split('\n');cache=revs.map(r=>show(r,'sw.js')).find(s=>/const C=["']agenda-v120["']/.test(s));}
+let cache;if(got===BASE||got===OUTPUT)cache=fs.readFileSync('sw.js','utf8');else cache=show('8cb7bf6','sw.js');
 assert(cache&&/const C=["']agenda-v120["']/.test(cache),'Cache v120 incorreta');
 const prev=JSON.parse(old),next=JSON.parse(expected),before=new Map(prev.plantas.map(p=>[p.id,p]));
 const changed=new Set([...m.sementeira.map(a=>a.id),...m.enxertia.map(a=>a.id),'mirtilo']);
