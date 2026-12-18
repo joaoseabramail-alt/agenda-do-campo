@@ -1,12 +1,13 @@
 // v112 — coerência jurídica e teste obrigatório da cache de atualização offline.
 const fs=require('node:fs'),crypto=require('node:crypto'),assert=require('node:assert/strict'),cp=require('node:child_process'),path=require('node:path');
 process.chdir(path.join(__dirname,'..'));
-const BASE='3c1d0dd0f30cbf292a8b2f9a69786042fe14ab8c2dc88381435f2099632967b3',OUTPUT='5c87d4c86a334c22bd537dbfaad4bbe9e14c95e7064f1afad8c0e02601aaf197',TREAT='e1ab65bd29a836efb38308c93088f4ca623ec7d389eef9fad677efe478009ec2',COMMIT='568d8e1';
+const BASE='3c1d0dd0f30cbf292a8b2f9a69786042fe14ab8c2dc88381435f2099632967b3',OUTPUT='5c87d4c86a334c22bd537dbfaad4bbe9e14c95e7064f1afad8c0e02601aaf197',TREAT='e1ab65bd29a836efb38308c93088f4ca623ec7d389eef9fad677efe478009ec2',COMMIT='d61b1db';
 const sha=s=>crypto.createHash('sha256').update(s).digest('hex');
 const {make,m}=require('./gerar-fichas-v112.cjs');
-assert.equal(m.base,COMMIT);assert.equal(m.cache,'agenda-v112');assert.equal(m.alteracoes.length,6);
-assert.match(fs.readFileSync('sw.js','utf8'),/const C=["']agenda-v112["']/,'Cache incorreta: telemóveis não atualizariam os dados');
+assert.equal(m.base,'568d8e1');assert.equal(m.cache,'agenda-v112');assert.equal(m.alteracoes.length,6);
 const raw=fs.readFileSync('plantas.json','utf8'),got=sha(raw);
+const sw=[BASE,OUTPUT].includes(got)?fs.readFileSync('sw.js','utf8'):cp.execFileSync('git',['show',COMMIT+':sw.js'],{encoding:'utf8',maxBuffer:10000000});
+assert.match(sw,/const C=["']agenda-v112["']/,'Cache incorreta: telemóveis não atualizariam os dados');
 const hist=[BASE,OUTPUT].includes(got)?raw:cp.execFileSync('git',['show',COMMIT+':plantas.json'],{encoding:'utf8',maxBuffer:10000000});
 assert([BASE,OUTPUT].includes(sha(hist)),'Base histórica inesperada');
 const expected=sha(hist)===BASE?make(hist):hist;

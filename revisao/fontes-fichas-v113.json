@@ -1,0 +1,91 @@
+{
+  "base": "d61b1db",
+  "cache": "agenda-v113",
+  "data_revisao": "2026-12-18",
+  "fontes": {
+    "rhs-plantar": "https://www.rhs.org.uk/plants/types/trees/planting-trees-shrubs",
+    "rhs-batata": "https://www.rhs.org.uk/plants/9185/ipomoea-batatas/details",
+    "rhs-aucuba": "https://www.rhs.org.uk/plants/aucuba/growing-guide",
+    "rhs-magnolia": "https://www.rhs.org.uk/plants/10699/magnolia-grandiflora/details",
+    "rhs-buganvilia": "https://www.rhs.org.uk/plants/bougainvillea/growing-guide"
+  },
+  "alteracoes": [
+    {
+      "id": "poligala",
+      "campo": "plantacao",
+      "fonte": "rhs-plantar",
+      "tipo": "adiar",
+      "nota": "O guia RHS de plantação de árvores e arbustos recomenda adiar a operação em solo encharcado ou gelado e evitar calor e seca intensos. Esta condição não valida todos os meses herdados nem a adequação do local ou da espécie."
+    },
+    {
+      "id": "pitosporo_tenuifolium",
+      "campo": "plantacao",
+      "fonte": "rhs-plantar",
+      "tipo": "adiar",
+      "nota": "O guia RHS de plantação de árvores e arbustos recomenda adiar a operação em solo encharcado ou gelado e evitar calor e seca intensos. Esta condição não valida todos os meses herdados nem a adequação do local ou da espécie."
+    },
+    {
+      "id": "tuia_gigante",
+      "campo": "plantacao",
+      "fonte": "rhs-plantar",
+      "tipo": "adiar",
+      "nota": "O guia RHS de plantação de árvores e arbustos recomenda adiar a operação em solo encharcado ou gelado e evitar calor e seca intensos. Esta condição não valida todos os meses herdados nem a adequação do local ou da espécie."
+    },
+    {
+      "id": "cipreste_comum",
+      "campo": "plantacao",
+      "fonte": "rhs-plantar",
+      "tipo": "adiar",
+      "nota": "O guia RHS de plantação de árvores e arbustos recomenda adiar a operação em solo encharcado ou gelado e evitar calor e seca intensos. Esta condição não valida todos os meses herdados nem a adequação do local ou da espécie."
+    },
+    {
+      "id": "ameixeira_jardim",
+      "campo": "plantacao",
+      "fonte": "rhs-plantar",
+      "tipo": "adiar",
+      "nota": "O guia RHS de plantação de árvores e arbustos recomenda adiar a operação em solo encharcado ou gelado e evitar calor e seca intensos. Esta condição não valida todos os meses herdados nem a adequação do local ou da espécie."
+    },
+    {
+      "id": "alfeneiro_japao",
+      "campo": "plantacao",
+      "fonte": "rhs-plantar",
+      "tipo": "adiar",
+      "nota": "O guia RHS de plantação de árvores e arbustos recomenda adiar a operação em solo encharcado ou gelado e evitar calor e seca intensos. Esta condição não valida todos os meses herdados nem a adequação do local ou da espécie."
+    },
+    {
+      "id": "goji",
+      "campo": "plantacao",
+      "fonte": "rhs-plantar",
+      "tipo": "adiar",
+      "nota": "O guia RHS de plantação de árvores e arbustos recomenda adiar a operação em solo encharcado ou gelado e evitar calor e seca intensos. Esta condição não valida todos os meses herdados nem a adequação do local ou da espécie."
+    },
+    {
+      "id": "batata_doce",
+      "campo": "plantacao",
+      "fonte": "rhs-batata",
+      "tipo": "batata",
+      "nota": "A RHS recomenda plantar rebentos enraizados ao ar livre apenas após desaparecer o risco de geada. Maio e junho são janelas indicativas: observar as condições efetivas antes de transplantar."
+    },
+    {
+      "id": "aucuba",
+      "campo": "propagacao.estacas",
+      "fonte": "rhs-aucuba",
+      "tipo": "aucuba",
+      "nota": "A RHS especifica estacas semilenhosas no final do verão. A janela foi estreitada para agosto-setembro; outubro mantém-se como margem de início do outono, sem garantia de enraizamento; novembro retirado por não ser a época preferencial."
+    },
+    {
+      "id": "magnolia_grandiflora",
+      "campo": "propagacao.estacas",
+      "fonte": "rhs-magnolia",
+      "tipo": "magnolia",
+      "nota": "A RHS indica estacas semilenhosas no fim do verão/início do outono. Excluído julho do calendário anterior; agosto-setembro mantidos, sujeitando o corte à maturidade do rebento."
+    },
+    {
+      "id": "buganvilia",
+      "campo": "propagacao.estacas",
+      "fonte": "rhs-buganvilia",
+      "tipo": "buganvilia",
+      "nota": "O guia RHS indica estacas semilenhosas com talão no verão; técnica confirmada, mas sem validação do sucesso local ou da facilidade atribuída."
+    }
+  ]
+}

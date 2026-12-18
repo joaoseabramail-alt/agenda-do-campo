@@ -25802,11 +25802,10 @@
     "estacas": {
      "dificuldade": 2,
      "meses": [
-      7,
       8,
       9
      ],
-     "nota": null
+     "nota": "Estacas semilenhosas no fim do verão/início do outono, quando a base do rebento esteja firme; abrigo húmido mas ventilado, sem garantia de pega."
     },
     "sementeira": {
      "dificuldade": 2,
@@ -26198,19 +26197,32 @@
      }
     },
     "propagacao.estacas": {
-     "estado": "provisorio",
+     "estado": "parcial",
      "data_revisao": "2026-12-18",
      "alcance": {
-      "verificado": [],
+      "verificado": [
+       "tecnica"
+      ],
       "por_rever": [
+       "meses",
        "texto"
       ]
      },
-     "fontes": [],
-     "nota": "Método com parâmetros herdados sem validação documental individual de época e dificuldade. Não tomar os meses ou grau de facilidade como garantia.",
+     "fontes": [
+      {
+       "titulo": "RHS — orientação técnica para a cultura ou grupo",
+       "url": "https://www.rhs.org.uk/plants/10699/magnolia-grandiflora/details",
+       "seccao": "Planting / Propagation",
+       "consultado": "2026-12-18",
+       "sustenta": [
+        "tecnica"
+       ]
+      }
+     ],
+     "nota": "A RHS indica estacas semilenhosas no fim do verão/início do outono. Excluído julho do calendário anterior; agosto-setembro mantidos, sujeitando o corte à maturidade do rebento.",
      "adaptacao_local": {
       "estado": "provisoria",
-      "nota": "Sardoura: confirmação local pendente; não generalizar os parâmetros herdados."
+      "nota": "Sardoura: observar geada, humidade do solo e fase do tecido; épocas locais, taxa de pega e condições individuais não confirmadas."
      }
     },
     "propagacao.alporquia": {
@@ -31560,10 +31572,9 @@
      "meses": [
       8,
       9,
-      10,
-      11
+      10
      ],
-     "nota": "Enraíza em 3–6 semanas; hormona facultativa."
+     "nota": "Estacas semilenhosas, preferencialmente no fim do verão; usar rebentos com base firme. A pega e a duração do enraizamento variam."
     },
     "sementeira": {
      "dificuldade": 3,
@@ -31871,19 +31882,32 @@
      }
     },
     "propagacao.estacas": {
-     "estado": "provisorio",
+     "estado": "parcial",
      "data_revisao": "2026-12-18",
      "alcance": {
-      "verificado": [],
+      "verificado": [
+       "tecnica"
+      ],
       "por_rever": [
+       "meses",
        "texto"
       ]
      },
-     "fontes": [],
-     "nota": "Método com parâmetros herdados sem validação documental individual de época e dificuldade. Não tomar os meses ou grau de facilidade como garantia.",
+     "fontes": [
+      {
+       "titulo": "RHS — orientação técnica para a cultura ou grupo",
+       "url": "https://www.rhs.org.uk/plants/aucuba/growing-guide",
+       "seccao": "Planting / Propagation",
+       "consultado": "2026-12-18",
+       "sustenta": [
+        "tecnica"
+       ]
+      }
+     ],
+     "nota": "A RHS especifica estacas semilenhosas no final do verão. A janela foi estreitada para agosto-setembro; outubro mantém-se como margem de início do outono, sem garantia de enraizamento; novembro retirado por não ser a época preferencial.",
      "adaptacao_local": {
       "estado": "provisoria",
-      "nota": "Sardoura: confirmação local pendente; não generalizar os parâmetros herdados."
+      "nota": "Sardoura: observar geada, humidade do solo e fase do tecido; épocas locais, taxa de pega e condições individuais não confirmadas."
      }
     },
     "propagacao.sementeira": {
@@ -32895,7 +32919,7 @@
       7,
       8
      ],
-     "nota": "No verão, use estacas semilenhosas com talão, de rebentos já firmes na base."
+     "nota": "No verão, colher estacas semilenhosas com talão de rebentos firmes na base, e proteger do frio durante o enraizamento."
     },
     "sementeira": {
      "dificuldade": 3,
@@ -33275,19 +33299,32 @@
      }
     },
     "propagacao.estacas": {
-     "estado": "provisorio",
+     "estado": "parcial",
      "data_revisao": "2026-12-18",
      "alcance": {
-      "verificado": [],
+      "verificado": [
+       "tecnica"
+      ],
       "por_rever": [
+       "meses",
        "texto"
       ]
      },
-     "fontes": [],
-     "nota": "Método com parâmetros herdados sem validação documental individual de época e dificuldade. Não tomar os meses ou grau de facilidade como garantia.",
+     "fontes": [
+      {
+       "titulo": "RHS — orientação técnica para a cultura ou grupo",
+       "url": "https://www.rhs.org.uk/plants/bougainvillea/growing-guide",
+       "seccao": "Planting / Propagation",
+       "consultado": "2026-12-18",
+       "sustenta": [
+        "tecnica"
+       ]
+      }
+     ],
+     "nota": "O guia RHS indica estacas semilenhosas com talão no verão; técnica confirmada, mas sem validação do sucesso local ou da facilidade atribuída.",
      "adaptacao_local": {
       "estado": "provisoria",
-      "nota": "Sardoura: confirmação local pendente; não generalizar os parâmetros herdados."
+      "nota": "Sardoura: observar geada, humidade do solo e fase do tecido; épocas locais, taxa de pega e condições individuais não confirmadas."
      }
     },
     "propagacao.alporquia": {
@@ -45972,7 +46009,7 @@
      5,
      6
     ],
-    "o_que": "rebentos"
+    "o_que": "rebentos enraizados; plantar no exterior apenas depois do risco de geada"
    },
    "colheita": [
     9,
@@ -46183,19 +46220,32 @@
      }
     },
     "plantacao": {
-     "estado": "provisorio",
+     "estado": "parcial",
      "data_revisao": "2026-12-18",
      "alcance": {
-      "verificado": [],
+      "verificado": [
+       "tecnica"
+      ],
       "por_rever": [
+       "meses",
        "texto"
       ]
      },
-     "fontes": [],
-     "nota": "Campo presente sem registo documental suficiente; não considerar validado ou não aplicável por ausência de fonte.",
+     "fontes": [
+      {
+       "titulo": "RHS — orientação técnica para a cultura ou grupo",
+       "url": "https://www.rhs.org.uk/plants/9185/ipomoea-batatas/details",
+       "seccao": "Planting / Propagation",
+       "consultado": "2026-12-18",
+       "sustenta": [
+        "tecnica"
+       ]
+      }
+     ],
+     "nota": "A RHS recomenda plantar rebentos enraizados ao ar livre apenas após desaparecer o risco de geada. Maio e junho são janelas indicativas: observar as condições efetivas antes de transplantar.",
      "adaptacao_local": {
       "estado": "provisoria",
-      "nota": "Sardoura: confirmação local pendente; não generalizar os parâmetros herdados."
+      "nota": "Sardoura: observar geada, humidade do solo e fase do tecido; épocas locais, taxa de pega e condições individuais não confirmadas."
      }
     }
    }
@@ -62825,7 +62875,7 @@
      5,
      10
     ],
-    "o_que": "torrão"
+    "o_que": "torrão; adiar se solo encharcado ou gelado; evitar plantação em calor ou seca intensos"
    },
    "adubacao": "Use cobertura orgânica afastada do tronco. Só reforce a adubação se o crescimento ou uma análise indicar necessidade.",
    "rega": "Regue regularmente no verão, deixando escoar o excesso de água.",
@@ -62937,21 +62987,33 @@
      }
     },
     "plantacao": {
-     "estado": "provisorio",
-     "data_revisao": "2026-11-26",
+     "estado": "parcial",
+     "data_revisao": "2026-12-18",
      "alcance": {
-      "verificado": [],
+      "verificado": [
+       "tecnica"
+      ],
       "por_rever": [
        "meses",
-       "tecnica"
+       "texto"
       ]
      },
-     "fontes": [],
+     "fontes": [
+      {
+       "titulo": "RHS — orientação técnica para a cultura ou grupo",
+       "url": "https://www.rhs.org.uk/plants/types/trees/planting-trees-shrubs",
+       "seccao": "Planting / Propagation",
+       "consultado": "2026-12-18",
+       "sustenta": [
+        "tecnica"
+       ]
+      }
+     ],
+     "nota": "O guia RHS de plantação de árvores e arbustos recomenda adiar a operação em solo encharcado ou gelado e evitar calor e seca intensos. Esta condição não valida todos os meses herdados nem a adequação do local ou da espécie.",
      "adaptacao_local": {
       "estado": "provisoria",
-      "nota": "Referência técnica geral; não confirma os meses nem o comportamento desta planta em Sardoura."
-     },
-     "nota": "Meses herdados mantidos apenas com condição explícita de ausência de geada; outubro não é recomendado em sítios frios sem possibilidade de abrigo."
+      "nota": "Sardoura: observar geada, humidade do solo e fase do tecido; épocas locais, taxa de pega e condições individuais não confirmadas."
+     }
     },
     "propagacao.sementeira": {
      "estado": "provisorio",
@@ -63219,7 +63281,7 @@
      10,
      11
     ],
-    "o_que": "torrão"
+    "o_que": "torrão; adiar se solo encharcado ou gelado; evitar plantação em calor ou seca intensos"
    },
    "adubacao": "Use cobertura orgânica afastada do tronco. Só reforce a adubação se o crescimento ou uma análise indicar necessidade.",
    "rega": "Regue em períodos secos durante a instalação. Depois, só em secas prolongadas.",
@@ -63313,21 +63375,33 @@
      "nota": "Março–abril e dificuldade 3 mantêm-se por confirmar; não certificar fidelidade varietal da descendência."
     },
     "plantacao": {
-     "estado": "provisorio",
-     "data_revisao": "2026-11-26",
+     "estado": "parcial",
+     "data_revisao": "2026-12-18",
      "alcance": {
-      "verificado": [],
+      "verificado": [
+       "tecnica"
+      ],
       "por_rever": [
        "meses",
-       "tecnica"
+       "texto"
       ]
      },
-     "fontes": [],
+     "fontes": [
+      {
+       "titulo": "RHS — orientação técnica para a cultura ou grupo",
+       "url": "https://www.rhs.org.uk/plants/types/trees/planting-trees-shrubs",
+       "seccao": "Planting / Propagation",
+       "consultado": "2026-12-18",
+       "sustenta": [
+        "tecnica"
+       ]
+      }
+     ],
+     "nota": "O guia RHS de plantação de árvores e arbustos recomenda adiar a operação em solo encharcado ou gelado e evitar calor e seca intensos. Esta condição não valida todos os meses herdados nem a adequação do local ou da espécie.",
      "adaptacao_local": {
       "estado": "provisoria",
-      "nota": "Referência técnica geral; não confirma os meses nem o comportamento desta planta em Sardoura."
-     },
-     "nota": "Mantém março–abril e outubro–novembro; o calendário local não foi validado."
+      "nota": "Sardoura: observar geada, humidade do solo e fase do tecido; épocas locais, taxa de pega e condições individuais não confirmadas."
+     }
     },
     "poda": {
      "estado": "parcial",
@@ -64019,7 +64093,7 @@
      10,
      11
     ],
-    "o_que": "torrão"
+    "o_que": "torrão; adiar se solo encharcado ou gelado; evitar plantação em calor ou seca intensos"
    },
    "adubacao": "Use cobertura orgânica afastada do tronco. Só reforce a adubação se o crescimento ou uma análise indicar necessidade.",
    "rega": "Regue em períodos secos, sobretudo nos primeiros anos; não tolera secura prolongada.",
@@ -64157,21 +64231,33 @@
      }
     },
     "plantacao": {
-     "estado": "provisorio",
-     "data_revisao": "2026-11-26",
+     "estado": "parcial",
+     "data_revisao": "2026-12-18",
      "alcance": {
-      "verificado": [],
+      "verificado": [
+       "tecnica"
+      ],
       "por_rever": [
        "meses",
-       "tecnica"
+       "texto"
       ]
      },
-     "fontes": [],
+     "fontes": [
+      {
+       "titulo": "RHS — orientação técnica para a cultura ou grupo",
+       "url": "https://www.rhs.org.uk/plants/types/trees/planting-trees-shrubs",
+       "seccao": "Planting / Propagation",
+       "consultado": "2026-12-18",
+       "sustenta": [
+        "tecnica"
+       ]
+      }
+     ],
+     "nota": "O guia RHS de plantação de árvores e arbustos recomenda adiar a operação em solo encharcado ou gelado e evitar calor e seca intensos. Esta condição não valida todos os meses herdados nem a adequação do local ou da espécie.",
      "adaptacao_local": {
       "estado": "provisoria",
-      "nota": "Referência técnica geral; não confirma os meses nem o comportamento desta planta em Sardoura."
-     },
-     "nota": "Mantém março–abril e outubro–novembro, sem validação local."
+      "nota": "Sardoura: observar geada, humidade do solo e fase do tecido; épocas locais, taxa de pega e condições individuais não confirmadas."
+     }
     },
     "resistencia_geada": {
      "estado": "confirmado",
@@ -64389,7 +64475,7 @@
      10,
      11
     ],
-    "o_que": "torrão"
+    "o_que": "torrão; adiar se solo encharcado ou gelado; evitar plantação em calor ou seca intensos"
    },
    "adubacao": "Use cobertura orgânica afastada do tronco. Só reforce a adubação se o crescimento ou uma análise indicar necessidade.",
    "rega": "Regue durante a instalação; depois de estabelecido tolera bem a secura.",
@@ -64511,21 +64597,33 @@
      }
     },
     "plantacao": {
-     "estado": "provisorio",
-     "data_revisao": "2026-11-26",
+     "estado": "parcial",
+     "data_revisao": "2026-12-18",
      "alcance": {
-      "verificado": [],
+      "verificado": [
+       "tecnica"
+      ],
       "por_rever": [
        "meses",
-       "tecnica"
+       "texto"
       ]
      },
-     "fontes": [],
+     "fontes": [
+      {
+       "titulo": "RHS — orientação técnica para a cultura ou grupo",
+       "url": "https://www.rhs.org.uk/plants/types/trees/planting-trees-shrubs",
+       "seccao": "Planting / Propagation",
+       "consultado": "2026-12-18",
+       "sustenta": [
+        "tecnica"
+       ]
+      }
+     ],
+     "nota": "O guia RHS de plantação de árvores e arbustos recomenda adiar a operação em solo encharcado ou gelado e evitar calor e seca intensos. Esta condição não valida todos os meses herdados nem a adequação do local ou da espécie.",
      "adaptacao_local": {
       "estado": "provisoria",
-      "nota": "Referência técnica geral; não confirma os meses nem o comportamento desta planta em Sardoura."
-     },
-     "nota": "Mantém março–abril e outubro–novembro, sem validação local."
+      "nota": "Sardoura: observar geada, humidade do solo e fase do tecido; épocas locais, taxa de pega e condições individuais não confirmadas."
+     }
     },
     "toxicidade": {
      "estado": "provisorio",
@@ -64777,7 +64875,7 @@
      2,
      3
     ],
-    "o_que": "raiz nua ou torrão"
+    "o_que": "raiz nua ou torrão; adiar se solo encharcado ou gelado; evitar plantação em calor ou seca intensos"
    },
    "colheita": [
     7,
@@ -64984,17 +65082,33 @@
      "nota": "Julho–agosto não foi confirmado em Sardoura; algumas cultivares ornamentais dão pouco ou nenhum fruto."
     },
     "plantacao": {
-     "estado": "provisorio",
-     "data_revisao": "2026-12-10",
+     "estado": "parcial",
+     "data_revisao": "2026-12-18",
      "alcance": {
-      "verificado": [],
+      "verificado": [
+       "tecnica"
+      ],
       "por_rever": [
        "meses",
-       "tecnica"
+       "texto"
       ]
      },
-     "fontes": [],
-     "nota": "Novembro–março mantido para plantas em repouso; não plantar em solo gelado ou encharcado. Falta validação da janela local."
+     "fontes": [
+      {
+       "titulo": "RHS — orientação técnica para a cultura ou grupo",
+       "url": "https://www.rhs.org.uk/plants/types/trees/planting-trees-shrubs",
+       "seccao": "Planting / Propagation",
+       "consultado": "2026-12-18",
+       "sustenta": [
+        "tecnica"
+       ]
+      }
+     ],
+     "nota": "O guia RHS de plantação de árvores e arbustos recomenda adiar a operação em solo encharcado ou gelado e evitar calor e seca intensos. Esta condição não valida todos os meses herdados nem a adequação do local ou da espécie.",
+     "adaptacao_local": {
+      "estado": "provisoria",
+      "nota": "Sardoura: observar geada, humidade do solo e fase do tecido; épocas locais, taxa de pega e condições individuais não confirmadas."
+     }
     },
     "floracao": {
      "estado": "parcial",
@@ -65555,7 +65669,7 @@
      10,
      11
     ],
-    "o_que": "torrão"
+    "o_que": "torrão; adiar se solo encharcado ou gelado; evitar plantação em calor ou seca intensos"
    },
    "adubacao": "Use cobertura orgânica afastada do tronco. Só reforce a adubação se o crescimento ou uma análise indicar necessidade.",
    "rega": "Regue em períodos secos durante a instalação. Depois, só em secas prolongadas.",
@@ -65737,17 +65851,33 @@
      "nota": "False refere-se à ausência da espécie no anexo II consultado, não à ausência de comportamento invasor noutros países."
     },
     "plantacao": {
-     "estado": "provisorio",
-     "data_revisao": "2026-12-10",
+     "estado": "parcial",
+     "data_revisao": "2026-12-18",
      "alcance": {
-      "verificado": [],
+      "verificado": [
+       "tecnica"
+      ],
       "por_rever": [
        "meses",
-       "tecnica"
+       "texto"
       ]
      },
-     "fontes": [],
-     "nota": "Mantém março–abril e outubro–novembro; falta validação dos meses para Sardoura."
+     "fontes": [
+      {
+       "titulo": "RHS — orientação técnica para a cultura ou grupo",
+       "url": "https://www.rhs.org.uk/plants/types/trees/planting-trees-shrubs",
+       "seccao": "Planting / Propagation",
+       "consultado": "2026-12-18",
+       "sustenta": [
+        "tecnica"
+       ]
+      }
+     ],
+     "nota": "O guia RHS de plantação de árvores e arbustos recomenda adiar a operação em solo encharcado ou gelado e evitar calor e seca intensos. Esta condição não valida todos os meses herdados nem a adequação do local ou da espécie.",
+     "adaptacao_local": {
+      "estado": "provisoria",
+      "nota": "Sardoura: observar geada, humidade do solo e fase do tecido; épocas locais, taxa de pega e condições individuais não confirmadas."
+     }
     },
     "floracao": {
      "estado": "parcial",
@@ -65987,7 +66117,7 @@
      2,
      3
     ],
-    "o_que": "raiz nua ou torrão"
+    "o_que": "raiz nua ou torrão; adiar se solo encharcado ou gelado; evitar plantação em calor ou seca intensos"
    },
    "colheita": [
     7,
@@ -66236,17 +66366,33 @@
      "nota": "Lycium barbarum não consta do anexo II consultado. Não confundir estatuto legal com capacidade de se espalhar por sementes e rebentos."
     },
     "plantacao": {
-     "estado": "provisorio",
-     "data_revisao": "2026-12-10",
+     "estado": "parcial",
+     "data_revisao": "2026-12-18",
      "alcance": {
-      "verificado": [],
+      "verificado": [
+       "tecnica"
+      ],
       "por_rever": [
        "meses",
-       "tecnica"
+       "texto"
       ]
      },
-     "fontes": [],
-     "nota": "Mantém novembro–março no repouso. As fontes estrangeiras usam janelas diferentes e distinguem plantas estabelecidas de mudas jovens; não valida o calendário local."
+     "fontes": [
+      {
+       "titulo": "RHS — orientação técnica para a cultura ou grupo",
+       "url": "https://www.rhs.org.uk/plants/types/trees/planting-trees-shrubs",
+       "seccao": "Planting / Propagation",
+       "consultado": "2026-12-18",
+       "sustenta": [
+        "tecnica"
+       ]
+      }
+     ],
+     "nota": "O guia RHS de plantação de árvores e arbustos recomenda adiar a operação em solo encharcado ou gelado e evitar calor e seca intensos. Esta condição não valida todos os meses herdados nem a adequação do local ou da espécie.",
+     "adaptacao_local": {
+      "estado": "provisoria",
+      "nota": "Sardoura: observar geada, humidade do solo e fase do tecido; épocas locais, taxa de pega e condições individuais não confirmadas."
+     }
     },
     "floracao": {
      "estado": "parcial",
