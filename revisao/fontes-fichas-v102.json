@@ -1,0 +1,392 @@
+{
+  "versao": "v102",
+  "base": "35f5b70",
+  "data": "2026-12-18",
+  "nota": "Fontes verificadas para riscos delimitados e técnicas de poda. Sem alterações aos valores das fichas.",
+  "registos": [
+    {
+      "id": "alho",
+      "campo": "toxicidade",
+      "fonte": {
+        "titulo": "RHS — Allium sativum",
+        "url": "https://www.rhs.org.uk/prevention-protection/potentially-harmful-garden-plants",
+        "seccao": "Allium sativum",
+        "consultado": "2026-12-18",
+        "sustenta": [
+          "identificacao"
+        ]
+      },
+      "verificado": "A RHS identifica potencial irritante/alergénico cutâneo no alho, não toxicidade da parte alimentar normalmente consumida.",
+      "alcance": "risco_especifico",
+      "por_rever": "outros órgãos, dose, espécies animais e valor do campo toxicidade"
+    },
+    {
+      "id": "figueira",
+      "campo": "toxicidade",
+      "fonte": {
+        "titulo": "RHS — Ficus carica",
+        "url": "https://www.rhs.org.uk/prevention-protection/potentially-harmful-garden-plants",
+        "seccao": "Ficus carica",
+        "consultado": "2026-12-18",
+        "sustenta": [
+          "identificacao"
+        ]
+      },
+      "verificado": "A RHS assinala fototoxicidade por contacto com a figueira seguida de exposição solar; o fruto maduro não é classificado aqui como perigoso.",
+      "alcance": "risco_especifico",
+      "por_rever": "outros órgãos, dose, espécies animais e valor do campo toxicidade"
+    },
+    {
+      "id": "crisantemo",
+      "campo": "toxicidade",
+      "fonte": {
+        "titulo": "RHS — Chrysanthemum",
+        "url": "https://www.rhs.org.uk/prevention-protection/potentially-harmful-garden-plants",
+        "seccao": "Chrysanthemum",
+        "consultado": "2026-12-18",
+        "sustenta": [
+          "identificacao"
+        ]
+      },
+      "verificado": "A RHS identifica risco de alergia cutânea por contacto com crisantemos.",
+      "alcance": "risco_especifico",
+      "por_rever": "outros órgãos, dose, espécies animais e valor do campo toxicidade"
+    },
+    {
+      "id": "alecrim",
+      "campo": "toxicidade",
+      "fonte": {
+        "titulo": "RHS — Salvia rosmarinus",
+        "url": "https://www.rhs.org.uk/prevention-protection/potentially-harmful-garden-plants",
+        "seccao": "Salvia rosmarinus",
+        "consultado": "2026-12-18",
+        "sustenta": [
+          "identificacao"
+        ]
+      },
+      "verificado": "A RHS identifica possível alergia cutânea ao alecrim; não implica que a erva culinária seja tóxica ao consumo habitual.",
+      "alcance": "risco_especifico",
+      "por_rever": "outros órgãos, dose, espécies animais e valor do campo toxicidade"
+    },
+    {
+      "id": "limoeiro",
+      "campo": "toxicidade",
+      "fonte": {
+        "titulo": "RHS — Citrus — lemon",
+        "url": "https://www.rhs.org.uk/prevention-protection/potentially-harmful-garden-plants",
+        "seccao": "Citrus — lemon",
+        "consultado": "2026-12-18",
+        "sustenta": [
+          "identificacao"
+        ]
+      },
+      "verificado": "A RHS identifica risco de reação na pele exposta ao sol após contacto com citrinos como o limão; não é avaliação global de comestibilidade.",
+      "alcance": "risco_especifico",
+      "por_rever": "outros órgãos, dose, espécies animais e valor do campo toxicidade"
+    },
+    {
+      "id": "abobora",
+      "campo": "toxicidade",
+      "fonte": {
+        "titulo": "RHS — Cucurbita (edible varieties)",
+        "url": "https://www.rhs.org.uk/prevention-protection/potentially-harmful-garden-plants",
+        "seccao": "Cucurbita (edible varieties)",
+        "consultado": "2026-12-18",
+        "sustenta": [
+          "identificacao"
+        ]
+      },
+      "verificado": "A RHS recomenda não consumir frutos de cucurbitáceas alimentares que apresentem sabor amargo anormal; não confundir com a abóbora alimentar normal.",
+      "alcance": "risco_especifico",
+      "por_rever": "outros órgãos, dose, espécies animais e valor do campo toxicidade"
+    },
+    {
+      "id": "curgete",
+      "campo": "toxicidade",
+      "fonte": {
+        "titulo": "RHS — Cucurbita (edible varieties)",
+        "url": "https://www.rhs.org.uk/prevention-protection/potentially-harmful-garden-plants",
+        "seccao": "Cucurbita (edible varieties)",
+        "consultado": "2026-12-18",
+        "sustenta": [
+          "identificacao"
+        ]
+      },
+      "verificado": "A RHS recomenda não consumir curgetes que apresentem sabor amargo anormal; a recomendação é específica a essa condição.",
+      "alcance": "risco_especifico",
+      "por_rever": "outros órgãos, dose, espécies animais e valor do campo toxicidade"
+    },
+    {
+      "id": "batata",
+      "campo": "toxicidade",
+      "fonte": {
+        "titulo": "RHS — Solanum tuberosum",
+        "url": "https://www.rhs.org.uk/prevention-protection/potentially-harmful-garden-plants",
+        "seccao": "Solanum tuberosum",
+        "consultado": "2026-12-18",
+        "sustenta": [
+          "identificacao"
+        ]
+      },
+      "verificado": "A RHS alerta para partes da batateira que não são a batata alimentar; os tubérculos adequados ao consumo são uma exceção, não uma declaração de segurança da planta inteira.",
+      "alcance": "risco_especifico",
+      "por_rever": "outros órgãos, dose, espécies animais e valor do campo toxicidade"
+    },
+    {
+      "id": "feijao",
+      "campo": "toxicidade",
+      "fonte": {
+        "titulo": "RHS — Phaseolus",
+        "url": "https://www.rhs.org.uk/prevention-protection/potentially-harmful-garden-plants",
+        "seccao": "Phaseolus",
+        "consultado": "2026-12-18",
+        "sustenta": [
+          "identificacao"
+        ]
+      },
+      "verificado": "A RHS considera prejudiciais vagens/grãos crus de feijão; deve assegurar-se confeção adequada.",
+      "alcance": "risco_especifico",
+      "por_rever": "outros órgãos, dose, espécies animais e valor do campo toxicidade"
+    },
+    {
+      "id": "damasqueiro",
+      "campo": "toxicidade",
+      "fonte": {
+        "titulo": "RHS — Prunus armeniaca — Potentially harmful",
+        "url": "https://www.rhs.org.uk/plants/13949/prunus-armeniaca/details",
+        "seccao": "Prunus armeniaca — Potentially harmful",
+        "consultado": "2026-12-18",
+        "sustenta": [
+          "identificacao"
+        ]
+      },
+      "verificado": "A RHS identifica perigo na ingestão da amêndoa do caroço do damasco; a polpa do fruto é comestível.",
+      "alcance": "risco_especifico",
+      "por_rever": "outras partes e risco para animais"
+    },
+    {
+      "id": "nogueira",
+      "campo": "poda",
+      "fonte": {
+        "titulo": "RHS — Walnuts — Pruning and training",
+        "url": "https://www.rhs.org.uk/nuts/walnuts",
+        "seccao": "Walnuts — Pruning and training",
+        "consultado": "2026-12-18",
+        "sustenta": [
+          "tecnica"
+        ]
+      },
+      "verificado": "A RHS recomenda retirar apenas ramos mortos/cruzados, se necessário, entre meados do verão e início do outono.",
+      "alcance": "tecnica",
+      "por_rever": "meses locais, intensidade e adequação à planta"
+    },
+    {
+      "id": "tomilho",
+      "campo": "poda",
+      "fonte": {
+        "titulo": "RHS — How to grow thyme — care",
+        "url": "https://www.rhs.org.uk/herbs/thyme/grow-your-own",
+        "seccao": "How to grow thyme — care",
+        "consultado": "2026-12-18",
+        "sustenta": [
+          "tecnica"
+        ]
+      },
+      "verificado": "A RHS recomenda aparar ligeiramente o tomilho após a floração para o manter compacto.",
+      "alcance": "tecnica",
+      "por_rever": "meses locais, intensidade e adequação à planta"
+    },
+    {
+      "id": "manjericao",
+      "campo": "poda",
+      "fonte": {
+        "titulo": "RHS — How to grow basil — care",
+        "url": "https://www.rhs.org.uk/herbs/basil/grow-your-own",
+        "seccao": "How to grow basil — care",
+        "consultado": "2026-12-18",
+        "sustenta": [
+          "tecnica"
+        ]
+      },
+      "verificado": "A RHS aconselha despontar para estimular ramificação e retardar a floração; o procedimento depende da fase de crescimento.",
+      "alcance": "tecnica",
+      "por_rever": "meses locais, intensidade e adequação à planta"
+    },
+    {
+      "id": "azalea",
+      "campo": "poda",
+      "fonte": {
+        "titulo": "RHS — Light pruning — azaleas",
+        "url": "https://www.rhs.org.uk/plants/types/trees/trees-shrubs-light-pruning",
+        "seccao": "Light pruning — azaleas",
+        "consultado": "2026-12-18",
+        "sustenta": [
+          "tecnica"
+        ]
+      },
+      "verificado": "A RHS recomenda poda ligeira das azáleas caducifólias após a floração; o tipo de azálea cultivado deve ser identificado.",
+      "alcance": "tecnica",
+      "por_rever": "meses locais, intensidade e adequação à planta"
+    },
+    {
+      "id": "camelia",
+      "campo": "poda",
+      "fonte": {
+        "titulo": "RHS — How to grow camellias — pruning",
+        "url": "https://www.rhs.org.uk/plants/camellia/growing-guide",
+        "seccao": "How to grow camellias — pruning",
+        "consultado": "2026-12-18",
+        "sustenta": [
+          "tecnica"
+        ]
+      },
+      "verificado": "A RHS situa a poda da camélia, quando necessária, após a floração e prefere intervenções ligeiras.",
+      "alcance": "tecnica",
+      "por_rever": "meses locais, intensidade e adequação à planta"
+    },
+    {
+      "id": "forsitia",
+      "campo": "poda",
+      "fonte": {
+        "titulo": "RHS — How to grow forsythia — pruning",
+        "url": "https://www.rhs.org.uk/plants/forsythia/growing-guide",
+        "seccao": "How to grow forsythia — pruning",
+        "consultado": "2026-12-18",
+        "sustenta": [
+          "tecnica"
+        ]
+      },
+      "verificado": "A RHS recomenda podar a forsítia após a floração, removendo ramos envelhecidos.",
+      "alcance": "tecnica",
+      "por_rever": "meses locais, intensidade e adequação à planta"
+    },
+    {
+      "id": "jasmim",
+      "campo": "poda",
+      "fonte": {
+        "titulo": "RHS — How to grow jasmine — pruning",
+        "url": "https://www.rhs.org.uk/plants/jasmine/growing-guide",
+        "seccao": "How to grow jasmine — pruning",
+        "consultado": "2026-12-18",
+        "sustenta": [
+          "tecnica"
+        ]
+      },
+      "verificado": "A RHS situa a poda do jasmim comum após a floração, no fim do verão/início do outono.",
+      "alcance": "tecnica",
+      "por_rever": "meses locais, intensidade e adequação à planta"
+    },
+    {
+      "id": "lilas",
+      "campo": "poda",
+      "fonte": {
+        "titulo": "RHS — Light pruning — Syringa",
+        "url": "https://www.rhs.org.uk/plants/types/trees/trees-shrubs-light-pruning",
+        "seccao": "Light pruning — Syringa",
+        "consultado": "2026-12-18",
+        "sustenta": [
+          "tecnica"
+        ]
+      },
+      "verificado": "A RHS recomenda podar a lilás após a floração, evitando perder botões florais.",
+      "alcance": "tecnica",
+      "por_rever": "meses locais, intensidade e adequação à planta"
+    },
+    {
+      "id": "folhado",
+      "campo": "poda",
+      "fonte": {
+        "titulo": "RHS — How to grow viburnum — pruning",
+        "url": "https://www.rhs.org.uk/plants/viburnum/growing-guide",
+        "seccao": "How to grow viburnum — pruning",
+        "consultado": "2026-12-18",
+        "sustenta": [
+          "tecnica"
+        ]
+      },
+      "verificado": "A RHS aconselha poda leve do Viburnum tinus após floração para gerir tamanho e forma.",
+      "alcance": "tecnica",
+      "por_rever": "meses locais, intensidade e adequação à planta"
+    },
+    {
+      "id": "buxo",
+      "campo": "poda",
+      "fonte": {
+        "titulo": "RHS — Buxus sempervirens — pruning",
+        "url": "https://www.rhs.org.uk/plants/2579/buxus-sempervirens/details",
+        "seccao": "Buxus sempervirens — pruning",
+        "consultado": "2026-12-18",
+        "sustenta": [
+          "tecnica"
+        ]
+      },
+      "verificado": "A RHS refere cortes de forma do buxo durante o verão; frequência e intensidade dependem da condução e meteorologia.",
+      "alcance": "tecnica",
+      "por_rever": "meses locais, intensidade e adequação à planta"
+    },
+    {
+      "id": "cerejeira_japao",
+      "campo": "poda",
+      "fonte": {
+        "titulo": "RHS — Prunus serrulata — pruning",
+        "url": "https://www.rhs.org.uk/plants/14026/prunus-serrulata-d/details",
+        "seccao": "Prunus serrulata — pruning",
+        "consultado": "2026-12-18",
+        "sustenta": [
+          "tecnica"
+        ]
+      },
+      "verificado": "A RHS recomenda que a poda necessária seja feita preferencialmente no verão, para reduzir o risco de doença da folha prateada.",
+      "alcance": "tecnica",
+      "por_rever": "meses locais, intensidade e adequação à planta"
+    },
+    {
+      "id": "vidoeiro",
+      "campo": "poda",
+      "fonte": {
+        "titulo": "RHS — Light pruning — Betula",
+        "url": "https://www.rhs.org.uk/plants/types/trees/trees-shrubs-light-pruning",
+        "seccao": "Light pruning — Betula",
+        "consultado": "2026-12-18",
+        "sustenta": [
+          "tecnica"
+        ]
+      },
+      "verificado": "A RHS alerta para perda de seiva por cortes no fim do inverno; prefere poda no fim do verão/início do outono.",
+      "alcance": "tecnica",
+      "por_rever": "meses locais, intensidade e adequação à planta"
+    },
+    {
+      "id": "azereiro",
+      "campo": "poda",
+      "fonte": {
+        "titulo": "RHS — Evergreen pruning — Prunus lusitanica",
+        "url": "https://www.rhs.org.uk/plants/types/shrubs/evergreen-pruning-guide",
+        "seccao": "Evergreen pruning — Prunus lusitanica",
+        "consultado": "2026-12-18",
+        "sustenta": [
+          "tecnica"
+        ]
+      },
+      "verificado": "A RHS inclui o azereiro entre os arbustos persistentes que toleram poda de manutenção e formação; meses dependem da finalidade.",
+      "alcance": "tecnica",
+      "por_rever": "meses locais, intensidade e adequação à planta"
+    },
+    {
+      "id": "louro_cerejo",
+      "campo": "poda",
+      "fonte": {
+        "titulo": "RHS — Evergreen pruning — Prunus laurocerasus",
+        "url": "https://www.rhs.org.uk/plants/types/shrubs/evergreen-pruning-guide",
+        "seccao": "Evergreen pruning — Prunus laurocerasus",
+        "consultado": "2026-12-18",
+        "sustenta": [
+          "tecnica"
+        ]
+      },
+      "verificado": "A RHS inclui o louro-cerejo entre as sebes persistentes passíveis de poda de forma; verificar ninhos antes de intervir.",
+      "alcance": "tecnica",
+      "por_rever": "meses locais, intensidade e adequação à planta"
+    }
+  ]
+}

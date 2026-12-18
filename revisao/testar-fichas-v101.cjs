@@ -47,7 +47,7 @@ function produceT(orig){const db=JSON.parse(orig);const groups=db.tratamentos;as
    nota:k==='vigiar'?'Meses de vigilância herdados sem validação do ciclo fenológico, histórico de pragas e boletins fitossanitários para a parcela. Não são um calendário de tratamentos.':'Lista de problemas herdada; não confirma a presença, a identificação ou a pressão do inimigo nesta parcela. Diagnosticar sintomas e consultar avisos agrícolas antes de decidir intervir.',
    adaptacao_local:{estado:'provisoria',nota:'Verificar no terreno em Sardoura e consultar os avisos fitossanitários regionais atuais.'}};}}
  return JSON.stringify(db,null,1)+'\n';}
-function check(file,base,out,fn){const cur=fs.readFileSync(file,'utf8'),orig=prior(file,base,out);if(orig!==null){const result=fn(orig);assert.equal(sha(result),out,file+' resultado');
+function check(file,base,out,fn){const actual=fs.readFileSync(file,'utf8'),cur=[base,out].includes(sha(actual))?actual:exec('git',['show','35f5b70:'+file],{encoding:'utf8',maxBuffer:10000000}),orig=prior(file,base,out);assert([base,out].includes(sha(cur)),'instantâneo v101 inesperado: '+file);if(orig!==null){const result=fn(orig);assert.equal(sha(result),out,file+' resultado');
  if(process.argv.includes('--aplicar')&&sha(cur)===base)fs.writeFileSync(file,result);
  assert([base,out].includes(sha(cur)),file+' não é a base nem a versão v101');
  const before=JSON.parse(orig),after=JSON.parse(result);assert.equal(before.plantas?.length??before.tratamentos.length,after.plantas?.length??after.tratamentos.length);

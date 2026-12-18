@@ -3873,19 +3873,31 @@
      }
     },
     "toxicidade": {
-     "estado": "provisorio",
+     "estado": "parcial",
      "data_revisao": "2026-12-18",
      "alcance": {
-      "verificado": [],
+      "verificado": [
+       "identificacao"
+      ],
       "por_rever": [
        "texto"
       ]
      },
-     "fontes": [],
-     "nota": "Campo sem avaliação documentada de toxicidade. Um valor nulo NÃO significa que a planta seja inofensiva. Verificar órgão vegetal, ingestão/contacto e risco para crianças e animais antes de qualquer uso.",
+     "fontes": [
+      {
+       "titulo": "RHS — Citrus — lemon",
+       "url": "https://www.rhs.org.uk/prevention-protection/potentially-harmful-garden-plants",
+       "seccao": "Citrus — lemon",
+       "consultado": "2026-12-18",
+       "sustenta": [
+        "identificacao"
+       ]
+      }
+     ],
+     "nota": "A RHS identifica risco de reação na pele exposta ao sol após contacto com citrinos como o limão; não é avaliação global de comestibilidade. Por verificar: outros órgãos, dose, espécies animais e valor do campo toxicidade. Validação apenas do risco ou técnica específica indicada pela fonte; o conteúdo operativo e a época da ficha não foram revalidados.",
      "adaptacao_local": {
       "estado": "provisoria",
-      "nota": "Sem validação documental e observação datada na parcela de Santa Maria de Sardoura."
+      "nota": "Não há observação datada em Sardoura que valide a janela ou decisão prática. Confirmar no terreno."
      }
     },
     "autoctone": {
@@ -4810,19 +4822,31 @@
      }
     },
     "toxicidade": {
-     "estado": "provisorio",
+     "estado": "parcial",
      "data_revisao": "2026-12-18",
      "alcance": {
-      "verificado": [],
+      "verificado": [
+       "identificacao"
+      ],
       "por_rever": [
        "texto"
       ]
      },
-     "fontes": [],
-     "nota": "Campo sem avaliação documentada de toxicidade. Um valor nulo NÃO significa que a planta seja inofensiva. Verificar órgão vegetal, ingestão/contacto e risco para crianças e animais antes de qualquer uso.",
+     "fontes": [
+      {
+       "titulo": "RHS — Prunus armeniaca — Potentially harmful",
+       "url": "https://www.rhs.org.uk/plants/13949/prunus-armeniaca/details",
+       "seccao": "Prunus armeniaca — Potentially harmful",
+       "consultado": "2026-12-18",
+       "sustenta": [
+        "identificacao"
+       ]
+      }
+     ],
+     "nota": "A RHS identifica perigo na ingestão da amêndoa do caroço do damasco; a polpa do fruto é comestível. Por verificar: outras partes e risco para animais. Validação apenas do risco ou técnica específica indicada pela fonte; o conteúdo operativo e a época da ficha não foram revalidados.",
      "adaptacao_local": {
       "estado": "provisoria",
-      "nota": "Sem validação documental e observação datada na parcela de Santa Maria de Sardoura."
+      "nota": "Não há observação datada em Sardoura que valide a janela ou decisão prática. Confirmar no terreno."
      }
     },
     "autoctone": {
@@ -6224,19 +6248,31 @@
      "nota": "Estatuto ao nível da espécie na Flora-On; não prova identidade nem proveniência de exemplares cultivados. Flora-On classifica como autóctone (apófito); a presença naturalizada ou cultivada não prova proveniência local."
     },
     "toxicidade": {
-     "estado": "provisorio",
+     "estado": "parcial",
      "data_revisao": "2026-12-18",
      "alcance": {
-      "verificado": [],
+      "verificado": [
+       "identificacao"
+      ],
       "por_rever": [
        "texto"
       ]
      },
-     "fontes": [],
-     "nota": "Campo sem avaliação documentada de toxicidade. Um valor nulo NÃO significa que a planta seja inofensiva. Verificar órgão vegetal, ingestão/contacto e risco para crianças e animais antes de qualquer uso.",
+     "fontes": [
+      {
+       "titulo": "RHS — Ficus carica",
+       "url": "https://www.rhs.org.uk/prevention-protection/potentially-harmful-garden-plants",
+       "seccao": "Ficus carica",
+       "consultado": "2026-12-18",
+       "sustenta": [
+        "identificacao"
+       ]
+      }
+     ],
+     "nota": "A RHS assinala fototoxicidade por contacto com a figueira seguida de exposição solar; o fruto maduro não é classificado aqui como perigoso. Por verificar: outros órgãos, dose, espécies animais e valor do campo toxicidade. Validação apenas do risco ou técnica específica indicada pela fonte; o conteúdo operativo e a época da ficha não foram revalidados.",
      "adaptacao_local": {
       "estado": "provisoria",
-      "nota": "Sem validação documental e observação datada na parcela de Santa Maria de Sardoura."
+      "nota": "Não há observação datada em Sardoura que valide a janela ou decisão prática. Confirmar no terreno."
      }
     }
    }
@@ -8895,20 +8931,31 @@
      "nota": "Estatuto herdado mantido, mas ainda não demonstrado ao nível taxonómico indicado na ficha. Flora-On distingue espécies autóctones de naturalizadas; consultar a ficha taxonómica antes de usar este campo para decidir plantações ou enquadramento legal."
     },
     "poda": {
-     "estado": "provisorio",
+     "estado": "parcial",
      "data_revisao": "2026-12-18",
      "alcance": {
-      "verificado": [],
-      "por_rever": [
-       "meses",
+      "verificado": [
        "tecnica"
+      ],
+      "por_rever": [
+       "meses"
       ]
      },
-     "fontes": [],
-     "nota": "Poda ainda sem validação bibliográfica específica; a espécie, a forma de condução, o estado vegetativo e o tempo seco devem determinar a intervenção. Não executar só por surgir no calendário.",
+     "fontes": [
+      {
+       "titulo": "RHS — Walnuts — Pruning and training",
+       "url": "https://www.rhs.org.uk/nuts/walnuts",
+       "seccao": "Walnuts — Pruning and training",
+       "consultado": "2026-12-18",
+       "sustenta": [
+        "tecnica"
+       ]
+      }
+     ],
+     "nota": "A RHS recomenda retirar apenas ramos mortos/cruzados, se necessário, entre meados do verão e início do outono. Por verificar: meses locais, intensidade e adequação à planta. Validação apenas do risco ou técnica específica indicada pela fonte; o conteúdo operativo e a época da ficha não foram revalidados.",
      "adaptacao_local": {
       "estado": "provisoria",
-      "nota": "Sem validação documental e observação datada na parcela de Santa Maria de Sardoura."
+      "nota": "Não há observação datada em Sardoura que valide a janela ou decisão prática. Confirmar no terreno."
      }
     },
     "toxicidade": {
@@ -14846,19 +14893,31 @@
      }
     },
     "toxicidade": {
-     "estado": "provisorio",
+     "estado": "parcial",
      "data_revisao": "2026-12-18",
      "alcance": {
-      "verificado": [],
+      "verificado": [
+       "identificacao"
+      ],
       "por_rever": [
        "texto"
       ]
      },
-     "fontes": [],
-     "nota": "Campo sem avaliação documentada de toxicidade. Um valor nulo NÃO significa que a planta seja inofensiva. Verificar órgão vegetal, ingestão/contacto e risco para crianças e animais antes de qualquer uso.",
+     "fontes": [
+      {
+       "titulo": "RHS — Salvia rosmarinus",
+       "url": "https://www.rhs.org.uk/prevention-protection/potentially-harmful-garden-plants",
+       "seccao": "Salvia rosmarinus",
+       "consultado": "2026-12-18",
+       "sustenta": [
+        "identificacao"
+       ]
+      }
+     ],
+     "nota": "A RHS identifica possível alergia cutânea ao alecrim; não implica que a erva culinária seja tóxica ao consumo habitual. Por verificar: outros órgãos, dose, espécies animais e valor do campo toxicidade. Validação apenas do risco ou técnica específica indicada pela fonte; o conteúdo operativo e a época da ficha não foram revalidados.",
      "adaptacao_local": {
       "estado": "provisoria",
-      "nota": "Sem validação documental e observação datada na parcela de Santa Maria de Sardoura."
+      "nota": "Não há observação datada em Sardoura que valide a janela ou decisão prática. Confirmar no terreno."
      }
     }
    }
@@ -16138,20 +16197,31 @@
      "nota": "A fonte é uma orientação para o grupo, não uma prescrição de dose para esta espécie. Mantêm-se por validar a necessidade, a dose e a análise de solo da parcela."
     },
     "poda": {
-     "estado": "provisorio",
+     "estado": "parcial",
      "data_revisao": "2026-12-18",
      "alcance": {
-      "verificado": [],
-      "por_rever": [
-       "meses",
+      "verificado": [
        "tecnica"
+      ],
+      "por_rever": [
+       "meses"
       ]
      },
-     "fontes": [],
-     "nota": "Poda ainda sem validação bibliográfica específica; a espécie, a forma de condução, o estado vegetativo e o tempo seco devem determinar a intervenção. Não executar só por surgir no calendário.",
+     "fontes": [
+      {
+       "titulo": "RHS — How to grow basil — care",
+       "url": "https://www.rhs.org.uk/herbs/basil/grow-your-own",
+       "seccao": "How to grow basil — care",
+       "consultado": "2026-12-18",
+       "sustenta": [
+        "tecnica"
+       ]
+      }
+     ],
+     "nota": "A RHS aconselha despontar para estimular ramificação e retardar a floração; o procedimento depende da fase de crescimento. Por verificar: meses locais, intensidade e adequação à planta. Validação apenas do risco ou técnica específica indicada pela fonte; o conteúdo operativo e a época da ficha não foram revalidados.",
      "adaptacao_local": {
       "estado": "provisoria",
-      "nota": "Sem validação documental e observação datada na parcela de Santa Maria de Sardoura."
+      "nota": "Não há observação datada em Sardoura que valide a janela ou decisão prática. Confirmar no terreno."
      }
     },
     "colheita": {
@@ -17175,20 +17245,31 @@
      "nota": "A fonte é uma orientação para o grupo, não uma prescrição de dose para esta espécie. Mantêm-se por validar a necessidade, a dose e a análise de solo da parcela."
     },
     "poda": {
-     "estado": "provisorio",
+     "estado": "parcial",
      "data_revisao": "2026-12-18",
      "alcance": {
-      "verificado": [],
-      "por_rever": [
-       "meses",
+      "verificado": [
        "tecnica"
+      ],
+      "por_rever": [
+       "meses"
       ]
      },
-     "fontes": [],
-     "nota": "Poda ainda sem validação bibliográfica específica; a espécie, a forma de condução, o estado vegetativo e o tempo seco devem determinar a intervenção. Não executar só por surgir no calendário.",
+     "fontes": [
+      {
+       "titulo": "RHS — How to grow thyme — care",
+       "url": "https://www.rhs.org.uk/herbs/thyme/grow-your-own",
+       "seccao": "How to grow thyme — care",
+       "consultado": "2026-12-18",
+       "sustenta": [
+        "tecnica"
+       ]
+      }
+     ],
+     "nota": "A RHS recomenda aparar ligeiramente o tomilho após a floração para o manter compacto. Por verificar: meses locais, intensidade e adequação à planta. Validação apenas do risco ou técnica específica indicada pela fonte; o conteúdo operativo e a época da ficha não foram revalidados.",
      "adaptacao_local": {
       "estado": "provisoria",
-      "nota": "Sem validação documental e observação datada na parcela de Santa Maria de Sardoura."
+      "nota": "Não há observação datada em Sardoura que valide a janela ou decisão prática. Confirmar no terreno."
      }
     },
     "floracao": {
@@ -18378,20 +18459,31 @@
      "nota": "Estatuto ao nível da espécie na Flora-On; não prova identidade nem proveniência de exemplares cultivados. Flora-On descreve a subespécie lusitanica; confirmar a subespécie em exemplares de viveiro."
     },
     "poda": {
-     "estado": "provisorio",
+     "estado": "parcial",
      "data_revisao": "2026-12-18",
      "alcance": {
-      "verificado": [],
-      "por_rever": [
-       "meses",
+      "verificado": [
        "tecnica"
+      ],
+      "por_rever": [
+       "meses"
       ]
      },
-     "fontes": [],
-     "nota": "Poda ainda sem validação bibliográfica específica; a espécie, a forma de condução, o estado vegetativo e o tempo seco devem determinar a intervenção. Não executar só por surgir no calendário.",
+     "fontes": [
+      {
+       "titulo": "RHS — Evergreen pruning — Prunus lusitanica",
+       "url": "https://www.rhs.org.uk/plants/types/shrubs/evergreen-pruning-guide",
+       "seccao": "Evergreen pruning — Prunus lusitanica",
+       "consultado": "2026-12-18",
+       "sustenta": [
+        "tecnica"
+       ]
+      }
+     ],
+     "nota": "A RHS inclui o azereiro entre os arbustos persistentes que toleram poda de manutenção e formação; meses dependem da finalidade. Por verificar: meses locais, intensidade e adequação à planta. Validação apenas do risco ou técnica específica indicada pela fonte; o conteúdo operativo e a época da ficha não foram revalidados.",
      "adaptacao_local": {
       "estado": "provisoria",
-      "nota": "Sem validação documental e observação datada na parcela de Santa Maria de Sardoura."
+      "nota": "Não há observação datada em Sardoura que valide a janela ou decisão prática. Confirmar no terreno."
      }
     }
    },
@@ -21279,20 +21371,31 @@
      }
     },
     "poda": {
-     "estado": "provisorio",
+     "estado": "parcial",
      "data_revisao": "2026-12-18",
      "alcance": {
-      "verificado": [],
-      "por_rever": [
-       "meses",
+      "verificado": [
        "tecnica"
+      ],
+      "por_rever": [
+       "meses"
       ]
      },
-     "fontes": [],
-     "nota": "Poda ainda sem validação bibliográfica específica; a espécie, a forma de condução, o estado vegetativo e o tempo seco devem determinar a intervenção. Não executar só por surgir no calendário.",
+     "fontes": [
+      {
+       "titulo": "RHS — Prunus serrulata — pruning",
+       "url": "https://www.rhs.org.uk/plants/14026/prunus-serrulata-d/details",
+       "seccao": "Prunus serrulata — pruning",
+       "consultado": "2026-12-18",
+       "sustenta": [
+        "tecnica"
+       ]
+      }
+     ],
+     "nota": "A RHS recomenda que a poda necessária seja feita preferencialmente no verão, para reduzir o risco de doença da folha prateada. Por verificar: meses locais, intensidade e adequação à planta. Validação apenas do risco ou técnica específica indicada pela fonte; o conteúdo operativo e a época da ficha não foram revalidados.",
      "adaptacao_local": {
       "estado": "provisoria",
-      "nota": "Sem validação documental e observação datada na parcela de Santa Maria de Sardoura."
+      "nota": "Não há observação datada em Sardoura que valide a janela ou decisão prática. Confirmar no terreno."
      }
     },
     "toxicidade": {
@@ -28541,20 +28644,31 @@
      "nota": "Estatuto ao nível da espécie na Flora-On; não prova identidade nem proveniência de exemplares cultivados."
     },
     "poda": {
-     "estado": "provisorio",
+     "estado": "parcial",
      "data_revisao": "2026-12-18",
      "alcance": {
-      "verificado": [],
-      "por_rever": [
-       "meses",
+      "verificado": [
        "tecnica"
+      ],
+      "por_rever": [
+       "meses"
       ]
      },
-     "fontes": [],
-     "nota": "Poda ainda sem validação bibliográfica específica; a espécie, a forma de condução, o estado vegetativo e o tempo seco devem determinar a intervenção. Não executar só por surgir no calendário.",
+     "fontes": [
+      {
+       "titulo": "RHS — Light pruning — Betula",
+       "url": "https://www.rhs.org.uk/plants/types/trees/trees-shrubs-light-pruning",
+       "seccao": "Light pruning — Betula",
+       "consultado": "2026-12-18",
+       "sustenta": [
+        "tecnica"
+       ]
+      }
+     ],
+     "nota": "A RHS alerta para perda de seiva por cortes no fim do inverno; prefere poda no fim do verão/início do outono. Por verificar: meses locais, intensidade e adequação à planta. Validação apenas do risco ou técnica específica indicada pela fonte; o conteúdo operativo e a época da ficha não foram revalidados.",
      "adaptacao_local": {
       "estado": "provisoria",
-      "nota": "Sem validação documental e observação datada na parcela de Santa Maria de Sardoura."
+      "nota": "Não há observação datada em Sardoura que valide a janela ou decisão prática. Confirmar no terreno."
      }
     },
     "toxicidade": {
@@ -29777,20 +29891,31 @@
      }
     },
     "poda": {
-     "estado": "provisorio",
+     "estado": "parcial",
      "data_revisao": "2026-12-18",
      "alcance": {
-      "verificado": [],
-      "por_rever": [
-       "meses",
+      "verificado": [
        "tecnica"
+      ],
+      "por_rever": [
+       "meses"
       ]
      },
-     "fontes": [],
-     "nota": "Poda ainda sem validação bibliográfica específica; a espécie, a forma de condução, o estado vegetativo e o tempo seco devem determinar a intervenção. Não executar só por surgir no calendário.",
+     "fontes": [
+      {
+       "titulo": "RHS — Light pruning — azaleas",
+       "url": "https://www.rhs.org.uk/plants/types/trees/trees-shrubs-light-pruning",
+       "seccao": "Light pruning — azaleas",
+       "consultado": "2026-12-18",
+       "sustenta": [
+        "tecnica"
+       ]
+      }
+     ],
+     "nota": "A RHS recomenda poda ligeira das azáleas caducifólias após a floração; o tipo de azálea cultivado deve ser identificado. Por verificar: meses locais, intensidade e adequação à planta. Validação apenas do risco ou técnica específica indicada pela fonte; o conteúdo operativo e a época da ficha não foram revalidados.",
      "adaptacao_local": {
       "estado": "provisoria",
-      "nota": "Sem validação documental e observação datada na parcela de Santa Maria de Sardoura."
+      "nota": "Não há observação datada em Sardoura que valide a janela ou decisão prática. Confirmar no terreno."
      }
     },
     "autoctone": {
@@ -30937,20 +31062,31 @@
      }
     },
     "poda": {
-     "estado": "provisorio",
+     "estado": "parcial",
      "data_revisao": "2026-12-18",
      "alcance": {
-      "verificado": [],
-      "por_rever": [
-       "meses",
+      "verificado": [
        "tecnica"
+      ],
+      "por_rever": [
+       "meses"
       ]
      },
-     "fontes": [],
-     "nota": "Poda ainda sem validação bibliográfica específica; a espécie, a forma de condução, o estado vegetativo e o tempo seco devem determinar a intervenção. Não executar só por surgir no calendário.",
+     "fontes": [
+      {
+       "titulo": "RHS — Buxus sempervirens — pruning",
+       "url": "https://www.rhs.org.uk/plants/2579/buxus-sempervirens/details",
+       "seccao": "Buxus sempervirens — pruning",
+       "consultado": "2026-12-18",
+       "sustenta": [
+        "tecnica"
+       ]
+      }
+     ],
+     "nota": "A RHS refere cortes de forma do buxo durante o verão; frequência e intensidade dependem da condução e meteorologia. Por verificar: meses locais, intensidade e adequação à planta. Validação apenas do risco ou técnica específica indicada pela fonte; o conteúdo operativo e a época da ficha não foram revalidados.",
      "adaptacao_local": {
       "estado": "provisoria",
-      "nota": "Sem validação documental e observação datada na parcela de Santa Maria de Sardoura."
+      "nota": "Não há observação datada em Sardoura que valide a janela ou decisão prática. Confirmar no terreno."
      }
     },
     "autoctone": {
@@ -31285,20 +31421,31 @@
      }
     },
     "poda": {
-     "estado": "provisorio",
+     "estado": "parcial",
      "data_revisao": "2026-12-18",
      "alcance": {
-      "verificado": [],
-      "por_rever": [
-       "meses",
+      "verificado": [
        "tecnica"
+      ],
+      "por_rever": [
+       "meses"
       ]
      },
-     "fontes": [],
-     "nota": "Poda ainda sem validação bibliográfica específica; a espécie, a forma de condução, o estado vegetativo e o tempo seco devem determinar a intervenção. Não executar só por surgir no calendário.",
+     "fontes": [
+      {
+       "titulo": "RHS — How to grow camellias — pruning",
+       "url": "https://www.rhs.org.uk/plants/camellia/growing-guide",
+       "seccao": "How to grow camellias — pruning",
+       "consultado": "2026-12-18",
+       "sustenta": [
+        "tecnica"
+       ]
+      }
+     ],
+     "nota": "A RHS situa a poda da camélia, quando necessária, após a floração e prefere intervenções ligeiras. Por verificar: meses locais, intensidade e adequação à planta. Validação apenas do risco ou técnica específica indicada pela fonte; o conteúdo operativo e a época da ficha não foram revalidados.",
      "adaptacao_local": {
       "estado": "provisoria",
-      "nota": "Sem validação documental e observação datada na parcela de Santa Maria de Sardoura."
+      "nota": "Não há observação datada em Sardoura que valide a janela ou decisão prática. Confirmar no terreno."
      }
     },
     "toxicidade": {
@@ -31652,19 +31799,31 @@
      }
     },
     "toxicidade": {
-     "estado": "provisorio",
+     "estado": "parcial",
      "data_revisao": "2026-12-18",
      "alcance": {
-      "verificado": [],
+      "verificado": [
+       "identificacao"
+      ],
       "por_rever": [
        "texto"
       ]
      },
-     "fontes": [],
-     "nota": "Campo sem avaliação documentada de toxicidade. Um valor nulo NÃO significa que a planta seja inofensiva. Verificar órgão vegetal, ingestão/contacto e risco para crianças e animais antes de qualquer uso.",
+     "fontes": [
+      {
+       "titulo": "RHS — Chrysanthemum",
+       "url": "https://www.rhs.org.uk/prevention-protection/potentially-harmful-garden-plants",
+       "seccao": "Chrysanthemum",
+       "consultado": "2026-12-18",
+       "sustenta": [
+        "identificacao"
+       ]
+      }
+     ],
+     "nota": "A RHS identifica risco de alergia cutânea por contacto com crisantemos. Por verificar: outros órgãos, dose, espécies animais e valor do campo toxicidade. Validação apenas do risco ou técnica específica indicada pela fonte; o conteúdo operativo e a época da ficha não foram revalidados.",
      "adaptacao_local": {
       "estado": "provisoria",
-      "nota": "Sem validação documental e observação datada na parcela de Santa Maria de Sardoura."
+      "nota": "Não há observação datada em Sardoura que valide a janela ou decisão prática. Confirmar no terreno."
      }
     },
     "autoctone": {
@@ -31951,20 +32110,31 @@
      }
     },
     "poda": {
-     "estado": "provisorio",
+     "estado": "parcial",
      "data_revisao": "2026-12-18",
      "alcance": {
-      "verificado": [],
-      "por_rever": [
-       "meses",
+      "verificado": [
        "tecnica"
+      ],
+      "por_rever": [
+       "meses"
       ]
      },
-     "fontes": [],
-     "nota": "Poda ainda sem validação bibliográfica específica; a espécie, a forma de condução, o estado vegetativo e o tempo seco devem determinar a intervenção. Não executar só por surgir no calendário.",
+     "fontes": [
+      {
+       "titulo": "RHS — How to grow viburnum — pruning",
+       "url": "https://www.rhs.org.uk/plants/viburnum/growing-guide",
+       "seccao": "How to grow viburnum — pruning",
+       "consultado": "2026-12-18",
+       "sustenta": [
+        "tecnica"
+       ]
+      }
+     ],
+     "nota": "A RHS aconselha poda leve do Viburnum tinus após floração para gerir tamanho e forma. Por verificar: meses locais, intensidade e adequação à planta. Validação apenas do risco ou técnica específica indicada pela fonte; o conteúdo operativo e a época da ficha não foram revalidados.",
      "adaptacao_local": {
       "estado": "provisoria",
-      "nota": "Sem validação documental e observação datada na parcela de Santa Maria de Sardoura."
+      "nota": "Não há observação datada em Sardoura que valide a janela ou decisão prática. Confirmar no terreno."
      }
     },
     "toxicidade": {
@@ -32400,20 +32570,31 @@
      }
     },
     "poda": {
-     "estado": "provisorio",
+     "estado": "parcial",
      "data_revisao": "2026-12-18",
      "alcance": {
-      "verificado": [],
-      "por_rever": [
-       "meses",
+      "verificado": [
        "tecnica"
+      ],
+      "por_rever": [
+       "meses"
       ]
      },
-     "fontes": [],
-     "nota": "Poda ainda sem validação bibliográfica específica; a espécie, a forma de condução, o estado vegetativo e o tempo seco devem determinar a intervenção. Não executar só por surgir no calendário.",
+     "fontes": [
+      {
+       "titulo": "RHS — How to grow forsythia — pruning",
+       "url": "https://www.rhs.org.uk/plants/forsythia/growing-guide",
+       "seccao": "How to grow forsythia — pruning",
+       "consultado": "2026-12-18",
+       "sustenta": [
+        "tecnica"
+       ]
+      }
+     ],
+     "nota": "A RHS recomenda podar a forsítia após a floração, removendo ramos envelhecidos. Por verificar: meses locais, intensidade e adequação à planta. Validação apenas do risco ou técnica específica indicada pela fonte; o conteúdo operativo e a época da ficha não foram revalidados.",
      "adaptacao_local": {
       "estado": "provisoria",
-      "nota": "Sem validação documental e observação datada na parcela de Santa Maria de Sardoura."
+      "nota": "Não há observação datada em Sardoura que valide a janela ou decisão prática. Confirmar no terreno."
      }
     },
     "toxicidade": {
@@ -35681,20 +35862,31 @@
      }
     },
     "poda": {
-     "estado": "provisorio",
+     "estado": "parcial",
      "data_revisao": "2026-12-18",
      "alcance": {
-      "verificado": [],
-      "por_rever": [
-       "meses",
+      "verificado": [
        "tecnica"
+      ],
+      "por_rever": [
+       "meses"
       ]
      },
-     "fontes": [],
-     "nota": "Poda ainda sem validação bibliográfica específica; a espécie, a forma de condução, o estado vegetativo e o tempo seco devem determinar a intervenção. Não executar só por surgir no calendário.",
+     "fontes": [
+      {
+       "titulo": "RHS — How to grow jasmine — pruning",
+       "url": "https://www.rhs.org.uk/plants/jasmine/growing-guide",
+       "seccao": "How to grow jasmine — pruning",
+       "consultado": "2026-12-18",
+       "sustenta": [
+        "tecnica"
+       ]
+      }
+     ],
+     "nota": "A RHS situa a poda do jasmim comum após a floração, no fim do verão/início do outono. Por verificar: meses locais, intensidade e adequação à planta. Validação apenas do risco ou técnica específica indicada pela fonte; o conteúdo operativo e a época da ficha não foram revalidados.",
      "adaptacao_local": {
       "estado": "provisoria",
-      "nota": "Sem validação documental e observação datada na parcela de Santa Maria de Sardoura."
+      "nota": "Não há observação datada em Sardoura que valide a janela ou decisão prática. Confirmar no terreno."
      }
     },
     "toxicidade": {
@@ -36263,20 +36455,31 @@
      }
     },
     "poda": {
-     "estado": "provisorio",
+     "estado": "parcial",
      "data_revisao": "2026-12-18",
      "alcance": {
-      "verificado": [],
-      "por_rever": [
-       "meses",
+      "verificado": [
        "tecnica"
+      ],
+      "por_rever": [
+       "meses"
       ]
      },
-     "fontes": [],
-     "nota": "Poda ainda sem validação bibliográfica específica; a espécie, a forma de condução, o estado vegetativo e o tempo seco devem determinar a intervenção. Não executar só por surgir no calendário.",
+     "fontes": [
+      {
+       "titulo": "RHS — Light pruning — Syringa",
+       "url": "https://www.rhs.org.uk/plants/types/trees/trees-shrubs-light-pruning",
+       "seccao": "Light pruning — Syringa",
+       "consultado": "2026-12-18",
+       "sustenta": [
+        "tecnica"
+       ]
+      }
+     ],
+     "nota": "A RHS recomenda podar a lilás após a floração, evitando perder botões florais. Por verificar: meses locais, intensidade e adequação à planta. Validação apenas do risco ou técnica específica indicada pela fonte; o conteúdo operativo e a época da ficha não foram revalidados.",
      "adaptacao_local": {
       "estado": "provisoria",
-      "nota": "Sem validação documental e observação datada na parcela de Santa Maria de Sardoura."
+      "nota": "Não há observação datada em Sardoura que valide a janela ou decisão prática. Confirmar no terreno."
      }
     },
     "toxicidade": {
@@ -37412,20 +37615,31 @@
      }
     },
     "poda": {
-     "estado": "provisorio",
+     "estado": "parcial",
      "data_revisao": "2026-12-18",
      "alcance": {
-      "verificado": [],
-      "por_rever": [
-       "meses",
+      "verificado": [
        "tecnica"
+      ],
+      "por_rever": [
+       "meses"
       ]
      },
-     "fontes": [],
-     "nota": "Poda ainda sem validação bibliográfica específica; a espécie, a forma de condução, o estado vegetativo e o tempo seco devem determinar a intervenção. Não executar só por surgir no calendário.",
+     "fontes": [
+      {
+       "titulo": "RHS — Evergreen pruning — Prunus laurocerasus",
+       "url": "https://www.rhs.org.uk/plants/types/shrubs/evergreen-pruning-guide",
+       "seccao": "Evergreen pruning — Prunus laurocerasus",
+       "consultado": "2026-12-18",
+       "sustenta": [
+        "tecnica"
+       ]
+      }
+     ],
+     "nota": "A RHS inclui o louro-cerejo entre as sebes persistentes passíveis de poda de forma; verificar ninhos antes de intervir. Por verificar: meses locais, intensidade e adequação à planta. Validação apenas do risco ou técnica específica indicada pela fonte; o conteúdo operativo e a época da ficha não foram revalidados.",
      "adaptacao_local": {
       "estado": "provisoria",
-      "nota": "Sem validação documental e observação datada na parcela de Santa Maria de Sardoura."
+      "nota": "Não há observação datada em Sardoura que valide a janela ou decisão prática. Confirmar no terreno."
      }
     },
     "autoctone": {
@@ -40570,19 +40784,31 @@
      }
     },
     "toxicidade": {
-     "estado": "provisorio",
+     "estado": "parcial",
      "data_revisao": "2026-12-18",
      "alcance": {
-      "verificado": [],
+      "verificado": [
+       "identificacao"
+      ],
       "por_rever": [
        "texto"
       ]
      },
-     "fontes": [],
-     "nota": "Campo sem avaliação documentada de toxicidade. Um valor nulo NÃO significa que a planta seja inofensiva. Verificar órgão vegetal, ingestão/contacto e risco para crianças e animais antes de qualquer uso.",
+     "fontes": [
+      {
+       "titulo": "RHS — Cucurbita (edible varieties)",
+       "url": "https://www.rhs.org.uk/prevention-protection/potentially-harmful-garden-plants",
+       "seccao": "Cucurbita (edible varieties)",
+       "consultado": "2026-12-18",
+       "sustenta": [
+        "identificacao"
+       ]
+      }
+     ],
+     "nota": "A RHS recomenda não consumir frutos de cucurbitáceas alimentares que apresentem sabor amargo anormal; não confundir com a abóbora alimentar normal. Por verificar: outros órgãos, dose, espécies animais e valor do campo toxicidade. Validação apenas do risco ou técnica específica indicada pela fonte; o conteúdo operativo e a época da ficha não foram revalidados.",
      "adaptacao_local": {
       "estado": "provisoria",
-      "nota": "Sem validação documental e observação datada na parcela de Santa Maria de Sardoura."
+      "nota": "Não há observação datada em Sardoura que valide a janela ou decisão prática. Confirmar no terreno."
      }
     },
     "autoctone": {
@@ -41420,19 +41646,31 @@
      }
     },
     "toxicidade": {
-     "estado": "provisorio",
+     "estado": "parcial",
      "data_revisao": "2026-12-18",
      "alcance": {
-      "verificado": [],
+      "verificado": [
+       "identificacao"
+      ],
       "por_rever": [
        "texto"
       ]
      },
-     "fontes": [],
-     "nota": "Campo sem avaliação documentada de toxicidade. Um valor nulo NÃO significa que a planta seja inofensiva. Verificar órgão vegetal, ingestão/contacto e risco para crianças e animais antes de qualquer uso.",
+     "fontes": [
+      {
+       "titulo": "RHS — Allium sativum",
+       "url": "https://www.rhs.org.uk/prevention-protection/potentially-harmful-garden-plants",
+       "seccao": "Allium sativum",
+       "consultado": "2026-12-18",
+       "sustenta": [
+        "identificacao"
+       ]
+      }
+     ],
+     "nota": "A RHS identifica potencial irritante/alergénico cutâneo no alho, não toxicidade da parte alimentar normalmente consumida. Por verificar: outros órgãos, dose, espécies animais e valor do campo toxicidade. Validação apenas do risco ou técnica específica indicada pela fonte; o conteúdo operativo e a época da ficha não foram revalidados.",
      "adaptacao_local": {
       "estado": "provisoria",
-      "nota": "Sem validação documental e observação datada na parcela de Santa Maria de Sardoura."
+      "nota": "Não há observação datada em Sardoura que valide a janela ou decisão prática. Confirmar no terreno."
      }
     },
     "autoctone": {
@@ -41989,19 +42227,31 @@
      }
     },
     "toxicidade": {
-     "estado": "provisorio",
+     "estado": "parcial",
      "data_revisao": "2026-12-18",
      "alcance": {
-      "verificado": [],
+      "verificado": [
+       "identificacao"
+      ],
       "por_rever": [
        "texto"
       ]
      },
-     "fontes": [],
-     "nota": "Campo sem avaliação documentada de toxicidade. Um valor nulo NÃO significa que a planta seja inofensiva. Verificar órgão vegetal, ingestão/contacto e risco para crianças e animais antes de qualquer uso.",
+     "fontes": [
+      {
+       "titulo": "RHS — Solanum tuberosum",
+       "url": "https://www.rhs.org.uk/prevention-protection/potentially-harmful-garden-plants",
+       "seccao": "Solanum tuberosum",
+       "consultado": "2026-12-18",
+       "sustenta": [
+        "identificacao"
+       ]
+      }
+     ],
+     "nota": "A RHS alerta para partes da batateira que não são a batata alimentar; os tubérculos adequados ao consumo são uma exceção, não uma declaração de segurança da planta inteira. Por verificar: outros órgãos, dose, espécies animais e valor do campo toxicidade. Validação apenas do risco ou técnica específica indicada pela fonte; o conteúdo operativo e a época da ficha não foram revalidados.",
      "adaptacao_local": {
       "estado": "provisoria",
-      "nota": "Sem validação documental e observação datada na parcela de Santa Maria de Sardoura."
+      "nota": "Não há observação datada em Sardoura que valide a janela ou decisão prática. Confirmar no terreno."
      }
     },
     "autoctone": {
@@ -45919,19 +46169,31 @@
      }
     },
     "toxicidade": {
-     "estado": "provisorio",
+     "estado": "parcial",
      "data_revisao": "2026-12-18",
      "alcance": {
-      "verificado": [],
+      "verificado": [
+       "identificacao"
+      ],
       "por_rever": [
        "texto"
       ]
      },
-     "fontes": [],
-     "nota": "Campo sem avaliação documentada de toxicidade. Um valor nulo NÃO significa que a planta seja inofensiva. Verificar órgão vegetal, ingestão/contacto e risco para crianças e animais antes de qualquer uso.",
+     "fontes": [
+      {
+       "titulo": "RHS — Cucurbita (edible varieties)",
+       "url": "https://www.rhs.org.uk/prevention-protection/potentially-harmful-garden-plants",
+       "seccao": "Cucurbita (edible varieties)",
+       "consultado": "2026-12-18",
+       "sustenta": [
+        "identificacao"
+       ]
+      }
+     ],
+     "nota": "A RHS recomenda não consumir curgetes que apresentem sabor amargo anormal; a recomendação é específica a essa condição. Por verificar: outros órgãos, dose, espécies animais e valor do campo toxicidade. Validação apenas do risco ou técnica específica indicada pela fonte; o conteúdo operativo e a época da ficha não foram revalidados.",
      "adaptacao_local": {
       "estado": "provisoria",
-      "nota": "Sem validação documental e observação datada na parcela de Santa Maria de Sardoura."
+      "nota": "Não há observação datada em Sardoura que valide a janela ou decisão prática. Confirmar no terreno."
      }
     },
     "autoctone": {
@@ -47565,19 +47827,31 @@
      }
     },
     "toxicidade": {
-     "estado": "provisorio",
+     "estado": "parcial",
      "data_revisao": "2026-12-18",
      "alcance": {
-      "verificado": [],
+      "verificado": [
+       "identificacao"
+      ],
       "por_rever": [
        "texto"
       ]
      },
-     "fontes": [],
-     "nota": "Campo sem avaliação documentada de toxicidade. Um valor nulo NÃO significa que a planta seja inofensiva. Verificar órgão vegetal, ingestão/contacto e risco para crianças e animais antes de qualquer uso.",
+     "fontes": [
+      {
+       "titulo": "RHS — Phaseolus",
+       "url": "https://www.rhs.org.uk/prevention-protection/potentially-harmful-garden-plants",
+       "seccao": "Phaseolus",
+       "consultado": "2026-12-18",
+       "sustenta": [
+        "identificacao"
+       ]
+      }
+     ],
+     "nota": "A RHS considera prejudiciais vagens/grãos crus de feijão; deve assegurar-se confeção adequada. Por verificar: outros órgãos, dose, espécies animais e valor do campo toxicidade. Validação apenas do risco ou técnica específica indicada pela fonte; o conteúdo operativo e a época da ficha não foram revalidados.",
      "adaptacao_local": {
       "estado": "provisoria",
-      "nota": "Sem validação documental e observação datada na parcela de Santa Maria de Sardoura."
+      "nota": "Não há observação datada em Sardoura que valide a janela ou decisão prática. Confirmar no terreno."
      }
     },
     "autoctone": {
