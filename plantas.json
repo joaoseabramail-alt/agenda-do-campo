@@ -23687,7 +23687,7 @@
       5,
       6
      ],
-     "nota": "No choupo-negro (Populus nigra), recolher sementes quando os frutos começam a abrir e semear rapidamente num substrato húmido e superficial. A viabilidade diminui com armazenamento inadequado. Confirmar a espécie: esta indicação não valida todos os choupos nem os meses exatos."
+     "nota": "No género Populus, recolher sementes maduras quando as cápsulas abrem e semear de imediato à superfície de substrato constantemente húmido, sem encharcar. A viabilidade em condições correntes é curta; confirmar a espécie e a época local. Para o protocolo de P. nigra, consultar a ficha Choupo-negro."
     },
     "alporquia": {
      "dificuldade": 1,
@@ -24114,12 +24114,22 @@
         "texto",
         "tecnica"
        ]
+      },
+      {
+       "titulo": "US Forest Service — Populus alba e híbridos",
+       "url": "https://research.fs.usda.gov/feis/species-reviews/popspp",
+       "seccao": "Seed Banking / Germination; extrapolação apenas de propriedades comuns às sementes de choupos",
+       "consultado": "2026-12-18",
+       "sustenta": [
+        "texto",
+        "tecnica"
+       ]
       }
      ],
-     "nota": "Fonte específica para Populus nigra, não para o conjunto Populus spp. Critério de sementes aplica-se apenas se a espécie for confirmada; meses e dificuldade permanecem por rever.",
+     "nota": "Fonte de Populus alba e de Salicaceae apenas para o princípio geral de humidade e viabilidade; os calendários da ficha Populus spp. continuam por verificar.",
      "adaptacao_local": {
       "estado": "provisoria",
-      "nota": "Confirmar maturação do lote e condições de germinação nas parcelas de Sardoura."
+      "nota": "Observar abertura das cápsulas e a humidade no local; sem confirmação de meses exatos."
      }
     },
     "propagacao.alporquia": {
@@ -24163,7 +24173,7 @@
       10,
       11
      ],
-     "nota": null
+     "nota": "Recolher sementes maduras e remover a polpa. As sementes armazenadas podem necessitar de estratificação fria húmida (cerca de 3–4 meses); a emergência pode ser lenta. A sementeira não reproduz fielmente uma cultivar selecionada."
     },
     "enxertia": {
      "dificuldade": 2,
@@ -24540,19 +24550,34 @@
      }
     },
     "propagacao.sementeira": {
-     "estado": "provisorio",
+     "estado": "parcial",
      "data_revisao": "2026-12-18",
      "alcance": {
-      "verificado": [],
+      "verificado": [
+       "texto",
+       "tecnica"
+      ],
       "por_rever": [
-       "texto"
+       "meses",
+       "dificuldade"
       ]
      },
-     "fontes": [],
-     "nota": "Método com parâmetros herdados sem validação documental individual de época e dificuldade. Não tomar os meses ou grau de facilidade como garantia.",
+     "fontes": [
+      {
+       "titulo": "Plants For A Future — Cornus kousa",
+       "url": "https://pfaf.org/User/Plant.aspx?LatinName=Cornus+kousa",
+       "seccao": "Plant Propagation: estratificação fria de sementes armazenadas",
+       "consultado": "2026-12-18",
+       "sustenta": [
+        "texto",
+        "tecnica"
+       ]
+      }
+     ],
+     "nota": "A fonte sustenta técnica e limitações indicadas, não os meses nem a dificuldade em Sardoura.",
      "adaptacao_local": {
       "estado": "provisoria",
-      "nota": "Sardoura: confirmação local pendente; não generalizar os parâmetros herdados."
+      "nota": "Confirmar maturação do lote e resposta local à quebra de dormência."
      }
     },
     "propagacao.alporquia": {
@@ -32195,7 +32220,7 @@
       10,
       11
      ],
-     "nota": "Estratificação quente e depois fria."
+     "nota": "Colher bagas maduras no outono e semear em vasos de substrato próprio, bem drenado. Manter no exterior protegido (caixilho frio). A germinação pode demorar até 18 meses; a sementeira não conserva necessariamente o padrão da cultivar."
     },
     "alporquia": {
      "dificuldade": 1,
@@ -32524,19 +32549,34 @@
      }
     },
     "propagacao.sementeira": {
-     "estado": "provisorio",
+     "estado": "parcial",
      "data_revisao": "2026-12-18",
      "alcance": {
-      "verificado": [],
+      "verificado": [
+       "texto",
+       "tecnica"
+      ],
       "por_rever": [
-       "texto"
+       "meses",
+       "dificuldade"
       ]
      },
-     "fontes": [],
-     "nota": "Método com parâmetros herdados sem validação documental individual de época e dificuldade. Não tomar os meses ou grau de facilidade como garantia.",
+     "fontes": [
+      {
+       "titulo": "RHS — How to grow Aucuba",
+       "url": "https://www.rhs.org.uk/plants/aucuba/growing-guide",
+       "seccao": "Propagating Aucuba: sementeira de outono, caixilho frio, germinação até 18 meses",
+       "consultado": "2026-12-18",
+       "sustenta": [
+        "texto",
+        "tecnica"
+       ]
+      }
+     ],
+     "nota": "A fonte sustenta técnica e limitações indicadas, não os meses nem a dificuldade em Sardoura.",
      "adaptacao_local": {
       "estado": "provisoria",
-      "nota": "Sardoura: confirmação local pendente; não generalizar os parâmetros herdados."
+      "nota": "Confirmar maturação do lote e resposta local à quebra de dormência."
      }
     },
     "propagacao.alporquia": {
@@ -37464,7 +37504,7 @@
       10,
       11
      ],
-     "nota": null
+     "nota": "Semear sementes maduras sem deixar secar, em vasos protegidos. Em algumas espécies de Hamamelis a dormência é longa e a germinação pode demorar dois anos. Confirmar a espécie antes de aplicar um pré-tratamento quente/frio específico."
     },
     "enxertia": {
      "dificuldade": 2,
@@ -37839,7 +37879,7 @@
       ]
      },
      "fontes": [],
-     "nota": "Método com parâmetros herdados sem validação documental individual de época e dificuldade. Não tomar os meses ou grau de facilidade como garantia.",
+     "nota": "A ficha abrange Hamamelis spp.; a fonte é de H. rotundifolia e não valida todas as espécies. Continua provisório.",
      "adaptacao_local": {
       "estado": "provisoria",
       "nota": "Sardoura: confirmação local pendente; não generalizar os parâmetros herdados."
@@ -59357,7 +59397,7 @@
       5,
       6
      ],
-     "nota": "Abril–junho é uma janela indicativa: semeie logo que as cápsulas locais abram e libertem sementes maduras. Sem estratificação; mantenha o substrato húmido. Fora de conservação controlada, a viabilidade perde-se rapidamente.",
+     "nota": "Recolher sementes quando as cápsulas maduras abrem e semear imediatamente à superfície de substrato húmido. Não deixar secar; a viabilidade reduz-se rapidamente. Os meses abril–junho são indicativos: observar a libertação real da semente.",
      "fiel_variedade": false
     }
    },
@@ -59456,7 +59496,7 @@
     },
     "propagacao.sementeira": {
      "estado": "parcial",
-     "data_revisao": "2026-12-17",
+     "data_revisao": "2026-12-18",
      "alcance": {
       "verificado": [
        "tecnica",
@@ -59477,13 +59517,23 @@
         "texto"
        ],
        "ficheiro": "revisao/FLORESTAIS-e729811.md"
+      },
+      {
+       "titulo": "EUFORGEN — In situ conservation of Populus nigra",
+       "url": "https://www.euforgen.org/fileadmin//templates/euforgen.org/upload/Publications/Thematic_publications/741_In_situ_conservation_of_Populus_nigra.pdf",
+       "seccao": "Seed germination and seedling establishment; conservação e curta longevidade",
+       "consultado": "2026-12-18",
+       "sustenta": [
+        "texto",
+        "tecnica"
+       ]
       }
      ],
      "adaptacao_local": {
       "estado": "provisoria",
-      "nota": "Sem ensaio local. Ajuste ao lote, ao risco de geada e à drenagem em Sardoura."
+      "nota": "Observar abertura das cápsulas e a humidade no local; sem confirmação de meses exatos."
      },
-     "nota": "A revisão técnica não certifica meses locais nem variedades."
+     "nota": "Protocolo específico documentado; meses e dificuldade não certificados para Sardoura."
     },
     "plantacao": {
      "estado": "parcial",
@@ -59762,7 +59812,7 @@
       5,
       6
      ],
-     "nota": "Abril–junho é uma janela indicativa: semeie logo que as cápsulas locais abram e libertem sementes maduras. Sem estratificação; mantenha o substrato húmido. Fora de conservação controlada, a viabilidade perde-se rapidamente."
+     "nota": "Recolher sementes maduras na abertura das cápsulas e semear logo em substrato húmido, evitando a secagem. A germinação é rápida quando as condições são favoráveis; não aplicar automaticamente o calendário do choupo-negro."
     }
    },
    "divisao": [
@@ -59870,7 +59920,7 @@
     },
     "propagacao.sementeira": {
      "estado": "parcial",
-     "data_revisao": "2026-12-17",
+     "data_revisao": "2026-12-18",
      "alcance": {
       "verificado": [
        "tecnica",
@@ -59891,13 +59941,23 @@
         "texto"
        ],
        "ficheiro": "revisao/FLORESTAIS-e729811.md"
+      },
+      {
+       "titulo": "US Forest Service — Populus alba",
+       "url": "https://research.fs.usda.gov/feis/species-reviews/popspp",
+       "seccao": "Seed Banking / Germination: longevidade curta e influência da humidade",
+       "consultado": "2026-12-18",
+       "sustenta": [
+        "texto",
+        "tecnica"
+       ]
       }
      ],
      "adaptacao_local": {
       "estado": "provisoria",
-      "nota": "Sem ensaio local. Ajuste ao lote, ao risco de geada e à drenagem em Sardoura."
+      "nota": "Observar abertura das cápsulas e a humidade no local; sem confirmação de meses exatos."
      },
-     "nota": "A revisão técnica não certifica meses locais nem variedades."
+     "nota": "Protocolo específico documentado; meses e dificuldade não certificados para Sardoura."
     },
     "plantacao": {
      "estado": "parcial",
@@ -60193,7 +60253,7 @@
       5,
       6
      ],
-     "nota": "Abril–junho é uma janela indicativa: semeie logo que as cápsulas locais abram e libertem sementes maduras. Sem estratificação; mantenha o substrato húmido. Fora de conservação controlada, a viabilidade perde-se rapidamente."
+     "nota": "Recolher as sementes quando se libertam e semear rapidamente sobre substrato fino e húmido. Não deixar secar a superfície durante a emergência. A curta janela de viabilidade exige acompanhar a maturação, não seguir apenas o mês."
     }
    },
    "divisao": [
@@ -60311,7 +60371,7 @@
     },
     "propagacao.sementeira": {
      "estado": "parcial",
-     "data_revisao": "2026-12-17",
+     "data_revisao": "2026-12-18",
      "alcance": {
       "verificado": [
        "tecnica",
@@ -60332,13 +60392,23 @@
         "texto"
        ],
        "ficheiro": "revisao/FLORESTAIS-e729811.md"
+      },
+      {
+       "titulo": "European Journal of Forest Research — Seed lifespan of pioneer trees",
+       "url": "https://link.springer.com/article/10.1007/s10342-023-01633-1",
+       "seccao": "Resultados sobre longevidade e perda de viabilidade de Populus tremula",
+       "consultado": "2026-12-18",
+       "sustenta": [
+        "texto",
+        "tecnica"
+       ]
       }
      ],
      "adaptacao_local": {
       "estado": "provisoria",
-      "nota": "Sem ensaio local. Ajuste ao lote, ao risco de geada e à drenagem em Sardoura."
+      "nota": "Observar abertura das cápsulas e a humidade no local; sem confirmação de meses exatos."
      },
-     "nota": "A revisão técnica não certifica meses locais nem variedades."
+     "nota": "Protocolo específico documentado; meses e dificuldade não certificados para Sardoura."
     },
     "plantacao": {
      "estado": "parcial",

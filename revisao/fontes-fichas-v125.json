@@ -1,0 +1,83 @@
+{
+  "versao": "v125",
+  "base": "a3db728",
+  "cache": "agenda-v125",
+  "data": "2026-12-18",
+  "alteracoes": [
+    {
+      "id": "choupo",
+      "taxon": "Populus spp.",
+      "nota": "No género Populus, recolher sementes maduras quando as cápsulas abrem e semear de imediato à superfície de substrato constantemente húmido, sem encharcar. A viabilidade em condições correntes é curta; confirmar a espécie e a época local. Para o protocolo de P. nigra, consultar a ficha Choupo-negro.",
+      "status": "parcial",
+      "fonte": "https://research.fs.usda.gov/feis/species-reviews/popspp",
+      "titulo": "US Forest Service — Populus alba e híbridos",
+      "seccao": "Seed Banking / Germination; extrapolação apenas de propriedades comuns às sementes de choupos",
+      "cobertura": "genero_por_inferencia"
+    },
+    {
+      "id": "choupo_negro",
+      "taxon": "Populus nigra",
+      "nota": "Recolher sementes quando as cápsulas maduras abrem e semear imediatamente à superfície de substrato húmido. Não deixar secar; a viabilidade reduz-se rapidamente. Os meses abril–junho são indicativos: observar a libertação real da semente.",
+      "status": "parcial",
+      "fonte": "https://www.euforgen.org/fileadmin//templates/euforgen.org/upload/Publications/Thematic_publications/741_In_situ_conservation_of_Populus_nigra.pdf",
+      "titulo": "EUFORGEN — In situ conservation of Populus nigra",
+      "seccao": "Seed germination and seedling establishment; conservação e curta longevidade",
+      "cobertura": "especie"
+    },
+    {
+      "id": "choupo_branco",
+      "taxon": "Populus alba",
+      "nota": "Recolher sementes maduras na abertura das cápsulas e semear logo em substrato húmido, evitando a secagem. A germinação é rápida quando as condições são favoráveis; não aplicar automaticamente o calendário do choupo-negro.",
+      "status": "parcial",
+      "fonte": "https://research.fs.usda.gov/feis/species-reviews/popspp",
+      "titulo": "US Forest Service — Populus alba",
+      "seccao": "Seed Banking / Germination: longevidade curta e influência da humidade",
+      "cobertura": "especie"
+    },
+    {
+      "id": "choupo_tremedor",
+      "taxon": "Populus tremula",
+      "nota": "Recolher as sementes quando se libertam e semear rapidamente sobre substrato fino e húmido. Não deixar secar a superfície durante a emergência. A curta janela de viabilidade exige acompanhar a maturação, não seguir apenas o mês.",
+      "status": "parcial",
+      "fonte": "https://link.springer.com/article/10.1007/s10342-023-01633-1",
+      "titulo": "European Journal of Forest Research — Seed lifespan of pioneer trees",
+      "seccao": "Resultados sobre longevidade e perda de viabilidade de Populus tremula",
+      "cobertura": "especie"
+    },
+    {
+      "id": "aucuba",
+      "taxon": "Aucuba japonica",
+      "nota": "Colher bagas maduras no outono e semear em vasos de substrato próprio, bem drenado. Manter no exterior protegido (caixilho frio). A germinação pode demorar até 18 meses; a sementeira não conserva necessariamente o padrão da cultivar.",
+      "status": "parcial",
+      "fonte": "https://www.rhs.org.uk/plants/aucuba/growing-guide",
+      "titulo": "RHS — How to grow Aucuba",
+      "seccao": "Propagating Aucuba: sementeira de outono, caixilho frio, germinação até 18 meses",
+      "cobertura": "especie"
+    },
+    {
+      "id": "cornus_kousa",
+      "taxon": "Cornus kousa",
+      "nota": "Recolher sementes maduras e remover a polpa. As sementes armazenadas podem necessitar de estratificação fria húmida (cerca de 3–4 meses); a emergência pode ser lenta. A sementeira não reproduz fielmente uma cultivar selecionada.",
+      "status": "parcial",
+      "fonte": "https://pfaf.org/User/Plant.aspx?LatinName=Cornus+kousa",
+      "titulo": "Plants For A Future — Cornus kousa",
+      "seccao": "Plant Propagation: estratificação fria de sementes armazenadas",
+      "cobertura": "especie"
+    },
+    {
+      "id": "hamamelis",
+      "taxon": "Hamamelis spp.",
+      "nota": "Semear sementes maduras sem deixar secar, em vasos protegidos. Em algumas espécies de Hamamelis a dormência é longa e a germinação pode demorar dois anos. Confirmar a espécie antes de aplicar um pré-tratamento quente/frio específico.",
+      "status": "provisorio",
+      "fonte": "https://www.rhs.org.uk/plants/271447/hamamelis-rotundifolia/details",
+      "titulo": "RHS — Hamamelis rotundifolia",
+      "seccao": "Propagation: semente fresca, germinação até dois anos; evidência para espécie concreta, não todas",
+      "cobertura": "exemplo_especie_sem_extrapolacao"
+    }
+  ],
+  "promocoes": [
+    "aucuba",
+    "cornus_kousa"
+  ],
+  "limites": "Nenhuma alteração de meses ou dificuldade. Populus spp. conserva referência genérica; protocolo específico de P. nigra na sua ficha. Hamamelis spp. continua provisório por evidência limitada."
+}

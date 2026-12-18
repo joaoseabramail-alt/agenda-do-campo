@@ -5,15 +5,13 @@ const {make,m,BASE,OUTPUT,sha}=require('./gerar-fichas-v124.cjs');
 const show=(commit,file)=>cp.execFileSync('git',['show',commit+':'+file],{encoding:'utf8',maxBuffer:10000000});
 const raw=fs.readFileSync('plantas.json','utf8'),got=sha(raw);
 const base=got===BASE?raw:(process.env.AGENDA_V124_BASE?fs.readFileSync(process.env.AGENDA_V124_BASE,'utf8'):show('cedfdbd','plantas.json'));
+if(got!==BASE&&got!==OUTPUT&& !process.env.AGENDA_V124_BASE)assert.equal(sha(show('a3db728','plantas.json')),OUTPUT,'Output publicado v124 divergente');
 assert.equal(sha(base),BASE);assert.equal(m.base,'cedfdbd');assert.equal(m.cache,'agenda-v124');
 const expected=make(base);assert.equal(sha(expected),OUTPUT);
 if(process.argv.includes('--aplicar')){assert.equal(got,BASE);fs.writeFileSync('plantas.json',expected);}
 if(process.argv.includes('--verificar'))assert.equal(got,OUTPUT);
 // Em rondas futuras, localizar o sw.js publicado por histórico; nunca exigir o cache atual.
-let cache;
-if(got===BASE||got===OUTPUT)cache=fs.readFileSync('sw.js','utf8');
-else if(process.env.AGENDA_V124_OUTPUT_COMMIT)cache=show(process.env.AGENDA_V124_OUTPUT_COMMIT,'sw.js');
-else {const revs=cp.execFileSync('git',['log','--all','--format=%H','--','sw.js'],{encoding:'utf8',maxBuffer:10000000}).trim().split('\n');cache=revs.map(c=>show(c,'sw.js')).find(s=>/const C=["']agenda-v124["']/.test(s));}
+let cache;if(got===BASE||got===OUTPUT)cache=fs.readFileSync('sw.js','utf8');else cache=show('a3db728','sw.js');
 assert(cache&&/const C=["']agenda-v124["']/.test(cache),'Cache v124 ausente');
 const old=JSON.parse(base),next=JSON.parse(expected),before=new Map(old.plantas.map(p=>[p.id,p]));
 assert.equal(m.alteracoes.length,3);assert.equal(m.alteracoes.filter(a=>a.id==='choupo').length,1);
