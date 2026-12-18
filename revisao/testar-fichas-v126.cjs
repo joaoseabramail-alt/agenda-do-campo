@@ -9,7 +9,7 @@ assert.equal(sha(base),BASE);assert.equal(m.base,'5058a14');assert.equal(m.cache
 const expected=make(base);assert.equal(sha(expected),OUTPUT);
 if(process.argv.includes('--aplicar')){assert.equal(got,BASE);fs.writeFileSync('plantas.json',expected);}
 if(process.argv.includes('--verificar'))assert.equal(got,OUTPUT);
-let sw;if(got===BASE||got===OUTPUT)sw=fs.readFileSync('sw.js','utf8');else if(process.env.AGENDA_V126_OUTPUT_COMMIT)sw=show(process.env.AGENDA_V126_OUTPUT_COMMIT,'sw.js');else{const revs=cp.execFileSync('git',['log','--all','--format=%H','--','sw.js'],{encoding:'utf8',maxBuffer:10000000}).trim().split('\n');sw=revs.map(r=>show(r,'sw.js')).find(s=>/const C=["']agenda-v126["']/.test(s));}
+let sw;if(got===BASE||got===OUTPUT)sw=fs.readFileSync('sw.js','utf8');else sw=show(process.env.AGENDA_V126_OUTPUT_COMMIT||'37a86da','sw.js');
 assert(sw&&/const C=["']agenda-v126["']/.test(sw),'Cache v126 ausente');
 const old=JSON.parse(base),next=JSON.parse(expected),before=new Map(old.plantas.map(p=>[p.id,p]));
 const changed=new Set([...m.alteracoes.map(a=>a.id),...m.remocoes_notas_mensais.map(a=>a.id)]);

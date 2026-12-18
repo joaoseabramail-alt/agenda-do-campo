@@ -1,0 +1,863 @@
+{
+  "versao": "v127",
+  "base": "37a86da",
+  "cache": "agenda-v127",
+  "data": "2026-12-18",
+  "alteracoes": [
+    {
+      "id": "amendoeira",
+      "categoria": "podas",
+      "mes": "1",
+      "antes": "No repouso e em tempo seco, limite a poda de manutenção ao necessário, ajustando-a à idade e à condução. Retire madeira doente e desinfete as ferramentas. Se houver doença do chumbo, prefira a poda de verão; fevereiro não garante que a árvore ainda esteja em repouso.",
+      "depois": null,
+      "motivo": "Duplicação integral: o texto geral é mostrado na ausência da nota mensal.",
+      "fonte": null
+    },
+    {
+      "id": "amendoeira",
+      "categoria": "podas",
+      "mes": "12",
+      "antes": "No repouso e em tempo seco, limite a poda de manutenção ao necessário, ajustando-a à idade e à condução. Retire madeira doente e desinfete as ferramentas. Se houver doença do chumbo, prefira a poda de verão; fevereiro não garante que a árvore ainda esteja em repouso.",
+      "depois": null,
+      "motivo": "Duplicação integral: o texto geral é mostrado na ausência da nota mensal.",
+      "fonte": null
+    },
+    {
+      "id": "laranjeira",
+      "categoria": "podas",
+      "mes": "3",
+      "antes": "Poda ligeira fora do risco de geada, ajustada à cultivar e à colheita. Cultivares tardias e produções sobrepostas podem exigir outra época; não aplique uma data única a todos os citrinos.",
+      "depois": null,
+      "motivo": "Duplicação integral: o texto geral é mostrado na ausência da nota mensal.",
+      "fonte": null
+    },
+    {
+      "id": "laranjeira",
+      "categoria": "podas",
+      "mes": "4",
+      "antes": "Poda ligeira fora do risco de geada, ajustada à cultivar e à colheita. Cultivares tardias e produções sobrepostas podem exigir outra época; não aplique uma data única a todos os citrinos.",
+      "depois": null,
+      "motivo": "Duplicação integral: o texto geral é mostrado na ausência da nota mensal.",
+      "fonte": null
+    },
+    {
+      "id": "limoeiro",
+      "categoria": "podas",
+      "mes": "3",
+      "antes": "Poda ligeira fora do risco de geada, ajustada à cultivar e à colheita. Cultivares tardias e produções sobrepostas podem exigir outra época; não aplique uma data única a todos os citrinos.",
+      "depois": null,
+      "motivo": "Duplicação integral: o texto geral é mostrado na ausência da nota mensal.",
+      "fonte": null
+    },
+    {
+      "id": "limoeiro",
+      "categoria": "podas",
+      "mes": "4",
+      "antes": "Poda ligeira fora do risco de geada, ajustada à cultivar e à colheita. Cultivares tardias e produções sobrepostas podem exigir outra época; não aplique uma data única a todos os citrinos.",
+      "depois": null,
+      "motivo": "Duplicação integral: o texto geral é mostrado na ausência da nota mensal.",
+      "fonte": null
+    },
+    {
+      "id": "tangerineira",
+      "categoria": "podas",
+      "mes": "3",
+      "antes": "Poda ligeira fora do risco de geada, ajustada à cultivar e à colheita. Cultivares tardias e produções sobrepostas podem exigir outra época; não aplique uma data única a todos os citrinos.",
+      "depois": null,
+      "motivo": "Duplicação integral: o texto geral é mostrado na ausência da nota mensal.",
+      "fonte": null
+    },
+    {
+      "id": "tangerineira",
+      "categoria": "podas",
+      "mes": "4",
+      "antes": "Poda ligeira fora do risco de geada, ajustada à cultivar e à colheita. Cultivares tardias e produções sobrepostas podem exigir outra época; não aplique uma data única a todos os citrinos.",
+      "depois": null,
+      "motivo": "Duplicação integral: o texto geral é mostrado na ausência da nota mensal.",
+      "fonte": null
+    },
+    {
+      "id": "diospireiro",
+      "categoria": "podas",
+      "mes": "2",
+      "antes": "Em repouso e antes do abrolhamento, faça desbaste ligeiro dos ramos mortos, cruzados ou fracos. Preserve madeira de um ano e as pontas produtivas; evite encurtar todos os ramos por igual.",
+      "depois": null,
+      "motivo": "Duplicação integral: o texto geral é mostrado na ausência da nota mensal.",
+      "fonte": null
+    },
+    {
+      "id": "nogueira",
+      "categoria": "podas",
+      "mes": "8",
+      "antes": "Se necessário, retire ramos mortos ou cruzados durante o verão.",
+      "depois": null,
+      "motivo": "Duplicação integral: o texto geral é mostrado na ausência da nota mensal.",
+      "fonte": null
+    },
+    {
+      "id": "framboeseira",
+      "categoria": "podas",
+      "mes": "8",
+      "antes": "Nas variedades de verão, após a colheita corte só as varas que deram fruto e conserve as novas.",
+      "depois": null,
+      "motivo": "Duplicação integral: o texto geral é mostrado na ausência da nota mensal.",
+      "fonte": null
+    },
+    {
+      "id": "framboeseira",
+      "categoria": "podas",
+      "mes": "9",
+      "antes": "Nas variedades de verão, após a colheita corte só as varas que deram fruto e conserve as novas.",
+      "depois": null,
+      "motivo": "Duplicação integral: o texto geral é mostrado na ausência da nota mensal.",
+      "fonte": null
+    },
+    {
+      "id": "kiwi",
+      "categoria": "podas",
+      "mes": "1",
+      "antes": "Em plantas adultas, em repouso e antes da subida da seiva, renove nas plantas femininas a madeira que frutificou, conservando ramos sãos de um ano, bem distribuídos. Nos machos, reserve a poda principal para depois da floração. Pode em tempo seco, deixando as plantas com PSA para o fim; retire a lenha doente e desinfete as ferramentas.",
+      "depois": null,
+      "motivo": "Duplicação integral: o texto geral é mostrado na ausência da nota mensal.",
+      "fonte": null
+    },
+    {
+      "id": "kiwi",
+      "categoria": "podas",
+      "mes": "2",
+      "antes": "Em plantas adultas, em repouso e antes da subida da seiva, renove nas plantas femininas a madeira que frutificou, conservando ramos sãos de um ano, bem distribuídos. Nos machos, reserve a poda principal para depois da floração. Pode em tempo seco, deixando as plantas com PSA para o fim; retire a lenha doente e desinfete as ferramentas.",
+      "depois": null,
+      "motivo": "Duplicação integral: o texto geral é mostrado na ausência da nota mensal.",
+      "fonte": null
+    },
+    {
+      "id": "kiwi",
+      "categoria": "podas",
+      "mes": "12",
+      "antes": "Em plantas adultas, em repouso e antes da subida da seiva, renove nas plantas femininas a madeira que frutificou, conservando ramos sãos de um ano, bem distribuídos. Nos machos, reserve a poda principal para depois da floração. Pode em tempo seco, deixando as plantas com PSA para o fim; retire a lenha doente e desinfete as ferramentas.",
+      "depois": null,
+      "motivo": "Duplicação integral: o texto geral é mostrado na ausência da nota mensal.",
+      "fonte": null
+    },
+    {
+      "id": "ervilha",
+      "categoria": "plantar",
+      "mes": "3",
+      "antes": "No outono use variedades de inverno e evite solos encharcados.",
+      "depois": "Na primavera, semeie variedades adequadas em solo drenado, sem encharcamento.",
+      "motivo": "A nota falava de variedades de outono em meses de primavera.",
+      "fonte": "https://www.rhs.org.uk/vegetables/peas/grow-your-own"
+    },
+    {
+      "id": "ervilha",
+      "categoria": "plantar",
+      "mes": "4",
+      "antes": "No outono use variedades de inverno e evite solos encharcados.",
+      "depois": "Na primavera, semeie variedades adequadas em solo drenado, sem encharcamento.",
+      "motivo": "A nota falava de variedades de outono em meses de primavera.",
+      "fonte": "https://www.rhs.org.uk/vegetables/peas/grow-your-own"
+    },
+    {
+      "id": "fava",
+      "categoria": "plantar",
+      "mes": "1",
+      "antes": "Para o outono escolha variedades resistentes ao frio. Evite terra encharcada.",
+      "depois": "Escolha uma variedade adequada ao frio e não semeie em terra encharcada.",
+      "motivo": "O texto remetia para uma sementeira de outono quando a tarefa decorre no inverno.",
+      "fonte": null
+    },
+    {
+      "id": "fava",
+      "categoria": "plantar",
+      "mes": "2",
+      "antes": "Para o outono escolha variedades resistentes ao frio. Evite terra encharcada.",
+      "depois": "Escolha uma variedade adequada ao frio e não semeie em terra encharcada.",
+      "motivo": "O texto remetia para uma sementeira de outono quando a tarefa decorre no inverno.",
+      "fonte": null
+    },
+    {
+      "id": "cebola",
+      "categoria": "plantar",
+      "mes": "2",
+      "antes": "Para passar o inverno, escolha uma variedade de outono.",
+      "depois": "Em solo frio e encharcado, adie a plantação ou inicie os bolbilhos em módulos ao abrigo.",
+      "motivo": "A nota remetia para a passagem pelo inverno em plantação de primavera.",
+      "fonte": "https://www.rhs.org.uk/vegetables/onions/grow-your-own"
+    },
+    {
+      "id": "cebola",
+      "categoria": "plantar",
+      "mes": "3",
+      "antes": "Para passar o inverno, escolha uma variedade de outono. Use terra bem drenada. Os bolbilhos dispensam a passagem pelo alfobre.",
+      "depois": "Para plantação de primavera, use variedade própria da época e terra drenada. Os bolbilhos dispensam alfobre.",
+      "motivo": "A nota remetia para a passagem pelo inverno em plantação de primavera.",
+      "fonte": "https://www.rhs.org.uk/vegetables/onions/grow-your-own"
+    },
+    {
+      "id": "espinafre",
+      "categoria": "plantar",
+      "mes": "2",
+      "antes": "Evite calor ou frio intensos. No fim do verão espere que refresque.",
+      "depois": "Escolha variedades para a época e evite semear em solo gelado ou encharcado.",
+      "motivo": "A nota da primavera referia o fim do verão.",
+      "fonte": "https://www.rhs.org.uk/vegetables/spinach/grow-your-own"
+    },
+    {
+      "id": "espinafre",
+      "categoria": "plantar",
+      "mes": "3",
+      "antes": "Evite calor ou frio intensos. No fim do verão espere que refresque.",
+      "depois": "Escolha variedades para a época e evite semear em solo gelado ou encharcado.",
+      "motivo": "A nota da primavera referia o fim do verão.",
+      "fonte": "https://www.rhs.org.uk/vegetables/spinach/grow-your-own"
+    },
+    {
+      "id": "espinafre",
+      "categoria": "plantar",
+      "mes": "4",
+      "antes": "Evite calor ou frio intensos. No fim do verão espere que refresque.",
+      "depois": "Escolha variedades para a época e evite semear em solo gelado ou encharcado.",
+      "motivo": "A nota da primavera referia o fim do verão.",
+      "fonte": "https://www.rhs.org.uk/vegetables/spinach/grow-your-own"
+    },
+    {
+      "id": "alface",
+      "categoria": "plantar",
+      "mes": "2",
+      "antes": "Proteja as primeiras sementeiras do frio. No verão escolha variedades resistentes ao calor. Em outubro semeie variedades de inverno sob proteção.",
+      "depois": "Proteja as primeiras sementeiras e as mudas do frio; evite encharcamento.",
+      "motivo": "Nota longa reproduzia instruções de verão e outubro em todos os meses.",
+      "fonte": "https://www.rhs.org.uk/vegetables/lettuce/grow-your-own"
+    },
+    {
+      "id": "alface",
+      "categoria": "plantar",
+      "mes": "3",
+      "antes": "Proteja as primeiras sementeiras do frio. No verão escolha variedades resistentes ao calor. Em outubro semeie variedades de inverno sob proteção. Proteja as mudas do frio. No fim do outono transplante apenas sob proteção.",
+      "depois": "Proteja as primeiras sementeiras e as mudas do frio; evite encharcamento.",
+      "motivo": "Nota longa reproduzia instruções de verão e outubro em todos os meses.",
+      "fonte": "https://www.rhs.org.uk/vegetables/lettuce/grow-your-own"
+    },
+    {
+      "id": "alface",
+      "categoria": "plantar",
+      "mes": "4",
+      "antes": "Proteja as primeiras sementeiras do frio. No verão escolha variedades resistentes ao calor. Em outubro semeie variedades de inverno sob proteção. Proteja as mudas do frio. No fim do outono transplante apenas sob proteção.",
+      "depois": "Proteja as primeiras sementeiras e as mudas do frio; evite encharcamento.",
+      "motivo": "Nota longa reproduzia instruções de verão e outubro em todos os meses.",
+      "fonte": "https://www.rhs.org.uk/vegetables/lettuce/grow-your-own"
+    },
+    {
+      "id": "alface",
+      "categoria": "plantar",
+      "mes": "5",
+      "antes": "Proteja as primeiras sementeiras do frio. No verão escolha variedades resistentes ao calor. Em outubro semeie variedades de inverno sob proteção. Proteja as mudas do frio. No fim do outono transplante apenas sob proteção.",
+      "depois": "Semeie pequenas quantidades por etapas e mantenha humidade regular.",
+      "motivo": "Nota longa reproduzia instruções de verão e outubro em todos os meses.",
+      "fonte": "https://www.rhs.org.uk/vegetables/lettuce/grow-your-own"
+    },
+    {
+      "id": "alface",
+      "categoria": "plantar",
+      "mes": "6",
+      "antes": "Proteja as primeiras sementeiras do frio. No verão escolha variedades resistentes ao calor. Em outubro semeie variedades de inverno sob proteção. Proteja as mudas do frio. No fim do outono transplante apenas sob proteção.",
+      "depois": "Semeie pequenas quantidades por etapas e mantenha humidade regular.",
+      "motivo": "Nota longa reproduzia instruções de verão e outubro em todos os meses.",
+      "fonte": "https://www.rhs.org.uk/vegetables/lettuce/grow-your-own"
+    },
+    {
+      "id": "alface",
+      "categoria": "plantar",
+      "mes": "7",
+      "antes": "Proteja as primeiras sementeiras do frio. No verão escolha variedades resistentes ao calor. Em outubro semeie variedades de inverno sob proteção. Proteja as mudas do frio. No fim do outono transplante apenas sob proteção.",
+      "depois": "No calor, prefira variedades resistentes à subida à flor e alguma sombra nas horas mais quentes.",
+      "motivo": "Nota longa reproduzia instruções de verão e outubro em todos os meses.",
+      "fonte": "https://www.rhs.org.uk/vegetables/lettuce/grow-your-own"
+    },
+    {
+      "id": "alface",
+      "categoria": "plantar",
+      "mes": "8",
+      "antes": "Proteja as primeiras sementeiras do frio. No verão escolha variedades resistentes ao calor. Em outubro semeie variedades de inverno sob proteção. Proteja as mudas do frio. No fim do outono transplante apenas sob proteção.",
+      "depois": "No calor, prefira variedades resistentes à subida à flor e alguma sombra nas horas mais quentes.",
+      "motivo": "Nota longa reproduzia instruções de verão e outubro em todos os meses.",
+      "fonte": "https://www.rhs.org.uk/vegetables/lettuce/grow-your-own"
+    },
+    {
+      "id": "alface",
+      "categoria": "plantar",
+      "mes": "9",
+      "antes": "Proteja as primeiras sementeiras do frio. No verão escolha variedades resistentes ao calor. Em outubro semeie variedades de inverno sob proteção. Proteja as mudas do frio. No fim do outono transplante apenas sob proteção.",
+      "depois": "Semeie por etapas; para atravessar o inverno escolha variedades resistentes e planeie proteção.",
+      "motivo": "Nota longa reproduzia instruções de verão e outubro em todos os meses.",
+      "fonte": "https://www.rhs.org.uk/vegetables/lettuce/grow-your-own"
+    },
+    {
+      "id": "alface",
+      "categoria": "plantar",
+      "mes": "10",
+      "antes": "Proteja as primeiras sementeiras do frio. No verão escolha variedades resistentes ao calor. Em outubro semeie variedades de inverno sob proteção. Proteja as mudas do frio. No fim do outono transplante apenas sob proteção.",
+      "depois": "Para cultivar no inverno, escolha variedade resistente e proteja as mudas do frio.",
+      "motivo": "Nota longa reproduzia instruções de verão e outubro em todos os meses.",
+      "fonte": "https://www.rhs.org.uk/vegetables/lettuce/grow-your-own"
+    },
+    {
+      "id": "alface",
+      "categoria": "plantar",
+      "mes": "11",
+      "antes": "Proteja as mudas do frio. No fim do outono transplante apenas sob proteção.",
+      "depois": "Para cultivar no inverno, escolha variedade resistente e proteja as mudas do frio.",
+      "motivo": "Nota longa reproduzia instruções de verão e outubro em todos os meses.",
+      "fonte": "https://www.rhs.org.uk/vegetables/lettuce/grow-your-own"
+    },
+    {
+      "id": "alho",
+      "categoria": "plantar",
+      "mes": "10",
+      "antes": "Use dentes sãos em solo bem drenado. No fim do inverno escolha alho de plantação de primavera.",
+      "depois": "Use dentes sãos e solo bem drenado; escolha uma variedade adequada à plantação de outono/inverno.",
+      "motivo": "Nota de outono mencionava variedades de primavera, sem ajudar a operação corrente.",
+      "fonte": null
+    },
+    {
+      "id": "alho",
+      "categoria": "plantar",
+      "mes": "11",
+      "antes": "Use dentes sãos em solo bem drenado. No fim do inverno escolha alho de plantação de primavera.",
+      "depois": "Use dentes sãos e solo bem drenado; escolha uma variedade adequada à plantação de outono/inverno.",
+      "motivo": "Nota de outono mencionava variedades de primavera, sem ajudar a operação corrente.",
+      "fonte": null
+    },
+    {
+      "id": "alho",
+      "categoria": "plantar",
+      "mes": "12",
+      "antes": "Use dentes sãos em solo bem drenado. No fim do inverno escolha alho de plantação de primavera.",
+      "depois": "Use dentes sãos e solo bem drenado; escolha uma variedade adequada à plantação de outono/inverno.",
+      "motivo": "Nota de outono mencionava variedades de primavera, sem ajudar a operação corrente.",
+      "fonte": null
+    },
+    {
+      "id": "espinafre",
+      "categoria": "plantar",
+      "mes": "8",
+      "antes": "Evite calor ou frio intensos. No fim do verão espere que refresque.",
+      "depois": "Semeie quando o calor aliviar, com solo fresco e bem drenado. Evite encharcamento.",
+      "motivo": "Nota sazonal simplificada, sem referência ao frio primaveril em outono.",
+      "fonte": "https://www.rhs.org.uk/vegetables/spinach/grow-your-own"
+    },
+    {
+      "id": "espinafre",
+      "categoria": "plantar",
+      "mes": "9",
+      "antes": "Evite calor ou frio intensos. No fim do verão espere que refresque.",
+      "depois": "Semeie quando o calor aliviar, com solo fresco e bem drenado. Evite encharcamento.",
+      "motivo": "Nota sazonal simplificada, sem referência ao frio primaveril em outono.",
+      "fonte": "https://www.rhs.org.uk/vegetables/spinach/grow-your-own"
+    },
+    {
+      "id": "espinafre",
+      "categoria": "plantar",
+      "mes": "10",
+      "antes": "Evite calor ou frio intensos. No fim do verão espere que refresque.",
+      "depois": "Semeie quando o calor aliviar, com solo fresco e bem drenado. Evite encharcamento.",
+      "motivo": "Nota sazonal simplificada, sem referência ao frio primaveril em outono.",
+      "fonte": "https://www.rhs.org.uk/vegetables/spinach/grow-your-own"
+    },
+    {
+      "id": "espinafre",
+      "categoria": "plantar",
+      "mes": "11",
+      "antes": "Evite calor ou frio intensos. No fim do verão espere que refresque.",
+      "depois": "Semeie quando o calor aliviar, com solo fresco e bem drenado. Evite encharcamento.",
+      "motivo": "Nota sazonal simplificada, sem referência ao frio primaveril em outono.",
+      "fonte": "https://www.rhs.org.uk/vegetables/spinach/grow-your-own"
+    }
+  ],
+  "auditoria": {
+    "escopo": "notas.podas e notas.plantar em 161 fichas, incluindo casos anteriores v107–v126",
+    "candidatos": [
+      {
+        "id": "amendoeira",
+        "categoria": "podas",
+        "mes": "1",
+        "sinais": [
+          "nota longa (>250 caracteres)",
+          "texto igual à orientação geral"
+        ],
+        "corrigido": true
+      },
+      {
+        "id": "amendoeira",
+        "categoria": "podas",
+        "mes": "12",
+        "sinais": [
+          "nota longa (>250 caracteres)",
+          "texto igual à orientação geral"
+        ],
+        "corrigido": true
+      },
+      {
+        "id": "laranjeira",
+        "categoria": "podas",
+        "mes": "3",
+        "sinais": [
+          "texto igual à orientação geral"
+        ],
+        "corrigido": true
+      },
+      {
+        "id": "laranjeira",
+        "categoria": "podas",
+        "mes": "4",
+        "sinais": [
+          "texto igual à orientação geral"
+        ],
+        "corrigido": true
+      },
+      {
+        "id": "limoeiro",
+        "categoria": "podas",
+        "mes": "3",
+        "sinais": [
+          "texto igual à orientação geral"
+        ],
+        "corrigido": true
+      },
+      {
+        "id": "limoeiro",
+        "categoria": "podas",
+        "mes": "4",
+        "sinais": [
+          "texto igual à orientação geral"
+        ],
+        "corrigido": true
+      },
+      {
+        "id": "tangerineira",
+        "categoria": "podas",
+        "mes": "3",
+        "sinais": [
+          "texto igual à orientação geral"
+        ],
+        "corrigido": true
+      },
+      {
+        "id": "tangerineira",
+        "categoria": "podas",
+        "mes": "4",
+        "sinais": [
+          "texto igual à orientação geral"
+        ],
+        "corrigido": true
+      },
+      {
+        "id": "diospireiro",
+        "categoria": "podas",
+        "mes": "2",
+        "sinais": [
+          "texto igual à orientação geral"
+        ],
+        "corrigido": true
+      },
+      {
+        "id": "macieira",
+        "categoria": "podas",
+        "mes": "1",
+        "sinais": [
+          "nota longa (>250 caracteres)",
+          "texto igual à orientação geral"
+        ],
+        "corrigido": false
+      },
+      {
+        "id": "macieira",
+        "categoria": "podas",
+        "mes": "2",
+        "sinais": [
+          "nota longa (>250 caracteres)",
+          "texto igual à orientação geral"
+        ],
+        "corrigido": false
+      },
+      {
+        "id": "macieira",
+        "categoria": "podas",
+        "mes": "11",
+        "sinais": [
+          "nota longa (>250 caracteres)"
+        ],
+        "corrigido": false
+      },
+      {
+        "id": "macieira",
+        "categoria": "podas",
+        "mes": "12",
+        "sinais": [
+          "nota longa (>250 caracteres)",
+          "texto igual à orientação geral"
+        ],
+        "corrigido": false
+      },
+      {
+        "id": "nogueira",
+        "categoria": "podas",
+        "mes": "8",
+        "sinais": [
+          "texto igual à orientação geral"
+        ],
+        "corrigido": true
+      },
+      {
+        "id": "oliveira",
+        "categoria": "podas",
+        "mes": "2",
+        "sinais": [
+          "nota longa (>250 caracteres)"
+        ],
+        "corrigido": false
+      },
+      {
+        "id": "oliveira",
+        "categoria": "podas",
+        "mes": "3",
+        "sinais": [
+          "nota longa (>250 caracteres)"
+        ],
+        "corrigido": false
+      },
+      {
+        "id": "oliveira",
+        "categoria": "podas",
+        "mes": "4",
+        "sinais": [
+          "nota longa (>250 caracteres)"
+        ],
+        "corrigido": false
+      },
+      {
+        "id": "pereira",
+        "categoria": "podas",
+        "mes": "1",
+        "sinais": [
+          "nota longa (>250 caracteres)",
+          "texto igual à orientação geral"
+        ],
+        "corrigido": false
+      },
+      {
+        "id": "pereira",
+        "categoria": "podas",
+        "mes": "2",
+        "sinais": [
+          "nota longa (>250 caracteres)",
+          "texto igual à orientação geral"
+        ],
+        "corrigido": false
+      },
+      {
+        "id": "pereira",
+        "categoria": "podas",
+        "mes": "11",
+        "sinais": [
+          "nota longa (>250 caracteres)"
+        ],
+        "corrigido": false
+      },
+      {
+        "id": "pereira",
+        "categoria": "podas",
+        "mes": "12",
+        "sinais": [
+          "nota longa (>250 caracteres)",
+          "texto igual à orientação geral"
+        ],
+        "corrigido": false
+      },
+      {
+        "id": "framboeseira",
+        "categoria": "podas",
+        "mes": "8",
+        "sinais": [
+          "texto igual à orientação geral"
+        ],
+        "corrigido": true
+      },
+      {
+        "id": "framboeseira",
+        "categoria": "podas",
+        "mes": "9",
+        "sinais": [
+          "texto igual à orientação geral"
+        ],
+        "corrigido": true
+      },
+      {
+        "id": "kiwi",
+        "categoria": "podas",
+        "mes": "1",
+        "sinais": [
+          "nota longa (>250 caracteres)",
+          "texto igual à orientação geral"
+        ],
+        "corrigido": true
+      },
+      {
+        "id": "kiwi",
+        "categoria": "podas",
+        "mes": "2",
+        "sinais": [
+          "nota longa (>250 caracteres)",
+          "texto igual à orientação geral"
+        ],
+        "corrigido": true
+      },
+      {
+        "id": "kiwi",
+        "categoria": "podas",
+        "mes": "12",
+        "sinais": [
+          "nota longa (>250 caracteres)",
+          "texto igual à orientação geral"
+        ],
+        "corrigido": true
+      },
+      {
+        "id": "mirtilo",
+        "categoria": "podas",
+        "mes": "2",
+        "sinais": [
+          "nota longa (>250 caracteres)",
+          "texto igual à orientação geral"
+        ],
+        "corrigido": false
+      },
+      {
+        "id": "uva_mesa",
+        "categoria": "podas",
+        "mes": "1",
+        "sinais": [
+          "nota longa (>250 caracteres)",
+          "texto igual à orientação geral"
+        ],
+        "corrigido": false
+      },
+      {
+        "id": "uva_mesa",
+        "categoria": "podas",
+        "mes": "2",
+        "sinais": [
+          "nota longa (>250 caracteres)",
+          "texto igual à orientação geral"
+        ],
+        "corrigido": false
+      },
+      {
+        "id": "uva_mesa",
+        "categoria": "podas",
+        "mes": "5",
+        "sinais": [
+          "texto igual à orientação geral"
+        ],
+        "corrigido": false
+      },
+      {
+        "id": "uva_mesa",
+        "categoria": "podas",
+        "mes": "6",
+        "sinais": [
+          "texto igual à orientação geral"
+        ],
+        "corrigido": false
+      },
+      {
+        "id": "videira",
+        "categoria": "podas",
+        "mes": "1",
+        "sinais": [
+          "texto igual à orientação geral"
+        ],
+        "corrigido": false
+      },
+      {
+        "id": "videira",
+        "categoria": "podas",
+        "mes": "2",
+        "sinais": [
+          "texto igual à orientação geral"
+        ],
+        "corrigido": false
+      },
+      {
+        "id": "videira",
+        "categoria": "podas",
+        "mes": "3",
+        "sinais": [
+          "nota longa (>250 caracteres)"
+        ],
+        "corrigido": false
+      },
+      {
+        "id": "videira",
+        "categoria": "podas",
+        "mes": "12",
+        "sinais": [
+          "texto igual à orientação geral"
+        ],
+        "corrigido": false
+      },
+      {
+        "id": "lavanda",
+        "categoria": "podas",
+        "mes": "3",
+        "sinais": [
+          "texto igual à orientação geral"
+        ],
+        "corrigido": false
+      },
+      {
+        "id": "fotinia",
+        "categoria": "podas",
+        "mes": "4",
+        "sinais": [
+          "nota longa (>250 caracteres)",
+          "texto igual à orientação geral"
+        ],
+        "corrigido": false
+      },
+      {
+        "id": "glicinia",
+        "categoria": "podas",
+        "mes": "7",
+        "sinais": [
+          "texto igual à orientação geral"
+        ],
+        "corrigido": false
+      },
+      {
+        "id": "glicinia",
+        "categoria": "podas",
+        "mes": "8",
+        "sinais": [
+          "texto igual à orientação geral"
+        ],
+        "corrigido": false
+      },
+      {
+        "id": "roseira",
+        "categoria": "podas",
+        "mes": "2",
+        "sinais": [
+          "nota longa (>250 caracteres)",
+          "texto igual à orientação geral"
+        ],
+        "corrigido": false
+      },
+      {
+        "id": "roseira",
+        "categoria": "podas",
+        "mes": "11",
+        "sinais": [
+          "texto igual à orientação geral"
+        ],
+        "corrigido": false
+      },
+      {
+        "id": "abobora",
+        "categoria": "plantar",
+        "mes": "5",
+        "sinais": [
+          "nota longa (>250 caracteres)"
+        ],
+        "corrigido": false
+      },
+      {
+        "id": "curgete",
+        "categoria": "plantar",
+        "mes": "5",
+        "sinais": [
+          "nota longa (>250 caracteres)"
+        ],
+        "corrigido": false
+      },
+      {
+        "id": "ervilha",
+        "categoria": "plantar",
+        "mes": "3",
+        "sinais": [
+          "referência sazonal ao outono fora do outono"
+        ],
+        "corrigido": true
+      },
+      {
+        "id": "ervilha",
+        "categoria": "plantar",
+        "mes": "4",
+        "sinais": [
+          "referência sazonal ao outono fora do outono"
+        ],
+        "corrigido": true
+      },
+      {
+        "id": "espinafre",
+        "categoria": "plantar",
+        "mes": "2",
+        "sinais": [
+          "referência sazonal ao verão fora do verão"
+        ],
+        "corrigido": true
+      },
+      {
+        "id": "espinafre",
+        "categoria": "plantar",
+        "mes": "3",
+        "sinais": [
+          "referência sazonal ao verão fora do verão"
+        ],
+        "corrigido": true
+      },
+      {
+        "id": "espinafre",
+        "categoria": "plantar",
+        "mes": "4",
+        "sinais": [
+          "referência sazonal ao verão fora do verão"
+        ],
+        "corrigido": true
+      },
+      {
+        "id": "melancia",
+        "categoria": "plantar",
+        "mes": "5",
+        "sinais": [
+          "nota longa (>250 caracteres)"
+        ],
+        "corrigido": false
+      },
+      {
+        "id": "melao",
+        "categoria": "plantar",
+        "mes": "5",
+        "sinais": [
+          "nota longa (>250 caracteres)"
+        ],
+        "corrigido": false
+      },
+      {
+        "id": "pepino",
+        "categoria": "plantar",
+        "mes": "5",
+        "sinais": [
+          "nota longa (>250 caracteres)"
+        ],
+        "corrigido": false
+      }
+    ],
+    "total_candidatos": 51,
+    "nota": "Varredura lexical de indícios, com revisão individual dos casos corrigidos. Não certifica ausência de contradições semânticas."
+  },
+  "contagens": {
+    "meses_alterados": 0,
+    "estados_revisao_alterados": 0
+  }
+}
