@@ -1,0 +1,898 @@
+{
+  "base": "281524c",
+  "data": "2026-12-18",
+  "campos_especies": {
+    "ameixeira": [
+      "poda",
+      "toxicidade",
+      "autoctone"
+    ],
+    "amendoeira": [
+      "toxicidade"
+    ],
+    "amoreira": [
+      "toxicidade",
+      "autoctone"
+    ],
+    "aveleira": [
+      "toxicidade"
+    ],
+    "castanheiro": [
+      "recolha_sementes",
+      "toxicidade"
+    ],
+    "cerejeira": [
+      "poda",
+      "toxicidade"
+    ],
+    "laranjeira": [
+      "toxicidade",
+      "autoctone"
+    ],
+    "limoeiro": [
+      "toxicidade",
+      "autoctone"
+    ],
+    "tangerineira": [
+      "toxicidade",
+      "autoctone"
+    ],
+    "damasqueiro": [
+      "poda",
+      "toxicidade",
+      "autoctone"
+    ],
+    "diospireiro": [
+      "toxicidade",
+      "autoctone"
+    ],
+    "feijoa": [
+      "toxicidade",
+      "autoctone"
+    ],
+    "figueira": [
+      "toxicidade"
+    ],
+    "macieira": [
+      "toxicidade"
+    ],
+    "marmeleiro": [
+      "toxicidade"
+    ],
+    "medronheiro": [
+      "toxicidade"
+    ],
+    "nectarina": [
+      "poda",
+      "toxicidade",
+      "autoctone"
+    ],
+    "nespereira": [
+      "poda",
+      "toxicidade"
+    ],
+    "nogueira": [
+      "poda",
+      "toxicidade"
+    ],
+    "oliveira": [
+      "toxicidade",
+      "autoctone"
+    ],
+    "pereira": [
+      "toxicidade",
+      "autoctone"
+    ],
+    "pessegueiro": [
+      "poda",
+      "toxicidade",
+      "autoctone"
+    ],
+    "pistacheiro": [
+      "toxicidade",
+      "autoctone"
+    ],
+    "romazeira": [
+      "toxicidade"
+    ],
+    "framboeseira": [
+      "toxicidade",
+      "autoctone"
+    ],
+    "groselheira": [
+      "toxicidade",
+      "autoctone"
+    ],
+    "kiwi": [
+      "toxicidade",
+      "autoctone"
+    ],
+    "mirtilo": [
+      "toxicidade",
+      "autoctone"
+    ],
+    "morangueiro": [
+      "poda",
+      "toxicidade",
+      "autoctone"
+    ],
+    "uva_mesa": [
+      "toxicidade",
+      "autoctone"
+    ],
+    "videira": [
+      "toxicidade",
+      "autoctone"
+    ],
+    "alecrim": [
+      "floracao",
+      "toxicidade"
+    ],
+    "coentros": [
+      "poda",
+      "colheita",
+      "floracao",
+      "toxicidade"
+    ],
+    "lavanda": [
+      "toxicidade",
+      "autoctone"
+    ],
+    "loureiro": [
+      "floracao",
+      "toxicidade"
+    ],
+    "manjericao": [
+      "poda",
+      "colheita",
+      "floracao",
+      "toxicidade",
+      "autoctone"
+    ],
+    "salsa": [
+      "poda",
+      "colheita",
+      "floracao",
+      "toxicidade"
+    ],
+    "salva": [
+      "floracao",
+      "toxicidade"
+    ],
+    "tomilho": [
+      "poda",
+      "floracao",
+      "toxicidade",
+      "autoctone"
+    ],
+    "amieiro": [
+      "toxicidade"
+    ],
+    "arvore_ferro": [
+      "toxicidade",
+      "autoctone"
+    ],
+    "azereiro": [
+      "poda"
+    ],
+    "bordo_japones": [
+      "poda",
+      "recolha_sementes",
+      "toxicidade",
+      "autoctone"
+    ],
+    "carvalho_alvarinho": [
+      "recolha_sementes",
+      "toxicidade"
+    ],
+    "carvalho_pantanos": [
+      "recolha_sementes",
+      "toxicidade",
+      "autoctone"
+    ],
+    "carvalho_negral": [
+      "recolha_sementes",
+      "toxicidade"
+    ],
+    "cerejeira_brava": [
+      "poda",
+      "toxicidade",
+      "autoctone"
+    ],
+    "cerejeira_japao": [
+      "poda",
+      "toxicidade",
+      "autoctone"
+    ],
+    "choupo": [
+      "toxicidade",
+      "autoctone"
+    ],
+    "cornus_kousa": [
+      "toxicidade",
+      "autoctone"
+    ],
+    "extremosa": [
+      "toxicidade",
+      "autoctone"
+    ],
+    "freixo": [
+      "toxicidade"
+    ],
+    "ginkgo": [
+      "autoctone"
+    ],
+    "liquidambar": [
+      "recolha_sementes",
+      "toxicidade",
+      "autoctone"
+    ],
+    "magnolia_grandiflora": [
+      "poda",
+      "toxicidade",
+      "autoctone"
+    ],
+    "magnolia_stellata": [
+      "poda",
+      "toxicidade",
+      "autoctone"
+    ],
+    "olaia": [
+      "poda",
+      "toxicidade",
+      "autoctone"
+    ],
+    "pilriteiro": [
+      "toxicidade"
+    ],
+    "pinheiro_manso": [
+      "toxicidade"
+    ],
+    "platano": [
+      "toxicidade",
+      "autoctone"
+    ],
+    "salgueiro_cinzento": [
+      "toxicidade"
+    ],
+    "sobreiro": [
+      "poda",
+      "recolha_sementes",
+      "toxicidade"
+    ],
+    "stewartia": [
+      "toxicidade",
+      "autoctone"
+    ],
+    "tilia": [
+      "toxicidade",
+      "autoctone"
+    ],
+    "vidoeiro": [
+      "poda",
+      "toxicidade"
+    ],
+    "castanheiro_india": [
+      "autoctone"
+    ],
+    "aucuba": [
+      "autoctone"
+    ],
+    "azalea": [
+      "poda",
+      "autoctone"
+    ],
+    "budleia": [
+      "toxicidade",
+      "autoctone"
+    ],
+    "buganvilia": [
+      "toxicidade",
+      "autoctone"
+    ],
+    "buxo": [
+      "poda",
+      "autoctone"
+    ],
+    "camelia": [
+      "poda",
+      "toxicidade",
+      "autoctone"
+    ],
+    "crisantemo": [
+      "poda",
+      "floracao",
+      "toxicidade",
+      "autoctone"
+    ],
+    "folhado": [
+      "poda",
+      "toxicidade",
+      "autoctone"
+    ],
+    "forsitia": [
+      "poda",
+      "toxicidade",
+      "autoctone"
+    ],
+    "fotinia": [
+      "toxicidade",
+      "autoctone"
+    ],
+    "fucsia": [
+      "floracao",
+      "toxicidade",
+      "autoctone"
+    ],
+    "glicinia": [
+      "floracao",
+      "autoctone"
+    ],
+    "hamamelis": [
+      "toxicidade",
+      "autoctone"
+    ],
+    "hibisco": [
+      "toxicidade",
+      "autoctone"
+    ],
+    "hortensia": [
+      "autoctone"
+    ],
+    "hortensia_carvalho": [
+      "autoctone"
+    ],
+    "jasmim": [
+      "poda",
+      "toxicidade",
+      "autoctone"
+    ],
+    "lantana": [
+      "poda",
+      "adubacao",
+      "autoctone"
+    ],
+    "lilas": [
+      "poda",
+      "toxicidade",
+      "autoctone"
+    ],
+    "limpa_garrafas": [
+      "poda",
+      "recolha_sementes",
+      "toxicidade",
+      "autoctone"
+    ],
+    "loendro": [
+      "poda",
+      "autoctone"
+    ],
+    "louro_cerejo": [
+      "poda",
+      "autoctone"
+    ],
+    "lucia_lima": [
+      "toxicidade",
+      "autoctone"
+    ],
+    "osmanto": [
+      "poda",
+      "toxicidade",
+      "autoctone"
+    ],
+    "pitosporo": [
+      "toxicidade",
+      "autoctone"
+    ],
+    "quaresmeira": [
+      "toxicidade",
+      "autoctone"
+    ],
+    "roseira": [
+      "floracao",
+      "toxicidade",
+      "autoctone"
+    ],
+    "sardinheira": [
+      "floracao",
+      "toxicidade",
+      "autoctone"
+    ],
+    "tamargueira": [
+      "toxicidade",
+      "autoctone"
+    ],
+    "abobora": [
+      "colheita",
+      "adubacao",
+      "floracao",
+      "toxicidade",
+      "autoctone"
+    ],
+    "acelga": [
+      "colheita",
+      "adubacao",
+      "floracao",
+      "toxicidade",
+      "autoctone"
+    ],
+    "alface": [
+      "colheita",
+      "adubacao",
+      "floracao",
+      "toxicidade",
+      "autoctone"
+    ],
+    "alho": [
+      "colheita",
+      "adubacao",
+      "floracao",
+      "toxicidade",
+      "autoctone"
+    ],
+    "alho_frances": [
+      "colheita",
+      "adubacao",
+      "floracao",
+      "toxicidade",
+      "autoctone"
+    ],
+    "batata": [
+      "colheita",
+      "adubacao",
+      "floracao",
+      "toxicidade",
+      "autoctone"
+    ],
+    "batata_doce": [
+      "colheita",
+      "adubacao",
+      "floracao",
+      "toxicidade",
+      "autoctone"
+    ],
+    "beringela": [
+      "colheita",
+      "adubacao",
+      "floracao",
+      "toxicidade",
+      "autoctone"
+    ],
+    "beterraba": [
+      "colheita",
+      "adubacao",
+      "floracao",
+      "toxicidade",
+      "autoctone"
+    ],
+    "brocolos": [
+      "colheita",
+      "adubacao",
+      "floracao",
+      "toxicidade",
+      "autoctone"
+    ],
+    "cebola": [
+      "colheita",
+      "adubacao",
+      "floracao",
+      "toxicidade",
+      "autoctone"
+    ],
+    "cenoura": [
+      "colheita",
+      "adubacao",
+      "floracao",
+      "toxicidade",
+      "autoctone"
+    ],
+    "chicoria": [
+      "colheita",
+      "adubacao",
+      "floracao",
+      "toxicidade",
+      "autoctone"
+    ],
+    "couve_coracao": [
+      "colheita",
+      "adubacao",
+      "floracao",
+      "toxicidade",
+      "autoctone"
+    ],
+    "couve_flor": [
+      "colheita",
+      "adubacao",
+      "floracao",
+      "toxicidade",
+      "autoctone"
+    ],
+    "couve_galega": [
+      "colheita",
+      "adubacao",
+      "floracao",
+      "toxicidade",
+      "autoctone"
+    ],
+    "couve_lombarda": [
+      "colheita",
+      "adubacao",
+      "floracao",
+      "toxicidade",
+      "autoctone"
+    ],
+    "couve_tronchuda": [
+      "colheita",
+      "adubacao",
+      "floracao",
+      "toxicidade",
+      "autoctone"
+    ],
+    "curgete": [
+      "colheita",
+      "adubacao",
+      "floracao",
+      "toxicidade",
+      "autoctone"
+    ],
+    "endivia": [
+      "colheita",
+      "adubacao",
+      "floracao",
+      "toxicidade",
+      "autoctone"
+    ],
+    "ervilha": [
+      "colheita",
+      "adubacao",
+      "floracao",
+      "toxicidade",
+      "autoctone"
+    ],
+    "espargo": [
+      "colheita",
+      "adubacao",
+      "floracao",
+      "toxicidade",
+      "autoctone"
+    ],
+    "espinafre": [
+      "colheita",
+      "adubacao",
+      "floracao",
+      "toxicidade",
+      "autoctone"
+    ],
+    "fava": [
+      "colheita",
+      "adubacao",
+      "floracao",
+      "toxicidade",
+      "autoctone"
+    ],
+    "feijao": [
+      "colheita",
+      "adubacao",
+      "floracao",
+      "toxicidade",
+      "autoctone"
+    ],
+    "melancia": [
+      "colheita",
+      "adubacao",
+      "floracao",
+      "toxicidade",
+      "autoctone"
+    ],
+    "melao": [
+      "colheita",
+      "adubacao",
+      "toxicidade",
+      "autoctone"
+    ],
+    "milho": [
+      "colheita",
+      "adubacao",
+      "floracao",
+      "toxicidade",
+      "autoctone"
+    ],
+    "nabo": [
+      "colheita",
+      "adubacao",
+      "floracao",
+      "toxicidade",
+      "autoctone"
+    ],
+    "pepino": [
+      "colheita",
+      "adubacao",
+      "floracao",
+      "toxicidade",
+      "autoctone"
+    ],
+    "pimento": [
+      "colheita",
+      "adubacao",
+      "floracao",
+      "toxicidade",
+      "autoctone"
+    ],
+    "pimento_padron": [
+      "adubacao"
+    ],
+    "rabanete": [
+      "colheita",
+      "adubacao",
+      "floracao",
+      "toxicidade",
+      "autoctone"
+    ],
+    "tomate": [
+      "poda",
+      "colheita",
+      "adubacao",
+      "floracao",
+      "toxicidade",
+      "autoctone"
+    ],
+    "jacinto": [
+      "poda",
+      "adubacao",
+      "autoctone"
+    ],
+    "narciso": [
+      "poda",
+      "adubacao",
+      "floracao",
+      "autoctone"
+    ],
+    "tulipa": [
+      "poda",
+      "adubacao",
+      "floracao",
+      "autoctone"
+    ],
+    "suculentas": [
+      "poda",
+      "adubacao",
+      "floracao",
+      "toxicidade",
+      "autoctone"
+    ],
+    "jacaranda": [
+      "toxicidade",
+      "autoctone"
+    ],
+    "melia": [
+      "autoctone"
+    ],
+    "magnolia_acuminata": [
+      "poda",
+      "recolha_sementes",
+      "toxicidade",
+      "autoctone"
+    ],
+    "cipreste_macrocarpa": [
+      "poda",
+      "toxicidade",
+      "autoctone"
+    ],
+    "cladrastis": [
+      "poda",
+      "recolha_sementes",
+      "toxicidade",
+      "autoctone"
+    ],
+    "choupo_negro": [
+      "toxicidade"
+    ],
+    "choupo_branco": [
+      "toxicidade"
+    ],
+    "choupo_tremedor": [
+      "toxicidade"
+    ],
+    "carvalho_cerquinho": [
+      "floracao",
+      "recolha_sementes",
+      "toxicidade"
+    ],
+    "azinheira": [
+      "floracao",
+      "recolha_sementes",
+      "toxicidade"
+    ],
+    "tramazeira": [
+      "recolha_sementes"
+    ],
+    "sorveira": [
+      "recolha_sementes",
+      "toxicidade"
+    ],
+    "ulmeiro": [
+      "toxicidade"
+    ],
+    "pereira_brava": [
+      "recolha_sementes",
+      "toxicidade"
+    ],
+    "pinheiro_bravo": [
+      "recolha_sementes",
+      "toxicidade"
+    ],
+    "poligala": [
+      "autoctone"
+    ],
+    "pitosporo_tenuifolium": [
+      "autoctone"
+    ],
+    "tuia_gigante": [
+      "autoctone"
+    ],
+    "cipreste_comum": [
+      "autoctone"
+    ],
+    "ameixeira_jardim": [
+      "autoctone"
+    ],
+    "leucadendron": [
+      "autoctone"
+    ],
+    "alfeneiro_japao": [
+      "autoctone"
+    ],
+    "goji": [
+      "autoctone"
+    ],
+    "marmeleiro_japao": [
+      "autoctone"
+    ]
+  },
+  "grupos_tratamentos": [
+    "Macieira e pereira",
+    "Pessegueiro e nectarina",
+    "Ameixeira e damasqueiro",
+    "Cerejeira",
+    "Amendoeira",
+    "Oliveira",
+    "Videira e uva de mesa",
+    "Citrinos",
+    "Castanheiro",
+    "Nogueira",
+    "Figueira",
+    "Feijoa",
+    "Romãzeira",
+    "Kiwi",
+    "Mirtilo",
+    "Morangueiro",
+    "Framboeseira e groselheira",
+    "Tomate",
+    "Batata",
+    "Pimento e beringela",
+    "Abóbora e curgete",
+    "Melancia, melão e pepino",
+    "Couves e brócolos",
+    "Alho, cebola e alho-francês",
+    "Alface, acelga e espinafre",
+    "Fava, ervilha e feijão",
+    "Cenoura",
+    "Buxo",
+    "Roseira",
+    "Camélia e azálea",
+    "Loureiro",
+    "Carvalhos",
+    "Pinheiro-manso e pinheiro-bravo",
+    "Sobreiro",
+    "Amieiro",
+    "Plátano",
+    "Hortênsia",
+    "Extremosa",
+    "Loendro",
+    "Quaresmeira",
+    "Sardinheira",
+    "Marmeleiro",
+    "Nespereira",
+    "Espargo",
+    "Milho",
+    "Amoreira",
+    "Aveleira",
+    "Diospireiro",
+    "Medronheiro",
+    "Pistacheiro",
+    "Batata-doce",
+    "Beterraba",
+    "Chicória",
+    "Endívia",
+    "Nabo e nabiças",
+    "Rabanete",
+    "Cipreste-de-Monterey",
+    "Ulmeiro"
+  ],
+  "fontes_parciais": {
+    "ameixeira": {
+      "poda": [
+        "RHS — How to grow plums",
+        "https://www.rhs.org.uk/fruit/plums/grow-your-own",
+        "Pruning and Training"
+      ]
+    },
+    "damasqueiro": {
+      "poda": [
+        "RHS — How to grow apricots",
+        "https://www.rhs.org.uk/fruit/apricots/grow-your-own",
+        "Pruning and Training"
+      ]
+    },
+    "cerejeira": {
+      "poda": [
+        "RHS — How to grow cherries",
+        "https://www.rhs.org.uk/fruit/cherries/grow-your-own",
+        "Pruning and Training"
+      ]
+    },
+    "pessegueiro": {
+      "poda": [
+        "RHS — How to grow peaches",
+        "https://www.rhs.org.uk/fruit/peaches/grow-your-own",
+        "Pruning and Training"
+      ]
+    },
+    "nectarina": {
+      "poda": [
+        "RHS — stone fruit summer pruning",
+        "https://www.rhs.org.uk/advice/grow-your-own/features/summer-pruning-trained-stone-fruit",
+        "Timing and dry-weather pruning (peaches and nectarines)"
+      ]
+    },
+    "curgete": {
+      "adubacao": [
+        "RHS — How to grow courgettes",
+        "https://www.rhs.org.uk/vegetables/courgettes/grow-your-own",
+        "Feeding"
+      ],
+      "colheita": [
+        "RHS — How to grow courgettes",
+        "https://www.rhs.org.uk/vegetables/courgettes/grow-your-own",
+        "Harvesting"
+      ]
+    },
+    "tomate": {
+      "adubacao": [
+        "RHS — How to grow tomatoes",
+        "https://www.rhs.org.uk/vegetables/tomatoes/grow-your-own",
+        "Feeding"
+      ]
+    },
+    "cenoura": {
+      "colheita": [
+        "RHS — How to grow carrots",
+        "https://www.rhs.org.uk/vegetables/carrots/grow-your-own",
+        "Harvesting"
+      ]
+    },
+    "batata": {
+      "colheita": [
+        "RHS — How to grow potatoes",
+        "https://www.rhs.org.uk/vegetables/potatoes/grow-your-own",
+        "Harvesting"
+      ]
+    }
+  },
+  "estatisticas": {
+    "adubacao.parcial": 2,
+    "adubacao.provisorio": 37,
+    "autoctone.provisorio": 120,
+    "colheita.parcial": 3,
+    "colheita.provisorio": 33,
+    "floracao.provisorio": 49,
+    "poda.parcial": 5,
+    "poda.provisorio": 37,
+    "recolha_sementes.provisorio": 16,
+    "toxicidade.provisorio": 130,
+    "tratamentos.problemas.provisorio": 58,
+    "tratamentos.vigiar.provisorio": 58
+  },
+  "total_campos_especies": 432,
+  "total_registos": 548
+}

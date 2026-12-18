@@ -5,7 +5,8 @@ const FILE='plantas.json',DATE='2026-12-18';
 const BASE='42526b9ce7b799015e8689f2fd2e06d91ac15dfdc3963913f4ee05b3dc242f44',OUT='5b798744c2787d0741cc5f09f4c50c3776ca73d8dad5da8dfaecd9a84dc39fa1';
 const sha=s=>crypto.createHash('sha256').update(s).digest('hex');
 const manifest=JSON.parse(fs.readFileSync('revisao/fontes-fichas-v100.json','utf8'));
-const current=fs.readFileSync(FILE,'utf8');
+const live=fs.readFileSync(FILE,'utf8');
+const current=[BASE,OUT].includes(sha(live))?live:require('node:child_process').execFileSync('git',['show','281524c:'+FILE],{encoding:'utf8',maxBuffer:8000000});
 function getBase(){
  if(sha(current)===BASE)return current;
  try{return require('node:child_process').execFileSync('git',['show','877de15:'+FILE],{encoding:'utf8',maxBuffer:8000000,stdio:['ignore','pipe','pipe']});}

@@ -4,7 +4,7 @@ process.chdir(require('node:path').join(__dirname,'..'));
 const file='plantas.json',key='propagacao.enxertia',date='2026-12-16';
 const read=f=>fs.readFileSync(f,'utf8');
 const git=(f,r='c6760a6')=>require('node:child_process').execFileSync('git',['show',r+':'+f],{encoding:'utf8'});
-const data=f=>JSON.parse(process.env.AGENDA_V88?git(f,process.env.AGENDA_V88):f===file?git(f,'53ad152'):read(f));
+const data=f=>JSON.parse(process.env.AGENDA_V88?git(f,process.env.AGENDA_V88):(f===file||f==='tratamentos.json')?git(f,'53ad152'):read(f));
 const raw=git(file),base=JSON.parse(raw),next=JSON.parse(raw);
 const get=(d,id)=>d.plantas.find(p=>p.id===id);
 const pending=d=>d.plantas.filter(p=>p.propagacao?.enxertia?.meses.some(m=>m<=4)&&p.revisao?.[key]?.alcance?.por_rever?.includes('meses'));

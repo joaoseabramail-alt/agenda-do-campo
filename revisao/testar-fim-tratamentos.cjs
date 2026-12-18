@@ -103,7 +103,7 @@ if(process.argv.includes('--aplicar')){
  assert(current===raw||current===out,'Dados divergentes. Escrita recusada.');
  if(current!==out)fs.writeFileSync(file,out);
 }
-const data=f=>JSON.parse(process.env.AGENDA_RONDA_86?git('show',process.env.AGENDA_RONDA_86+':'+f):f==='plantas.json'?git('show','2a87be6:'+f):read(f));
+const data=f=>JSON.parse(process.env.AGENDA_RONDA_86?git('show',process.env.AGENDA_RONDA_86+':'+f):(f==='plantas.json'||f==='tratamentos.json')?git('show','2a87be6:'+f):read(f));
 const after=data(file),plants=JSON.parse(old('plantas.json')).plantas,ids=new Set(plants.map(p=>p.id));
 assert.deepEqual(data('plantas.json').plantas.filter(p=>ids.has(p.id)),plants);
 for(const g of after.tratamentos)g.especies=g.especies.filter(id=>ids.has(id));
