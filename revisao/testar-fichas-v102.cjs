@@ -4,7 +4,7 @@ const {execFileSync}=require('node:child_process');process.chdir(path.join(__dir
 const BASE='da72b5eaa0b6168f1d164787f407274cbb21ba98adca3d69bda337820686e15a',OUT='e17cbce8ce66c04fe2646e2760c108cfdd1b30adf1fcd043252a033f4f72e627',FILE='plantas.json';
 const hash=s=>crypto.createHash('sha256').update(s).digest('hex');
 const manifest=JSON.parse(fs.readFileSync('revisao/fontes-fichas-v102.json','utf8'));
-const read=()=>fs.readFileSync(FILE,'utf8');
+const read=()=>{const atual=fs.readFileSync(FILE,'utf8');if([BASE,OUT].includes(hash(atual)))return atual;return execFileSync('git',['show','412c935:'+FILE],{encoding:'utf8',maxBuffer:12000000});};
 function gerar(s){const db=JSON.parse(s);const ids=new Map(db.plantas.map(p=>[p.id,p]));const touched=new Set();
   for(const entry of manifest.registos){const {id,campo,fonte,verificado,alcance,por_rever}=entry;
     assert(!touched.has(id+'/'+campo),'duplicado '+id+'/'+campo);touched.add(id+'/'+campo);

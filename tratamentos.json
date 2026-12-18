@@ -208,19 +208,31 @@
      }
     },
     "problemas": {
-     "estado": "provisorio",
+     "estado": "parcial",
      "data_revisao": "2026-12-18",
      "alcance": {
-      "verificado": [],
+      "verificado": [
+       "identificacao"
+      ],
       "por_rever": [
        "texto"
       ]
      },
-     "fontes": [],
-     "nota": "Lista de problemas herdada; não confirma a presença, a identificação ou a pressão do inimigo nesta parcela. Diagnosticar sintomas e consultar avisos agrícolas antes de decidir intervir.",
+     "fontes": [
+      {
+       "titulo": "RHS — Pedrado de macieira e pereira",
+       "url": "https://www.rhs.org.uk/disease/apple-and-pear-scab",
+       "seccao": "Apple and pear scab — symptoms",
+       "consultado": "2026-12-18",
+       "sustenta": [
+        "identificacao"
+       ]
+      }
+     ],
+     "nota": "A fonte confirma a relevância dos problemas identificados na nota, mas não cobre necessariamente todos os inimigos listados. Não foi confirmada a presença nas parcelas nem a necessidade de tratamento.",
      "adaptacao_local": {
       "estado": "provisoria",
-      "nota": "Verificar no terreno em Sardoura e consultar os avisos fitossanitários regionais atuais."
+      "nota": "Para decisões em Sardoura, confirmar sintomas no terreno e consultar avisos fitossanitários regionais atuais. Os meses de vigiar continuam provisórios."
      }
     }
    }
@@ -422,19 +434,31 @@
      }
     },
     "problemas": {
-     "estado": "provisorio",
+     "estado": "parcial",
      "data_revisao": "2026-12-18",
      "alcance": {
-      "verificado": [],
+      "verificado": [
+       "identificacao"
+      ],
       "por_rever": [
        "texto"
       ]
      },
-     "fontes": [],
-     "nota": "Lista de problemas herdada; não confirma a presença, a identificação ou a pressão do inimigo nesta parcela. Diagnosticar sintomas e consultar avisos agrícolas antes de decidir intervir.",
+     "fontes": [
+      {
+       "titulo": "RHS — Lepra do pessegueiro",
+       "url": "https://www.rhs.org.uk/disease/peach-leaf-curl",
+       "seccao": "Peach leaf curl — peaches and nectarines",
+       "consultado": "2026-12-18",
+       "sustenta": [
+        "identificacao"
+       ]
+      }
+     ],
+     "nota": "A fonte confirma a relevância dos problemas identificados na nota, mas não cobre necessariamente todos os inimigos listados. Não foi confirmada a presença nas parcelas nem a necessidade de tratamento.",
      "adaptacao_local": {
       "estado": "provisoria",
-      "nota": "Verificar no terreno em Sardoura e consultar os avisos fitossanitários regionais atuais."
+      "nota": "Para decisões em Sardoura, confirmar sintomas no terreno e consultar avisos fitossanitários regionais atuais. Os meses de vigiar continuam provisórios."
      }
     }
    }
@@ -1536,19 +1560,31 @@
      }
     },
     "problemas": {
-     "estado": "provisorio",
+     "estado": "parcial",
      "data_revisao": "2026-12-18",
      "alcance": {
-      "verificado": [],
+      "verificado": [
+       "identificacao"
+      ],
       "por_rever": [
        "texto"
       ]
      },
-     "fontes": [],
-     "nota": "Lista de problemas herdada; não confirma a presença, a identificação ou a pressão do inimigo nesta parcela. Diagnosticar sintomas e consultar avisos agrícolas antes de decidir intervir.",
+     "fontes": [
+      {
+       "titulo": "RHS — Míldio, oídio e podridão cinzenta",
+       "url": "https://www.rhs.org.uk/disease/grapevine-diseases",
+       "seccao": "Grapevine diseases — downy mildew, powdery mildew, grey mould",
+       "consultado": "2026-12-18",
+       "sustenta": [
+        "identificacao"
+       ]
+      }
+     ],
+     "nota": "A fonte confirma a relevância dos problemas identificados na nota, mas não cobre necessariamente todos os inimigos listados. Não foi confirmada a presença nas parcelas nem a necessidade de tratamento.",
      "adaptacao_local": {
       "estado": "provisoria",
-      "nota": "Verificar no terreno em Sardoura e consultar os avisos fitossanitários regionais atuais."
+      "nota": "Para decisões em Sardoura, confirmar sintomas no terreno e consultar avisos fitossanitários regionais atuais. Os meses de vigiar continuam provisórios."
      }
     }
    }
@@ -3518,19 +3554,31 @@
      }
     },
     "problemas": {
-     "estado": "provisorio",
+     "estado": "parcial",
      "data_revisao": "2026-12-18",
      "alcance": {
-      "verificado": [],
+      "verificado": [
+       "identificacao"
+      ],
       "por_rever": [
        "texto"
       ]
      },
-     "fontes": [],
-     "nota": "Lista de problemas herdada; não confirma a presença, a identificação ou a pressão do inimigo nesta parcela. Diagnosticar sintomas e consultar avisos agrícolas antes de decidir intervir.",
+     "fontes": [
+      {
+       "titulo": "RHS — Oídio",
+       "url": "https://www.rhs.org.uk/disease/powdery-mildews",
+       "seccao": "Powdery mildews — cucurbits",
+       "consultado": "2026-12-18",
+       "sustenta": [
+        "identificacao"
+       ]
+      }
+     ],
+     "nota": "A fonte confirma a relevância dos problemas identificados na nota, mas não cobre necessariamente todos os inimigos listados. Não foi confirmada a presença nas parcelas nem a necessidade de tratamento.",
      "adaptacao_local": {
       "estado": "provisoria",
-      "nota": "Verificar no terreno em Sardoura e consultar os avisos fitossanitários regionais atuais."
+      "nota": "Para decisões em Sardoura, confirmar sintomas no terreno e consultar avisos fitossanitários regionais atuais. Os meses de vigiar continuam provisórios."
      }
     }
    }

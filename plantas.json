@@ -3498,7 +3498,7 @@
    "resistencia_geada": "Proteja os frutos, a rebentação e as árvores jovens. A cultivar Eureka é particularmente sensível à geada.",
    "exposicao": "Sol pleno, em local abrigado.",
    "autoctone": null,
-   "toxicidade": null,
+   "toxicidade": "O contacto com sumo ou casca de limão seguido de exposição solar pode provocar reação na pele. Lave a pele e evite o sol após contacto.",
    "notas": {
     "podas": {
      "3": "Poda ligeira fora do risco de geada, ajustada à cultivar e à colheita. Cultivares tardias e produções sobrepostas podem exigir outra época; não aplique uma data única a todos os citrinos.",
@@ -3877,27 +3877,27 @@
      "data_revisao": "2026-12-18",
      "alcance": {
       "verificado": [
-       "identificacao"
+       "texto"
       ],
       "por_rever": [
-       "texto"
+       "identificacao"
       ]
      },
      "fontes": [
       {
-       "titulo": "RHS — Citrus — lemon",
+       "titulo": "RHS — Guia de plantas potencialmente nocivas",
        "url": "https://www.rhs.org.uk/prevention-protection/potentially-harmful-garden-plants",
-       "seccao": "Citrus — lemon",
+       "seccao": "Citrus — lemon, fruit harmful to skin with sunlight",
        "consultado": "2026-12-18",
        "sustenta": [
-        "identificacao"
+        "texto"
        ]
       }
      ],
-     "nota": "A RHS identifica risco de reação na pele exposta ao sol após contacto com citrinos como o limão; não é avaliação global de comestibilidade. Por verificar: outros órgãos, dose, espécies animais e valor do campo toxicidade. Validação apenas do risco ou técnica específica indicada pela fonte; o conteúdo operativo e a época da ficha não foram revalidados.",
+     "nota": "Aviso visível validado apenas para o risco, o órgão e a via de exposição explicitamente indicados. Não equivale a uma avaliação integral de toxicidade da espécie; nem um alimento normalmente comestível é declarado perigoso na íntegra.",
      "adaptacao_local": {
       "estado": "provisoria",
-      "nota": "Não há observação datada em Sardoura que valide a janela ou decisão prática. Confirmar no terreno."
+      "nota": "O aviso refere um risco toxicológico geral, não um calendário fenológico de Sardoura."
      }
     },
     "autoctone": {
@@ -4475,7 +4475,7 @@
    "resistencia_geada": "Flores e frutos recém-formados são sensíveis às geadas tardias. Evite fundos onde se acumule ar frio.",
    "exposicao": "Sol pleno, em local abrigado.",
    "autoctone": null,
-   "toxicidade": null,
+   "toxicidade": "Não coma a amêndoa que está dentro do caroço do damasco: pode ser prejudicial. A polpa madura é comestível.",
    "notas": {
     "enx": {
      "2": "Em viveiro protegido, garfo à inglesa com lingueta em porta-enxerto jovem ainda dormente.",
@@ -4826,27 +4826,27 @@
      "data_revisao": "2026-12-18",
      "alcance": {
       "verificado": [
-       "identificacao"
+       "texto"
       ],
       "por_rever": [
-       "texto"
+       "identificacao"
       ]
      },
      "fontes": [
       {
-       "titulo": "RHS — Prunus armeniaca — Potentially harmful",
+       "titulo": "RHS — Damasqueiro",
        "url": "https://www.rhs.org.uk/plants/13949/prunus-armeniaca/details",
-       "seccao": "Prunus armeniaca — Potentially harmful",
+       "seccao": "Potentially harmful — seed kernels",
        "consultado": "2026-12-18",
        "sustenta": [
-        "identificacao"
+        "texto"
        ]
       }
      ],
-     "nota": "A RHS identifica perigo na ingestão da amêndoa do caroço do damasco; a polpa do fruto é comestível. Por verificar: outras partes e risco para animais. Validação apenas do risco ou técnica específica indicada pela fonte; o conteúdo operativo e a época da ficha não foram revalidados.",
+     "nota": "Aviso visível validado apenas para o risco, o órgão e a via de exposição explicitamente indicados. Não equivale a uma avaliação integral de toxicidade da espécie; nem um alimento normalmente comestível é declarado perigoso na íntegra.",
      "adaptacao_local": {
       "estado": "provisoria",
-      "nota": "Não há observação datada em Sardoura que valide a janela ou decisão prática. Confirmar no terreno."
+      "nota": "O aviso refere um risco toxicológico geral, não um calendário fenológico de Sardoura."
      }
     },
     "autoctone": {
@@ -5862,7 +5862,7 @@
    "resistencia_geada": "Os rebentos e figos jovens sofrem com geada. Proteja plantas jovens ou em vaso do frio intenso.",
    "exposicao": "Sol pleno, em local abrigado.",
    "autoctone": true,
-   "toxicidade": null,
+   "toxicidade": "A seiva da figueira pode provocar reação na pele quando exposta ao sol. Use luvas e lave a pele após contacto.",
    "notas": {
     "alp": {
      "3": "Pode iniciar a alporquia quando a planta retomar o crescimento e passar o risco de geadas fortes."
@@ -6252,27 +6252,27 @@
      "data_revisao": "2026-12-18",
      "alcance": {
       "verificado": [
-       "identificacao"
+       "texto"
       ],
       "por_rever": [
-       "texto"
+       "identificacao"
       ]
      },
      "fontes": [
       {
-       "titulo": "RHS — Ficus carica",
+       "titulo": "RHS — Guia de plantas potencialmente nocivas",
        "url": "https://www.rhs.org.uk/prevention-protection/potentially-harmful-garden-plants",
-       "seccao": "Ficus carica",
+       "seccao": "Ficus carica — harmful to skin with sunlight",
        "consultado": "2026-12-18",
        "sustenta": [
-        "identificacao"
+        "texto"
        ]
       }
      ],
-     "nota": "A RHS assinala fototoxicidade por contacto com a figueira seguida de exposição solar; o fruto maduro não é classificado aqui como perigoso. Por verificar: outros órgãos, dose, espécies animais e valor do campo toxicidade. Validação apenas do risco ou técnica específica indicada pela fonte; o conteúdo operativo e a época da ficha não foram revalidados.",
+     "nota": "Aviso visível validado apenas para o risco, o órgão e a via de exposição explicitamente indicados. Não equivale a uma avaliação integral de toxicidade da espécie; nem um alimento normalmente comestível é declarado perigoso na íntegra.",
      "adaptacao_local": {
       "estado": "provisoria",
-      "nota": "Não há observação datada em Sardoura que valide a janela ou decisão prática. Confirmar no terreno."
+      "nota": "O aviso refere um risco toxicológico geral, não um calendário fenológico de Sardoura."
      }
     }
    }
@@ -14588,7 +14588,7 @@
    "resistencia_geada": "Tolera algum frio em solo drenado; geadas persistentes e solo húmido aumentam o risco.",
    "exposicao": "Sol pleno.",
    "autoctone": true,
-   "toxicidade": null,
+   "toxicidade": "O contacto com alecrim pode provocar alergia na pele em pessoas sensíveis. Use luvas se notar irritação.",
    "notas": {
     "estacas": {
      "4": "Na primavera, destaque um rebento lateral com um pequeno talão de madeira mais velha.",
@@ -14897,27 +14897,27 @@
      "data_revisao": "2026-12-18",
      "alcance": {
       "verificado": [
-       "identificacao"
+       "texto"
       ],
       "por_rever": [
-       "texto"
+       "identificacao"
       ]
      },
      "fontes": [
       {
-       "titulo": "RHS — Salvia rosmarinus",
+       "titulo": "RHS — Guia de plantas potencialmente nocivas",
        "url": "https://www.rhs.org.uk/prevention-protection/potentially-harmful-garden-plants",
-       "seccao": "Salvia rosmarinus",
+       "seccao": "Salvia rosmarinus — skin allergen",
        "consultado": "2026-12-18",
        "sustenta": [
-        "identificacao"
+        "texto"
        ]
       }
      ],
-     "nota": "A RHS identifica possível alergia cutânea ao alecrim; não implica que a erva culinária seja tóxica ao consumo habitual. Por verificar: outros órgãos, dose, espécies animais e valor do campo toxicidade. Validação apenas do risco ou técnica específica indicada pela fonte; o conteúdo operativo e a época da ficha não foram revalidados.",
+     "nota": "Aviso visível validado apenas para o risco, o órgão e a via de exposição explicitamente indicados. Não equivale a uma avaliação integral de toxicidade da espécie; nem um alimento normalmente comestível é declarado perigoso na íntegra.",
      "adaptacao_local": {
       "estado": "provisoria",
-      "nota": "Não há observação datada em Sardoura que valide a janela ou decisão prática. Confirmar no terreno."
+      "nota": "O aviso refere um risco toxicológico geral, não um calendário fenológico de Sardoura."
      }
     }
    }
@@ -31541,7 +31541,7 @@
    "resistencia_geada": "A tolerância varia entre espécies e cultivares. Confirme a rusticidade da planta identificada.",
    "exposicao": "Sol pleno.",
    "autoctone": null,
-   "toxicidade": null,
+   "toxicidade": "O contacto com crisantemos pode provocar alergia na pele. Use luvas se notar irritação.",
    "revisao": {
     "propagacao.estacas": {
      "estado": "parcial",
@@ -31803,27 +31803,27 @@
      "data_revisao": "2026-12-18",
      "alcance": {
       "verificado": [
-       "identificacao"
+       "texto"
       ],
       "por_rever": [
-       "texto"
+       "identificacao"
       ]
      },
      "fontes": [
       {
-       "titulo": "RHS — Chrysanthemum",
+       "titulo": "RHS — Guia de plantas potencialmente nocivas",
        "url": "https://www.rhs.org.uk/prevention-protection/potentially-harmful-garden-plants",
-       "seccao": "Chrysanthemum",
+       "seccao": "Chrysanthemum — skin allergen",
        "consultado": "2026-12-18",
        "sustenta": [
-        "identificacao"
+        "texto"
        ]
       }
      ],
-     "nota": "A RHS identifica risco de alergia cutânea por contacto com crisantemos. Por verificar: outros órgãos, dose, espécies animais e valor do campo toxicidade. Validação apenas do risco ou técnica específica indicada pela fonte; o conteúdo operativo e a época da ficha não foram revalidados.",
+     "nota": "Aviso visível validado apenas para o risco, o órgão e a via de exposição explicitamente indicados. Não equivale a uma avaliação integral de toxicidade da espécie; nem um alimento normalmente comestível é declarado perigoso na íntegra.",
      "adaptacao_local": {
       "estado": "provisoria",
-      "nota": "Não há observação datada em Sardoura que valide a janela ou decisão prática. Confirmar no terreno."
+      "nota": "O aviso refere um risco toxicológico geral, não um calendário fenológico de Sardoura."
      }
     },
     "autoctone": {
@@ -40561,7 +40561,7 @@
    "resistencia_geada": "Sensível à geada. Instale no exterior quando tiver passado o risco.",
    "exposicao": "Sol pleno.",
    "autoctone": null,
-   "toxicidade": null,
+   "toxicidade": "Não coma abóboras anormalmente amargas. Se o fruto souber a amargo, descarte-o.",
    "notas": {
     "plantar": {
      "4": "Em vasos individuais, ao abrigo do frio. Use sementes de variedades adaptadas ao verão local.",
@@ -40788,27 +40788,27 @@
      "data_revisao": "2026-12-18",
      "alcance": {
       "verificado": [
-       "identificacao"
+       "texto"
       ],
       "por_rever": [
-       "texto"
+       "identificacao"
       ]
      },
      "fontes": [
       {
-       "titulo": "RHS — Cucurbita (edible varieties)",
+       "titulo": "RHS — Guia de plantas potencialmente nocivas",
        "url": "https://www.rhs.org.uk/prevention-protection/potentially-harmful-garden-plants",
-       "seccao": "Cucurbita (edible varieties)",
+       "seccao": "Cucurbita — edible varieties",
        "consultado": "2026-12-18",
        "sustenta": [
-        "identificacao"
+        "texto"
        ]
       }
      ],
-     "nota": "A RHS recomenda não consumir frutos de cucurbitáceas alimentares que apresentem sabor amargo anormal; não confundir com a abóbora alimentar normal. Por verificar: outros órgãos, dose, espécies animais e valor do campo toxicidade. Validação apenas do risco ou técnica específica indicada pela fonte; o conteúdo operativo e a época da ficha não foram revalidados.",
+     "nota": "Aviso visível validado apenas para o risco, o órgão e a via de exposição explicitamente indicados. Não equivale a uma avaliação integral de toxicidade da espécie; nem um alimento normalmente comestível é declarado perigoso na íntegra.",
      "adaptacao_local": {
       "estado": "provisoria",
-      "nota": "Não há observação datada em Sardoura que valide a janela ou decisão prática. Confirmar no terreno."
+      "nota": "O aviso refere um risco toxicológico geral, não um calendário fenológico de Sardoura."
      }
     },
     "autoctone": {
@@ -41459,7 +41459,7 @@
    "resistencia_geada": "Variedades de outono podem passar o inverno no solo drenado. Proteja rebentos de geadas fortes.",
    "exposicao": "Sol pleno.",
    "autoctone": null,
-   "toxicidade": null,
+   "toxicidade": "O alho pode irritar a pele ou causar alergia durante o manuseamento. Use luvas se necessário. É tóxico para cães e gatos por ingestão.",
    "notas": {
     "plantar": {
      "1": "Use dentes sãos em solo bem drenado. No fim do inverno escolha alho de plantação de primavera.",
@@ -41650,27 +41650,27 @@
      "data_revisao": "2026-12-18",
      "alcance": {
       "verificado": [
-       "identificacao"
+       "texto"
       ],
       "por_rever": [
-       "texto"
+       "identificacao"
       ]
      },
      "fontes": [
       {
-       "titulo": "RHS — Allium sativum",
-       "url": "https://www.rhs.org.uk/prevention-protection/potentially-harmful-garden-plants",
-       "seccao": "Allium sativum",
+       "titulo": "RHS — Alho",
+       "url": "https://www.rhs.org.uk/plants/858/allium-sativum/details",
+       "seccao": "Potentially harmful — skin irritant/allergen; pets",
        "consultado": "2026-12-18",
        "sustenta": [
-        "identificacao"
+        "texto"
        ]
       }
      ],
-     "nota": "A RHS identifica potencial irritante/alergénico cutâneo no alho, não toxicidade da parte alimentar normalmente consumida. Por verificar: outros órgãos, dose, espécies animais e valor do campo toxicidade. Validação apenas do risco ou técnica específica indicada pela fonte; o conteúdo operativo e a época da ficha não foram revalidados.",
+     "nota": "Aviso visível validado apenas para o risco, o órgão e a via de exposição explicitamente indicados. Não equivale a uma avaliação integral de toxicidade da espécie; nem um alimento normalmente comestível é declarado perigoso na íntegra.",
      "adaptacao_local": {
       "estado": "provisoria",
-      "nota": "Não há observação datada em Sardoura que valide a janela ou decisão prática. Confirmar no terreno."
+      "nota": "O aviso refere um risco toxicológico geral, não um calendário fenológico de Sardoura."
      }
     },
     "autoctone": {
@@ -42032,7 +42032,7 @@
    "resistencia_geada": "A geada queima a rama. Proteja rebentos jovens se houver risco.",
    "exposicao": "Sol pleno.",
    "autoctone": false,
-   "toxicidade": null,
+   "toxicidade": "Não consuma batatas verdes nem as folhas, caules ou frutos da batateira. Mantenha os tubérculos protegidos da luz.",
    "notas": {
     "plantar": {
      "3": "Use batata-semente certificada. Espere que a terra aqueça e drene. Faça a amontoa para proteger os rebentos de geadas tardias.",
@@ -42231,27 +42231,27 @@
      "data_revisao": "2026-12-18",
      "alcance": {
       "verificado": [
-       "identificacao"
+       "texto"
       ],
       "por_rever": [
-       "texto"
+       "identificacao"
       ]
      },
      "fontes": [
       {
-       "titulo": "RHS — Solanum tuberosum",
-       "url": "https://www.rhs.org.uk/prevention-protection/potentially-harmful-garden-plants",
-       "seccao": "Solanum tuberosum",
+       "titulo": "RHS — Batata",
+       "url": "https://www.rhs.org.uk/vegetables/potatoes/grow-your-own",
+       "seccao": "Earthing up / green poisonous tubers",
        "consultado": "2026-12-18",
        "sustenta": [
-        "identificacao"
+        "texto"
        ]
       }
      ],
-     "nota": "A RHS alerta para partes da batateira que não são a batata alimentar; os tubérculos adequados ao consumo são uma exceção, não uma declaração de segurança da planta inteira. Por verificar: outros órgãos, dose, espécies animais e valor do campo toxicidade. Validação apenas do risco ou técnica específica indicada pela fonte; o conteúdo operativo e a época da ficha não foram revalidados.",
+     "nota": "Aviso visível validado apenas para o risco, o órgão e a via de exposição explicitamente indicados. Não equivale a uma avaliação integral de toxicidade da espécie; nem um alimento normalmente comestível é declarado perigoso na íntegra.",
      "adaptacao_local": {
       "estado": "provisoria",
-      "nota": "Não há observação datada em Sardoura que valide a janela ou decisão prática. Confirmar no terreno."
+      "nota": "O aviso refere um risco toxicológico geral, não um calendário fenológico de Sardoura."
      }
     },
     "autoctone": {
@@ -43430,7 +43430,7 @@
    "resistencia_geada": "Variedades de outono estabelecidas toleram algum frio. Proteja mudas e cultivares mais sensíveis de geadas fortes.",
    "exposicao": "Sol pleno.",
    "autoctone": null,
-   "toxicidade": null,
+   "toxicidade": "A cebola é tóxica para cães e gatos por ingestão. Não lhes dê restos de cebola crua ou cozinhada.",
    "notas": {
     "plantar": {
      "1": "Para passar o inverno, escolha uma variedade de outono.",
@@ -43668,19 +43668,31 @@
      }
     },
     "toxicidade": {
-     "estado": "provisorio",
+     "estado": "parcial",
      "data_revisao": "2026-12-18",
      "alcance": {
-      "verificado": [],
-      "por_rever": [
+      "verificado": [
        "texto"
+      ],
+      "por_rever": [
+       "identificacao"
       ]
      },
-     "fontes": [],
-     "nota": "Campo sem avaliação documentada de toxicidade. Um valor nulo NÃO significa que a planta seja inofensiva. Verificar órgão vegetal, ingestão/contacto e risco para crianças e animais antes de qualquer uso.",
+     "fontes": [
+      {
+       "titulo": "RHS — Cebola",
+       "url": "https://www.rhs.org.uk/plants/119397/allium-cepa-ishikura/details",
+       "seccao": "Potentially harmful — pets (Allium cepa cultivar)",
+       "consultado": "2026-12-18",
+       "sustenta": [
+        "texto"
+       ]
+      }
+     ],
+     "nota": "Aviso visível validado apenas para o risco, o órgão e a via de exposição explicitamente indicados. Não equivale a uma avaliação integral de toxicidade da espécie; nem um alimento normalmente comestível é declarado perigoso na íntegra.",
      "adaptacao_local": {
       "estado": "provisoria",
-      "nota": "Sem validação documental e observação datada na parcela de Santa Maria de Sardoura."
+      "nota": "O aviso refere um risco toxicológico geral, não um calendário fenológico de Sardoura."
      }
     },
     "autoctone": {
@@ -45901,7 +45913,7 @@
    "resistencia_geada": "Sensível à geada. Instale no exterior quando tiver passado o risco.",
    "exposicao": "Sol pleno.",
    "autoctone": null,
-   "toxicidade": null,
+   "toxicidade": "Não coma curgetes anormalmente amargas. Descarte-as, mesmo que já tenham sido cozinhadas.",
    "notas": {
     "plantar": {
      "4": "Em vasos individuais, ao abrigo do frio. Semeie em abril ou no início de maio.",
@@ -46173,27 +46185,27 @@
      "data_revisao": "2026-12-18",
      "alcance": {
       "verificado": [
-       "identificacao"
+       "texto"
       ],
       "por_rever": [
-       "texto"
+       "identificacao"
       ]
      },
      "fontes": [
       {
-       "titulo": "RHS — Cucurbita (edible varieties)",
-       "url": "https://www.rhs.org.uk/prevention-protection/potentially-harmful-garden-plants",
-       "seccao": "Cucurbita (edible varieties)",
+       "titulo": "ANSES — Beware of inedible gourds!",
+       "url": "https://www.anses.fr/en/news/beware-inedible-gourds",
+       "seccao": "Edible squash: bitter fruit should not be eaten, even cooked",
        "consultado": "2026-12-18",
        "sustenta": [
-        "identificacao"
+        "texto"
        ]
       }
      ],
-     "nota": "A RHS recomenda não consumir curgetes que apresentem sabor amargo anormal; a recomendação é específica a essa condição. Por verificar: outros órgãos, dose, espécies animais e valor do campo toxicidade. Validação apenas do risco ou técnica específica indicada pela fonte; o conteúdo operativo e a época da ficha não foram revalidados.",
+     "nota": "Aviso visível validado apenas para o risco, o órgão e a via de exposição explicitamente indicados. Não equivale a uma avaliação integral de toxicidade da espécie; nem um alimento normalmente comestível é declarado perigoso na íntegra.",
      "adaptacao_local": {
       "estado": "provisoria",
-      "nota": "Não há observação datada em Sardoura que valide a janela ou decisão prática. Confirmar no terreno."
+      "nota": "O aviso refere um risco toxicológico geral, não um calendário fenológico de Sardoura."
      }
     },
     "autoctone": {
@@ -47623,7 +47635,7 @@
    "resistencia_geada": "Sensível à geada. Instale no exterior quando tiver passado o risco.",
    "exposicao": "Sol pleno, em local abrigado.",
    "autoctone": null,
-   "toxicidade": null,
+   "toxicidade": "Não coma feijões crus: coza-os adequadamente antes de consumir.",
    "notas": {
     "plantar": {
      "5": "Depois das geadas, com a terra já quente. O feijão de trepar pode usar o milho como tutor.",
@@ -47831,27 +47843,27 @@
      "data_revisao": "2026-12-18",
      "alcance": {
       "verificado": [
-       "identificacao"
+       "texto"
       ],
       "por_rever": [
-       "texto"
+       "identificacao"
       ]
      },
      "fontes": [
       {
-       "titulo": "RHS — Phaseolus",
+       "titulo": "RHS — Guia de plantas potencialmente nocivas",
        "url": "https://www.rhs.org.uk/prevention-protection/potentially-harmful-garden-plants",
-       "seccao": "Phaseolus",
+       "seccao": "Phaseolus — raw pods/beans",
        "consultado": "2026-12-18",
        "sustenta": [
-        "identificacao"
+        "texto"
        ]
       }
      ],
-     "nota": "A RHS considera prejudiciais vagens/grãos crus de feijão; deve assegurar-se confeção adequada. Por verificar: outros órgãos, dose, espécies animais e valor do campo toxicidade. Validação apenas do risco ou técnica específica indicada pela fonte; o conteúdo operativo e a época da ficha não foram revalidados.",
+     "nota": "Aviso visível validado apenas para o risco, o órgão e a via de exposição explicitamente indicados. Não equivale a uma avaliação integral de toxicidade da espécie; nem um alimento normalmente comestível é declarado perigoso na íntegra.",
      "adaptacao_local": {
       "estado": "provisoria",
-      "nota": "Não há observação datada em Sardoura que valide a janela ou decisão prática. Confirmar no terreno."
+      "nota": "O aviso refere um risco toxicológico geral, não um calendário fenológico de Sardoura."
      }
     },
     "autoctone": {

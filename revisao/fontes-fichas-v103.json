@@ -1,0 +1,204 @@
+{
+  "versao": "v103",
+  "base": "412c935",
+  "data": "2026-12-18",
+  "avisos": [
+    {
+      "id": "figueira",
+      "texto": "A seiva da figueira pode provocar reação na pele quando exposta ao sol. Use luvas e lave a pele após contacto.",
+      "fonte": {
+        "titulo": "RHS — Guia de plantas potencialmente nocivas",
+        "url": "https://www.rhs.org.uk/prevention-protection/potentially-harmful-garden-plants",
+        "seccao": "Ficus carica — harmful to skin with sunlight",
+        "consultado": "2026-12-18",
+        "sustenta": [
+          "texto"
+        ]
+      }
+    },
+    {
+      "id": "curgete",
+      "texto": "Não coma curgetes anormalmente amargas. Descarte-as, mesmo que já tenham sido cozinhadas.",
+      "fonte": {
+        "titulo": "ANSES — Beware of inedible gourds!",
+        "url": "https://www.anses.fr/en/news/beware-inedible-gourds",
+        "seccao": "Edible squash: bitter fruit should not be eaten, even cooked",
+        "consultado": "2026-12-18",
+        "sustenta": [
+          "texto"
+        ]
+      }
+    },
+    {
+      "id": "abobora",
+      "texto": "Não coma abóboras anormalmente amargas. Se o fruto souber a amargo, descarte-o.",
+      "fonte": {
+        "titulo": "RHS — Guia de plantas potencialmente nocivas",
+        "url": "https://www.rhs.org.uk/prevention-protection/potentially-harmful-garden-plants",
+        "seccao": "Cucurbita — edible varieties",
+        "consultado": "2026-12-18",
+        "sustenta": [
+          "texto"
+        ]
+      }
+    },
+    {
+      "id": "batata",
+      "texto": "Não consuma batatas verdes nem as folhas, caules ou frutos da batateira. Mantenha os tubérculos protegidos da luz.",
+      "fonte": {
+        "titulo": "RHS — Batata",
+        "url": "https://www.rhs.org.uk/vegetables/potatoes/grow-your-own",
+        "seccao": "Earthing up / green poisonous tubers",
+        "consultado": "2026-12-18",
+        "sustenta": [
+          "texto"
+        ]
+      }
+    },
+    {
+      "id": "feijao",
+      "texto": "Não coma feijões crus: coza-os adequadamente antes de consumir.",
+      "fonte": {
+        "titulo": "RHS — Guia de plantas potencialmente nocivas",
+        "url": "https://www.rhs.org.uk/prevention-protection/potentially-harmful-garden-plants",
+        "seccao": "Phaseolus — raw pods/beans",
+        "consultado": "2026-12-18",
+        "sustenta": [
+          "texto"
+        ]
+      }
+    },
+    {
+      "id": "damasqueiro",
+      "texto": "Não coma a amêndoa que está dentro do caroço do damasco: pode ser prejudicial. A polpa madura é comestível.",
+      "fonte": {
+        "titulo": "RHS — Damasqueiro",
+        "url": "https://www.rhs.org.uk/plants/13949/prunus-armeniaca/details",
+        "seccao": "Potentially harmful — seed kernels",
+        "consultado": "2026-12-18",
+        "sustenta": [
+          "texto"
+        ]
+      }
+    },
+    {
+      "id": "limoeiro",
+      "texto": "O contacto com sumo ou casca de limão seguido de exposição solar pode provocar reação na pele. Lave a pele e evite o sol após contacto.",
+      "fonte": {
+        "titulo": "RHS — Guia de plantas potencialmente nocivas",
+        "url": "https://www.rhs.org.uk/prevention-protection/potentially-harmful-garden-plants",
+        "seccao": "Citrus — lemon, fruit harmful to skin with sunlight",
+        "consultado": "2026-12-18",
+        "sustenta": [
+          "texto"
+        ]
+      }
+    },
+    {
+      "id": "crisantemo",
+      "texto": "O contacto com crisantemos pode provocar alergia na pele. Use luvas se notar irritação.",
+      "fonte": {
+        "titulo": "RHS — Guia de plantas potencialmente nocivas",
+        "url": "https://www.rhs.org.uk/prevention-protection/potentially-harmful-garden-plants",
+        "seccao": "Chrysanthemum — skin allergen",
+        "consultado": "2026-12-18",
+        "sustenta": [
+          "texto"
+        ]
+      }
+    },
+    {
+      "id": "alecrim",
+      "texto": "O contacto com alecrim pode provocar alergia na pele em pessoas sensíveis. Use luvas se notar irritação.",
+      "fonte": {
+        "titulo": "RHS — Guia de plantas potencialmente nocivas",
+        "url": "https://www.rhs.org.uk/prevention-protection/potentially-harmful-garden-plants",
+        "seccao": "Salvia rosmarinus — skin allergen",
+        "consultado": "2026-12-18",
+        "sustenta": [
+          "texto"
+        ]
+      }
+    },
+    {
+      "id": "alho",
+      "texto": "O alho pode irritar a pele ou causar alergia durante o manuseamento. Use luvas se necessário. É tóxico para cães e gatos por ingestão.",
+      "fonte": {
+        "titulo": "RHS — Alho",
+        "url": "https://www.rhs.org.uk/plants/858/allium-sativum/details",
+        "seccao": "Potentially harmful — skin irritant/allergen; pets",
+        "consultado": "2026-12-18",
+        "sustenta": [
+          "texto"
+        ]
+      }
+    },
+    {
+      "id": "cebola",
+      "texto": "A cebola é tóxica para cães e gatos por ingestão. Não lhes dê restos de cebola crua ou cozinhada.",
+      "fonte": {
+        "titulo": "RHS — Cebola",
+        "url": "https://www.rhs.org.uk/plants/119397/allium-cepa-ishikura/details",
+        "seccao": "Potentially harmful — pets (Allium cepa cultivar)",
+        "consultado": "2026-12-18",
+        "sustenta": [
+          "texto"
+        ]
+      }
+    }
+  ],
+  "vigilancia": [
+    {
+      "grupo": "Macieira e pereira",
+      "verificado": "Pedrado de macieira e pereira",
+      "fonte": {
+        "titulo": "RHS — Pedrado de macieira e pereira",
+        "url": "https://www.rhs.org.uk/disease/apple-and-pear-scab",
+        "seccao": "Apple and pear scab — symptoms",
+        "consultado": "2026-12-18",
+        "sustenta": [
+          "identificacao"
+        ]
+      }
+    },
+    {
+      "grupo": "Pessegueiro e nectarina",
+      "verificado": "Lepra do pessegueiro",
+      "fonte": {
+        "titulo": "RHS — Lepra do pessegueiro",
+        "url": "https://www.rhs.org.uk/disease/peach-leaf-curl",
+        "seccao": "Peach leaf curl — peaches and nectarines",
+        "consultado": "2026-12-18",
+        "sustenta": [
+          "identificacao"
+        ]
+      }
+    },
+    {
+      "grupo": "Videira e uva de mesa",
+      "verificado": "Míldio, oídio e podridão cinzenta",
+      "fonte": {
+        "titulo": "RHS — Míldio, oídio e podridão cinzenta",
+        "url": "https://www.rhs.org.uk/disease/grapevine-diseases",
+        "seccao": "Grapevine diseases — downy mildew, powdery mildew, grey mould",
+        "consultado": "2026-12-18",
+        "sustenta": [
+          "identificacao"
+        ]
+      }
+    },
+    {
+      "grupo": "Abóbora e curgete",
+      "verificado": "Oídio",
+      "fonte": {
+        "titulo": "RHS — Oídio",
+        "url": "https://www.rhs.org.uk/disease/powdery-mildews",
+        "seccao": "Powdery mildews — cucurbits",
+        "consultado": "2026-12-18",
+        "sustenta": [
+          "identificacao"
+        ]
+      }
+    }
+  ]
+}
