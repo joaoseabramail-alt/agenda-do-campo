@@ -1,0 +1,108 @@
+{
+  "base": "8a7f45e",
+  "cache": "agenda-v116",
+  "data_revisao": "2026-12-18",
+  "criterio": "Só o aspeto explícito da fonte é parcialmente validado. Meses, risco de geada, cultivar e comportamento em Sardoura exigem observação local.",
+  "fontes": {
+    "rhs_oak": "https://www.rhs.org.uk/education-learning/children-young-people/family-activities/grow-it/oak",
+    "rhs_qrobur": "https://www.rhs.org.uk/plants/14294/quercus-robur/details",
+    "sober": "https://iforest.sisef.org/contents/?id=ifor3945-015",
+    "rhs_hazel": "https://www.rhs.org.uk/nuts/cobnuts-filberts",
+    "clemson_loquat": "https://hgic.clemson.edu/factsheet/loquat-eriobotrya-japonica-care-cultivation-growing-guide/",
+    "camellia_soc": "https://www.americancamellias.com/education-and-camellia-care/propagation/propagation-by-seed",
+    "tree_willow": "https://www.treecouncil.ie/native-irish-tree-item/willow",
+    "rhs_garlic": "https://www.rhs.org.uk/vegetables/garlic/grow-your-own",
+    "rhs_onion": "https://www.rhs.org.uk/vegetables/onions/grow-your-own",
+    "rhs_pumpkin": "https://www.rhs.org.uk/vegetables/pumpkins/storing",
+    "rhs_coriander": "https://www.rhs.org.uk/herbs/coriander/grow-your-own",
+    "rhs_basil": "https://www.rhs.org.uk/herbs/basil/grow-your-own",
+    "rhs_parsley": "https://www.rhs.org.uk/herbs/parsley/grow-your-own"
+  },
+  "alteracoes": [
+    {
+      "id": "salgueiro_cinzento",
+      "campo": "propagacao.sementeira",
+      "fonte": "tree_willow",
+      "prova": "A semente dos salgueiros amadurece na primavera ou início do verão e perde rapidamente a viabilidade.",
+      "nota_visivel": "Semear imediatamente depois de recolher sementes maduras, sem as guardar até ao outono. A maturação local pode variar."
+    },
+    {
+      "id": "nespereira",
+      "campo": "propagacao.sementeira",
+      "fonte": "clemson_loquat",
+      "prova": "Eriobotrya japonica deve ser semeada logo após colher o fruto maduro; a data segue a maturação, não o mês fixo.",
+      "nota_visivel": "Retirar as sementes de frutos maduros e semear de imediato; não deixar secar ou guardar durante meses. As plantas de semente podem diferir da variedade-mãe."
+    },
+    {
+      "id": "camelia",
+      "campo": "propagacao.sementeira",
+      "fonte": "camellia_soc",
+      "prova": "A sociedade americana de camélias documenta propagação por sementes; descendentes não são fiéis à cultivar.",
+      "nota_visivel": "Semear sementes maduras e frescas; não contar que as plântulas conservem as flores da cultivar-mãe. Confirmar maturidade das cápsulas antes de recolher."
+    },
+    {
+      "id": "aveleira",
+      "campo": "propagacao.sementeira",
+      "fonte": "rhs_hazel",
+      "prova": "A RHS indica estratificação fria para sementes de Corylus; não garante germinação imediata na sementeira outonal.",
+      "nota_visivel": "Recolher avelãs maduras e sãs; a semente pode precisar de estratificação fria para germinar. Sementeira não reproduz fielmente a variedade."
+    },
+    {
+      "id": "sobreiro",
+      "campo": "propagacao.sementeira",
+      "fonte": "sober",
+      "prova": "Revisão científica de regeneração do sobreiro recomenda semear bolotas quanto antes após recolha.",
+      "nota_visivel": "Semear bolotas maduras e sãs o mais cedo possível após a recolha; evitar secagem e proteger da predação. Meses dependem da queda local das bolotas."
+    },
+    {
+      "id": "carvalho_cerquinho",
+      "campo": "propagacao.sementeira",
+      "fonte": "rhs_oak",
+      "prova": "A orientação RHS para carvalhos recomenda semear bolotas no outono, pouco depois de recolhidas; não valida a espécie individual nem o dia exato.",
+      "nota_visivel": "Selecionar bolotas maduras, sãs, e semear pouco depois de caírem; evitar secagem. Calendário de outubro–novembro é indicativo para esta espécie."
+    },
+    {
+      "id": "azinheira",
+      "campo": "propagacao.sementeira",
+      "fonte": "rhs_oak",
+      "prova": "Princípio geral RHS para Quercus de sementeira outonal de bolotas; não identifica particularidades de Q. rotundifolia.",
+      "nota_visivel": "Semear bolotas maduras e sãs pouco depois da queda; proteger a raiz principal e os recipientes da secagem. A época real depende da frutificação local."
+    },
+    {
+      "id": "alho",
+      "campo": "colheita",
+      "fonte": "rhs_garlic",
+      "prova": "O alho colhe-se quando a folhagem amarelece e os bolbos completam desenvolvimento; secar depois da colheita."
+    },
+    {
+      "id": "cebola",
+      "campo": "colheita",
+      "fonte": "rhs_onion",
+      "prova": "A cebola para armazenamento colhe-se quando folhas amarelecem e tombam; época depende de sementeira e variedade."
+    },
+    {
+      "id": "abobora",
+      "campo": "colheita",
+      "fonte": "rhs_pumpkin",
+      "prova": "A abóbora madura para armazenamento tem casca endurecida e deve ser colhida antes da geada."
+    },
+    {
+      "id": "coentros",
+      "campo": "colheita",
+      "fonte": "rhs_coriander",
+      "prova": "Colher folhas antes da emissão de flores para prolongar produção, ou deixar amadurecer sementes para recolha."
+    },
+    {
+      "id": "manjericao",
+      "campo": "colheita",
+      "fonte": "rhs_basil",
+      "prova": "Colher pontas das hastes conforme necessário e estimular ramificação; colheita depende de crescimento ativo."
+    },
+    {
+      "id": "salsa",
+      "campo": "colheita",
+      "fonte": "rhs_parsley",
+      "prova": "Colheita sucessiva de poucas hastes por planta, preservando a capacidade de rebentação; floração reduz produção de folhas."
+    }
+  ]
+}

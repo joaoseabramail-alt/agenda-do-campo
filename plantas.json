@@ -1580,7 +1580,7 @@
       10,
       11
      ],
-     "nota": null,
+     "nota": "Recolher avelãs maduras e sãs; a semente pode precisar de estratificação fria para germinar. Sementeira não reproduz fielmente a variedade.",
      "fiel_variedade": false
     },
     "enxertia": {
@@ -2074,19 +2074,32 @@
      }
     },
     "propagacao.sementeira": {
-     "estado": "provisorio",
+     "estado": "parcial",
      "data_revisao": "2026-12-18",
      "alcance": {
-      "verificado": [],
+      "verificado": [
+       "tecnica"
+      ],
       "por_rever": [
-       "texto"
+       "meses",
+       "dificuldade"
       ]
      },
-     "fontes": [],
-     "nota": "Método com parâmetros herdados sem validação documental individual de época e dificuldade. Não tomar os meses ou grau de facilidade como garantia.",
+     "fontes": [
+      {
+       "titulo": "Royal Horticultural Society",
+       "url": "https://www.rhs.org.uk/nuts/cobnuts-filberts",
+       "seccao": "Propagação / colheita",
+       "consultado": "2026-12-18",
+       "sustenta": [
+        "tecnica"
+       ]
+      }
+     ],
+     "nota": "A RHS indica estratificação fria para sementes de Corylus; não garante germinação imediata na sementeira outonal. Os meses indicados na Agenda e a aplicação local não estão confirmados por esta fonte.",
      "adaptacao_local": {
       "estado": "provisoria",
-      "nota": "Sardoura: confirmação local pendente; não generalizar os parâmetros herdados."
+      "nota": "Em Sardoura confirmar maturação, condições meteorológicas, cultivar e estado das plantas antes de executar a operação."
      }
     },
     "propagacao.alporquia": {
@@ -8844,7 +8857,7 @@
       6,
       7
      ],
-     "nota": null,
+     "nota": "Retirar as sementes de frutos maduros e semear de imediato; não deixar secar ou guardar durante meses. As plantas de semente podem diferir da variedade-mãe.",
      "fiel_variedade": false
     },
     "enxertia": {
@@ -9270,19 +9283,32 @@
      }
     },
     "propagacao.sementeira": {
-     "estado": "provisorio",
+     "estado": "parcial",
      "data_revisao": "2026-12-18",
      "alcance": {
-      "verificado": [],
+      "verificado": [
+       "tecnica"
+      ],
       "por_rever": [
-       "texto"
+       "meses",
+       "dificuldade"
       ]
      },
-     "fontes": [],
-     "nota": "Método com parâmetros herdados sem validação documental individual de época e dificuldade. Não tomar os meses ou grau de facilidade como garantia.",
+     "fontes": [
+      {
+       "titulo": "Clemson University Extension",
+       "url": "https://hgic.clemson.edu/factsheet/loquat-eriobotrya-japonica-care-cultivation-growing-guide/",
+       "seccao": "Propagação / colheita",
+       "consultado": "2026-12-18",
+       "sustenta": [
+        "tecnica"
+       ]
+      }
+     ],
+     "nota": "Eriobotrya japonica deve ser semeada logo após colher o fruto maduro; a data segue a maturação, não o mês fixo. Os meses indicados na Agenda e a aplicação local não estão confirmados por esta fonte.",
      "adaptacao_local": {
       "estado": "provisoria",
-      "nota": "Sardoura: confirmação local pendente; não generalizar os parâmetros herdados."
+      "nota": "Em Sardoura confirmar maturação, condições meteorológicas, cultivar e estado das plantas antes de executar a operação."
      }
     },
     "propagacao.alporquia": {
@@ -16362,19 +16388,31 @@
      }
     },
     "colheita": {
-     "estado": "provisorio",
+     "estado": "parcial",
      "data_revisao": "2026-12-18",
      "alcance": {
-      "verificado": [],
+      "verificado": [
+       "texto"
+      ],
       "por_rever": [
        "meses"
       ]
      },
-     "fontes": [],
-     "nota": "Meses de colheita herdados, não validados por cultivar, escalonamento, estado de maturação ou observações locais; confirmar na planta antes de colher.",
+     "fontes": [
+      {
+       "titulo": "Royal Horticultural Society",
+       "url": "https://www.rhs.org.uk/herbs/coriander/grow-your-own",
+       "seccao": "Propagação / colheita",
+       "consultado": "2026-12-18",
+       "sustenta": [
+        "texto"
+       ]
+      }
+     ],
+     "nota": "Colher folhas antes da emissão de flores para prolongar produção, ou deixar amadurecer sementes para recolha. Os meses indicados na Agenda e a aplicação local não estão confirmados por esta fonte.",
      "adaptacao_local": {
       "estado": "provisoria",
-      "nota": "Sem validação documental e observação datada na parcela de Santa Maria de Sardoura."
+      "nota": "Em Sardoura confirmar maturação, condições meteorológicas, cultivar e estado das plantas antes de executar a operação."
      }
     },
     "floracao": {
@@ -17499,19 +17537,31 @@
      }
     },
     "colheita": {
-     "estado": "provisorio",
+     "estado": "parcial",
      "data_revisao": "2026-12-18",
      "alcance": {
-      "verificado": [],
+      "verificado": [
+       "texto"
+      ],
       "por_rever": [
        "meses"
       ]
      },
-     "fontes": [],
-     "nota": "Meses de colheita herdados, não validados por cultivar, escalonamento, estado de maturação ou observações locais; confirmar na planta antes de colher.",
+     "fontes": [
+      {
+       "titulo": "Royal Horticultural Society",
+       "url": "https://www.rhs.org.uk/herbs/basil/grow-your-own",
+       "seccao": "Propagação / colheita",
+       "consultado": "2026-12-18",
+       "sustenta": [
+        "texto"
+       ]
+      }
+     ],
+     "nota": "Colher pontas das hastes conforme necessário e estimular ramificação; colheita depende de crescimento ativo. Os meses indicados na Agenda e a aplicação local não estão confirmados por esta fonte.",
      "adaptacao_local": {
       "estado": "provisoria",
-      "nota": "Sem validação documental e observação datada na parcela de Santa Maria de Sardoura."
+      "nota": "Em Sardoura confirmar maturação, condições meteorológicas, cultivar e estado das plantas antes de executar a operação."
      }
     },
     "floracao": {
@@ -17809,19 +17859,31 @@
      }
     },
     "colheita": {
-     "estado": "provisorio",
+     "estado": "parcial",
      "data_revisao": "2026-12-18",
      "alcance": {
-      "verificado": [],
+      "verificado": [
+       "texto"
+      ],
       "por_rever": [
        "meses"
       ]
      },
-     "fontes": [],
-     "nota": "Meses de colheita herdados, não validados por cultivar, escalonamento, estado de maturação ou observações locais; confirmar na planta antes de colher.",
+     "fontes": [
+      {
+       "titulo": "Royal Horticultural Society",
+       "url": "https://www.rhs.org.uk/herbs/parsley/grow-your-own",
+       "seccao": "Propagação / colheita",
+       "consultado": "2026-12-18",
+       "sustenta": [
+        "texto"
+       ]
+      }
+     ],
+     "nota": "Colheita sucessiva de poucas hastes por planta, preservando a capacidade de rebentação; floração reduz produção de folhas. Os meses indicados na Agenda e a aplicação local não estão confirmados por esta fonte.",
      "adaptacao_local": {
       "estado": "provisoria",
-      "nota": "Sem validação documental e observação datada na parcela de Santa Maria de Sardoura."
+      "nota": "Em Sardoura confirmar maturação, condições meteorológicas, cultivar e estado das plantas antes de executar a operação."
      }
     },
     "floracao": {
@@ -28608,7 +28670,7 @@
       5,
       6
      ],
-     "nota": "Semeie logo que as sementes amadurecerem: perdem rapidamente a viabilidade."
+     "nota": "Semear imediatamente depois de recolher sementes maduras, sem as guardar até ao outono. A maturação local pode variar."
     },
     "alporquia": {
      "dificuldade": 1,
@@ -28943,19 +29005,32 @@
      }
     },
     "propagacao.sementeira": {
-     "estado": "provisorio",
+     "estado": "parcial",
      "data_revisao": "2026-12-18",
      "alcance": {
-      "verificado": [],
+      "verificado": [
+       "tecnica"
+      ],
       "por_rever": [
-       "texto"
+       "meses",
+       "dificuldade"
       ]
      },
-     "fontes": [],
-     "nota": "Método com parâmetros herdados sem validação documental individual de época e dificuldade. Não tomar os meses ou grau de facilidade como garantia.",
+     "fontes": [
+      {
+       "titulo": "Tree Council",
+       "url": "https://www.treecouncil.ie/native-irish-tree-item/willow",
+       "seccao": "Propagação / colheita",
+       "consultado": "2026-12-18",
+       "sustenta": [
+        "tecnica"
+       ]
+      }
+     ],
+     "nota": "A semente dos salgueiros amadurece na primavera ou início do verão e perde rapidamente a viabilidade. Os meses indicados na Agenda e a aplicação local não estão confirmados por esta fonte.",
      "adaptacao_local": {
       "estado": "provisoria",
-      "nota": "Sardoura: confirmação local pendente; não generalizar os parâmetros herdados."
+      "nota": "Em Sardoura confirmar maturação, condições meteorológicas, cultivar e estado das plantas antes de executar a operação."
      }
     },
     "propagacao.alporquia": {
@@ -29394,7 +29469,7 @@
       10,
       11
      ],
-     "nota": "Bolotas frescas, logo que caem."
+     "nota": "Semear bolotas maduras e sãs o mais cedo possível após a recolha; evitar secagem e proteger da predação. Meses dependem da queda local das bolotas."
     },
     "enxertia": {
      "dificuldade": 3,
@@ -29834,19 +29909,32 @@
      }
     },
     "propagacao.sementeira": {
-     "estado": "provisorio",
+     "estado": "parcial",
      "data_revisao": "2026-12-18",
      "alcance": {
-      "verificado": [],
+      "verificado": [
+       "tecnica"
+      ],
       "por_rever": [
-       "texto"
+       "meses",
+       "dificuldade"
       ]
      },
-     "fontes": [],
-     "nota": "Método com parâmetros herdados sem validação documental individual de época e dificuldade. Não tomar os meses ou grau de facilidade como garantia.",
+     "fontes": [
+      {
+       "titulo": "iForest — revisão científica",
+       "url": "https://iforest.sisef.org/contents/?id=ifor3945-015",
+       "seccao": "Propagação / colheita",
+       "consultado": "2026-12-18",
+       "sustenta": [
+        "tecnica"
+       ]
+      }
+     ],
+     "nota": "Revisão científica de regeneração do sobreiro recomenda semear bolotas quanto antes após recolha. Os meses indicados na Agenda e a aplicação local não estão confirmados por esta fonte.",
      "adaptacao_local": {
       "estado": "provisoria",
-      "nota": "Sardoura: confirmação local pendente; não generalizar os parâmetros herdados."
+      "nota": "Em Sardoura confirmar maturação, condições meteorológicas, cultivar e estado das plantas antes de executar a operação."
      }
     },
     "propagacao.alporquia": {
@@ -33895,7 +33983,7 @@
       10,
       11
      ],
-     "nota": null,
+     "nota": "Semear sementes maduras e frescas; não contar que as plântulas conservem as flores da cultivar-mãe. Confirmar maturidade das cápsulas antes de recolher.",
      "fiel_variedade": false
     },
     "enxertia": {
@@ -34275,19 +34363,32 @@
      }
     },
     "propagacao.sementeira": {
-     "estado": "provisorio",
+     "estado": "parcial",
      "data_revisao": "2026-12-18",
      "alcance": {
-      "verificado": [],
+      "verificado": [
+       "tecnica"
+      ],
       "por_rever": [
-       "texto"
+       "meses",
+       "dificuldade"
       ]
      },
-     "fontes": [],
-     "nota": "Método com parâmetros herdados sem validação documental individual de época e dificuldade. Não tomar os meses ou grau de facilidade como garantia.",
+     "fontes": [
+      {
+       "titulo": "American Camellia Society",
+       "url": "https://www.americancamellias.com/education-and-camellia-care/propagation/propagation-by-seed",
+       "seccao": "Propagação / colheita",
+       "consultado": "2026-12-18",
+       "sustenta": [
+        "tecnica"
+       ]
+      }
+     ],
+     "nota": "A sociedade americana de camélias documenta propagação por sementes; descendentes não são fiéis à cultivar. Os meses indicados na Agenda e a aplicação local não estão confirmados por esta fonte.",
      "adaptacao_local": {
       "estado": "provisoria",
-      "nota": "Sardoura: confirmação local pendente; não generalizar os parâmetros herdados."
+      "nota": "Em Sardoura confirmar maturação, condições meteorológicas, cultivar e estado das plantas antes de executar a operação."
      }
     },
     "propagacao.alporquia": {
@@ -44537,19 +44638,31 @@
      ]
     },
     "colheita": {
-     "estado": "provisorio",
+     "estado": "parcial",
      "data_revisao": "2026-12-18",
      "alcance": {
-      "verificado": [],
+      "verificado": [
+       "texto"
+      ],
       "por_rever": [
        "meses"
       ]
      },
-     "fontes": [],
-     "nota": "Meses de colheita herdados, não validados por cultivar, escalonamento, estado de maturação ou observações locais; confirmar na planta antes de colher.",
+     "fontes": [
+      {
+       "titulo": "Royal Horticultural Society",
+       "url": "https://www.rhs.org.uk/vegetables/pumpkins/storing",
+       "seccao": "Propagação / colheita",
+       "consultado": "2026-12-18",
+       "sustenta": [
+        "texto"
+       ]
+      }
+     ],
+     "nota": "A abóbora madura para armazenamento tem casca endurecida e deve ser colhida antes da geada. Os meses indicados na Agenda e a aplicação local não estão confirmados por esta fonte.",
      "adaptacao_local": {
       "estado": "provisoria",
-      "nota": "Sem validação documental e observação datada na parcela de Santa Maria de Sardoura."
+      "nota": "Em Sardoura confirmar maturação, condições meteorológicas, cultivar e estado das plantas antes de executar a operação."
      }
     },
     "adubacao": {
@@ -45428,19 +45541,31 @@
      ]
     },
     "colheita": {
-     "estado": "provisorio",
+     "estado": "parcial",
      "data_revisao": "2026-12-18",
      "alcance": {
-      "verificado": [],
+      "verificado": [
+       "texto"
+      ],
       "por_rever": [
        "meses"
       ]
      },
-     "fontes": [],
-     "nota": "Meses de colheita herdados, não validados por cultivar, escalonamento, estado de maturação ou observações locais; confirmar na planta antes de colher.",
+     "fontes": [
+      {
+       "titulo": "Royal Horticultural Society",
+       "url": "https://www.rhs.org.uk/vegetables/garlic/grow-your-own",
+       "seccao": "Propagação / colheita",
+       "consultado": "2026-12-18",
+       "sustenta": [
+        "texto"
+       ]
+      }
+     ],
+     "nota": "O alho colhe-se quando a folhagem amarelece e os bolbos completam desenvolvimento; secar depois da colheita. Os meses indicados na Agenda e a aplicação local não estão confirmados por esta fonte.",
      "adaptacao_local": {
       "estado": "provisoria",
-      "nota": "Sem validação documental e observação datada na parcela de Santa Maria de Sardoura."
+      "nota": "Em Sardoura confirmar maturação, condições meteorológicas, cultivar e estado das plantas antes de executar a operação."
      }
     },
     "adubacao": {
@@ -47563,19 +47688,31 @@
      ]
     },
     "colheita": {
-     "estado": "provisorio",
+     "estado": "parcial",
      "data_revisao": "2026-12-18",
      "alcance": {
-      "verificado": [],
+      "verificado": [
+       "texto"
+      ],
       "por_rever": [
        "meses"
       ]
      },
-     "fontes": [],
-     "nota": "Meses de colheita herdados, não validados por cultivar, escalonamento, estado de maturação ou observações locais; confirmar na planta antes de colher.",
+     "fontes": [
+      {
+       "titulo": "Royal Horticultural Society",
+       "url": "https://www.rhs.org.uk/vegetables/onions/grow-your-own",
+       "seccao": "Propagação / colheita",
+       "consultado": "2026-12-18",
+       "sustenta": [
+        "texto"
+       ]
+      }
+     ],
+     "nota": "A cebola para armazenamento colhe-se quando folhas amarelecem e tombam; época depende de sementeira e variedade. Os meses indicados na Agenda e a aplicação local não estão confirmados por esta fonte.",
      "adaptacao_local": {
       "estado": "provisoria",
-      "nota": "Sem validação documental e observação datada na parcela de Santa Maria de Sardoura."
+      "nota": "Em Sardoura confirmar maturação, condições meteorológicas, cultivar e estado das plantas antes de executar a operação."
      }
     },
     "adubacao": {
@@ -59506,7 +59643,7 @@
       10,
       11
      ],
-     "nota": "Bolotas frescas, logo que caem, de preferência em alvéolos fundos: a raiz principal cresce depressa."
+     "nota": "Selecionar bolotas maduras, sãs, e semear pouco depois de caírem; evitar secagem. Calendário de outubro–novembro é indicativo para esta espécie."
     },
     "alporquia": {
      "dificuldade": 4,
@@ -59850,19 +59987,32 @@
      }
     },
     "propagacao.sementeira": {
-     "estado": "provisorio",
+     "estado": "parcial",
      "data_revisao": "2026-12-18",
      "alcance": {
-      "verificado": [],
+      "verificado": [
+       "tecnica"
+      ],
       "por_rever": [
-       "texto"
+       "meses",
+       "dificuldade"
       ]
      },
-     "fontes": [],
-     "nota": "Método com parâmetros herdados sem validação documental individual de época e dificuldade. Não tomar os meses ou grau de facilidade como garantia.",
+     "fontes": [
+      {
+       "titulo": "Royal Horticultural Society",
+       "url": "https://www.rhs.org.uk/education-learning/children-young-people/family-activities/grow-it/oak",
+       "seccao": "Propagação / colheita",
+       "consultado": "2026-12-18",
+       "sustenta": [
+        "tecnica"
+       ]
+      }
+     ],
+     "nota": "A orientação RHS para carvalhos recomenda semear bolotas no outono, pouco depois de recolhidas; não valida a espécie individual nem o dia exato. Os meses indicados na Agenda e a aplicação local não estão confirmados por esta fonte.",
      "adaptacao_local": {
       "estado": "provisoria",
-      "nota": "Sardoura: confirmação local pendente; não generalizar os parâmetros herdados."
+      "nota": "Em Sardoura confirmar maturação, condições meteorológicas, cultivar e estado das plantas antes de executar a operação."
      }
     },
     "propagacao.alporquia": {
@@ -59911,7 +60061,7 @@
       11,
       12
      ],
-     "nota": "Bolotas frescas, em alvéolos fundos: a raiz principal cresce depressa e não gosta de ser mexida."
+     "nota": "Semear bolotas maduras e sãs pouco depois da queda; proteger a raiz principal e os recipientes da secagem. A época real depende da frutificação local."
     },
     "alporquia": {
      "dificuldade": 4,
@@ -60309,19 +60459,32 @@
      }
     },
     "propagacao.sementeira": {
-     "estado": "provisorio",
+     "estado": "parcial",
      "data_revisao": "2026-12-18",
      "alcance": {
-      "verificado": [],
+      "verificado": [
+       "tecnica"
+      ],
       "por_rever": [
-       "texto"
+       "meses",
+       "dificuldade"
       ]
      },
-     "fontes": [],
-     "nota": "Método com parâmetros herdados sem validação documental individual de época e dificuldade. Não tomar os meses ou grau de facilidade como garantia.",
+     "fontes": [
+      {
+       "titulo": "Royal Horticultural Society",
+       "url": "https://www.rhs.org.uk/education-learning/children-young-people/family-activities/grow-it/oak",
+       "seccao": "Propagação / colheita",
+       "consultado": "2026-12-18",
+       "sustenta": [
+        "tecnica"
+       ]
+      }
+     ],
+     "nota": "Princípio geral RHS para Quercus de sementeira outonal de bolotas; não identifica particularidades de Q. rotundifolia. Os meses indicados na Agenda e a aplicação local não estão confirmados por esta fonte.",
      "adaptacao_local": {
       "estado": "provisoria",
-      "nota": "Sardoura: confirmação local pendente; não generalizar os parâmetros herdados."
+      "nota": "Em Sardoura confirmar maturação, condições meteorológicas, cultivar e estado das plantas antes de executar a operação."
      }
     },
     "propagacao.alporquia": {

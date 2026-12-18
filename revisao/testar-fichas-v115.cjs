@@ -5,6 +5,7 @@ const BASE='c1a9dafe408a517c8517b56e8ce313d86668365a080f92943090838683100639',OU
 const sha=s=>crypto.createHash('sha256').update(s).digest('hex');
 const {make,m}=require('./gerar-fichas-v115.cjs');
 const show=f=>cp.execFileSync('git',['show',COMMIT+':'+f],{encoding:'utf8',maxBuffer:10000000});
+const after=f=>cp.execFileSync('git',['show','8a7f45e:'+f],{encoding:'utf8',maxBuffer:10000000});
 assert.equal(m.base,COMMIT);assert.equal(m.cache,'agenda-v115');assert.equal(m.alteracoes.length,11);
 const raw=fs.readFileSync('plantas.json','utf8'),got=sha(raw);
 const old=got===BASE?raw:(process.env.AGENDA_V115_BASE?fs.readFileSync(process.env.AGENDA_V115_BASE,'utf8'):show('plantas.json'));
@@ -13,7 +14,8 @@ const expected=make(old);assert.equal(sha(expected),OUTPUT,'Geração não deter
 if(process.argv.includes('--aplicar')){assert.equal(got,BASE,'Não aplicar duas vezes');fs.writeFileSync('plantas.json',expected);}
 if(process.argv.includes('--verificar'))assert.equal(got,OUTPUT,'Dados v115 não aplicados');
 const historicalSW=()=>{const revs=cp.execFileSync('git',['log','--all','--format=%H','--','sw.js'],{encoding:'utf8',maxBuffer:10000000}).trim().split('\n');for(const rev of revs){const data=cp.execFileSync('git',['show',rev+':sw.js'],{encoding:'utf8',maxBuffer:10000000});if(/const C=["']agenda-v115["']/.test(data))return data;}throw Error('Cache v115 histórica não encontrada');};
-const sw=got===BASE||got===OUTPUT?fs.readFileSync('sw.js','utf8'):historicalSW();
+if(![BASE,OUTPUT].includes(got))assert.equal(sha(after('plantas.json')),OUTPUT,'Output v115 histórico inesperado');
+const sw=got===BASE||got===OUTPUT?fs.readFileSync('sw.js','utf8'):after('sw.js');
 assert.match(sw,/const C=["']agenda-v115["']/,'Cache incorreta');
 const prev=JSON.parse(old),next=JSON.parse(expected),oldBy=new Map(prev.plantas.map(p=>[p.id,p]));
 const altered=new Set(m.alteracoes.map(a=>a.id));
