@@ -1,0 +1,5 @@
+// v117 — geração determinística dos textos de colheita e registos parciais.
+const fs=require('node:fs');
+const m=JSON.parse(fs.readFileSync('revisao/fontes-fichas-v117.json','utf8'));
+function make(raw){const d=JSON.parse(raw),by=new Map(d.plantas.map(p=>[p.id,p]));for(const a of m.alteracoes){const p=by.get(a.id);if(!p||!p.colheita||!p.revisao?.colheita)throw Error('Ficha inválida '+a.id);p.notas=p.notas||{};p.notas.colheita=Object.fromEntries(p.colheita.map(n=>[String(n),a.nota_visivel]));if(a.promover){const r=p.revisao.colheita;if(r.estado!=='provisorio')throw Error('Estado inesperado '+a.id);r.estado='parcial';r.data_revisao=m.data_revisao;r.alcance={verificado:['texto'],por_rever:['meses']};r.fontes=[{titulo:'Royal Horticultural Society',url:a.fonte,seccao:'Harvesting',consultado:m.data_revisao,sustenta:['texto']}];r.nota='Fonte verifica o critério observável de colheita, não os meses nem a cultivar em Sardoura.';r.adaptacao_local={estado:'provisoria',nota:'Confirmar maturação real e condições locais antes de colher.'};}}return JSON.stringify(d,null,1)+'\n';}
+module.exports={make,m};

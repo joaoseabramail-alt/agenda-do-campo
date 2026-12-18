@@ -1,0 +1,174 @@
+{
+  "base": "7cb222b",
+  "cache": "agenda-v117",
+  "data_revisao": "2026-12-18",
+  "criterio": "Critérios de colheita sustentados pelas fontes; calendários mensais preservados; 5 promoções provisório → parcial.",
+  "alteracoes": [
+    {
+      "id": "alho",
+      "campo": "colheita",
+      "nota_visivel": "Colher quando a folhagem começar a amarelecer e os bolbos estiverem formados; secar antes de guardar.",
+      "meses": [
+        6,
+        7
+      ],
+      "fonte": "https://www.rhs.org.uk/vegetables/garlic/grow-your-own",
+      "promover": false
+    },
+    {
+      "id": "cebola",
+      "campo": "colheita",
+      "nota_visivel": "Para guardar, colher quando a folhagem amarelecer e tombar; deixar secar antes do armazenamento.",
+      "meses": [
+        5,
+        6,
+        7,
+        8
+      ],
+      "fonte": "https://www.rhs.org.uk/vegetables/onions/grow-your-own",
+      "promover": false
+    },
+    {
+      "id": "abobora",
+      "campo": "colheita",
+      "nota_visivel": "Para guardar, colher com a casca dura e antes das primeiras geadas; conservar o pedúnculo.",
+      "meses": [
+        8,
+        9,
+        10
+      ],
+      "fonte": "https://www.rhs.org.uk/vegetables/pumpkins/storing",
+      "promover": false
+    },
+    {
+      "id": "coentros",
+      "campo": "colheita",
+      "nota_visivel": "Colher folhas antes da floração; para sementes, esperar que amadureçam e sequem na planta.",
+      "meses": [
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+      ],
+      "fonte": "https://www.rhs.org.uk/herbs/coriander/grow-your-own",
+      "promover": false
+    },
+    {
+      "id": "manjericao",
+      "campo": "colheita",
+      "nota_visivel": "Colher pontas das hastes durante o crescimento, acima de um par de folhas, sem despir a planta.",
+      "meses": [
+        6,
+        7,
+        8,
+        9
+      ],
+      "fonte": "https://www.rhs.org.uk/herbs/basil/grow-your-own",
+      "promover": false
+    },
+    {
+      "id": "salsa",
+      "campo": "colheita",
+      "nota_visivel": "Colher primeiro as hastes exteriores, preservando o centro da planta para continuar a rebentar.",
+      "meses": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "fonte": "https://www.rhs.org.uk/herbs/parsley/grow-your-own",
+      "promover": false
+    },
+    {
+      "id": "alface",
+      "campo": "colheita",
+      "nota_visivel": "Colher folhas exteriores das variedades de corte, ou a cabeça formada antes de espigar.",
+      "meses": [
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "fonte": "https://www.rhs.org.uk/vegetables/lettuce/grow-your-own",
+      "promover": true
+    },
+    {
+      "id": "ervilha",
+      "campo": "colheita",
+      "nota_visivel": "Colher as vagens jovens e cheias, antes de os grãos endurecerem; repetir frequentemente.",
+      "meses": [
+        3,
+        4,
+        5,
+        6
+      ],
+      "fonte": "https://www.rhs.org.uk/vegetables/peas/grow-your-own",
+      "promover": true
+    },
+    {
+      "id": "pepino",
+      "campo": "colheita",
+      "nota_visivel": "Colher frutos firmes e tenros, antes de amarelecerem; a colheita frequente favorece a produção.",
+      "meses": [
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "fonte": "https://www.rhs.org.uk/vegetables/cucumbers/grow-your-own",
+      "promover": true
+    },
+    {
+      "id": "rabanete",
+      "campo": "colheita",
+      "nota_visivel": "Colher quando a raiz atingir tamanho comestível, antes de ficar fibrosa ou esponjosa.",
+      "meses": [
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "fonte": "https://www.rhs.org.uk/vegetables/radishes/grow-your-own",
+      "promover": true
+    },
+    {
+      "id": "tomate",
+      "campo": "colheita",
+      "nota_visivel": "Colher frutos com a cor e maturação da variedade; retirar os danificados ou com podridão.",
+      "meses": [
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "fonte": "https://www.rhs.org.uk/vegetables/tomatoes/grow-your-own",
+      "promover": true
+    }
+  ]
+}

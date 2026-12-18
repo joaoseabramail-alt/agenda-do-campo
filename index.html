@@ -353,7 +353,11 @@ function lista(k,m){
     for(const p of P) if(!p.invasora) for(const d of p.divisao||[]) if(d.meses.includes(m)) it(p.nome,d.metodo+".",{p});
   }else if(k==="col"){
     const g={};
-    for(const p of P) if(tem({meses:p.colheita||[]},m)) (g[CATN[p.categoria]||"Outras"]=g[CATN[p.categoria]||"Outras"]||[]).push(p.nome);
+    for(const p of P) if(tem({meses:p.colheita||[]},m)){
+      const nota=nm(p,"colheita",m);
+      if(nota) it(p.nome,nota,{p});
+      else (g[CATN[p.categoria]||"Outras"]=g[CATN[p.categoria]||"Outras"]||[]).push(p.nome);
+    }
     for(const c in g) it(c,g[c].sort((x,y)=>x.localeCompare(y,"pt")).join(", ")+".",{grupo:true});
   }
   for(const t of DB.tarefas) if(t.categoria===k&&t.meses.includes(m)) it(t.nome,t.texto,{tarefa:true,ordem:-1});

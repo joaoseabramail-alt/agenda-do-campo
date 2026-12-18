@@ -11,7 +11,7 @@ assert.equal(sha(old),BASE);assert.equal(m.base,COMMIT);assert.equal(m.cache,'ag
 const expected=make(old);assert.equal(sha(expected),OUTPUT);
 if(process.argv.includes('--aplicar')){assert.equal(got,BASE);fs.writeFileSync('plantas.json',expected);}
 if(process.argv.includes('--verificar'))assert.equal(got,OUTPUT);
-const cache=got===BASE||got===OUTPUT?fs.readFileSync('sw.js','utf8'):(()=>{const logs=cp.execFileSync('git',['log','--all','--format=%H','--','sw.js'],{encoding:'utf8',maxBuffer:10000000}).trim().split('\n');for(const rev of logs){const s=show(rev,'sw.js');if(/const C=["']agenda-v116["']/.test(s))return s;}throw Error('Cache v116 histórica não encontrada');})();
+const cache=got===BASE||got===OUTPUT?fs.readFileSync('sw.js','utf8'):show('7cb222b','sw.js');
 assert.match(cache,/const C=["']agenda-v116["']/);
 const prev=JSON.parse(old),next=JSON.parse(expected),before=new Map(prev.plantas.map(p=>[p.id,p]));
 const fields=new Set(m.alteracoes.map(a=>a.id+'.'+a.campo));

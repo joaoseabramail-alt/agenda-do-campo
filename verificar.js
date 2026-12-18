@@ -12,7 +12,7 @@ for(const p of P){
   for(const e of p.poda||[])mesesOk(e.meses,p.id+'.poda');
   for(const k of ['plantacao','sementeira'])if(p[k]&&p[k].meses)mesesOk(p[k].meses,p.id+'.'+k);
   if(p.colheita)mesesOk(p.colheita,p.id+'.colheita');
-  for(const k in p.notas||{}){if(!['podas','plantar','sem','estacas','enx','alp'].includes(k))erros.push(p.id+': botão de nota desconhecido '+k);
+  for(const k in p.notas||{}){if(!['podas','plantar','sem','estacas','enx','alp','colheita'].includes(k))erros.push(p.id+': botão de nota desconhecido '+k);
     for(const m in p.notas[k]){const t=norm(p.notas[k][m]);
       for(const o of P)if(o.id!==p.id){const n=norm(o.nome.split(' (')[0]);if(n.length>4&&new RegExp('\\b'+n+'\\b').test(t)&&!norm(p.nome).includes(n))avisos.push(p.id+' ['+k+' '+m+'] menciona '+o.nome+': '+p.notas[k][m])}}}
 }
@@ -22,6 +22,7 @@ for(const c of C)mesesOk(c.meses,'tarefa '+c.nome);
 const propagationKeys={sem:'sementeira',estacas:'estacas',enx:'enxertia',alp:'alporquia'};
 const cultivadaNaHorta=p=>p.categoria==='hortícola'||(p.categoria==='aromática'&&p.folha==='anual');
 function notaVisivel(p, button, month){
+  if(button==='colheita')return p.colheita?.includes(month)===true;
   if(button==='podas')return (p.poda||[]).some(e=>e.meses?.includes(month));
   if(p.invasora)return false;
   if(button==='plantar'){
