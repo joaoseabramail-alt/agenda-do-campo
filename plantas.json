@@ -3380,10 +3380,7 @@
      "5": "Ainda em boa altura.",
      "6": "Últimos alporques de plantas lentas."
     },
-    "estacas": {
-     "7": "Estacas semi-lenhosas com hormona de enraizamento.",
-     "8": "Estacas semi-lenhosas."
-    },
+    "estacas": {},
     "plantar": {
      "4": "Espere pelo fim das geadas na parcela. Regue após plantar.",
      "5": "Espere pelo fim das geadas na parcela. Regue após plantar."
@@ -3938,10 +3935,7 @@
      "5": "Ainda em boa altura.",
      "6": "Últimos alporques de plantas lentas."
     },
-    "estacas": {
-     "7": "Estacas semi-lenhosas com hormona de enraizamento.",
-     "8": "Estacas semi-lenhosas."
-    },
+    "estacas": {},
     "plantar": {
      "4": "Espere pelo fim das geadas na parcela. Regue após plantar.",
      "5": "Espere pelo fim das geadas na parcela. Regue após plantar."
@@ -4500,10 +4494,7 @@
      "5": "Ainda em boa altura.",
      "6": "Últimos alporques de plantas lentas."
     },
-    "estacas": {
-     "7": "Estacas semi-lenhosas com hormona de enraizamento.",
-     "8": "Estacas semi-lenhosas."
-    },
+    "estacas": {},
     "plantar": {
      "4": "Espere pelo fim das geadas na parcela. Regue após plantar.",
      "5": "Espere pelo fim das geadas na parcela. Regue após plantar."
@@ -26846,7 +26837,7 @@
       10,
       11
      ],
-     "nota": null
+     "nota": "Colher sementes quando os frutos começam a abrir, retirar a cobertura carnuda e semear em recipientes com substrato de sementeira húmido e drenante. A germinação pode ser demorada; plantas de semente não reproduzem necessariamente a cultivar."
     },
     "enxertia": {
      "dificuldade": 2,
@@ -27222,19 +27213,34 @@
      }
     },
     "propagacao.sementeira": {
-     "estado": "provisorio",
+     "estado": "parcial",
      "data_revisao": "2026-12-18",
      "alcance": {
-      "verificado": [],
+      "verificado": [
+       "texto",
+       "tecnica"
+      ],
       "por_rever": [
-       "texto"
+       "meses",
+       "dificuldade"
       ]
      },
-     "fontes": [],
-     "nota": "Método com parâmetros herdados sem validação documental individual de época e dificuldade. Não tomar os meses ou grau de facilidade como garantia.",
+     "fontes": [
+      {
+       "titulo": "RHS — How to grow magnolias",
+       "url": "https://www.rhs.org.uk/plants/magnolia/growing-guide",
+       "seccao": "Propagating magnolias: sementes, recolha na abertura dos frutos e sementeira em vasos",
+       "consultado": "2026-12-18",
+       "sustenta": [
+        "texto",
+        "tecnica"
+       ]
+      }
+     ],
+     "nota": "Fonte específica sustenta a técnica e cuidados descritos; não valida a dificuldade e os meses locais.",
      "adaptacao_local": {
       "estado": "provisoria",
-      "nota": "Sardoura: confirmação local pendente; não generalizar os parâmetros herdados."
+      "nota": "Confirmar a maturação e a necessidade de pré-tratamento no lote de sementes de Sardoura."
      }
     },
     "propagacao.alporquia": {
@@ -30396,7 +30402,7 @@
       10,
       11
      ],
-     "nota": null
+     "nota": "Semear sementes maduras no outono, em vaso protegido. A dormência pode exigir períodos húmidos quentes e frios; a germinação é lenta e irregular. Não deitar fora cedo os vasos sem emergência."
     },
     "enxertia": {
      "dificuldade": 3,
@@ -30755,19 +30761,34 @@
      }
     },
     "propagacao.sementeira": {
-     "estado": "provisorio",
+     "estado": "parcial",
      "data_revisao": "2026-12-18",
      "alcance": {
-      "verificado": [],
+      "verificado": [
+       "texto",
+       "tecnica"
+      ],
       "por_rever": [
-       "texto"
+       "meses",
+       "dificuldade"
       ]
      },
-     "fontes": [],
-     "nota": "Método com parâmetros herdados sem validação documental individual de época e dificuldade. Não tomar os meses ou grau de facilidade como garantia.",
+     "fontes": [
+      {
+       "titulo": "RHS — Stewartia pseudocamellia",
+       "url": "https://www.rhs.org.uk/plants/17794/stewartia-pseudocamellia/details",
+       "seccao": "Propagation: sow seed outdoors in autumn",
+       "consultado": "2026-12-18",
+       "sustenta": [
+        "texto",
+        "tecnica"
+       ]
+      }
+     ],
+     "nota": "Fonte específica sustenta a técnica e cuidados descritos; não valida a dificuldade e os meses locais.",
      "adaptacao_local": {
       "estado": "provisoria",
-      "nota": "Sardoura: confirmação local pendente; não generalizar os parâmetros herdados."
+      "nota": "Confirmar a maturação e a necessidade de pré-tratamento no lote de sementes de Sardoura."
      }
     },
     "propagacao.alporquia": {
@@ -32255,10 +32276,7 @@
    "solo": "Solo bem drenado, de preferência com matéria orgânica.",
    "resistencia_geada": "Em geral rústica no solo. Resguarde exemplares recém-plantados e vasos em períodos de geada forte.",
    "notas": {
-    "sem": {
-     "10": "Precisa de estratificação quente e depois fria; germina devagar.",
-     "11": "Precisa de estratificação quente e depois fria; germina devagar."
-    },
+    "sem": {},
     "plantar": {
      "3": "Mantenha o torrão intacto. Evite plantar em terra gelada ou encharcada.",
      "10": "Mantenha o torrão intacto. Evite plantar em terra gelada ou encharcada.",
@@ -34026,7 +34044,7 @@
       10,
       11
      ],
-     "nota": null
+     "nota": "Semear sementes maduras em substrato drenante e manter humidade ligeira, sem encharcar. A estratificação não é indispensável, mas pode uniformizar a germinação. Plantas de semente podem diferir de cultivares selecionadas."
     },
     "alporquia": {
      "dificuldade": 1,
@@ -34368,19 +34386,34 @@
      }
     },
     "propagacao.sementeira": {
-     "estado": "provisorio",
+     "estado": "parcial",
      "data_revisao": "2026-12-18",
      "alcance": {
-      "verificado": [],
+      "verificado": [
+       "texto",
+       "tecnica"
+      ],
       "por_rever": [
-       "texto"
+       "meses",
+       "dificuldade"
       ]
      },
-     "fontes": [],
-     "nota": "Método com parâmetros herdados sem validação documental individual de época e dificuldade. Não tomar os meses ou grau de facilidade como garantia.",
+     "fontes": [
+      {
+       "titulo": "Plants For A Future — Buxus sempervirens",
+       "url": "https://pfaf.org/user/Plant.aspx?LatinName=Buxus_sempervirens",
+       "seccao": "Plant Propagation: stratification not necessary; may regularise germination",
+       "consultado": "2026-12-18",
+       "sustenta": [
+        "texto",
+        "tecnica"
+       ]
+      }
+     ],
+     "nota": "Fonte específica sustenta a técnica e cuidados descritos; não valida a dificuldade e os meses locais.",
      "adaptacao_local": {
       "estado": "provisoria",
-      "nota": "Sardoura: confirmação local pendente; não generalizar os parâmetros herdados."
+      "nota": "Confirmar a maturação e a necessidade de pré-tratamento no lote de sementes de Sardoura."
      }
     },
     "propagacao.alporquia": {

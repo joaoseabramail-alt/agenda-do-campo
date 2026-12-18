@@ -1,0 +1,96 @@
+{
+  "versao": "v126",
+  "base": "5058a14",
+  "cache": "agenda-v126",
+  "data": "2026-12-18",
+  "alteracoes": [
+    {
+      "id": "magnolia_stellata",
+      "taxon": "Magnolia stellata",
+      "nota": "Colher sementes quando os frutos começam a abrir, retirar a cobertura carnuda e semear em recipientes com substrato de sementeira húmido e drenante. A germinação pode ser demorada; plantas de semente não reproduzem necessariamente a cultivar.",
+      "url": "https://www.rhs.org.uk/plants/magnolia/growing-guide",
+      "titulo": "RHS — How to grow magnolias",
+      "seccao": "Propagating magnolias: sementes, recolha na abertura dos frutos e sementeira em vasos"
+    },
+    {
+      "id": "stewartia",
+      "taxon": "Stewartia pseudocamellia",
+      "nota": "Semear sementes maduras no outono, em vaso protegido. A dormência pode exigir períodos húmidos quentes e frios; a germinação é lenta e irregular. Não deitar fora cedo os vasos sem emergência.",
+      "url": "https://www.rhs.org.uk/plants/17794/stewartia-pseudocamellia/details",
+      "titulo": "RHS — Stewartia pseudocamellia",
+      "seccao": "Propagation: sow seed outdoors in autumn"
+    },
+    {
+      "id": "buxo",
+      "taxon": "Buxus sempervirens",
+      "nota": "Semear sementes maduras em substrato drenante e manter humidade ligeira, sem encharcar. A estratificação não é indispensável, mas pode uniformizar a germinação. Plantas de semente podem diferir de cultivares selecionadas.",
+      "url": "https://pfaf.org/user/Plant.aspx?LatinName=Buxus_sempervirens",
+      "titulo": "Plants For A Future — Buxus sempervirens",
+      "seccao": "Plant Propagation: stratification not necessary; may regularise germination"
+    }
+  ],
+  "remocoes_notas_mensais": [
+    {
+      "id": "aucuba",
+      "categoria": "sem",
+      "mes": "10",
+      "texto_anterior": "Precisa de estratificação quente e depois fria; germina devagar.",
+      "motivo": "Contradição: estratificação quente/fria obrigatória não sustentada pela fonte específica RHS; prevalece nota geral."
+    },
+    {
+      "id": "aucuba",
+      "categoria": "sem",
+      "mes": "11",
+      "texto_anterior": "Precisa de estratificação quente e depois fria; germina devagar.",
+      "motivo": "Contradição: estratificação quente/fria obrigatória não sustentada pela fonte específica RHS; prevalece nota geral."
+    },
+    {
+      "id": "laranjeira",
+      "categoria": "estacas",
+      "mes": "7",
+      "texto_anterior": "Estacas semi-lenhosas com hormona de enraizamento.",
+      "motivo": "Redundância: estaca semilenhosa já está na nota geral; indicação de hormona não validada na fonte do grupo."
+    },
+    {
+      "id": "laranjeira",
+      "categoria": "estacas",
+      "mes": "8",
+      "texto_anterior": "Estacas semi-lenhosas.",
+      "motivo": "Redundância: estaca semilenhosa já está na nota geral; indicação de hormona não validada na fonte do grupo."
+    },
+    {
+      "id": "limoeiro",
+      "categoria": "estacas",
+      "mes": "7",
+      "texto_anterior": "Estacas semi-lenhosas com hormona de enraizamento.",
+      "motivo": "Redundância: estaca semilenhosa já está na nota geral; indicação de hormona não validada na fonte do grupo."
+    },
+    {
+      "id": "limoeiro",
+      "categoria": "estacas",
+      "mes": "8",
+      "texto_anterior": "Estacas semi-lenhosas.",
+      "motivo": "Redundância: estaca semilenhosa já está na nota geral; indicação de hormona não validada na fonte do grupo."
+    },
+    {
+      "id": "tangerineira",
+      "categoria": "estacas",
+      "mes": "7",
+      "texto_anterior": "Estacas semi-lenhosas com hormona de enraizamento.",
+      "motivo": "Redundância: estaca semilenhosa já está na nota geral; indicação de hormona não validada na fonte do grupo."
+    },
+    {
+      "id": "tangerineira",
+      "categoria": "estacas",
+      "mes": "8",
+      "texto_anterior": "Estacas semi-lenhosas.",
+      "motivo": "Redundância: estaca semilenhosa já está na nota geral; indicação de hormona não validada na fonte do grupo."
+    }
+  ],
+  "promocoes": [
+    "magnolia_stellata",
+    "stewartia",
+    "buxo"
+  ],
+  "limites": "Aucuba segue RHS e não há prova de estratificação quente/fria obrigatória. Meses e dificuldades preservados; categorias de calendário inalteradas."
+}

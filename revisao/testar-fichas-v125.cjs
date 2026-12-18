@@ -9,7 +9,7 @@ assert.equal(sha(base),BASE,'Base histórica incorreta');assert.equal(m.base,'a3
 const expected=make(base);assert.equal(sha(expected),OUTPUT);
 if(process.argv.includes('--aplicar')){assert.equal(got,BASE,'Não aplicar segunda vez');fs.writeFileSync('plantas.json',expected);}
 if(process.argv.includes('--verificar'))assert.equal(got,OUTPUT,'v125 não aplicada');
-let cache;if(got===BASE||got===OUTPUT)cache=fs.readFileSync('sw.js','utf8');else if(process.env.AGENDA_V125_OUTPUT_COMMIT)cache=show(process.env.AGENDA_V125_OUTPUT_COMMIT,'sw.js');else {const revs=cp.execFileSync('git',['log','--all','--format=%H','--','sw.js'],{encoding:'utf8',maxBuffer:10000000}).trim().split('\n');cache=revs.map(r=>show(r,'sw.js')).find(s=>/const C=["']agenda-v125["']/.test(s));}
+let cache;if(got===BASE||got===OUTPUT)cache=fs.readFileSync('sw.js','utf8');else cache=show('5058a14','sw.js');
 assert(cache&&/const C=["']agenda-v125["']/.test(cache),'Cache v125 ausente');
 const old=JSON.parse(base),next=JSON.parse(expected),before=new Map(old.plantas.map(p=>[p.id,p]));
 const touched=new Set(m.alteracoes.map(a=>a.id));assert.equal(touched.size,7);
