@@ -2180,7 +2180,7 @@
       8,
       9
      ],
-     "nota": "Enxertar a variedade em porta-enxerto de castanheiro com compatibilidade comprovada; certos híbridos asiático-europeus são incompatíveis com algumas variedades de Castanea sativa. Usar garfos sãos ainda dormentes e ajustar a operação ao estado do porta-enxerto; os meses são indicativos."
+     "nota": "Para enxertar Castanea sativa, confirmar a compatibilidade do clone com a variedade. O CIF Lourizán identifica 7521, 111-1, 1482, 1483, 2671, 760 e 125 como clones híbridos com compatibilidade ensaiada; isto não garante todos os pares variedade/clone. Em zonas com risco de doença-da-tinta, considerar material resistente e confirmar no viveiro a combinação específica."
     },
     "alporquia": {
      "dificuldade": 3,
@@ -2290,7 +2290,7 @@
     },
     "propagacao.enxertia": {
      "estado": "parcial",
-     "data_revisao": "2026-12-16",
+     "data_revisao": "2026-12-18",
      "alcance": {
       "verificado": [
        "tecnica",
@@ -2354,13 +2354,23 @@
         "texto",
         "meses"
        ]
+      },
+      {
+       "titulo": "CIF Lourizán — Rootstocks",
+       "url": "https://lourizan.xunta.gal/en/departments/department-silviculture-and-improvement/propagating-material/rootstocks",
+       "seccao": "Recommended clones, table 3; compatibility",
+       "consultado": "2026-12-18",
+       "sustenta": [
+        "texto",
+        "tecnica"
+       ]
       }
      ],
      "adaptacao_local": {
       "estado": "provisoria",
       "nota": "Meses de referência fora de Sardoura. Ajuste ao estado da planta e ao tempo local."
      },
-     "nota": "Sousa sustenta março, coroa em abril e maio e borbulha ativa em junho. Galiza sustenta a flauta em maio. Bizkaia sustenta o escudo em agosto e setembro."
+     "nota": "Sousa sustenta março, coroa em abril e maio e borbulha ativa em junho. Galiza sustenta a flauta em maio. Bizkaia sustenta o escudo em agosto e setembro. v122: Fonte(s) confirmam apenas as combinações e limites expressamente referidos no texto novo, não todas as variedades nem a adaptação local."
     },
     "plantacao": {
      "estado": "parcial",
@@ -9482,7 +9492,7 @@
       8,
       9
      ],
-     "nota": "Preferir material varietal sadio e porta-enxerto de Juglans comprovadamente compatível. A enxertia de primavera exige condições adequadas de cicatrização; excesso de seiva e frio podem impedir a pega. A borbulhia de placa é alternativa em época de crescimento, quando a casca descola. Meses indicativos."
+     "nota": "Na nogueira-europeia (Juglans regia), confirmar espécie e sanidade do porta-enxerto. A UC Davis documenta J. hindsii e híbridos Paradox, mas ambos podem sofrer doença da linha negra na união da enxertia (associada ao vírus cherry leafroll); não generalizar estes porta-enxertos a Sardoura sem avaliação sanitária e edafoclimática."
     },
     "alporquia": {
      "dificuldade": 4,
@@ -9546,7 +9556,7 @@
    "revisao": {
     "propagacao.enxertia": {
      "estado": "parcial",
-     "data_revisao": "2026-12-16",
+     "data_revisao": "2026-12-18",
      "alcance": {
       "verificado": [
        "tecnica",
@@ -9579,13 +9589,23 @@
         "texto",
         "meses"
        ]
+      },
+      {
+       "titulo": "UC Davis — Walnut Rootstock & Scion Selection",
+       "url": "https://fruitsandnuts.ucdavis.edu/walnut-rootstock-scion-selection",
+       "seccao": "Rootstock selection; blackline",
+       "consultado": "2026-12-18",
+       "sustenta": [
+        "texto",
+        "tecnica"
+       ]
       }
      ],
      "adaptacao_local": {
       "estado": "provisoria",
       "nota": "Meses de referência fora de Sardoura. Ajuste ao estado da planta e ao tempo local."
      },
-     "nota": "Bizkaia inclui a inglesa em abril e maio. UC Davis condiciona o garfo à presença de folhas e distingue junho intensivo da borbulha de fim de verão."
+     "nota": "Bizkaia inclui a inglesa em abril e maio. UC Davis condiciona o garfo à presença de folhas e distingue junho intensivo da borbulha de fim de verão. v122: Fonte(s) confirmam apenas as combinações e limites expressamente referidos no texto novo, não todas as variedades nem a adaptação local."
     },
     "plantacao": {
      "estado": "parcial",
@@ -14849,7 +14869,7 @@
       8,
       9
      ],
-     "nota": "Para conservar uma casta de uva de mesa, usar garfo ou gomo sadio em porta-enxerto vitícola compatível e adequado ao terreno. Enxertia de bancada e reenxertia em campo têm condições distintas; confirmar a fase do porta-enxerto, não apenas o mês."
+     "nota": "Confirmar a casta, a sanidade e o porta-enxerto com o viveiro. A CVRVV distingue, por exemplo, 101-14 para terrenos frescos e 1103 P/110 R para locais mais secos; a escolha depende da textura, acidez, água e vigor desejado. A tabela regional não confirma automaticamente a afinidade de cada variedade de uva de mesa."
     },
     "alporquia": {
      "dificuldade": 1,
@@ -15022,7 +15042,7 @@
     },
     "propagacao.enxertia": {
      "estado": "parcial",
-     "data_revisao": "2026-11-23",
+     "data_revisao": "2026-12-18",
      "alcance": {
       "verificado": [
        "meses",
@@ -15054,13 +15074,23 @@
         "tecnica",
         "texto"
        ]
+      },
+      {
+       "titulo": "CVRVV — Porta-enxertos",
+       "url": "https://www.vinhoverde.pt/en/vineyard/1-4-62/1-4-71/",
+       "seccao": "Technical recommendations; soil type table",
+       "consultado": "2026-12-18",
+       "sustenta": [
+        "texto",
+        "tecnica"
+       ]
       }
      ],
      "adaptacao_local": {
       "estado": "provisoria",
       "nota": "Bizkaia tem clima atlântico parecido com o de Sardoura; o IPB dá o critério do abrolhamento. Guie-se pelos gomos inchados do porta-enxerto na primavera."
      },
-     "nota": "O IPB: garfo «muito usado» na videira, no fim do inverno/início da primavera, pouco antes do abrolhamento; as enxertias de gomo de agosto–setembro pegam mas só abrolham na primavera seguinte (indicação geral). Bizkaia (quadro, linha VID): fenda e inglês abril–maio; lasca e garfo lateral agosto–setembro; a fenda faz-se com os gomos do porta-enxerto inchados, antes do crescimento ativo, senão a casca descola e o garfo não pega; garfos de 2–3 gomos; a lasca é a borbulha mais usada na videira porque os gomos são grossos; atar com fita plástica. Retirado fevereiro (enxertia de mesa, trabalho de viveiro); acrescentado maio. Videira e uva de mesa ficam com os mesmos meses e notas, por serem a mesma espécie. Fontes encontradas pelo ChatGPT na web; o Claude abriu a do IPB e leu o PDF de Bizkaia (descarregado com autorização do utilizador), confirmando as colunas do quadro pelas posições. Notas do ChatGPT com os critérios dos gomos inchados, da casca e do abrolhamento na primavera seguinte repostos pelo Claude."
+     "nota": "O IPB: garfo «muito usado» na videira, no fim do inverno/início da primavera, pouco antes do abrolhamento; as enxertias de gomo de agosto–setembro pegam mas só abrolham na primavera seguinte (indicação geral). Bizkaia (quadro, linha VID): fenda e inglês abril–maio; lasca e garfo lateral agosto–setembro; a fenda faz-se com os gomos do porta-enxerto inchados, antes do crescimento ativo, senão a casca descola e o garfo não pega; garfos de 2–3 gomos; a lasca é a borbulha mais usada na videira porque os gomos são grossos; atar com fita plástica. Retirado fevereiro (enxertia de mesa, trabalho de viveiro); acrescentado maio. Videira e uva de mesa ficam com os mesmos meses e notas, por serem a mesma espécie. Fontes encontradas pelo ChatGPT na web; o Claude abriu a do IPB e leu o PDF de Bizkaia (descarregado com autorização do utilizador), confirmando as colunas do quadro pelas posições. Notas do ChatGPT com os critérios dos gomos inchados, da casca e do abrolhamento na primavera seguinte repostos pelo Claude. v122: Fonte(s) confirmam apenas as combinações e limites expressamente referidos no texto novo, não todas as variedades nem a adaptação local."
     },
     "propagacao.estacas": {
      "estado": "parcial",
@@ -15385,7 +15415,7 @@
       8,
       9
      ],
-     "nota": "Enxertar garfo ou gomo de casta identificada em porta-enxerto vitícola compatível, escolhido pela resistência à filoxera e adaptação ao solo. As épocas dependem da técnica (bancada ou campo), temperatura e estado vegetativo; não tratar todos os meses indicados como intercambiáveis."
+     "nota": "Escolher porta-enxerto conforme análise do solo e casta, não só pela época. Na Região dos Vinhos Verdes, 101-14 é indicado para Loureiro em condições adequadas; 1103 Paulsen e 110 Richter são opções para locais mais secos, mas o vigor e a afinidade devem ser verificados. Há registos de menor afinidade de 1103 P com Tempranillo; não extrapolar a Vinhão."
     },
     "alporquia": {
      "dificuldade": 1,
@@ -15554,7 +15584,7 @@
     },
     "propagacao.enxertia": {
      "estado": "parcial",
-     "data_revisao": "2026-11-23",
+     "data_revisao": "2026-12-18",
      "alcance": {
       "verificado": [
        "meses",
@@ -15586,13 +15616,33 @@
         "tecnica",
         "texto"
        ]
+      },
+      {
+       "titulo": "CVRVV — Porta-enxertos",
+       "url": "https://www.vinhoverde.pt/en/vineyard/1-4-62/1-4-71/",
+       "seccao": "Technical recommendations; soil type table",
+       "consultado": "2026-12-18",
+       "sustenta": [
+        "texto",
+        "tecnica"
+       ]
+      },
+      {
+       "titulo": "Plantgrape — 1103 Paulsen",
+       "url": "https://www.plantgrape.fr/en/varieties/rootstock-varieties/23",
+       "seccao": "Interaction with the graft",
+       "consultado": "2026-12-18",
+       "sustenta": [
+        "texto",
+        "tecnica"
+       ]
       }
      ],
      "adaptacao_local": {
       "estado": "provisoria",
       "nota": "Bizkaia tem clima atlântico parecido com o de Sardoura; o IPB dá o critério do abrolhamento. Guie-se pelos gomos inchados do porta-enxerto na primavera."
      },
-     "nota": "O IPB: garfo «muito usado» na videira, no fim do inverno/início da primavera, pouco antes do abrolhamento; as enxertias de gomo de agosto–setembro pegam mas só abrolham na primavera seguinte (indicação geral). Bizkaia (quadro, linha VID): fenda e inglês abril–maio; lasca e garfo lateral agosto–setembro; a fenda faz-se com os gomos do porta-enxerto inchados, antes do crescimento ativo, senão a casca descola e o garfo não pega; garfos de 2–3 gomos; a lasca é a borbulha mais usada na videira porque os gomos são grossos; atar com fita plástica. Retirado fevereiro (enxertia de mesa, trabalho de viveiro); acrescentado maio. Videira e uva de mesa ficam com os mesmos meses e notas, por serem a mesma espécie. Fontes encontradas pelo ChatGPT na web; o Claude abriu a do IPB e leu o PDF de Bizkaia (descarregado com autorização do utilizador), confirmando as colunas do quadro pelas posições. Notas do ChatGPT com os critérios dos gomos inchados, da casca e do abrolhamento na primavera seguinte repostos pelo Claude."
+     "nota": "O IPB: garfo «muito usado» na videira, no fim do inverno/início da primavera, pouco antes do abrolhamento; as enxertias de gomo de agosto–setembro pegam mas só abrolham na primavera seguinte (indicação geral). Bizkaia (quadro, linha VID): fenda e inglês abril–maio; lasca e garfo lateral agosto–setembro; a fenda faz-se com os gomos do porta-enxerto inchados, antes do crescimento ativo, senão a casca descola e o garfo não pega; garfos de 2–3 gomos; a lasca é a borbulha mais usada na videira porque os gomos são grossos; atar com fita plástica. Retirado fevereiro (enxertia de mesa, trabalho de viveiro); acrescentado maio. Videira e uva de mesa ficam com os mesmos meses e notas, por serem a mesma espécie. Fontes encontradas pelo ChatGPT na web; o Claude abriu a do IPB e leu o PDF de Bizkaia (descarregado com autorização do utilizador), confirmando as colunas do quadro pelas posições. Notas do ChatGPT com os critérios dos gomos inchados, da casca e do abrolhamento na primavera seguinte repostos pelo Claude. v122: Fonte(s) confirmam apenas as combinações e limites expressamente referidos no texto novo, não todas as variedades nem a adaptação local."
     },
     "propagacao.estacas": {
      "estado": "parcial",
@@ -17071,7 +17121,7 @@
       10,
       11
      ],
-     "nota": null
+     "nota": "Semear sementes maduras colhidas no outono, de planta feminina frutificada. A germinação do loureiro é lenta e irregular; manter substrato drenado, sem encharcar. O calendário não assegura germinação nesse mês."
     },
     "alporquia": {
      "dificuldade": 1,
@@ -17403,19 +17453,44 @@
      }
     },
     "propagacao.sementeira": {
-     "estado": "provisorio",
+     "estado": "parcial",
      "data_revisao": "2026-12-18",
      "alcance": {
-      "verificado": [],
-      "por_rever": [
+      "verificado": [
+       "tecnica",
        "texto"
+      ],
+      "por_rever": [
+       "meses",
+       "dificuldade"
       ]
      },
-     "fontes": [],
-     "nota": "Método com parâmetros herdados sem validação documental individual de época e dificuldade. Não tomar os meses ou grau de facilidade como garantia.",
+     "fontes": [
+      {
+       "titulo": "RHS — Bay growing guide",
+       "url": "https://www.rhs.org.uk/plants/bay-tree/growing-guide",
+       "seccao": "Propagation from autumn seed",
+       "consultado": "2026-12-18",
+       "sustenta": [
+        "texto",
+        "tecnica"
+       ]
+      },
+      {
+       "titulo": "University of Illinois Extension — Bay Laurel",
+       "url": "https://extension.illinois.edu/herbs/bay-laurel",
+       "seccao": "Seed germination and watering",
+       "consultado": "2026-12-18",
+       "sustenta": [
+        "texto",
+        "tecnica"
+       ]
+      }
+     ],
+     "nota": "Método e aspetos descritos documentados; meses e dificuldade não validados individualmente.",
      "adaptacao_local": {
       "estado": "provisoria",
-      "nota": "Sardoura: confirmação local pendente; não generalizar os parâmetros herdados."
+      "nota": "Ajustar a maturação, as condições e o sucesso à observação em Sardoura."
      }
     },
     "propagacao.alporquia": {
@@ -27541,7 +27616,7 @@
       10,
       11
      ],
-     "nota": null
+     "nota": "Colher sementes maduras; a dormência do pilriteiro pode exigir preparação e a germinação ser lenta, por vezes só na segunda primavera. Não confundir o mês de recolha/sementeira com uma promessa de emergência rápida."
     },
     "enxertia": {
      "dificuldade": 2,
@@ -27906,19 +27981,34 @@
      }
     },
     "propagacao.sementeira": {
-     "estado": "provisorio",
+     "estado": "parcial",
      "data_revisao": "2026-12-18",
      "alcance": {
-      "verificado": [],
-      "por_rever": [
+      "verificado": [
+       "tecnica",
        "texto"
+      ],
+      "por_rever": [
+       "meses",
+       "dificuldade"
       ]
      },
-     "fontes": [],
-     "nota": "Método com parâmetros herdados sem validação documental individual de época e dificuldade. Não tomar os meses ou grau de facilidade como garantia.",
+     "fontes": [
+      {
+       "titulo": "TCV — Hawthorn from seed",
+       "url": "https://treegrowing.tcv.org.uk/grow/tree-recipes/hawthorn",
+       "seccao": "Dormancy and sowing",
+       "consultado": "2026-12-18",
+       "sustenta": [
+        "texto",
+        "tecnica"
+       ]
+      }
+     ],
+     "nota": "Método e aspetos descritos documentados; meses e dificuldade não validados individualmente.",
      "adaptacao_local": {
       "estado": "provisoria",
-      "nota": "Sardoura: confirmação local pendente; não generalizar os parâmetros herdados."
+      "nota": "Ajustar a maturação, as condições e o sucesso à observação em Sardoura."
      }
     },
     "propagacao.alporquia": {
@@ -62256,7 +62346,7 @@
       10,
       11
      ],
-     "nota": "Precisa de estratificação quente e depois fria; pode demorar dois anos a germinar. Use luvas.",
+     "nota": "A sementeira do teixo pode exigir um longo pré-tratamento em fases quentes e frias; a germinação pode demorar mais de uma estação. As sementes são muito tóxicas: usar luvas e mantê-las afastadas de crianças e animais; nunca ingerir.",
      "fiel_variedade": false
     }
    },
@@ -62602,19 +62692,44 @@
      }
     },
     "propagacao.sementeira": {
-     "estado": "provisorio",
+     "estado": "parcial",
      "data_revisao": "2026-12-18",
      "alcance": {
-      "verificado": [],
-      "por_rever": [
+      "verificado": [
+       "tecnica",
        "texto"
+      ],
+      "por_rever": [
+       "meses",
+       "dificuldade"
       ]
      },
-     "fontes": [],
-     "nota": "Método com parâmetros herdados sem validação documental individual de época e dificuldade. Não tomar os meses ou grau de facilidade como garantia.",
+     "fontes": [
+      {
+       "titulo": "Kew — Taxus baccata",
+       "url": "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:306036-2/general-information",
+       "seccao": "Germination pretreatment and toxic alkaloids",
+       "consultado": "2026-12-18",
+       "sustenta": [
+        "texto",
+        "tecnica"
+       ]
+      },
+      {
+       "titulo": "RHS — Yew",
+       "url": "https://www.rhs.org.uk/plants/yew",
+       "seccao": "Toxicity of seeds",
+       "consultado": "2026-12-18",
+       "sustenta": [
+        "texto",
+        "tecnica"
+       ]
+      }
+     ],
+     "nota": "Método e aspetos descritos documentados; meses e dificuldade não validados individualmente.",
      "adaptacao_local": {
       "estado": "provisoria",
-      "nota": "Sardoura: confirmação local pendente; não generalizar os parâmetros herdados."
+      "nota": "Ajustar a maturação, as condições e o sucesso à observação em Sardoura."
      }
     }
    },

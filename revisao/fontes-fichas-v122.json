@@ -1,0 +1,165 @@
+{
+  "versao": "v122",
+  "base": "6dc34ce",
+  "cache": "agenda-v122",
+  "data_revisao": "2026-12-18",
+  "alteracoes": [
+    {
+      "id": "castanheiro",
+      "campo": "propagacao.enxertia",
+      "nota": "Para enxertar Castanea sativa, confirmar a compatibilidade do clone com a variedade. O CIF Lourizán identifica 7521, 111-1, 1482, 1483, 2671, 760 e 125 como clones híbridos com compatibilidade ensaiada; isto não garante todos os pares variedade/clone. Em zonas com risco de doença-da-tinta, considerar material resistente e confirmar no viveiro a combinação específica.",
+      "fonts": [
+        {
+          "titulo": "CIF Lourizán — Rootstocks",
+          "url": "https://lourizan.xunta.gal/en/departments/department-silviculture-and-improvement/propagating-material/rootstocks",
+          "seccao": "Recommended clones, table 3; compatibility",
+          "consultado": "2026-12-18",
+          "sustenta": [
+            "texto",
+            "tecnica"
+          ]
+        }
+      ],
+      "promover": false
+    },
+    {
+      "id": "nogueira",
+      "campo": "propagacao.enxertia",
+      "nota": "Na nogueira-europeia (Juglans regia), confirmar espécie e sanidade do porta-enxerto. A UC Davis documenta J. hindsii e híbridos Paradox, mas ambos podem sofrer doença da linha negra na união da enxertia (associada ao vírus cherry leafroll); não generalizar estes porta-enxertos a Sardoura sem avaliação sanitária e edafoclimática.",
+      "fonts": [
+        {
+          "titulo": "UC Davis — Walnut Rootstock & Scion Selection",
+          "url": "https://fruitsandnuts.ucdavis.edu/walnut-rootstock-scion-selection",
+          "seccao": "Rootstock selection; blackline",
+          "consultado": "2026-12-18",
+          "sustenta": [
+            "texto",
+            "tecnica"
+          ]
+        }
+      ],
+      "promover": false
+    },
+    {
+      "id": "videira",
+      "campo": "propagacao.enxertia",
+      "nota": "Escolher porta-enxerto conforme análise do solo e casta, não só pela época. Na Região dos Vinhos Verdes, 101-14 é indicado para Loureiro em condições adequadas; 1103 Paulsen e 110 Richter são opções para locais mais secos, mas o vigor e a afinidade devem ser verificados. Há registos de menor afinidade de 1103 P com Tempranillo; não extrapolar a Vinhão.",
+      "fonts": [
+        {
+          "titulo": "CVRVV — Porta-enxertos",
+          "url": "https://www.vinhoverde.pt/en/vineyard/1-4-62/1-4-71/",
+          "seccao": "Technical recommendations; soil type table",
+          "consultado": "2026-12-18",
+          "sustenta": [
+            "texto",
+            "tecnica"
+          ]
+        },
+        {
+          "titulo": "Plantgrape — 1103 Paulsen",
+          "url": "https://www.plantgrape.fr/en/varieties/rootstock-varieties/23",
+          "seccao": "Interaction with the graft",
+          "consultado": "2026-12-18",
+          "sustenta": [
+            "texto",
+            "tecnica"
+          ]
+        }
+      ],
+      "promover": false
+    },
+    {
+      "id": "uva_mesa",
+      "campo": "propagacao.enxertia",
+      "nota": "Confirmar a casta, a sanidade e o porta-enxerto com o viveiro. A CVRVV distingue, por exemplo, 101-14 para terrenos frescos e 1103 P/110 R para locais mais secos; a escolha depende da textura, acidez, água e vigor desejado. A tabela regional não confirma automaticamente a afinidade de cada variedade de uva de mesa.",
+      "fonts": [
+        {
+          "titulo": "CVRVV — Porta-enxertos",
+          "url": "https://www.vinhoverde.pt/en/vineyard/1-4-62/1-4-71/",
+          "seccao": "Technical recommendations; soil type table",
+          "consultado": "2026-12-18",
+          "sustenta": [
+            "texto",
+            "tecnica"
+          ]
+        }
+      ],
+      "promover": false
+    },
+    {
+      "id": "pilriteiro",
+      "campo": "propagacao.sementeira",
+      "nota": "Colher sementes maduras; a dormência do pilriteiro pode exigir preparação e a germinação ser lenta, por vezes só na segunda primavera. Não confundir o mês de recolha/sementeira com uma promessa de emergência rápida.",
+      "fonts": [
+        {
+          "titulo": "TCV — Hawthorn from seed",
+          "url": "https://treegrowing.tcv.org.uk/grow/tree-recipes/hawthorn",
+          "seccao": "Dormancy and sowing",
+          "consultado": "2026-12-18",
+          "sustenta": [
+            "texto",
+            "tecnica"
+          ]
+        }
+      ],
+      "promover": true
+    },
+    {
+      "id": "loureiro",
+      "campo": "propagacao.sementeira",
+      "nota": "Semear sementes maduras colhidas no outono, de planta feminina frutificada. A germinação do loureiro é lenta e irregular; manter substrato drenado, sem encharcar. O calendário não assegura germinação nesse mês.",
+      "fonts": [
+        {
+          "titulo": "RHS — Bay growing guide",
+          "url": "https://www.rhs.org.uk/plants/bay-tree/growing-guide",
+          "seccao": "Propagation from autumn seed",
+          "consultado": "2026-12-18",
+          "sustenta": [
+            "texto",
+            "tecnica"
+          ]
+        },
+        {
+          "titulo": "University of Illinois Extension — Bay Laurel",
+          "url": "https://extension.illinois.edu/herbs/bay-laurel",
+          "seccao": "Seed germination and watering",
+          "consultado": "2026-12-18",
+          "sustenta": [
+            "texto",
+            "tecnica"
+          ]
+        }
+      ],
+      "promover": true
+    },
+    {
+      "id": "teixo",
+      "campo": "propagacao.sementeira",
+      "nota": "A sementeira do teixo pode exigir um longo pré-tratamento em fases quentes e frias; a germinação pode demorar mais de uma estação. As sementes são muito tóxicas: usar luvas e mantê-las afastadas de crianças e animais; nunca ingerir.",
+      "fonts": [
+        {
+          "titulo": "Kew — Taxus baccata",
+          "url": "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:306036-2/general-information",
+          "seccao": "Germination pretreatment and toxic alkaloids",
+          "consultado": "2026-12-18",
+          "sustenta": [
+            "texto",
+            "tecnica"
+          ]
+        },
+        {
+          "titulo": "RHS — Yew",
+          "url": "https://www.rhs.org.uk/plants/yew",
+          "seccao": "Toxicity of seeds",
+          "consultado": "2026-12-18",
+          "sustenta": [
+            "texto",
+            "tecnica"
+          ]
+        }
+      ],
+      "promover": true
+    }
+  ],
+  "reserva": "Fontes confirmam aspetos específicos. Meses, dificuldade, compatibilidade par a par e adaptação local não estão automaticamente confirmados."
+}
