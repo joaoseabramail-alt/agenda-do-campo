@@ -352,31 +352,31 @@
      "nota": "A fonte é uma orientação para o grupo, não uma prescrição de dose para esta espécie. Mantêm-se por validar a necessidade, a dose e a análise de solo da parcela."
     },
     "floracao": {
-     "estado": "provisorio",
+     "estado": "parcial",
      "data_revisao": "2026-12-18",
      "alcance": {
       "verificado": [
-       "identificacao"
+       "texto"
       ],
       "por_rever": [
-       "texto"
+       "meses"
       ]
      },
      "fontes": [
       {
-       "titulo": "RHS — plums",
+       "titulo": "RHS — ficha ou guia da espécie",
        "url": "https://www.rhs.org.uk/fruit/plums/grow-your-own",
-       "seccao": "Plant profile / descrição e época de floração — requer consulta específica",
-       "consultado": "2026-12-17",
+       "seccao": "Época geral e características da floração: Spring blossom",
+       "consultado": "2026-12-18",
        "sustenta": [
-        "identificacao"
+        "texto"
        ]
       }
      ],
-     "nota": "Referência de época/classe botânica sem comprovação da data ou da duração da floração em Sardoura; o texto herdado não foi alterado. A referência específica provém da v97; não se presume que tenha validado este campo.",
+     "nota": "Verificada a caracterização fenológica geral na fonte da espécie, não o calendário por cultivar, microclima ou ano em Sardoura.",
      "adaptacao_local": {
       "estado": "provisoria",
-      "nota": "Não há observações fenológicas datadas nesta parcela de Sardoura; a época pode variar com o ano e a cultivar."
+      "nota": "A fenologia da RHS refere condições britânicas. A época real deve ser aferida por observações locais datadas."
      }
     },
     "colheita": {
@@ -1790,17 +1790,26 @@
      }
     },
     "autoctone": {
-     "estado": "provisorio",
+     "estado": "confirmado",
      "data_revisao": "2026-12-18",
      "alcance": {
-      "verificado": [],
-      "por_rever": [
-       "estatuto",
-       "identificacao"
-      ]
+      "verificado": [
+       "estatuto"
+      ],
+      "por_rever": []
      },
-     "fontes": [],
-     "nota": "Estatuto herdado mantido, mas ainda não demonstrado ao nível taxonómico indicado na ficha. Flora-On distingue espécies autóctones de naturalizadas; consultar a ficha taxonómica antes de usar este campo para decidir plantações ou enquadramento legal."
+     "fontes": [
+      {
+       "titulo": "Flora-On — Corylus avellana",
+       "url": "https://flora-on.pt/?q=Corylus+avellana",
+       "seccao": "Estatuto de origem em Portugal continental",
+       "consultado": "2026-12-18",
+       "sustenta": [
+        "estatuto"
+       ]
+      }
+     ],
+     "nota": "Estatuto ao nível da espécie na Flora-On; não prova identidade nem proveniência de exemplares cultivados."
     }
    }
   },
@@ -2592,31 +2601,31 @@
      "nota": "A fonte é uma orientação para o grupo, não uma prescrição de dose para esta espécie. Mantêm-se por validar a necessidade, a dose e a análise de solo da parcela."
     },
     "floracao": {
-     "estado": "provisorio",
+     "estado": "parcial",
      "data_revisao": "2026-12-18",
      "alcance": {
       "verificado": [
-       "identificacao"
+       "texto"
       ],
       "por_rever": [
-       "texto"
+       "meses"
       ]
      },
      "fontes": [
       {
-       "titulo": "RHS — cherries",
-       "url": "https://www.rhs.org.uk/fruit/cherries/grow-your-own",
-       "seccao": "Plant profile / descrição e época de floração — requer consulta específica",
-       "consultado": "2026-12-17",
+       "titulo": "RHS — ficha ou guia da espécie",
+       "url": "https://www.rhs.org.uk/plants/13950/prunus-avium/details",
+       "seccao": "Época geral e características da floração: Spring flowers",
+       "consultado": "2026-12-18",
        "sustenta": [
-        "identificacao"
+        "texto"
        ]
       }
      ],
-     "nota": "Referência de época/classe botânica sem comprovação da data ou da duração da floração em Sardoura; o texto herdado não foi alterado. A referência específica provém da v97; não se presume que tenha validado este campo.",
+     "nota": "Verificada a caracterização fenológica geral na fonte da espécie, não o calendário por cultivar, microclima ou ano em Sardoura.",
      "adaptacao_local": {
       "estado": "provisoria",
-      "nota": "Não há observações fenológicas datadas nesta parcela de Sardoura; a época pode variar com o ano e a cultivar."
+      "nota": "A fenologia da RHS refere condições britânicas. A época real deve ser aferida por observações locais datadas."
      }
     },
     "colheita": {
@@ -2648,17 +2657,26 @@
      }
     },
     "autoctone": {
-     "estado": "provisorio",
+     "estado": "confirmado",
      "data_revisao": "2026-12-18",
      "alcance": {
-      "verificado": [],
-      "por_rever": [
-       "estatuto",
-       "identificacao"
-      ]
+      "verificado": [
+       "estatuto"
+      ],
+      "por_rever": []
      },
-     "fontes": [],
-     "nota": "Estatuto herdado mantido, mas ainda não demonstrado ao nível taxonómico indicado na ficha. Flora-On distingue espécies autóctones de naturalizadas; consultar a ficha taxonómica antes de usar este campo para decidir plantações ou enquadramento legal."
+     "fontes": [
+      {
+       "titulo": "Flora-On — Prunus avium",
+       "url": "https://flora-on.pt/?q=Prunus+avium",
+       "seccao": "Estatuto de origem em Portugal continental",
+       "consultado": "2026-12-18",
+       "sustenta": [
+        "estatuto"
+       ]
+      }
+     ],
+     "nota": "Estatuto ao nível da espécie na Flora-On; não prova identidade nem proveniência de exemplares cultivados."
     }
    }
   },
@@ -4764,31 +4782,31 @@
      "nota": "A fonte é uma orientação para o grupo, não uma prescrição de dose para esta espécie. Mantêm-se por validar a necessidade, a dose e a análise de solo da parcela."
     },
     "floracao": {
-     "estado": "provisorio",
+     "estado": "parcial",
      "data_revisao": "2026-12-18",
      "alcance": {
       "verificado": [
-       "identificacao"
+       "texto"
       ],
       "por_rever": [
-       "texto"
+       "meses"
       ]
      },
      "fontes": [
       {
-       "titulo": "www.rhs.org.uk — diospyros-kaki-f/details",
+       "titulo": "RHS — ficha ou guia da espécie",
        "url": "https://www.rhs.org.uk/plants/5919/diospyros-kaki-f/details",
-       "seccao": "Plant profile / descrição e época de floração — requer consulta específica",
-       "consultado": "2026-12-17",
+       "seccao": "Época geral e características da floração: Flowers in summer in UK profile; local phase unverified",
+       "consultado": "2026-12-18",
        "sustenta": [
-        "identificacao"
+        "texto"
        ]
       }
      ],
-     "nota": "Referência de época/classe botânica sem comprovação da data ou da duração da floração em Sardoura; o texto herdado não foi alterado. A referência específica provém da v97; não se presume que tenha validado este campo.",
+     "nota": "Verificada a caracterização fenológica geral na fonte da espécie, não o calendário por cultivar, microclima ou ano em Sardoura.",
      "adaptacao_local": {
       "estado": "provisoria",
-      "nota": "Não há observações fenológicas datadas nesta parcela de Sardoura; a época pode variar com o ano e a cultivar."
+      "nota": "A fenologia da RHS refere condições britânicas. A época real deve ser aferida por observações locais datadas."
      }
     },
     "colheita": {
@@ -5632,31 +5650,31 @@
      "nota": "A fonte é uma orientação para o grupo, não uma prescrição de dose para esta espécie. Mantêm-se por validar a necessidade, a dose e a análise de solo da parcela."
     },
     "floracao": {
-     "estado": "provisorio",
+     "estado": "parcial",
      "data_revisao": "2026-12-18",
      "alcance": {
       "verificado": [
-       "identificacao"
+       "texto"
       ],
       "por_rever": [
-       "texto"
+       "meses"
       ]
      },
      "fontes": [
       {
-       "titulo": "RHS — Figs: pruning and training",
-       "url": "https://www.rhs.org.uk/fruit/figs/fig-pruning-and-training",
-       "seccao": "Plant profile / descrição e época de floração — requer consulta específica",
-       "consultado": "2026-11-20",
+       "titulo": "RHS — ficha ou guia da espécie",
+       "url": "https://www.rhs.org.uk/plants/7199/ficus-carica-f/details",
+       "seccao": "Época geral e características da floração: Internal flowers in syconium, not exposed bloom",
+       "consultado": "2026-12-18",
        "sustenta": [
-        "identificacao"
+        "texto"
        ]
       }
      ],
-     "nota": "Referência de época/classe botânica sem comprovação da data ou da duração da floração em Sardoura; o texto herdado não foi alterado. A referência específica provém da v97; não se presume que tenha validado este campo.",
+     "nota": "Verificada a caracterização fenológica geral na fonte da espécie, não o calendário por cultivar, microclima ou ano em Sardoura.",
      "adaptacao_local": {
       "estado": "provisoria",
-      "nota": "Não há observações fenológicas datadas nesta parcela de Sardoura; a época pode variar com o ano e a cultivar."
+      "nota": "A fenologia da RHS refere condições britânicas. A época real deve ser aferida por observações locais datadas."
      }
     },
     "colheita": {
@@ -5688,17 +5706,26 @@
      }
     },
     "autoctone": {
-     "estado": "provisorio",
+     "estado": "confirmado",
      "data_revisao": "2026-12-18",
      "alcance": {
-      "verificado": [],
-      "por_rever": [
-       "estatuto",
-       "identificacao"
-      ]
+      "verificado": [
+       "estatuto"
+      ],
+      "por_rever": []
      },
-     "fontes": [],
-     "nota": "Estatuto herdado mantido, mas ainda não demonstrado ao nível taxonómico indicado na ficha. Flora-On distingue espécies autóctones de naturalizadas; consultar a ficha taxonómica antes de usar este campo para decidir plantações ou enquadramento legal."
+     "fontes": [
+      {
+       "titulo": "Flora-On — Ficus carica",
+       "url": "https://flora-on.pt/?q=Ficus+carica",
+       "seccao": "Estatuto de origem em Portugal continental",
+       "consultado": "2026-12-18",
+       "sustenta": [
+        "estatuto"
+       ]
+      }
+     ],
+     "nota": "Estatuto ao nível da espécie na Flora-On; não prova identidade nem proveniência de exemplares cultivados. Flora-On classifica como autóctone (apófito); a presença naturalizada ou cultivada não prova proveniência local."
     }
    }
   },
@@ -6089,31 +6116,31 @@
      "nota": "A fonte é uma orientação para o grupo, não uma prescrição de dose para esta espécie. Mantêm-se por validar a necessidade, a dose e a análise de solo da parcela."
     },
     "floracao": {
-     "estado": "provisorio",
+     "estado": "parcial",
      "data_revisao": "2026-12-18",
      "alcance": {
       "verificado": [
-       "identificacao"
+       "texto"
       ],
       "por_rever": [
-       "texto"
+       "meses"
       ]
      },
      "fontes": [
       {
-       "titulo": "RHS — Apples and pears: winter pruning",
-       "url": "https://www.rhs.org.uk/fruit/apples/winter-pruning",
-       "seccao": "Plant profile / descrição e época de floração — requer consulta específica",
-       "consultado": "2026-11-20",
+       "titulo": "RHS — ficha ou guia da espécie",
+       "url": "https://www.rhs.org.uk/fruit/apples/grow-your-own",
+       "seccao": "Época geral e características da floração: Spring blossom",
+       "consultado": "2026-12-18",
        "sustenta": [
-        "identificacao"
+        "texto"
        ]
       }
      ],
-     "nota": "Referência de época/classe botânica sem comprovação da data ou da duração da floração em Sardoura; o texto herdado não foi alterado. A referência específica provém da v97; não se presume que tenha validado este campo.",
+     "nota": "Verificada a caracterização fenológica geral na fonte da espécie, não o calendário por cultivar, microclima ou ano em Sardoura.",
      "adaptacao_local": {
       "estado": "provisoria",
-      "nota": "Não há observações fenológicas datadas nesta parcela de Sardoura; a época pode variar com o ano e a cultivar."
+      "nota": "A fenologia da RHS refere condições britânicas. A época real deve ser aferida por observações locais datadas."
      }
     },
     "colheita": {
@@ -6952,31 +6979,31 @@
      "nota": "A fonte é uma orientação para o grupo, não uma prescrição de dose para esta espécie. Mantêm-se por validar a necessidade, a dose e a análise de solo da parcela."
     },
     "floracao": {
-     "estado": "provisorio",
+     "estado": "parcial",
      "data_revisao": "2026-12-18",
      "alcance": {
       "verificado": [
-       "identificacao"
+       "texto"
       ],
       "por_rever": [
-       "texto"
+       "meses"
       ]
      },
      "fontes": [
       {
-       "titulo": "RHS — Arbutus unedo",
-       "url": "https://www.rhs.org.uk/plants/1473/arbutus-unedo/details",
-       "seccao": "Plant profile / descrição e época de floração — requer consulta específica",
-       "consultado": "2026-11-20",
+       "titulo": "RHS — ficha ou guia da espécie",
+       "url": "https://www.rhs.org.uk/garden-inspiration/wildlife/grow-a-year-round-bee-buffet",
+       "seccao": "Época geral e características da floração: Autumn flowers and fruits",
+       "consultado": "2026-12-18",
        "sustenta": [
-        "identificacao"
+        "texto"
        ]
       }
      ],
-     "nota": "Referência de época/classe botânica sem comprovação da data ou da duração da floração em Sardoura; o texto herdado não foi alterado. A referência específica provém da v97; não se presume que tenha validado este campo.",
+     "nota": "Verificada a caracterização fenológica geral na fonte da espécie, não o calendário por cultivar, microclima ou ano em Sardoura.",
      "adaptacao_local": {
       "estado": "provisoria",
-      "nota": "Não há observações fenológicas datadas nesta parcela de Sardoura; a época pode variar com o ano e a cultivar."
+      "nota": "A fenologia da RHS refere condições britânicas. A época real deve ser aferida por observações locais datadas."
      }
     },
     "colheita": {
@@ -7008,17 +7035,26 @@
      }
     },
     "autoctone": {
-     "estado": "provisorio",
+     "estado": "confirmado",
      "data_revisao": "2026-12-18",
      "alcance": {
-      "verificado": [],
-      "por_rever": [
-       "estatuto",
-       "identificacao"
-      ]
+      "verificado": [
+       "estatuto"
+      ],
+      "por_rever": []
      },
-     "fontes": [],
-     "nota": "Estatuto herdado mantido, mas ainda não demonstrado ao nível taxonómico indicado na ficha. Flora-On distingue espécies autóctones de naturalizadas; consultar a ficha taxonómica antes de usar este campo para decidir plantações ou enquadramento legal."
+     "fontes": [
+      {
+       "titulo": "Flora-On — Arbutus unedo",
+       "url": "https://flora-on.pt/?q=Arbutus+unedo",
+       "seccao": "Estatuto de origem em Portugal continental",
+       "consultado": "2026-12-18",
+       "sustenta": [
+        "estatuto"
+       ]
+      }
+     ],
+     "nota": "Estatuto ao nível da espécie na Flora-On; não prova identidade nem proveniência de exemplares cultivados."
     }
    }
   },
@@ -9016,31 +9052,31 @@
      "nota": "A fonte é uma orientação para o grupo, não uma prescrição de dose para esta espécie. Mantêm-se por validar a necessidade, a dose e a análise de solo da parcela."
     },
     "floracao": {
-     "estado": "provisorio",
+     "estado": "parcial",
      "data_revisao": "2026-12-18",
      "alcance": {
       "verificado": [
-       "identificacao"
+       "texto"
       ],
       "por_rever": [
-       "texto"
+       "meses"
       ]
      },
      "fontes": [
       {
-       "titulo": "RHS — Apples and pears: winter pruning",
-       "url": "https://www.rhs.org.uk/fruit/apples/winter-pruning",
-       "seccao": "Plant profile / descrição e época de floração — requer consulta específica",
-       "consultado": "2026-11-20",
+       "titulo": "RHS — ficha ou guia da espécie",
+       "url": "https://www.rhs.org.uk/plants/14227/pyrus-communis-f/details",
+       "seccao": "Época geral e características da floração: Mid-spring flowers",
+       "consultado": "2026-12-18",
        "sustenta": [
-        "identificacao"
+        "texto"
        ]
       }
      ],
-     "nota": "Referência de época/classe botânica sem comprovação da data ou da duração da floração em Sardoura; o texto herdado não foi alterado. A referência específica provém da v97; não se presume que tenha validado este campo.",
+     "nota": "Verificada a caracterização fenológica geral na fonte da espécie, não o calendário por cultivar, microclima ou ano em Sardoura.",
      "adaptacao_local": {
       "estado": "provisoria",
-      "nota": "Não há observações fenológicas datadas nesta parcela de Sardoura; a época pode variar com o ano e a cultivar."
+      "nota": "A fenologia da RHS refere condições britânicas. A época real deve ser aferida por observações locais datadas."
      }
     },
     "colheita": {
@@ -9396,31 +9432,31 @@
      "nota": "A fonte é uma orientação para o grupo, não uma prescrição de dose para esta espécie. Mantêm-se por validar a necessidade, a dose e a análise de solo da parcela."
     },
     "floracao": {
-     "estado": "provisorio",
+     "estado": "parcial",
      "data_revisao": "2026-12-18",
      "alcance": {
       "verificado": [
-       "identificacao"
+       "texto"
       ],
       "por_rever": [
-       "texto"
+       "meses"
       ]
      },
      "fontes": [
       {
-       "titulo": "RHS — peaches",
+       "titulo": "RHS — ficha ou guia da espécie",
        "url": "https://www.rhs.org.uk/fruit/peaches/grow-your-own",
-       "seccao": "Plant profile / descrição e época de floração — requer consulta específica",
-       "consultado": "2026-12-17",
+       "seccao": "Época geral e características da floração: Early spring flowering",
+       "consultado": "2026-12-18",
        "sustenta": [
-        "identificacao"
+        "texto"
        ]
       }
      ],
-     "nota": "Referência de época/classe botânica sem comprovação da data ou da duração da floração em Sardoura; o texto herdado não foi alterado. A referência específica provém da v97; não se presume que tenha validado este campo.",
+     "nota": "Verificada a caracterização fenológica geral na fonte da espécie, não o calendário por cultivar, microclima ou ano em Sardoura.",
      "adaptacao_local": {
       "estado": "provisoria",
-      "nota": "Não há observações fenológicas datadas nesta parcela de Sardoura; a época pode variar com o ano e a cultivar."
+      "nota": "A fenologia da RHS refere condições britânicas. A época real deve ser aferida por observações locais datadas."
      }
     },
     "colheita": {
@@ -12729,31 +12765,31 @@
      "nota": "A fonte é uma orientação para o grupo, não uma prescrição de dose para esta espécie. Mantêm-se por validar a necessidade, a dose e a análise de solo da parcela."
     },
     "floracao": {
-     "estado": "provisorio",
+     "estado": "parcial",
      "data_revisao": "2026-12-18",
      "alcance": {
       "verificado": [
-       "identificacao"
+       "texto"
       ],
       "por_rever": [
-       "texto"
+       "meses"
       ]
      },
      "fontes": [
       {
-       "titulo": "RHS — How to grow grapes",
-       "url": "https://www.rhs.org.uk/fruit/grapes/grow-your-own",
-       "seccao": "Plant profile / descrição e época de floração — requer consulta específica",
-       "consultado": "2026-11-20",
+       "titulo": "RHS — ficha ou guia da espécie",
+       "url": "https://www.rhs.org.uk/fruit/grapes/outdoor-cultivation",
+       "seccao": "Época geral e características da floração: Summer flowering in UK",
+       "consultado": "2026-12-18",
        "sustenta": [
-        "identificacao"
+        "texto"
        ]
       }
      ],
-     "nota": "Referência de época/classe botânica sem comprovação da data ou da duração da floração em Sardoura; o texto herdado não foi alterado. A referência específica provém da v97; não se presume que tenha validado este campo.",
+     "nota": "Verificada a caracterização fenológica geral na fonte da espécie, não o calendário por cultivar, microclima ou ano em Sardoura.",
      "adaptacao_local": {
       "estado": "provisoria",
-      "nota": "Não há observações fenológicas datadas nesta parcela de Sardoura; a época pode variar com o ano e a cultivar."
+      "nota": "A fenologia da RHS refere condições britânicas. A época real deve ser aferida por observações locais datadas."
      }
     },
     "colheita": {
@@ -13191,31 +13227,31 @@
      "nota": "A fonte é uma orientação para o grupo, não uma prescrição de dose para esta espécie. Mantêm-se por validar a necessidade, a dose e a análise de solo da parcela."
     },
     "floracao": {
-     "estado": "provisorio",
+     "estado": "parcial",
      "data_revisao": "2026-12-18",
      "alcance": {
       "verificado": [
-       "identificacao"
+       "texto"
       ],
       "por_rever": [
-       "texto"
+       "meses"
       ]
      },
      "fontes": [
       {
-       "titulo": "www.rhs.org.uk — grapes/grow-your-own",
-       "url": "https://www.rhs.org.uk/fruit/grapes/grow-your-own",
-       "seccao": "Plant profile / descrição e época de floração — requer consulta específica",
-       "consultado": "2026-12-17",
+       "titulo": "RHS — ficha ou guia da espécie",
+       "url": "https://www.rhs.org.uk/fruit/grapes/outdoor-cultivation",
+       "seccao": "Época geral e características da floração: Summer flowering in UK",
+       "consultado": "2026-12-18",
        "sustenta": [
-        "identificacao"
+        "texto"
        ]
       }
      ],
-     "nota": "Referência de época/classe botânica sem comprovação da data ou da duração da floração em Sardoura; o texto herdado não foi alterado. A referência específica provém da v97; não se presume que tenha validado este campo.",
+     "nota": "Verificada a caracterização fenológica geral na fonte da espécie, não o calendário por cultivar, microclima ou ano em Sardoura.",
      "adaptacao_local": {
       "estado": "provisoria",
-      "nota": "Não há observações fenológicas datadas nesta parcela de Sardoura; a época pode variar com o ano e a cultivar."
+      "nota": "A fenologia da RHS refere condições britânicas. A época real deve ser aferida por observações locais datadas."
      }
     },
     "colheita": {
@@ -13581,17 +13617,26 @@
      "nota": "A fonte é uma orientação para o grupo, não uma prescrição de dose para esta espécie. Mantêm-se por validar a necessidade, a dose e a análise de solo da parcela."
     },
     "autoctone": {
-     "estado": "provisorio",
+     "estado": "confirmado",
      "data_revisao": "2026-12-18",
      "alcance": {
-      "verificado": [],
-      "por_rever": [
-       "estatuto",
-       "identificacao"
-      ]
+      "verificado": [
+       "estatuto"
+      ],
+      "por_rever": []
      },
-     "fontes": [],
-     "nota": "Estatuto herdado mantido, mas ainda não demonstrado ao nível taxonómico indicado na ficha. Flora-On distingue espécies autóctones de naturalizadas; consultar a ficha taxonómica antes de usar este campo para decidir plantações ou enquadramento legal."
+     "fontes": [
+      {
+       "titulo": "Flora-On — Rosmarinus officinalis",
+       "url": "https://flora-on.pt/?q=Rosmarinus+officinalis",
+       "seccao": "Estatuto de origem em Portugal continental",
+       "consultado": "2026-12-18",
+       "sustenta": [
+        "estatuto"
+       ]
+      }
+     ],
+     "nota": "Estatuto ao nível da espécie na Flora-On; não prova identidade nem proveniência de exemplares cultivados. Flora-On usa Rosmarinus officinalis como nome aceite e indica Salvia rosmarinus como sinónimo."
     }
    }
   },
@@ -14469,17 +14514,26 @@
      "nota": "A fonte é uma orientação para o grupo, não uma prescrição de dose para esta espécie. Mantêm-se por validar a necessidade, a dose e a análise de solo da parcela."
     },
     "autoctone": {
-     "estado": "provisorio",
+     "estado": "confirmado",
      "data_revisao": "2026-12-18",
      "alcance": {
-      "verificado": [],
-      "por_rever": [
-       "estatuto",
-       "identificacao"
-      ]
+      "verificado": [
+       "estatuto"
+      ],
+      "por_rever": []
      },
-     "fontes": [],
-     "nota": "Estatuto herdado mantido, mas ainda não demonstrado ao nível taxonómico indicado na ficha. Flora-On distingue espécies autóctones de naturalizadas; consultar a ficha taxonómica antes de usar este campo para decidir plantações ou enquadramento legal."
+     "fontes": [
+      {
+       "titulo": "Flora-On — Laurus nobilis",
+       "url": "https://flora-on.pt/?q=Laurus+nobilis",
+       "seccao": "Estatuto de origem em Portugal continental",
+       "consultado": "2026-12-18",
+       "sustenta": [
+        "estatuto"
+       ]
+      }
+     ],
+     "nota": "Estatuto ao nível da espécie na Flora-On; não prova identidade nem proveniência de exemplares cultivados."
     }
    }
   },
@@ -15939,17 +15993,26 @@
      }
     },
     "autoctone": {
-     "estado": "provisorio",
+     "estado": "confirmado",
      "data_revisao": "2026-12-18",
      "alcance": {
-      "verificado": [],
-      "por_rever": [
-       "estatuto",
-       "identificacao"
-      ]
+      "verificado": [
+       "estatuto"
+      ],
+      "por_rever": []
      },
-     "fontes": [],
-     "nota": "Estatuto herdado mantido, mas ainda não demonstrado ao nível taxonómico indicado na ficha. Flora-On distingue espécies autóctones de naturalizadas; consultar a ficha taxonómica antes de usar este campo para decidir plantações ou enquadramento legal."
+     "fontes": [
+      {
+       "titulo": "Flora-On — Alnus glutinosa",
+       "url": "https://flora-on.pt/?q=Alnus+glutinosa",
+       "seccao": "Estatuto de origem em Portugal continental",
+       "consultado": "2026-12-18",
+       "sustenta": [
+        "estatuto"
+       ]
+      }
+     ],
+     "nota": "Estatuto ao nível da espécie na Flora-On; não prova identidade nem proveniência de exemplares cultivados."
     }
    }
   },
@@ -16622,45 +16685,54 @@
      "nota": "A fonte é uma orientação para o grupo, não uma prescrição de dose para esta espécie. Mantêm-se por validar a necessidade, a dose e a análise de solo da parcela."
     },
     "floracao": {
-     "estado": "provisorio",
+     "estado": "parcial",
      "data_revisao": "2026-12-18",
      "alcance": {
       "verificado": [
-       "identificacao"
+       "texto"
       ],
       "por_rever": [
-       "texto"
+       "meses"
       ]
      },
      "fontes": [
       {
-       "titulo": "RHS, Prunus lusitanica",
+       "titulo": "RHS — ficha ou guia da espécie",
        "url": "https://www.rhs.org.uk/plants/14003/prunus-lusitanica/details",
-       "seccao": "Plant profile / descrição e época de floração — requer consulta específica",
-       "consultado": "2026-12-16",
+       "seccao": "Época geral e características da floração: Early summer inflorescences",
+       "consultado": "2026-12-18",
        "sustenta": [
-        "identificacao"
+        "texto"
        ]
       }
      ],
-     "nota": "Referência de época/classe botânica sem comprovação da data ou da duração da floração em Sardoura; o texto herdado não foi alterado. A referência específica provém da v97; não se presume que tenha validado este campo.",
+     "nota": "Verificada a caracterização fenológica geral na fonte da espécie, não o calendário por cultivar, microclima ou ano em Sardoura.",
      "adaptacao_local": {
       "estado": "provisoria",
-      "nota": "Não há observações fenológicas datadas nesta parcela de Sardoura; a época pode variar com o ano e a cultivar."
+      "nota": "A fenologia da RHS refere condições britânicas. A época real deve ser aferida por observações locais datadas."
      }
     },
     "autoctone": {
-     "estado": "provisorio",
+     "estado": "confirmado",
      "data_revisao": "2026-12-18",
      "alcance": {
-      "verificado": [],
-      "por_rever": [
-       "estatuto",
-       "identificacao"
-      ]
+      "verificado": [
+       "estatuto"
+      ],
+      "por_rever": []
      },
-     "fontes": [],
-     "nota": "Estatuto herdado mantido, mas ainda não demonstrado ao nível taxonómico indicado na ficha. Flora-On distingue espécies autóctones de naturalizadas; consultar a ficha taxonómica antes de usar este campo para decidir plantações ou enquadramento legal."
+     "fontes": [
+      {
+       "titulo": "Flora-On — Prunus lusitanica lusitanica",
+       "url": "https://flora-on.pt/?q=Prunus+lusitanica+lusitanica",
+       "seccao": "Estatuto de origem em Portugal continental",
+       "consultado": "2026-12-18",
+       "sustenta": [
+        "estatuto"
+       ]
+      }
+     ],
+     "nota": "Estatuto ao nível da espécie na Flora-On; não prova identidade nem proveniência de exemplares cultivados. Flora-On descreve a subespécie lusitanica; confirmar a subespécie em exemplares de viveiro."
     }
    },
    "notas": {
@@ -17038,45 +17110,54 @@
      "nota": "A fonte é uma orientação para o grupo, não uma prescrição de dose para esta espécie. Mantêm-se por validar a necessidade, a dose e a análise de solo da parcela."
     },
     "floracao": {
-     "estado": "provisorio",
+     "estado": "parcial",
      "data_revisao": "2026-12-18",
      "alcance": {
       "verificado": [
-       "identificacao"
+       "texto"
       ],
       "por_rever": [
-       "texto"
+       "meses"
       ]
      },
      "fontes": [
       {
-       "titulo": "plants.ces.ncsu.edu — common-name/common-holly",
-       "url": "https://plants.ces.ncsu.edu/plants/ilex-aquifolium/common-name/common-holly/",
-       "seccao": "Plant profile / descrição e época de floração — requer consulta específica",
-       "consultado": "2026-12-17",
+       "titulo": "RHS — ficha ou guia da espécie",
+       "url": "https://www.rhs.org.uk/plants/9087/ilex-aquifolium/details",
+       "seccao": "Época geral e características da floração: Spring flowers",
+       "consultado": "2026-12-18",
        "sustenta": [
-        "identificacao"
+        "texto"
        ]
       }
      ],
-     "nota": "Referência de época/classe botânica sem comprovação da data ou da duração da floração em Sardoura; o texto herdado não foi alterado. A referência específica provém da v97; não se presume que tenha validado este campo.",
+     "nota": "Verificada a caracterização fenológica geral na fonte da espécie, não o calendário por cultivar, microclima ou ano em Sardoura.",
      "adaptacao_local": {
       "estado": "provisoria",
-      "nota": "Não há observações fenológicas datadas nesta parcela de Sardoura; a época pode variar com o ano e a cultivar."
+      "nota": "A fenologia da RHS refere condições britânicas. A época real deve ser aferida por observações locais datadas."
      }
     },
     "autoctone": {
-     "estado": "provisorio",
+     "estado": "confirmado",
      "data_revisao": "2026-12-18",
      "alcance": {
-      "verificado": [],
-      "por_rever": [
-       "estatuto",
-       "identificacao"
-      ]
+      "verificado": [
+       "estatuto"
+      ],
+      "por_rever": []
      },
-     "fontes": [],
-     "nota": "Estatuto herdado mantido, mas ainda não demonstrado ao nível taxonómico indicado na ficha. Flora-On distingue espécies autóctones de naturalizadas; consultar a ficha taxonómica antes de usar este campo para decidir plantações ou enquadramento legal."
+     "fontes": [
+      {
+       "titulo": "Flora-On — Ilex aquifolium",
+       "url": "https://flora-on.pt/?q=Ilex+aquifolium",
+       "seccao": "Estatuto de origem em Portugal continental",
+       "consultado": "2026-12-18",
+       "sustenta": [
+        "estatuto"
+       ]
+      }
+     ],
+     "nota": "Estatuto ao nível da espécie na Flora-On; não prova identidade nem proveniência de exemplares cultivados."
     }
    }
   },
@@ -17762,45 +17843,54 @@
      "nota": "A fonte é uma orientação para o grupo, não uma prescrição de dose para esta espécie. Mantêm-se por validar a necessidade, a dose e a análise de solo da parcela."
     },
     "floracao": {
-     "estado": "provisorio",
+     "estado": "parcial",
      "data_revisao": "2026-12-18",
      "alcance": {
       "verificado": [
-       "identificacao"
+       "texto"
       ],
       "por_rever": [
-       "texto"
+       "meses"
       ]
      },
      "fontes": [
       {
-       "titulo": "www.rhs.org.uk — quercus-robur/details",
+       "titulo": "RHS — ficha ou guia da espécie",
        "url": "https://www.rhs.org.uk/plants/14294/quercus-robur/details",
-       "seccao": "Plant profile / descrição e época de floração — requer consulta específica",
-       "consultado": "2026-12-17",
+       "seccao": "Época geral e características da floração: Spring catkins",
+       "consultado": "2026-12-18",
        "sustenta": [
-        "identificacao"
+        "texto"
        ]
       }
      ],
-     "nota": "Referência de época/classe botânica sem comprovação da data ou da duração da floração em Sardoura; o texto herdado não foi alterado. A referência específica provém da v97; não se presume que tenha validado este campo.",
+     "nota": "Verificada a caracterização fenológica geral na fonte da espécie, não o calendário por cultivar, microclima ou ano em Sardoura.",
      "adaptacao_local": {
       "estado": "provisoria",
-      "nota": "Não há observações fenológicas datadas nesta parcela de Sardoura; a época pode variar com o ano e a cultivar."
+      "nota": "A fenologia da RHS refere condições britânicas. A época real deve ser aferida por observações locais datadas."
      }
     },
     "autoctone": {
-     "estado": "provisorio",
+     "estado": "confirmado",
      "data_revisao": "2026-12-18",
      "alcance": {
-      "verificado": [],
-      "por_rever": [
-       "estatuto",
-       "identificacao"
-      ]
+      "verificado": [
+       "estatuto"
+      ],
+      "por_rever": []
      },
-     "fontes": [],
-     "nota": "Estatuto herdado mantido, mas ainda não demonstrado ao nível taxonómico indicado na ficha. Flora-On distingue espécies autóctones de naturalizadas; consultar a ficha taxonómica antes de usar este campo para decidir plantações ou enquadramento legal."
+     "fontes": [
+      {
+       "titulo": "Flora-On — Quercus robur",
+       "url": "https://flora-on.pt/?q=Quercus+robur",
+       "seccao": "Estatuto de origem em Portugal continental",
+       "consultado": "2026-12-18",
+       "sustenta": [
+        "estatuto"
+       ]
+      }
+     ],
+     "nota": "Estatuto ao nível da espécie na Flora-On; não prova identidade nem proveniência de exemplares cultivados."
     }
    }
   },
@@ -18534,17 +18624,26 @@
      }
     },
     "autoctone": {
-     "estado": "provisorio",
+     "estado": "confirmado",
      "data_revisao": "2026-12-18",
      "alcance": {
-      "verificado": [],
-      "por_rever": [
-       "estatuto",
-       "identificacao"
-      ]
+      "verificado": [
+       "estatuto"
+      ],
+      "por_rever": []
      },
-     "fontes": [],
-     "nota": "Estatuto herdado mantido, mas ainda não demonstrado ao nível taxonómico indicado na ficha. Flora-On distingue espécies autóctones de naturalizadas; consultar a ficha taxonómica antes de usar este campo para decidir plantações ou enquadramento legal."
+     "fontes": [
+      {
+       "titulo": "Flora-On — Quercus pyrenaica",
+       "url": "https://flora-on.pt/?q=Quercus+pyrenaica",
+       "seccao": "Estatuto de origem em Portugal continental",
+       "consultado": "2026-12-18",
+       "sustenta": [
+        "estatuto"
+       ]
+      }
+     ],
+     "nota": "Estatuto ao nível da espécie na Flora-On; não prova identidade nem proveniência de exemplares cultivados."
     }
    }
   },
@@ -20755,17 +20854,26 @@
      }
     },
     "autoctone": {
-     "estado": "provisorio",
+     "estado": "confirmado",
      "data_revisao": "2026-12-18",
      "alcance": {
-      "verificado": [],
-      "por_rever": [
-       "estatuto",
-       "identificacao"
-      ]
+      "verificado": [
+       "estatuto"
+      ],
+      "por_rever": []
      },
-     "fontes": [],
-     "nota": "Estatuto herdado mantido, mas ainda não demonstrado ao nível taxonómico indicado na ficha. Flora-On distingue espécies autóctones de naturalizadas; consultar a ficha taxonómica antes de usar este campo para decidir plantações ou enquadramento legal."
+     "fontes": [
+      {
+       "titulo": "Flora-On — Fraxinus angustifolia",
+       "url": "https://flora-on.pt/?q=Fraxinus+angustifolia",
+       "seccao": "Estatuto de origem em Portugal continental",
+       "consultado": "2026-12-18",
+       "sustenta": [
+        "estatuto"
+       ]
+      }
+     ],
+     "nota": "Estatuto ao nível da espécie na Flora-On; não prova identidade nem proveniência de exemplares cultivados. Flora-On apresenta Fraxinus angustifolia subsp. angustifolia; confirmar identificação infraespecífica."
     }
    }
   },
@@ -22910,45 +23018,54 @@
      "nota": "A fonte é uma orientação para o grupo, não uma prescrição de dose para esta espécie. Mantêm-se por validar a necessidade, a dose e a análise de solo da parcela."
     },
     "floracao": {
-     "estado": "provisorio",
+     "estado": "parcial",
      "data_revisao": "2026-12-18",
      "alcance": {
       "verificado": [
-       "identificacao"
+       "texto"
       ],
       "por_rever": [
-       "texto"
+       "meses"
       ]
      },
      "fontes": [
       {
-       "titulo": "RHS — Crataegus monogyna",
+       "titulo": "RHS — ficha ou guia da espécie",
        "url": "https://www.rhs.org.uk/plants/4775/crataegus-monogyna/details",
-       "seccao": "Plant profile / descrição e época de floração — requer consulta específica",
-       "consultado": "2026-11-24",
+       "seccao": "Época geral e características da floração: Late spring flowers",
+       "consultado": "2026-12-18",
        "sustenta": [
-        "identificacao"
+        "texto"
        ]
       }
      ],
-     "nota": "Referência de época/classe botânica sem comprovação da data ou da duração da floração em Sardoura; o texto herdado não foi alterado. A referência específica provém da v97; não se presume que tenha validado este campo.",
+     "nota": "Verificada a caracterização fenológica geral na fonte da espécie, não o calendário por cultivar, microclima ou ano em Sardoura.",
      "adaptacao_local": {
       "estado": "provisoria",
-      "nota": "Não há observações fenológicas datadas nesta parcela de Sardoura; a época pode variar com o ano e a cultivar."
+      "nota": "A fenologia da RHS refere condições britânicas. A época real deve ser aferida por observações locais datadas."
      }
     },
     "autoctone": {
-     "estado": "provisorio",
+     "estado": "confirmado",
      "data_revisao": "2026-12-18",
      "alcance": {
-      "verificado": [],
-      "por_rever": [
-       "estatuto",
-       "identificacao"
-      ]
+      "verificado": [
+       "estatuto"
+      ],
+      "por_rever": []
      },
-     "fontes": [],
-     "nota": "Estatuto herdado mantido, mas ainda não demonstrado ao nível taxonómico indicado na ficha. Flora-On distingue espécies autóctones de naturalizadas; consultar a ficha taxonómica antes de usar este campo para decidir plantações ou enquadramento legal."
+     "fontes": [
+      {
+       "titulo": "Flora-On — Crataegus monogyna",
+       "url": "https://flora-on.pt/?q=Crataegus+monogyna",
+       "seccao": "Estatuto de origem em Portugal continental",
+       "consultado": "2026-12-18",
+       "sustenta": [
+        "estatuto"
+       ]
+      }
+     ],
+     "nota": "Estatuto ao nível da espécie na Flora-On; não prova identidade nem proveniência de exemplares cultivados."
     }
    }
   },
@@ -24115,17 +24232,26 @@
      }
     },
     "autoctone": {
-     "estado": "provisorio",
+     "estado": "confirmado",
      "data_revisao": "2026-12-18",
      "alcance": {
-      "verificado": [],
-      "por_rever": [
-       "estatuto",
-       "identificacao"
-      ]
+      "verificado": [
+       "estatuto"
+      ],
+      "por_rever": []
      },
-     "fontes": [],
-     "nota": "Estatuto herdado mantido, mas ainda não demonstrado ao nível taxonómico indicado na ficha. Flora-On distingue espécies autóctones de naturalizadas; consultar a ficha taxonómica antes de usar este campo para decidir plantações ou enquadramento legal."
+     "fontes": [
+      {
+       "titulo": "Flora-On — Salix atrocinerea",
+       "url": "https://flora-on.pt/?q=Salix+atrocinerea",
+       "seccao": "Estatuto de origem em Portugal continental",
+       "consultado": "2026-12-18",
+       "sustenta": [
+        "estatuto"
+       ]
+      }
+     ],
+     "nota": "Estatuto ao nível da espécie na Flora-On; não prova identidade nem proveniência de exemplares cultivados."
     }
    }
   },
@@ -24459,17 +24585,26 @@
      }
     },
     "autoctone": {
-     "estado": "provisorio",
+     "estado": "confirmado",
      "data_revisao": "2026-12-18",
      "alcance": {
-      "verificado": [],
-      "por_rever": [
-       "estatuto",
-       "identificacao"
-      ]
+      "verificado": [
+       "estatuto"
+      ],
+      "por_rever": []
      },
-     "fontes": [],
-     "nota": "Estatuto herdado mantido, mas ainda não demonstrado ao nível taxonómico indicado na ficha. Flora-On distingue espécies autóctones de naturalizadas; consultar a ficha taxonómica antes de usar este campo para decidir plantações ou enquadramento legal."
+     "fontes": [
+      {
+       "titulo": "Flora-On — Frangula alnus",
+       "url": "https://flora-on.pt/?q=Frangula+alnus",
+       "seccao": "Estatuto de origem em Portugal continental",
+       "consultado": "2026-12-18",
+       "sustenta": [
+        "estatuto"
+       ]
+      }
+     ],
+     "nota": "Estatuto ao nível da espécie na Flora-On; não prova identidade nem proveniência de exemplares cultivados."
     }
    },
    "notas": {
@@ -24815,17 +24950,26 @@
      }
     },
     "autoctone": {
-     "estado": "provisorio",
+     "estado": "confirmado",
      "data_revisao": "2026-12-18",
      "alcance": {
-      "verificado": [],
-      "por_rever": [
-       "estatuto",
-       "identificacao"
-      ]
+      "verificado": [
+       "estatuto"
+      ],
+      "por_rever": []
      },
-     "fontes": [],
-     "nota": "Estatuto herdado mantido, mas ainda não demonstrado ao nível taxonómico indicado na ficha. Flora-On distingue espécies autóctones de naturalizadas; consultar a ficha taxonómica antes de usar este campo para decidir plantações ou enquadramento legal."
+     "fontes": [
+      {
+       "titulo": "Flora-On — Quercus suber",
+       "url": "https://flora-on.pt/?q=Quercus+suber",
+       "seccao": "Estatuto de origem em Portugal continental",
+       "consultado": "2026-12-18",
+       "sustenta": [
+        "estatuto"
+       ]
+      }
+     ],
+     "nota": "Estatuto ao nível da espécie na Flora-On; não prova identidade nem proveniência de exemplares cultivados."
     }
    },
    "notas": {
@@ -25918,17 +26062,26 @@
      }
     },
     "autoctone": {
-     "estado": "provisorio",
+     "estado": "confirmado",
      "data_revisao": "2026-12-18",
      "alcance": {
-      "verificado": [],
-      "por_rever": [
-       "estatuto",
-       "identificacao"
-      ]
+      "verificado": [
+       "estatuto"
+      ],
+      "por_rever": []
      },
-     "fontes": [],
-     "nota": "Estatuto herdado mantido, mas ainda não demonstrado ao nível taxonómico indicado na ficha. Flora-On distingue espécies autóctones de naturalizadas; consultar a ficha taxonómica antes de usar este campo para decidir plantações ou enquadramento legal."
+     "fontes": [
+      {
+       "titulo": "Flora-On — Betula pubescens",
+       "url": "https://flora-on.pt/?q=Betula+pubescens",
+       "seccao": "Estatuto de origem em Portugal continental",
+       "consultado": "2026-12-18",
+       "sustenta": [
+        "estatuto"
+       ]
+      }
+     ],
+     "nota": "Estatuto ao nível da espécie na Flora-On; não prova identidade nem proveniência de exemplares cultivados."
     }
    }
   },
@@ -47735,17 +47888,26 @@
      "nota": "A fonte é uma orientação para o grupo, não uma prescrição de dose para esta espécie. Mantêm-se por validar a necessidade, a dose e a análise de solo da parcela."
     },
     "autoctone": {
-     "estado": "provisorio",
+     "estado": "confirmado",
      "data_revisao": "2026-12-18",
      "alcance": {
-      "verificado": [],
-      "por_rever": [
-       "estatuto",
-       "identificacao"
-      ]
+      "verificado": [
+       "estatuto"
+      ],
+      "por_rever": []
      },
-     "fontes": [],
-     "nota": "Estatuto herdado mantido, mas ainda não demonstrado ao nível taxonómico indicado na ficha. Flora-On distingue espécies autóctones de naturalizadas; consultar a ficha taxonómica antes de usar este campo para decidir plantações ou enquadramento legal."
+     "fontes": [
+      {
+       "titulo": "Flora-On — Quercus faginea",
+       "url": "https://flora-on.pt/?q=Quercus+faginea",
+       "seccao": "Estatuto de origem em Portugal continental",
+       "consultado": "2026-12-18",
+       "sustenta": [
+        "estatuto"
+       ]
+      }
+     ],
+     "nota": "Estatuto ao nível da espécie na Flora-On; não prova identidade nem proveniência de exemplares cultivados."
     }
    }
   },
@@ -48036,17 +48198,26 @@
      "nota": "A fonte é uma orientação para o grupo, não uma prescrição de dose para esta espécie. Mantêm-se por validar a necessidade, a dose e a análise de solo da parcela."
     },
     "autoctone": {
-     "estado": "provisorio",
+     "estado": "confirmado",
      "data_revisao": "2026-12-18",
      "alcance": {
-      "verificado": [],
-      "por_rever": [
-       "estatuto",
-       "identificacao"
-      ]
+      "verificado": [
+       "estatuto"
+      ],
+      "por_rever": []
      },
-     "fontes": [],
-     "nota": "Estatuto herdado mantido, mas ainda não demonstrado ao nível taxonómico indicado na ficha. Flora-On distingue espécies autóctones de naturalizadas; consultar a ficha taxonómica antes de usar este campo para decidir plantações ou enquadramento legal."
+     "fontes": [
+      {
+       "titulo": "Flora-On — Quercus rotundifolia",
+       "url": "https://flora-on.pt/?q=Quercus+rotundifolia",
+       "seccao": "Estatuto de origem em Portugal continental",
+       "consultado": "2026-12-18",
+       "sustenta": [
+        "estatuto"
+       ]
+      }
+     ],
+     "nota": "Estatuto ao nível da espécie na Flora-On; não prova identidade nem proveniência de exemplares cultivados. Distribuição nacional não equivale a presença espontânea na parcela de Sardoura."
     }
    },
    "notas": {
@@ -48485,17 +48656,26 @@
      }
     },
     "autoctone": {
-     "estado": "provisorio",
+     "estado": "confirmado",
      "data_revisao": "2026-12-18",
      "alcance": {
-      "verificado": [],
-      "por_rever": [
-       "estatuto",
-       "identificacao"
-      ]
+      "verificado": [
+       "estatuto"
+      ],
+      "por_rever": []
      },
-     "fontes": [],
-     "nota": "Estatuto herdado mantido, mas ainda não demonstrado ao nível taxonómico indicado na ficha. Flora-On distingue espécies autóctones de naturalizadas; consultar a ficha taxonómica antes de usar este campo para decidir plantações ou enquadramento legal."
+     "fontes": [
+      {
+       "titulo": "Flora-On — Sorbus aucuparia",
+       "url": "https://flora-on.pt/?q=Sorbus+aucuparia",
+       "seccao": "Estatuto de origem em Portugal continental",
+       "consultado": "2026-12-18",
+       "sustenta": [
+        "estatuto"
+       ]
+      }
+     ],
+     "nota": "Estatuto ao nível da espécie na Flora-On; não prova identidade nem proveniência de exemplares cultivados."
     }
    },
    "notas": {
@@ -48865,17 +49045,26 @@
      }
     },
     "autoctone": {
-     "estado": "provisorio",
+     "estado": "confirmado",
      "data_revisao": "2026-12-18",
      "alcance": {
-      "verificado": [],
-      "por_rever": [
-       "estatuto",
-       "identificacao"
-      ]
+      "verificado": [
+       "estatuto"
+      ],
+      "por_rever": []
      },
-     "fontes": [],
-     "nota": "Estatuto herdado mantido, mas ainda não demonstrado ao nível taxonómico indicado na ficha. Flora-On distingue espécies autóctones de naturalizadas; consultar a ficha taxonómica antes de usar este campo para decidir plantações ou enquadramento legal."
+     "fontes": [
+      {
+       "titulo": "Flora-On — Sorbus torminalis",
+       "url": "https://flora-on.pt/?q=Sorbus+torminalis",
+       "seccao": "Estatuto de origem em Portugal continental",
+       "consultado": "2026-12-18",
+       "sustenta": [
+        "estatuto"
+       ]
+      }
+     ],
+     "nota": "Estatuto ao nível da espécie na Flora-On; não prova identidade nem proveniência de exemplares cultivados. Autóctone no continente, mas a distribuição documentada restringe-se sobretudo a serras do nordeste; não pressupor ocorrência natural em Sardoura."
     }
    }
   },
@@ -49211,17 +49400,26 @@
      }
     },
     "autoctone": {
-     "estado": "provisorio",
+     "estado": "confirmado",
      "data_revisao": "2026-12-18",
      "alcance": {
-      "verificado": [],
-      "por_rever": [
-       "estatuto",
-       "identificacao"
-      ]
+      "verificado": [
+       "estatuto"
+      ],
+      "por_rever": []
      },
-     "fontes": [],
-     "nota": "Estatuto herdado mantido, mas ainda não demonstrado ao nível taxonómico indicado na ficha. Flora-On distingue espécies autóctones de naturalizadas; consultar a ficha taxonómica antes de usar este campo para decidir plantações ou enquadramento legal."
+     "fontes": [
+      {
+       "titulo": "Flora-On — Taxus baccata",
+       "url": "https://flora-on.pt/?q=Taxus+baccata",
+       "seccao": "Estatuto de origem em Portugal continental",
+       "consultado": "2026-12-18",
+       "sustenta": [
+        "estatuto"
+       ]
+      }
+     ],
+     "nota": "Estatuto ao nível da espécie na Flora-On; não prova identidade nem proveniência de exemplares cultivados."
     }
    },
    "notas": {
@@ -49935,17 +50133,26 @@
      }
     },
     "autoctone": {
-     "estado": "provisorio",
+     "estado": "confirmado",
      "data_revisao": "2026-12-18",
      "alcance": {
-      "verificado": [],
-      "por_rever": [
-       "estatuto",
-       "identificacao"
-      ]
+      "verificado": [
+       "estatuto"
+      ],
+      "por_rever": []
      },
-     "fontes": [],
-     "nota": "Estatuto herdado mantido, mas ainda não demonstrado ao nível taxonómico indicado na ficha. Flora-On distingue espécies autóctones de naturalizadas; consultar a ficha taxonómica antes de usar este campo para decidir plantações ou enquadramento legal."
+     "fontes": [
+      {
+       "titulo": "Flora-On — Pyrus cordata",
+       "url": "https://flora-on.pt/?q=Pyrus+cordata",
+       "seccao": "Estatuto de origem em Portugal continental",
+       "consultado": "2026-12-18",
+       "sustenta": [
+        "estatuto"
+       ]
+      }
+     ],
+     "nota": "Estatuto ao nível da espécie na Flora-On; não prova identidade nem proveniência de exemplares cultivados."
     }
    }
   },
@@ -50296,17 +50503,26 @@
      }
     },
     "autoctone": {
-     "estado": "provisorio",
+     "estado": "confirmado",
      "data_revisao": "2026-12-18",
      "alcance": {
-      "verificado": [],
-      "por_rever": [
-       "estatuto",
-       "identificacao"
-      ]
+      "verificado": [
+       "estatuto"
+      ],
+      "por_rever": []
      },
-     "fontes": [],
-     "nota": "Estatuto herdado mantido, mas ainda não demonstrado ao nível taxonómico indicado na ficha. Flora-On distingue espécies autóctones de naturalizadas; consultar a ficha taxonómica antes de usar este campo para decidir plantações ou enquadramento legal."
+     "fontes": [
+      {
+       "titulo": "Flora-On — Pinus pinaster",
+       "url": "https://flora-on.pt/?q=Pinus+pinaster",
+       "seccao": "Estatuto de origem em Portugal continental",
+       "consultado": "2026-12-18",
+       "sustenta": [
+        "estatuto"
+       ]
+      }
+     ],
+     "nota": "Estatuto ao nível da espécie na Flora-On; não prova identidade nem proveniência de exemplares cultivados."
     }
    },
    "notas": {
@@ -51322,20 +51538,32 @@
      "nota": "Abril–maio mantém-se condicionado ao fim do risco de geada; não há ensaio local que valide estes meses."
     },
     "colheita": {
-     "estado": "provisorio",
-     "data_revisao": "2026-11-26",
+     "estado": "parcial",
+     "data_revisao": "2026-12-18",
      "alcance": {
-      "verificado": [],
+      "verificado": [
+       "tecnica"
+      ],
       "por_rever": [
        "meses"
       ]
      },
-     "fontes": [],
+     "fontes": [
+      {
+       "titulo": "RHS — Citrus australasica",
+       "url": "https://www.rhs.org.uk/plants/243579/citrus-australasica-f/details",
+       "seccao": "Maturação dos frutos e época geral: Fruit ripens in late autumn (UK); exact October–December dates unverified in Sardoura",
+       "consultado": "2026-12-18",
+       "sustenta": [
+        "tecnica"
+       ]
+      }
+     ],
+     "nota": "A época de maturação geral fica sustentada; os meses da ficha não foram observados nem certificados em Sardoura.",
      "adaptacao_local": {
       "estado": "provisoria",
-      "nota": "Referência técnica geral; não confirma os meses nem o comportamento desta planta em Sardoura."
-     },
-     "nota": "Outubro–dezembro e a época de floração herdada não foram confirmados para Portugal; não foram convertidos por seis meses a partir do calendário australiano."
+      "nota": "A fenologia de Citrus australasica depende fortemente da cultivar, exposição e temperaturas locais."
+     }
     },
     "toxicidade": {
      "estado": "provisorio",
@@ -51354,21 +51582,32 @@
      "nota": "Campo null mantido: não equivale a ausência de toxicidade. Não foi recuperada avaliação primária suficiente da planta inteira e dos diferentes usos."
     },
     "floracao": {
-     "estado": "provisorio",
-     "data_revisao": "2026-11-26",
+     "estado": "parcial",
+     "data_revisao": "2026-12-18",
      "alcance": {
-      "verificado": [],
-      "por_rever": [
-       "meses",
+      "verificado": [
        "texto"
+      ],
+      "por_rever": [
+       "meses"
       ]
      },
-     "fontes": [],
+     "fontes": [
+      {
+       "titulo": "RHS — ficha ou guia da espécie",
+       "url": "https://www.rhs.org.uk/plants/243579/citrus-australasica-f/details",
+       "seccao": "Época geral e características da floração: Spring and summer flowers, UK profile",
+       "consultado": "2026-12-18",
+       "sustenta": [
+        "texto"
+       ]
+      }
+     ],
+     "nota": "Verificada a caracterização fenológica geral na fonte da espécie, não o calendário por cultivar, microclima ou ano em Sardoura.",
      "adaptacao_local": {
       "estado": "provisoria",
-      "nota": "Não há validação local deste campo para Sardoura."
-     },
-     "nota": "Época herdada mantida; falta confirmação fenológica para esta planta e local. Não foi convertida uma estação estrangeira num calendário local."
+      "nota": "A fenologia da RHS refere condições britânicas. A época real deve ser aferida por observações locais datadas."
+     }
     },
     "rega": {
      "estado": "confirmado",

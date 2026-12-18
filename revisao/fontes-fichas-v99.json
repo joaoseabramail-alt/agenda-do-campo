@@ -1,0 +1,192 @@
+{
+  "native": {
+    "aveleira": {
+      "url": "https://flora-on.pt/?q=Corylus+avellana",
+      "scientific": "Corylus avellana",
+      "nota": ""
+    },
+    "cerejeira": {
+      "url": "https://flora-on.pt/?q=Prunus+avium",
+      "scientific": "Prunus avium",
+      "nota": ""
+    },
+    "figueira": {
+      "url": "https://flora-on.pt/?q=Ficus+carica",
+      "scientific": "Ficus carica",
+      "nota": "Flora-On classifica como autóctone (apófito); a presença naturalizada ou cultivada não prova proveniência local."
+    },
+    "medronheiro": {
+      "url": "https://flora-on.pt/?q=Arbutus+unedo",
+      "scientific": "Arbutus unedo",
+      "nota": ""
+    },
+    "alecrim": {
+      "url": "https://flora-on.pt/?q=Rosmarinus+officinalis",
+      "scientific": "Rosmarinus officinalis",
+      "nota": "Flora-On usa Rosmarinus officinalis como nome aceite e indica Salvia rosmarinus como sinónimo."
+    },
+    "loureiro": {
+      "url": "https://flora-on.pt/?q=Laurus+nobilis",
+      "scientific": "Laurus nobilis",
+      "nota": ""
+    },
+    "amieiro": {
+      "url": "https://flora-on.pt/?q=Alnus+glutinosa",
+      "scientific": "Alnus glutinosa",
+      "nota": ""
+    },
+    "azereiro": {
+      "url": "https://flora-on.pt/?q=Prunus+lusitanica+lusitanica",
+      "scientific": "Prunus lusitanica lusitanica",
+      "nota": "Flora-On descreve a subespécie lusitanica; confirmar a subespécie em exemplares de viveiro."
+    },
+    "azevinho": {
+      "url": "https://flora-on.pt/?q=Ilex+aquifolium",
+      "scientific": "Ilex aquifolium",
+      "nota": ""
+    },
+    "carvalho_alvarinho": {
+      "url": "https://flora-on.pt/?q=Quercus+robur",
+      "scientific": "Quercus robur",
+      "nota": ""
+    },
+    "carvalho_negral": {
+      "url": "https://flora-on.pt/?q=Quercus+pyrenaica",
+      "scientific": "Quercus pyrenaica",
+      "nota": ""
+    },
+    "freixo": {
+      "url": "https://flora-on.pt/?q=Fraxinus+angustifolia",
+      "scientific": "Fraxinus angustifolia",
+      "nota": "Flora-On apresenta Fraxinus angustifolia subsp. angustifolia; confirmar identificação infraespecífica."
+    },
+    "pilriteiro": {
+      "url": "https://flora-on.pt/?q=Crataegus+monogyna",
+      "scientific": "Crataegus monogyna",
+      "nota": ""
+    },
+    "salgueiro_cinzento": {
+      "url": "https://flora-on.pt/?q=Salix+atrocinerea",
+      "scientific": "Salix atrocinerea",
+      "nota": ""
+    },
+    "sanguinho": {
+      "url": "https://flora-on.pt/?q=Frangula+alnus",
+      "scientific": "Frangula alnus",
+      "nota": ""
+    },
+    "sobreiro": {
+      "url": "https://flora-on.pt/?q=Quercus+suber",
+      "scientific": "Quercus suber",
+      "nota": ""
+    },
+    "vidoeiro": {
+      "url": "https://flora-on.pt/?q=Betula+pubescens",
+      "scientific": "Betula pubescens",
+      "nota": ""
+    },
+    "carvalho_cerquinho": {
+      "url": "https://flora-on.pt/?q=Quercus+faginea",
+      "scientific": "Quercus faginea",
+      "nota": ""
+    },
+    "azinheira": {
+      "url": "https://flora-on.pt/?q=Quercus+rotundifolia",
+      "scientific": "Quercus rotundifolia",
+      "nota": "Distribuição nacional não equivale a presença espontânea na parcela de Sardoura."
+    },
+    "tramazeira": {
+      "url": "https://flora-on.pt/?q=Sorbus+aucuparia",
+      "scientific": "Sorbus aucuparia",
+      "nota": ""
+    },
+    "sorveira": {
+      "url": "https://flora-on.pt/?q=Sorbus+torminalis",
+      "scientific": "Sorbus torminalis",
+      "nota": "Autóctone no continente, mas a distribuição documentada restringe-se sobretudo a serras do nordeste; não pressupor ocorrência natural em Sardoura."
+    },
+    "teixo": {
+      "url": "https://flora-on.pt/?q=Taxus+baccata",
+      "scientific": "Taxus baccata",
+      "nota": ""
+    },
+    "pereira_brava": {
+      "url": "https://flora-on.pt/?q=Pyrus+cordata",
+      "scientific": "Pyrus cordata",
+      "nota": ""
+    },
+    "pinheiro_bravo": {
+      "url": "https://flora-on.pt/?q=Pinus+pinaster",
+      "scientific": "Pinus pinaster",
+      "nota": ""
+    }
+  },
+  "flower": {
+    "ameixeira": {
+      "url": "https://www.rhs.org.uk/fruit/plums/grow-your-own",
+      "scope": "Spring blossom"
+    },
+    "cerejeira": {
+      "url": "https://www.rhs.org.uk/plants/13950/prunus-avium/details",
+      "scope": "Spring flowers"
+    },
+    "diospireiro": {
+      "url": "https://www.rhs.org.uk/plants/5919/diospyros-kaki-f/details",
+      "scope": "Flowers in summer in UK profile; local phase unverified"
+    },
+    "macieira": {
+      "url": "https://www.rhs.org.uk/fruit/apples/grow-your-own",
+      "scope": "Spring blossom"
+    },
+    "medronheiro": {
+      "url": "https://www.rhs.org.uk/garden-inspiration/wildlife/grow-a-year-round-bee-buffet",
+      "scope": "Autumn flowers and fruits"
+    },
+    "pereira": {
+      "url": "https://www.rhs.org.uk/plants/14227/pyrus-communis-f/details",
+      "scope": "Mid-spring flowers"
+    },
+    "pessegueiro": {
+      "url": "https://www.rhs.org.uk/fruit/peaches/grow-your-own",
+      "scope": "Early spring flowering"
+    },
+    "figueira": {
+      "url": "https://www.rhs.org.uk/plants/7199/ficus-carica-f/details",
+      "scope": "Internal flowers in syconium, not exposed bloom"
+    },
+    "videira": {
+      "url": "https://www.rhs.org.uk/fruit/grapes/outdoor-cultivation",
+      "scope": "Summer flowering in UK"
+    },
+    "uva_mesa": {
+      "url": "https://www.rhs.org.uk/fruit/grapes/outdoor-cultivation",
+      "scope": "Summer flowering in UK"
+    },
+    "azereiro": {
+      "url": "https://www.rhs.org.uk/plants/14003/prunus-lusitanica/details",
+      "scope": "Early summer inflorescences"
+    },
+    "azevinho": {
+      "url": "https://www.rhs.org.uk/plants/9087/ilex-aquifolium/details",
+      "scope": "Spring flowers"
+    },
+    "carvalho_alvarinho": {
+      "url": "https://www.rhs.org.uk/plants/14294/quercus-robur/details",
+      "scope": "Spring catkins"
+    },
+    "pilriteiro": {
+      "url": "https://www.rhs.org.uk/plants/4775/crataegus-monogyna/details",
+      "scope": "Late spring flowers"
+    },
+    "lima_dedo": {
+      "url": "https://www.rhs.org.uk/plants/243579/citrus-australasica-f/details",
+      "scope": "Spring and summer flowers, UK profile"
+    }
+  },
+  "harvest": {
+    "lima_dedo": {
+      "url": "https://www.rhs.org.uk/plants/243579/citrus-australasica-f/details",
+      "scope": "Fruit ripens in late autumn (UK); exact October–December dates unverified in Sardoura"
+    }
+  }
+}

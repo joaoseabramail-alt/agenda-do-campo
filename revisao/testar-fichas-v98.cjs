@@ -2,7 +2,13 @@
 const fs=require('node:fs'),path=require('node:path'),crypto=require('node:crypto'),assert=require('node:assert/strict');
 process.chdir(path.join(__dirname,'..'));
 const FILE='plantas.json',DATE='2026-12-18';
-const original=fs.readFileSync(FILE,'utf8'),db=JSON.parse(original),plantas=db.plantas;
+const current=fs.readFileSync(FILE,'utf8');
+// Ao testar uma ronda antiga numa versão posterior, comparar a fotografia publicada da v98.
+const snapshot=current=>{const h=crypto.createHash('sha256').update(current).digest('hex');
+ if(['6f14149c2a64a7571b5db4cb7d08613e0670cff7946825b8495acede25ff8311','917de5907534f8650d079ac9b8ed6cdf77aec01e6ba056912ae40b34d9da18db'].includes(h))return current;
+ return require('node:child_process').execFileSync('git',['show','c53970a:'+FILE],{encoding:'utf8',maxBuffer:8000000});
+};
+const original=snapshot(current),db=JSON.parse(original),plantas=db.plantas;
 const get=id=>{const p=plantas.find(p=>p.id===id);assert(p,id);return p};
 const H=s=>crypto.createHash('sha256').update(s).digest('hex');
 // O hash de entrada é fixado sobre a versão publicada; a segunda execução não deve voltar a escrever.
