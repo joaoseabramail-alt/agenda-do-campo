@@ -488,6 +488,22 @@
       "estado": "provisoria",
       "nota": "Sem validação documental e observação datada na parcela de Santa Maria de Sardoura."
      }
+    },
+    "propagacao.alporquia": {
+     "estado": "provisorio",
+     "data_revisao": "2026-12-18",
+     "alcance": {
+      "verificado": [],
+      "por_rever": [
+       "texto"
+      ]
+     },
+     "fontes": [],
+     "nota": "Método com parâmetros herdados sem validação documental individual de época e dificuldade. Não tomar os meses ou grau de facilidade como garantia.",
+     "adaptacao_local": {
+      "estado": "provisoria",
+      "nota": "Sardoura: confirmação local pendente; não generalizar os parâmetros herdados."
+     }
     }
    }
   },
@@ -978,6 +994,54 @@
       "estado": "provisoria",
       "nota": "Sem validação documental e observação datada na parcela de Santa Maria de Sardoura."
      }
+    },
+    "nota_sardoura": {
+     "estado": "provisorio",
+     "data_revisao": "2026-12-18",
+     "alcance": {
+      "verificado": [],
+      "por_rever": [
+       "texto"
+      ]
+     },
+     "fontes": [],
+     "nota": "Conselho local herdado e ainda sem observações documentadas na parcela; confirmar exposição, geada, solo ou risco antes de agir.",
+     "adaptacao_local": {
+      "estado": "provisoria",
+      "nota": "Sardoura: confirmação local pendente; não generalizar os parâmetros herdados."
+     }
+    },
+    "propagacao.estacas": {
+     "estado": "provisorio",
+     "data_revisao": "2026-12-18",
+     "alcance": {
+      "verificado": [],
+      "por_rever": [
+       "texto"
+      ]
+     },
+     "fontes": [],
+     "nota": "Método com parâmetros herdados sem validação documental individual de época e dificuldade. Não tomar os meses ou grau de facilidade como garantia.",
+     "adaptacao_local": {
+      "estado": "provisoria",
+      "nota": "Sardoura: confirmação local pendente; não generalizar os parâmetros herdados."
+     }
+    },
+    "propagacao.alporquia": {
+     "estado": "provisorio",
+     "data_revisao": "2026-12-18",
+     "alcance": {
+      "verificado": [],
+      "por_rever": [
+       "texto"
+      ]
+     },
+     "fontes": [],
+     "nota": "Método com parâmetros herdados sem validação documental individual de época e dificuldade. Não tomar os meses ou grau de facilidade como garantia.",
+     "adaptacao_local": {
+      "estado": "provisoria",
+      "nota": "Sardoura: confirmação local pendente; não generalizar os parâmetros herdados."
+     }
     }
    }
   },
@@ -1459,6 +1523,22 @@
      "adaptacao_local": {
       "estado": "provisoria",
       "nota": "Sem validação documental e observação datada na parcela de Santa Maria de Sardoura."
+     }
+    },
+    "propagacao.alporquia": {
+     "estado": "provisorio",
+     "data_revisao": "2026-12-18",
+     "alcance": {
+      "verificado": [],
+      "por_rever": [
+       "texto"
+      ]
+     },
+     "fontes": [],
+     "nota": "Método com parâmetros herdados sem validação documental individual de época e dificuldade. Não tomar os meses ou grau de facilidade como garantia.",
+     "adaptacao_local": {
+      "estado": "provisoria",
+      "nota": "Sardoura: confirmação local pendente; não generalizar os parâmetros herdados."
      }
     }
    }
@@ -1962,6 +2042,67 @@
       "estado": "provisoria",
       "nota": "Sem validação documental e observação datada na parcela de Santa Maria de Sardoura."
      }
+    },
+    "propagacao.estacas": {
+     "estado": "provisorio",
+     "data_revisao": "2026-12-18",
+     "alcance": {
+      "verificado": [],
+      "por_rever": [
+       "texto"
+      ]
+     },
+     "fontes": [],
+     "nota": "Método com parâmetros herdados sem validação documental individual de época e dificuldade. Não tomar os meses ou grau de facilidade como garantia.",
+     "adaptacao_local": {
+      "estado": "provisoria",
+      "nota": "Sardoura: confirmação local pendente; não generalizar os parâmetros herdados."
+     }
+    },
+    "propagacao.sementeira": {
+     "estado": "provisorio",
+     "data_revisao": "2026-12-18",
+     "alcance": {
+      "verificado": [],
+      "por_rever": [
+       "texto"
+      ]
+     },
+     "fontes": [],
+     "nota": "Método com parâmetros herdados sem validação documental individual de época e dificuldade. Não tomar os meses ou grau de facilidade como garantia.",
+     "adaptacao_local": {
+      "estado": "provisoria",
+      "nota": "Sardoura: confirmação local pendente; não generalizar os parâmetros herdados."
+     }
+    },
+    "propagacao.alporquia": {
+     "estado": "parcial",
+     "data_revisao": "2026-12-18",
+     "alcance": {
+      "verificado": [
+       "tecnica"
+      ],
+      "por_rever": [
+       "meses",
+       "dificuldade"
+      ]
+     },
+     "fontes": [
+      {
+       "titulo": "RHS — Air layering of plants",
+       "url": "https://www.rhs.org.uk/propagation/air-layering-plants",
+       "seccao": "Suitable for...; Air layering is effective for Ficus, Acer, magnolias, hazel, camellias, Forsythia, jasmine and lilac",
+       "consultado": "2026-12-18",
+       "sustenta": [
+        "tecnica"
+       ]
+      }
+     ],
+     "nota": "A fonte documenta a técnica para o táxon ou grupo indicado, não valida dificuldade, meses exatos nem taxa de sucesso. A aplicação local permanece por confirmar.",
+     "adaptacao_local": {
+      "estado": "provisoria",
+      "nota": "Sardoura: confirmação local pendente; não generalizar os parâmetros herdados."
+     }
     }
    }
   },
@@ -2449,6 +2590,70 @@
       "estado": "provisoria",
       "nota": "Sem validação documental e observação datada na parcela de Santa Maria de Sardoura."
      }
+    },
+    "nota_sardoura": {
+     "estado": "provisorio",
+     "data_revisao": "2026-12-18",
+     "alcance": {
+      "verificado": [],
+      "por_rever": [
+       "texto"
+      ]
+     },
+     "fontes": [],
+     "nota": "Conselho local herdado e ainda sem observações documentadas na parcela; confirmar exposição, geada, solo ou risco antes de agir.",
+     "adaptacao_local": {
+      "estado": "provisoria",
+      "nota": "Sardoura: confirmação local pendente; não generalizar os parâmetros herdados."
+     }
+    },
+    "propagacao.estacas": {
+     "estado": "suspenso",
+     "data_revisao": "2026-12-18",
+     "alcance": {
+      "verificado": [],
+      "por_rever": [
+       "texto"
+      ]
+     },
+     "fontes": [],
+     "nota": "O método está desativado nesta Agenda (dificuldade 4 e sem meses). Não equivale a impossibilidade botânica nem a proibição; rever antes de o recomendar.",
+     "adaptacao_local": {
+      "estado": "provisoria",
+      "nota": "Sardoura: confirmação local pendente; não generalizar os parâmetros herdados."
+     }
+    },
+    "propagacao.sementeira": {
+     "estado": "provisorio",
+     "data_revisao": "2026-12-18",
+     "alcance": {
+      "verificado": [],
+      "por_rever": [
+       "texto"
+      ]
+     },
+     "fontes": [],
+     "nota": "Método com parâmetros herdados sem validação documental individual de época e dificuldade. Não tomar os meses ou grau de facilidade como garantia.",
+     "adaptacao_local": {
+      "estado": "provisoria",
+      "nota": "Sardoura: confirmação local pendente; não generalizar os parâmetros herdados."
+     }
+    },
+    "propagacao.alporquia": {
+     "estado": "provisorio",
+     "data_revisao": "2026-12-18",
+     "alcance": {
+      "verificado": [],
+      "por_rever": [
+       "texto"
+      ]
+     },
+     "fontes": [],
+     "nota": "Método com parâmetros herdados sem validação documental individual de época e dificuldade. Não tomar os meses ou grau de facilidade como garantia.",
+     "adaptacao_local": {
+      "estado": "provisoria",
+      "nota": "Sardoura: confirmação local pendente; não generalizar os parâmetros herdados."
+     }
     }
    }
   },
@@ -2927,6 +3132,38 @@
      "adaptacao_local": {
       "estado": "provisoria",
       "nota": "Confirmar a identificação da planta e a exposição real em Sardoura."
+     }
+    },
+    "propagacao.estacas": {
+     "estado": "provisorio",
+     "data_revisao": "2026-12-18",
+     "alcance": {
+      "verificado": [],
+      "por_rever": [
+       "texto"
+      ]
+     },
+     "fontes": [],
+     "nota": "Método com parâmetros herdados sem validação documental individual de época e dificuldade. Não tomar os meses ou grau de facilidade como garantia.",
+     "adaptacao_local": {
+      "estado": "provisoria",
+      "nota": "Sardoura: confirmação local pendente; não generalizar os parâmetros herdados."
+     }
+    },
+    "propagacao.alporquia": {
+     "estado": "provisorio",
+     "data_revisao": "2026-12-18",
+     "alcance": {
+      "verificado": [],
+      "por_rever": [
+       "texto"
+      ]
+     },
+     "fontes": [],
+     "nota": "Método com parâmetros herdados sem validação documental individual de época e dificuldade. Não tomar os meses ou grau de facilidade como garantia.",
+     "adaptacao_local": {
+      "estado": "provisoria",
+      "nota": "Sardoura: confirmação local pendente; não generalizar os parâmetros herdados."
      }
     }
    }
@@ -3417,6 +3654,38 @@
      "adaptacao_local": {
       "estado": "provisoria",
       "nota": "Sem validação documental e observação datada na parcela de Santa Maria de Sardoura."
+     }
+    },
+    "propagacao.estacas": {
+     "estado": "provisorio",
+     "data_revisao": "2026-12-18",
+     "alcance": {
+      "verificado": [],
+      "por_rever": [
+       "texto"
+      ]
+     },
+     "fontes": [],
+     "nota": "Método com parâmetros herdados sem validação documental individual de época e dificuldade. Não tomar os meses ou grau de facilidade como garantia.",
+     "adaptacao_local": {
+      "estado": "provisoria",
+      "nota": "Sardoura: confirmação local pendente; não generalizar os parâmetros herdados."
+     }
+    },
+    "propagacao.alporquia": {
+     "estado": "provisorio",
+     "data_revisao": "2026-12-18",
+     "alcance": {
+      "verificado": [],
+      "por_rever": [
+       "texto"
+      ]
+     },
+     "fontes": [],
+     "nota": "Método com parâmetros herdados sem validação documental individual de época e dificuldade. Não tomar os meses ou grau de facilidade como garantia.",
+     "adaptacao_local": {
+      "estado": "provisoria",
+      "nota": "Sardoura: confirmação local pendente; não generalizar os parâmetros herdados."
      }
     }
    }
@@ -3927,6 +4196,38 @@
       "estado": "provisoria",
       "nota": "Sem validação documental e observação datada na parcela de Santa Maria de Sardoura."
      }
+    },
+    "propagacao.estacas": {
+     "estado": "provisorio",
+     "data_revisao": "2026-12-18",
+     "alcance": {
+      "verificado": [],
+      "por_rever": [
+       "texto"
+      ]
+     },
+     "fontes": [],
+     "nota": "Método com parâmetros herdados sem validação documental individual de época e dificuldade. Não tomar os meses ou grau de facilidade como garantia.",
+     "adaptacao_local": {
+      "estado": "provisoria",
+      "nota": "Sardoura: confirmação local pendente; não generalizar os parâmetros herdados."
+     }
+    },
+    "propagacao.alporquia": {
+     "estado": "provisorio",
+     "data_revisao": "2026-12-18",
+     "alcance": {
+      "verificado": [],
+      "por_rever": [
+       "texto"
+      ]
+     },
+     "fontes": [],
+     "nota": "Método com parâmetros herdados sem validação documental individual de época e dificuldade. Não tomar os meses ou grau de facilidade como garantia.",
+     "adaptacao_local": {
+      "estado": "provisoria",
+      "nota": "Sardoura: confirmação local pendente; não generalizar os parâmetros herdados."
+     }
     }
    }
   },
@@ -4407,6 +4708,38 @@
       "estado": "provisoria",
       "nota": "Sem validação documental e observação datada na parcela de Santa Maria de Sardoura."
      }
+    },
+    "propagacao.estacas": {
+     "estado": "provisorio",
+     "data_revisao": "2026-12-18",
+     "alcance": {
+      "verificado": [],
+      "por_rever": [
+       "texto"
+      ]
+     },
+     "fontes": [],
+     "nota": "Método com parâmetros herdados sem validação documental individual de época e dificuldade. Não tomar os meses ou grau de facilidade como garantia.",
+     "adaptacao_local": {
+      "estado": "provisoria",
+      "nota": "Sardoura: confirmação local pendente; não generalizar os parâmetros herdados."
+     }
+    },
+    "propagacao.alporquia": {
+     "estado": "provisorio",
+     "data_revisao": "2026-12-18",
+     "alcance": {
+      "verificado": [],
+      "por_rever": [
+       "texto"
+      ]
+     },
+     "fontes": [],
+     "nota": "Método com parâmetros herdados sem validação documental individual de época e dificuldade. Não tomar os meses ou grau de facilidade como garantia.",
+     "adaptacao_local": {
+      "estado": "provisoria",
+      "nota": "Sardoura: confirmação local pendente; não generalizar os parâmetros herdados."
+     }
     }
    }
   },
@@ -4876,6 +5209,38 @@
       "estado": "provisoria",
       "nota": "Sem validação documental e observação datada na parcela de Santa Maria de Sardoura."
      }
+    },
+    "propagacao.estacas": {
+     "estado": "provisorio",
+     "data_revisao": "2026-12-18",
+     "alcance": {
+      "verificado": [],
+      "por_rever": [
+       "texto"
+      ]
+     },
+     "fontes": [],
+     "nota": "Método com parâmetros herdados sem validação documental individual de época e dificuldade. Não tomar os meses ou grau de facilidade como garantia.",
+     "adaptacao_local": {
+      "estado": "provisoria",
+      "nota": "Sardoura: confirmação local pendente; não generalizar os parâmetros herdados."
+     }
+    },
+    "propagacao.alporquia": {
+     "estado": "provisorio",
+     "data_revisao": "2026-12-18",
+     "alcance": {
+      "verificado": [],
+      "por_rever": [
+       "texto"
+      ]
+     },
+     "fontes": [],
+     "nota": "Método com parâmetros herdados sem validação documental individual de época e dificuldade. Não tomar os meses ou grau de facilidade como garantia.",
+     "adaptacao_local": {
+      "estado": "provisoria",
+      "nota": "Sardoura: confirmação local pendente; não generalizar os parâmetros herdados."
+     }
     }
    }
   },
@@ -5314,6 +5679,38 @@
      "adaptacao_local": {
       "estado": "provisoria",
       "nota": "Sem validação documental e observação datada na parcela de Santa Maria de Sardoura."
+     }
+    },
+    "propagacao.estacas": {
+     "estado": "suspenso",
+     "data_revisao": "2026-12-18",
+     "alcance": {
+      "verificado": [],
+      "por_rever": [
+       "texto"
+      ]
+     },
+     "fontes": [],
+     "nota": "O método está desativado nesta Agenda (dificuldade 4 e sem meses). Não equivale a impossibilidade botânica nem a proibição; rever antes de o recomendar.",
+     "adaptacao_local": {
+      "estado": "provisoria",
+      "nota": "Sardoura: confirmação local pendente; não generalizar os parâmetros herdados."
+     }
+    },
+    "propagacao.alporquia": {
+     "estado": "provisorio",
+     "data_revisao": "2026-12-18",
+     "alcance": {
+      "verificado": [],
+      "por_rever": [
+       "texto"
+      ]
+     },
+     "fontes": [],
+     "nota": "Método com parâmetros herdados sem validação documental individual de época e dificuldade. Não tomar os meses ou grau de facilidade como garantia.",
+     "adaptacao_local": {
+      "estado": "provisoria",
+      "nota": "Sardoura: confirmação local pendente; não generalizar os parâmetros herdados."
      }
     }
    }
@@ -5795,6 +6192,38 @@
       "estado": "provisoria",
       "nota": "Sem validação documental e observação datada na parcela de Santa Maria de Sardoura."
      }
+    },
+    "propagacao.estacas": {
+     "estado": "provisorio",
+     "data_revisao": "2026-12-18",
+     "alcance": {
+      "verificado": [],
+      "por_rever": [
+       "texto"
+      ]
+     },
+     "fontes": [],
+     "nota": "Método com parâmetros herdados sem validação documental individual de época e dificuldade. Não tomar os meses ou grau de facilidade como garantia.",
+     "adaptacao_local": {
+      "estado": "provisoria",
+      "nota": "Sardoura: confirmação local pendente; não generalizar os parâmetros herdados."
+     }
+    },
+    "propagacao.alporquia": {
+     "estado": "provisorio",
+     "data_revisao": "2026-12-18",
+     "alcance": {
+      "verificado": [],
+      "por_rever": [
+       "texto"
+      ]
+     },
+     "fontes": [],
+     "nota": "Método com parâmetros herdados sem validação documental individual de época e dificuldade. Não tomar os meses ou grau de facilidade como garantia.",
+     "adaptacao_local": {
+      "estado": "provisoria",
+      "nota": "Sardoura: confirmação local pendente; não generalizar os parâmetros herdados."
+     }
     }
    }
   },
@@ -6273,6 +6702,35 @@
      "adaptacao_local": {
       "estado": "provisoria",
       "nota": "O aviso refere um risco toxicológico geral, não um calendário fenológico de Sardoura."
+     }
+    },
+    "propagacao.alporquia": {
+     "estado": "parcial",
+     "data_revisao": "2026-12-18",
+     "alcance": {
+      "verificado": [
+       "tecnica"
+      ],
+      "por_rever": [
+       "meses",
+       "dificuldade"
+      ]
+     },
+     "fontes": [
+      {
+       "titulo": "RHS — Air layering of plants",
+       "url": "https://www.rhs.org.uk/propagation/air-layering-plants",
+       "seccao": "Suitable for...; Air layering is effective for Ficus, Acer, magnolias, hazel, camellias, Forsythia, jasmine and lilac",
+       "consultado": "2026-12-18",
+       "sustenta": [
+        "tecnica"
+       ]
+      }
+     ],
+     "nota": "A fonte documenta a técnica para o táxon ou grupo indicado, não valida dificuldade, meses exatos nem taxa de sucesso. A aplicação local permanece por confirmar.",
+     "adaptacao_local": {
+      "estado": "provisoria",
+      "nota": "Sardoura: confirmação local pendente; não generalizar os parâmetros herdados."
      }
     }
    }
@@ -6768,6 +7226,38 @@
       "estado": "provisoria",
       "nota": "Confirmar a identificação da planta e a exposição real em Sardoura."
      }
+    },
+    "propagacao.estacas": {
+     "estado": "provisorio",
+     "data_revisao": "2026-12-18",
+     "alcance": {
+      "verificado": [],
+      "por_rever": [
+       "texto"
+      ]
+     },
+     "fontes": [],
+     "nota": "Método com parâmetros herdados sem validação documental individual de época e dificuldade. Não tomar os meses ou grau de facilidade como garantia.",
+     "adaptacao_local": {
+      "estado": "provisoria",
+      "nota": "Sardoura: confirmação local pendente; não generalizar os parâmetros herdados."
+     }
+    },
+    "propagacao.alporquia": {
+     "estado": "provisorio",
+     "data_revisao": "2026-12-18",
+     "alcance": {
+      "verificado": [],
+      "por_rever": [
+       "texto"
+      ]
+     },
+     "fontes": [],
+     "nota": "Método com parâmetros herdados sem validação documental individual de época e dificuldade. Não tomar os meses ou grau de facilidade como garantia.",
+     "adaptacao_local": {
+      "estado": "provisoria",
+      "nota": "Sardoura: confirmação local pendente; não generalizar os parâmetros herdados."
+     }
     }
    }
   },
@@ -7248,6 +7738,22 @@
       "estado": "provisoria",
       "nota": "Sem validação documental e observação datada na parcela de Santa Maria de Sardoura."
      }
+    },
+    "propagacao.alporquia": {
+     "estado": "provisorio",
+     "data_revisao": "2026-12-18",
+     "alcance": {
+      "verificado": [],
+      "por_rever": [
+       "texto"
+      ]
+     },
+     "fontes": [],
+     "nota": "Método com parâmetros herdados sem validação documental individual de época e dificuldade. Não tomar os meses ou grau de facilidade como garantia.",
+     "adaptacao_local": {
+      "estado": "provisoria",
+      "nota": "Sardoura: confirmação local pendente; não generalizar os parâmetros herdados."
+     }
     }
    }
   },
@@ -7668,6 +8174,38 @@
      "adaptacao_local": {
       "estado": "provisoria",
       "nota": "Sem validação documental e observação datada na parcela de Santa Maria de Sardoura."
+     }
+    },
+    "propagacao.estacas": {
+     "estado": "provisorio",
+     "data_revisao": "2026-12-18",
+     "alcance": {
+      "verificado": [],
+      "por_rever": [
+       "texto"
+      ]
+     },
+     "fontes": [],
+     "nota": "Método com parâmetros herdados sem validação documental individual de época e dificuldade. Não tomar os meses ou grau de facilidade como garantia.",
+     "adaptacao_local": {
+      "estado": "provisoria",
+      "nota": "Sardoura: confirmação local pendente; não generalizar os parâmetros herdados."
+     }
+    },
+    "propagacao.alporquia": {
+     "estado": "provisorio",
+     "data_revisao": "2026-12-18",
+     "alcance": {
+      "verificado": [],
+      "por_rever": [
+       "texto"
+      ]
+     },
+     "fontes": [],
+     "nota": "Método com parâmetros herdados sem validação documental individual de época e dificuldade. Não tomar os meses ou grau de facilidade como garantia.",
+     "adaptacao_local": {
+      "estado": "provisoria",
+      "nota": "Sardoura: confirmação local pendente; não generalizar os parâmetros herdados."
      }
     }
    }
@@ -8121,6 +8659,38 @@
       "estado": "provisoria",
       "nota": "Sem validação documental e observação datada na parcela de Santa Maria de Sardoura."
      }
+    },
+    "propagacao.estacas": {
+     "estado": "provisorio",
+     "data_revisao": "2026-12-18",
+     "alcance": {
+      "verificado": [],
+      "por_rever": [
+       "texto"
+      ]
+     },
+     "fontes": [],
+     "nota": "Método com parâmetros herdados sem validação documental individual de época e dificuldade. Não tomar os meses ou grau de facilidade como garantia.",
+     "adaptacao_local": {
+      "estado": "provisoria",
+      "nota": "Sardoura: confirmação local pendente; não generalizar os parâmetros herdados."
+     }
+    },
+    "propagacao.alporquia": {
+     "estado": "provisorio",
+     "data_revisao": "2026-12-18",
+     "alcance": {
+      "verificado": [],
+      "por_rever": [
+       "texto"
+      ]
+     },
+     "fontes": [],
+     "nota": "Método com parâmetros herdados sem validação documental individual de época e dificuldade. Não tomar os meses ou grau de facilidade como garantia.",
+     "adaptacao_local": {
+      "estado": "provisoria",
+      "nota": "Sardoura: confirmação local pendente; não generalizar os parâmetros herdados."
+     }
     }
    }
   },
@@ -8540,6 +9110,70 @@
      "adaptacao_local": {
       "estado": "provisoria",
       "nota": "Sem validação documental e observação datada na parcela de Santa Maria de Sardoura."
+     }
+    },
+    "nota_sardoura": {
+     "estado": "provisorio",
+     "data_revisao": "2026-12-18",
+     "alcance": {
+      "verificado": [],
+      "por_rever": [
+       "texto"
+      ]
+     },
+     "fontes": [],
+     "nota": "Conselho local herdado e ainda sem observações documentadas na parcela; confirmar exposição, geada, solo ou risco antes de agir.",
+     "adaptacao_local": {
+      "estado": "provisoria",
+      "nota": "Sardoura: confirmação local pendente; não generalizar os parâmetros herdados."
+     }
+    },
+    "propagacao.estacas": {
+     "estado": "provisorio",
+     "data_revisao": "2026-12-18",
+     "alcance": {
+      "verificado": [],
+      "por_rever": [
+       "texto"
+      ]
+     },
+     "fontes": [],
+     "nota": "Método com parâmetros herdados sem validação documental individual de época e dificuldade. Não tomar os meses ou grau de facilidade como garantia.",
+     "adaptacao_local": {
+      "estado": "provisoria",
+      "nota": "Sardoura: confirmação local pendente; não generalizar os parâmetros herdados."
+     }
+    },
+    "propagacao.sementeira": {
+     "estado": "provisorio",
+     "data_revisao": "2026-12-18",
+     "alcance": {
+      "verificado": [],
+      "por_rever": [
+       "texto"
+      ]
+     },
+     "fontes": [],
+     "nota": "Método com parâmetros herdados sem validação documental individual de época e dificuldade. Não tomar os meses ou grau de facilidade como garantia.",
+     "adaptacao_local": {
+      "estado": "provisoria",
+      "nota": "Sardoura: confirmação local pendente; não generalizar os parâmetros herdados."
+     }
+    },
+    "propagacao.alporquia": {
+     "estado": "provisorio",
+     "data_revisao": "2026-12-18",
+     "alcance": {
+      "verificado": [],
+      "por_rever": [
+       "texto"
+      ]
+     },
+     "fontes": [],
+     "nota": "Método com parâmetros herdados sem validação documental individual de época e dificuldade. Não tomar os meses ou grau de facilidade como garantia.",
+     "adaptacao_local": {
+      "estado": "provisoria",
+      "nota": "Sardoura: confirmação local pendente; não generalizar os parâmetros herdados."
      }
     }
    }
@@ -8984,6 +9618,38 @@
      "adaptacao_local": {
       "estado": "provisoria",
       "nota": "Sem validação documental e observação datada na parcela de Santa Maria de Sardoura."
+     }
+    },
+    "propagacao.estacas": {
+     "estado": "suspenso",
+     "data_revisao": "2026-12-18",
+     "alcance": {
+      "verificado": [],
+      "por_rever": [
+       "texto"
+      ]
+     },
+     "fontes": [],
+     "nota": "O método está desativado nesta Agenda (dificuldade 4 e sem meses). Não equivale a impossibilidade botânica nem a proibição; rever antes de o recomendar.",
+     "adaptacao_local": {
+      "estado": "provisoria",
+      "nota": "Sardoura: confirmação local pendente; não generalizar os parâmetros herdados."
+     }
+    },
+    "propagacao.alporquia": {
+     "estado": "suspenso",
+     "data_revisao": "2026-12-18",
+     "alcance": {
+      "verificado": [],
+      "por_rever": [
+       "texto"
+      ]
+     },
+     "fontes": [],
+     "nota": "O método está desativado nesta Agenda (dificuldade 4 e sem meses). Não equivale a impossibilidade botânica nem a proibição; rever antes de o recomendar.",
+     "adaptacao_local": {
+      "estado": "provisoria",
+      "nota": "Sardoura: confirmação local pendente; não generalizar os parâmetros herdados."
      }
     }
    }
@@ -9490,6 +10156,38 @@
       "estado": "provisoria",
       "nota": "Sem validação documental e observação datada na parcela de Santa Maria de Sardoura."
      }
+    },
+    "legal": {
+     "estado": "provisorio",
+     "data_revisao": "2026-12-18",
+     "alcance": {
+      "verificado": [],
+      "por_rever": [
+       "texto"
+      ]
+     },
+     "fontes": [],
+     "nota": "Aviso legal existente ainda sem reconfirmação em fonte normativa atual. Antes de intervir, consultar a legislação aplicável e as entidades competentes.",
+     "adaptacao_local": {
+      "estado": "provisoria",
+      "nota": "Sardoura: confirmação local pendente; não generalizar os parâmetros herdados."
+     }
+    },
+    "propagacao.alporquia": {
+     "estado": "provisorio",
+     "data_revisao": "2026-12-18",
+     "alcance": {
+      "verificado": [],
+      "por_rever": [
+       "texto"
+      ]
+     },
+     "fontes": [],
+     "nota": "Método com parâmetros herdados sem validação documental individual de época e dificuldade. Não tomar os meses ou grau de facilidade como garantia.",
+     "adaptacao_local": {
+      "estado": "provisoria",
+      "nota": "Sardoura: confirmação local pendente; não generalizar os parâmetros herdados."
+     }
     }
    }
   },
@@ -9964,6 +10662,38 @@
       "estado": "provisoria",
       "nota": "Sem validação documental e observação datada na parcela de Santa Maria de Sardoura."
      }
+    },
+    "propagacao.estacas": {
+     "estado": "provisorio",
+     "data_revisao": "2026-12-18",
+     "alcance": {
+      "verificado": [],
+      "por_rever": [
+       "texto"
+      ]
+     },
+     "fontes": [],
+     "nota": "Método com parâmetros herdados sem validação documental individual de época e dificuldade. Não tomar os meses ou grau de facilidade como garantia.",
+     "adaptacao_local": {
+      "estado": "provisoria",
+      "nota": "Sardoura: confirmação local pendente; não generalizar os parâmetros herdados."
+     }
+    },
+    "propagacao.alporquia": {
+     "estado": "provisorio",
+     "data_revisao": "2026-12-18",
+     "alcance": {
+      "verificado": [],
+      "por_rever": [
+       "texto"
+      ]
+     },
+     "fontes": [],
+     "nota": "Método com parâmetros herdados sem validação documental individual de época e dificuldade. Não tomar os meses ou grau de facilidade como garantia.",
+     "adaptacao_local": {
+      "estado": "provisoria",
+      "nota": "Sardoura: confirmação local pendente; não generalizar os parâmetros herdados."
+     }
     }
    }
   },
@@ -10417,6 +11147,38 @@
       "estado": "provisoria",
       "nota": "Sem validação documental e observação datada na parcela de Santa Maria de Sardoura."
      }
+    },
+    "propagacao.estacas": {
+     "estado": "provisorio",
+     "data_revisao": "2026-12-18",
+     "alcance": {
+      "verificado": [],
+      "por_rever": [
+       "texto"
+      ]
+     },
+     "fontes": [],
+     "nota": "Método com parâmetros herdados sem validação documental individual de época e dificuldade. Não tomar os meses ou grau de facilidade como garantia.",
+     "adaptacao_local": {
+      "estado": "provisoria",
+      "nota": "Sardoura: confirmação local pendente; não generalizar os parâmetros herdados."
+     }
+    },
+    "propagacao.alporquia": {
+     "estado": "provisorio",
+     "data_revisao": "2026-12-18",
+     "alcance": {
+      "verificado": [],
+      "por_rever": [
+       "texto"
+      ]
+     },
+     "fontes": [],
+     "nota": "Método com parâmetros herdados sem validação documental individual de época e dificuldade. Não tomar os meses ou grau de facilidade como garantia.",
+     "adaptacao_local": {
+      "estado": "provisoria",
+      "nota": "Sardoura: confirmação local pendente; não generalizar os parâmetros herdados."
+     }
     }
    }
   },
@@ -10853,6 +11615,54 @@
      "adaptacao_local": {
       "estado": "provisoria",
       "nota": "Sem validação documental e observação datada na parcela de Santa Maria de Sardoura."
+     }
+    },
+    "nota_sardoura": {
+     "estado": "provisorio",
+     "data_revisao": "2026-12-18",
+     "alcance": {
+      "verificado": [],
+      "por_rever": [
+       "texto"
+      ]
+     },
+     "fontes": [],
+     "nota": "Conselho local herdado e ainda sem observações documentadas na parcela; confirmar exposição, geada, solo ou risco antes de agir.",
+     "adaptacao_local": {
+      "estado": "provisoria",
+      "nota": "Sardoura: confirmação local pendente; não generalizar os parâmetros herdados."
+     }
+    },
+    "propagacao.estacas": {
+     "estado": "suspenso",
+     "data_revisao": "2026-12-18",
+     "alcance": {
+      "verificado": [],
+      "por_rever": [
+       "texto"
+      ]
+     },
+     "fontes": [],
+     "nota": "O método está desativado nesta Agenda (dificuldade 4 e sem meses). Não equivale a impossibilidade botânica nem a proibição; rever antes de o recomendar.",
+     "adaptacao_local": {
+      "estado": "provisoria",
+      "nota": "Sardoura: confirmação local pendente; não generalizar os parâmetros herdados."
+     }
+    },
+    "propagacao.alporquia": {
+     "estado": "suspenso",
+     "data_revisao": "2026-12-18",
+     "alcance": {
+      "verificado": [],
+      "por_rever": [
+       "texto"
+      ]
+     },
+     "fontes": [],
+     "nota": "O método está desativado nesta Agenda (dificuldade 4 e sem meses). Não equivale a impossibilidade botânica nem a proibição; rever antes de o recomendar.",
+     "adaptacao_local": {
+      "estado": "provisoria",
+      "nota": "Sardoura: confirmação local pendente; não generalizar os parâmetros herdados."
      }
     }
    }
@@ -11361,6 +12171,22 @@
       "estado": "provisoria",
       "nota": "Sem validação documental e observação datada na parcela de Santa Maria de Sardoura."
      }
+    },
+    "propagacao.alporquia": {
+     "estado": "provisorio",
+     "data_revisao": "2026-12-18",
+     "alcance": {
+      "verificado": [],
+      "por_rever": [
+       "texto"
+      ]
+     },
+     "fontes": [],
+     "nota": "Método com parâmetros herdados sem validação documental individual de época e dificuldade. Não tomar os meses ou grau de facilidade como garantia.",
+     "adaptacao_local": {
+      "estado": "provisoria",
+      "nota": "Sardoura: confirmação local pendente; não generalizar os parâmetros herdados."
+     }
     }
    }
   },
@@ -11797,6 +12623,22 @@
       "estado": "provisoria",
       "nota": "Sem validação documental e observação datada na parcela de Santa Maria de Sardoura."
      }
+    },
+    "divisao": {
+     "estado": "provisorio",
+     "data_revisao": "2026-12-18",
+     "alcance": {
+      "verificado": [],
+      "por_rever": [
+       "texto"
+      ]
+     },
+     "fontes": [],
+     "nota": "Campo presente sem registo documental suficiente; não considerar validado ou não aplicável por ausência de fonte.",
+     "adaptacao_local": {
+      "estado": "provisoria",
+      "nota": "Sardoura: confirmação local pendente; não generalizar os parâmetros herdados."
+     }
     }
    }
   },
@@ -12210,6 +13052,22 @@
      "adaptacao_local": {
       "estado": "provisoria",
       "nota": "Sem validação documental e observação datada na parcela de Santa Maria de Sardoura."
+     }
+    },
+    "propagacao.alporquia": {
+     "estado": "provisorio",
+     "data_revisao": "2026-12-18",
+     "alcance": {
+      "verificado": [],
+      "por_rever": [
+       "texto"
+      ]
+     },
+     "fontes": [],
+     "nota": "Método com parâmetros herdados sem validação documental individual de época e dificuldade. Não tomar os meses ou grau de facilidade como garantia.",
+     "adaptacao_local": {
+      "estado": "provisoria",
+      "nota": "Sardoura: confirmação local pendente; não generalizar os parâmetros herdados."
      }
     }
    }
@@ -12759,6 +13617,22 @@
       "estado": "provisoria",
       "nota": "Sem validação documental e observação datada na parcela de Santa Maria de Sardoura."
      }
+    },
+    "propagacao.alporquia": {
+     "estado": "provisorio",
+     "data_revisao": "2026-12-18",
+     "alcance": {
+      "verificado": [],
+      "por_rever": [
+       "texto"
+      ]
+     },
+     "fontes": [],
+     "nota": "Método com parâmetros herdados sem validação documental individual de época e dificuldade. Não tomar os meses ou grau de facilidade como garantia.",
+     "adaptacao_local": {
+      "estado": "provisoria",
+      "nota": "Sardoura: confirmação local pendente; não generalizar os parâmetros herdados."
+     }
     }
    }
   },
@@ -13166,6 +14040,38 @@
       "estado": "provisoria",
       "nota": "Sem validação documental e observação datada na parcela de Santa Maria de Sardoura."
      }
+    },
+    "propagacao.estacas": {
+     "estado": "provisorio",
+     "data_revisao": "2026-12-18",
+     "alcance": {
+      "verificado": [],
+      "por_rever": [
+       "texto"
+      ]
+     },
+     "fontes": [],
+     "nota": "Método com parâmetros herdados sem validação documental individual de época e dificuldade. Não tomar os meses ou grau de facilidade como garantia.",
+     "adaptacao_local": {
+      "estado": "provisoria",
+      "nota": "Sardoura: confirmação local pendente; não generalizar os parâmetros herdados."
+     }
+    },
+    "propagacao.alporquia": {
+     "estado": "provisorio",
+     "data_revisao": "2026-12-18",
+     "alcance": {
+      "verificado": [],
+      "por_rever": [
+       "texto"
+      ]
+     },
+     "fontes": [],
+     "nota": "Método com parâmetros herdados sem validação documental individual de época e dificuldade. Não tomar os meses ou grau de facilidade como garantia.",
+     "adaptacao_local": {
+      "estado": "provisoria",
+      "nota": "Sardoura: confirmação local pendente; não generalizar os parâmetros herdados."
+     }
     }
    }
   },
@@ -13555,6 +14461,22 @@
      "adaptacao_local": {
       "estado": "provisoria",
       "nota": "Sem validação documental e observação datada na parcela de Santa Maria de Sardoura."
+     }
+    },
+    "divisao": {
+     "estado": "provisorio",
+     "data_revisao": "2026-12-18",
+     "alcance": {
+      "verificado": [],
+      "por_rever": [
+       "texto"
+      ]
+     },
+     "fontes": [],
+     "nota": "Campo presente sem registo documental suficiente; não considerar validado ou não aplicável por ausência de fonte.",
+     "adaptacao_local": {
+      "estado": "provisoria",
+      "nota": "Sardoura: confirmação local pendente; não generalizar os parâmetros herdados."
      }
     }
    }
@@ -14063,6 +14985,22 @@
       "estado": "provisoria",
       "nota": "Sem validação documental e observação datada na parcela de Santa Maria de Sardoura."
      }
+    },
+    "propagacao.alporquia": {
+     "estado": "provisorio",
+     "data_revisao": "2026-12-18",
+     "alcance": {
+      "verificado": [],
+      "por_rever": [
+       "texto"
+      ]
+     },
+     "fontes": [],
+     "nota": "Método com parâmetros herdados sem validação documental individual de época e dificuldade. Não tomar os meses ou grau de facilidade como garantia.",
+     "adaptacao_local": {
+      "estado": "provisoria",
+      "nota": "Sardoura: confirmação local pendente; não generalizar os parâmetros herdados."
+     }
     }
    }
   },
@@ -14566,6 +15504,22 @@
       "estado": "provisoria",
       "nota": "Sem validação documental e observação datada na parcela de Santa Maria de Sardoura."
      }
+    },
+    "propagacao.alporquia": {
+     "estado": "provisorio",
+     "data_revisao": "2026-12-18",
+     "alcance": {
+      "verificado": [],
+      "por_rever": [
+       "texto"
+      ]
+     },
+     "fontes": [],
+     "nota": "Método com parâmetros herdados sem validação documental individual de época e dificuldade. Não tomar os meses ou grau de facilidade como garantia.",
+     "adaptacao_local": {
+      "estado": "provisoria",
+      "nota": "Sardoura: confirmação local pendente; não generalizar os parâmetros herdados."
+     }
     }
    }
   },
@@ -14965,6 +15919,22 @@
      "adaptacao_local": {
       "estado": "provisoria",
       "nota": "O aviso refere um risco toxicológico geral, não um calendário fenológico de Sardoura."
+     }
+    },
+    "propagacao.alporquia": {
+     "estado": "provisorio",
+     "data_revisao": "2026-12-18",
+     "alcance": {
+      "verificado": [],
+      "por_rever": [
+       "texto"
+      ]
+     },
+     "fontes": [],
+     "nota": "Método com parâmetros herdados sem validação documental individual de época e dificuldade. Não tomar os meses ou grau de facilidade como garantia.",
+     "adaptacao_local": {
+      "estado": "provisoria",
+      "nota": "Sardoura: confirmação local pendente; não generalizar os parâmetros herdados."
      }
     }
    }
@@ -15667,6 +16637,22 @@
       "estado": "provisoria",
       "nota": "Sem validação documental e observação datada na parcela de Santa Maria de Sardoura."
      }
+    },
+    "propagacao.alporquia": {
+     "estado": "provisorio",
+     "data_revisao": "2026-12-18",
+     "alcance": {
+      "verificado": [],
+      "por_rever": [
+       "texto"
+      ]
+     },
+     "fontes": [],
+     "nota": "Método com parâmetros herdados sem validação documental individual de época e dificuldade. Não tomar os meses ou grau de facilidade como garantia.",
+     "adaptacao_local": {
+      "estado": "provisoria",
+      "nota": "Sardoura: confirmação local pendente; não generalizar os parâmetros herdados."
+     }
     }
    }
   },
@@ -15991,6 +16977,70 @@
      "adaptacao_local": {
       "estado": "provisoria",
       "nota": "Sem validação documental e observação datada na parcela de Santa Maria de Sardoura."
+     }
+    },
+    "divisao": {
+     "estado": "provisorio",
+     "data_revisao": "2026-12-18",
+     "alcance": {
+      "verificado": [],
+      "por_rever": [
+       "texto"
+      ]
+     },
+     "fontes": [],
+     "nota": "Campo presente sem registo documental suficiente; não considerar validado ou não aplicável por ausência de fonte.",
+     "adaptacao_local": {
+      "estado": "provisoria",
+      "nota": "Sardoura: confirmação local pendente; não generalizar os parâmetros herdados."
+     }
+    },
+    "propagacao.estacas": {
+     "estado": "provisorio",
+     "data_revisao": "2026-12-18",
+     "alcance": {
+      "verificado": [],
+      "por_rever": [
+       "texto"
+      ]
+     },
+     "fontes": [],
+     "nota": "Método com parâmetros herdados sem validação documental individual de época e dificuldade. Não tomar os meses ou grau de facilidade como garantia.",
+     "adaptacao_local": {
+      "estado": "provisoria",
+      "nota": "Sardoura: confirmação local pendente; não generalizar os parâmetros herdados."
+     }
+    },
+    "propagacao.sementeira": {
+     "estado": "provisorio",
+     "data_revisao": "2026-12-18",
+     "alcance": {
+      "verificado": [],
+      "por_rever": [
+       "texto"
+      ]
+     },
+     "fontes": [],
+     "nota": "Método com parâmetros herdados sem validação documental individual de época e dificuldade. Não tomar os meses ou grau de facilidade como garantia.",
+     "adaptacao_local": {
+      "estado": "provisoria",
+      "nota": "Sardoura: confirmação local pendente; não generalizar os parâmetros herdados."
+     }
+    },
+    "propagacao.alporquia": {
+     "estado": "provisorio",
+     "data_revisao": "2026-12-18",
+     "alcance": {
+      "verificado": [],
+      "por_rever": [
+       "texto"
+      ]
+     },
+     "fontes": [],
+     "nota": "Método com parâmetros herdados sem validação documental individual de época e dificuldade. Não tomar os meses ou grau de facilidade como garantia.",
+     "adaptacao_local": {
+      "estado": "provisoria",
+      "nota": "Sardoura: confirmação local pendente; não generalizar os parâmetros herdados."
      }
     }
    }
@@ -16987,6 +18037,22 @@
       "estado": "provisoria",
       "nota": "Sem validação documental e observação datada na parcela de Santa Maria de Sardoura."
      }
+    },
+    "propagacao.alporquia": {
+     "estado": "provisorio",
+     "data_revisao": "2026-12-18",
+     "alcance": {
+      "verificado": [],
+      "por_rever": [
+       "texto"
+      ]
+     },
+     "fontes": [],
+     "nota": "Método com parâmetros herdados sem validação documental individual de época e dificuldade. Não tomar os meses ou grau de facilidade como garantia.",
+     "adaptacao_local": {
+      "estado": "provisoria",
+      "nota": "Sardoura: confirmação local pendente; não generalizar os parâmetros herdados."
+     }
     }
    },
    "notas": {
@@ -17366,6 +18432,38 @@
       "estado": "provisoria",
       "nota": "Sem validação documental e observação datada na parcela de Santa Maria de Sardoura."
      }
+    },
+    "legal": {
+     "estado": "provisorio",
+     "data_revisao": "2026-12-18",
+     "alcance": {
+      "verificado": [],
+      "por_rever": [
+       "texto"
+      ]
+     },
+     "fontes": [],
+     "nota": "Aviso legal existente ainda sem reconfirmação em fonte normativa atual. Antes de intervir, consultar a legislação aplicável e as entidades competentes.",
+     "adaptacao_local": {
+      "estado": "provisoria",
+      "nota": "Sardoura: confirmação local pendente; não generalizar os parâmetros herdados."
+     }
+    },
+    "propagacao.alporquia": {
+     "estado": "provisorio",
+     "data_revisao": "2026-12-18",
+     "alcance": {
+      "verificado": [],
+      "por_rever": [
+       "texto"
+      ]
+     },
+     "fontes": [],
+     "nota": "Método com parâmetros herdados sem validação documental individual de época e dificuldade. Não tomar os meses ou grau de facilidade como garantia.",
+     "adaptacao_local": {
+      "estado": "provisoria",
+      "nota": "Sardoura: confirmação local pendente; não generalizar os parâmetros herdados."
+     }
     }
    },
    "notas": {
@@ -17740,6 +18838,38 @@
       "estado": "provisoria",
       "nota": "Sem validação documental e observação datada na parcela de Santa Maria de Sardoura."
      }
+    },
+    "propagacao.estacas": {
+     "estado": "provisorio",
+     "data_revisao": "2026-12-18",
+     "alcance": {
+      "verificado": [],
+      "por_rever": [
+       "texto"
+      ]
+     },
+     "fontes": [],
+     "nota": "Método com parâmetros herdados sem validação documental individual de época e dificuldade. Não tomar os meses ou grau de facilidade como garantia.",
+     "adaptacao_local": {
+      "estado": "provisoria",
+      "nota": "Sardoura: confirmação local pendente; não generalizar os parâmetros herdados."
+     }
+    },
+    "propagacao.alporquia": {
+     "estado": "provisorio",
+     "data_revisao": "2026-12-18",
+     "alcance": {
+      "verificado": [],
+      "por_rever": [
+       "texto"
+      ]
+     },
+     "fontes": [],
+     "nota": "Método com parâmetros herdados sem validação documental individual de época e dificuldade. Não tomar os meses ou grau de facilidade como garantia.",
+     "adaptacao_local": {
+      "estado": "provisoria",
+      "nota": "Sardoura: confirmação local pendente; não generalizar os parâmetros herdados."
+     }
     }
    }
   },
@@ -18110,6 +19240,54 @@
      "adaptacao_local": {
       "estado": "provisoria",
       "nota": "Sem validação documental e observação datada na parcela de Santa Maria de Sardoura."
+     }
+    },
+    "propagacao.estacas": {
+     "estado": "provisorio",
+     "data_revisao": "2026-12-18",
+     "alcance": {
+      "verificado": [],
+      "por_rever": [
+       "texto"
+      ]
+     },
+     "fontes": [],
+     "nota": "Método com parâmetros herdados sem validação documental individual de época e dificuldade. Não tomar os meses ou grau de facilidade como garantia.",
+     "adaptacao_local": {
+      "estado": "provisoria",
+      "nota": "Sardoura: confirmação local pendente; não generalizar os parâmetros herdados."
+     }
+    },
+    "propagacao.sementeira": {
+     "estado": "provisorio",
+     "data_revisao": "2026-12-18",
+     "alcance": {
+      "verificado": [],
+      "por_rever": [
+       "texto"
+      ]
+     },
+     "fontes": [],
+     "nota": "Método com parâmetros herdados sem validação documental individual de época e dificuldade. Não tomar os meses ou grau de facilidade como garantia.",
+     "adaptacao_local": {
+      "estado": "provisoria",
+      "nota": "Sardoura: confirmação local pendente; não generalizar os parâmetros herdados."
+     }
+    },
+    "propagacao.alporquia": {
+     "estado": "provisorio",
+     "data_revisao": "2026-12-18",
+     "alcance": {
+      "verificado": [],
+      "por_rever": [
+       "texto"
+      ]
+     },
+     "fontes": [],
+     "nota": "Método com parâmetros herdados sem validação documental individual de época e dificuldade. Não tomar os meses ou grau de facilidade como garantia.",
+     "adaptacao_local": {
+      "estado": "provisoria",
+      "nota": "Sardoura: confirmação local pendente; não generalizar os parâmetros herdados."
      }
     }
    }
@@ -18495,6 +19673,70 @@
      "adaptacao_local": {
       "estado": "provisoria",
       "nota": "Não há observação datada em Sardoura que valide a janela ou decisão prática. Confirmar no terreno."
+     }
+    },
+    "legal": {
+     "estado": "provisorio",
+     "data_revisao": "2026-12-18",
+     "alcance": {
+      "verificado": [],
+      "por_rever": [
+       "texto"
+      ]
+     },
+     "fontes": [],
+     "nota": "Aviso legal existente ainda sem reconfirmação em fonte normativa atual. Antes de intervir, consultar a legislação aplicável e as entidades competentes.",
+     "adaptacao_local": {
+      "estado": "provisoria",
+      "nota": "Sardoura: confirmação local pendente; não generalizar os parâmetros herdados."
+     }
+    },
+    "propagacao.estacas": {
+     "estado": "provisorio",
+     "data_revisao": "2026-12-18",
+     "alcance": {
+      "verificado": [],
+      "por_rever": [
+       "texto"
+      ]
+     },
+     "fontes": [],
+     "nota": "Método com parâmetros herdados sem validação documental individual de época e dificuldade. Não tomar os meses ou grau de facilidade como garantia.",
+     "adaptacao_local": {
+      "estado": "provisoria",
+      "nota": "Sardoura: confirmação local pendente; não generalizar os parâmetros herdados."
+     }
+    },
+    "propagacao.sementeira": {
+     "estado": "provisorio",
+     "data_revisao": "2026-12-18",
+     "alcance": {
+      "verificado": [],
+      "por_rever": [
+       "texto"
+      ]
+     },
+     "fontes": [],
+     "nota": "Método com parâmetros herdados sem validação documental individual de época e dificuldade. Não tomar os meses ou grau de facilidade como garantia.",
+     "adaptacao_local": {
+      "estado": "provisoria",
+      "nota": "Sardoura: confirmação local pendente; não generalizar os parâmetros herdados."
+     }
+    },
+    "propagacao.alporquia": {
+     "estado": "provisorio",
+     "data_revisao": "2026-12-18",
+     "alcance": {
+      "verificado": [],
+      "por_rever": [
+       "texto"
+      ]
+     },
+     "fontes": [],
+     "nota": "Método com parâmetros herdados sem validação documental individual de época e dificuldade. Não tomar os meses ou grau de facilidade como garantia.",
+     "adaptacao_local": {
+      "estado": "provisoria",
+      "nota": "Sardoura: confirmação local pendente; não generalizar os parâmetros herdados."
      }
     }
    },
@@ -18909,6 +20151,83 @@
       }
      ],
      "nota": "Estatuto ao nível da espécie na Flora-On; não prova identidade nem proveniência de exemplares cultivados."
+    },
+    "legal": {
+     "estado": "provisorio",
+     "data_revisao": "2026-12-18",
+     "alcance": {
+      "verificado": [],
+      "por_rever": [
+       "texto"
+      ]
+     },
+     "fontes": [],
+     "nota": "Aviso legal existente ainda sem reconfirmação em fonte normativa atual. Antes de intervir, consultar a legislação aplicável e as entidades competentes.",
+     "adaptacao_local": {
+      "estado": "provisoria",
+      "nota": "Sardoura: confirmação local pendente; não generalizar os parâmetros herdados."
+     }
+    },
+    "propagacao.estacas": {
+     "estado": "parcial",
+     "data_revisao": "2026-12-18",
+     "alcance": {
+      "verificado": [
+       "tecnica"
+      ],
+      "por_rever": [
+       "meses",
+       "dificuldade"
+      ]
+     },
+     "fontes": [
+      {
+       "titulo": "RHS — Hardwood cuttings",
+       "url": "https://www.rhs.org.uk/propagation/hardwood-cuttings",
+       "seccao": "Suitable for... Ilex, Ribes, Vitis, Morus, Populus, Forsythia",
+       "consultado": "2026-12-18",
+       "sustenta": [
+        "tecnica"
+       ]
+      }
+     ],
+     "nota": "A fonte documenta a técnica para o táxon ou grupo indicado, não valida dificuldade, meses exatos nem taxa de sucesso. A aplicação local permanece por confirmar.",
+     "adaptacao_local": {
+      "estado": "provisoria",
+      "nota": "Sardoura: confirmação local pendente; não generalizar os parâmetros herdados."
+     }
+    },
+    "propagacao.sementeira": {
+     "estado": "provisorio",
+     "data_revisao": "2026-12-18",
+     "alcance": {
+      "verificado": [],
+      "por_rever": [
+       "texto"
+      ]
+     },
+     "fontes": [],
+     "nota": "Método com parâmetros herdados sem validação documental individual de época e dificuldade. Não tomar os meses ou grau de facilidade como garantia.",
+     "adaptacao_local": {
+      "estado": "provisoria",
+      "nota": "Sardoura: confirmação local pendente; não generalizar os parâmetros herdados."
+     }
+    },
+    "propagacao.alporquia": {
+     "estado": "provisorio",
+     "data_revisao": "2026-12-18",
+     "alcance": {
+      "verificado": [],
+      "por_rever": [
+       "texto"
+      ]
+     },
+     "fontes": [],
+     "nota": "Método com parâmetros herdados sem validação documental individual de época e dificuldade. Não tomar os meses ou grau de facilidade como garantia.",
+     "adaptacao_local": {
+      "estado": "provisoria",
+      "nota": "Sardoura: confirmação local pendente; não generalizar os parâmetros herdados."
+     }
     }
    }
   },
@@ -19346,6 +20665,64 @@
       "estado": "provisoria",
       "nota": "Sem validação documental e observação datada na parcela de Santa Maria de Sardoura."
      }
+    },
+    "propagacao.estacas": {
+     "estado": "parcial",
+     "data_revisao": "2026-12-18",
+     "alcance": {
+      "verificado": [
+       "tecnica"
+      ],
+      "por_rever": [
+       "meses",
+       "dificuldade"
+      ]
+     },
+     "fontes": [
+      {
+       "titulo": "RHS — Softwood cuttings",
+       "url": "https://www.rhs.org.uk/propagation/softwood-cuttings",
+       "seccao": "Suitable for... deciduous magnolias, some maples, Hydrangea, shrubs; not all taxa/cultivars independently checked",
+       "consultado": "2026-12-18",
+       "sustenta": [
+        "tecnica"
+       ]
+      }
+     ],
+     "nota": "A fonte documenta a técnica para o táxon ou grupo indicado, não valida dificuldade, meses exatos nem taxa de sucesso. A aplicação local permanece por confirmar.",
+     "adaptacao_local": {
+      "estado": "provisoria",
+      "nota": "Sardoura: confirmação local pendente; não generalizar os parâmetros herdados."
+     }
+    },
+    "propagacao.alporquia": {
+     "estado": "parcial",
+     "data_revisao": "2026-12-18",
+     "alcance": {
+      "verificado": [
+       "tecnica"
+      ],
+      "por_rever": [
+       "meses",
+       "dificuldade"
+      ]
+     },
+     "fontes": [
+      {
+       "titulo": "RHS — Air layering of plants",
+       "url": "https://www.rhs.org.uk/propagation/air-layering-plants",
+       "seccao": "Suitable for...; Air layering is effective for Ficus, Acer, magnolias, hazel, camellias, Forsythia, jasmine and lilac",
+       "consultado": "2026-12-18",
+       "sustenta": [
+        "tecnica"
+       ]
+      }
+     ],
+     "nota": "A fonte documenta a técnica para o táxon ou grupo indicado, não valida dificuldade, meses exatos nem taxa de sucesso. A aplicação local permanece por confirmar.",
+     "adaptacao_local": {
+      "estado": "provisoria",
+      "nota": "Sardoura: confirmação local pendente; não generalizar os parâmetros herdados."
+     }
     }
    }
   },
@@ -19731,6 +21108,54 @@
      "adaptacao_local": {
       "estado": "provisoria",
       "nota": "Sem validação documental e observação datada na parcela de Santa Maria de Sardoura."
+     }
+    },
+    "propagacao.estacas": {
+     "estado": "suspenso",
+     "data_revisao": "2026-12-18",
+     "alcance": {
+      "verificado": [],
+      "por_rever": [
+       "texto"
+      ]
+     },
+     "fontes": [],
+     "nota": "O método está desativado nesta Agenda (dificuldade 4 e sem meses). Não equivale a impossibilidade botânica nem a proibição; rever antes de o recomendar.",
+     "adaptacao_local": {
+      "estado": "provisoria",
+      "nota": "Sardoura: confirmação local pendente; não generalizar os parâmetros herdados."
+     }
+    },
+    "propagacao.sementeira": {
+     "estado": "provisorio",
+     "data_revisao": "2026-12-18",
+     "alcance": {
+      "verificado": [],
+      "por_rever": [
+       "texto"
+      ]
+     },
+     "fontes": [],
+     "nota": "Método com parâmetros herdados sem validação documental individual de época e dificuldade. Não tomar os meses ou grau de facilidade como garantia.",
+     "adaptacao_local": {
+      "estado": "provisoria",
+      "nota": "Sardoura: confirmação local pendente; não generalizar os parâmetros herdados."
+     }
+    },
+    "propagacao.alporquia": {
+     "estado": "suspenso",
+     "data_revisao": "2026-12-18",
+     "alcance": {
+      "verificado": [],
+      "por_rever": [
+       "texto"
+      ]
+     },
+     "fontes": [],
+     "nota": "O método está desativado nesta Agenda (dificuldade 4 e sem meses). Não equivale a impossibilidade botânica nem a proibição; rever antes de o recomendar.",
+     "adaptacao_local": {
+      "estado": "provisoria",
+      "nota": "Sardoura: confirmação local pendente; não generalizar os parâmetros herdados."
      }
     }
    }
@@ -20157,6 +21582,38 @@
       "estado": "provisoria",
       "nota": "Sem validação documental e observação datada na parcela de Santa Maria de Sardoura."
      }
+    },
+    "propagacao.estacas": {
+     "estado": "suspenso",
+     "data_revisao": "2026-12-18",
+     "alcance": {
+      "verificado": [],
+      "por_rever": [
+       "texto"
+      ]
+     },
+     "fontes": [],
+     "nota": "O método está desativado nesta Agenda (dificuldade 4 e sem meses). Não equivale a impossibilidade botânica nem a proibição; rever antes de o recomendar.",
+     "adaptacao_local": {
+      "estado": "provisoria",
+      "nota": "Sardoura: confirmação local pendente; não generalizar os parâmetros herdados."
+     }
+    },
+    "propagacao.alporquia": {
+     "estado": "suspenso",
+     "data_revisao": "2026-12-18",
+     "alcance": {
+      "verificado": [],
+      "por_rever": [
+       "texto"
+      ]
+     },
+     "fontes": [],
+     "nota": "O método está desativado nesta Agenda (dificuldade 4 e sem meses). Não equivale a impossibilidade botânica nem a proibição; rever antes de o recomendar.",
+     "adaptacao_local": {
+      "estado": "provisoria",
+      "nota": "Sardoura: confirmação local pendente; não generalizar os parâmetros herdados."
+     }
     }
    }
   },
@@ -20542,6 +21999,54 @@
      "adaptacao_local": {
       "estado": "provisoria",
       "nota": "Sem validação documental e observação datada na parcela de Santa Maria de Sardoura."
+     }
+    },
+    "propagacao.estacas": {
+     "estado": "suspenso",
+     "data_revisao": "2026-12-18",
+     "alcance": {
+      "verificado": [],
+      "por_rever": [
+       "texto"
+      ]
+     },
+     "fontes": [],
+     "nota": "O método está desativado nesta Agenda (dificuldade 4 e sem meses). Não equivale a impossibilidade botânica nem a proibição; rever antes de o recomendar.",
+     "adaptacao_local": {
+      "estado": "provisoria",
+      "nota": "Sardoura: confirmação local pendente; não generalizar os parâmetros herdados."
+     }
+    },
+    "propagacao.sementeira": {
+     "estado": "provisorio",
+     "data_revisao": "2026-12-18",
+     "alcance": {
+      "verificado": [],
+      "por_rever": [
+       "texto"
+      ]
+     },
+     "fontes": [],
+     "nota": "Método com parâmetros herdados sem validação documental individual de época e dificuldade. Não tomar os meses ou grau de facilidade como garantia.",
+     "adaptacao_local": {
+      "estado": "provisoria",
+      "nota": "Sardoura: confirmação local pendente; não generalizar os parâmetros herdados."
+     }
+    },
+    "propagacao.alporquia": {
+     "estado": "suspenso",
+     "data_revisao": "2026-12-18",
+     "alcance": {
+      "verificado": [],
+      "por_rever": [
+       "texto"
+      ]
+     },
+     "fontes": [],
+     "nota": "O método está desativado nesta Agenda (dificuldade 4 e sem meses). Não equivale a impossibilidade botânica nem a proibição; rever antes de o recomendar.",
+     "adaptacao_local": {
+      "estado": "provisoria",
+      "nota": "Sardoura: confirmação local pendente; não generalizar os parâmetros herdados."
      }
     }
    }
@@ -20941,6 +22446,54 @@
      "adaptacao_local": {
       "estado": "provisoria",
       "nota": "Sem validação documental e observação datada na parcela de Santa Maria de Sardoura."
+     }
+    },
+    "propagacao.estacas": {
+     "estado": "provisorio",
+     "data_revisao": "2026-12-18",
+     "alcance": {
+      "verificado": [],
+      "por_rever": [
+       "texto"
+      ]
+     },
+     "fontes": [],
+     "nota": "Método com parâmetros herdados sem validação documental individual de época e dificuldade. Não tomar os meses ou grau de facilidade como garantia.",
+     "adaptacao_local": {
+      "estado": "provisoria",
+      "nota": "Sardoura: confirmação local pendente; não generalizar os parâmetros herdados."
+     }
+    },
+    "propagacao.sementeira": {
+     "estado": "provisorio",
+     "data_revisao": "2026-12-18",
+     "alcance": {
+      "verificado": [],
+      "por_rever": [
+       "texto"
+      ]
+     },
+     "fontes": [],
+     "nota": "Método com parâmetros herdados sem validação documental individual de época e dificuldade. Não tomar os meses ou grau de facilidade como garantia.",
+     "adaptacao_local": {
+      "estado": "provisoria",
+      "nota": "Sardoura: confirmação local pendente; não generalizar os parâmetros herdados."
+     }
+    },
+    "propagacao.alporquia": {
+     "estado": "provisorio",
+     "data_revisao": "2026-12-18",
+     "alcance": {
+      "verificado": [],
+      "por_rever": [
+       "texto"
+      ]
+     },
+     "fontes": [],
+     "nota": "Método com parâmetros herdados sem validação documental individual de época e dificuldade. Não tomar os meses ou grau de facilidade como garantia.",
+     "adaptacao_local": {
+      "estado": "provisoria",
+      "nota": "Sardoura: confirmação local pendente; não generalizar os parâmetros herdados."
      }
     }
    }
@@ -21394,6 +22947,38 @@
       "estado": "provisoria",
       "nota": "Sem validação documental e observação datada na parcela de Santa Maria de Sardoura."
      }
+    },
+    "propagacao.estacas": {
+     "estado": "provisorio",
+     "data_revisao": "2026-12-18",
+     "alcance": {
+      "verificado": [],
+      "por_rever": [
+       "texto"
+      ]
+     },
+     "fontes": [],
+     "nota": "Método com parâmetros herdados sem validação documental individual de época e dificuldade. Não tomar os meses ou grau de facilidade como garantia.",
+     "adaptacao_local": {
+      "estado": "provisoria",
+      "nota": "Sardoura: confirmação local pendente; não generalizar os parâmetros herdados."
+     }
+    },
+    "propagacao.alporquia": {
+     "estado": "provisorio",
+     "data_revisao": "2026-12-18",
+     "alcance": {
+      "verificado": [],
+      "por_rever": [
+       "texto"
+      ]
+     },
+     "fontes": [],
+     "nota": "Método com parâmetros herdados sem validação documental individual de época e dificuldade. Não tomar os meses ou grau de facilidade como garantia.",
+     "adaptacao_local": {
+      "estado": "provisoria",
+      "nota": "Sardoura: confirmação local pendente; não generalizar os parâmetros herdados."
+     }
     }
    }
   },
@@ -21821,6 +23406,38 @@
       "estado": "provisoria",
       "nota": "Sem validação documental e observação datada na parcela de Santa Maria de Sardoura."
      }
+    },
+    "propagacao.sementeira": {
+     "estado": "provisorio",
+     "data_revisao": "2026-12-18",
+     "alcance": {
+      "verificado": [],
+      "por_rever": [
+       "texto"
+      ]
+     },
+     "fontes": [],
+     "nota": "Método com parâmetros herdados sem validação documental individual de época e dificuldade. Não tomar os meses ou grau de facilidade como garantia.",
+     "adaptacao_local": {
+      "estado": "provisoria",
+      "nota": "Sardoura: confirmação local pendente; não generalizar os parâmetros herdados."
+     }
+    },
+    "propagacao.alporquia": {
+     "estado": "provisorio",
+     "data_revisao": "2026-12-18",
+     "alcance": {
+      "verificado": [],
+      "por_rever": [
+       "texto"
+      ]
+     },
+     "fontes": [],
+     "nota": "Método com parâmetros herdados sem validação documental individual de época e dificuldade. Não tomar os meses ou grau de facilidade como garantia.",
+     "adaptacao_local": {
+      "estado": "provisoria",
+      "nota": "Sardoura: confirmação local pendente; não generalizar os parâmetros herdados."
+     }
     }
    }
   },
@@ -22193,6 +23810,54 @@
       "estado": "provisoria",
       "nota": "Sem validação documental e observação datada na parcela de Santa Maria de Sardoura."
      }
+    },
+    "propagacao.estacas": {
+     "estado": "provisorio",
+     "data_revisao": "2026-12-18",
+     "alcance": {
+      "verificado": [],
+      "por_rever": [
+       "texto"
+      ]
+     },
+     "fontes": [],
+     "nota": "Método com parâmetros herdados sem validação documental individual de época e dificuldade. Não tomar os meses ou grau de facilidade como garantia.",
+     "adaptacao_local": {
+      "estado": "provisoria",
+      "nota": "Sardoura: confirmação local pendente; não generalizar os parâmetros herdados."
+     }
+    },
+    "propagacao.sementeira": {
+     "estado": "provisorio",
+     "data_revisao": "2026-12-18",
+     "alcance": {
+      "verificado": [],
+      "por_rever": [
+       "texto"
+      ]
+     },
+     "fontes": [],
+     "nota": "Método com parâmetros herdados sem validação documental individual de época e dificuldade. Não tomar os meses ou grau de facilidade como garantia.",
+     "adaptacao_local": {
+      "estado": "provisoria",
+      "nota": "Sardoura: confirmação local pendente; não generalizar os parâmetros herdados."
+     }
+    },
+    "propagacao.alporquia": {
+     "estado": "provisorio",
+     "data_revisao": "2026-12-18",
+     "alcance": {
+      "verificado": [],
+      "por_rever": [
+       "texto"
+      ]
+     },
+     "fontes": [],
+     "nota": "Método com parâmetros herdados sem validação documental individual de época e dificuldade. Não tomar os meses ou grau de facilidade como garantia.",
+     "adaptacao_local": {
+      "estado": "provisoria",
+      "nota": "Sardoura: confirmação local pendente; não generalizar os parâmetros herdados."
+     }
     }
    },
    "notas": {}
@@ -22548,6 +24213,38 @@
      "adaptacao_local": {
       "estado": "provisoria",
       "nota": "Sem validação documental e observação datada na parcela de Santa Maria de Sardoura."
+     }
+    },
+    "propagacao.estacas": {
+     "estado": "provisorio",
+     "data_revisao": "2026-12-18",
+     "alcance": {
+      "verificado": [],
+      "por_rever": [
+       "texto"
+      ]
+     },
+     "fontes": [],
+     "nota": "Método com parâmetros herdados sem validação documental individual de época e dificuldade. Não tomar os meses ou grau de facilidade como garantia.",
+     "adaptacao_local": {
+      "estado": "provisoria",
+      "nota": "Sardoura: confirmação local pendente; não generalizar os parâmetros herdados."
+     }
+    },
+    "propagacao.alporquia": {
+     "estado": "provisorio",
+     "data_revisao": "2026-12-18",
+     "alcance": {
+      "verificado": [],
+      "por_rever": [
+       "texto"
+      ]
+     },
+     "fontes": [],
+     "nota": "Método com parâmetros herdados sem validação documental individual de época e dificuldade. Não tomar os meses ou grau de facilidade como garantia.",
+     "adaptacao_local": {
+      "estado": "provisoria",
+      "nota": "Sardoura: confirmação local pendente; não generalizar os parâmetros herdados."
      }
     }
    }
@@ -22935,6 +24632,54 @@
      "adaptacao_local": {
       "estado": "provisoria",
       "nota": "Sem validação documental e observação datada na parcela de Santa Maria de Sardoura."
+     }
+    },
+    "propagacao.estacas": {
+     "estado": "provisorio",
+     "data_revisao": "2026-12-18",
+     "alcance": {
+      "verificado": [],
+      "por_rever": [
+       "texto"
+      ]
+     },
+     "fontes": [],
+     "nota": "Método com parâmetros herdados sem validação documental individual de época e dificuldade. Não tomar os meses ou grau de facilidade como garantia.",
+     "adaptacao_local": {
+      "estado": "provisoria",
+      "nota": "Sardoura: confirmação local pendente; não generalizar os parâmetros herdados."
+     }
+    },
+    "propagacao.sementeira": {
+     "estado": "provisorio",
+     "data_revisao": "2026-12-18",
+     "alcance": {
+      "verificado": [],
+      "por_rever": [
+       "texto"
+      ]
+     },
+     "fontes": [],
+     "nota": "Método com parâmetros herdados sem validação documental individual de época e dificuldade. Não tomar os meses ou grau de facilidade como garantia.",
+     "adaptacao_local": {
+      "estado": "provisoria",
+      "nota": "Sardoura: confirmação local pendente; não generalizar os parâmetros herdados."
+     }
+    },
+    "propagacao.alporquia": {
+     "estado": "provisorio",
+     "data_revisao": "2026-12-18",
+     "alcance": {
+      "verificado": [],
+      "por_rever": [
+       "texto"
+      ]
+     },
+     "fontes": [],
+     "nota": "Método com parâmetros herdados sem validação documental individual de época e dificuldade. Não tomar os meses ou grau de facilidade como garantia.",
+     "adaptacao_local": {
+      "estado": "provisoria",
+      "nota": "Sardoura: confirmação local pendente; não generalizar os parâmetros herdados."
      }
     }
    }
@@ -23337,6 +25082,38 @@
      "adaptacao_local": {
       "estado": "provisoria",
       "nota": "Sem validação documental e observação datada na parcela de Santa Maria de Sardoura."
+     }
+    },
+    "propagacao.estacas": {
+     "estado": "provisorio",
+     "data_revisao": "2026-12-18",
+     "alcance": {
+      "verificado": [],
+      "por_rever": [
+       "texto"
+      ]
+     },
+     "fontes": [],
+     "nota": "Método com parâmetros herdados sem validação documental individual de época e dificuldade. Não tomar os meses ou grau de facilidade como garantia.",
+     "adaptacao_local": {
+      "estado": "provisoria",
+      "nota": "Sardoura: confirmação local pendente; não generalizar os parâmetros herdados."
+     }
+    },
+    "propagacao.alporquia": {
+     "estado": "provisorio",
+     "data_revisao": "2026-12-18",
+     "alcance": {
+      "verificado": [],
+      "por_rever": [
+       "texto"
+      ]
+     },
+     "fontes": [],
+     "nota": "Método com parâmetros herdados sem validação documental individual de época e dificuldade. Não tomar os meses ou grau de facilidade como garantia.",
+     "adaptacao_local": {
+      "estado": "provisoria",
+      "nota": "Sardoura: confirmação local pendente; não generalizar os parâmetros herdados."
      }
     }
    },
@@ -23770,6 +25547,38 @@
       "estado": "provisoria",
       "nota": "Sem validação documental e observação datada na parcela de Santa Maria de Sardoura."
      }
+    },
+    "propagacao.estacas": {
+     "estado": "provisorio",
+     "data_revisao": "2026-12-18",
+     "alcance": {
+      "verificado": [],
+      "por_rever": [
+       "texto"
+      ]
+     },
+     "fontes": [],
+     "nota": "Método com parâmetros herdados sem validação documental individual de época e dificuldade. Não tomar os meses ou grau de facilidade como garantia.",
+     "adaptacao_local": {
+      "estado": "provisoria",
+      "nota": "Sardoura: confirmação local pendente; não generalizar os parâmetros herdados."
+     }
+    },
+    "propagacao.alporquia": {
+     "estado": "provisorio",
+     "data_revisao": "2026-12-18",
+     "alcance": {
+      "verificado": [],
+      "por_rever": [
+       "texto"
+      ]
+     },
+     "fontes": [],
+     "nota": "Método com parâmetros herdados sem validação documental individual de época e dificuldade. Não tomar os meses ou grau de facilidade como garantia.",
+     "adaptacao_local": {
+      "estado": "provisoria",
+      "nota": "Sardoura: confirmação local pendente; não generalizar os parâmetros herdados."
+     }
     }
    }
   },
@@ -24178,6 +25987,51 @@
       "estado": "provisoria",
       "nota": "Sem validação documental e observação datada na parcela de Santa Maria de Sardoura."
      }
+    },
+    "propagacao.estacas": {
+     "estado": "provisorio",
+     "data_revisao": "2026-12-18",
+     "alcance": {
+      "verificado": [],
+      "por_rever": [
+       "texto"
+      ]
+     },
+     "fontes": [],
+     "nota": "Método com parâmetros herdados sem validação documental individual de época e dificuldade. Não tomar os meses ou grau de facilidade como garantia.",
+     "adaptacao_local": {
+      "estado": "provisoria",
+      "nota": "Sardoura: confirmação local pendente; não generalizar os parâmetros herdados."
+     }
+    },
+    "propagacao.alporquia": {
+     "estado": "parcial",
+     "data_revisao": "2026-12-18",
+     "alcance": {
+      "verificado": [
+       "tecnica"
+      ],
+      "por_rever": [
+       "meses",
+       "dificuldade"
+      ]
+     },
+     "fontes": [
+      {
+       "titulo": "RHS — Air layering of plants",
+       "url": "https://www.rhs.org.uk/propagation/air-layering-plants",
+       "seccao": "Suitable for...; Air layering is effective for Ficus, Acer, magnolias, hazel, camellias, Forsythia, jasmine and lilac",
+       "consultado": "2026-12-18",
+       "sustenta": [
+        "tecnica"
+       ]
+      }
+     ],
+     "nota": "A fonte documenta a técnica para o táxon ou grupo indicado, não valida dificuldade, meses exatos nem taxa de sucesso. A aplicação local permanece por confirmar.",
+     "adaptacao_local": {
+      "estado": "provisoria",
+      "nota": "Sardoura: confirmação local pendente; não generalizar os parâmetros herdados."
+     }
     }
    }
   },
@@ -24548,6 +26402,80 @@
      "adaptacao_local": {
       "estado": "provisoria",
       "nota": "Sem validação documental e observação datada na parcela de Santa Maria de Sardoura."
+     }
+    },
+    "propagacao.estacas": {
+     "estado": "parcial",
+     "data_revisao": "2026-12-18",
+     "alcance": {
+      "verificado": [
+       "tecnica"
+      ],
+      "por_rever": [
+       "meses",
+       "dificuldade"
+      ]
+     },
+     "fontes": [
+      {
+       "titulo": "RHS — Softwood cuttings",
+       "url": "https://www.rhs.org.uk/propagation/softwood-cuttings",
+       "seccao": "Suitable for... deciduous magnolias, some maples, Hydrangea, shrubs; not all taxa/cultivars independently checked",
+       "consultado": "2026-12-18",
+       "sustenta": [
+        "tecnica"
+       ]
+      }
+     ],
+     "nota": "A fonte documenta a técnica para o táxon ou grupo indicado, não valida dificuldade, meses exatos nem taxa de sucesso. A aplicação local permanece por confirmar.",
+     "adaptacao_local": {
+      "estado": "provisoria",
+      "nota": "Sardoura: confirmação local pendente; não generalizar os parâmetros herdados."
+     }
+    },
+    "propagacao.sementeira": {
+     "estado": "provisorio",
+     "data_revisao": "2026-12-18",
+     "alcance": {
+      "verificado": [],
+      "por_rever": [
+       "texto"
+      ]
+     },
+     "fontes": [],
+     "nota": "Método com parâmetros herdados sem validação documental individual de época e dificuldade. Não tomar os meses ou grau de facilidade como garantia.",
+     "adaptacao_local": {
+      "estado": "provisoria",
+      "nota": "Sardoura: confirmação local pendente; não generalizar os parâmetros herdados."
+     }
+    },
+    "propagacao.alporquia": {
+     "estado": "parcial",
+     "data_revisao": "2026-12-18",
+     "alcance": {
+      "verificado": [
+       "tecnica"
+      ],
+      "por_rever": [
+       "meses",
+       "dificuldade"
+      ]
+     },
+     "fontes": [
+      {
+       "titulo": "RHS — Air layering of plants",
+       "url": "https://www.rhs.org.uk/propagation/air-layering-plants",
+       "seccao": "Suitable for...; Air layering is effective for Ficus, Acer, magnolias, hazel, camellias, Forsythia, jasmine and lilac",
+       "consultado": "2026-12-18",
+       "sustenta": [
+        "tecnica"
+       ]
+      }
+     ],
+     "nota": "A fonte documenta a técnica para o táxon ou grupo indicado, não valida dificuldade, meses exatos nem taxa de sucesso. A aplicação local permanece por confirmar.",
+     "adaptacao_local": {
+      "estado": "provisoria",
+      "nota": "Sardoura: confirmação local pendente; não generalizar os parâmetros herdados."
      }
     }
    }
@@ -24936,6 +26864,38 @@
       "estado": "provisoria",
       "nota": "Sem validação documental e observação datada na parcela de Santa Maria de Sardoura."
      }
+    },
+    "propagacao.estacas": {
+     "estado": "provisorio",
+     "data_revisao": "2026-12-18",
+     "alcance": {
+      "verificado": [],
+      "por_rever": [
+       "texto"
+      ]
+     },
+     "fontes": [],
+     "nota": "Método com parâmetros herdados sem validação documental individual de época e dificuldade. Não tomar os meses ou grau de facilidade como garantia.",
+     "adaptacao_local": {
+      "estado": "provisoria",
+      "nota": "Sardoura: confirmação local pendente; não generalizar os parâmetros herdados."
+     }
+    },
+    "propagacao.alporquia": {
+     "estado": "provisorio",
+     "data_revisao": "2026-12-18",
+     "alcance": {
+      "verificado": [],
+      "por_rever": [
+       "texto"
+      ]
+     },
+     "fontes": [],
+     "nota": "Método com parâmetros herdados sem validação documental individual de época e dificuldade. Não tomar os meses ou grau de facilidade como garantia.",
+     "adaptacao_local": {
+      "estado": "provisoria",
+      "nota": "Sardoura: confirmação local pendente; não generalizar os parâmetros herdados."
+     }
     }
    }
   },
@@ -25309,6 +27269,54 @@
      "adaptacao_local": {
       "estado": "provisoria",
       "nota": "Sem validação documental e observação datada na parcela de Santa Maria de Sardoura."
+     }
+    },
+    "propagacao.estacas": {
+     "estado": "provisorio",
+     "data_revisao": "2026-12-18",
+     "alcance": {
+      "verificado": [],
+      "por_rever": [
+       "texto"
+      ]
+     },
+     "fontes": [],
+     "nota": "Método com parâmetros herdados sem validação documental individual de época e dificuldade. Não tomar os meses ou grau de facilidade como garantia.",
+     "adaptacao_local": {
+      "estado": "provisoria",
+      "nota": "Sardoura: confirmação local pendente; não generalizar os parâmetros herdados."
+     }
+    },
+    "propagacao.sementeira": {
+     "estado": "provisorio",
+     "data_revisao": "2026-12-18",
+     "alcance": {
+      "verificado": [],
+      "por_rever": [
+       "texto"
+      ]
+     },
+     "fontes": [],
+     "nota": "Método com parâmetros herdados sem validação documental individual de época e dificuldade. Não tomar os meses ou grau de facilidade como garantia.",
+     "adaptacao_local": {
+      "estado": "provisoria",
+      "nota": "Sardoura: confirmação local pendente; não generalizar os parâmetros herdados."
+     }
+    },
+    "propagacao.alporquia": {
+     "estado": "provisorio",
+     "data_revisao": "2026-12-18",
+     "alcance": {
+      "verificado": [],
+      "por_rever": [
+       "texto"
+      ]
+     },
+     "fontes": [],
+     "nota": "Método com parâmetros herdados sem validação documental individual de época e dificuldade. Não tomar os meses ou grau de facilidade como garantia.",
+     "adaptacao_local": {
+      "estado": "provisoria",
+      "nota": "Sardoura: confirmação local pendente; não generalizar os parâmetros herdados."
      }
     }
    }
@@ -25719,6 +27727,54 @@
      "adaptacao_local": {
       "estado": "provisoria",
       "nota": "Sem validação documental e observação datada na parcela de Santa Maria de Sardoura."
+     }
+    },
+    "legal": {
+     "estado": "provisorio",
+     "data_revisao": "2026-12-18",
+     "alcance": {
+      "verificado": [],
+      "por_rever": [
+       "texto"
+      ]
+     },
+     "fontes": [],
+     "nota": "Aviso legal existente ainda sem reconfirmação em fonte normativa atual. Antes de intervir, consultar a legislação aplicável e as entidades competentes.",
+     "adaptacao_local": {
+      "estado": "provisoria",
+      "nota": "Sardoura: confirmação local pendente; não generalizar os parâmetros herdados."
+     }
+    },
+    "propagacao.estacas": {
+     "estado": "suspenso",
+     "data_revisao": "2026-12-18",
+     "alcance": {
+      "verificado": [],
+      "por_rever": [
+       "texto"
+      ]
+     },
+     "fontes": [],
+     "nota": "O método está desativado nesta Agenda (dificuldade 4 e sem meses). Não equivale a impossibilidade botânica nem a proibição; rever antes de o recomendar.",
+     "adaptacao_local": {
+      "estado": "provisoria",
+      "nota": "Sardoura: confirmação local pendente; não generalizar os parâmetros herdados."
+     }
+    },
+    "propagacao.alporquia": {
+     "estado": "suspenso",
+     "data_revisao": "2026-12-18",
+     "alcance": {
+      "verificado": [],
+      "por_rever": [
+       "texto"
+      ]
+     },
+     "fontes": [],
+     "nota": "O método está desativado nesta Agenda (dificuldade 4 e sem meses). Não equivale a impossibilidade botânica nem a proibição; rever antes de o recomendar.",
+     "adaptacao_local": {
+      "estado": "provisoria",
+      "nota": "Sardoura: confirmação local pendente; não generalizar os parâmetros herdados."
      }
     }
    }
@@ -26163,6 +28219,22 @@
       "estado": "provisoria",
       "nota": "Sem validação documental e observação datada na parcela de Santa Maria de Sardoura."
      }
+    },
+    "propagacao.alporquia": {
+     "estado": "provisorio",
+     "data_revisao": "2026-12-18",
+     "alcance": {
+      "verificado": [],
+      "por_rever": [
+       "texto"
+      ]
+     },
+     "fontes": [],
+     "nota": "Método com parâmetros herdados sem validação documental individual de época e dificuldade. Não tomar os meses ou grau de facilidade como garantia.",
+     "adaptacao_local": {
+      "estado": "provisoria",
+      "nota": "Sardoura: confirmação local pendente; não generalizar os parâmetros herdados."
+     }
     }
    }
   },
@@ -26524,6 +28596,38 @@
       "estado": "provisoria",
       "nota": "Sem validação documental e observação datada na parcela de Santa Maria de Sardoura."
      }
+    },
+    "propagacao.sementeira": {
+     "estado": "provisorio",
+     "data_revisao": "2026-12-18",
+     "alcance": {
+      "verificado": [],
+      "por_rever": [
+       "texto"
+      ]
+     },
+     "fontes": [],
+     "nota": "Método com parâmetros herdados sem validação documental individual de época e dificuldade. Não tomar os meses ou grau de facilidade como garantia.",
+     "adaptacao_local": {
+      "estado": "provisoria",
+      "nota": "Sardoura: confirmação local pendente; não generalizar os parâmetros herdados."
+     }
+    },
+    "propagacao.alporquia": {
+     "estado": "provisorio",
+     "data_revisao": "2026-12-18",
+     "alcance": {
+      "verificado": [],
+      "por_rever": [
+       "texto"
+      ]
+     },
+     "fontes": [],
+     "nota": "Método com parâmetros herdados sem validação documental individual de época e dificuldade. Não tomar os meses ou grau de facilidade como garantia.",
+     "adaptacao_local": {
+      "estado": "provisoria",
+      "nota": "Sardoura: confirmação local pendente; não generalizar os parâmetros herdados."
+     }
     }
    }
   },
@@ -26865,6 +28969,54 @@
       }
      ],
      "nota": "Estatuto ao nível da espécie na Flora-On; não prova identidade nem proveniência de exemplares cultivados."
+    },
+    "propagacao.estacas": {
+     "estado": "provisorio",
+     "data_revisao": "2026-12-18",
+     "alcance": {
+      "verificado": [],
+      "por_rever": [
+       "texto"
+      ]
+     },
+     "fontes": [],
+     "nota": "Método com parâmetros herdados sem validação documental individual de época e dificuldade. Não tomar os meses ou grau de facilidade como garantia.",
+     "adaptacao_local": {
+      "estado": "provisoria",
+      "nota": "Sardoura: confirmação local pendente; não generalizar os parâmetros herdados."
+     }
+    },
+    "propagacao.sementeira": {
+     "estado": "provisorio",
+     "data_revisao": "2026-12-18",
+     "alcance": {
+      "verificado": [],
+      "por_rever": [
+       "texto"
+      ]
+     },
+     "fontes": [],
+     "nota": "Método com parâmetros herdados sem validação documental individual de época e dificuldade. Não tomar os meses ou grau de facilidade como garantia.",
+     "adaptacao_local": {
+      "estado": "provisoria",
+      "nota": "Sardoura: confirmação local pendente; não generalizar os parâmetros herdados."
+     }
+    },
+    "propagacao.alporquia": {
+     "estado": "provisorio",
+     "data_revisao": "2026-12-18",
+     "alcance": {
+      "verificado": [],
+      "por_rever": [
+       "texto"
+      ]
+     },
+     "fontes": [],
+     "nota": "Método com parâmetros herdados sem validação documental individual de época e dificuldade. Não tomar os meses ou grau de facilidade como garantia.",
+     "adaptacao_local": {
+      "estado": "provisoria",
+      "nota": "Sardoura: confirmação local pendente; não generalizar os parâmetros herdados."
+     }
     }
    },
    "notas": {
@@ -27268,6 +29420,70 @@
       "estado": "provisoria",
       "nota": "Sem validação documental e observação datada na parcela de Santa Maria de Sardoura."
      }
+    },
+    "legal": {
+     "estado": "provisorio",
+     "data_revisao": "2026-12-18",
+     "alcance": {
+      "verificado": [],
+      "por_rever": [
+       "texto"
+      ]
+     },
+     "fontes": [],
+     "nota": "Aviso legal existente ainda sem reconfirmação em fonte normativa atual. Antes de intervir, consultar a legislação aplicável e as entidades competentes.",
+     "adaptacao_local": {
+      "estado": "provisoria",
+      "nota": "Sardoura: confirmação local pendente; não generalizar os parâmetros herdados."
+     }
+    },
+    "propagacao.estacas": {
+     "estado": "suspenso",
+     "data_revisao": "2026-12-18",
+     "alcance": {
+      "verificado": [],
+      "por_rever": [
+       "texto"
+      ]
+     },
+     "fontes": [],
+     "nota": "O método está desativado nesta Agenda (dificuldade 4 e sem meses). Não equivale a impossibilidade botânica nem a proibição; rever antes de o recomendar.",
+     "adaptacao_local": {
+      "estado": "provisoria",
+      "nota": "Sardoura: confirmação local pendente; não generalizar os parâmetros herdados."
+     }
+    },
+    "propagacao.sementeira": {
+     "estado": "provisorio",
+     "data_revisao": "2026-12-18",
+     "alcance": {
+      "verificado": [],
+      "por_rever": [
+       "texto"
+      ]
+     },
+     "fontes": [],
+     "nota": "Método com parâmetros herdados sem validação documental individual de época e dificuldade. Não tomar os meses ou grau de facilidade como garantia.",
+     "adaptacao_local": {
+      "estado": "provisoria",
+      "nota": "Sardoura: confirmação local pendente; não generalizar os parâmetros herdados."
+     }
+    },
+    "propagacao.alporquia": {
+     "estado": "suspenso",
+     "data_revisao": "2026-12-18",
+     "alcance": {
+      "verificado": [],
+      "por_rever": [
+       "texto"
+      ]
+     },
+     "fontes": [],
+     "nota": "O método está desativado nesta Agenda (dificuldade 4 e sem meses). Não equivale a impossibilidade botânica nem a proibição; rever antes de o recomendar.",
+     "adaptacao_local": {
+      "estado": "provisoria",
+      "nota": "Sardoura: confirmação local pendente; não generalizar os parâmetros herdados."
+     }
     }
    },
    "notas": {
@@ -27641,6 +29857,54 @@
      "adaptacao_local": {
       "estado": "provisoria",
       "nota": "Sem validação documental e observação datada na parcela de Santa Maria de Sardoura."
+     }
+    },
+    "propagacao.estacas": {
+     "estado": "provisorio",
+     "data_revisao": "2026-12-18",
+     "alcance": {
+      "verificado": [],
+      "por_rever": [
+       "texto"
+      ]
+     },
+     "fontes": [],
+     "nota": "Método com parâmetros herdados sem validação documental individual de época e dificuldade. Não tomar os meses ou grau de facilidade como garantia.",
+     "adaptacao_local": {
+      "estado": "provisoria",
+      "nota": "Sardoura: confirmação local pendente; não generalizar os parâmetros herdados."
+     }
+    },
+    "propagacao.sementeira": {
+     "estado": "provisorio",
+     "data_revisao": "2026-12-18",
+     "alcance": {
+      "verificado": [],
+      "por_rever": [
+       "texto"
+      ]
+     },
+     "fontes": [],
+     "nota": "Método com parâmetros herdados sem validação documental individual de época e dificuldade. Não tomar os meses ou grau de facilidade como garantia.",
+     "adaptacao_local": {
+      "estado": "provisoria",
+      "nota": "Sardoura: confirmação local pendente; não generalizar os parâmetros herdados."
+     }
+    },
+    "propagacao.alporquia": {
+     "estado": "provisorio",
+     "data_revisao": "2026-12-18",
+     "alcance": {
+      "verificado": [],
+      "por_rever": [
+       "texto"
+      ]
+     },
+     "fontes": [],
+     "nota": "Método com parâmetros herdados sem validação documental individual de época e dificuldade. Não tomar os meses ou grau de facilidade como garantia.",
+     "adaptacao_local": {
+      "estado": "provisoria",
+      "nota": "Sardoura: confirmação local pendente; não generalizar os parâmetros herdados."
      }
     }
    }
@@ -28055,6 +30319,54 @@
       "estado": "provisoria",
       "nota": "Sem validação documental e observação datada na parcela de Santa Maria de Sardoura."
      }
+    },
+    "propagacao.estacas": {
+     "estado": "provisorio",
+     "data_revisao": "2026-12-18",
+     "alcance": {
+      "verificado": [],
+      "por_rever": [
+       "texto"
+      ]
+     },
+     "fontes": [],
+     "nota": "Método com parâmetros herdados sem validação documental individual de época e dificuldade. Não tomar os meses ou grau de facilidade como garantia.",
+     "adaptacao_local": {
+      "estado": "provisoria",
+      "nota": "Sardoura: confirmação local pendente; não generalizar os parâmetros herdados."
+     }
+    },
+    "propagacao.sementeira": {
+     "estado": "provisorio",
+     "data_revisao": "2026-12-18",
+     "alcance": {
+      "verificado": [],
+      "por_rever": [
+       "texto"
+      ]
+     },
+     "fontes": [],
+     "nota": "Método com parâmetros herdados sem validação documental individual de época e dificuldade. Não tomar os meses ou grau de facilidade como garantia.",
+     "adaptacao_local": {
+      "estado": "provisoria",
+      "nota": "Sardoura: confirmação local pendente; não generalizar os parâmetros herdados."
+     }
+    },
+    "propagacao.alporquia": {
+     "estado": "provisorio",
+     "data_revisao": "2026-12-18",
+     "alcance": {
+      "verificado": [],
+      "por_rever": [
+       "texto"
+      ]
+     },
+     "fontes": [],
+     "nota": "Método com parâmetros herdados sem validação documental individual de época e dificuldade. Não tomar os meses ou grau de facilidade como garantia.",
+     "adaptacao_local": {
+      "estado": "provisoria",
+      "nota": "Sardoura: confirmação local pendente; não generalizar os parâmetros herdados."
+     }
     }
    }
   },
@@ -28451,6 +30763,38 @@
      "adaptacao_local": {
       "estado": "provisoria",
       "nota": "Sem validação documental e observação datada na parcela de Santa Maria de Sardoura."
+     }
+    },
+    "propagacao.estacas": {
+     "estado": "provisorio",
+     "data_revisao": "2026-12-18",
+     "alcance": {
+      "verificado": [],
+      "por_rever": [
+       "texto"
+      ]
+     },
+     "fontes": [],
+     "nota": "Método com parâmetros herdados sem validação documental individual de época e dificuldade. Não tomar os meses ou grau de facilidade como garantia.",
+     "adaptacao_local": {
+      "estado": "provisoria",
+      "nota": "Sardoura: confirmação local pendente; não generalizar os parâmetros herdados."
+     }
+    },
+    "propagacao.alporquia": {
+     "estado": "provisorio",
+     "data_revisao": "2026-12-18",
+     "alcance": {
+      "verificado": [],
+      "por_rever": [
+       "texto"
+      ]
+     },
+     "fontes": [],
+     "nota": "Método com parâmetros herdados sem validação documental individual de época e dificuldade. Não tomar os meses ou grau de facilidade como garantia.",
+     "adaptacao_local": {
+      "estado": "provisoria",
+      "nota": "Sardoura: confirmação local pendente; não generalizar os parâmetros herdados."
      }
     }
    }
@@ -29257,6 +31601,54 @@
       "estado": "provisoria",
       "nota": "Sem validação documental e observação datada na parcela de Santa Maria de Sardoura."
      }
+    },
+    "propagacao.estacas": {
+     "estado": "provisorio",
+     "data_revisao": "2026-12-18",
+     "alcance": {
+      "verificado": [],
+      "por_rever": [
+       "texto"
+      ]
+     },
+     "fontes": [],
+     "nota": "Método com parâmetros herdados sem validação documental individual de época e dificuldade. Não tomar os meses ou grau de facilidade como garantia.",
+     "adaptacao_local": {
+      "estado": "provisoria",
+      "nota": "Sardoura: confirmação local pendente; não generalizar os parâmetros herdados."
+     }
+    },
+    "propagacao.sementeira": {
+     "estado": "provisorio",
+     "data_revisao": "2026-12-18",
+     "alcance": {
+      "verificado": [],
+      "por_rever": [
+       "texto"
+      ]
+     },
+     "fontes": [],
+     "nota": "Método com parâmetros herdados sem validação documental individual de época e dificuldade. Não tomar os meses ou grau de facilidade como garantia.",
+     "adaptacao_local": {
+      "estado": "provisoria",
+      "nota": "Sardoura: confirmação local pendente; não generalizar os parâmetros herdados."
+     }
+    },
+    "propagacao.alporquia": {
+     "estado": "provisorio",
+     "data_revisao": "2026-12-18",
+     "alcance": {
+      "verificado": [],
+      "por_rever": [
+       "texto"
+      ]
+     },
+     "fontes": [],
+     "nota": "Método com parâmetros herdados sem validação documental individual de época e dificuldade. Não tomar os meses ou grau de facilidade como garantia.",
+     "adaptacao_local": {
+      "estado": "provisoria",
+      "nota": "Sardoura: confirmação local pendente; não generalizar os parâmetros herdados."
+     }
     }
    }
   },
@@ -29675,6 +32067,38 @@
       "estado": "provisoria",
       "nota": "Sem validação documental e observação datada na parcela de Santa Maria de Sardoura."
      }
+    },
+    "propagacao.estacas": {
+     "estado": "provisorio",
+     "data_revisao": "2026-12-18",
+     "alcance": {
+      "verificado": [],
+      "por_rever": [
+       "texto"
+      ]
+     },
+     "fontes": [],
+     "nota": "Método com parâmetros herdados sem validação documental individual de época e dificuldade. Não tomar os meses ou grau de facilidade como garantia.",
+     "adaptacao_local": {
+      "estado": "provisoria",
+      "nota": "Sardoura: confirmação local pendente; não generalizar os parâmetros herdados."
+     }
+    },
+    "propagacao.alporquia": {
+     "estado": "provisorio",
+     "data_revisao": "2026-12-18",
+     "alcance": {
+      "verificado": [],
+      "por_rever": [
+       "texto"
+      ]
+     },
+     "fontes": [],
+     "nota": "Método com parâmetros herdados sem validação documental individual de época e dificuldade. Não tomar os meses ou grau de facilidade como garantia.",
+     "adaptacao_local": {
+      "estado": "provisoria",
+      "nota": "Sardoura: confirmação local pendente; não generalizar os parâmetros herdados."
+     }
     }
    }
   },
@@ -30089,6 +32513,54 @@
       "estado": "provisoria",
       "nota": "Sem validação documental e observação datada na parcela de Santa Maria de Sardoura."
      }
+    },
+    "legal": {
+     "estado": "provisorio",
+     "data_revisao": "2026-12-18",
+     "alcance": {
+      "verificado": [],
+      "por_rever": [
+       "texto"
+      ]
+     },
+     "fontes": [],
+     "nota": "Aviso legal existente ainda sem reconfirmação em fonte normativa atual. Antes de intervir, consultar a legislação aplicável e as entidades competentes.",
+     "adaptacao_local": {
+      "estado": "provisoria",
+      "nota": "Sardoura: confirmação local pendente; não generalizar os parâmetros herdados."
+     }
+    },
+    "propagacao.estacas": {
+     "estado": "provisorio",
+     "data_revisao": "2026-12-18",
+     "alcance": {
+      "verificado": [],
+      "por_rever": [
+       "texto"
+      ]
+     },
+     "fontes": [],
+     "nota": "Método com parâmetros herdados sem validação documental individual de época e dificuldade. Não tomar os meses ou grau de facilidade como garantia.",
+     "adaptacao_local": {
+      "estado": "provisoria",
+      "nota": "Sardoura: confirmação local pendente; não generalizar os parâmetros herdados."
+     }
+    },
+    "propagacao.alporquia": {
+     "estado": "provisorio",
+     "data_revisao": "2026-12-18",
+     "alcance": {
+      "verificado": [],
+      "por_rever": [
+       "texto"
+      ]
+     },
+     "fontes": [],
+     "nota": "Método com parâmetros herdados sem validação documental individual de época e dificuldade. Não tomar os meses ou grau de facilidade como garantia.",
+     "adaptacao_local": {
+      "estado": "provisoria",
+      "nota": "Sardoura: confirmação local pendente; não generalizar os parâmetros herdados."
+     }
     }
    },
    "notas": {
@@ -30494,6 +32966,38 @@
       "estado": "provisoria",
       "nota": "Sem validação documental e observação datada na parcela de Santa Maria de Sardoura."
      }
+    },
+    "propagacao.estacas": {
+     "estado": "provisorio",
+     "data_revisao": "2026-12-18",
+     "alcance": {
+      "verificado": [],
+      "por_rever": [
+       "texto"
+      ]
+     },
+     "fontes": [],
+     "nota": "Método com parâmetros herdados sem validação documental individual de época e dificuldade. Não tomar os meses ou grau de facilidade como garantia.",
+     "adaptacao_local": {
+      "estado": "provisoria",
+      "nota": "Sardoura: confirmação local pendente; não generalizar os parâmetros herdados."
+     }
+    },
+    "propagacao.alporquia": {
+     "estado": "provisorio",
+     "data_revisao": "2026-12-18",
+     "alcance": {
+      "verificado": [],
+      "por_rever": [
+       "texto"
+      ]
+     },
+     "fontes": [],
+     "nota": "Método com parâmetros herdados sem validação documental individual de época e dificuldade. Não tomar os meses ou grau de facilidade como garantia.",
+     "adaptacao_local": {
+      "estado": "provisoria",
+      "nota": "Sardoura: confirmação local pendente; não generalizar os parâmetros herdados."
+     }
     }
    }
   },
@@ -30833,6 +33337,54 @@
      "adaptacao_local": {
       "estado": "provisoria",
       "nota": "Sem validação documental e observação datada na parcela de Santa Maria de Sardoura."
+     }
+    },
+    "propagacao.estacas": {
+     "estado": "provisorio",
+     "data_revisao": "2026-12-18",
+     "alcance": {
+      "verificado": [],
+      "por_rever": [
+       "texto"
+      ]
+     },
+     "fontes": [],
+     "nota": "Método com parâmetros herdados sem validação documental individual de época e dificuldade. Não tomar os meses ou grau de facilidade como garantia.",
+     "adaptacao_local": {
+      "estado": "provisoria",
+      "nota": "Sardoura: confirmação local pendente; não generalizar os parâmetros herdados."
+     }
+    },
+    "propagacao.sementeira": {
+     "estado": "provisorio",
+     "data_revisao": "2026-12-18",
+     "alcance": {
+      "verificado": [],
+      "por_rever": [
+       "texto"
+      ]
+     },
+     "fontes": [],
+     "nota": "Método com parâmetros herdados sem validação documental individual de época e dificuldade. Não tomar os meses ou grau de facilidade como garantia.",
+     "adaptacao_local": {
+      "estado": "provisoria",
+      "nota": "Sardoura: confirmação local pendente; não generalizar os parâmetros herdados."
+     }
+    },
+    "propagacao.alporquia": {
+     "estado": "provisorio",
+     "data_revisao": "2026-12-18",
+     "alcance": {
+      "verificado": [],
+      "por_rever": [
+       "texto"
+      ]
+     },
+     "fontes": [],
+     "nota": "Método com parâmetros herdados sem validação documental individual de época e dificuldade. Não tomar os meses ou grau de facilidade como garantia.",
+     "adaptacao_local": {
+      "estado": "provisoria",
+      "nota": "Sardoura: confirmação local pendente; não generalizar os parâmetros herdados."
      }
     }
    }
@@ -31209,6 +33761,67 @@
       "estado": "provisoria",
       "nota": "Sem validação documental e observação datada na parcela de Santa Maria de Sardoura."
      }
+    },
+    "propagacao.estacas": {
+     "estado": "provisorio",
+     "data_revisao": "2026-12-18",
+     "alcance": {
+      "verificado": [],
+      "por_rever": [
+       "texto"
+      ]
+     },
+     "fontes": [],
+     "nota": "Método com parâmetros herdados sem validação documental individual de época e dificuldade. Não tomar os meses ou grau de facilidade como garantia.",
+     "adaptacao_local": {
+      "estado": "provisoria",
+      "nota": "Sardoura: confirmação local pendente; não generalizar os parâmetros herdados."
+     }
+    },
+    "propagacao.sementeira": {
+     "estado": "provisorio",
+     "data_revisao": "2026-12-18",
+     "alcance": {
+      "verificado": [],
+      "por_rever": [
+       "texto"
+      ]
+     },
+     "fontes": [],
+     "nota": "Método com parâmetros herdados sem validação documental individual de época e dificuldade. Não tomar os meses ou grau de facilidade como garantia.",
+     "adaptacao_local": {
+      "estado": "provisoria",
+      "nota": "Sardoura: confirmação local pendente; não generalizar os parâmetros herdados."
+     }
+    },
+    "propagacao.alporquia": {
+     "estado": "parcial",
+     "data_revisao": "2026-12-18",
+     "alcance": {
+      "verificado": [
+       "tecnica"
+      ],
+      "por_rever": [
+       "meses",
+       "dificuldade"
+      ]
+     },
+     "fontes": [
+      {
+       "titulo": "RHS — Air layering of plants",
+       "url": "https://www.rhs.org.uk/propagation/air-layering-plants",
+       "seccao": "Suitable for...; Air layering is effective for Ficus, Acer, magnolias, hazel, camellias, Forsythia, jasmine and lilac",
+       "consultado": "2026-12-18",
+       "sustenta": [
+        "tecnica"
+       ]
+      }
+     ],
+     "nota": "A fonte documenta a técnica para o táxon ou grupo indicado, não valida dificuldade, meses exatos nem taxa de sucesso. A aplicação local permanece por confirmar.",
+     "adaptacao_local": {
+      "estado": "provisoria",
+      "nota": "Sardoura: confirmação local pendente; não generalizar os parâmetros herdados."
+     }
     }
    }
   },
@@ -31584,6 +34197,22 @@
       "estado": "provisoria",
       "nota": "Sem validação documental e observação datada na parcela de Santa Maria de Sardoura."
      }
+    },
+    "divisao": {
+     "estado": "provisorio",
+     "data_revisao": "2026-12-18",
+     "alcance": {
+      "verificado": [],
+      "por_rever": [
+       "texto"
+      ]
+     },
+     "fontes": [],
+     "nota": "Campo presente sem registo documental suficiente; não considerar validado ou não aplicável por ausência de fonte.",
+     "adaptacao_local": {
+      "estado": "provisoria",
+      "nota": "Sardoura: confirmação local pendente; não generalizar os parâmetros herdados."
+     }
     }
    },
    "notas": {
@@ -31910,6 +34539,54 @@
      "adaptacao_local": {
       "estado": "provisoria",
       "nota": "Sem validação documental e observação datada na parcela de Santa Maria de Sardoura."
+     }
+    },
+    "propagacao.estacas": {
+     "estado": "provisorio",
+     "data_revisao": "2026-12-18",
+     "alcance": {
+      "verificado": [],
+      "por_rever": [
+       "texto"
+      ]
+     },
+     "fontes": [],
+     "nota": "Método com parâmetros herdados sem validação documental individual de época e dificuldade. Não tomar os meses ou grau de facilidade como garantia.",
+     "adaptacao_local": {
+      "estado": "provisoria",
+      "nota": "Sardoura: confirmação local pendente; não generalizar os parâmetros herdados."
+     }
+    },
+    "propagacao.sementeira": {
+     "estado": "provisorio",
+     "data_revisao": "2026-12-18",
+     "alcance": {
+      "verificado": [],
+      "por_rever": [
+       "texto"
+      ]
+     },
+     "fontes": [],
+     "nota": "Método com parâmetros herdados sem validação documental individual de época e dificuldade. Não tomar os meses ou grau de facilidade como garantia.",
+     "adaptacao_local": {
+      "estado": "provisoria",
+      "nota": "Sardoura: confirmação local pendente; não generalizar os parâmetros herdados."
+     }
+    },
+    "propagacao.alporquia": {
+     "estado": "provisorio",
+     "data_revisao": "2026-12-18",
+     "alcance": {
+      "verificado": [],
+      "por_rever": [
+       "texto"
+      ]
+     },
+     "fontes": [],
+     "nota": "Método com parâmetros herdados sem validação documental individual de época e dificuldade. Não tomar os meses ou grau de facilidade como garantia.",
+     "adaptacao_local": {
+      "estado": "provisoria",
+      "nota": "Sardoura: confirmação local pendente; não generalizar os parâmetros herdados."
      }
     }
    }
@@ -32359,6 +35036,35 @@
       "estado": "provisoria",
       "nota": "Sem validação documental e observação datada na parcela de Santa Maria de Sardoura."
      }
+    },
+    "propagacao.alporquia": {
+     "estado": "parcial",
+     "data_revisao": "2026-12-18",
+     "alcance": {
+      "verificado": [
+       "tecnica"
+      ],
+      "por_rever": [
+       "meses",
+       "dificuldade"
+      ]
+     },
+     "fontes": [
+      {
+       "titulo": "RHS — Air layering of plants",
+       "url": "https://www.rhs.org.uk/propagation/air-layering-plants",
+       "seccao": "Suitable for...; Air layering is effective for Ficus, Acer, magnolias, hazel, camellias, Forsythia, jasmine and lilac",
+       "consultado": "2026-12-18",
+       "sustenta": [
+        "tecnica"
+       ]
+      }
+     ],
+     "nota": "A fonte documenta a técnica para o táxon ou grupo indicado, não valida dificuldade, meses exatos nem taxa de sucesso. A aplicação local permanece por confirmar.",
+     "adaptacao_local": {
+      "estado": "provisoria",
+      "nota": "Sardoura: confirmação local pendente; não generalizar os parâmetros herdados."
+     }
     }
    }
   },
@@ -32713,6 +35419,54 @@
      "adaptacao_local": {
       "estado": "provisoria",
       "nota": "Sem validação documental e observação datada na parcela de Santa Maria de Sardoura."
+     }
+    },
+    "propagacao.estacas": {
+     "estado": "provisorio",
+     "data_revisao": "2026-12-18",
+     "alcance": {
+      "verificado": [],
+      "por_rever": [
+       "texto"
+      ]
+     },
+     "fontes": [],
+     "nota": "Método com parâmetros herdados sem validação documental individual de época e dificuldade. Não tomar os meses ou grau de facilidade como garantia.",
+     "adaptacao_local": {
+      "estado": "provisoria",
+      "nota": "Sardoura: confirmação local pendente; não generalizar os parâmetros herdados."
+     }
+    },
+    "propagacao.sementeira": {
+     "estado": "provisorio",
+     "data_revisao": "2026-12-18",
+     "alcance": {
+      "verificado": [],
+      "por_rever": [
+       "texto"
+      ]
+     },
+     "fontes": [],
+     "nota": "Método com parâmetros herdados sem validação documental individual de época e dificuldade. Não tomar os meses ou grau de facilidade como garantia.",
+     "adaptacao_local": {
+      "estado": "provisoria",
+      "nota": "Sardoura: confirmação local pendente; não generalizar os parâmetros herdados."
+     }
+    },
+    "propagacao.alporquia": {
+     "estado": "provisorio",
+     "data_revisao": "2026-12-18",
+     "alcance": {
+      "verificado": [],
+      "por_rever": [
+       "texto"
+      ]
+     },
+     "fontes": [],
+     "nota": "Método com parâmetros herdados sem validação documental individual de época e dificuldade. Não tomar os meses ou grau de facilidade como garantia.",
+     "adaptacao_local": {
+      "estado": "provisoria",
+      "nota": "Sardoura: confirmação local pendente; não generalizar os parâmetros herdados."
      }
     }
    }
@@ -33125,6 +35879,22 @@
      "adaptacao_local": {
       "estado": "provisoria",
       "nota": "Sem validação documental e observação datada na parcela de Santa Maria de Sardoura."
+     }
+    },
+    "propagacao.alporquia": {
+     "estado": "provisorio",
+     "data_revisao": "2026-12-18",
+     "alcance": {
+      "verificado": [],
+      "por_rever": [
+       "texto"
+      ]
+     },
+     "fontes": [],
+     "nota": "Método com parâmetros herdados sem validação documental individual de época e dificuldade. Não tomar os meses ou grau de facilidade como garantia.",
+     "adaptacao_local": {
+      "estado": "provisoria",
+      "nota": "Sardoura: confirmação local pendente; não generalizar os parâmetros herdados."
      }
     }
    },
@@ -33601,6 +36371,22 @@
       "estado": "provisoria",
       "nota": "Sem validação documental e observação datada na parcela de Santa Maria de Sardoura."
      }
+    },
+    "divisao": {
+     "estado": "provisorio",
+     "data_revisao": "2026-12-18",
+     "alcance": {
+      "verificado": [],
+      "por_rever": [
+       "texto"
+      ]
+     },
+     "fontes": [],
+     "nota": "Campo presente sem registo documental suficiente; não considerar validado ou não aplicável por ausência de fonte.",
+     "adaptacao_local": {
+      "estado": "provisoria",
+      "nota": "Sardoura: confirmação local pendente; não generalizar os parâmetros herdados."
+     }
     }
    }
   },
@@ -33973,6 +36759,54 @@
      "adaptacao_local": {
       "estado": "provisoria",
       "nota": "Sem validação documental e observação datada na parcela de Santa Maria de Sardoura."
+     }
+    },
+    "propagacao.estacas": {
+     "estado": "provisorio",
+     "data_revisao": "2026-12-18",
+     "alcance": {
+      "verificado": [],
+      "por_rever": [
+       "texto"
+      ]
+     },
+     "fontes": [],
+     "nota": "Método com parâmetros herdados sem validação documental individual de época e dificuldade. Não tomar os meses ou grau de facilidade como garantia.",
+     "adaptacao_local": {
+      "estado": "provisoria",
+      "nota": "Sardoura: confirmação local pendente; não generalizar os parâmetros herdados."
+     }
+    },
+    "propagacao.sementeira": {
+     "estado": "provisorio",
+     "data_revisao": "2026-12-18",
+     "alcance": {
+      "verificado": [],
+      "por_rever": [
+       "texto"
+      ]
+     },
+     "fontes": [],
+     "nota": "Método com parâmetros herdados sem validação documental individual de época e dificuldade. Não tomar os meses ou grau de facilidade como garantia.",
+     "adaptacao_local": {
+      "estado": "provisoria",
+      "nota": "Sardoura: confirmação local pendente; não generalizar os parâmetros herdados."
+     }
+    },
+    "propagacao.alporquia": {
+     "estado": "provisorio",
+     "data_revisao": "2026-12-18",
+     "alcance": {
+      "verificado": [],
+      "por_rever": [
+       "texto"
+      ]
+     },
+     "fontes": [],
+     "nota": "Método com parâmetros herdados sem validação documental individual de época e dificuldade. Não tomar os meses ou grau de facilidade como garantia.",
+     "adaptacao_local": {
+      "estado": "provisoria",
+      "nota": "Sardoura: confirmação local pendente; não generalizar os parâmetros herdados."
      }
     }
    },
@@ -34403,6 +37237,38 @@
      "adaptacao_local": {
       "estado": "provisoria",
       "nota": "Sem validação documental e observação datada na parcela de Santa Maria de Sardoura."
+     }
+    },
+    "propagacao.estacas": {
+     "estado": "provisorio",
+     "data_revisao": "2026-12-18",
+     "alcance": {
+      "verificado": [],
+      "por_rever": [
+       "texto"
+      ]
+     },
+     "fontes": [],
+     "nota": "Método com parâmetros herdados sem validação documental individual de época e dificuldade. Não tomar os meses ou grau de facilidade como garantia.",
+     "adaptacao_local": {
+      "estado": "provisoria",
+      "nota": "Sardoura: confirmação local pendente; não generalizar os parâmetros herdados."
+     }
+    },
+    "propagacao.alporquia": {
+     "estado": "provisorio",
+     "data_revisao": "2026-12-18",
+     "alcance": {
+      "verificado": [],
+      "por_rever": [
+       "texto"
+      ]
+     },
+     "fontes": [],
+     "nota": "Método com parâmetros herdados sem validação documental individual de época e dificuldade. Não tomar os meses ou grau de facilidade como garantia.",
+     "adaptacao_local": {
+      "estado": "provisoria",
+      "nota": "Sardoura: confirmação local pendente; não generalizar os parâmetros herdados."
      }
     }
    }
@@ -34883,6 +37749,35 @@
       "estado": "provisoria",
       "nota": "Sem validação documental e observação datada na parcela de Santa Maria de Sardoura."
      }
+    },
+    "propagacao.alporquia": {
+     "estado": "parcial",
+     "data_revisao": "2026-12-18",
+     "alcance": {
+      "verificado": [
+       "tecnica"
+      ],
+      "por_rever": [
+       "meses",
+       "dificuldade"
+      ]
+     },
+     "fontes": [
+      {
+       "titulo": "RHS — Layering",
+       "url": "https://www.rhs.org.uk/propagation/layering",
+       "seccao": "Suitable for... Hydrangea and other shrubs; layering is a general group technique",
+       "consultado": "2026-12-18",
+       "sustenta": [
+        "tecnica"
+       ]
+      }
+     ],
+     "nota": "A fonte documenta a técnica para o táxon ou grupo indicado, não valida dificuldade, meses exatos nem taxa de sucesso. A aplicação local permanece por confirmar.",
+     "adaptacao_local": {
+      "estado": "provisoria",
+      "nota": "Sardoura: confirmação local pendente; não generalizar os parâmetros herdados."
+     }
     }
    }
   },
@@ -35267,6 +38162,64 @@
       "estado": "provisoria",
       "nota": "Sem validação documental e observação datada na parcela de Santa Maria de Sardoura."
      }
+    },
+    "propagacao.estacas": {
+     "estado": "parcial",
+     "data_revisao": "2026-12-18",
+     "alcance": {
+      "verificado": [
+       "tecnica"
+      ],
+      "por_rever": [
+       "meses",
+       "dificuldade"
+      ]
+     },
+     "fontes": [
+      {
+       "titulo": "RHS — Softwood cuttings",
+       "url": "https://www.rhs.org.uk/propagation/softwood-cuttings",
+       "seccao": "Suitable for... deciduous magnolias, some maples, Hydrangea, shrubs; not all taxa/cultivars independently checked",
+       "consultado": "2026-12-18",
+       "sustenta": [
+        "tecnica"
+       ]
+      }
+     ],
+     "nota": "A fonte documenta a técnica para o táxon ou grupo indicado, não valida dificuldade, meses exatos nem taxa de sucesso. A aplicação local permanece por confirmar.",
+     "adaptacao_local": {
+      "estado": "provisoria",
+      "nota": "Sardoura: confirmação local pendente; não generalizar os parâmetros herdados."
+     }
+    },
+    "propagacao.alporquia": {
+     "estado": "parcial",
+     "data_revisao": "2026-12-18",
+     "alcance": {
+      "verificado": [
+       "tecnica"
+      ],
+      "por_rever": [
+       "meses",
+       "dificuldade"
+      ]
+     },
+     "fontes": [
+      {
+       "titulo": "RHS — Layering",
+       "url": "https://www.rhs.org.uk/propagation/layering",
+       "seccao": "Suitable for... Hydrangea and other shrubs; layering is a general group technique",
+       "consultado": "2026-12-18",
+       "sustenta": [
+        "tecnica"
+       ]
+      }
+     ],
+     "nota": "A fonte documenta a técnica para o táxon ou grupo indicado, não valida dificuldade, meses exatos nem taxa de sucesso. A aplicação local permanece por confirmar.",
+     "adaptacao_local": {
+      "estado": "provisoria",
+      "nota": "Sardoura: confirmação local pendente; não generalizar os parâmetros herdados."
+     }
     }
    },
    "notas": {
@@ -35627,6 +38580,51 @@
       "estado": "provisoria",
       "nota": "Sem validação documental e observação datada na parcela de Santa Maria de Sardoura."
      }
+    },
+    "propagacao.estacas": {
+     "estado": "provisorio",
+     "data_revisao": "2026-12-18",
+     "alcance": {
+      "verificado": [],
+      "por_rever": [
+       "texto"
+      ]
+     },
+     "fontes": [],
+     "nota": "Método com parâmetros herdados sem validação documental individual de época e dificuldade. Não tomar os meses ou grau de facilidade como garantia.",
+     "adaptacao_local": {
+      "estado": "provisoria",
+      "nota": "Sardoura: confirmação local pendente; não generalizar os parâmetros herdados."
+     }
+    },
+    "propagacao.alporquia": {
+     "estado": "parcial",
+     "data_revisao": "2026-12-18",
+     "alcance": {
+      "verificado": [
+       "tecnica"
+      ],
+      "por_rever": [
+       "meses",
+       "dificuldade"
+      ]
+     },
+     "fontes": [
+      {
+       "titulo": "RHS — Air layering of plants",
+       "url": "https://www.rhs.org.uk/propagation/air-layering-plants",
+       "seccao": "Suitable for...; Air layering is effective for Ficus, Acer, magnolias, hazel, camellias, Forsythia, jasmine and lilac",
+       "consultado": "2026-12-18",
+       "sustenta": [
+        "tecnica"
+       ]
+      }
+     ],
+     "nota": "A fonte documenta a técnica para o táxon ou grupo indicado, não valida dificuldade, meses exatos nem taxa de sucesso. A aplicação local permanece por confirmar.",
+     "adaptacao_local": {
+      "estado": "provisoria",
+      "nota": "Sardoura: confirmação local pendente; não generalizar os parâmetros herdados."
+     }
     }
    }
   },
@@ -35799,6 +38797,166 @@
      "adaptacao_local": {
       "estado": "provisoria",
       "nota": "Sem validação documental e observação datada na parcela de Santa Maria de Sardoura."
+     }
+    },
+    "plantacao": {
+     "estado": "provisorio",
+     "data_revisao": "2026-12-18",
+     "alcance": {
+      "verificado": [],
+      "por_rever": [
+       "texto"
+      ]
+     },
+     "fontes": [],
+     "nota": "Campo presente sem registo documental suficiente; não considerar validado ou não aplicável por ausência de fonte.",
+     "adaptacao_local": {
+      "estado": "provisoria",
+      "nota": "Sardoura: confirmação local pendente; não generalizar os parâmetros herdados."
+     }
+    },
+    "legal": {
+     "estado": "provisorio",
+     "data_revisao": "2026-12-18",
+     "alcance": {
+      "verificado": [],
+      "por_rever": [
+       "texto"
+      ]
+     },
+     "fontes": [],
+     "nota": "Aviso legal existente ainda sem reconfirmação em fonte normativa atual. Antes de intervir, consultar a legislação aplicável e as entidades competentes.",
+     "adaptacao_local": {
+      "estado": "provisoria",
+      "nota": "Sardoura: confirmação local pendente; não generalizar os parâmetros herdados."
+     }
+    },
+    "invasora": {
+     "estado": "provisorio",
+     "data_revisao": "2026-12-18",
+     "alcance": {
+      "verificado": [],
+      "por_rever": [
+       "texto"
+      ]
+     },
+     "fontes": [],
+     "nota": "Campo presente sem registo documental suficiente; não considerar validado ou não aplicável por ausência de fonte.",
+     "adaptacao_local": {
+      "estado": "provisoria",
+      "nota": "Sardoura: confirmação local pendente; não generalizar os parâmetros herdados."
+     }
+    },
+    "exposicao": {
+     "estado": "provisorio",
+     "data_revisao": "2026-12-18",
+     "alcance": {
+      "verificado": [],
+      "por_rever": [
+       "texto"
+      ]
+     },
+     "fontes": [],
+     "nota": "Campo presente sem registo documental suficiente; não considerar validado ou não aplicável por ausência de fonte.",
+     "adaptacao_local": {
+      "estado": "provisoria",
+      "nota": "Sardoura: confirmação local pendente; não generalizar os parâmetros herdados."
+     }
+    },
+    "solo": {
+     "estado": "provisorio",
+     "data_revisao": "2026-12-18",
+     "alcance": {
+      "verificado": [],
+      "por_rever": [
+       "texto"
+      ]
+     },
+     "fontes": [],
+     "nota": "Campo presente sem registo documental suficiente; não considerar validado ou não aplicável por ausência de fonte.",
+     "adaptacao_local": {
+      "estado": "provisoria",
+      "nota": "Sardoura: confirmação local pendente; não generalizar os parâmetros herdados."
+     }
+    },
+    "rega": {
+     "estado": "provisorio",
+     "data_revisao": "2026-12-18",
+     "alcance": {
+      "verificado": [],
+      "por_rever": [
+       "texto"
+      ]
+     },
+     "fontes": [],
+     "nota": "Campo presente sem registo documental suficiente; não considerar validado ou não aplicável por ausência de fonte.",
+     "adaptacao_local": {
+      "estado": "provisoria",
+      "nota": "Sardoura: confirmação local pendente; não generalizar os parâmetros herdados."
+     }
+    },
+    "resistencia_geada": {
+     "estado": "provisorio",
+     "data_revisao": "2026-12-18",
+     "alcance": {
+      "verificado": [],
+      "por_rever": [
+       "texto"
+      ]
+     },
+     "fontes": [],
+     "nota": "Campo presente sem registo documental suficiente; não considerar validado ou não aplicável por ausência de fonte.",
+     "adaptacao_local": {
+      "estado": "provisoria",
+      "nota": "Sardoura: confirmação local pendente; não generalizar os parâmetros herdados."
+     }
+    },
+    "propagacao.estacas": {
+     "estado": "provisorio",
+     "data_revisao": "2026-12-18",
+     "alcance": {
+      "verificado": [],
+      "por_rever": [
+       "texto"
+      ]
+     },
+     "fontes": [],
+     "nota": "Método com parâmetros herdados sem validação documental individual de época e dificuldade. Não tomar os meses ou grau de facilidade como garantia.",
+     "adaptacao_local": {
+      "estado": "provisoria",
+      "nota": "Sardoura: confirmação local pendente; não generalizar os parâmetros herdados."
+     }
+    },
+    "propagacao.sementeira": {
+     "estado": "provisorio",
+     "data_revisao": "2026-12-18",
+     "alcance": {
+      "verificado": [],
+      "por_rever": [
+       "texto"
+      ]
+     },
+     "fontes": [],
+     "nota": "Método com parâmetros herdados sem validação documental individual de época e dificuldade. Não tomar os meses ou grau de facilidade como garantia.",
+     "adaptacao_local": {
+      "estado": "provisoria",
+      "nota": "Sardoura: confirmação local pendente; não generalizar os parâmetros herdados."
+     }
+    },
+    "propagacao.alporquia": {
+     "estado": "provisorio",
+     "data_revisao": "2026-12-18",
+     "alcance": {
+      "verificado": [],
+      "por_rever": [
+       "texto"
+      ]
+     },
+     "fontes": [],
+     "nota": "Método com parâmetros herdados sem validação documental individual de época e dificuldade. Não tomar os meses ou grau de facilidade como garantia.",
+     "adaptacao_local": {
+      "estado": "provisoria",
+      "nota": "Sardoura: confirmação local pendente; não generalizar os parâmetros herdados."
      }
     }
    }
@@ -36208,6 +39366,64 @@
       "estado": "provisoria",
       "nota": "Sem validação documental e observação datada na parcela de Santa Maria de Sardoura."
      }
+    },
+    "propagacao.estacas": {
+     "estado": "parcial",
+     "data_revisao": "2026-12-18",
+     "alcance": {
+      "verificado": [
+       "tecnica"
+      ],
+      "por_rever": [
+       "meses",
+       "dificuldade"
+      ]
+     },
+     "fontes": [
+      {
+       "titulo": "RHS — Softwood cuttings",
+       "url": "https://www.rhs.org.uk/propagation/softwood-cuttings",
+       "seccao": "Suitable for... deciduous magnolias, some maples, Hydrangea, shrubs; not all taxa/cultivars independently checked",
+       "consultado": "2026-12-18",
+       "sustenta": [
+        "tecnica"
+       ]
+      }
+     ],
+     "nota": "A fonte documenta a técnica para o táxon ou grupo indicado, não valida dificuldade, meses exatos nem taxa de sucesso. A aplicação local permanece por confirmar.",
+     "adaptacao_local": {
+      "estado": "provisoria",
+      "nota": "Sardoura: confirmação local pendente; não generalizar os parâmetros herdados."
+     }
+    },
+    "propagacao.alporquia": {
+     "estado": "parcial",
+     "data_revisao": "2026-12-18",
+     "alcance": {
+      "verificado": [
+       "tecnica"
+      ],
+      "por_rever": [
+       "meses",
+       "dificuldade"
+      ]
+     },
+     "fontes": [
+      {
+       "titulo": "RHS — Air layering of plants",
+       "url": "https://www.rhs.org.uk/propagation/air-layering-plants",
+       "seccao": "Suitable for...; Air layering is effective for Ficus, Acer, magnolias, hazel, camellias, Forsythia, jasmine and lilac",
+       "consultado": "2026-12-18",
+       "sustenta": [
+        "tecnica"
+       ]
+      }
+     ],
+     "nota": "A fonte documenta a técnica para o táxon ou grupo indicado, não valida dificuldade, meses exatos nem taxa de sucesso. A aplicação local permanece por confirmar.",
+     "adaptacao_local": {
+      "estado": "provisoria",
+      "nota": "Sardoura: confirmação local pendente; não generalizar os parâmetros herdados."
+     }
     }
    }
   },
@@ -36586,6 +39802,38 @@
      "adaptacao_local": {
       "estado": "provisoria",
       "nota": "Sem validação documental e observação datada na parcela de Santa Maria de Sardoura."
+     }
+    },
+    "propagacao.estacas": {
+     "estado": "provisorio",
+     "data_revisao": "2026-12-18",
+     "alcance": {
+      "verificado": [],
+      "por_rever": [
+       "texto"
+      ]
+     },
+     "fontes": [],
+     "nota": "Método com parâmetros herdados sem validação documental individual de época e dificuldade. Não tomar os meses ou grau de facilidade como garantia.",
+     "adaptacao_local": {
+      "estado": "provisoria",
+      "nota": "Sardoura: confirmação local pendente; não generalizar os parâmetros herdados."
+     }
+    },
+    "propagacao.alporquia": {
+     "estado": "provisorio",
+     "data_revisao": "2026-12-18",
+     "alcance": {
+      "verificado": [],
+      "por_rever": [
+       "texto"
+      ]
+     },
+     "fontes": [],
+     "nota": "Método com parâmetros herdados sem validação documental individual de época e dificuldade. Não tomar os meses ou grau de facilidade como garantia.",
+     "adaptacao_local": {
+      "estado": "provisoria",
+      "nota": "Sardoura: confirmação local pendente; não generalizar os parâmetros herdados."
      }
     }
    }
@@ -36998,6 +40246,22 @@
       "estado": "provisoria",
       "nota": "Sem validação documental e observação datada na parcela de Santa Maria de Sardoura."
      }
+    },
+    "propagacao.alporquia": {
+     "estado": "provisorio",
+     "data_revisao": "2026-12-18",
+     "alcance": {
+      "verificado": [],
+      "por_rever": [
+       "texto"
+      ]
+     },
+     "fontes": [],
+     "nota": "Método com parâmetros herdados sem validação documental individual de época e dificuldade. Não tomar os meses ou grau de facilidade como garantia.",
+     "adaptacao_local": {
+      "estado": "provisoria",
+      "nota": "Sardoura: confirmação local pendente; não generalizar os parâmetros herdados."
+     }
     }
    }
   },
@@ -37339,6 +40603,54 @@
      "adaptacao_local": {
       "estado": "provisoria",
       "nota": "Sem validação documental e observação datada na parcela de Santa Maria de Sardoura."
+     }
+    },
+    "propagacao.estacas": {
+     "estado": "provisorio",
+     "data_revisao": "2026-12-18",
+     "alcance": {
+      "verificado": [],
+      "por_rever": [
+       "texto"
+      ]
+     },
+     "fontes": [],
+     "nota": "Método com parâmetros herdados sem validação documental individual de época e dificuldade. Não tomar os meses ou grau de facilidade como garantia.",
+     "adaptacao_local": {
+      "estado": "provisoria",
+      "nota": "Sardoura: confirmação local pendente; não generalizar os parâmetros herdados."
+     }
+    },
+    "propagacao.sementeira": {
+     "estado": "provisorio",
+     "data_revisao": "2026-12-18",
+     "alcance": {
+      "verificado": [],
+      "por_rever": [
+       "texto"
+      ]
+     },
+     "fontes": [],
+     "nota": "Método com parâmetros herdados sem validação documental individual de época e dificuldade. Não tomar os meses ou grau de facilidade como garantia.",
+     "adaptacao_local": {
+      "estado": "provisoria",
+      "nota": "Sardoura: confirmação local pendente; não generalizar os parâmetros herdados."
+     }
+    },
+    "propagacao.alporquia": {
+     "estado": "provisorio",
+     "data_revisao": "2026-12-18",
+     "alcance": {
+      "verificado": [],
+      "por_rever": [
+       "texto"
+      ]
+     },
+     "fontes": [],
+     "nota": "Método com parâmetros herdados sem validação documental individual de época e dificuldade. Não tomar os meses ou grau de facilidade como garantia.",
+     "adaptacao_local": {
+      "estado": "provisoria",
+      "nota": "Sardoura: confirmação local pendente; não generalizar os parâmetros herdados."
      }
     }
    }
@@ -37684,6 +40996,38 @@
      "adaptacao_local": {
       "estado": "provisoria",
       "nota": "Sem validação documental e observação datada na parcela de Santa Maria de Sardoura."
+     }
+    },
+    "propagacao.estacas": {
+     "estado": "provisorio",
+     "data_revisao": "2026-12-18",
+     "alcance": {
+      "verificado": [],
+      "por_rever": [
+       "texto"
+      ]
+     },
+     "fontes": [],
+     "nota": "Método com parâmetros herdados sem validação documental individual de época e dificuldade. Não tomar os meses ou grau de facilidade como garantia.",
+     "adaptacao_local": {
+      "estado": "provisoria",
+      "nota": "Sardoura: confirmação local pendente; não generalizar os parâmetros herdados."
+     }
+    },
+    "propagacao.alporquia": {
+     "estado": "provisorio",
+     "data_revisao": "2026-12-18",
+     "alcance": {
+      "verificado": [],
+      "por_rever": [
+       "texto"
+      ]
+     },
+     "fontes": [],
+     "nota": "Método com parâmetros herdados sem validação documental individual de época e dificuldade. Não tomar os meses ou grau de facilidade como garantia.",
+     "adaptacao_local": {
+      "estado": "provisoria",
+      "nota": "Sardoura: confirmação local pendente; não generalizar os parâmetros herdados."
      }
     }
    },
@@ -38060,6 +41404,54 @@
      "adaptacao_local": {
       "estado": "provisoria",
       "nota": "Sem validação documental e observação datada na parcela de Santa Maria de Sardoura."
+     }
+    },
+    "propagacao.estacas": {
+     "estado": "provisorio",
+     "data_revisao": "2026-12-18",
+     "alcance": {
+      "verificado": [],
+      "por_rever": [
+       "texto"
+      ]
+     },
+     "fontes": [],
+     "nota": "Método com parâmetros herdados sem validação documental individual de época e dificuldade. Não tomar os meses ou grau de facilidade como garantia.",
+     "adaptacao_local": {
+      "estado": "provisoria",
+      "nota": "Sardoura: confirmação local pendente; não generalizar os parâmetros herdados."
+     }
+    },
+    "propagacao.sementeira": {
+     "estado": "provisorio",
+     "data_revisao": "2026-12-18",
+     "alcance": {
+      "verificado": [],
+      "por_rever": [
+       "texto"
+      ]
+     },
+     "fontes": [],
+     "nota": "Método com parâmetros herdados sem validação documental individual de época e dificuldade. Não tomar os meses ou grau de facilidade como garantia.",
+     "adaptacao_local": {
+      "estado": "provisoria",
+      "nota": "Sardoura: confirmação local pendente; não generalizar os parâmetros herdados."
+     }
+    },
+    "propagacao.alporquia": {
+     "estado": "provisorio",
+     "data_revisao": "2026-12-18",
+     "alcance": {
+      "verificado": [],
+      "por_rever": [
+       "texto"
+      ]
+     },
+     "fontes": [],
+     "nota": "Método com parâmetros herdados sem validação documental individual de época e dificuldade. Não tomar os meses ou grau de facilidade como garantia.",
+     "adaptacao_local": {
+      "estado": "provisoria",
+      "nota": "Sardoura: confirmação local pendente; não generalizar os parâmetros herdados."
      }
     }
    }
@@ -38458,6 +41850,54 @@
       "estado": "provisoria",
       "nota": "Sem validação documental e observação datada na parcela de Santa Maria de Sardoura."
      }
+    },
+    "legal": {
+     "estado": "provisorio",
+     "data_revisao": "2026-12-18",
+     "alcance": {
+      "verificado": [],
+      "por_rever": [
+       "texto"
+      ]
+     },
+     "fontes": [],
+     "nota": "Aviso legal existente ainda sem reconfirmação em fonte normativa atual. Antes de intervir, consultar a legislação aplicável e as entidades competentes.",
+     "adaptacao_local": {
+      "estado": "provisoria",
+      "nota": "Sardoura: confirmação local pendente; não generalizar os parâmetros herdados."
+     }
+    },
+    "propagacao.estacas": {
+     "estado": "provisorio",
+     "data_revisao": "2026-12-18",
+     "alcance": {
+      "verificado": [],
+      "por_rever": [
+       "texto"
+      ]
+     },
+     "fontes": [],
+     "nota": "Método com parâmetros herdados sem validação documental individual de época e dificuldade. Não tomar os meses ou grau de facilidade como garantia.",
+     "adaptacao_local": {
+      "estado": "provisoria",
+      "nota": "Sardoura: confirmação local pendente; não generalizar os parâmetros herdados."
+     }
+    },
+    "propagacao.alporquia": {
+     "estado": "provisorio",
+     "data_revisao": "2026-12-18",
+     "alcance": {
+      "verificado": [],
+      "por_rever": [
+       "texto"
+      ]
+     },
+     "fontes": [],
+     "nota": "Método com parâmetros herdados sem validação documental individual de época e dificuldade. Não tomar os meses ou grau de facilidade como garantia.",
+     "adaptacao_local": {
+      "estado": "provisoria",
+      "nota": "Sardoura: confirmação local pendente; não generalizar os parâmetros herdados."
+     }
     }
    }
   },
@@ -38840,6 +42280,38 @@
      "adaptacao_local": {
       "estado": "provisoria",
       "nota": "Sem validação documental e observação datada na parcela de Santa Maria de Sardoura."
+     }
+    },
+    "propagacao.estacas": {
+     "estado": "provisorio",
+     "data_revisao": "2026-12-18",
+     "alcance": {
+      "verificado": [],
+      "por_rever": [
+       "texto"
+      ]
+     },
+     "fontes": [],
+     "nota": "Método com parâmetros herdados sem validação documental individual de época e dificuldade. Não tomar os meses ou grau de facilidade como garantia.",
+     "adaptacao_local": {
+      "estado": "provisoria",
+      "nota": "Sardoura: confirmação local pendente; não generalizar os parâmetros herdados."
+     }
+    },
+    "propagacao.alporquia": {
+     "estado": "provisorio",
+     "data_revisao": "2026-12-18",
+     "alcance": {
+      "verificado": [],
+      "por_rever": [
+       "texto"
+      ]
+     },
+     "fontes": [],
+     "nota": "Método com parâmetros herdados sem validação documental individual de época e dificuldade. Não tomar os meses ou grau de facilidade como garantia.",
+     "adaptacao_local": {
+      "estado": "provisoria",
+      "nota": "Sardoura: confirmação local pendente; não generalizar os parâmetros herdados."
      }
     }
    }
@@ -39350,6 +42822,22 @@
      "adaptacao_local": {
       "estado": "provisoria",
       "nota": "Sem validação documental e observação datada na parcela de Santa Maria de Sardoura."
+     }
+    },
+    "propagacao.alporquia": {
+     "estado": "provisorio",
+     "data_revisao": "2026-12-18",
+     "alcance": {
+      "verificado": [],
+      "por_rever": [
+       "texto"
+      ]
+     },
+     "fontes": [],
+     "nota": "Método com parâmetros herdados sem validação documental individual de época e dificuldade. Não tomar os meses ou grau de facilidade como garantia.",
+     "adaptacao_local": {
+      "estado": "provisoria",
+      "nota": "Sardoura: confirmação local pendente; não generalizar os parâmetros herdados."
      }
     }
    }
@@ -40181,6 +43669,22 @@
      "adaptacao_local": {
       "estado": "provisoria",
       "nota": "Sem validação documental e observação datada na parcela de Santa Maria de Sardoura."
+     }
+    },
+    "propagacao.alporquia": {
+     "estado": "provisorio",
+     "data_revisao": "2026-12-18",
+     "alcance": {
+      "verificado": [],
+      "por_rever": [
+       "texto"
+      ]
+     },
+     "fontes": [],
+     "nota": "Método com parâmetros herdados sem validação documental individual de época e dificuldade. Não tomar os meses ou grau de facilidade como garantia.",
+     "adaptacao_local": {
+      "estado": "provisoria",
+      "nota": "Sardoura: confirmação local pendente; não generalizar os parâmetros herdados."
      }
     }
    }
@@ -42224,6 +45728,22 @@
      "adaptacao_local": {
       "estado": "provisoria",
       "nota": "Sem validação documental e observação datada na parcela de Santa Maria de Sardoura."
+     }
+    },
+    "plantacao": {
+     "estado": "provisorio",
+     "data_revisao": "2026-12-18",
+     "alcance": {
+      "verificado": [],
+      "por_rever": [
+       "texto"
+      ]
+     },
+     "fontes": [],
+     "nota": "Campo presente sem registo documental suficiente; não considerar validado ou não aplicável por ausência de fonte.",
+     "adaptacao_local": {
+      "estado": "provisoria",
+      "nota": "Sardoura: confirmação local pendente; não generalizar os parâmetros herdados."
      }
     }
    }
@@ -47008,6 +50528,22 @@
       "estado": "provisoria",
       "nota": "Sem validação documental e observação datada na parcela de Santa Maria de Sardoura."
      }
+    },
+    "divisao": {
+     "estado": "provisorio",
+     "data_revisao": "2026-12-18",
+     "alcance": {
+      "verificado": [],
+      "por_rever": [
+       "texto"
+      ]
+     },
+     "fontes": [],
+     "nota": "Campo presente sem registo documental suficiente; não considerar validado ou não aplicável por ausência de fonte.",
+     "adaptacao_local": {
+      "estado": "provisoria",
+      "nota": "Sardoura: confirmação local pendente; não generalizar os parâmetros herdados."
+     }
     }
    }
   },
@@ -49010,6 +52546,22 @@
       "estado": "provisoria",
       "nota": "Sem validação documental e observação datada na parcela de Santa Maria de Sardoura."
      }
+    },
+    "sementeira": {
+     "estado": "provisorio",
+     "data_revisao": "2026-12-18",
+     "alcance": {
+      "verificado": [],
+      "por_rever": [
+       "texto"
+      ]
+     },
+     "fontes": [],
+     "nota": "Campo presente sem registo documental suficiente; não considerar validado ou não aplicável por ausência de fonte.",
+     "adaptacao_local": {
+      "estado": "provisoria",
+      "nota": "Sardoura: confirmação local pendente; não generalizar os parâmetros herdados."
+     }
     }
    }
   },
@@ -50985,6 +54537,38 @@
       "estado": "provisoria",
       "nota": "Sem validação documental e observação datada na parcela de Santa Maria de Sardoura."
      }
+    },
+    "plantacao": {
+     "estado": "provisorio",
+     "data_revisao": "2026-12-18",
+     "alcance": {
+      "verificado": [],
+      "por_rever": [
+       "texto"
+      ]
+     },
+     "fontes": [],
+     "nota": "Campo presente sem registo documental suficiente; não considerar validado ou não aplicável por ausência de fonte.",
+     "adaptacao_local": {
+      "estado": "provisoria",
+      "nota": "Sardoura: confirmação local pendente; não generalizar os parâmetros herdados."
+     }
+    },
+    "divisao": {
+     "estado": "provisorio",
+     "data_revisao": "2026-12-18",
+     "alcance": {
+      "verificado": [],
+      "por_rever": [
+       "texto"
+      ]
+     },
+     "fontes": [],
+     "nota": "Campo presente sem registo documental suficiente; não considerar validado ou não aplicável por ausência de fonte.",
+     "adaptacao_local": {
+      "estado": "provisoria",
+      "nota": "Sardoura: confirmação local pendente; não generalizar os parâmetros herdados."
+     }
     }
    }
   },
@@ -51223,6 +54807,54 @@
       "estado": "provisoria",
       "nota": "Sem validação documental e observação datada na parcela de Santa Maria de Sardoura."
      }
+    },
+    "plantacao": {
+     "estado": "provisorio",
+     "data_revisao": "2026-12-18",
+     "alcance": {
+      "verificado": [],
+      "por_rever": [
+       "texto"
+      ]
+     },
+     "fontes": [],
+     "nota": "Campo presente sem registo documental suficiente; não considerar validado ou não aplicável por ausência de fonte.",
+     "adaptacao_local": {
+      "estado": "provisoria",
+      "nota": "Sardoura: confirmação local pendente; não generalizar os parâmetros herdados."
+     }
+    },
+    "divisao": {
+     "estado": "provisorio",
+     "data_revisao": "2026-12-18",
+     "alcance": {
+      "verificado": [],
+      "por_rever": [
+       "texto"
+      ]
+     },
+     "fontes": [],
+     "nota": "Campo presente sem registo documental suficiente; não considerar validado ou não aplicável por ausência de fonte.",
+     "adaptacao_local": {
+      "estado": "provisoria",
+      "nota": "Sardoura: confirmação local pendente; não generalizar os parâmetros herdados."
+     }
+    },
+    "legal": {
+     "estado": "provisorio",
+     "data_revisao": "2026-12-18",
+     "alcance": {
+      "verificado": [],
+      "por_rever": [
+       "texto"
+      ]
+     },
+     "fontes": [],
+     "nota": "Aviso legal existente ainda sem reconfirmação em fonte normativa atual. Antes de intervir, consultar a legislação aplicável e as entidades competentes.",
+     "adaptacao_local": {
+      "estado": "provisoria",
+      "nota": "Sardoura: confirmação local pendente; não generalizar os parâmetros herdados."
+     }
     }
    }
   },
@@ -51453,6 +55085,38 @@
      "adaptacao_local": {
       "estado": "provisoria",
       "nota": "Sem validação documental e observação datada na parcela de Santa Maria de Sardoura."
+     }
+    },
+    "plantacao": {
+     "estado": "provisorio",
+     "data_revisao": "2026-12-18",
+     "alcance": {
+      "verificado": [],
+      "por_rever": [
+       "texto"
+      ]
+     },
+     "fontes": [],
+     "nota": "Campo presente sem registo documental suficiente; não considerar validado ou não aplicável por ausência de fonte.",
+     "adaptacao_local": {
+      "estado": "provisoria",
+      "nota": "Sardoura: confirmação local pendente; não generalizar os parâmetros herdados."
+     }
+    },
+    "divisao": {
+     "estado": "provisorio",
+     "data_revisao": "2026-12-18",
+     "alcance": {
+      "verificado": [],
+      "por_rever": [
+       "texto"
+      ]
+     },
+     "fontes": [],
+     "nota": "Campo presente sem registo documental suficiente; não considerar validado ou não aplicável por ausência de fonte.",
+     "adaptacao_local": {
+      "estado": "provisoria",
+      "nota": "Sardoura: confirmação local pendente; não generalizar os parâmetros herdados."
      }
     }
    }
@@ -51725,6 +55389,54 @@
      "adaptacao_local": {
       "estado": "provisoria",
       "nota": "Sem validação documental e observação datada na parcela de Santa Maria de Sardoura."
+     }
+    },
+    "divisao": {
+     "estado": "provisorio",
+     "data_revisao": "2026-12-18",
+     "alcance": {
+      "verificado": [],
+      "por_rever": [
+       "texto"
+      ]
+     },
+     "fontes": [],
+     "nota": "Campo presente sem registo documental suficiente; não considerar validado ou não aplicável por ausência de fonte.",
+     "adaptacao_local": {
+      "estado": "provisoria",
+      "nota": "Sardoura: confirmação local pendente; não generalizar os parâmetros herdados."
+     }
+    },
+    "legal": {
+     "estado": "provisorio",
+     "data_revisao": "2026-12-18",
+     "alcance": {
+      "verificado": [],
+      "por_rever": [
+       "texto"
+      ]
+     },
+     "fontes": [],
+     "nota": "Aviso legal existente ainda sem reconfirmação em fonte normativa atual. Antes de intervir, consultar a legislação aplicável e as entidades competentes.",
+     "adaptacao_local": {
+      "estado": "provisoria",
+      "nota": "Sardoura: confirmação local pendente; não generalizar os parâmetros herdados."
+     }
+    },
+    "exposicao": {
+     "estado": "provisorio",
+     "data_revisao": "2026-12-18",
+     "alcance": {
+      "verificado": [],
+      "por_rever": [
+       "texto"
+      ]
+     },
+     "fontes": [],
+     "nota": "Campo presente sem registo documental suficiente; não considerar validado ou não aplicável por ausência de fonte.",
+     "adaptacao_local": {
+      "estado": "provisoria",
+      "nota": "Sardoura: confirmação local pendente; não generalizar os parâmetros herdados."
      }
     }
    }
@@ -52100,6 +55812,38 @@
      "adaptacao_local": {
       "estado": "provisoria",
       "nota": "Sem validação documental e observação datada na parcela de Santa Maria de Sardoura."
+     }
+    },
+    "nota_sardoura": {
+     "estado": "provisorio",
+     "data_revisao": "2026-12-18",
+     "alcance": {
+      "verificado": [],
+      "por_rever": [
+       "texto"
+      ]
+     },
+     "fontes": [],
+     "nota": "Conselho local herdado e ainda sem observações documentadas na parcela; confirmar exposição, geada, solo ou risco antes de agir.",
+     "adaptacao_local": {
+      "estado": "provisoria",
+      "nota": "Sardoura: confirmação local pendente; não generalizar os parâmetros herdados."
+     }
+    },
+    "propagacao.estacas": {
+     "estado": "provisorio",
+     "data_revisao": "2026-12-18",
+     "alcance": {
+      "verificado": [],
+      "por_rever": [
+       "texto"
+      ]
+     },
+     "fontes": [],
+     "nota": "Método com parâmetros herdados sem validação documental individual de época e dificuldade. Não tomar os meses ou grau de facilidade como garantia.",
+     "adaptacao_local": {
+      "estado": "provisoria",
+      "nota": "Sardoura: confirmação local pendente; não generalizar os parâmetros herdados."
      }
     }
    }
@@ -52483,6 +56227,38 @@
      "adaptacao_local": {
       "estado": "provisoria",
       "nota": "Sem validação documental e observação datada na parcela de Santa Maria de Sardoura."
+     }
+    },
+    "legal": {
+     "estado": "provisorio",
+     "data_revisao": "2026-12-18",
+     "alcance": {
+      "verificado": [],
+      "por_rever": [
+       "texto"
+      ]
+     },
+     "fontes": [],
+     "nota": "Aviso legal existente ainda sem reconfirmação em fonte normativa atual. Antes de intervir, consultar a legislação aplicável e as entidades competentes.",
+     "adaptacao_local": {
+      "estado": "provisoria",
+      "nota": "Sardoura: confirmação local pendente; não generalizar os parâmetros herdados."
+     }
+    },
+    "propagacao.estacas": {
+     "estado": "provisorio",
+     "data_revisao": "2026-12-18",
+     "alcance": {
+      "verificado": [],
+      "por_rever": [
+       "texto"
+      ]
+     },
+     "fontes": [],
+     "nota": "Método com parâmetros herdados sem validação documental individual de época e dificuldade. Não tomar os meses ou grau de facilidade como garantia.",
+     "adaptacao_local": {
+      "estado": "provisoria",
+      "nota": "Sardoura: confirmação local pendente; não generalizar os parâmetros herdados."
      }
     }
    },
@@ -52915,6 +56691,35 @@
       "estado": "provisoria",
       "nota": "Sem validação documental e observação datada na parcela de Santa Maria de Sardoura."
      }
+    },
+    "propagacao.estacas": {
+     "estado": "parcial",
+     "data_revisao": "2026-12-18",
+     "alcance": {
+      "verificado": [
+       "tecnica"
+      ],
+      "por_rever": [
+       "meses",
+       "dificuldade"
+      ]
+     },
+     "fontes": [
+      {
+       "titulo": "RHS — Softwood cuttings",
+       "url": "https://www.rhs.org.uk/propagation/softwood-cuttings",
+       "seccao": "Suitable for... deciduous magnolias, some maples, Hydrangea, shrubs; not all taxa/cultivars independently checked",
+       "consultado": "2026-12-18",
+       "sustenta": [
+        "tecnica"
+       ]
+      }
+     ],
+     "nota": "A fonte documenta a técnica para o táxon ou grupo indicado, não valida dificuldade, meses exatos nem taxa de sucesso. A aplicação local permanece por confirmar.",
+     "adaptacao_local": {
+      "estado": "provisoria",
+      "nota": "Sardoura: confirmação local pendente; não generalizar os parâmetros herdados."
+     }
     }
    }
   },
@@ -53267,6 +57072,38 @@
      "adaptacao_local": {
       "estado": "provisoria",
       "nota": "Sem validação documental e observação datada na parcela de Santa Maria de Sardoura."
+     }
+    },
+    "nota_sardoura": {
+     "estado": "provisorio",
+     "data_revisao": "2026-12-18",
+     "alcance": {
+      "verificado": [],
+      "por_rever": [
+       "texto"
+      ]
+     },
+     "fontes": [],
+     "nota": "Conselho local herdado e ainda sem observações documentadas na parcela; confirmar exposição, geada, solo ou risco antes de agir.",
+     "adaptacao_local": {
+      "estado": "provisoria",
+      "nota": "Sardoura: confirmação local pendente; não generalizar os parâmetros herdados."
+     }
+    },
+    "propagacao.estacas": {
+     "estado": "provisorio",
+     "data_revisao": "2026-12-18",
+     "alcance": {
+      "verificado": [],
+      "por_rever": [
+       "texto"
+      ]
+     },
+     "fontes": [],
+     "nota": "Método com parâmetros herdados sem validação documental individual de época e dificuldade. Não tomar os meses ou grau de facilidade como garantia.",
+     "adaptacao_local": {
+      "estado": "provisoria",
+      "nota": "Sardoura: confirmação local pendente; não generalizar os parâmetros herdados."
      }
     }
    }
@@ -54042,6 +57879,22 @@
       "estado": "provisoria",
       "nota": "Sem validação documental e observação datada na parcela de Santa Maria de Sardoura."
      }
+    },
+    "nota_sardoura": {
+     "estado": "provisorio",
+     "data_revisao": "2026-12-18",
+     "alcance": {
+      "verificado": [],
+      "por_rever": [
+       "texto"
+      ]
+     },
+     "fontes": [],
+     "nota": "Conselho local herdado e ainda sem observações documentadas na parcela; confirmar exposição, geada, solo ou risco antes de agir.",
+     "adaptacao_local": {
+      "estado": "provisoria",
+      "nota": "Sardoura: confirmação local pendente; não generalizar os parâmetros herdados."
+     }
     }
    },
    "notas": {
@@ -54440,6 +58293,38 @@
      "adaptacao_local": {
       "estado": "provisoria",
       "nota": "Sem validação documental e observação datada na parcela de Santa Maria de Sardoura."
+     }
+    },
+    "divisao": {
+     "estado": "provisorio",
+     "data_revisao": "2026-12-18",
+     "alcance": {
+      "verificado": [],
+      "por_rever": [
+       "texto"
+      ]
+     },
+     "fontes": [],
+     "nota": "Campo presente sem registo documental suficiente; não considerar validado ou não aplicável por ausência de fonte.",
+     "adaptacao_local": {
+      "estado": "provisoria",
+      "nota": "Sardoura: confirmação local pendente; não generalizar os parâmetros herdados."
+     }
+    },
+    "nota_sardoura": {
+     "estado": "provisorio",
+     "data_revisao": "2026-12-18",
+     "alcance": {
+      "verificado": [],
+      "por_rever": [
+       "texto"
+      ]
+     },
+     "fontes": [],
+     "nota": "Conselho local herdado e ainda sem observações documentadas na parcela; confirmar exposição, geada, solo ou risco antes de agir.",
+     "adaptacao_local": {
+      "estado": "provisoria",
+      "nota": "Sardoura: confirmação local pendente; não generalizar os parâmetros herdados."
      }
     }
    },
@@ -54849,6 +58734,38 @@
       "estado": "provisoria",
       "nota": "Sem validação documental e observação datada na parcela de Santa Maria de Sardoura."
      }
+    },
+    "divisao": {
+     "estado": "provisorio",
+     "data_revisao": "2026-12-18",
+     "alcance": {
+      "verificado": [],
+      "por_rever": [
+       "texto"
+      ]
+     },
+     "fontes": [],
+     "nota": "Campo presente sem registo documental suficiente; não considerar validado ou não aplicável por ausência de fonte.",
+     "adaptacao_local": {
+      "estado": "provisoria",
+      "nota": "Sardoura: confirmação local pendente; não generalizar os parâmetros herdados."
+     }
+    },
+    "nota_sardoura": {
+     "estado": "provisorio",
+     "data_revisao": "2026-12-18",
+     "alcance": {
+      "verificado": [],
+      "por_rever": [
+       "texto"
+      ]
+     },
+     "fontes": [],
+     "nota": "Conselho local herdado e ainda sem observações documentadas na parcela; confirmar exposição, geada, solo ou risco antes de agir.",
+     "adaptacao_local": {
+      "estado": "provisoria",
+      "nota": "Sardoura: confirmação local pendente; não generalizar os parâmetros herdados."
+     }
     }
    },
    "notas": {
@@ -55195,6 +59112,54 @@
      "adaptacao_local": {
       "estado": "provisoria",
       "nota": "Sem validação documental e observação datada na parcela de Santa Maria de Sardoura."
+     }
+    },
+    "propagacao.estacas": {
+     "estado": "suspenso",
+     "data_revisao": "2026-12-18",
+     "alcance": {
+      "verificado": [],
+      "por_rever": [
+       "texto"
+      ]
+     },
+     "fontes": [],
+     "nota": "O método está desativado nesta Agenda (dificuldade 4 e sem meses). Não equivale a impossibilidade botânica nem a proibição; rever antes de o recomendar.",
+     "adaptacao_local": {
+      "estado": "provisoria",
+      "nota": "Sardoura: confirmação local pendente; não generalizar os parâmetros herdados."
+     }
+    },
+    "propagacao.sementeira": {
+     "estado": "provisorio",
+     "data_revisao": "2026-12-18",
+     "alcance": {
+      "verificado": [],
+      "por_rever": [
+       "texto"
+      ]
+     },
+     "fontes": [],
+     "nota": "Método com parâmetros herdados sem validação documental individual de época e dificuldade. Não tomar os meses ou grau de facilidade como garantia.",
+     "adaptacao_local": {
+      "estado": "provisoria",
+      "nota": "Sardoura: confirmação local pendente; não generalizar os parâmetros herdados."
+     }
+    },
+    "propagacao.alporquia": {
+     "estado": "suspenso",
+     "data_revisao": "2026-12-18",
+     "alcance": {
+      "verificado": [],
+      "por_rever": [
+       "texto"
+      ]
+     },
+     "fontes": [],
+     "nota": "O método está desativado nesta Agenda (dificuldade 4 e sem meses). Não equivale a impossibilidade botânica nem a proibição; rever antes de o recomendar.",
+     "adaptacao_local": {
+      "estado": "provisoria",
+      "nota": "Sardoura: confirmação local pendente; não generalizar os parâmetros herdados."
      }
     }
    }
@@ -55551,6 +59516,86 @@
      "adaptacao_local": {
       "estado": "provisoria",
       "nota": "Sem validação documental e observação datada na parcela de Santa Maria de Sardoura."
+     }
+    },
+    "legal": {
+     "estado": "provisorio",
+     "data_revisao": "2026-12-18",
+     "alcance": {
+      "verificado": [],
+      "por_rever": [
+       "texto"
+      ]
+     },
+     "fontes": [],
+     "nota": "Aviso legal existente ainda sem reconfirmação em fonte normativa atual. Antes de intervir, consultar a legislação aplicável e as entidades competentes.",
+     "adaptacao_local": {
+      "estado": "provisoria",
+      "nota": "Sardoura: confirmação local pendente; não generalizar os parâmetros herdados."
+     }
+    },
+    "nota_sardoura": {
+     "estado": "provisorio",
+     "data_revisao": "2026-12-18",
+     "alcance": {
+      "verificado": [],
+      "por_rever": [
+       "texto"
+      ]
+     },
+     "fontes": [],
+     "nota": "Conselho local herdado e ainda sem observações documentadas na parcela; confirmar exposição, geada, solo ou risco antes de agir.",
+     "adaptacao_local": {
+      "estado": "provisoria",
+      "nota": "Sardoura: confirmação local pendente; não generalizar os parâmetros herdados."
+     }
+    },
+    "propagacao.estacas": {
+     "estado": "suspenso",
+     "data_revisao": "2026-12-18",
+     "alcance": {
+      "verificado": [],
+      "por_rever": [
+       "texto"
+      ]
+     },
+     "fontes": [],
+     "nota": "O método está desativado nesta Agenda (dificuldade 4 e sem meses). Não equivale a impossibilidade botânica nem a proibição; rever antes de o recomendar.",
+     "adaptacao_local": {
+      "estado": "provisoria",
+      "nota": "Sardoura: confirmação local pendente; não generalizar os parâmetros herdados."
+     }
+    },
+    "propagacao.sementeira": {
+     "estado": "provisorio",
+     "data_revisao": "2026-12-18",
+     "alcance": {
+      "verificado": [],
+      "por_rever": [
+       "texto"
+      ]
+     },
+     "fontes": [],
+     "nota": "Método com parâmetros herdados sem validação documental individual de época e dificuldade. Não tomar os meses ou grau de facilidade como garantia.",
+     "adaptacao_local": {
+      "estado": "provisoria",
+      "nota": "Sardoura: confirmação local pendente; não generalizar os parâmetros herdados."
+     }
+    },
+    "propagacao.alporquia": {
+     "estado": "suspenso",
+     "data_revisao": "2026-12-18",
+     "alcance": {
+      "verificado": [],
+      "por_rever": [
+       "texto"
+      ]
+     },
+     "fontes": [],
+     "nota": "O método está desativado nesta Agenda (dificuldade 4 e sem meses). Não equivale a impossibilidade botânica nem a proibição; rever antes de o recomendar.",
+     "adaptacao_local": {
+      "estado": "provisoria",
+      "nota": "Sardoura: confirmação local pendente; não generalizar os parâmetros herdados."
      }
     }
    },
@@ -56015,6 +60060,22 @@
       "estado": "provisoria",
       "nota": "Sem validação documental e observação datada na parcela de Santa Maria de Sardoura."
      }
+    },
+    "propagacao.estacas": {
+     "estado": "provisorio",
+     "data_revisao": "2026-12-18",
+     "alcance": {
+      "verificado": [],
+      "por_rever": [
+       "texto"
+      ]
+     },
+     "fontes": [],
+     "nota": "Método com parâmetros herdados sem validação documental individual de época e dificuldade. Não tomar os meses ou grau de facilidade como garantia.",
+     "adaptacao_local": {
+      "estado": "provisoria",
+      "nota": "Sardoura: confirmação local pendente; não generalizar os parâmetros herdados."
+     }
     }
    },
    "notas": {
@@ -56425,6 +60486,38 @@
       "estado": "provisoria",
       "nota": "Sem validação documental e observação datada na parcela de Santa Maria de Sardoura."
      }
+    },
+    "divisao": {
+     "estado": "provisorio",
+     "data_revisao": "2026-12-18",
+     "alcance": {
+      "verificado": [],
+      "por_rever": [
+       "texto"
+      ]
+     },
+     "fontes": [],
+     "nota": "Campo presente sem registo documental suficiente; não considerar validado ou não aplicável por ausência de fonte.",
+     "adaptacao_local": {
+      "estado": "provisoria",
+      "nota": "Sardoura: confirmação local pendente; não generalizar os parâmetros herdados."
+     }
+    },
+    "propagacao.estacas": {
+     "estado": "provisorio",
+     "data_revisao": "2026-12-18",
+     "alcance": {
+      "verificado": [],
+      "por_rever": [
+       "texto"
+      ]
+     },
+     "fontes": [],
+     "nota": "Método com parâmetros herdados sem validação documental individual de época e dificuldade. Não tomar os meses ou grau de facilidade como garantia.",
+     "adaptacao_local": {
+      "estado": "provisoria",
+      "nota": "Sardoura: confirmação local pendente; não generalizar os parâmetros herdados."
+     }
     }
    }
   },
@@ -56768,6 +60861,54 @@
       }
      ],
      "nota": "Estatuto ao nível da espécie na Flora-On; não prova identidade nem proveniência de exemplares cultivados."
+    },
+    "legal": {
+     "estado": "provisorio",
+     "data_revisao": "2026-12-18",
+     "alcance": {
+      "verificado": [],
+      "por_rever": [
+       "texto"
+      ]
+     },
+     "fontes": [],
+     "nota": "Aviso legal existente ainda sem reconfirmação em fonte normativa atual. Antes de intervir, consultar a legislação aplicável e as entidades competentes.",
+     "adaptacao_local": {
+      "estado": "provisoria",
+      "nota": "Sardoura: confirmação local pendente; não generalizar os parâmetros herdados."
+     }
+    },
+    "propagacao.estacas": {
+     "estado": "provisorio",
+     "data_revisao": "2026-12-18",
+     "alcance": {
+      "verificado": [],
+      "por_rever": [
+       "texto"
+      ]
+     },
+     "fontes": [],
+     "nota": "Método com parâmetros herdados sem validação documental individual de época e dificuldade. Não tomar os meses ou grau de facilidade como garantia.",
+     "adaptacao_local": {
+      "estado": "provisoria",
+      "nota": "Sardoura: confirmação local pendente; não generalizar os parâmetros herdados."
+     }
+    },
+    "propagacao.sementeira": {
+     "estado": "provisorio",
+     "data_revisao": "2026-12-18",
+     "alcance": {
+      "verificado": [],
+      "por_rever": [
+       "texto"
+      ]
+     },
+     "fontes": [],
+     "nota": "Método com parâmetros herdados sem validação documental individual de época e dificuldade. Não tomar os meses ou grau de facilidade como garantia.",
+     "adaptacao_local": {
+      "estado": "provisoria",
+      "nota": "Sardoura: confirmação local pendente; não generalizar os parâmetros herdados."
+     }
     }
    },
    "notas": {
@@ -57165,6 +61306,22 @@
       "estado": "provisoria",
       "nota": "Sem validação documental e observação datada na parcela de Santa Maria de Sardoura."
      }
+    },
+    "divisao": {
+     "estado": "provisorio",
+     "data_revisao": "2026-12-18",
+     "alcance": {
+      "verificado": [],
+      "por_rever": [
+       "texto"
+      ]
+     },
+     "fontes": [],
+     "nota": "Campo presente sem registo documental suficiente; não considerar validado ou não aplicável por ausência de fonte.",
+     "adaptacao_local": {
+      "estado": "provisoria",
+      "nota": "Sardoura: confirmação local pendente; não generalizar os parâmetros herdados."
+     }
     }
    },
    "notas": {
@@ -57525,6 +61682,54 @@
      "adaptacao_local": {
       "estado": "provisoria",
       "nota": "Sem validação documental e observação datada na parcela de Santa Maria de Sardoura."
+     }
+    },
+    "divisao": {
+     "estado": "provisorio",
+     "data_revisao": "2026-12-18",
+     "alcance": {
+      "verificado": [],
+      "por_rever": [
+       "texto"
+      ]
+     },
+     "fontes": [],
+     "nota": "Campo presente sem registo documental suficiente; não considerar validado ou não aplicável por ausência de fonte.",
+     "adaptacao_local": {
+      "estado": "provisoria",
+      "nota": "Sardoura: confirmação local pendente; não generalizar os parâmetros herdados."
+     }
+    },
+    "propagacao.estacas": {
+     "estado": "suspenso",
+     "data_revisao": "2026-12-18",
+     "alcance": {
+      "verificado": [],
+      "por_rever": [
+       "texto"
+      ]
+     },
+     "fontes": [],
+     "nota": "O método está desativado nesta Agenda (dificuldade 4 e sem meses). Não equivale a impossibilidade botânica nem a proibição; rever antes de o recomendar.",
+     "adaptacao_local": {
+      "estado": "provisoria",
+      "nota": "Sardoura: confirmação local pendente; não generalizar os parâmetros herdados."
+     }
+    },
+    "propagacao.sementeira": {
+     "estado": "provisorio",
+     "data_revisao": "2026-12-18",
+     "alcance": {
+      "verificado": [],
+      "por_rever": [
+       "texto"
+      ]
+     },
+     "fontes": [],
+     "nota": "Método com parâmetros herdados sem validação documental individual de época e dificuldade. Não tomar os meses ou grau de facilidade como garantia.",
+     "adaptacao_local": {
+      "estado": "provisoria",
+      "nota": "Sardoura: confirmação local pendente; não generalizar os parâmetros herdados."
      }
     }
    }
@@ -57916,6 +62121,70 @@
      "adaptacao_local": {
       "estado": "provisoria",
       "nota": "Sem validação documental e observação datada na parcela de Santa Maria de Sardoura."
+     }
+    },
+    "legal": {
+     "estado": "provisorio",
+     "data_revisao": "2026-12-18",
+     "alcance": {
+      "verificado": [],
+      "por_rever": [
+       "texto"
+      ]
+     },
+     "fontes": [],
+     "nota": "Aviso legal existente ainda sem reconfirmação em fonte normativa atual. Antes de intervir, consultar a legislação aplicável e as entidades competentes.",
+     "adaptacao_local": {
+      "estado": "provisoria",
+      "nota": "Sardoura: confirmação local pendente; não generalizar os parâmetros herdados."
+     }
+    },
+    "nota_sardoura": {
+     "estado": "provisorio",
+     "data_revisao": "2026-12-18",
+     "alcance": {
+      "verificado": [],
+      "por_rever": [
+       "texto"
+      ]
+     },
+     "fontes": [],
+     "nota": "Conselho local herdado e ainda sem observações documentadas na parcela; confirmar exposição, geada, solo ou risco antes de agir.",
+     "adaptacao_local": {
+      "estado": "provisoria",
+      "nota": "Sardoura: confirmação local pendente; não generalizar os parâmetros herdados."
+     }
+    },
+    "propagacao.estacas": {
+     "estado": "suspenso",
+     "data_revisao": "2026-12-18",
+     "alcance": {
+      "verificado": [],
+      "por_rever": [
+       "texto"
+      ]
+     },
+     "fontes": [],
+     "nota": "O método está desativado nesta Agenda (dificuldade 4 e sem meses). Não equivale a impossibilidade botânica nem a proibição; rever antes de o recomendar.",
+     "adaptacao_local": {
+      "estado": "provisoria",
+      "nota": "Sardoura: confirmação local pendente; não generalizar os parâmetros herdados."
+     }
+    },
+    "propagacao.alporquia": {
+     "estado": "suspenso",
+     "data_revisao": "2026-12-18",
+     "alcance": {
+      "verificado": [],
+      "por_rever": [
+       "texto"
+      ]
+     },
+     "fontes": [],
+     "nota": "O método está desativado nesta Agenda (dificuldade 4 e sem meses). Não equivale a impossibilidade botânica nem a proibição; rever antes de o recomendar.",
+     "adaptacao_local": {
+      "estado": "provisoria",
+      "nota": "Sardoura: confirmação local pendente; não generalizar os parâmetros herdados."
      }
     }
    },

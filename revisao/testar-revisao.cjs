@@ -54,6 +54,13 @@ run('Revisão por campo de vigilância do grupo',(_p,t)=>{const r=record();r.alc
 run('Grupo não pode rever campos das intervenções',(_p,t)=>{t[0].revisao={texto:record()}},1);
 run('Revisão individual de intervenção',(_p,t)=>{t[0].intervencoes[0].revisao=record()},0);
 run('Adaptacao local com chave desconhecida',p=>review(p,{estado:'provisorio',data_revisao:date,nota:'Teste',adaptacao_local:{estado:'provisoria',nota:'Teste',validdao:true}}),1);
-run('Ausentes contam explicitamente no resumo',()=>{},0);
+run('Ausentes contam explicitamente no resumo',p=>{
+ // A ausência é criada nesta cópia temporária, mesmo quando a base já tem 100% de cobertura.
+ // Remover apenas um registo existente e manter intactos os dados reais do repositório.
+ const x=p.find(pl=>pl.revisao&&Object.keys(pl.revisao).length);
+ assert(x,'É necessária pelo menos uma ficha com revisão para o teste de ausência');
+ const k=Object.keys(x.revisao)[0];
+ delete x.revisao[k];
+},0);
 console.log(JSON.stringify(results,null,2));
 if(!process.argv.includes('--diagnostico'))assert(results.every(x=>x.pass),'Falhou a validação da revisão');

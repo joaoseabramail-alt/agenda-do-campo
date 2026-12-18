@@ -13,7 +13,7 @@ x.revisao[a.campo]={estado:'parcial',data_revisao:'2026-12-18',alcance:{verifica
 }
 return JSON.stringify(p,null,1)+'\n';}
 const raw=fs.readFileSync('plantas.json','utf8'),got=sha(raw);
-const baseline=[BASE,OUTPUT].includes(got)?raw:cp.execFileSync('git',['show','ccf5c55:plantas.json'],{encoding:'utf8',maxBuffer:10000000});
+const baseline=got===BASE?raw:cp.execFileSync('git',['show','5ac4431:plantas.json'],{encoding:'utf8',maxBuffer:10000000});
 assert([BASE,OUTPUT].includes(sha(baseline)),'Ficheiro de base inesperado');
 const expected=sha(baseline)===BASE?generate(baseline):baseline;
 assert.equal(sha(expected),OUTPUT,'SHA-256 de saída não corresponde ao manifesto');

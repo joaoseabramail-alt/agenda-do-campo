@@ -1,0 +1,3030 @@
+{
+  "versao": "v109",
+  "base": "5ac4431",
+  "data": "2026-12-18",
+  "fontes": {
+    "air": {
+      "titulo": "RHS — Air layering of plants",
+      "url": "https://www.rhs.org.uk/propagation/air-layering-plants",
+      "seccao": "Suitable for...; Air layering is effective for Ficus, Acer, magnolias, hazel, camellias, Forsythia, jasmine and lilac",
+      "consultado": "2026-12-18",
+      "sustenta": [
+        "tecnica"
+      ]
+    },
+    "layer": {
+      "titulo": "RHS — Layering",
+      "url": "https://www.rhs.org.uk/propagation/layering",
+      "seccao": "Suitable for... Hydrangea and other shrubs; layering is a general group technique",
+      "consultado": "2026-12-18",
+      "sustenta": [
+        "tecnica"
+      ]
+    },
+    "hard": {
+      "titulo": "RHS — Hardwood cuttings",
+      "url": "https://www.rhs.org.uk/propagation/hardwood-cuttings",
+      "seccao": "Suitable for... Ilex, Ribes, Vitis, Morus, Populus, Forsythia",
+      "consultado": "2026-12-18",
+      "sustenta": [
+        "tecnica"
+      ]
+    },
+    "soft": {
+      "titulo": "RHS — Softwood cuttings",
+      "url": "https://www.rhs.org.uk/propagation/softwood-cuttings",
+      "seccao": "Suitable for... deciduous magnolias, some maples, Hydrangea, shrubs; not all taxa/cultivars independently checked",
+      "consultado": "2026-12-18",
+      "sustenta": [
+        "tecnica"
+      ]
+    }
+  },
+  "alteracoes": [
+    {
+      "id": "ameixeira",
+      "campo": "propagacao.alporquia",
+      "dificuldade": 2,
+      "meses": [
+        4,
+        5,
+        6
+      ],
+      "estado": "provisorio",
+      "classe": "por_verificar",
+      "fonte": null
+    },
+    {
+      "id": "amendoeira",
+      "campo": "nota_sardoura",
+      "dificuldade": null,
+      "meses": null,
+      "estado": "provisorio",
+      "classe": "por_verificar",
+      "fonte": null
+    },
+    {
+      "id": "amendoeira",
+      "campo": "propagacao.estacas",
+      "dificuldade": 3,
+      "meses": [
+        6,
+        7
+      ],
+      "estado": "provisorio",
+      "classe": "por_verificar",
+      "fonte": null
+    },
+    {
+      "id": "amendoeira",
+      "campo": "propagacao.alporquia",
+      "dificuldade": 3,
+      "meses": [
+        4,
+        5,
+        6
+      ],
+      "estado": "provisorio",
+      "classe": "por_verificar",
+      "fonte": null
+    },
+    {
+      "id": "amoreira",
+      "campo": "propagacao.alporquia",
+      "dificuldade": 1,
+      "meses": [
+        4,
+        5,
+        6
+      ],
+      "estado": "provisorio",
+      "classe": "por_verificar",
+      "fonte": null
+    },
+    {
+      "id": "aveleira",
+      "campo": "propagacao.estacas",
+      "dificuldade": 3,
+      "meses": [
+        6,
+        7
+      ],
+      "estado": "provisorio",
+      "classe": "por_verificar",
+      "fonte": null
+    },
+    {
+      "id": "aveleira",
+      "campo": "propagacao.sementeira",
+      "dificuldade": 1,
+      "meses": [
+        10,
+        11
+      ],
+      "estado": "provisorio",
+      "classe": "por_verificar",
+      "fonte": null
+    },
+    {
+      "id": "aveleira",
+      "campo": "propagacao.alporquia",
+      "dificuldade": 2,
+      "meses": [
+        4,
+        5,
+        6
+      ],
+      "estado": "parcial",
+      "classe": "tecnica_de_grupo_documentada",
+      "fonte": "air"
+    },
+    {
+      "id": "castanheiro",
+      "campo": "nota_sardoura",
+      "dificuldade": null,
+      "meses": null,
+      "estado": "provisorio",
+      "classe": "por_verificar",
+      "fonte": null
+    },
+    {
+      "id": "castanheiro",
+      "campo": "propagacao.estacas",
+      "dificuldade": 4,
+      "meses": [],
+      "estado": "suspenso",
+      "classe": "nao_disponivel_no_calendario",
+      "fonte": null
+    },
+    {
+      "id": "castanheiro",
+      "campo": "propagacao.sementeira",
+      "dificuldade": 1,
+      "meses": [
+        10,
+        11
+      ],
+      "estado": "provisorio",
+      "classe": "por_verificar",
+      "fonte": null
+    },
+    {
+      "id": "castanheiro",
+      "campo": "propagacao.alporquia",
+      "dificuldade": 3,
+      "meses": [
+        4,
+        5,
+        6
+      ],
+      "estado": "provisorio",
+      "classe": "por_verificar",
+      "fonte": null
+    },
+    {
+      "id": "cerejeira",
+      "campo": "propagacao.estacas",
+      "dificuldade": 3,
+      "meses": [
+        5,
+        6,
+        7
+      ],
+      "estado": "provisorio",
+      "classe": "por_verificar",
+      "fonte": null
+    },
+    {
+      "id": "cerejeira",
+      "campo": "propagacao.alporquia",
+      "dificuldade": 2,
+      "meses": [
+        4,
+        5,
+        6
+      ],
+      "estado": "provisorio",
+      "classe": "por_verificar",
+      "fonte": null
+    },
+    {
+      "id": "laranjeira",
+      "campo": "propagacao.estacas",
+      "dificuldade": 2,
+      "meses": [
+        5,
+        6,
+        7,
+        8
+      ],
+      "estado": "provisorio",
+      "classe": "por_verificar",
+      "fonte": null
+    },
+    {
+      "id": "laranjeira",
+      "campo": "propagacao.alporquia",
+      "dificuldade": 1,
+      "meses": [
+        4,
+        5,
+        6
+      ],
+      "estado": "provisorio",
+      "classe": "por_verificar",
+      "fonte": null
+    },
+    {
+      "id": "limoeiro",
+      "campo": "propagacao.estacas",
+      "dificuldade": 2,
+      "meses": [
+        5,
+        6,
+        7,
+        8
+      ],
+      "estado": "provisorio",
+      "classe": "por_verificar",
+      "fonte": null
+    },
+    {
+      "id": "limoeiro",
+      "campo": "propagacao.alporquia",
+      "dificuldade": 1,
+      "meses": [
+        4,
+        5,
+        6
+      ],
+      "estado": "provisorio",
+      "classe": "por_verificar",
+      "fonte": null
+    },
+    {
+      "id": "tangerineira",
+      "campo": "propagacao.estacas",
+      "dificuldade": 2,
+      "meses": [
+        5,
+        6,
+        7,
+        8
+      ],
+      "estado": "provisorio",
+      "classe": "por_verificar",
+      "fonte": null
+    },
+    {
+      "id": "tangerineira",
+      "campo": "propagacao.alporquia",
+      "dificuldade": 1,
+      "meses": [
+        4,
+        5,
+        6
+      ],
+      "estado": "provisorio",
+      "classe": "por_verificar",
+      "fonte": null
+    },
+    {
+      "id": "damasqueiro",
+      "campo": "propagacao.estacas",
+      "dificuldade": 3,
+      "meses": [
+        5,
+        6,
+        7
+      ],
+      "estado": "provisorio",
+      "classe": "por_verificar",
+      "fonte": null
+    },
+    {
+      "id": "damasqueiro",
+      "campo": "propagacao.alporquia",
+      "dificuldade": 3,
+      "meses": [
+        4,
+        5,
+        6
+      ],
+      "estado": "provisorio",
+      "classe": "por_verificar",
+      "fonte": null
+    },
+    {
+      "id": "diospireiro",
+      "campo": "propagacao.estacas",
+      "dificuldade": 4,
+      "meses": [],
+      "estado": "suspenso",
+      "classe": "nao_disponivel_no_calendario",
+      "fonte": null
+    },
+    {
+      "id": "diospireiro",
+      "campo": "propagacao.alporquia",
+      "dificuldade": 3,
+      "meses": [
+        4,
+        5,
+        6
+      ],
+      "estado": "provisorio",
+      "classe": "por_verificar",
+      "fonte": null
+    },
+    {
+      "id": "feijoa",
+      "campo": "propagacao.estacas",
+      "dificuldade": 3,
+      "meses": [
+        6,
+        7,
+        8
+      ],
+      "estado": "provisorio",
+      "classe": "por_verificar",
+      "fonte": null
+    },
+    {
+      "id": "feijoa",
+      "campo": "propagacao.alporquia",
+      "dificuldade": 2,
+      "meses": [
+        4,
+        5,
+        6
+      ],
+      "estado": "provisorio",
+      "classe": "por_verificar",
+      "fonte": null
+    },
+    {
+      "id": "figueira",
+      "campo": "propagacao.alporquia",
+      "dificuldade": 1,
+      "meses": [
+        4,
+        5,
+        6,
+        3
+      ],
+      "estado": "parcial",
+      "classe": "tecnica_de_grupo_documentada",
+      "fonte": "air"
+    },
+    {
+      "id": "macieira",
+      "campo": "propagacao.estacas",
+      "dificuldade": 3,
+      "meses": [
+        6,
+        7
+      ],
+      "estado": "provisorio",
+      "classe": "por_verificar",
+      "fonte": null
+    },
+    {
+      "id": "macieira",
+      "campo": "propagacao.alporquia",
+      "dificuldade": 2,
+      "meses": [
+        4,
+        5,
+        6
+      ],
+      "estado": "provisorio",
+      "classe": "por_verificar",
+      "fonte": null
+    },
+    {
+      "id": "marmeleiro",
+      "campo": "propagacao.alporquia",
+      "dificuldade": 1,
+      "meses": [
+        4,
+        5,
+        6
+      ],
+      "estado": "provisorio",
+      "classe": "por_verificar",
+      "fonte": null
+    },
+    {
+      "id": "medronheiro",
+      "campo": "propagacao.estacas",
+      "dificuldade": 3,
+      "meses": [
+        8,
+        9,
+        10
+      ],
+      "estado": "provisorio",
+      "classe": "por_verificar",
+      "fonte": null
+    },
+    {
+      "id": "medronheiro",
+      "campo": "propagacao.alporquia",
+      "dificuldade": 2,
+      "meses": [
+        4,
+        5,
+        6
+      ],
+      "estado": "provisorio",
+      "classe": "por_verificar",
+      "fonte": null
+    },
+    {
+      "id": "nectarina",
+      "campo": "propagacao.estacas",
+      "dificuldade": 3,
+      "meses": [
+        5,
+        6,
+        7
+      ],
+      "estado": "provisorio",
+      "classe": "por_verificar",
+      "fonte": null
+    },
+    {
+      "id": "nectarina",
+      "campo": "propagacao.alporquia",
+      "dificuldade": 3,
+      "meses": [
+        4,
+        5,
+        6
+      ],
+      "estado": "provisorio",
+      "classe": "por_verificar",
+      "fonte": null
+    },
+    {
+      "id": "nespereira",
+      "campo": "nota_sardoura",
+      "dificuldade": null,
+      "meses": null,
+      "estado": "provisorio",
+      "classe": "por_verificar",
+      "fonte": null
+    },
+    {
+      "id": "nespereira",
+      "campo": "propagacao.estacas",
+      "dificuldade": 3,
+      "meses": [
+        6,
+        7,
+        8
+      ],
+      "estado": "provisorio",
+      "classe": "por_verificar",
+      "fonte": null
+    },
+    {
+      "id": "nespereira",
+      "campo": "propagacao.sementeira",
+      "dificuldade": 1,
+      "meses": [
+        5,
+        6,
+        7
+      ],
+      "estado": "provisorio",
+      "classe": "por_verificar",
+      "fonte": null
+    },
+    {
+      "id": "nespereira",
+      "campo": "propagacao.alporquia",
+      "dificuldade": 2,
+      "meses": [
+        4,
+        5,
+        6
+      ],
+      "estado": "provisorio",
+      "classe": "por_verificar",
+      "fonte": null
+    },
+    {
+      "id": "nogueira",
+      "campo": "propagacao.estacas",
+      "dificuldade": 4,
+      "meses": [],
+      "estado": "suspenso",
+      "classe": "nao_disponivel_no_calendario",
+      "fonte": null
+    },
+    {
+      "id": "nogueira",
+      "campo": "propagacao.alporquia",
+      "dificuldade": 4,
+      "meses": [],
+      "estado": "suspenso",
+      "classe": "nao_disponivel_no_calendario",
+      "fonte": null
+    },
+    {
+      "id": "oliveira",
+      "campo": "legal",
+      "dificuldade": null,
+      "meses": null,
+      "estado": "provisorio",
+      "classe": "por_verificar",
+      "fonte": null
+    },
+    {
+      "id": "oliveira",
+      "campo": "propagacao.alporquia",
+      "dificuldade": 1,
+      "meses": [
+        4,
+        5,
+        6
+      ],
+      "estado": "provisorio",
+      "classe": "por_verificar",
+      "fonte": null
+    },
+    {
+      "id": "pereira",
+      "campo": "propagacao.estacas",
+      "dificuldade": 3,
+      "meses": [
+        6,
+        7
+      ],
+      "estado": "provisorio",
+      "classe": "por_verificar",
+      "fonte": null
+    },
+    {
+      "id": "pereira",
+      "campo": "propagacao.alporquia",
+      "dificuldade": 2,
+      "meses": [
+        4,
+        5,
+        6
+      ],
+      "estado": "provisorio",
+      "classe": "por_verificar",
+      "fonte": null
+    },
+    {
+      "id": "pessegueiro",
+      "campo": "propagacao.estacas",
+      "dificuldade": 3,
+      "meses": [
+        5,
+        6,
+        7
+      ],
+      "estado": "provisorio",
+      "classe": "por_verificar",
+      "fonte": null
+    },
+    {
+      "id": "pessegueiro",
+      "campo": "propagacao.alporquia",
+      "dificuldade": 3,
+      "meses": [
+        4,
+        5,
+        6
+      ],
+      "estado": "provisorio",
+      "classe": "por_verificar",
+      "fonte": null
+    },
+    {
+      "id": "pistacheiro",
+      "campo": "nota_sardoura",
+      "dificuldade": null,
+      "meses": null,
+      "estado": "provisorio",
+      "classe": "por_verificar",
+      "fonte": null
+    },
+    {
+      "id": "pistacheiro",
+      "campo": "propagacao.estacas",
+      "dificuldade": 4,
+      "meses": [],
+      "estado": "suspenso",
+      "classe": "nao_disponivel_no_calendario",
+      "fonte": null
+    },
+    {
+      "id": "pistacheiro",
+      "campo": "propagacao.alporquia",
+      "dificuldade": 4,
+      "meses": [],
+      "estado": "suspenso",
+      "classe": "nao_disponivel_no_calendario",
+      "fonte": null
+    },
+    {
+      "id": "romazeira",
+      "campo": "propagacao.alporquia",
+      "dificuldade": 1,
+      "meses": [
+        4,
+        5,
+        6
+      ],
+      "estado": "provisorio",
+      "classe": "por_verificar",
+      "fonte": null
+    },
+    {
+      "id": "framboeseira",
+      "campo": "divisao",
+      "dificuldade": null,
+      "meses": null,
+      "estado": "provisorio",
+      "classe": "por_verificar",
+      "fonte": null
+    },
+    {
+      "id": "groselheira",
+      "campo": "propagacao.alporquia",
+      "dificuldade": 1,
+      "meses": [
+        4,
+        5,
+        6
+      ],
+      "estado": "provisorio",
+      "classe": "por_verificar",
+      "fonte": null
+    },
+    {
+      "id": "kiwi",
+      "campo": "propagacao.alporquia",
+      "dificuldade": 2,
+      "meses": [
+        4,
+        5,
+        6
+      ],
+      "estado": "provisorio",
+      "classe": "por_verificar",
+      "fonte": null
+    },
+    {
+      "id": "mirtilo",
+      "campo": "propagacao.estacas",
+      "dificuldade": 2,
+      "meses": [
+        6,
+        7,
+        8
+      ],
+      "estado": "provisorio",
+      "classe": "por_verificar",
+      "fonte": null
+    },
+    {
+      "id": "mirtilo",
+      "campo": "propagacao.alporquia",
+      "dificuldade": 2,
+      "meses": [
+        4,
+        5,
+        6
+      ],
+      "estado": "provisorio",
+      "classe": "por_verificar",
+      "fonte": null
+    },
+    {
+      "id": "morangueiro",
+      "campo": "divisao",
+      "dificuldade": null,
+      "meses": null,
+      "estado": "provisorio",
+      "classe": "por_verificar",
+      "fonte": null
+    },
+    {
+      "id": "uva_mesa",
+      "campo": "propagacao.alporquia",
+      "dificuldade": 1,
+      "meses": [
+        4,
+        5,
+        6
+      ],
+      "estado": "provisorio",
+      "classe": "por_verificar",
+      "fonte": null
+    },
+    {
+      "id": "videira",
+      "campo": "propagacao.alporquia",
+      "dificuldade": 1,
+      "meses": [
+        4,
+        5,
+        6
+      ],
+      "estado": "provisorio",
+      "classe": "por_verificar",
+      "fonte": null
+    },
+    {
+      "id": "alecrim",
+      "campo": "propagacao.alporquia",
+      "dificuldade": 1,
+      "meses": [
+        4,
+        5,
+        6
+      ],
+      "estado": "provisorio",
+      "classe": "por_verificar",
+      "fonte": null
+    },
+    {
+      "id": "lavanda",
+      "campo": "propagacao.alporquia",
+      "dificuldade": 1,
+      "meses": [
+        4,
+        5,
+        6
+      ],
+      "estado": "provisorio",
+      "classe": "por_verificar",
+      "fonte": null
+    },
+    {
+      "id": "loureiro",
+      "campo": "divisao",
+      "dificuldade": null,
+      "meses": null,
+      "estado": "provisorio",
+      "classe": "por_verificar",
+      "fonte": null
+    },
+    {
+      "id": "loureiro",
+      "campo": "propagacao.estacas",
+      "dificuldade": 2,
+      "meses": [
+        8,
+        9,
+        10
+      ],
+      "estado": "provisorio",
+      "classe": "por_verificar",
+      "fonte": null
+    },
+    {
+      "id": "loureiro",
+      "campo": "propagacao.sementeira",
+      "dificuldade": 2,
+      "meses": [
+        10,
+        11
+      ],
+      "estado": "provisorio",
+      "classe": "por_verificar",
+      "fonte": null
+    },
+    {
+      "id": "loureiro",
+      "campo": "propagacao.alporquia",
+      "dificuldade": 1,
+      "meses": [
+        4,
+        5,
+        6
+      ],
+      "estado": "provisorio",
+      "classe": "por_verificar",
+      "fonte": null
+    },
+    {
+      "id": "salva",
+      "campo": "propagacao.alporquia",
+      "dificuldade": 1,
+      "meses": [
+        4,
+        5,
+        6
+      ],
+      "estado": "provisorio",
+      "classe": "por_verificar",
+      "fonte": null
+    },
+    {
+      "id": "tomilho",
+      "campo": "legal",
+      "dificuldade": null,
+      "meses": null,
+      "estado": "provisorio",
+      "classe": "por_verificar",
+      "fonte": null
+    },
+    {
+      "id": "tomilho",
+      "campo": "propagacao.alporquia",
+      "dificuldade": 1,
+      "meses": [
+        4,
+        5,
+        6
+      ],
+      "estado": "provisorio",
+      "classe": "por_verificar",
+      "fonte": null
+    },
+    {
+      "id": "amieiro",
+      "campo": "propagacao.estacas",
+      "dificuldade": 3,
+      "meses": [
+        6,
+        7,
+        8
+      ],
+      "estado": "provisorio",
+      "classe": "por_verificar",
+      "fonte": null
+    },
+    {
+      "id": "amieiro",
+      "campo": "propagacao.alporquia",
+      "dificuldade": 3,
+      "meses": [
+        4,
+        5,
+        6
+      ],
+      "estado": "provisorio",
+      "classe": "por_verificar",
+      "fonte": null
+    },
+    {
+      "id": "arvore_ferro",
+      "campo": "propagacao.estacas",
+      "dificuldade": 3,
+      "meses": [
+        6,
+        7,
+        8
+      ],
+      "estado": "provisorio",
+      "classe": "por_verificar",
+      "fonte": null
+    },
+    {
+      "id": "arvore_ferro",
+      "campo": "propagacao.sementeira",
+      "dificuldade": 3,
+      "meses": [
+        10,
+        11
+      ],
+      "estado": "provisorio",
+      "classe": "por_verificar",
+      "fonte": null
+    },
+    {
+      "id": "arvore_ferro",
+      "campo": "propagacao.alporquia",
+      "dificuldade": 2,
+      "meses": [
+        4,
+        5,
+        6
+      ],
+      "estado": "provisorio",
+      "classe": "por_verificar",
+      "fonte": null
+    },
+    {
+      "id": "azereiro",
+      "campo": "legal",
+      "dificuldade": null,
+      "meses": null,
+      "estado": "provisorio",
+      "classe": "por_verificar",
+      "fonte": null
+    },
+    {
+      "id": "azereiro",
+      "campo": "propagacao.estacas",
+      "dificuldade": 2,
+      "meses": [
+        8,
+        9,
+        10
+      ],
+      "estado": "provisorio",
+      "classe": "por_verificar",
+      "fonte": null
+    },
+    {
+      "id": "azereiro",
+      "campo": "propagacao.sementeira",
+      "dificuldade": 2,
+      "meses": [
+        10,
+        11
+      ],
+      "estado": "provisorio",
+      "classe": "por_verificar",
+      "fonte": null
+    },
+    {
+      "id": "azereiro",
+      "campo": "propagacao.alporquia",
+      "dificuldade": 2,
+      "meses": [
+        4,
+        5,
+        6
+      ],
+      "estado": "provisorio",
+      "classe": "por_verificar",
+      "fonte": null
+    },
+    {
+      "id": "azevinho",
+      "campo": "legal",
+      "dificuldade": null,
+      "meses": null,
+      "estado": "provisorio",
+      "classe": "por_verificar",
+      "fonte": null
+    },
+    {
+      "id": "azevinho",
+      "campo": "propagacao.estacas",
+      "dificuldade": 2,
+      "meses": [
+        8,
+        9,
+        10,
+        11
+      ],
+      "estado": "parcial",
+      "classe": "tecnica_de_grupo_documentada",
+      "fonte": "hard"
+    },
+    {
+      "id": "azevinho",
+      "campo": "propagacao.sementeira",
+      "dificuldade": 3,
+      "meses": [
+        10,
+        11
+      ],
+      "estado": "provisorio",
+      "classe": "por_verificar",
+      "fonte": null
+    },
+    {
+      "id": "azevinho",
+      "campo": "propagacao.alporquia",
+      "dificuldade": 2,
+      "meses": [
+        4,
+        5,
+        6
+      ],
+      "estado": "provisorio",
+      "classe": "por_verificar",
+      "fonte": null
+    },
+    {
+      "id": "bordo_japones",
+      "campo": "propagacao.estacas",
+      "dificuldade": 3,
+      "meses": [
+        5,
+        6,
+        7
+      ],
+      "estado": "parcial",
+      "classe": "tecnica_de_grupo_documentada",
+      "fonte": "soft"
+    },
+    {
+      "id": "bordo_japones",
+      "campo": "propagacao.alporquia",
+      "dificuldade": 1,
+      "meses": [
+        4,
+        5,
+        6
+      ],
+      "estado": "parcial",
+      "classe": "tecnica_de_grupo_documentada",
+      "fonte": "air"
+    },
+    {
+      "id": "carvalho_alvarinho",
+      "campo": "propagacao.estacas",
+      "dificuldade": 4,
+      "meses": [],
+      "estado": "suspenso",
+      "classe": "nao_disponivel_no_calendario",
+      "fonte": null
+    },
+    {
+      "id": "carvalho_alvarinho",
+      "campo": "propagacao.sementeira",
+      "dificuldade": 1,
+      "meses": [
+        10,
+        11
+      ],
+      "estado": "provisorio",
+      "classe": "por_verificar",
+      "fonte": null
+    },
+    {
+      "id": "carvalho_alvarinho",
+      "campo": "propagacao.alporquia",
+      "dificuldade": 4,
+      "meses": [],
+      "estado": "suspenso",
+      "classe": "nao_disponivel_no_calendario",
+      "fonte": null
+    },
+    {
+      "id": "carvalho_pantanos",
+      "campo": "propagacao.estacas",
+      "dificuldade": 4,
+      "meses": [],
+      "estado": "suspenso",
+      "classe": "nao_disponivel_no_calendario",
+      "fonte": null
+    },
+    {
+      "id": "carvalho_pantanos",
+      "campo": "propagacao.alporquia",
+      "dificuldade": 4,
+      "meses": [],
+      "estado": "suspenso",
+      "classe": "nao_disponivel_no_calendario",
+      "fonte": null
+    },
+    {
+      "id": "carvalho_negral",
+      "campo": "propagacao.estacas",
+      "dificuldade": 4,
+      "meses": [],
+      "estado": "suspenso",
+      "classe": "nao_disponivel_no_calendario",
+      "fonte": null
+    },
+    {
+      "id": "carvalho_negral",
+      "campo": "propagacao.sementeira",
+      "dificuldade": 1,
+      "meses": [
+        10,
+        11
+      ],
+      "estado": "provisorio",
+      "classe": "por_verificar",
+      "fonte": null
+    },
+    {
+      "id": "carvalho_negral",
+      "campo": "propagacao.alporquia",
+      "dificuldade": 4,
+      "meses": [],
+      "estado": "suspenso",
+      "classe": "nao_disponivel_no_calendario",
+      "fonte": null
+    },
+    {
+      "id": "cerejeira_brava",
+      "campo": "propagacao.estacas",
+      "dificuldade": 3,
+      "meses": [
+        6,
+        7
+      ],
+      "estado": "provisorio",
+      "classe": "por_verificar",
+      "fonte": null
+    },
+    {
+      "id": "cerejeira_brava",
+      "campo": "propagacao.sementeira",
+      "dificuldade": 2,
+      "meses": [
+        10,
+        11
+      ],
+      "estado": "provisorio",
+      "classe": "por_verificar",
+      "fonte": null
+    },
+    {
+      "id": "cerejeira_brava",
+      "campo": "propagacao.alporquia",
+      "dificuldade": 2,
+      "meses": [
+        4,
+        5,
+        6
+      ],
+      "estado": "provisorio",
+      "classe": "por_verificar",
+      "fonte": null
+    },
+    {
+      "id": "cerejeira_japao",
+      "campo": "propagacao.estacas",
+      "dificuldade": 3,
+      "meses": [
+        5,
+        6,
+        7
+      ],
+      "estado": "provisorio",
+      "classe": "por_verificar",
+      "fonte": null
+    },
+    {
+      "id": "cerejeira_japao",
+      "campo": "propagacao.alporquia",
+      "dificuldade": 2,
+      "meses": [
+        4,
+        5,
+        6
+      ],
+      "estado": "provisorio",
+      "classe": "por_verificar",
+      "fonte": null
+    },
+    {
+      "id": "choupo",
+      "campo": "propagacao.sementeira",
+      "dificuldade": 2,
+      "meses": [
+        5,
+        6
+      ],
+      "estado": "provisorio",
+      "classe": "por_verificar",
+      "fonte": null
+    },
+    {
+      "id": "choupo",
+      "campo": "propagacao.alporquia",
+      "dificuldade": 1,
+      "meses": [
+        4,
+        5,
+        6
+      ],
+      "estado": "provisorio",
+      "classe": "por_verificar",
+      "fonte": null
+    },
+    {
+      "id": "cornus_kousa",
+      "campo": "propagacao.estacas",
+      "dificuldade": 3,
+      "meses": [
+        6,
+        7,
+        8
+      ],
+      "estado": "provisorio",
+      "classe": "por_verificar",
+      "fonte": null
+    },
+    {
+      "id": "cornus_kousa",
+      "campo": "propagacao.sementeira",
+      "dificuldade": 3,
+      "meses": [
+        10,
+        11
+      ],
+      "estado": "provisorio",
+      "classe": "por_verificar",
+      "fonte": null
+    },
+    {
+      "id": "cornus_kousa",
+      "campo": "propagacao.alporquia",
+      "dificuldade": 2,
+      "meses": [
+        4,
+        5,
+        6
+      ],
+      "estado": "provisorio",
+      "classe": "por_verificar",
+      "fonte": null
+    },
+    {
+      "id": "extremosa",
+      "campo": "propagacao.estacas",
+      "dificuldade": 1,
+      "meses": [
+        5,
+        6,
+        7,
+        8
+      ],
+      "estado": "provisorio",
+      "classe": "por_verificar",
+      "fonte": null
+    },
+    {
+      "id": "extremosa",
+      "campo": "propagacao.alporquia",
+      "dificuldade": 1,
+      "meses": [
+        4,
+        5,
+        6
+      ],
+      "estado": "provisorio",
+      "classe": "por_verificar",
+      "fonte": null
+    },
+    {
+      "id": "freixo",
+      "campo": "propagacao.estacas",
+      "dificuldade": 3,
+      "meses": [
+        6,
+        7,
+        8
+      ],
+      "estado": "provisorio",
+      "classe": "por_verificar",
+      "fonte": null
+    },
+    {
+      "id": "freixo",
+      "campo": "propagacao.sementeira",
+      "dificuldade": 2,
+      "meses": [
+        10,
+        11
+      ],
+      "estado": "provisorio",
+      "classe": "por_verificar",
+      "fonte": null
+    },
+    {
+      "id": "freixo",
+      "campo": "propagacao.alporquia",
+      "dificuldade": 3,
+      "meses": [
+        4,
+        5,
+        6
+      ],
+      "estado": "provisorio",
+      "classe": "por_verificar",
+      "fonte": null
+    },
+    {
+      "id": "ginkgo",
+      "campo": "propagacao.estacas",
+      "dificuldade": 2,
+      "meses": [
+        6,
+        7,
+        8
+      ],
+      "estado": "provisorio",
+      "classe": "por_verificar",
+      "fonte": null
+    },
+    {
+      "id": "ginkgo",
+      "campo": "propagacao.alporquia",
+      "dificuldade": 2,
+      "meses": [
+        4,
+        5,
+        6
+      ],
+      "estado": "provisorio",
+      "classe": "por_verificar",
+      "fonte": null
+    },
+    {
+      "id": "liquidambar",
+      "campo": "propagacao.estacas",
+      "dificuldade": 3,
+      "meses": [
+        5,
+        6,
+        7
+      ],
+      "estado": "provisorio",
+      "classe": "por_verificar",
+      "fonte": null
+    },
+    {
+      "id": "liquidambar",
+      "campo": "propagacao.alporquia",
+      "dificuldade": 3,
+      "meses": [
+        4,
+        5,
+        6
+      ],
+      "estado": "provisorio",
+      "classe": "por_verificar",
+      "fonte": null
+    },
+    {
+      "id": "magnolia_grandiflora",
+      "campo": "propagacao.estacas",
+      "dificuldade": 2,
+      "meses": [
+        7,
+        8,
+        9
+      ],
+      "estado": "provisorio",
+      "classe": "por_verificar",
+      "fonte": null
+    },
+    {
+      "id": "magnolia_grandiflora",
+      "campo": "propagacao.alporquia",
+      "dificuldade": 1,
+      "meses": [
+        4,
+        5,
+        6
+      ],
+      "estado": "parcial",
+      "classe": "tecnica_de_grupo_documentada",
+      "fonte": "air"
+    },
+    {
+      "id": "magnolia_stellata",
+      "campo": "propagacao.estacas",
+      "dificuldade": 2,
+      "meses": [
+        6,
+        7,
+        8
+      ],
+      "estado": "parcial",
+      "classe": "tecnica_de_grupo_documentada",
+      "fonte": "soft"
+    },
+    {
+      "id": "magnolia_stellata",
+      "campo": "propagacao.sementeira",
+      "dificuldade": 2,
+      "meses": [
+        10,
+        11
+      ],
+      "estado": "provisorio",
+      "classe": "por_verificar",
+      "fonte": null
+    },
+    {
+      "id": "magnolia_stellata",
+      "campo": "propagacao.alporquia",
+      "dificuldade": 2,
+      "meses": [
+        4,
+        5,
+        6
+      ],
+      "estado": "parcial",
+      "classe": "tecnica_de_grupo_documentada",
+      "fonte": "air"
+    },
+    {
+      "id": "olaia",
+      "campo": "propagacao.estacas",
+      "dificuldade": 3,
+      "meses": [
+        6,
+        7
+      ],
+      "estado": "provisorio",
+      "classe": "por_verificar",
+      "fonte": null
+    },
+    {
+      "id": "olaia",
+      "campo": "propagacao.alporquia",
+      "dificuldade": 3,
+      "meses": [
+        4,
+        5,
+        6
+      ],
+      "estado": "provisorio",
+      "classe": "por_verificar",
+      "fonte": null
+    },
+    {
+      "id": "pilriteiro",
+      "campo": "propagacao.estacas",
+      "dificuldade": 3,
+      "meses": [
+        6,
+        7,
+        8
+      ],
+      "estado": "provisorio",
+      "classe": "por_verificar",
+      "fonte": null
+    },
+    {
+      "id": "pilriteiro",
+      "campo": "propagacao.sementeira",
+      "dificuldade": 3,
+      "meses": [
+        10,
+        11
+      ],
+      "estado": "provisorio",
+      "classe": "por_verificar",
+      "fonte": null
+    },
+    {
+      "id": "pilriteiro",
+      "campo": "propagacao.alporquia",
+      "dificuldade": 3,
+      "meses": [
+        4,
+        5,
+        6
+      ],
+      "estado": "provisorio",
+      "classe": "por_verificar",
+      "fonte": null
+    },
+    {
+      "id": "pinheiro_manso",
+      "campo": "legal",
+      "dificuldade": null,
+      "meses": null,
+      "estado": "provisorio",
+      "classe": "por_verificar",
+      "fonte": null
+    },
+    {
+      "id": "pinheiro_manso",
+      "campo": "propagacao.estacas",
+      "dificuldade": 4,
+      "meses": [],
+      "estado": "suspenso",
+      "classe": "nao_disponivel_no_calendario",
+      "fonte": null
+    },
+    {
+      "id": "pinheiro_manso",
+      "campo": "propagacao.alporquia",
+      "dificuldade": 4,
+      "meses": [],
+      "estado": "suspenso",
+      "classe": "nao_disponivel_no_calendario",
+      "fonte": null
+    },
+    {
+      "id": "platano",
+      "campo": "propagacao.alporquia",
+      "dificuldade": 2,
+      "meses": [
+        4,
+        5,
+        6
+      ],
+      "estado": "provisorio",
+      "classe": "por_verificar",
+      "fonte": null
+    },
+    {
+      "id": "salgueiro_cinzento",
+      "campo": "propagacao.sementeira",
+      "dificuldade": 1,
+      "meses": [
+        5,
+        6
+      ],
+      "estado": "provisorio",
+      "classe": "por_verificar",
+      "fonte": null
+    },
+    {
+      "id": "salgueiro_cinzento",
+      "campo": "propagacao.alporquia",
+      "dificuldade": 1,
+      "meses": [
+        4,
+        5,
+        6
+      ],
+      "estado": "provisorio",
+      "classe": "por_verificar",
+      "fonte": null
+    },
+    {
+      "id": "sanguinho",
+      "campo": "propagacao.estacas",
+      "dificuldade": 2,
+      "meses": [
+        6,
+        7,
+        8
+      ],
+      "estado": "provisorio",
+      "classe": "por_verificar",
+      "fonte": null
+    },
+    {
+      "id": "sanguinho",
+      "campo": "propagacao.sementeira",
+      "dificuldade": 2,
+      "meses": [
+        10,
+        11
+      ],
+      "estado": "provisorio",
+      "classe": "por_verificar",
+      "fonte": null
+    },
+    {
+      "id": "sanguinho",
+      "campo": "propagacao.alporquia",
+      "dificuldade": 2,
+      "meses": [
+        4,
+        5,
+        6
+      ],
+      "estado": "provisorio",
+      "classe": "por_verificar",
+      "fonte": null
+    },
+    {
+      "id": "sobreiro",
+      "campo": "legal",
+      "dificuldade": null,
+      "meses": null,
+      "estado": "provisorio",
+      "classe": "por_verificar",
+      "fonte": null
+    },
+    {
+      "id": "sobreiro",
+      "campo": "propagacao.estacas",
+      "dificuldade": 4,
+      "meses": [],
+      "estado": "suspenso",
+      "classe": "nao_disponivel_no_calendario",
+      "fonte": null
+    },
+    {
+      "id": "sobreiro",
+      "campo": "propagacao.sementeira",
+      "dificuldade": 1,
+      "meses": [
+        10,
+        11
+      ],
+      "estado": "provisorio",
+      "classe": "por_verificar",
+      "fonte": null
+    },
+    {
+      "id": "sobreiro",
+      "campo": "propagacao.alporquia",
+      "dificuldade": 4,
+      "meses": [],
+      "estado": "suspenso",
+      "classe": "nao_disponivel_no_calendario",
+      "fonte": null
+    },
+    {
+      "id": "stewartia",
+      "campo": "propagacao.estacas",
+      "dificuldade": 3,
+      "meses": [
+        6,
+        7,
+        8
+      ],
+      "estado": "provisorio",
+      "classe": "por_verificar",
+      "fonte": null
+    },
+    {
+      "id": "stewartia",
+      "campo": "propagacao.sementeira",
+      "dificuldade": 3,
+      "meses": [
+        10,
+        11
+      ],
+      "estado": "provisorio",
+      "classe": "por_verificar",
+      "fonte": null
+    },
+    {
+      "id": "stewartia",
+      "campo": "propagacao.alporquia",
+      "dificuldade": 3,
+      "meses": [
+        4,
+        5,
+        6
+      ],
+      "estado": "provisorio",
+      "classe": "por_verificar",
+      "fonte": null
+    },
+    {
+      "id": "tilia",
+      "campo": "propagacao.estacas",
+      "dificuldade": 3,
+      "meses": [
+        6,
+        7,
+        8
+      ],
+      "estado": "provisorio",
+      "classe": "por_verificar",
+      "fonte": null
+    },
+    {
+      "id": "tilia",
+      "campo": "propagacao.sementeira",
+      "dificuldade": 3,
+      "meses": [
+        10,
+        11
+      ],
+      "estado": "provisorio",
+      "classe": "por_verificar",
+      "fonte": null
+    },
+    {
+      "id": "tilia",
+      "campo": "propagacao.alporquia",
+      "dificuldade": 2,
+      "meses": [
+        4,
+        5,
+        6
+      ],
+      "estado": "provisorio",
+      "classe": "por_verificar",
+      "fonte": null
+    },
+    {
+      "id": "vidoeiro",
+      "campo": "propagacao.estacas",
+      "dificuldade": 3,
+      "meses": [
+        5,
+        6,
+        7
+      ],
+      "estado": "provisorio",
+      "classe": "por_verificar",
+      "fonte": null
+    },
+    {
+      "id": "vidoeiro",
+      "campo": "propagacao.alporquia",
+      "dificuldade": 3,
+      "meses": [
+        4,
+        5,
+        6
+      ],
+      "estado": "provisorio",
+      "classe": "por_verificar",
+      "fonte": null
+    },
+    {
+      "id": "aucuba",
+      "campo": "propagacao.estacas",
+      "dificuldade": 1,
+      "meses": [
+        8,
+        9,
+        10,
+        11
+      ],
+      "estado": "provisorio",
+      "classe": "por_verificar",
+      "fonte": null
+    },
+    {
+      "id": "aucuba",
+      "campo": "propagacao.sementeira",
+      "dificuldade": 3,
+      "meses": [
+        10,
+        11
+      ],
+      "estado": "provisorio",
+      "classe": "por_verificar",
+      "fonte": null
+    },
+    {
+      "id": "aucuba",
+      "campo": "propagacao.alporquia",
+      "dificuldade": 1,
+      "meses": [
+        4,
+        5,
+        6
+      ],
+      "estado": "provisorio",
+      "classe": "por_verificar",
+      "fonte": null
+    },
+    {
+      "id": "azalea",
+      "campo": "propagacao.estacas",
+      "dificuldade": 2,
+      "meses": [
+        6,
+        7,
+        8
+      ],
+      "estado": "provisorio",
+      "classe": "por_verificar",
+      "fonte": null
+    },
+    {
+      "id": "azalea",
+      "campo": "propagacao.alporquia",
+      "dificuldade": 1,
+      "meses": [
+        4,
+        5,
+        6,
+        3
+      ],
+      "estado": "provisorio",
+      "classe": "por_verificar",
+      "fonte": null
+    },
+    {
+      "id": "budleia",
+      "campo": "legal",
+      "dificuldade": null,
+      "meses": null,
+      "estado": "provisorio",
+      "classe": "por_verificar",
+      "fonte": null
+    },
+    {
+      "id": "budleia",
+      "campo": "propagacao.estacas",
+      "dificuldade": 1,
+      "meses": [
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "estado": "provisorio",
+      "classe": "por_verificar",
+      "fonte": null
+    },
+    {
+      "id": "budleia",
+      "campo": "propagacao.alporquia",
+      "dificuldade": 1,
+      "meses": [
+        4,
+        5,
+        6
+      ],
+      "estado": "provisorio",
+      "classe": "por_verificar",
+      "fonte": null
+    },
+    {
+      "id": "buganvilia",
+      "campo": "propagacao.estacas",
+      "dificuldade": 2,
+      "meses": [
+        6,
+        7,
+        8
+      ],
+      "estado": "provisorio",
+      "classe": "por_verificar",
+      "fonte": null
+    },
+    {
+      "id": "buganvilia",
+      "campo": "propagacao.alporquia",
+      "dificuldade": 1,
+      "meses": [
+        4,
+        5,
+        6
+      ],
+      "estado": "provisorio",
+      "classe": "por_verificar",
+      "fonte": null
+    },
+    {
+      "id": "buxo",
+      "campo": "propagacao.estacas",
+      "dificuldade": 1,
+      "meses": [
+        6,
+        8,
+        9,
+        10,
+        11
+      ],
+      "estado": "provisorio",
+      "classe": "por_verificar",
+      "fonte": null
+    },
+    {
+      "id": "buxo",
+      "campo": "propagacao.sementeira",
+      "dificuldade": 3,
+      "meses": [
+        10,
+        11
+      ],
+      "estado": "provisorio",
+      "classe": "por_verificar",
+      "fonte": null
+    },
+    {
+      "id": "buxo",
+      "campo": "propagacao.alporquia",
+      "dificuldade": 1,
+      "meses": [
+        4,
+        5,
+        6
+      ],
+      "estado": "provisorio",
+      "classe": "por_verificar",
+      "fonte": null
+    },
+    {
+      "id": "camelia",
+      "campo": "propagacao.estacas",
+      "dificuldade": 2,
+      "meses": [
+        7,
+        8,
+        9
+      ],
+      "estado": "provisorio",
+      "classe": "por_verificar",
+      "fonte": null
+    },
+    {
+      "id": "camelia",
+      "campo": "propagacao.sementeira",
+      "dificuldade": 2,
+      "meses": [
+        10,
+        11
+      ],
+      "estado": "provisorio",
+      "classe": "por_verificar",
+      "fonte": null
+    },
+    {
+      "id": "camelia",
+      "campo": "propagacao.alporquia",
+      "dificuldade": 1,
+      "meses": [
+        4,
+        5,
+        6,
+        3
+      ],
+      "estado": "parcial",
+      "classe": "tecnica_de_grupo_documentada",
+      "fonte": "air"
+    },
+    {
+      "id": "crisantemo",
+      "campo": "divisao",
+      "dificuldade": null,
+      "meses": null,
+      "estado": "provisorio",
+      "classe": "por_verificar",
+      "fonte": null
+    },
+    {
+      "id": "folhado",
+      "campo": "propagacao.estacas",
+      "dificuldade": 1,
+      "meses": [
+        8,
+        9,
+        10
+      ],
+      "estado": "provisorio",
+      "classe": "por_verificar",
+      "fonte": null
+    },
+    {
+      "id": "folhado",
+      "campo": "propagacao.sementeira",
+      "dificuldade": 3,
+      "meses": [
+        10,
+        11
+      ],
+      "estado": "provisorio",
+      "classe": "por_verificar",
+      "fonte": null
+    },
+    {
+      "id": "folhado",
+      "campo": "propagacao.alporquia",
+      "dificuldade": 1,
+      "meses": [
+        4,
+        5,
+        6
+      ],
+      "estado": "provisorio",
+      "classe": "por_verificar",
+      "fonte": null
+    },
+    {
+      "id": "forsitia",
+      "campo": "propagacao.alporquia",
+      "dificuldade": 1,
+      "meses": [
+        4,
+        5,
+        6
+      ],
+      "estado": "parcial",
+      "classe": "tecnica_de_grupo_documentada",
+      "fonte": "air"
+    },
+    {
+      "id": "fotinia",
+      "campo": "propagacao.estacas",
+      "dificuldade": 1,
+      "meses": [
+        7,
+        8,
+        9
+      ],
+      "estado": "provisorio",
+      "classe": "por_verificar",
+      "fonte": null
+    },
+    {
+      "id": "fotinia",
+      "campo": "propagacao.sementeira",
+      "dificuldade": 2,
+      "meses": [
+        10,
+        11
+      ],
+      "estado": "provisorio",
+      "classe": "por_verificar",
+      "fonte": null
+    },
+    {
+      "id": "fotinia",
+      "campo": "propagacao.alporquia",
+      "dificuldade": 1,
+      "meses": [
+        4,
+        5,
+        6
+      ],
+      "estado": "provisorio",
+      "classe": "por_verificar",
+      "fonte": null
+    },
+    {
+      "id": "fucsia",
+      "campo": "propagacao.alporquia",
+      "dificuldade": 1,
+      "meses": [
+        4,
+        5,
+        6
+      ],
+      "estado": "provisorio",
+      "classe": "por_verificar",
+      "fonte": null
+    },
+    {
+      "id": "glicinia",
+      "campo": "divisao",
+      "dificuldade": null,
+      "meses": null,
+      "estado": "provisorio",
+      "classe": "por_verificar",
+      "fonte": null
+    },
+    {
+      "id": "hamamelis",
+      "campo": "propagacao.estacas",
+      "dificuldade": 3,
+      "meses": [
+        6,
+        7
+      ],
+      "estado": "provisorio",
+      "classe": "por_verificar",
+      "fonte": null
+    },
+    {
+      "id": "hamamelis",
+      "campo": "propagacao.sementeira",
+      "dificuldade": 3,
+      "meses": [
+        10,
+        11
+      ],
+      "estado": "provisorio",
+      "classe": "por_verificar",
+      "fonte": null
+    },
+    {
+      "id": "hamamelis",
+      "campo": "propagacao.alporquia",
+      "dificuldade": 2,
+      "meses": [
+        4,
+        5,
+        6
+      ],
+      "estado": "provisorio",
+      "classe": "por_verificar",
+      "fonte": null
+    },
+    {
+      "id": "hibisco",
+      "campo": "propagacao.estacas",
+      "dificuldade": 1,
+      "meses": [
+        5,
+        6,
+        7,
+        8
+      ],
+      "estado": "provisorio",
+      "classe": "por_verificar",
+      "fonte": null
+    },
+    {
+      "id": "hibisco",
+      "campo": "propagacao.alporquia",
+      "dificuldade": 1,
+      "meses": [
+        4,
+        5,
+        6
+      ],
+      "estado": "provisorio",
+      "classe": "por_verificar",
+      "fonte": null
+    },
+    {
+      "id": "hortensia",
+      "campo": "propagacao.alporquia",
+      "dificuldade": 1,
+      "meses": [
+        4,
+        5,
+        6
+      ],
+      "estado": "parcial",
+      "classe": "tecnica_de_grupo_documentada",
+      "fonte": "layer"
+    },
+    {
+      "id": "hortensia_carvalho",
+      "campo": "propagacao.estacas",
+      "dificuldade": 1,
+      "meses": [
+        5,
+        6,
+        7
+      ],
+      "estado": "parcial",
+      "classe": "tecnica_de_grupo_documentada",
+      "fonte": "soft"
+    },
+    {
+      "id": "hortensia_carvalho",
+      "campo": "propagacao.alporquia",
+      "dificuldade": 1,
+      "meses": [
+        4,
+        5,
+        6
+      ],
+      "estado": "parcial",
+      "classe": "tecnica_de_grupo_documentada",
+      "fonte": "layer"
+    },
+    {
+      "id": "jasmim",
+      "campo": "propagacao.estacas",
+      "dificuldade": 1,
+      "meses": [
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "estado": "provisorio",
+      "classe": "por_verificar",
+      "fonte": null
+    },
+    {
+      "id": "jasmim",
+      "campo": "propagacao.alporquia",
+      "dificuldade": 1,
+      "meses": [
+        4,
+        5,
+        6
+      ],
+      "estado": "parcial",
+      "classe": "tecnica_de_grupo_documentada",
+      "fonte": "air"
+    },
+    {
+      "id": "lantana",
+      "campo": "plantacao",
+      "dificuldade": null,
+      "meses": [
+        4,
+        5
+      ],
+      "estado": "provisorio",
+      "classe": "por_verificar",
+      "fonte": null
+    },
+    {
+      "id": "lantana",
+      "campo": "legal",
+      "dificuldade": null,
+      "meses": null,
+      "estado": "provisorio",
+      "classe": "por_verificar",
+      "fonte": null
+    },
+    {
+      "id": "lantana",
+      "campo": "invasora",
+      "dificuldade": null,
+      "meses": null,
+      "estado": "provisorio",
+      "classe": "por_verificar",
+      "fonte": null
+    },
+    {
+      "id": "lantana",
+      "campo": "exposicao",
+      "dificuldade": null,
+      "meses": null,
+      "estado": "provisorio",
+      "classe": "por_verificar",
+      "fonte": null
+    },
+    {
+      "id": "lantana",
+      "campo": "solo",
+      "dificuldade": null,
+      "meses": null,
+      "estado": "provisorio",
+      "classe": "por_verificar",
+      "fonte": null
+    },
+    {
+      "id": "lantana",
+      "campo": "rega",
+      "dificuldade": null,
+      "meses": null,
+      "estado": "provisorio",
+      "classe": "por_verificar",
+      "fonte": null
+    },
+    {
+      "id": "lantana",
+      "campo": "resistencia_geada",
+      "dificuldade": null,
+      "meses": null,
+      "estado": "provisorio",
+      "classe": "por_verificar",
+      "fonte": null
+    },
+    {
+      "id": "lantana",
+      "campo": "propagacao.estacas",
+      "dificuldade": 1,
+      "meses": [
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "estado": "provisorio",
+      "classe": "por_verificar",
+      "fonte": null
+    },
+    {
+      "id": "lantana",
+      "campo": "propagacao.sementeira",
+      "dificuldade": 1,
+      "meses": [
+        3,
+        4,
+        5
+      ],
+      "estado": "provisorio",
+      "classe": "por_verificar",
+      "fonte": null
+    },
+    {
+      "id": "lantana",
+      "campo": "propagacao.alporquia",
+      "dificuldade": 1,
+      "meses": [
+        4,
+        5,
+        6
+      ],
+      "estado": "provisorio",
+      "classe": "por_verificar",
+      "fonte": null
+    },
+    {
+      "id": "lilas",
+      "campo": "propagacao.estacas",
+      "dificuldade": 3,
+      "meses": [
+        5,
+        6
+      ],
+      "estado": "parcial",
+      "classe": "tecnica_de_grupo_documentada",
+      "fonte": "soft"
+    },
+    {
+      "id": "lilas",
+      "campo": "propagacao.alporquia",
+      "dificuldade": 1,
+      "meses": [
+        4,
+        5,
+        6
+      ],
+      "estado": "parcial",
+      "classe": "tecnica_de_grupo_documentada",
+      "fonte": "air"
+    },
+    {
+      "id": "limpa_garrafas",
+      "campo": "propagacao.estacas",
+      "dificuldade": 2,
+      "meses": [
+        6,
+        7,
+        8,
+        9
+      ],
+      "estado": "provisorio",
+      "classe": "por_verificar",
+      "fonte": null
+    },
+    {
+      "id": "limpa_garrafas",
+      "campo": "propagacao.alporquia",
+      "dificuldade": 2,
+      "meses": [
+        4,
+        5,
+        6
+      ],
+      "estado": "provisorio",
+      "classe": "por_verificar",
+      "fonte": null
+    },
+    {
+      "id": "loendro",
+      "campo": "propagacao.alporquia",
+      "dificuldade": 1,
+      "meses": [
+        4,
+        5,
+        6
+      ],
+      "estado": "provisorio",
+      "classe": "por_verificar",
+      "fonte": null
+    },
+    {
+      "id": "louro_cerejo",
+      "campo": "propagacao.estacas",
+      "dificuldade": 1,
+      "meses": [
+        7,
+        8,
+        9,
+        10
+      ],
+      "estado": "provisorio",
+      "classe": "por_verificar",
+      "fonte": null
+    },
+    {
+      "id": "louro_cerejo",
+      "campo": "propagacao.sementeira",
+      "dificuldade": 2,
+      "meses": [
+        10,
+        11
+      ],
+      "estado": "provisorio",
+      "classe": "por_verificar",
+      "fonte": null
+    },
+    {
+      "id": "louro_cerejo",
+      "campo": "propagacao.alporquia",
+      "dificuldade": 1,
+      "meses": [
+        4,
+        5,
+        6
+      ],
+      "estado": "provisorio",
+      "classe": "por_verificar",
+      "fonte": null
+    },
+    {
+      "id": "lucia_lima",
+      "campo": "propagacao.estacas",
+      "dificuldade": 1,
+      "meses": [
+        5,
+        6,
+        7,
+        8
+      ],
+      "estado": "provisorio",
+      "classe": "por_verificar",
+      "fonte": null
+    },
+    {
+      "id": "lucia_lima",
+      "campo": "propagacao.alporquia",
+      "dificuldade": 1,
+      "meses": [
+        4,
+        5,
+        6
+      ],
+      "estado": "provisorio",
+      "classe": "por_verificar",
+      "fonte": null
+    },
+    {
+      "id": "osmanto",
+      "campo": "propagacao.estacas",
+      "dificuldade": 2,
+      "meses": [
+        7,
+        8,
+        9
+      ],
+      "estado": "provisorio",
+      "classe": "por_verificar",
+      "fonte": null
+    },
+    {
+      "id": "osmanto",
+      "campo": "propagacao.sementeira",
+      "dificuldade": 3,
+      "meses": [
+        10,
+        11
+      ],
+      "estado": "provisorio",
+      "classe": "por_verificar",
+      "fonte": null
+    },
+    {
+      "id": "osmanto",
+      "campo": "propagacao.alporquia",
+      "dificuldade": 1,
+      "meses": [
+        4,
+        5,
+        6
+      ],
+      "estado": "provisorio",
+      "classe": "por_verificar",
+      "fonte": null
+    },
+    {
+      "id": "pitosporo",
+      "campo": "legal",
+      "dificuldade": null,
+      "meses": null,
+      "estado": "provisorio",
+      "classe": "por_verificar",
+      "fonte": null
+    },
+    {
+      "id": "pitosporo",
+      "campo": "propagacao.estacas",
+      "dificuldade": 2,
+      "meses": [
+        7,
+        8,
+        9
+      ],
+      "estado": "provisorio",
+      "classe": "por_verificar",
+      "fonte": null
+    },
+    {
+      "id": "pitosporo",
+      "campo": "propagacao.alporquia",
+      "dificuldade": 1,
+      "meses": [
+        4,
+        5,
+        6
+      ],
+      "estado": "provisorio",
+      "classe": "por_verificar",
+      "fonte": null
+    },
+    {
+      "id": "quaresmeira",
+      "campo": "propagacao.estacas",
+      "dificuldade": 1,
+      "meses": [
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "estado": "provisorio",
+      "classe": "por_verificar",
+      "fonte": null
+    },
+    {
+      "id": "quaresmeira",
+      "campo": "propagacao.alporquia",
+      "dificuldade": 1,
+      "meses": [
+        4,
+        5,
+        6
+      ],
+      "estado": "provisorio",
+      "classe": "por_verificar",
+      "fonte": null
+    },
+    {
+      "id": "roseira",
+      "campo": "propagacao.alporquia",
+      "dificuldade": 1,
+      "meses": [
+        4,
+        5,
+        6
+      ],
+      "estado": "provisorio",
+      "classe": "por_verificar",
+      "fonte": null
+    },
+    {
+      "id": "tamargueira",
+      "campo": "propagacao.alporquia",
+      "dificuldade": 1,
+      "meses": [
+        4,
+        5,
+        6
+      ],
+      "estado": "provisorio",
+      "classe": "por_verificar",
+      "fonte": null
+    },
+    {
+      "id": "batata_doce",
+      "campo": "plantacao",
+      "dificuldade": null,
+      "meses": [
+        5,
+        6
+      ],
+      "estado": "provisorio",
+      "classe": "por_verificar",
+      "fonte": null
+    },
+    {
+      "id": "espargo",
+      "campo": "divisao",
+      "dificuldade": null,
+      "meses": null,
+      "estado": "provisorio",
+      "classe": "por_verificar",
+      "fonte": null
+    },
+    {
+      "id": "nabo",
+      "campo": "sementeira",
+      "dificuldade": null,
+      "meses": [
+        8,
+        9,
+        10,
+        11,
+        7
+      ],
+      "estado": "provisorio",
+      "classe": "por_verificar",
+      "fonte": null
+    },
+    {
+      "id": "jacinto",
+      "campo": "plantacao",
+      "dificuldade": null,
+      "meses": [
+        10,
+        11
+      ],
+      "estado": "provisorio",
+      "classe": "por_verificar",
+      "fonte": null
+    },
+    {
+      "id": "jacinto",
+      "campo": "divisao",
+      "dificuldade": null,
+      "meses": null,
+      "estado": "provisorio",
+      "classe": "por_verificar",
+      "fonte": null
+    },
+    {
+      "id": "narciso",
+      "campo": "plantacao",
+      "dificuldade": null,
+      "meses": [
+        10,
+        11
+      ],
+      "estado": "provisorio",
+      "classe": "por_verificar",
+      "fonte": null
+    },
+    {
+      "id": "narciso",
+      "campo": "divisao",
+      "dificuldade": null,
+      "meses": null,
+      "estado": "provisorio",
+      "classe": "por_verificar",
+      "fonte": null
+    },
+    {
+      "id": "narciso",
+      "campo": "legal",
+      "dificuldade": null,
+      "meses": null,
+      "estado": "provisorio",
+      "classe": "por_verificar",
+      "fonte": null
+    },
+    {
+      "id": "tulipa",
+      "campo": "plantacao",
+      "dificuldade": null,
+      "meses": [
+        10,
+        11
+      ],
+      "estado": "provisorio",
+      "classe": "por_verificar",
+      "fonte": null
+    },
+    {
+      "id": "tulipa",
+      "campo": "divisao",
+      "dificuldade": null,
+      "meses": null,
+      "estado": "provisorio",
+      "classe": "por_verificar",
+      "fonte": null
+    },
+    {
+      "id": "suculentas",
+      "campo": "divisao",
+      "dificuldade": null,
+      "meses": null,
+      "estado": "provisorio",
+      "classe": "por_verificar",
+      "fonte": null
+    },
+    {
+      "id": "suculentas",
+      "campo": "legal",
+      "dificuldade": null,
+      "meses": null,
+      "estado": "provisorio",
+      "classe": "por_verificar",
+      "fonte": null
+    },
+    {
+      "id": "suculentas",
+      "campo": "exposicao",
+      "dificuldade": null,
+      "meses": null,
+      "estado": "provisorio",
+      "classe": "por_verificar",
+      "fonte": null
+    },
+    {
+      "id": "jacaranda",
+      "campo": "nota_sardoura",
+      "dificuldade": null,
+      "meses": null,
+      "estado": "provisorio",
+      "classe": "por_verificar",
+      "fonte": null
+    },
+    {
+      "id": "jacaranda",
+      "campo": "propagacao.estacas",
+      "dificuldade": 2,
+      "meses": [
+        6,
+        7
+      ],
+      "estado": "provisorio",
+      "classe": "por_verificar",
+      "fonte": null
+    },
+    {
+      "id": "melia",
+      "campo": "legal",
+      "dificuldade": null,
+      "meses": null,
+      "estado": "provisorio",
+      "classe": "por_verificar",
+      "fonte": null
+    },
+    {
+      "id": "melia",
+      "campo": "propagacao.estacas",
+      "dificuldade": 2,
+      "meses": [
+        6,
+        7,
+        8
+      ],
+      "estado": "provisorio",
+      "classe": "por_verificar",
+      "fonte": null
+    },
+    {
+      "id": "magnolia_acuminata",
+      "campo": "propagacao.estacas",
+      "dificuldade": 3,
+      "meses": [
+        5,
+        6,
+        8,
+        9
+      ],
+      "estado": "parcial",
+      "classe": "tecnica_de_grupo_documentada",
+      "fonte": "soft"
+    },
+    {
+      "id": "cipreste_macrocarpa",
+      "campo": "nota_sardoura",
+      "dificuldade": null,
+      "meses": null,
+      "estado": "provisorio",
+      "classe": "por_verificar",
+      "fonte": null
+    },
+    {
+      "id": "cipreste_macrocarpa",
+      "campo": "propagacao.estacas",
+      "dificuldade": 2,
+      "meses": [
+        8,
+        9
+      ],
+      "estado": "provisorio",
+      "classe": "por_verificar",
+      "fonte": null
+    },
+    {
+      "id": "choupo_negro",
+      "campo": "nota_sardoura",
+      "dificuldade": null,
+      "meses": null,
+      "estado": "provisorio",
+      "classe": "por_verificar",
+      "fonte": null
+    },
+    {
+      "id": "choupo_branco",
+      "campo": "divisao",
+      "dificuldade": null,
+      "meses": null,
+      "estado": "provisorio",
+      "classe": "por_verificar",
+      "fonte": null
+    },
+    {
+      "id": "choupo_branco",
+      "campo": "nota_sardoura",
+      "dificuldade": null,
+      "meses": null,
+      "estado": "provisorio",
+      "classe": "por_verificar",
+      "fonte": null
+    },
+    {
+      "id": "choupo_tremedor",
+      "campo": "divisao",
+      "dificuldade": null,
+      "meses": null,
+      "estado": "provisorio",
+      "classe": "por_verificar",
+      "fonte": null
+    },
+    {
+      "id": "choupo_tremedor",
+      "campo": "nota_sardoura",
+      "dificuldade": null,
+      "meses": null,
+      "estado": "provisorio",
+      "classe": "por_verificar",
+      "fonte": null
+    },
+    {
+      "id": "carvalho_cerquinho",
+      "campo": "propagacao.estacas",
+      "dificuldade": 4,
+      "meses": [],
+      "estado": "suspenso",
+      "classe": "nao_disponivel_no_calendario",
+      "fonte": null
+    },
+    {
+      "id": "carvalho_cerquinho",
+      "campo": "propagacao.sementeira",
+      "dificuldade": 1,
+      "meses": [
+        10,
+        11
+      ],
+      "estado": "provisorio",
+      "classe": "por_verificar",
+      "fonte": null
+    },
+    {
+      "id": "carvalho_cerquinho",
+      "campo": "propagacao.alporquia",
+      "dificuldade": 4,
+      "meses": [],
+      "estado": "suspenso",
+      "classe": "nao_disponivel_no_calendario",
+      "fonte": null
+    },
+    {
+      "id": "azinheira",
+      "campo": "legal",
+      "dificuldade": null,
+      "meses": null,
+      "estado": "provisorio",
+      "classe": "por_verificar",
+      "fonte": null
+    },
+    {
+      "id": "azinheira",
+      "campo": "nota_sardoura",
+      "dificuldade": null,
+      "meses": null,
+      "estado": "provisorio",
+      "classe": "por_verificar",
+      "fonte": null
+    },
+    {
+      "id": "azinheira",
+      "campo": "propagacao.estacas",
+      "dificuldade": 4,
+      "meses": [],
+      "estado": "suspenso",
+      "classe": "nao_disponivel_no_calendario",
+      "fonte": null
+    },
+    {
+      "id": "azinheira",
+      "campo": "propagacao.sementeira",
+      "dificuldade": 1,
+      "meses": [
+        10,
+        11,
+        12
+      ],
+      "estado": "provisorio",
+      "classe": "por_verificar",
+      "fonte": null
+    },
+    {
+      "id": "azinheira",
+      "campo": "propagacao.alporquia",
+      "dificuldade": 4,
+      "meses": [],
+      "estado": "suspenso",
+      "classe": "nao_disponivel_no_calendario",
+      "fonte": null
+    },
+    {
+      "id": "tramazeira",
+      "campo": "propagacao.estacas",
+      "dificuldade": 3,
+      "meses": [
+        5,
+        6
+      ],
+      "estado": "provisorio",
+      "classe": "por_verificar",
+      "fonte": null
+    },
+    {
+      "id": "sorveira",
+      "campo": "divisao",
+      "dificuldade": null,
+      "meses": null,
+      "estado": "provisorio",
+      "classe": "por_verificar",
+      "fonte": null
+    },
+    {
+      "id": "sorveira",
+      "campo": "propagacao.estacas",
+      "dificuldade": 3,
+      "meses": [
+        5,
+        6
+      ],
+      "estado": "provisorio",
+      "classe": "por_verificar",
+      "fonte": null
+    },
+    {
+      "id": "teixo",
+      "campo": "legal",
+      "dificuldade": null,
+      "meses": null,
+      "estado": "provisorio",
+      "classe": "por_verificar",
+      "fonte": null
+    },
+    {
+      "id": "teixo",
+      "campo": "propagacao.estacas",
+      "dificuldade": 2,
+      "meses": [
+        9,
+        10,
+        11
+      ],
+      "estado": "provisorio",
+      "classe": "por_verificar",
+      "fonte": null
+    },
+    {
+      "id": "teixo",
+      "campo": "propagacao.sementeira",
+      "dificuldade": 3,
+      "meses": [
+        10,
+        11
+      ],
+      "estado": "provisorio",
+      "classe": "por_verificar",
+      "fonte": null
+    },
+    {
+      "id": "ulmeiro",
+      "campo": "divisao",
+      "dificuldade": null,
+      "meses": null,
+      "estado": "provisorio",
+      "classe": "por_verificar",
+      "fonte": null
+    },
+    {
+      "id": "pereira_brava",
+      "campo": "divisao",
+      "dificuldade": null,
+      "meses": null,
+      "estado": "provisorio",
+      "classe": "por_verificar",
+      "fonte": null
+    },
+    {
+      "id": "pereira_brava",
+      "campo": "propagacao.estacas",
+      "dificuldade": 4,
+      "meses": [],
+      "estado": "suspenso",
+      "classe": "nao_disponivel_no_calendario",
+      "fonte": null
+    },
+    {
+      "id": "pereira_brava",
+      "campo": "propagacao.sementeira",
+      "dificuldade": null,
+      "meses": [],
+      "estado": "provisorio",
+      "classe": "por_verificar",
+      "fonte": null
+    },
+    {
+      "id": "pinheiro_bravo",
+      "campo": "legal",
+      "dificuldade": null,
+      "meses": null,
+      "estado": "provisorio",
+      "classe": "por_verificar",
+      "fonte": null
+    },
+    {
+      "id": "pinheiro_bravo",
+      "campo": "nota_sardoura",
+      "dificuldade": null,
+      "meses": null,
+      "estado": "provisorio",
+      "classe": "por_verificar",
+      "fonte": null
+    },
+    {
+      "id": "pinheiro_bravo",
+      "campo": "propagacao.estacas",
+      "dificuldade": 4,
+      "meses": [],
+      "estado": "suspenso",
+      "classe": "nao_disponivel_no_calendario",
+      "fonte": null
+    },
+    {
+      "id": "pinheiro_bravo",
+      "campo": "propagacao.alporquia",
+      "dificuldade": 4,
+      "meses": [],
+      "estado": "suspenso",
+      "classe": "nao_disponivel_no_calendario",
+      "fonte": null
+    }
+  ]
+}
