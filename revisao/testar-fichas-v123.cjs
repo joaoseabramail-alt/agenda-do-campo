@@ -5,11 +5,12 @@ const {make,m,BASE,OUTPUT,sha}=require('./gerar-fichas-v123.cjs');
 const show=(commit,file)=>cp.execFileSync('git',['show',commit+':'+file],{encoding:'utf8',maxBuffer:10000000});
 const file='plantas.json',raw=fs.readFileSync(file,'utf8'),got=sha(raw);
 const base=got===BASE?raw:(process.env.AGENDA_V123_BASE?fs.readFileSync(process.env.AGENDA_V123_BASE,'utf8'):show('c7faf33',file));
+if(got!==BASE&&got!==OUTPUT)assert.equal(sha(show('cedfdbd',file)),OUTPUT,'OUTPUT publicado v123 incorreto');
 assert.equal(sha(base),BASE);assert.equal(m.base,'c7faf33');assert.equal(m.cache,'agenda-v123');
 const out=make(base);assert.equal(sha(out),OUTPUT);
 if(process.argv.includes('--aplicar')){assert.equal(got,BASE);fs.writeFileSync(file,out);}
 if(process.argv.includes('--verificar'))assert.equal(got,OUTPUT);
-let cache;if(got===BASE||got===OUTPUT)cache=fs.readFileSync('sw.js','utf8');else{const revs=cp.execFileSync('git',['log','--all','--format=%H','--','sw.js'],{encoding:'utf8',maxBuffer:10000000}).trim().split('\n');cache=revs.map(r=>show(r,'sw.js')).find(x=>/const C=["']agenda-v123["']/.test(x));}
+let cache;if(got===BASE||got===OUTPUT)cache=fs.readFileSync('sw.js','utf8');else cache=show('cedfdbd','sw.js');
 assert(cache&&/const C=["']agenda-v123["']/.test(cache),'Cache v123 incorreta');
 const before=JSON.parse(base),after=JSON.parse(out),index=new Map(before.plantas.map(p=>[p.id,p]));
 const changes=new Set(m.alteracoes.map(a=>a.id));assert.equal(changes.size,5);

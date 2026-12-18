@@ -1,0 +1,41 @@
+{
+  "versao": "v124",
+  "base": "cedfdbd",
+  "cache": "agenda-v124",
+  "data": "2026-12-18",
+  "castanheiro": {
+    "nota": "Para Judia/Longal, Marsol (CA07) tem compatibilidade documentada. Não usar Maruxa/90044 como porta-enxerto de variedades tradicionais sem ensaio. Confirmar o clone e a compatibilidade da combinação concreta.",
+    "campo": "propagacao.enxertia",
+    "criterio": "Nota curta, pormenores de clones ficam nos manifestos v122–v123."
+  },
+  "alteracoes": [
+    {
+      "id": "azereiro",
+      "taxon": "Prunus lusitanica",
+      "nota": "Colher frutos maduros, retirar a polpa e semear as sementes frescas em substrato drenante, protegidas do ataque de roedores. O frio do inverno ajuda a quebrar a dormência; a emergência pode ser irregular e tardia.",
+      "titulo": "Gardeners’ World — Portuguese laurel",
+      "url": "https://www.gardenersworld.com/how-to/grow-plants/portuguese-laurel-hedge/",
+      "seccao": "Propagação por sementes; retirar a polpa e estratificação pelo frio",
+      "abrangencia": "espécie"
+    },
+    {
+      "id": "folhado",
+      "taxon": "Viburnum tinus",
+      "nota": "Retirar a polpa dos frutos maduros e semear em substrato drenado. A germinação é lenta: o embrião necessita de desenvolvimento e as plântulas podem surgir só na segunda primavera. Não descartar o tabuleiro após um único inverno.",
+      "titulo": "Annals of Botany — Germinação de Viburnum tinus (Karlsson et al., 2005)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4246832/",
+      "seccao": "Resultados: remoção de polpa, desenvolvimento do embrião e emergência tardia",
+      "abrangencia": "espécie"
+    },
+    {
+      "id": "choupo",
+      "taxon": "Populus spp.",
+      "nota": "No choupo-negro (Populus nigra), recolher sementes quando os frutos começam a abrir e semear rapidamente num substrato húmido e superficial. A viabilidade diminui com armazenamento inadequado. Confirmar a espécie: esta indicação não valida todos os choupos nem os meses exatos.",
+      "titulo": "EUFORGEN — Populus nigra Network; Forest Research — Populus nigra",
+      "url": "https://www.forestresearch.gov.uk/tools-and-resources/seed-storage/populus-nigra/",
+      "seccao": "Recolha e manuseamento de sementes de P. nigra; aplicabilidade parcial a Populus spp.",
+      "abrangencia": "subconjunto P. nigra"
+    }
+  ],
+  "criterio": "Três promoções parciais baseadas em protocolos de germinação; Populus spp. delimitado a Populus nigra. Sem alteração de meses ou dificuldades."
+}

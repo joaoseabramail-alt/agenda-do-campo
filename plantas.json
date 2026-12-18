@@ -2180,7 +2180,7 @@
       8,
       9
      ],
-     "nota": "Para Judia ou Longal, o manual técnico refere boa compatibilidade com Marsol (CA07); é uma indicação geral, não uma garantia de pega em Sardoura. O mesmo manual desaconselha Maruxa (clone 90044) como porta-enxerto de variedades tradicionais por compatibilidade reduzida. Não confundir Maruxa enquanto híbrido produtor de fruto com porta-enxerto recomendado para Judia/Longal. Lourizán documenta compatibilidade geral de clones 7521, 111-1, 1482, 1483, 2671, 760 e 125 com Castanea sativa, não uma matriz verificada para cada cultivar. Exigir identificação clonal e combinação ensaiada no viveiro."
+     "nota": "Para Judia/Longal, Marsol (CA07) tem compatibilidade documentada. Não usar Maruxa/90044 como porta-enxerto de variedades tradicionais sem ensaio. Confirmar o clone e a compatibilidade da combinação concreta."
     },
     "alporquia": {
      "dificuldade": 3,
@@ -19849,7 +19849,7 @@
       10,
       11
      ],
-     "nota": null
+     "nota": "Colher frutos maduros, retirar a polpa e semear as sementes frescas em substrato drenante, protegidas do ataque de roedores. O frio do inverno ajuda a quebrar a dormência; a emergência pode ser irregular e tardia."
     },
     "enxertia": {
      "dificuldade": 2,
@@ -20252,19 +20252,34 @@
      }
     },
     "propagacao.sementeira": {
-     "estado": "provisorio",
+     "estado": "parcial",
      "data_revisao": "2026-12-18",
      "alcance": {
-      "verificado": [],
+      "verificado": [
+       "texto",
+       "tecnica"
+      ],
       "por_rever": [
-       "texto"
+       "meses",
+       "dificuldade"
       ]
      },
-     "fontes": [],
-     "nota": "Método com parâmetros herdados sem validação documental individual de época e dificuldade. Não tomar os meses ou grau de facilidade como garantia.",
+     "fontes": [
+      {
+       "titulo": "Gardeners’ World — Portuguese laurel",
+       "url": "https://www.gardenersworld.com/how-to/grow-plants/portuguese-laurel-hedge/",
+       "seccao": "Propagação por sementes; retirar a polpa e estratificação pelo frio",
+       "consultado": "2026-12-18",
+       "sustenta": [
+        "texto",
+        "tecnica"
+       ]
+      }
+     ],
+     "nota": "Fonte específica para a espécie, mas meses e dificuldade não validados em Sardoura.",
      "adaptacao_local": {
       "estado": "provisoria",
-      "nota": "Sardoura: confirmação local pendente; não generalizar os parâmetros herdados."
+      "nota": "Confirmar maturação do lote e condições de germinação nas parcelas de Sardoura."
      }
     },
     "propagacao.alporquia": {
@@ -23672,7 +23687,7 @@
       5,
       6
      ],
-     "nota": null
+     "nota": "No choupo-negro (Populus nigra), recolher sementes quando os frutos começam a abrir e semear rapidamente num substrato húmido e superficial. A viabilidade diminui com armazenamento inadequado. Confirmar a espécie: esta indicação não valida todos os choupos nem os meses exatos."
     },
     "alporquia": {
      "dificuldade": 1,
@@ -24077,19 +24092,34 @@
      }
     },
     "propagacao.sementeira": {
-     "estado": "provisorio",
+     "estado": "parcial",
      "data_revisao": "2026-12-18",
      "alcance": {
-      "verificado": [],
+      "verificado": [
+       "texto",
+       "tecnica"
+      ],
       "por_rever": [
-       "texto"
+       "meses",
+       "dificuldade"
       ]
      },
-     "fontes": [],
-     "nota": "Método com parâmetros herdados sem validação documental individual de época e dificuldade. Não tomar os meses ou grau de facilidade como garantia.",
+     "fontes": [
+      {
+       "titulo": "EUFORGEN — Populus nigra Network; Forest Research — Populus nigra",
+       "url": "https://www.forestresearch.gov.uk/tools-and-resources/seed-storage/populus-nigra/",
+       "seccao": "Recolha e manuseamento de sementes de P. nigra; aplicabilidade parcial a Populus spp.",
+       "consultado": "2026-12-18",
+       "sustenta": [
+        "texto",
+        "tecnica"
+       ]
+      }
+     ],
+     "nota": "Fonte específica para Populus nigra, não para o conjunto Populus spp. Critério de sementes aplica-se apenas se a espécie for confirmada; meses e dificuldade permanecem por rever.",
      "adaptacao_local": {
       "estado": "provisoria",
-      "nota": "Sardoura: confirmação local pendente; não generalizar os parâmetros herdados."
+      "nota": "Confirmar maturação do lote e condições de germinação nas parcelas de Sardoura."
      }
     },
     "propagacao.alporquia": {
@@ -35214,7 +35244,7 @@
       10,
       11
      ],
-     "nota": null
+     "nota": "Retirar a polpa dos frutos maduros e semear em substrato drenado. A germinação é lenta: o embrião necessita de desenvolvimento e as plântulas podem surgir só na segunda primavera. Não descartar o tabuleiro após um único inverno."
     },
     "alporquia": {
      "dificuldade": 1,
@@ -35539,19 +35569,34 @@
      }
     },
     "propagacao.sementeira": {
-     "estado": "provisorio",
+     "estado": "parcial",
      "data_revisao": "2026-12-18",
      "alcance": {
-      "verificado": [],
+      "verificado": [
+       "texto",
+       "tecnica"
+      ],
       "por_rever": [
-       "texto"
+       "meses",
+       "dificuldade"
       ]
      },
-     "fontes": [],
-     "nota": "Método com parâmetros herdados sem validação documental individual de época e dificuldade. Não tomar os meses ou grau de facilidade como garantia.",
+     "fontes": [
+      {
+       "titulo": "Annals of Botany — Germinação de Viburnum tinus (Karlsson et al., 2005)",
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4246832/",
+       "seccao": "Resultados: remoção de polpa, desenvolvimento do embrião e emergência tardia",
+       "consultado": "2026-12-18",
+       "sustenta": [
+        "texto",
+        "tecnica"
+       ]
+      }
+     ],
+     "nota": "Fonte específica para a espécie, mas meses e dificuldade não validados em Sardoura.",
      "adaptacao_local": {
       "estado": "provisoria",
-      "nota": "Sardoura: confirmação local pendente; não generalizar os parâmetros herdados."
+      "nota": "Confirmar maturação do lote e condições de germinação nas parcelas de Sardoura."
      }
     },
     "propagacao.alporquia": {
