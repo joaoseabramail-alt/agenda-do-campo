@@ -666,19 +666,31 @@
      }
     },
     "problemas": {
-     "estado": "provisorio",
+     "estado": "parcial",
      "data_revisao": "2026-12-18",
      "alcance": {
-      "verificado": [],
+      "verificado": [
+       "identificacao"
+      ],
       "por_rever": [
        "texto"
       ]
      },
-     "fontes": [],
-     "nota": "Lista de problemas herdada; não confirma a presença, a identificação ou a pressão do inimigo nesta parcela. Diagnosticar sintomas e consultar avisos agrícolas antes de decidir intervir.",
+     "fontes": [
+      {
+       "titulo": "RHS — Brown rot",
+       "url": "https://www.rhs.org.uk/disease/brown-rot",
+       "seccao": "Plum and cherry fruit are susceptible to brown rot; limited correspondence to moniliose",
+       "consultado": "2026-12-18",
+       "sustenta": [
+        "identificacao"
+       ]
+      }
+     ],
+     "nota": "Validação limitada: moniliose em ameixeiras (podridão-parda). Não foram auditados todos os inimigos listados nem confirmadas a incidência ou a necessidade de tratamento.",
      "adaptacao_local": {
       "estado": "provisoria",
-      "nota": "Verificar no terreno em Sardoura e consultar os avisos fitossanitários regionais atuais."
+      "nota": "Diagnosticar sintomas reais na parcela e consultar avisos da Estação de Entre Douro e Minho antes de qualquer medida."
      }
     }
    }
@@ -851,19 +863,31 @@
      }
     },
     "problemas": {
-     "estado": "provisorio",
+     "estado": "parcial",
      "data_revisao": "2026-12-18",
      "alcance": {
-      "verificado": [],
+      "verificado": [
+       "identificacao"
+      ],
       "por_rever": [
        "texto"
       ]
      },
-     "fontes": [],
-     "nota": "Lista de problemas herdada; não confirma a presença, a identificação ou a pressão do inimigo nesta parcela. Diagnosticar sintomas e consultar avisos agrícolas antes de decidir intervir.",
+     "fontes": [
+      {
+       "titulo": "RHS — Bacterial canker",
+       "url": "https://www.rhs.org.uk/disease/bacterial-canker",
+       "seccao": "Cherries and related Prunus hosts",
+       "consultado": "2026-12-18",
+       "sustenta": [
+        "identificacao"
+       ]
+      }
+     ],
+     "nota": "Validação limitada: cancro bacteriano. Não foram auditados todos os inimigos listados nem confirmadas a incidência ou a necessidade de tratamento.",
      "adaptacao_local": {
       "estado": "provisoria",
-      "nota": "Verificar no terreno em Sardoura e consultar os avisos fitossanitários regionais atuais."
+      "nota": "Diagnosticar sintomas reais na parcela e consultar avisos da Estação de Entre Douro e Minho antes de qualquer medida."
      }
     }
    }
@@ -3007,19 +3031,31 @@
      }
     },
     "problemas": {
-     "estado": "provisorio",
+     "estado": "parcial",
      "data_revisao": "2026-12-18",
      "alcance": {
-      "verificado": [],
+      "verificado": [
+       "identificacao"
+      ],
       "por_rever": [
        "texto"
       ]
      },
-     "fontes": [],
-     "nota": "Lista de problemas herdada; não confirma a presença, a identificação ou a pressão do inimigo nesta parcela. Diagnosticar sintomas e consultar avisos agrícolas antes de decidir intervir.",
+     "fontes": [
+      {
+       "titulo": "RHS — Grey mould",
+       "url": "https://www.rhs.org.uk/disease/grey-mould",
+       "seccao": "Hosts: strawberries, raspberries, gooseberries; symptoms",
+       "consultado": "2026-12-18",
+       "sustenta": [
+        "identificacao"
+       ]
+      }
+     ],
+     "nota": "Validação limitada: podridão cinzenta (Botrytis). Não foram auditados todos os inimigos listados nem confirmadas a incidência ou a necessidade de tratamento.",
      "adaptacao_local": {
       "estado": "provisoria",
-      "nota": "Verificar no terreno em Sardoura e consultar os avisos fitossanitários regionais atuais."
+      "nota": "Diagnosticar sintomas reais na parcela e consultar avisos da Estação de Entre Douro e Minho antes de qualquer medida."
      }
     }
    }
@@ -3095,19 +3131,31 @@
      }
     },
     "problemas": {
-     "estado": "provisorio",
+     "estado": "parcial",
      "data_revisao": "2026-12-18",
      "alcance": {
-      "verificado": [],
+      "verificado": [
+       "identificacao"
+      ],
       "por_rever": [
        "texto"
       ]
      },
-     "fontes": [],
-     "nota": "Lista de problemas herdada; não confirma a presença, a identificação ou a pressão do inimigo nesta parcela. Diagnosticar sintomas e consultar avisos agrícolas antes de decidir intervir.",
+     "fontes": [
+      {
+       "titulo": "RHS — Grey mould",
+       "url": "https://www.rhs.org.uk/disease/grey-mould",
+       "seccao": "Hosts: strawberries, raspberries, gooseberries; symptoms",
+       "consultado": "2026-12-18",
+       "sustenta": [
+        "identificacao"
+       ]
+      }
+     ],
+     "nota": "Validação limitada: Botrytis em framboesas e groselhas. Não foram auditados todos os inimigos listados nem confirmadas a incidência ou a necessidade de tratamento.",
      "adaptacao_local": {
       "estado": "provisoria",
-      "nota": "Verificar no terreno em Sardoura e consultar os avisos fitossanitários regionais atuais."
+      "nota": "Diagnosticar sintomas reais na parcela e consultar avisos da Estação de Entre Douro e Minho antes de qualquer medida."
      }
     }
    }
@@ -3535,19 +3583,31 @@
      }
     },
     "problemas": {
-     "estado": "provisorio",
+     "estado": "parcial",
      "data_revisao": "2026-12-18",
      "alcance": {
-      "verificado": [],
+      "verificado": [
+       "identificacao"
+      ],
       "por_rever": [
        "texto"
       ]
      },
-     "fontes": [],
-     "nota": "Lista de problemas herdada; não confirma a presença, a identificação ou a pressão do inimigo nesta parcela. Diagnosticar sintomas e consultar avisos agrícolas antes de decidir intervir.",
+     "fontes": [
+      {
+       "titulo": "RHS — Capsicum annuum",
+       "url": "https://www.rhs.org.uk/plants/71018/capsicum-annuum/details",
+       "seccao": "Aphids, red spider mite and whitefly are possible pests of pepper",
+       "consultado": "2026-12-18",
+       "sustenta": [
+        "identificacao"
+       ]
+      }
+     ],
+     "nota": "Validação limitada: afídeos, ácaros e mosca-branca no pimento; não comprova todos os alvos na beringela. Não foram auditados todos os inimigos listados nem confirmadas a incidência ou a necessidade de tratamento.",
      "adaptacao_local": {
       "estado": "provisoria",
-      "nota": "Verificar no terreno em Sardoura e consultar os avisos fitossanitários regionais atuais."
+      "nota": "Diagnosticar sintomas reais na parcela e consultar avisos da Estação de Entre Douro e Minho antes de qualquer medida."
      }
     }
    }
@@ -3768,19 +3828,31 @@
      }
     },
     "problemas": {
-     "estado": "provisorio",
+     "estado": "parcial",
      "data_revisao": "2026-12-18",
      "alcance": {
-      "verificado": [],
+      "verificado": [
+       "identificacao"
+      ],
       "por_rever": [
        "texto"
       ]
      },
-     "fontes": [],
-     "nota": "Lista de problemas herdada; não confirma a presença, a identificação ou a pressão do inimigo nesta parcela. Diagnosticar sintomas e consultar avisos agrícolas antes de decidir intervir.",
+     "fontes": [
+      {
+       "titulo": "RHS — Powdery mildews",
+       "url": "https://www.rhs.org.uk/disease/powdery-mildews",
+       "seccao": "Host plants: cucurbits, Quercus; symptoms",
+       "consultado": "2026-12-18",
+       "sustenta": [
+        "identificacao"
+       ]
+      }
+     ],
+     "nota": "Validação limitada: oídio nas cucurbitáceas, incluindo pepino e melão. Não foram auditados todos os inimigos listados nem confirmadas a incidência ou a necessidade de tratamento.",
      "adaptacao_local": {
       "estado": "provisoria",
-      "nota": "Verificar no terreno em Sardoura e consultar os avisos fitossanitários regionais atuais."
+      "nota": "Diagnosticar sintomas reais na parcela e consultar avisos da Estação de Entre Douro e Minho antes de qualquer medida."
      }
     }
    }
@@ -3928,19 +4000,31 @@
      }
     },
     "problemas": {
-     "estado": "provisorio",
+     "estado": "parcial",
      "data_revisao": "2026-12-18",
      "alcance": {
-      "verificado": [],
+      "verificado": [
+       "identificacao"
+      ],
       "por_rever": [
        "texto"
       ]
      },
-     "fontes": [],
-     "nota": "Lista de problemas herdada; não confirma a presença, a identificação ou a pressão do inimigo nesta parcela. Diagnosticar sintomas e consultar avisos agrícolas antes de decidir intervir.",
+     "fontes": [
+      {
+       "titulo": "RHS — Cabbage caterpillars",
+       "url": "https://www.rhs.org.uk/biodiversity/cabbage-caterpillars",
+       "seccao": "Plants affected: edible brassicas including cabbage and broccoli",
+       "consultado": "2026-12-18",
+       "sustenta": [
+        "identificacao"
+       ]
+      }
+     ],
+     "nota": "Validação limitada: lagartas nas brássicas comestíveis. Não foram auditados todos os inimigos listados nem confirmadas a incidência ou a necessidade de tratamento.",
      "adaptacao_local": {
       "estado": "provisoria",
-      "nota": "Verificar no terreno em Sardoura e consultar os avisos fitossanitários regionais atuais."
+      "nota": "Diagnosticar sintomas reais na parcela e consultar avisos da Estação de Entre Douro e Minho antes de qualquer medida."
      }
     }
    }
@@ -4017,19 +4101,40 @@
      }
     },
     "problemas": {
-     "estado": "provisorio",
+     "estado": "parcial",
      "data_revisao": "2026-12-18",
      "alcance": {
-      "verificado": [],
+      "verificado": [
+       "identificacao"
+      ],
       "por_rever": [
        "texto"
       ]
      },
-     "fontes": [],
-     "nota": "Lista de problemas herdada; não confirma a presença, a identificação ou a pressão do inimigo nesta parcela. Diagnosticar sintomas e consultar avisos agrícolas antes de decidir intervir.",
+     "fontes": [
+      {
+       "titulo": "RHS — Leek rust",
+       "url": "https://www.rhs.org.uk/disease/leek-rust",
+       "seccao": "Hosts: leeks, garlic, onions",
+       "consultado": "2026-12-18",
+       "sustenta": [
+        "identificacao"
+       ]
+      },
+      {
+       "titulo": "RHS — Onion downy mildew",
+       "url": "https://www.rhs.org.uk/disease/onion-downy-mildew",
+       "seccao": "Onions and allied crops, including leaf damage",
+       "consultado": "2026-12-18",
+       "sustenta": [
+        "identificacao"
+       ]
+      }
+     ],
+     "nota": "Validação limitada: ferrugem nas culturas Allium; míldio da cebola. Não foram auditados todos os inimigos listados nem confirmadas a incidência ou a necessidade de tratamento.",
      "adaptacao_local": {
       "estado": "provisoria",
-      "nota": "Verificar no terreno em Sardoura e consultar os avisos fitossanitários regionais atuais."
+      "nota": "Diagnosticar sintomas reais na parcela e consultar avisos da Estação de Entre Douro e Minho antes de qualquer medida."
      }
     }
    }
@@ -4324,19 +4429,31 @@
      }
     },
     "problemas": {
-     "estado": "provisorio",
+     "estado": "parcial",
      "data_revisao": "2026-12-18",
      "alcance": {
-      "verificado": [],
+      "verificado": [
+       "identificacao"
+      ],
       "por_rever": [
        "texto"
       ]
      },
-     "fontes": [],
-     "nota": "Lista de problemas herdada; não confirma a presença, a identificação ou a pressão do inimigo nesta parcela. Diagnosticar sintomas e consultar avisos agrícolas antes de decidir intervir.",
+     "fontes": [
+      {
+       "titulo": "RHS — Carrot fly",
+       "url": "https://www.rhs.org.uk/biodiversity/carrot-fly",
+       "seccao": "Host plants and characteristic root damage",
+       "consultado": "2026-12-18",
+       "sustenta": [
+        "identificacao"
+       ]
+      }
+     ],
+     "nota": "Validação limitada: mosca-da-cenoura. Não foram auditados todos os inimigos listados nem confirmadas a incidência ou a necessidade de tratamento.",
      "adaptacao_local": {
       "estado": "provisoria",
-      "nota": "Verificar no terreno em Sardoura e consultar os avisos fitossanitários regionais atuais."
+      "nota": "Diagnosticar sintomas reais na parcela e consultar avisos da Estação de Entre Douro e Minho antes de qualquer medida."
      }
     }
    }
@@ -4641,19 +4758,31 @@
      }
     },
     "problemas": {
-     "estado": "provisorio",
+     "estado": "parcial",
      "data_revisao": "2026-12-18",
      "alcance": {
-      "verificado": [],
+      "verificado": [
+       "identificacao"
+      ],
       "por_rever": [
        "texto"
       ]
      },
-     "fontes": [],
-     "nota": "Lista de problemas herdada; não confirma a presença, a identificação ou a pressão do inimigo nesta parcela. Diagnosticar sintomas e consultar avisos agrícolas antes de decidir intervir.",
+     "fontes": [
+      {
+       "titulo": "RHS — Rose problems FAQ",
+       "url": "https://www.rhs.org.uk/plants/roses/frequently-asked-questions",
+       "seccao": "Rose black spot, rose powdery mildew, rose rust",
+       "consultado": "2026-12-18",
+       "sustenta": [
+        "identificacao"
+       ]
+      }
+     ],
+     "nota": "Validação limitada: oídio, ferrugem e mancha-negra em roseiras. Não foram auditados todos os inimigos listados nem confirmadas a incidência ou a necessidade de tratamento.",
      "adaptacao_local": {
       "estado": "provisoria",
-      "nota": "Verificar no terreno em Sardoura e consultar os avisos fitossanitários regionais atuais."
+      "nota": "Diagnosticar sintomas reais na parcela e consultar avisos da Estação de Entre Douro e Minho antes de qualquer medida."
      }
     }
    }
@@ -4941,19 +5070,31 @@
      }
     },
     "problemas": {
-     "estado": "provisorio",
+     "estado": "parcial",
      "data_revisao": "2026-12-18",
      "alcance": {
-      "verificado": [],
+      "verificado": [
+       "identificacao"
+      ],
       "por_rever": [
        "texto"
       ]
      },
-     "fontes": [],
-     "nota": "Lista de problemas herdada; não confirma a presença, a identificação ou a pressão do inimigo nesta parcela. Diagnosticar sintomas e consultar avisos agrícolas antes de decidir intervir.",
+     "fontes": [
+      {
+       "titulo": "RHS — Powdery mildews",
+       "url": "https://www.rhs.org.uk/disease/powdery-mildews",
+       "seccao": "Host plants: cucurbits, Quercus; symptoms",
+       "consultado": "2026-12-18",
+       "sustenta": [
+        "identificacao"
+       ]
+      }
+     ],
+     "nota": "Validação limitada: oídio em Quercus. Não foram auditados todos os inimigos listados nem confirmadas a incidência ou a necessidade de tratamento.",
      "adaptacao_local": {
       "estado": "provisoria",
-      "nota": "Verificar no terreno em Sardoura e consultar os avisos fitossanitários regionais atuais."
+      "nota": "Diagnosticar sintomas reais na parcela e consultar avisos da Estação de Entre Douro e Minho antes de qualquer medida."
      }
     }
    }
@@ -5562,19 +5703,31 @@
      }
     },
     "problemas": {
-     "estado": "provisorio",
+     "estado": "parcial",
      "data_revisao": "2026-12-18",
      "alcance": {
-      "verificado": [],
+      "verificado": [
+       "identificacao"
+      ],
       "por_rever": [
        "texto"
       ]
      },
-     "fontes": [],
-     "nota": "Lista de problemas herdada; não confirma a presença, a identificação ou a pressão do inimigo nesta parcela. Diagnosticar sintomas e consultar avisos agrícolas antes de decidir intervir.",
+     "fontes": [
+      {
+       "titulo": "RHS — Hydrangea hortensis",
+       "url": "https://www.rhs.org.uk/plants/40787/hydrangea-hortensis/details",
+       "seccao": "May be susceptible to powdery mildews; not evidence of chlorosis",
+       "consultado": "2026-12-18",
+       "sustenta": [
+        "identificacao"
+       ]
+      }
+     ],
+     "nota": "Validação limitada: oídio; não a clorose. Não foram auditados todos os inimigos listados nem confirmadas a incidência ou a necessidade de tratamento.",
      "adaptacao_local": {
       "estado": "provisoria",
-      "nota": "Verificar no terreno em Sardoura e consultar os avisos fitossanitários regionais atuais."
+      "nota": "Diagnosticar sintomas reais na parcela e consultar avisos da Estação de Entre Douro e Minho antes de qualquer medida."
      }
     }
    }
@@ -6022,19 +6175,31 @@
      }
     },
     "problemas": {
-     "estado": "provisorio",
+     "estado": "parcial",
      "data_revisao": "2026-12-18",
      "alcance": {
-      "verificado": [],
+      "verificado": [
+       "identificacao"
+      ],
       "por_rever": [
        "texto"
       ]
      },
-     "fontes": [],
-     "nota": "Lista de problemas herdada; não confirma a presença, a identificação ou a pressão do inimigo nesta parcela. Diagnosticar sintomas e consultar avisos agrícolas antes de decidir intervir.",
+     "fontes": [
+      {
+       "titulo": "RHS — Cydonia oblonga",
+       "url": "https://www.rhs.org.uk/plants/5160/cydonia-oblonga-f/details",
+       "seccao": "May be susceptible to fireblight",
+       "consultado": "2026-12-18",
+       "sustenta": [
+        "identificacao"
+       ]
+      }
+     ],
+     "nota": "Validação limitada: fogo bacteriano em Cydonia oblonga. Não foram auditados todos os inimigos listados nem confirmadas a incidência ou a necessidade de tratamento.",
      "adaptacao_local": {
       "estado": "provisoria",
-      "nota": "Verificar no terreno em Sardoura e consultar os avisos fitossanitários regionais atuais."
+      "nota": "Diagnosticar sintomas reais na parcela e consultar avisos da Estação de Entre Douro e Minho antes de qualquer medida."
      }
     }
    }
@@ -7468,19 +7633,31 @@
      }
     },
     "problemas": {
-     "estado": "provisorio",
+     "estado": "parcial",
      "data_revisao": "2026-12-18",
      "alcance": {
-      "verificado": [],
+      "verificado": [
+       "identificacao"
+      ],
       "por_rever": [
        "texto"
       ]
      },
-     "fontes": [],
-     "nota": "Lista de problemas herdada; não confirma a presença, a identificação ou a pressão do inimigo nesta parcela. Diagnosticar sintomas e consultar avisos agrícolas antes de decidir intervir.",
+     "fontes": [
+      {
+       "titulo": "RHS — Flea beetles on brassicas",
+       "url": "https://www.rhs.org.uk/biodiversity/flea-beetles-on-brassicas-and-allied-plants",
+       "seccao": "Hosts: radish, turnip and related plants",
+       "consultado": "2026-12-18",
+       "sustenta": [
+        "identificacao"
+       ]
+      }
+     ],
+     "nota": "Validação limitada: álticas nas Brassica e nabo. Não foram auditados todos os inimigos listados nem confirmadas a incidência ou a necessidade de tratamento.",
      "adaptacao_local": {
       "estado": "provisoria",
-      "nota": "Verificar no terreno em Sardoura e consultar os avisos fitossanitários regionais atuais."
+      "nota": "Diagnosticar sintomas reais na parcela e consultar avisos da Estação de Entre Douro e Minho antes de qualquer medida."
      }
     }
    }
@@ -7609,19 +7786,31 @@
      }
     },
     "problemas": {
-     "estado": "provisorio",
+     "estado": "parcial",
      "data_revisao": "2026-12-18",
      "alcance": {
-      "verificado": [],
+      "verificado": [
+       "identificacao"
+      ],
       "por_rever": [
        "texto"
       ]
      },
-     "fontes": [],
-     "nota": "Lista de problemas herdada; não confirma a presença, a identificação ou a pressão do inimigo nesta parcela. Diagnosticar sintomas e consultar avisos agrícolas antes de decidir intervir.",
+     "fontes": [
+      {
+       "titulo": "RHS — How to grow radishes",
+       "url": "https://www.rhs.org.uk/vegetables/radishes/grow-your-own",
+       "seccao": "Flea beetles: small holes; often cosmetic",
+       "consultado": "2026-12-18",
+       "sustenta": [
+        "identificacao"
+       ]
+      }
+     ],
+     "nota": "Validação limitada: álticas no rabanete. Não foram auditados todos os inimigos listados nem confirmadas a incidência ou a necessidade de tratamento.",
      "adaptacao_local": {
       "estado": "provisoria",
-      "nota": "Verificar no terreno em Sardoura e consultar os avisos fitossanitários regionais atuais."
+      "nota": "Diagnosticar sintomas reais na parcela e consultar avisos da Estação de Entre Douro e Minho antes de qualquer medida."
      }
     }
    }
@@ -7896,19 +8085,31 @@
      }
     },
     "problemas": {
-     "estado": "provisorio",
+     "estado": "parcial",
      "data_revisao": "2026-12-18",
      "alcance": {
-      "verificado": [],
+      "verificado": [
+       "identificacao"
+      ],
       "por_rever": [
        "texto"
       ]
      },
-     "fontes": [],
-     "nota": "Lista de problemas herdada; não confirma a presença, a identificação ou a pressão do inimigo nesta parcela. Diagnosticar sintomas e consultar avisos agrícolas antes de decidir intervir.",
+     "fontes": [
+      {
+       "titulo": "RHS — Dutch elm disease",
+       "url": "https://www.rhs.org.uk/disease/dutch-elm-disease",
+       "seccao": "Ulmus spp: diagnostic symptoms and disease",
+       "consultado": "2026-12-18",
+       "sustenta": [
+        "identificacao"
+       ]
+      }
+     ],
+     "nota": "Validação limitada: grafiose em Ulmus. Não foram auditados todos os inimigos listados nem confirmadas a incidência ou a necessidade de tratamento.",
      "adaptacao_local": {
       "estado": "provisoria",
-      "nota": "Verificar no terreno em Sardoura e consultar os avisos fitossanitários regionais atuais."
+      "nota": "Diagnosticar sintomas reais na parcela e consultar avisos da Estação de Entre Douro e Minho antes de qualquer medida."
      }
     }
    }

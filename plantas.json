@@ -13534,20 +13534,31 @@
      }
     },
     "poda": {
-     "estado": "provisorio",
+     "estado": "parcial",
      "data_revisao": "2026-12-18",
      "alcance": {
-      "verificado": [],
-      "por_rever": [
-       "meses",
+      "verificado": [
        "tecnica"
+      ],
+      "por_rever": [
+       "meses"
       ]
      },
-     "fontes": [],
-     "nota": "Poda ainda sem validação bibliográfica específica; a espécie, a forma de condução, o estado vegetativo e o tempo seco devem determinar a intervenção. Não executar só por surgir no calendário.",
+     "fontes": [
+      {
+       "titulo": "RHS — How to grow strawberries",
+       "url": "https://www.rhs.org.uk/fruit/strawberries/grow-your-own",
+       "seccao": "After harvest: leaf removal for summer-fruiting cultivars; not perpetual ones",
+       "consultado": "2026-12-18",
+       "sustenta": [
+        "tecnica"
+       ]
+      }
+     ],
+     "nota": "A poda das folhas velhas depois da colheita aplica-se aos morangueiros de produção de verão; nas variedades remontantes, retirar sobretudo folhas doentes ou secas. Os meses locais continuam por confirmar.",
      "adaptacao_local": {
       "estado": "provisoria",
-      "nota": "Sem validação documental e observação datada na parcela de Santa Maria de Sardoura."
+      "nota": "Confirmar cultivar, condução, fenologia e estado da planta em Sardoura antes de podar."
      }
     },
     "toxicidade": {
@@ -21005,20 +21016,31 @@
      }
     },
     "poda": {
-     "estado": "provisorio",
+     "estado": "parcial",
      "data_revisao": "2026-12-18",
      "alcance": {
-      "verificado": [],
-      "por_rever": [
-       "meses",
+      "verificado": [
        "tecnica"
+      ],
+      "por_rever": [
+       "meses"
       ]
      },
-     "fontes": [],
-     "nota": "Poda ainda sem validação bibliográfica específica; a espécie, a forma de condução, o estado vegetativo e o tempo seco devem determinar a intervenção. Não executar só por surgir no calendário.",
+     "fontes": [
+      {
+       "titulo": "RHS — Prunus avium",
+       "url": "https://www.rhs.org.uk/plants/13950/prunus-avium/details",
+       "seccao": "Routine pruning in summer; wild cherry taxon",
+       "consultado": "2026-12-18",
+       "sustenta": [
+        "tecnica"
+       ]
+      }
+     ],
+     "nota": "A fonte sustenta a poda de Prunus avium no verão, mas não garante junho–agosto para todos os objetivos e condições locais.",
      "adaptacao_local": {
       "estado": "provisoria",
-      "nota": "Sem validação documental e observação datada na parcela de Santa Maria de Sardoura."
+      "nota": "Confirmar cultivar, condução, fenologia e estado da planta em Sardoura antes de podar."
      }
     },
     "toxicidade": {
@@ -50479,7 +50501,7 @@
       7,
       8
      ],
-     "tipo": "Tirar os ladrões e as folhas de baixo"
+     "tipo": "Em tomate de crescimento indeterminado conduzido a uma haste, retirar os ladrões; em variedades determinadas/arbustivas não os retirar sistematicamente. Folhas inferiores: retirar apenas quando necessário para sanidade e arejamento."
     }
    ],
    "adubacao": "Em vaso, reforce regularmente com adubo apropriado para hortícolas de fruto conforme o rótulo. No solo, ajuste à fertilidade.",
@@ -50722,20 +50744,31 @@
      ]
     },
     "poda": {
-     "estado": "provisorio",
+     "estado": "parcial",
      "data_revisao": "2026-12-18",
      "alcance": {
-      "verificado": [],
-      "por_rever": [
-       "meses",
+      "verificado": [
        "tecnica"
+      ],
+      "por_rever": [
+       "meses"
       ]
      },
-     "fontes": [],
-     "nota": "Poda ainda sem validação bibliográfica específica; a espécie, a forma de condução, o estado vegetativo e o tempo seco devem determinar a intervenção. Não executar só por surgir no calendário.",
+     "fontes": [
+      {
+       "titulo": "RHS — How to grow tomatoes",
+       "url": "https://www.rhs.org.uk/vegetables/tomatoes/grow-your-own",
+       "seccao": "Remove side shoots on cordon tomatoes, but retain on bush varieties",
+       "consultado": "2026-12-18",
+       "sustenta": [
+        "tecnica"
+       ]
+      }
+     ],
+     "nota": "A remoção de ladrões aplica-se ao tomateiro conduzido a uma haste (cordão); variedades determinadas/arbustivas não devem ser desladroadas da mesma forma. Os meses dependem da cultura.",
      "adaptacao_local": {
       "estado": "provisoria",
-      "nota": "Sem validação documental e observação datada na parcela de Santa Maria de Sardoura."
+      "nota": "Confirmar cultivar, condução, fenologia e estado da planta em Sardoura antes de podar."
      }
     },
     "colheita": {
@@ -52918,20 +52951,31 @@
      }
     },
     "poda": {
-     "estado": "provisorio",
+     "estado": "parcial",
      "data_revisao": "2026-12-18",
      "alcance": {
-      "verificado": [],
-      "por_rever": [
-       "meses",
+      "verificado": [
        "tecnica"
+      ],
+      "por_rever": [
+       "meses"
       ]
      },
-     "fontes": [],
-     "nota": "Poda ainda sem validação bibliográfica específica; a espécie, a forma de condução, o estado vegetativo e o tempo seco devem determinar a intervenção. Não executar só por surgir no calendário.",
+     "fontes": [
+      {
+       "titulo": "RHS — How to grow magnolias",
+       "url": "https://www.rhs.org.uk/plants/magnolia/growing-guide",
+       "seccao": "Prune minimally, when needed between mid-summer and early autumn",
+       "consultado": "2026-12-18",
+       "sustenta": [
+        "tecnica"
+       ]
+      }
+     ],
+     "nota": "Poda mínima de magnólias, com intervenções necessárias entre meados do verão e início do outono; a fonte é ao nível do género.",
      "adaptacao_local": {
       "estado": "provisoria",
-      "nota": "Sem validação documental e observação datada na parcela de Santa Maria de Sardoura."
+      "nota": "Confirmar cultivar, condução, fenologia e estado da planta em Sardoura antes de podar."
      }
     },
     "recolha_sementes": {
@@ -53289,20 +53333,31 @@
      }
     },
     "poda": {
-     "estado": "provisorio",
+     "estado": "parcial",
      "data_revisao": "2026-12-18",
      "alcance": {
-      "verificado": [],
-      "por_rever": [
-       "meses",
+      "verificado": [
        "tecnica"
+      ],
+      "por_rever": [
+       "meses"
       ]
      },
-     "fontes": [],
-     "nota": "Poda ainda sem validação bibliográfica específica; a espécie, a forma de condução, o estado vegetativo e o tempo seco devem determinar a intervenção. Não executar só por surgir no calendário.",
+     "fontes": [
+      {
+       "titulo": "RHS — How to grow conifers",
+       "url": "https://www.rhs.org.uk/plants/types/conifers/growing-guide",
+       "seccao": "Cupressus macrocarpa hedges; avoid cutting old brown wood",
+       "consultado": "2026-12-18",
+       "sustenta": [
+        "tecnica"
+       ]
+      }
+     ],
+     "nota": "A fonte inclui explicitamente Cupressus macrocarpa em sebes e recomenda não cortar até à madeira castanha sem folhas; a periodicidade local continua por rever.",
      "adaptacao_local": {
       "estado": "provisoria",
-      "nota": "Sem validação documental e observação datada na parcela de Santa Maria de Sardoura."
+      "nota": "Confirmar cultivar, condução, fenologia e estado da planta em Sardoura antes de podar."
      }
     },
     "toxicidade": {
