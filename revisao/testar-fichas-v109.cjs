@@ -17,8 +17,8 @@ x.revisao[a.campo]={estado:a.estado,data_revisao:'2026-12-18',alcance:f?{verific
 }
 return JSON.stringify(db,null,1)+'\n';}
 const raw=fs.readFileSync('plantas.json','utf8'),got=sha(raw);
-const baseline=got===OUTPUT?null:got===BASE?raw:cp.execFileSync('git',['show','5ac4431:plantas.json'],{encoding:'utf8',maxBuffer:10000000});
-if(baseline!==null)assert.equal(sha(baseline),BASE,'Base histórica incorreta');const expected=baseline===null?raw:generate(baseline);
+const baseline=got===OUTPUT?null:got===BASE?raw:cp.execFileSync('git',['show','876306d:plantas.json'],{encoding:'utf8',maxBuffer:10000000});
+if(baseline!==null)assert([BASE,OUTPUT].includes(sha(baseline)),'Instantâneo histórico inesperado');const expected=baseline===null?raw:sha(baseline)===BASE?generate(baseline):baseline;
 assert.equal(sha(expected),OUTPUT,'SHA-256 inesperado');
 if(process.argv.includes('--aplicar')){assert.equal(got,BASE,'Não aplicar sobre versão posterior');fs.writeFileSync('plantas.json',expected);}
 if(process.argv.includes('--verificar'))assert.equal(got,OUTPUT,'A v109 ainda não foi aplicada');

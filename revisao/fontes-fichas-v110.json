@@ -1,0 +1,232 @@
+{
+  "base": "876306d",
+  "cache": "agenda-v110",
+  "data_revisao": "2026-12-18",
+  "criterio": "Fontes específicas com alcance parcial; valores de calendário e dificuldade mantidos sem validação local",
+  "fontes": {
+    "alporquia": {
+      "url": "https://www.rhs.org.uk/propagation/air-layering-plants",
+      "consultado": "2026-12-18"
+    },
+    "mergulhia": {
+      "url": "https://www.rhs.org.uk/propagation/layering",
+      "consultado": "2026-12-18"
+    },
+    "estacas_lenhosas": {
+      "url": "https://www.rhs.org.uk/propagation/hardwood-cuttings",
+      "consultado": "2026-12-18"
+    },
+    "estacas_herbaceas": {
+      "url": "https://www.rhs.org.uk/propagation/softwood-cuttings",
+      "consultado": "2026-12-18"
+    },
+    "estacas_semilenhosas": {
+      "url": "https://www.rhs.org.uk/propagation/semi-ripe-cuttings",
+      "consultado": "2026-12-18"
+    },
+    "fotinia": {
+      "url": "https://www.rhs.org.uk/plants/photinia/growing-guide",
+      "consultado": "2026-12-18"
+    },
+    "camelia": {
+      "url": "https://www.rhs.org.uk/plants/camellia/growing-guide",
+      "consultado": "2026-12-18"
+    },
+    "buxo": {
+      "url": "https://www.rhs.org.uk/plants/2579/buxus-sempervirens/details",
+      "consultado": "2026-12-18"
+    },
+    "budleia": {
+      "url": "https://www.rhs.org.uk/plants/buddleja/growing-guide",
+      "consultado": "2026-12-18"
+    },
+    "azalea": {
+      "url": "https://www.rhs.org.uk/plants/rhododendron/growing-guide",
+      "consultado": "2026-12-18"
+    },
+    "bolbos": {
+      "url": "https://www.rhs.org.uk/plants/types/bulbs/planting",
+      "consultado": "2026-12-18"
+    },
+    "narciso": {
+      "url": "https://www.rhs.org.uk/plants/daffodils/growing-guide",
+      "consultado": "2026-12-18"
+    },
+    "jacinto": {
+      "url": "https://www.rhs.org.uk/plants/hyacinth/growing-guide",
+      "consultado": "2026-12-18"
+    },
+    "tulipa": {
+      "url": "https://www.rhs.org.uk/plants/tulip/growing-guide",
+      "consultado": "2026-12-18"
+    },
+    "arvores": {
+      "url": "https://www.rhs.org.uk/plants/types/trees/planting-trees-shrubs",
+      "consultado": "2026-12-18"
+    },
+    "castanheiro": {
+      "url": "https://www.rhs.org.uk/plants/3191/castanea-sativa/details",
+      "consultado": "2026-12-18"
+    },
+    "carvalho": {
+      "url": "https://www.rhs.org.uk/education-learning/children-young-people/family-activities/grow-it/oak",
+      "consultado": "2026-12-18"
+    },
+    "quercus_robur": {
+      "url": "https://www.rhs.org.uk/plants/14294/quercus-robur/details",
+      "consultado": "2026-12-18"
+    },
+    "azevinho": {
+      "url": "https://www.rhs.org.uk/plants/hollies/how-to-grow-hollies",
+      "consultado": "2026-12-18"
+    },
+    "vidoeiro": {
+      "url": "https://www.rhs.org.uk/plants/birch/winter-interest",
+      "consultado": "2026-12-18"
+    },
+    "icnf": {
+      "url": "https://rubus.icnf.pt/RUBUSSA/CatalogoServicos_Entry.aspx?IsFromHomepage=True",
+      "consultado": "2026-12-18"
+    }
+  },
+  "alteracoes": [
+    {
+      "id": "hamamelis",
+      "campo": "propagacao.alporquia",
+      "fonte": "alporquia",
+      "nota": "Alporquia documentada pela RHS para o género ou grupo; não confirma a taxa de pega, a dificuldade nem os meses herdados."
+    },
+    {
+      "id": "cornus_kousa",
+      "campo": "propagacao.alporquia",
+      "fonte": "alporquia",
+      "nota": "Alporquia documentada pela RHS para o género ou grupo; não confirma a taxa de pega, a dificuldade nem os meses herdados."
+    },
+    {
+      "id": "azalea",
+      "campo": "propagacao.alporquia",
+      "fonte": "alporquia",
+      "nota": "Alporquia documentada pela RHS para o género ou grupo; não confirma a taxa de pega, a dificuldade nem os meses herdados."
+    },
+    {
+      "id": "folhado",
+      "campo": "propagacao.alporquia",
+      "fonte": "alporquia",
+      "nota": "Alporquia documentada pela RHS para o género ou grupo; não confirma a taxa de pega, a dificuldade nem os meses herdados."
+    },
+    {
+      "id": "folhado",
+      "campo": "propagacao.estacas",
+      "fonte": "estacas_semilenhosas",
+      "nota": "Estacas semilenhosas descritas para Viburnum/Camellia; verificar a maturação do ramo, não apenas o mês."
+    },
+    {
+      "id": "camelia",
+      "campo": "propagacao.estacas",
+      "fonte": "estacas_semilenhosas",
+      "nota": "Estacas semilenhosas descritas para Viburnum/Camellia; verificar a maturação do ramo, não apenas o mês."
+    },
+    {
+      "id": "fotinia",
+      "campo": "propagacao.estacas",
+      "fonte": "fotinia",
+      "nota": "RHS recomenda estacas herbáceas ou semilenhosas em Photinia × fraseri; a janela local e a dificuldade continuam por confirmar."
+    },
+    {
+      "id": "buxo",
+      "campo": "propagacao.estacas",
+      "fonte": "buxo",
+      "nota": "RHS descreve estacas semilenhosas para Buxus sempervirens; a fonte não valida todos os meses que constam da Agenda."
+    },
+    {
+      "id": "budleia",
+      "campo": "propagacao.estacas",
+      "fonte": "budleia",
+      "nota": "A RHS descreve estacas de rebentos jovens para Buddleja; o calendário herdado exige confirmação fenológica."
+    },
+    {
+      "id": "azalea",
+      "campo": "propagacao.estacas",
+      "fonte": "azalea",
+      "nota": "RHS descreve estacas semilenhosas de azáleas; o resultado depende do tipo/cultivar e da maturação da estaca."
+    },
+    {
+      "id": "cornus_kousa",
+      "campo": "propagacao.estacas",
+      "fonte": "estacas_herbaceas",
+      "nota": "A fonte RHS descreve estacaria herbácea em Cornus ornamental, sem validação específica da taxa de sucesso de C. kousa."
+    },
+    {
+      "id": "castanheiro",
+      "campo": "propagacao.sementeira",
+      "fonte": "castanheiro",
+      "nota": "Propagação de Castanea sativa por semente documentada; a fonte não valida o calendário nem a conservação de características varietais."
+    },
+    {
+      "id": "carvalho_alvarinho",
+      "campo": "propagacao.sementeira",
+      "fonte": "quercus_robur",
+      "nota": "RHS confirma sementeira de bolotas de Quercus robur quando maduras; a dificuldade e os restantes meses não foram validados."
+    },
+    {
+      "id": "carvalho_negral",
+      "campo": "propagacao.sementeira",
+      "fonte": "carvalho",
+      "nota": "RHS explica a sementeira outonal de bolotas; orientação ao nível do género, sem certificar a duração de dormência do táxon."
+    },
+    {
+      "id": "azevinho",
+      "campo": "propagacao.sementeira",
+      "fonte": "azevinho",
+      "nota": "RHS descreve propagação de Ilex aquifolium por semente e estratificação; calendário e dormência específicos não foram auditados."
+    },
+    {
+      "id": "jacinto",
+      "campo": "plantacao",
+      "fonte": "jacinto",
+      "nota": "Plantação de bolbos de jacinto no outono e em solo drenado documentada; o intervalo de meses local continua dependente das condições do solo."
+    },
+    {
+      "id": "narciso",
+      "campo": "plantacao",
+      "fonte": "narciso",
+      "nota": "A RHS recomenda narcisos no início do outono em terreno drenado; não valida a origem de bolbos colhidos no meio natural."
+    },
+    {
+      "id": "tulipa",
+      "campo": "plantacao",
+      "fonte": "tulipa",
+      "nota": "RHS recomenda tulipas no outono, em solo drenado; a época exata varia segundo clima e tipo."
+    },
+    {
+      "id": "castanheiro_india",
+      "campo": "plantacao",
+      "fonte": "arvores",
+      "nota": "RHS documenta precauções gerais na plantação de árvores; não confirma especificamente os meses de cada espécie em Sardoura."
+    },
+    {
+      "id": "diospireiro",
+      "campo": "plantacao",
+      "fonte": "arvores",
+      "nota": "RHS documenta precauções gerais na plantação de árvores; não confirma especificamente os meses de cada espécie em Sardoura."
+    },
+    {
+      "id": "sobreiro",
+      "campo": "legal",
+      "fonte": "icnf",
+      "nota": "ICNF confirma que corte/arranque e poda estão sujeitos a autorização e que a poda está limitada a 1 de novembro–31 de março, com finalidade legal específica; confirmar atualizações e enquadramento antes de agir."
+    },
+    {
+      "id": "azinheira",
+      "campo": "legal",
+      "fonte": "icnf",
+      "nota": "ICNF confirma que corte/arranque e poda estão sujeitos a autorização e que a poda está limitada a 1 de novembro–31 de março, com finalidade legal específica; confirmar atualizações e enquadramento antes de agir."
+    },
+    {
+      "id": "sobreiro",
+      "campo": "poda",
+      "fonte": "icnf",
+      "nota": "A fonte ICNF sustenta a condição legal de autorização prévia; não equivale a indicação de necessidade de poda anual ou a aprovação de uma operação concreta."
+    }
+  ]
+}
