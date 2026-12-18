@@ -1,0 +1,402 @@
+{
+  "versao": "v107",
+  "base": "a0073e5",
+  "data": "2026-12-18",
+  "fontes": {
+    "arvores": {
+      "titulo": "RHS — Watering plants wisely",
+      "url": "https://www.rhs.org.uk/garden-jobs/watering",
+      "seccao": "Newly planted trees and shrubs / drought",
+      "consultado": "2026-12-18",
+      "sustenta": [
+        "tecnica"
+      ]
+    },
+    "arbustos": {
+      "titulo": "RHS — Growing shrubs",
+      "url": "https://www.rhs.org.uk/plants/types/shrubs/growing-guide",
+      "seccao": "Watering newly planted shrubs",
+      "consultado": "2026-12-18",
+      "sustenta": [
+        "tecnica"
+      ]
+    },
+    "composto": {
+      "titulo": "RHS — Vegetable soil preparation",
+      "url": "https://www.rhs.org.uk/advice/beginners-guide/vegetable-basics/watering-vegetables/soil-preparation",
+      "seccao": "Adding well-rotted organic matter",
+      "consultado": "2026-12-18",
+      "sustenta": [
+        "tecnica"
+      ]
+    },
+    "fertilizacao": {
+      "titulo": "RHS — How to feed plants",
+      "url": "https://www.rhs.org.uk/garden-jobs/nutrition-feeding-plants",
+      "seccao": "Assess need before feeding; compost vs fertiliser",
+      "consultado": "2026-12-18",
+      "sustenta": [
+        "tecnica"
+      ]
+    },
+    "bolbos": {
+      "titulo": "RHS — How to grow bulbs",
+      "url": "https://www.rhs.org.uk/plants/types/bulbs/growing-guide",
+      "seccao": "Feeding bulbs in containers while foliage is green",
+      "consultado": "2026-12-18",
+      "sustenta": [
+        "tecnica"
+      ]
+    },
+    "beringela": {
+      "titulo": "RHS — Growing aubergines",
+      "url": "https://www.rhs.org.uk/vegetables/aubergines/grow-your-own",
+      "seccao": "Feeding in containers",
+      "consultado": "2026-12-18",
+      "sustenta": [
+        "tecnica"
+      ]
+    },
+    "pimentos": {
+      "titulo": "RHS — Growing sweet peppers",
+      "url": "https://www.rhs.org.uk/vegetables/peppers/grow-your-own",
+      "seccao": "Feeding in containers",
+      "consultado": "2026-12-18",
+      "sustenta": [
+        "tecnica"
+      ]
+    },
+    "tomate": {
+      "titulo": "RHS — Growing tomatoes",
+      "url": "https://www.rhs.org.uk/vegetables/tomatoes/grow-your-own",
+      "seccao": "Pruning cordon versus bush tomatoes",
+      "consultado": "2026-12-18",
+      "sustenta": [
+        "texto"
+      ]
+    }
+  },
+  "notas_tomate": {
+    "antes": {
+      "5": "Tirar os ladrões (rebentos nas axilas).",
+      "6": "Continuar a tirar ladrões.",
+      "7": "Ladrões e folhas de baixo.",
+      "8": "Despontar o topo para amadurecer os frutos."
+    },
+    "depois": {
+      "5": "Só em tomate indeterminado conduzido a uma haste: retirar ladrões. Nos determinados, conservar os rebentos laterais.",
+      "6": "No indeterminado a uma haste, continuar a retirar ladrões. No determinado, não retirar sistematicamente.",
+      "7": "No indeterminado a uma haste, retirar ladrões; remover folhas baixas apenas se necessário para arejar ou por sanidade.",
+      "8": "No indeterminado a uma haste, ponderar desponta para amadurecer frutos, conforme a época; no determinado, evitar desponta de rotina."
+    }
+  },
+  "rega": [
+    {
+      "id": "amendoeira",
+      "fonte": "arvores"
+    },
+    {
+      "id": "medronheiro",
+      "fonte": "arvores"
+    },
+    {
+      "id": "arvore_ferro",
+      "fonte": "arvores"
+    },
+    {
+      "id": "azereiro",
+      "fonte": "arvores"
+    },
+    {
+      "id": "azevinho",
+      "fonte": "arvores"
+    },
+    {
+      "id": "carvalho_alvarinho",
+      "fonte": "arvores"
+    },
+    {
+      "id": "carvalho_negral",
+      "fonte": "arvores"
+    },
+    {
+      "id": "cerejeira_brava",
+      "fonte": "arvores"
+    },
+    {
+      "id": "cerejeira_japao",
+      "fonte": "arvores"
+    },
+    {
+      "id": "choupo",
+      "fonte": "arvores"
+    },
+    {
+      "id": "cornus_kousa",
+      "fonte": "arvores"
+    },
+    {
+      "id": "extremosa",
+      "fonte": "arvores"
+    },
+    {
+      "id": "freixo",
+      "fonte": "arvores"
+    },
+    {
+      "id": "ginkgo",
+      "fonte": "arvores"
+    },
+    {
+      "id": "liquidambar",
+      "fonte": "arvores"
+    },
+    {
+      "id": "magnolia_grandiflora",
+      "fonte": "arvores"
+    },
+    {
+      "id": "magnolia_stellata",
+      "fonte": "arvores"
+    },
+    {
+      "id": "olaia",
+      "fonte": "arvores"
+    },
+    {
+      "id": "pilriteiro",
+      "fonte": "arvores"
+    },
+    {
+      "id": "platano",
+      "fonte": "arvores"
+    },
+    {
+      "id": "sanguinho",
+      "fonte": "arvores"
+    },
+    {
+      "id": "stewartia",
+      "fonte": "arvores"
+    },
+    {
+      "id": "tilia",
+      "fonte": "arvores"
+    },
+    {
+      "id": "vidoeiro",
+      "fonte": "arvores"
+    },
+    {
+      "id": "castanheiro_india",
+      "fonte": "arvores"
+    },
+    {
+      "id": "aucuba",
+      "fonte": "arvores"
+    },
+    {
+      "id": "folhado",
+      "fonte": "arvores"
+    },
+    {
+      "id": "forsitia",
+      "fonte": "arvores"
+    },
+    {
+      "id": "fotinia",
+      "fonte": "arvores"
+    },
+    {
+      "id": "hibisco",
+      "fonte": "arvores"
+    },
+    {
+      "id": "jasmim",
+      "fonte": "arvores"
+    },
+    {
+      "id": "lilas",
+      "fonte": "arvores"
+    },
+    {
+      "id": "louro_cerejo",
+      "fonte": "arvores"
+    },
+    {
+      "id": "osmanto",
+      "fonte": "arvores"
+    },
+    {
+      "id": "cipreste_macrocarpa",
+      "fonte": "arvores"
+    },
+    {
+      "id": "cladrastis",
+      "fonte": "arvores"
+    },
+    {
+      "id": "choupo_negro",
+      "fonte": "arvores"
+    },
+    {
+      "id": "choupo_branco",
+      "fonte": "arvores"
+    },
+    {
+      "id": "choupo_tremedor",
+      "fonte": "arvores"
+    },
+    {
+      "id": "carvalho_cerquinho",
+      "fonte": "arvores"
+    },
+    {
+      "id": "tramazeira",
+      "fonte": "arvores"
+    },
+    {
+      "id": "sorveira",
+      "fonte": "arvores"
+    },
+    {
+      "id": "teixo",
+      "fonte": "arvores"
+    },
+    {
+      "id": "ulmeiro",
+      "fonte": "arvores"
+    },
+    {
+      "id": "pereira_brava",
+      "fonte": "arvores"
+    },
+    {
+      "id": "pitosporo_tenuifolium",
+      "fonte": "arvores"
+    },
+    {
+      "id": "ameixeira_jardim",
+      "fonte": "arvores"
+    },
+    {
+      "id": "alfeneiro_japao",
+      "fonte": "arvores"
+    }
+  ],
+  "adubacao": [
+    {
+      "id": "abobora",
+      "fonte": "composto"
+    },
+    {
+      "id": "acelga",
+      "fonte": "composto"
+    },
+    {
+      "id": "alface",
+      "fonte": "composto"
+    },
+    {
+      "id": "alho_frances",
+      "fonte": "composto"
+    },
+    {
+      "id": "batata",
+      "fonte": "composto"
+    },
+    {
+      "id": "beringela",
+      "fonte": "beringela"
+    },
+    {
+      "id": "beterraba",
+      "fonte": "composto"
+    },
+    {
+      "id": "brocolos",
+      "fonte": "composto"
+    },
+    {
+      "id": "chicoria",
+      "fonte": "composto"
+    },
+    {
+      "id": "couve_coracao",
+      "fonte": "composto"
+    },
+    {
+      "id": "couve_flor",
+      "fonte": "composto"
+    },
+    {
+      "id": "couve_galega",
+      "fonte": "composto"
+    },
+    {
+      "id": "couve_lombarda",
+      "fonte": "composto"
+    },
+    {
+      "id": "couve_tronchuda",
+      "fonte": "composto"
+    },
+    {
+      "id": "endivia",
+      "fonte": "composto"
+    },
+    {
+      "id": "espargo",
+      "fonte": "composto"
+    },
+    {
+      "id": "espinafre",
+      "fonte": "composto"
+    },
+    {
+      "id": "melancia",
+      "fonte": "composto"
+    },
+    {
+      "id": "melao",
+      "fonte": "composto"
+    },
+    {
+      "id": "milho",
+      "fonte": "composto"
+    },
+    {
+      "id": "nabo",
+      "fonte": "composto"
+    },
+    {
+      "id": "pepino",
+      "fonte": "composto"
+    },
+    {
+      "id": "pimento",
+      "fonte": "pimentos"
+    },
+    {
+      "id": "pimento_padron",
+      "fonte": "pimentos"
+    },
+    {
+      "id": "rabanete",
+      "fonte": "composto"
+    },
+    {
+      "id": "jacinto",
+      "fonte": "bolbos"
+    },
+    {
+      "id": "narciso",
+      "fonte": "bolbos"
+    },
+    {
+      "id": "tulipa",
+      "fonte": "bolbos"
+    }
+  ],
+  "limites": "Validação parcial só de um princípio geral. Meses e quantidades de água, nutrientes, cultivares, solos e microclima não validados."
+}
