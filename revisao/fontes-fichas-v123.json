@@ -1,0 +1,54 @@
+{
+  "versao": "v123",
+  "base": "c7faf33",
+  "cache": "agenda-v123",
+  "data": "2026-12-18",
+  "alteracoes": [
+    {
+      "id": "castanheiro",
+      "campo": "propagacao.enxertia",
+      "nota": "Para Judia ou Longal, o manual técnico refere boa compatibilidade com Marsol (CA07); é uma indicação geral, não uma garantia de pega em Sardoura. O mesmo manual desaconselha Maruxa (clone 90044) como porta-enxerto de variedades tradicionais por compatibilidade reduzida. Não confundir Maruxa enquanto híbrido produtor de fruto com porta-enxerto recomendado para Judia/Longal. Lourizán documenta compatibilidade geral de clones 7521, 111-1, 1482, 1483, 2671, 760 e 125 com Castanea sativa, não uma matriz verificada para cada cultivar. Exigir identificação clonal e combinação ensaiada no viveiro.",
+      "titulo": "Manual de boas práticas do castanheiro; CIF Lourizán — Portaenxertos",
+      "url": "https://www.castanea-zamora.es/wp-content/uploads/2023/11/manual_boas_practicas_castanheiro_castano.pdf",
+      "seccao": "Porta-enxertos híbridos: compatibilidade de Marsol com Judia/Longal e reserva sobre 90044",
+      "tipo": "nota"
+    },
+    {
+      "id": "cerejeira_brava",
+      "campo": "propagacao.sementeira",
+      "nota": "Limpar o caroço de frutos maduros e semear com proteção contra roedores; a cerejeira-brava tem dormência profunda e variável, podendo precisar de alternância de fases quentes e frias e demorar um ou dois invernos a germinar. Os meses indicam sementeira, não emergência garantida.",
+      "titulo": "Forest Research — Prunus avium",
+      "url": "https://www.forestresearch.gov.uk/tools-and-resources/seed-storage/prunus-avium/",
+      "seccao": "Dormancy and seed pretreatment",
+      "tipo": "promover"
+    },
+    {
+      "id": "tilia",
+      "campo": "propagacao.sementeira",
+      "nota": "Usar frutos maduros de tília e não esperar germinação imediata: a semente de Tilia platyphyllos apresenta dormência profunda; a estratificação em condições adequadas pode exigir ciclos prolongados. Semear no outono é uma opção, mas a emergência pode atrasar-se.",
+      "titulo": "Forest Research — Tilia platyphyllos",
+      "url": "https://www.forestresearch.gov.uk/tools-and-resources/seed-storage/tilia-platyphyllos/",
+      "seccao": "Dormancy and pretreatment",
+      "tipo": "promover"
+    },
+    {
+      "id": "sanguinho",
+      "campo": "propagacao.sementeira",
+      "nota": "Extrair as sementes dos frutos maduros e preparar a sementeira em substrato drenado; Frangula alnus tem dormência e pode exigir pré-tratamento, com grande variação entre lotes. Não tomar outubro–novembro como promessa de germinação na primavera seguinte.",
+      "titulo": "Forest Research — Frangula alnus",
+      "url": "https://www.forestresearch.gov.uk/tools-and-resources/seed-storage/frangula-alnus/",
+      "seccao": "Dormancy and pretreatment",
+      "tipo": "promover"
+    },
+    {
+      "id": "freixo",
+      "campo": "propagacao.sementeira",
+      "nota": "Fraxinus angustifolia: semear no outono para permitir estratificação natural; em sementeira de primavera, pode ser necessário tratamento húmido quente seguido de frio. A duração varia com o lote. Não aplicar automaticamente protocolos de Fraxinus excelsior.",
+      "titulo": "Seed propagation of Mediterranean trees and shrubs — Fraxinus angustifolia",
+      "url": "https://www.uv.es/patricio/docs/seed_propagation.pdf",
+      "seccao": "Fraxinus angustifolia: autumn sowing and warm/cold stratification",
+      "tipo": "promover"
+    }
+  ],
+  "criterio": "Não alterar meses ou dificuldades; comprovação específica de dormência e indicação condicionada de porta-enxerto."
+}

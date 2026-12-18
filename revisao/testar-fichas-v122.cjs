@@ -11,8 +11,7 @@ const expected=make(original);assert.equal(sha(expected),OUTPUT,'Output inválid
 if(process.argv.includes('--aplicar')){assert.equal(got,BASE,'Aplicação duplicada');fs.writeFileSync('plantas.json',expected);}
 if(process.argv.includes('--verificar'))assert.equal(got,OUTPUT,'Ficheiro não aplicado');
 let cache;if(got===BASE||got===OUTPUT)cache=fs.readFileSync('sw.js','utf8');else{
- const revs=cp.execFileSync('git',['log','--all','--format=%H','--','sw.js'],{encoding:'utf8',maxBuffer:10000000}).trim().split('\n');
- cache=revs.map(r=>show(r,'sw.js')).find(x=>/const C=["']agenda-v122["']/.test(x));
+ cache=show('c7faf33','sw.js');
 }
 assert(cache&&/const C=["']agenda-v122["']/.test(cache),'Cache v122 incorreta');
 assert.equal(sha(fs.readFileSync('tratamentos.json','utf8')),TREAT);

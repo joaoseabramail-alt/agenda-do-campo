@@ -2180,7 +2180,7 @@
       8,
       9
      ],
-     "nota": "Para enxertar Castanea sativa, confirmar a compatibilidade do clone com a variedade. O CIF Lourizán identifica 7521, 111-1, 1482, 1483, 2671, 760 e 125 como clones híbridos com compatibilidade ensaiada; isto não garante todos os pares variedade/clone. Em zonas com risco de doença-da-tinta, considerar material resistente e confirmar no viveiro a combinação específica."
+     "nota": "Para Judia ou Longal, o manual técnico refere boa compatibilidade com Marsol (CA07); é uma indicação geral, não uma garantia de pega em Sardoura. O mesmo manual desaconselha Maruxa (clone 90044) como porta-enxerto de variedades tradicionais por compatibilidade reduzida. Não confundir Maruxa enquanto híbrido produtor de fruto com porta-enxerto recomendado para Judia/Longal. Lourizán documenta compatibilidade geral de clones 7521, 111-1, 1482, 1483, 2671, 760 e 125 com Castanea sativa, não uma matriz verificada para cada cultivar. Exigir identificação clonal e combinação ensaiada no viveiro."
     },
     "alporquia": {
      "dificuldade": 3,
@@ -2364,13 +2364,23 @@
         "texto",
         "tecnica"
        ]
+      },
+      {
+       "titulo": "Manual de boas práticas do castanheiro — compatibilidade e clones",
+       "url": "https://www.castanea-zamora.es/wp-content/uploads/2023/11/manual_boas_practicas_castanheiro_castano.pdf",
+       "seccao": "Porta-enxertos híbridos: compatibilidade de Marsol com Judia/Longal e reserva sobre 90044",
+       "consultado": "2026-12-18",
+       "sustenta": [
+        "tecnica",
+        "texto"
+       ]
       }
      ],
      "adaptacao_local": {
       "estado": "provisoria",
       "nota": "Meses de referência fora de Sardoura. Ajuste ao estado da planta e ao tempo local."
      },
-     "nota": "Sousa sustenta março, coroa em abril e maio e borbulha ativa em junho. Galiza sustenta a flauta em maio. Bizkaia sustenta o escudo em agosto e setembro. v122: Fonte(s) confirmam apenas as combinações e limites expressamente referidos no texto novo, não todas as variedades nem a adaptação local."
+     "nota": "Fontes distinguem combinações estudadas de compatibilidade universal; o texto explicita reservas para Maruxa/90044 e orientação geral para Judia e Longal. Outros pares, incluindo clone 125 com cada cultivar, permanecem por confirmar."
     },
     "plantacao": {
      "estado": "parcial",
@@ -22703,7 +22713,7 @@
       10,
       11
      ],
-     "nota": null
+     "nota": "Limpar o caroço de frutos maduros e semear com proteção contra roedores; a cerejeira-brava tem dormência profunda e variável, podendo precisar de alternância de fases quentes e frias e demorar um ou dois invernos a germinar. Os meses indicam sementeira, não emergência garantida."
     },
     "enxertia": {
      "dificuldade": 1,
@@ -23094,19 +23104,34 @@
      }
     },
     "propagacao.sementeira": {
-     "estado": "provisorio",
+     "estado": "parcial",
      "data_revisao": "2026-12-18",
      "alcance": {
-      "verificado": [],
-      "por_rever": [
+      "verificado": [
+       "tecnica",
        "texto"
+      ],
+      "por_rever": [
+       "meses",
+       "dificuldade"
       ]
      },
-     "fontes": [],
-     "nota": "Método com parâmetros herdados sem validação documental individual de época e dificuldade. Não tomar os meses ou grau de facilidade como garantia.",
+     "fontes": [
+      {
+       "titulo": "Forest Research — Prunus avium",
+       "url": "https://www.forestresearch.gov.uk/tools-and-resources/seed-storage/prunus-avium/",
+       "seccao": "Dormancy and seed pretreatment",
+       "consultado": "2026-12-18",
+       "sustenta": [
+        "tecnica",
+        "texto"
+       ]
+      }
+     ],
+     "nota": "Técnica e dormência documentadas para a espécie; meses e dificuldade herdados não confirmados para Sardoura.",
      "adaptacao_local": {
       "estado": "provisoria",
-      "nota": "Sardoura: confirmação local pendente; não generalizar os parâmetros herdados."
+      "nota": "Confirmar a maturação, origem das sementes e resposta do lote nas condições de Sardoura."
      }
     },
     "propagacao.alporquia": {
@@ -24943,7 +24968,7 @@
       10,
       11
      ],
-     "nota": null
+     "nota": "Fraxinus angustifolia: semear no outono para permitir estratificação natural; em sementeira de primavera, pode ser necessário tratamento húmido quente seguido de frio. A duração varia com o lote. Não aplicar automaticamente protocolos de Fraxinus excelsior."
     },
     "enxertia": {
      "dificuldade": 2,
@@ -25321,19 +25346,34 @@
      }
     },
     "propagacao.sementeira": {
-     "estado": "provisorio",
+     "estado": "parcial",
      "data_revisao": "2026-12-18",
      "alcance": {
-      "verificado": [],
-      "por_rever": [
+      "verificado": [
+       "tecnica",
        "texto"
+      ],
+      "por_rever": [
+       "meses",
+       "dificuldade"
       ]
      },
-     "fontes": [],
-     "nota": "Método com parâmetros herdados sem validação documental individual de época e dificuldade. Não tomar os meses ou grau de facilidade como garantia.",
+     "fontes": [
+      {
+       "titulo": "Seed propagation of Mediterranean trees and shrubs — Fraxinus angustifolia",
+       "url": "https://www.uv.es/patricio/docs/seed_propagation.pdf",
+       "seccao": "Fraxinus angustifolia: autumn sowing and warm/cold stratification",
+       "consultado": "2026-12-18",
+       "sustenta": [
+        "tecnica",
+        "texto"
+       ]
+      }
+     ],
+     "nota": "Técnica e dormência documentadas para a espécie; meses e dificuldade herdados não confirmados para Sardoura.",
      "adaptacao_local": {
       "estado": "provisoria",
-      "nota": "Sardoura: confirmação local pendente; não generalizar os parâmetros herdados."
+      "nota": "Confirmar a maturação, origem das sementes e resposta do lote nas condições de Sardoura."
      }
     },
     "propagacao.alporquia": {
@@ -29377,7 +29417,7 @@
       10,
       11
      ],
-     "nota": null
+     "nota": "Extrair as sementes dos frutos maduros e preparar a sementeira em substrato drenado; Frangula alnus tem dormência e pode exigir pré-tratamento, com grande variação entre lotes. Não tomar outubro–novembro como promessa de germinação na primavera seguinte."
     },
     "alporquia": {
      "dificuldade": 2,
@@ -29708,19 +29748,34 @@
      }
     },
     "propagacao.sementeira": {
-     "estado": "provisorio",
+     "estado": "parcial",
      "data_revisao": "2026-12-18",
      "alcance": {
-      "verificado": [],
-      "por_rever": [
+      "verificado": [
+       "tecnica",
        "texto"
+      ],
+      "por_rever": [
+       "meses",
+       "dificuldade"
       ]
      },
-     "fontes": [],
-     "nota": "Método com parâmetros herdados sem validação documental individual de época e dificuldade. Não tomar os meses ou grau de facilidade como garantia.",
+     "fontes": [
+      {
+       "titulo": "Forest Research — Frangula alnus",
+       "url": "https://www.forestresearch.gov.uk/tools-and-resources/seed-storage/frangula-alnus/",
+       "seccao": "Dormancy and pretreatment",
+       "consultado": "2026-12-18",
+       "sustenta": [
+        "tecnica",
+        "texto"
+       ]
+      }
+     ],
+     "nota": "Técnica e dormência documentadas para a espécie; meses e dificuldade herdados não confirmados para Sardoura.",
      "adaptacao_local": {
       "estado": "provisoria",
-      "nota": "Sardoura: confirmação local pendente; não generalizar os parâmetros herdados."
+      "nota": "Confirmar a maturação, origem das sementes e resposta do lote nas condições de Sardoura."
      }
     },
     "propagacao.alporquia": {
@@ -30701,7 +30756,7 @@
       10,
       11
      ],
-     "nota": null
+     "nota": "Usar frutos maduros de tília e não esperar germinação imediata: a semente de Tilia platyphyllos apresenta dormência profunda; a estratificação em condições adequadas pode exigir ciclos prolongados. Semear no outono é uma opção, mas a emergência pode atrasar-se."
     },
     "enxertia": {
      "dificuldade": 2,
@@ -31106,19 +31161,34 @@
      }
     },
     "propagacao.sementeira": {
-     "estado": "provisorio",
+     "estado": "parcial",
      "data_revisao": "2026-12-18",
      "alcance": {
-      "verificado": [],
-      "por_rever": [
+      "verificado": [
+       "tecnica",
        "texto"
+      ],
+      "por_rever": [
+       "meses",
+       "dificuldade"
       ]
      },
-     "fontes": [],
-     "nota": "Método com parâmetros herdados sem validação documental individual de época e dificuldade. Não tomar os meses ou grau de facilidade como garantia.",
+     "fontes": [
+      {
+       "titulo": "Forest Research — Tilia platyphyllos",
+       "url": "https://www.forestresearch.gov.uk/tools-and-resources/seed-storage/tilia-platyphyllos/",
+       "seccao": "Dormancy and pretreatment",
+       "consultado": "2026-12-18",
+       "sustenta": [
+        "tecnica",
+        "texto"
+       ]
+      }
+     ],
+     "nota": "Técnica e dormência documentadas para a espécie; meses e dificuldade herdados não confirmados para Sardoura.",
      "adaptacao_local": {
       "estado": "provisoria",
-      "nota": "Sardoura: confirmação local pendente; não generalizar os parâmetros herdados."
+      "nota": "Confirmar a maturação, origem das sementes e resposta do lote nas condições de Sardoura."
      }
     },
     "propagacao.alporquia": {
