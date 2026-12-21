@@ -9,7 +9,7 @@ assert.equal(sha(old),BASE,'Base histórica incorreta');assert.equal(m.base,'37a
 const expected=make(old);assert.equal(sha(expected),OUTPUT);
 if(process.argv.includes('--aplicar')){assert.equal(got,BASE,'Não aplicar segunda vez');fs.writeFileSync('plantas.json',expected);}
 if(process.argv.includes('--verificar'))assert.equal(got,OUTPUT,'Ficheiro v127 não aplicado');
-let sw;if(got===BASE||got===OUTPUT)sw=fs.readFileSync('sw.js','utf8');else if(process.env.AGENDA_V127_OUTPUT_COMMIT)sw=show(process.env.AGENDA_V127_OUTPUT_COMMIT,'sw.js');else{
+let sw;if(got===BASE||got===OUTPUT)sw=fs.readFileSync('sw.js','utf8');else if(process.env.AGENDA_V127_OUTPUT_COMMIT)sw=show(process.env.AGENDA_V127_OUTPUT_COMMIT,'sw.js');else if(got!==BASE&&got!==OUTPUT)sw=show('04dd880','sw.js');else{
  const revs=cp.execFileSync('git',['log','--all','--format=%H','--','sw.js'],{encoding:'utf8',maxBuffer:10000000}).trim().split('\n');
  sw=revs.map(r=>show(r,'sw.js')).find(s=>/const C=["']agenda-v127["']/.test(s));
 }

@@ -1,0 +1,222 @@
+{
+  "versao": "v128",
+  "base": "04dd880",
+  "cache": "agenda-v128",
+  "data": "2026-12-21",
+  "objetivo": "Coerência entre notas mensais e gerais de propagação; nenhuma alteração de calendário.",
+  "alteracoes": [
+    {
+      "id": "laranjeira",
+      "categoria": "alp",
+      "mes": "5",
+      "antes": "Ainda em boa altura.",
+      "depois": null,
+      "motivo": "Afirmação mensal favorável à alporquia aérea sem fonte específica; a RHS refere apenas mergulhia em citrinos. A nota geral já explicita esta limitação.",
+      "fonte": "revisao/fontes-fichas-v115.json"
+    },
+    {
+      "id": "laranjeira",
+      "categoria": "alp",
+      "mes": "6",
+      "antes": "Últimos alporques de plantas lentas.",
+      "depois": null,
+      "motivo": "Afirmação mensal favorável à alporquia aérea sem fonte específica; a RHS refere apenas mergulhia em citrinos. A nota geral já explicita esta limitação.",
+      "fonte": "revisao/fontes-fichas-v115.json"
+    },
+    {
+      "id": "limoeiro",
+      "categoria": "alp",
+      "mes": "5",
+      "antes": "Ainda em boa altura.",
+      "depois": null,
+      "motivo": "Afirmação mensal favorável à alporquia aérea sem fonte específica; a RHS refere apenas mergulhia em citrinos. A nota geral já explicita esta limitação.",
+      "fonte": "revisao/fontes-fichas-v115.json"
+    },
+    {
+      "id": "limoeiro",
+      "categoria": "alp",
+      "mes": "6",
+      "antes": "Últimos alporques de plantas lentas.",
+      "depois": null,
+      "motivo": "Afirmação mensal favorável à alporquia aérea sem fonte específica; a RHS refere apenas mergulhia em citrinos. A nota geral já explicita esta limitação.",
+      "fonte": "revisao/fontes-fichas-v115.json"
+    },
+    {
+      "id": "tangerineira",
+      "categoria": "alp",
+      "mes": "5",
+      "antes": "Ainda em boa altura.",
+      "depois": null,
+      "motivo": "Afirmação mensal favorável à alporquia aérea sem fonte específica; a RHS refere apenas mergulhia em citrinos. A nota geral já explicita esta limitação.",
+      "fonte": "revisao/fontes-fichas-v115.json"
+    },
+    {
+      "id": "tangerineira",
+      "categoria": "alp",
+      "mes": "6",
+      "antes": "Últimos alporques de plantas lentas.",
+      "depois": null,
+      "motivo": "Afirmação mensal favorável à alporquia aérea sem fonte específica; a RHS refere apenas mergulhia em citrinos. A nota geral já explicita esta limitação.",
+      "fonte": "revisao/fontes-fichas-v115.json"
+    },
+    {
+      "id": "bordo_japones",
+      "categoria": "alp",
+      "mes": "4",
+      "antes": "Melhor método de propagação: enraíza na mesma época e separa-se no outono.",
+      "depois": null,
+      "motivo": "Repetição da orientação geral sobre separação no outono; remove-se o duplicado sem alterar o calendário.",
+      "fonte": null
+    },
+    {
+      "id": "bordo_japones",
+      "categoria": "alp",
+      "mes": "5",
+      "antes": "Melhor método de propagação: enraíza na mesma época e separa-se no outono.",
+      "depois": null,
+      "motivo": "Repetição da orientação geral sobre separação no outono; remove-se o duplicado sem alterar o calendário.",
+      "fonte": null
+    },
+    {
+      "id": "bordo_japones",
+      "categoria": "alp",
+      "mes": "6",
+      "antes": "Melhor método de propagação: enraíza na mesma época e separa-se no outono.",
+      "depois": null,
+      "motivo": "Repetição da orientação geral sobre separação no outono; remove-se o duplicado sem alterar o calendário.",
+      "fonte": null
+    }
+  ],
+  "candidatos": [
+    {
+      "id": "laranjeira",
+      "categoria": "alp",
+      "mes": "5",
+      "indicios": [
+        "época assertiva sem validação da técnica"
+      ],
+      "decisao": "corrigido"
+    },
+    {
+      "id": "laranjeira",
+      "categoria": "alp",
+      "mes": "6",
+      "indicios": [
+        "época assertiva sem validação da técnica"
+      ],
+      "decisao": "corrigido"
+    },
+    {
+      "id": "limoeiro",
+      "categoria": "alp",
+      "mes": "5",
+      "indicios": [
+        "época assertiva sem validação da técnica"
+      ],
+      "decisao": "corrigido"
+    },
+    {
+      "id": "limoeiro",
+      "categoria": "alp",
+      "mes": "6",
+      "indicios": [
+        "época assertiva sem validação da técnica"
+      ],
+      "decisao": "corrigido"
+    },
+    {
+      "id": "tangerineira",
+      "categoria": "alp",
+      "mes": "5",
+      "indicios": [
+        "época assertiva sem validação da técnica"
+      ],
+      "decisao": "corrigido"
+    },
+    {
+      "id": "tangerineira",
+      "categoria": "alp",
+      "mes": "6",
+      "indicios": [
+        "época assertiva sem validação da técnica"
+      ],
+      "decisao": "corrigido"
+    },
+    {
+      "id": "bordo_japones",
+      "categoria": "alp",
+      "mes": "4",
+      "indicios": [
+        "orientação de separação repetida"
+      ],
+      "decisao": "corrigido"
+    },
+    {
+      "id": "bordo_japones",
+      "categoria": "alp",
+      "mes": "5",
+      "indicios": [
+        "orientação de separação repetida"
+      ],
+      "decisao": "corrigido"
+    },
+    {
+      "id": "bordo_japones",
+      "categoria": "alp",
+      "mes": "6",
+      "indicios": [
+        "orientação de separação repetida"
+      ],
+      "decisao": "corrigido"
+    },
+    {
+      "id": "mirtilo",
+      "categoria": "estacas",
+      "mes": "6",
+      "indicios": [
+        "verificação semântica manual"
+      ],
+      "decisao": "mantido: Tipo de material distinto da orientação de julho; mantém-se."
+    },
+    {
+      "id": "mirtilo",
+      "categoria": "estacas",
+      "mes": "7",
+      "indicios": [
+        "verificação semântica manual"
+      ],
+      "decisao": "mantido: Tipo de material distinto do de junho; mantém-se."
+    },
+    {
+      "id": "castanheiro",
+      "categoria": "enx",
+      "mes": "4",
+      "indicios": [
+        "verificação semântica manual"
+      ],
+      "decisao": "mantido: Método próprio de abril; não é mera repetição da nota sobre compatibilidade."
+    },
+    {
+      "id": "figueira",
+      "categoria": "alp",
+      "mes": "3",
+      "indicios": [
+        "verificação semântica manual"
+      ],
+      "decisao": "mantido: Condição fenológica não contradiz a orientação geral."
+    },
+    {
+      "id": "aveleira",
+      "categoria": "enx",
+      "mes": "4",
+      "indicios": [
+        "verificação semântica manual"
+      ],
+      "decisao": "mantido: Precisão fenológica e térmica, não contradição."
+    }
+  ],
+  "fontes_reutilizadas": [
+    "revisao/fontes-fichas-v115.json",
+    "revisao/FICHAS-v115.md"
+  ]
+}
