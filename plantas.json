@@ -5511,9 +5511,7 @@
      "3": "Plante antes do abrolhamento e evite desfazer o torrão.",
      "12": "Evite desfazer o torrão e escolha solo bem drenado."
     },
-    "alp": {
-     "5": "Pode tentar com hormona; é difícil."
-    }
+    "alp": {}
    },
    "metodo_recomendado": [
     "enxertia"
@@ -5996,10 +5994,7 @@
      "10": "Escolha solo bem drenado e um local abrigado. Adie se houver risco de geada.",
      "11": "Escolha solo bem drenado e um local abrigado. Adie se houver risco de geada."
     },
-    "alp": {
-     "4": "Alporque com hormona; enraízam devagar.",
-     "6": "Últimos alporques de plantas lentas."
-    },
+    "alp": {},
     "estacas": {
      "7": "Estacas semi-lenhosas com hormona de enraizamento; enraízam devagar.",
      "8": "Estacas semi-lenhosas com hormona, em abrigo húmido."
@@ -8037,7 +8032,7 @@
       5,
       6
      ],
-     "nota": null
+     "nota": "Alporquia aérea sem fonte específica para Arbutus unedo. Alternativas documentadas: sementeira ou estacas semilenhosas no fim do verão; não assumir facilidade de enraizamento."
     }
    },
    "poda": [
@@ -9032,9 +9027,7 @@
      "10": "Escolha solo bem drenado e um local abrigado. Adie se houver risco de geada. Proteja a floração de inverno dos ventos frios.",
      "11": "Escolha solo bem drenado e um local abrigado. Adie se houver risco de geada. Proteja a floração de inverno dos ventos frios."
     },
-    "alp": {
-     "4": "Alporque com hormona; enraízam devagar."
-    },
+    "alp": {},
     "podas": {
      "6": "Poda logo depois da colheita.",
      "7": "Terminar a poda; tire ramos que enchem o centro."
@@ -10011,10 +10004,7 @@
      "3": "Poda moderada de produção, ajustada ao vigor, depois da colheita e fora dos períodos de geada forte. Trabalhe em tempo seco; retire ramos com tumores e desinfete as ferramentas após árvores afetadas. Evite cortes severos. Se persistir risco de geada forte, adie a poda.",
      "4": "Poda moderada de produção, ajustada ao vigor, depois da colheita e fora dos períodos de geada forte. Trabalhe em tempo seco; retire ramos com tumores e desinfete as ferramentas após árvores afetadas. Evite cortes severos. Se persistir risco de geada forte, adie a poda."
     },
-    "alp": {
-     "4": "Época principal; pode demorar 3 a 4 meses a enraizar.",
-     "6": "Últimos alporques de plantas lentas."
-    },
+    "alp": {},
     "enx": {
      "3": "Apenas no fim do mês e se a seiva já circular."
     },
@@ -13517,9 +13507,7 @@
      "4": "Escolha um local abrigado e bem drenado. Espere que o solo aqueça e passe o risco de geada sobre os rebentos.",
      "5": "Escolha um local abrigado e bem drenado. Espere que o solo aqueça e passe o risco de geada sobre os rebentos."
     },
-    "alp": {
-     "4": "Alporque em ramos do ano anterior."
-    },
+    "alp": {},
     "enx": {
      "3": "Garfo lateral com o porta-enxerto mais adiantado que o garfo.",
      "4": "Garfo lateral com o porta-enxerto mais adiantado que o garfo, ou borbulha em lasca.",
@@ -19031,7 +19019,7 @@
       5,
       6
      ],
-     "nota": null
+     "nota": "Alporquia aérea sem fonte específica para Alnus glutinosa. Alternativa documentada: sementeira ou estacas lenhosas; não extrapolar a época da estacaria para a alporquia aérea."
     }
    },
    "poda": [
@@ -19856,7 +19844,7 @@
       5,
       6
      ],
-     "nota": null
+     "nota": "Alporquia aérea sem fonte específica para Prunus lusitanica. Alternativa documentada: estacas tenras no início do verão; os meses da alporquia aérea continuam por validar."
     }
    },
    "poda": [
@@ -23237,10 +23225,7 @@
      "11": "Plante em repouso. Adie se o solo estiver gelado ou encharcado.",
      "12": "Plante em repouso. Adie se o solo estiver gelado ou encharcado."
     },
-    "alp": {
-     "4": "Alporque em ramos de 1 a 2 cm, com hormona.",
-     "5": "Alporque em ramos de 1 a 2 cm, com hormona."
-    },
+    "alp": {},
     "enx": {
      "3": "Garfo antes da rebentação.",
      "7": "Borbulha em lasca a partir de meados do verão.",
@@ -25029,7 +25014,7 @@
       5,
       6
      ],
-     "nota": null
+     "nota": "Alporquia aérea sem fonte específica para Fraxinus angustifolia. Alternativa documentada: sementeira ou enxertia; confirmar o material e não aplicar protocolos de outra espécie de freixo."
     }
    },
    "poda": [
@@ -28626,7 +28611,7 @@
       5,
       6
      ],
-     "nota": null
+     "nota": "Alporquia aérea sem fonte específica para Platanus × hispanica. Alternativa documentada: estacas lenhosas de inverno ou rebentos de raiz na época adequada."
     }
    },
    "poda": [
@@ -29079,7 +29064,7 @@
       5,
       6
      ],
-     "nota": null
+     "nota": "Alporquia aérea sem fonte específica para Salix atrocinerea (não confundir com Salix cinerea). Alternativas documentadas: estacas lenhosas ou mergulhia; esta última não é alporquia aérea."
     }
    },
    "poda": [
@@ -33641,10 +33626,7 @@
    "autoctone": null,
    "toxicidade": null,
    "notas": {
-    "alp": {
-     "5": "Enraíza bem em alporque.",
-     "6": "Ainda a tempo."
-    },
+    "alp": {},
     "plantar": {
      "5": "Aclimate ao exterior e espere que passe o risco de geada. Em locais frios prefira vaso com abrigo no inverno.",
      "6": "Aclimate ao exterior e espere que passe o risco de geada. Em locais frios prefira vaso com abrigo no inverno."
@@ -38483,10 +38465,7 @@
    "autoctone": false,
    "notas": {
     "podas": {},
-    "alp": {
-     "5": "Enraízam depressa, em 4 a 6 semanas.",
-     "6": "Ainda a tempo."
-    },
+    "alp": {},
     "estacas": {
      "2": "Use estacas lenhosas de ramos sãos durante o repouso, após a queda das folhas e antes da rebentação.",
      "6": "Use estacas herbáceas no início do verão.",
@@ -41555,9 +41534,7 @@
     "podas": {
      "8": "Segundo corte de sebe; use tesoura de mão nas plantas de folha grande."
     },
-    "alp": {
-     "4": "Alporque em ramos do ano anterior."
-    },
+    "alp": {},
     "estacas": {
      "7": "Estacas semi-lenhosas de 15 cm, cortando as folhas ao meio.",
      "8": "Estacas semi-lenhosas de 15 cm, cortando as folhas ao meio."
@@ -43642,10 +43619,7 @@
      "2": "Identifique o tipo antes de cortar. Nas roseiras arbustivas remontantes, faça a poda principal no fim do inverno, conforme o vigor e a retoma do crescimento, retirando madeira morta ou cruzada. Nas trepadeiras, preserve e conduza os ramos principais. Não aplique esta poda às de floração única, nem uma quota universal de ramos ou gomos.",
      "11": "Faça apenas limpeza necessária e prenda os ramos compridos sujeitos ao vento; não trate novembro como uma poda principal igual para todas as roseiras."
     },
-    "alp": {
-     "5": "Enraízam depressa, em 4 a 6 semanas.",
-     "6": "Ainda a tempo."
-    },
+    "alp": {},
     "enx": {
      "7": "Borbulha em T em roseira-brava, com tempo fresco.",
      "8": "Use um ramo que já deu flor, sem folhas; ate com fita de borracha ou ráfia húmida.",

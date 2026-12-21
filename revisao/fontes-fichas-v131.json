@@ -1,0 +1,229 @@
+{
+  "base": "50078ea",
+  "cache": "agenda-v131",
+  "data_revisao": "2026-12-21",
+  "base_sha256": "d9316920e8817f5d4f8e7f078aba8fed4157f1912119f61603aec191ac67fd4e",
+  "output_sha256": "32d01dbca7cc770f7cbf2a24180e07a0928468b5437d91d7bfd19f35be13eed0",
+  "treat_sha256": "e1ab65bd29a836efb38308c93088f4ca623ec7d389eef9fad677efe478009ec2",
+  "notas_removidas": [
+    {
+      "id": "hortensia",
+      "nome": "Hortênsia",
+      "mes": 5,
+      "texto_antigo": "Enraízam depressa, em 4 a 6 semanas.",
+      "decisao": "removida: afirmava época, prazo ou eficácia não sustentados por fonte específica de alporquia aérea"
+    },
+    {
+      "id": "hortensia",
+      "nome": "Hortênsia",
+      "mes": 6,
+      "texto_antigo": "Ainda a tempo.",
+      "decisao": "removida: afirmava época, prazo ou eficácia não sustentados por fonte específica de alporquia aérea"
+    },
+    {
+      "id": "roseira",
+      "nome": "Roseira",
+      "mes": 5,
+      "texto_antigo": "Enraízam depressa, em 4 a 6 semanas.",
+      "decisao": "removida: afirmava época, prazo ou eficácia não sustentados por fonte específica de alporquia aérea"
+    },
+    {
+      "id": "roseira",
+      "nome": "Roseira",
+      "mes": 6,
+      "texto_antigo": "Ainda a tempo.",
+      "decisao": "removida: afirmava época, prazo ou eficácia não sustentados por fonte específica de alporquia aérea"
+    },
+    {
+      "id": "oliveira",
+      "nome": "Oliveira",
+      "mes": 4,
+      "texto_antigo": "Época principal; pode demorar 3 a 4 meses a enraizar.",
+      "decisao": "removida: afirmava época, prazo ou eficácia não sustentados por fonte específica de alporquia aérea"
+    },
+    {
+      "id": "oliveira",
+      "nome": "Oliveira",
+      "mes": 6,
+      "texto_antigo": "Últimos alporques de plantas lentas.",
+      "decisao": "removida: afirmava época, prazo ou eficácia não sustentados por fonte específica de alporquia aérea"
+    },
+    {
+      "id": "kiwi",
+      "nome": "Kiwi",
+      "mes": 4,
+      "texto_antigo": "Alporque em ramos do ano anterior.",
+      "decisao": "removida: afirmava época, prazo ou eficácia não sustentados por fonte específica de alporquia aérea"
+    },
+    {
+      "id": "feijoa",
+      "nome": "Feijoa",
+      "mes": 4,
+      "texto_antigo": "Alporque com hormona; enraízam devagar.",
+      "decisao": "removida: afirmava época, prazo ou eficácia não sustentados por fonte específica de alporquia aérea"
+    },
+    {
+      "id": "feijoa",
+      "nome": "Feijoa",
+      "mes": 6,
+      "texto_antigo": "Últimos alporques de plantas lentas.",
+      "decisao": "removida: afirmava época, prazo ou eficácia não sustentados por fonte específica de alporquia aérea"
+    },
+    {
+      "id": "nespereira",
+      "nome": "Nespereira",
+      "mes": 4,
+      "texto_antigo": "Alporque com hormona; enraízam devagar.",
+      "decisao": "removida: afirmava época, prazo ou eficácia não sustentados por fonte específica de alporquia aérea"
+    },
+    {
+      "id": "louro_cerejo",
+      "nome": "Louro-cerejo",
+      "mes": 4,
+      "texto_antigo": "Alporque em ramos do ano anterior.",
+      "decisao": "removida: afirmava época, prazo ou eficácia não sustentados por fonte específica de alporquia aérea"
+    },
+    {
+      "id": "cerejeira_japao",
+      "nome": "Cerejeira-do-Japão",
+      "mes": 4,
+      "texto_antigo": "Alporque em ramos de 1 a 2 cm, com hormona.",
+      "decisao": "removida: afirmava época, prazo ou eficácia não sustentados por fonte específica de alporquia aérea"
+    },
+    {
+      "id": "cerejeira_japao",
+      "nome": "Cerejeira-do-Japão",
+      "mes": 5,
+      "texto_antigo": "Alporque em ramos de 1 a 2 cm, com hormona.",
+      "decisao": "removida: afirmava época, prazo ou eficácia não sustentados por fonte específica de alporquia aérea"
+    },
+    {
+      "id": "buganvilia",
+      "nome": "Buganvília",
+      "mes": 5,
+      "texto_antigo": "Enraíza bem em alporque.",
+      "decisao": "removida: afirmava época, prazo ou eficácia não sustentados por fonte específica de alporquia aérea"
+    },
+    {
+      "id": "buganvilia",
+      "nome": "Buganvília",
+      "mes": 6,
+      "texto_antigo": "Ainda a tempo.",
+      "decisao": "removida: afirmava época, prazo ou eficácia não sustentados por fonte específica de alporquia aérea"
+    },
+    {
+      "id": "diospireiro",
+      "nome": "Diospireiro",
+      "mes": 5,
+      "texto_antigo": "Pode tentar com hormona; é difícil.",
+      "decisao": "removida: afirmava época, prazo ou eficácia não sustentados por fonte específica de alporquia aérea"
+    }
+  ],
+  "alternativas": [
+    {
+      "id": "amieiro",
+      "nome": "Amieiro",
+      "nota_anterior": null,
+      "nota_nova": "Alporquia aérea sem fonte específica para Alnus glutinosa. Alternativa documentada: sementeira ou estacas lenhosas; não extrapolar a época da estacaria para a alporquia aérea.",
+      "fonte": {
+        "titulo": "RHS — Alnus glutinosa",
+        "url": "https://www.rhs.org.uk/plants/897/alnus-glutinosa/details",
+        "seccao": "Propagation: seed or hardwood cuttings",
+        "consultado": "2026-12-21",
+        "sustenta": [
+          "metodo_alternativo"
+        ]
+      },
+      "classificacao": "sem fonte direta para alporquia aérea; alternativa documentada; estado e meses inalterados"
+    },
+    {
+      "id": "freixo",
+      "nome": "Freixo",
+      "nota_anterior": null,
+      "nota_nova": "Alporquia aérea sem fonte específica para Fraxinus angustifolia. Alternativa documentada: sementeira ou enxertia; confirmar o material e não aplicar protocolos de outra espécie de freixo.",
+      "fonte": {
+        "titulo": "RHS — Fraxinus angustifolia",
+        "url": "https://www.rhs.org.uk/plants/7300/fraxinus-angustifolia/details",
+        "seccao": "Propagation: seed or grafting",
+        "consultado": "2026-12-21",
+        "sustenta": [
+          "metodo_alternativo"
+        ]
+      },
+      "classificacao": "sem fonte direta para alporquia aérea; alternativa documentada; estado e meses inalterados"
+    },
+    {
+      "id": "platano",
+      "nome": "Plátano",
+      "nota_anterior": null,
+      "nota_nova": "Alporquia aérea sem fonte específica para Platanus × hispanica. Alternativa documentada: estacas lenhosas de inverno ou rebentos de raiz na época adequada.",
+      "fonte": {
+        "titulo": "RHS — Platanus × hispanica",
+        "url": "https://www.rhs.org.uk/plants/96764/platanus-%C3%97-hispanica/details",
+        "seccao": "Propagation: hardwood cuttings in winter or suckers",
+        "consultado": "2026-12-21",
+        "sustenta": [
+          "metodo_alternativo"
+        ]
+      },
+      "classificacao": "sem fonte direta para alporquia aérea; alternativa documentada; estado e meses inalterados"
+    },
+    {
+      "id": "salgueiro_cinzento",
+      "nome": "Salgueiro-cinzento",
+      "nota_anterior": null,
+      "nota_nova": "Alporquia aérea sem fonte específica para Salix atrocinerea (não confundir com Salix cinerea). Alternativas documentadas: estacas lenhosas ou mergulhia; esta última não é alporquia aérea.",
+      "fonte": {
+        "titulo": "RHS — Salix atrocinerea",
+        "url": "https://www.rhs.org.uk/plants/324269/salix-atrocinerea/details",
+        "seccao": "Propagation: hardwood cuttings or layering",
+        "consultado": "2026-12-21",
+        "sustenta": [
+          "metodo_alternativo"
+        ]
+      },
+      "classificacao": "sem fonte direta para alporquia aérea; alternativa documentada; estado e meses inalterados"
+    },
+    {
+      "id": "azereiro",
+      "nome": "Azereiro",
+      "nota_anterior": null,
+      "nota_nova": "Alporquia aérea sem fonte específica para Prunus lusitanica. Alternativa documentada: estacas tenras no início do verão; os meses da alporquia aérea continuam por validar.",
+      "fonte": {
+        "titulo": "RHS — Prunus lusitanica",
+        "url": "https://www.rhs.org.uk/plants/14003/prunus-lusitanica/details",
+        "seccao": "Propagation: softwood cuttings in early summer",
+        "consultado": "2026-12-21",
+        "sustenta": [
+          "metodo_alternativo"
+        ]
+      },
+      "classificacao": "sem fonte direta para alporquia aérea; alternativa documentada; estado e meses inalterados"
+    },
+    {
+      "id": "medronheiro",
+      "nome": "Medronheiro",
+      "nota_anterior": null,
+      "nota_nova": "Alporquia aérea sem fonte específica para Arbutus unedo. Alternativas documentadas: sementeira ou estacas semilenhosas no fim do verão; não assumir facilidade de enraizamento.",
+      "fonte": {
+        "titulo": "RHS — Arbutus unedo",
+        "url": "https://www.rhs.org.uk/plants/1473/arbutus-unedo/details",
+        "seccao": "Propagation: seed or semi-ripe cuttings in late summer",
+        "consultado": "2026-12-21",
+        "sustenta": [
+          "metodo_alternativo"
+        ]
+      },
+      "classificacao": "sem fonte direta para alporquia aérea; alternativa documentada; estado e meses inalterados"
+    }
+  ],
+  "meses_alterados": [],
+  "estados_alterados": [],
+  "fontes_gerais": [
+    {
+      "titulo": "RHS — Air layering plants",
+      "url": "https://www.rhs.org.uk/propagation/air-layering-plants",
+      "seccao": "Método separado da mergulhia comum"
+    }
+  ]
+}
