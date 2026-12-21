@@ -1,0 +1,620 @@
+{
+  "base": "8f1248f",
+  "cache": "agenda-v130",
+  "data_revisao": "2026-12-21",
+  "base_sha256": "0a3c3191173eb41aaa64295f85f3d176ccca1a9c4ef4089870fe75edf68fc183",
+  "output_sha256": "d9316920e8817f5d4f8e7f078aba8fed4157f1912119f61603aec191ac67fd4e",
+  "fontes": {
+    "rhs_chestnut": {
+      "titulo": "RHS — Castanea sativa",
+      "url": "https://www.rhs.org.uk/plants/3191/castanea-sativa/details",
+      "seccao": "Propagation: seed or grafting"
+    },
+    "rhs_vine": {
+      "titulo": "RHS — Vitis vinifera",
+      "url": "https://www.rhs.org.uk/plants/134401/vitis-vinifera/details",
+      "seccao": "Propagation: hardwood cuttings or grafting onto phylloxera resistant rootstocks"
+    },
+    "rhs_blueberry": {
+      "titulo": "RHS — Vaccinium corymbosum",
+      "url": "https://www.rhs.org.uk/plants/18670/vaccinium-corymbosum-f/details",
+      "seccao": "Propagation: softwood or semi-ripe cuttings"
+    },
+    "rhs_kiwi": {
+      "titulo": "RHS — How to grow kiwi fruit",
+      "url": "https://www.rhs.org.uk/fruit/kiwi/grow-your-own",
+      "seccao": "Propagation: softwood cuttings; rooting low shoots"
+    },
+    "rhs_hydrangea": {
+      "titulo": "RHS — Hydrangea macrophylla",
+      "url": "https://www.rhs.org.uk/plants/40792/hydrangea-macrophylla-h/details",
+      "seccao": "Propagation: softwood cuttings in early summer or hardwood in winter"
+    },
+    "rhs_rose": {
+      "titulo": "RHS — How to grow roses",
+      "url": "https://www.rhs.org.uk/plants/roses/growing-guide",
+      "seccao": "Propagation: softwood or hardwood cuttings; rootstock consideration"
+    },
+    "rhs_bay": {
+      "titulo": "RHS — Propagating herbs",
+      "url": "https://www.rhs.org.uk/propagation/propagating-herbs",
+      "seccao": "Bay (Laurus nobilis): semi-ripe cuttings"
+    }
+  },
+  "politica": {
+    "sem_fonte": "Sem fonte direta identificada não equivale a comprovadamente inadequada.",
+    "alternativas": "Método alternativo documentado não promove o estado da alporquia aérea.",
+    "meses": "Nenhuma alteração sem fonte específica para a operação e época."
+  },
+  "auditoria_59": [
+    {
+      "id": "ameixeira",
+      "nome": "Ameixeira",
+      "taxon": "Prunus domestica",
+      "grupo": "fruteira",
+      "decisao": "sem_alteracao_por_falta_de_fonte_direta",
+      "fonte_alternativa": null
+    },
+    {
+      "id": "amendoeira",
+      "nome": "Amendoeira",
+      "taxon": "Prunus dulcis",
+      "grupo": "fruteira",
+      "decisao": "sem_alteracao_por_falta_de_fonte_direta",
+      "fonte_alternativa": null
+    },
+    {
+      "id": "amoreira",
+      "nome": "Amoreira",
+      "taxon": "Morus nigra / Morus alba",
+      "grupo": "fruteira",
+      "decisao": "sem_alteracao_por_falta_de_fonte_direta",
+      "fonte_alternativa": null
+    },
+    {
+      "id": "castanheiro",
+      "nome": "Castanheiro",
+      "taxon": "Castanea sativa",
+      "grupo": "fruteira",
+      "decisao": "aviso_e_alternativa",
+      "fonte_alternativa": "rhs_chestnut"
+    },
+    {
+      "id": "cerejeira",
+      "nome": "Cerejeira",
+      "taxon": "Prunus avium",
+      "grupo": "fruteira",
+      "decisao": "sem_alteracao_por_falta_de_fonte_direta",
+      "fonte_alternativa": null
+    },
+    {
+      "id": "damasqueiro",
+      "nome": "Damasqueiro",
+      "taxon": "Prunus armeniaca",
+      "grupo": "fruteira",
+      "decisao": "sem_alteracao_por_falta_de_fonte_direta",
+      "fonte_alternativa": null
+    },
+    {
+      "id": "diospireiro",
+      "nome": "Diospireiro",
+      "taxon": "Diospyros kaki",
+      "grupo": "fruteira",
+      "decisao": "sem_alteracao_por_falta_de_fonte_direta",
+      "fonte_alternativa": null
+    },
+    {
+      "id": "marmeleiro",
+      "nome": "Marmeleiro",
+      "taxon": "Cydonia oblonga",
+      "grupo": "fruteira",
+      "decisao": "sem_alteracao_por_falta_de_fonte_direta",
+      "fonte_alternativa": null
+    },
+    {
+      "id": "medronheiro",
+      "nome": "Medronheiro",
+      "taxon": "Arbutus unedo",
+      "grupo": "fruteira",
+      "decisao": "sem_alteracao_por_falta_de_fonte_direta",
+      "fonte_alternativa": null
+    },
+    {
+      "id": "nectarina",
+      "nome": "Nectarina",
+      "taxon": "Prunus persica var. nucipersica",
+      "grupo": "fruteira",
+      "decisao": "sem_alteracao_por_falta_de_fonte_direta",
+      "fonte_alternativa": null
+    },
+    {
+      "id": "nespereira",
+      "nome": "Nespereira",
+      "taxon": "Eriobotrya japonica",
+      "grupo": "fruteira",
+      "decisao": "sem_alteracao_por_falta_de_fonte_direta",
+      "fonte_alternativa": null
+    },
+    {
+      "id": "pessegueiro",
+      "nome": "Pessegueiro",
+      "taxon": "Prunus persica",
+      "grupo": "fruteira",
+      "decisao": "sem_alteracao_por_falta_de_fonte_direta",
+      "fonte_alternativa": null
+    },
+    {
+      "id": "groselheira",
+      "nome": "Groselheira",
+      "taxon": "Ribes rubrum",
+      "grupo": "pequeno fruto",
+      "decisao": "sem_alteracao_por_falta_de_fonte_direta",
+      "fonte_alternativa": null
+    },
+    {
+      "id": "kiwi",
+      "nome": "Kiwi",
+      "taxon": "Actinidia deliciosa",
+      "grupo": "pequeno fruto",
+      "decisao": "aviso_e_alternativa",
+      "fonte_alternativa": "rhs_kiwi"
+    },
+    {
+      "id": "mirtilo",
+      "nome": "Mirtilo",
+      "taxon": "Vaccinium corymbosum",
+      "grupo": "pequeno fruto",
+      "decisao": "aviso_e_alternativa",
+      "fonte_alternativa": "rhs_blueberry"
+    },
+    {
+      "id": "uva_mesa",
+      "nome": "Uva de mesa",
+      "taxon": "Vitis vinifera (uva de mesa)",
+      "grupo": "vinha",
+      "decisao": "aviso_e_alternativa",
+      "fonte_alternativa": "rhs_vine"
+    },
+    {
+      "id": "videira",
+      "nome": "Videira (vinho)",
+      "taxon": "Vitis vinifera",
+      "grupo": "vinha",
+      "decisao": "aviso_e_alternativa",
+      "fonte_alternativa": "rhs_vine"
+    },
+    {
+      "id": "alecrim",
+      "nome": "Alecrim",
+      "taxon": "Salvia rosmarinus",
+      "grupo": "aromática",
+      "decisao": "sem_alteracao_por_falta_de_fonte_direta",
+      "fonte_alternativa": null
+    },
+    {
+      "id": "lavanda",
+      "nome": "Lavanda",
+      "taxon": "Lavandula spp.",
+      "grupo": "aromática",
+      "decisao": "sem_alteracao_por_falta_de_fonte_direta",
+      "fonte_alternativa": null
+    },
+    {
+      "id": "loureiro",
+      "nome": "Loureiro",
+      "taxon": "Laurus nobilis",
+      "grupo": "aromática",
+      "decisao": "aviso_e_alternativa",
+      "fonte_alternativa": "rhs_bay"
+    },
+    {
+      "id": "salva",
+      "nome": "Salva",
+      "taxon": "Salvia officinalis",
+      "grupo": "aromática",
+      "decisao": "sem_alteracao_por_falta_de_fonte_direta",
+      "fonte_alternativa": null
+    },
+    {
+      "id": "tomilho",
+      "nome": "Tomilho",
+      "taxon": "Thymus spp.",
+      "grupo": "aromática",
+      "decisao": "sem_alteracao_por_falta_de_fonte_direta",
+      "fonte_alternativa": null
+    },
+    {
+      "id": "amieiro",
+      "nome": "Amieiro",
+      "taxon": "Alnus glutinosa",
+      "grupo": "florestal",
+      "decisao": "sem_alteracao_por_falta_de_fonte_direta",
+      "fonte_alternativa": null
+    },
+    {
+      "id": "arvore_ferro",
+      "nome": "Árvore-de-ferro",
+      "taxon": "Parrotia persica",
+      "grupo": "ornamental",
+      "decisao": "sem_alteracao_por_falta_de_fonte_direta",
+      "fonte_alternativa": null
+    },
+    {
+      "id": "azereiro",
+      "nome": "Azereiro",
+      "taxon": "Prunus lusitanica",
+      "grupo": "florestal",
+      "decisao": "sem_alteracao_por_falta_de_fonte_direta",
+      "fonte_alternativa": null
+    },
+    {
+      "id": "azevinho",
+      "nome": "Azevinho",
+      "taxon": "Ilex aquifolium",
+      "grupo": "florestal",
+      "decisao": "sem_alteracao_por_falta_de_fonte_direta",
+      "fonte_alternativa": null
+    },
+    {
+      "id": "cerejeira_brava",
+      "nome": "Cerejeira-brava",
+      "taxon": "Prunus avium (silvestre)",
+      "grupo": "florestal",
+      "decisao": "sem_alteracao_por_falta_de_fonte_direta",
+      "fonte_alternativa": null
+    },
+    {
+      "id": "cerejeira_japao",
+      "nome": "Cerejeira-do-Japão",
+      "taxon": "Prunus serrulata",
+      "grupo": "ornamental",
+      "decisao": "sem_alteracao_por_falta_de_fonte_direta",
+      "fonte_alternativa": null
+    },
+    {
+      "id": "choupo",
+      "nome": "Choupo",
+      "taxon": "Populus spp.",
+      "grupo": "florestal",
+      "decisao": "sem_alteracao_por_falta_de_fonte_direta",
+      "fonte_alternativa": null
+    },
+    {
+      "id": "extremosa",
+      "nome": "Extremosa",
+      "taxon": "Lagerstroemia indica",
+      "grupo": "ornamental",
+      "decisao": "sem_alteracao_por_falta_de_fonte_direta",
+      "fonte_alternativa": null
+    },
+    {
+      "id": "freixo",
+      "nome": "Freixo",
+      "taxon": "Fraxinus angustifolia",
+      "grupo": "florestal",
+      "decisao": "sem_alteracao_por_falta_de_fonte_direta",
+      "fonte_alternativa": null
+    },
+    {
+      "id": "ginkgo",
+      "nome": "Ginkgo",
+      "taxon": "Ginkgo biloba",
+      "grupo": "ornamental",
+      "decisao": "sem_alteracao_por_falta_de_fonte_direta",
+      "fonte_alternativa": null
+    },
+    {
+      "id": "liquidambar",
+      "nome": "Liquidâmbar",
+      "taxon": "Liquidambar styraciflua",
+      "grupo": "ornamental",
+      "decisao": "sem_alteracao_por_falta_de_fonte_direta",
+      "fonte_alternativa": null
+    },
+    {
+      "id": "olaia",
+      "nome": "Olaia",
+      "taxon": "Cercis siliquastrum",
+      "grupo": "ornamental",
+      "decisao": "sem_alteracao_por_falta_de_fonte_direta",
+      "fonte_alternativa": null
+    },
+    {
+      "id": "pilriteiro",
+      "nome": "Pilriteiro",
+      "taxon": "Crataegus monogyna",
+      "grupo": "florestal",
+      "decisao": "sem_alteracao_por_falta_de_fonte_direta",
+      "fonte_alternativa": null
+    },
+    {
+      "id": "platano",
+      "nome": "Plátano",
+      "taxon": "Platanus × hispanica",
+      "grupo": "ornamental",
+      "decisao": "sem_alteracao_por_falta_de_fonte_direta",
+      "fonte_alternativa": null
+    },
+    {
+      "id": "salgueiro_cinzento",
+      "nome": "Salgueiro-cinzento",
+      "taxon": "Salix atrocinerea",
+      "grupo": "florestal",
+      "decisao": "sem_alteracao_por_falta_de_fonte_direta",
+      "fonte_alternativa": null
+    },
+    {
+      "id": "sanguinho",
+      "nome": "Sanguinho-de-água",
+      "taxon": "Frangula alnus",
+      "grupo": "florestal",
+      "decisao": "sem_alteracao_por_falta_de_fonte_direta",
+      "fonte_alternativa": null
+    },
+    {
+      "id": "stewartia",
+      "nome": "Stewartia",
+      "taxon": "Stewartia pseudocamellia",
+      "grupo": "ornamental",
+      "decisao": "sem_alteracao_por_falta_de_fonte_direta",
+      "fonte_alternativa": null
+    },
+    {
+      "id": "tilia",
+      "nome": "Tília",
+      "taxon": "Tilia platyphyllos",
+      "grupo": "ornamental",
+      "decisao": "sem_alteracao_por_falta_de_fonte_direta",
+      "fonte_alternativa": null
+    },
+    {
+      "id": "vidoeiro",
+      "nome": "Vidoeiro",
+      "taxon": "Betula pubescens",
+      "grupo": "florestal",
+      "decisao": "sem_alteracao_por_falta_de_fonte_direta",
+      "fonte_alternativa": null
+    },
+    {
+      "id": "aucuba",
+      "nome": "Aucuba",
+      "taxon": "Aucuba japonica",
+      "grupo": "ornamental",
+      "decisao": "sem_alteracao_por_falta_de_fonte_direta",
+      "fonte_alternativa": null
+    },
+    {
+      "id": "budleia",
+      "nome": "Budleia",
+      "taxon": "Buddleja davidii",
+      "grupo": "ornamental",
+      "decisao": "sem_alteracao_por_falta_de_fonte_direta",
+      "fonte_alternativa": null
+    },
+    {
+      "id": "buganvilia",
+      "nome": "Buganvília",
+      "taxon": "Bougainvillea spp.",
+      "grupo": "ornamental",
+      "decisao": "sem_alteracao_por_falta_de_fonte_direta",
+      "fonte_alternativa": null
+    },
+    {
+      "id": "buxo",
+      "nome": "Buxo",
+      "taxon": "Buxus sempervirens",
+      "grupo": "ornamental",
+      "decisao": "sem_alteracao_por_falta_de_fonte_direta",
+      "fonte_alternativa": null
+    },
+    {
+      "id": "fotinia",
+      "nome": "Fotínia",
+      "taxon": "Photinia × fraseri",
+      "grupo": "ornamental",
+      "decisao": "sem_alteracao_por_falta_de_fonte_direta",
+      "fonte_alternativa": null
+    },
+    {
+      "id": "fucsia",
+      "nome": "Fúcsia",
+      "taxon": "Fuchsia spp.",
+      "grupo": "ornamental",
+      "decisao": "sem_alteracao_por_falta_de_fonte_direta",
+      "fonte_alternativa": null
+    },
+    {
+      "id": "hibisco",
+      "nome": "Hibisco",
+      "taxon": "Hibiscus syriacus",
+      "grupo": "ornamental",
+      "decisao": "sem_alteracao_por_falta_de_fonte_direta",
+      "fonte_alternativa": null
+    },
+    {
+      "id": "hortensia",
+      "nome": "Hortênsia",
+      "taxon": "Hydrangea macrophylla",
+      "grupo": "ornamental",
+      "decisao": "aviso_e_alternativa",
+      "fonte_alternativa": "rhs_hydrangea"
+    },
+    {
+      "id": "hortensia_carvalho",
+      "nome": "Hortênsia-folha-de-carvalho",
+      "taxon": "Hydrangea quercifolia",
+      "grupo": "ornamental",
+      "decisao": "sem_alteracao_por_falta_de_fonte_direta",
+      "fonte_alternativa": null
+    },
+    {
+      "id": "limpa_garrafas",
+      "nome": "Limpa-garrafas",
+      "taxon": "Callistemon citrinus",
+      "grupo": "ornamental",
+      "decisao": "sem_alteracao_por_falta_de_fonte_direta",
+      "fonte_alternativa": null
+    },
+    {
+      "id": "loendro",
+      "nome": "Loendro",
+      "taxon": "Nerium oleander",
+      "grupo": "ornamental",
+      "decisao": "sem_alteracao_por_falta_de_fonte_direta",
+      "fonte_alternativa": null
+    },
+    {
+      "id": "louro_cerejo",
+      "nome": "Louro-cerejo",
+      "taxon": "Prunus laurocerasus",
+      "grupo": "ornamental",
+      "decisao": "sem_alteracao_por_falta_de_fonte_direta",
+      "fonte_alternativa": null
+    },
+    {
+      "id": "lucia_lima",
+      "nome": "Lúcia-lima",
+      "taxon": "Aloysia citrodora",
+      "grupo": "aromática",
+      "decisao": "sem_alteracao_por_falta_de_fonte_direta",
+      "fonte_alternativa": null
+    },
+    {
+      "id": "osmanto",
+      "nome": "Osmanto",
+      "taxon": "Osmanthus spp.",
+      "grupo": "ornamental",
+      "decisao": "sem_alteracao_por_falta_de_fonte_direta",
+      "fonte_alternativa": null
+    },
+    {
+      "id": "pitosporo",
+      "nome": "Pitósporo",
+      "taxon": "Pittosporum tobira",
+      "grupo": "ornamental",
+      "decisao": "sem_alteracao_por_falta_de_fonte_direta",
+      "fonte_alternativa": null
+    },
+    {
+      "id": "quaresmeira",
+      "nome": "Quaresmeira",
+      "taxon": "Tibouchina urvilleana",
+      "grupo": "ornamental",
+      "decisao": "sem_alteracao_por_falta_de_fonte_direta",
+      "fonte_alternativa": null
+    },
+    {
+      "id": "roseira",
+      "nome": "Roseira",
+      "taxon": "Rosa spp.",
+      "grupo": "ornamental",
+      "decisao": "aviso_e_alternativa",
+      "fonte_alternativa": "rhs_rose"
+    },
+    {
+      "id": "tamargueira",
+      "nome": "Tamargueira",
+      "taxon": "Tamarix spp.",
+      "grupo": "ornamental",
+      "decisao": "sem_alteracao_por_falta_de_fonte_direta",
+      "fonte_alternativa": null
+    }
+  ],
+  "alteracoes": [
+    {
+      "id": "castanheiro",
+      "nome": "Castanheiro",
+      "taxon": "Castanea sativa",
+      "grupo": "fruteira",
+      "fonte_alternativa": "rhs_chestnut",
+      "nota_anterior": "Não confundir alporquia aérea com mergulhia no solo. A técnica, dificuldade e meses desta ficha de castanheiro ainda não foram validados para Castanea sativa.",
+      "nota_nova": "Alporquia aérea sem validação específica para castanheiro. Para conservar Judia ou Longal, usar enxertia em porta-enxerto de compatibilidade comprovada; não confundir com mergulhia.",
+      "alporquia": "sem_fonte_direta",
+      "estado_mantido": "provisorio"
+    },
+    {
+      "id": "videira",
+      "nome": "Videira (vinho)",
+      "taxon": "Vitis vinifera",
+      "grupo": "vinha",
+      "fonte_alternativa": "rhs_vine",
+      "nota_anterior": "Alporquia aérea: enraizar um ramo ainda ligado à videira num recipiente húmido acima do solo. Técnica documentada em videiras, sobretudo muscadíneas; não confundir com mergulhia enterrada. Época e sucesso na casta por confirmar.",
+      "nota_nova": "Alporquia aérea sem validação específica para Vitis vinifera. Alternativa: estacas lenhosas; para instalar vinha, preferir videiras certificadas enxertadas em porta-enxerto resistente à filoxera.",
+      "alporquia": "sem_fonte_direta",
+      "estado_mantido": "parcial"
+    },
+    {
+      "id": "uva_mesa",
+      "nome": "Uva de mesa",
+      "taxon": "Vitis vinifera (uva de mesa)",
+      "grupo": "vinha",
+      "fonte_alternativa": "rhs_vine",
+      "nota_anterior": "Alporquia aérea: ramo mantido ligado e envolvido em substrato húmido acima do solo. Não é mergulhia simples. Técnica documentada em videiras, sobretudo muscadíneas; testar a adequação à variedade antes de separar.",
+      "nota_nova": "Alporquia aérea sem validação específica para Vitis vinifera de mesa. Alternativa: estacas lenhosas; para plantar, preferir muda certificada enxertada em porta-enxerto adequado.",
+      "alporquia": "sem_fonte_direta",
+      "estado_mantido": "parcial"
+    },
+    {
+      "id": "mirtilo",
+      "nome": "Mirtilo",
+      "taxon": "Vaccinium corymbosum",
+      "grupo": "pequeno fruto",
+      "fonte_alternativa": "rhs_blueberry",
+      "nota_anterior": null,
+      "nota_nova": "Alporquia aérea sem fonte específica para Vaccinium corymbosum. Alternativa documentada: estacas de rebentos tenros no fim da primavera ou semilenhosos no início do verão.",
+      "alporquia": "sem_fonte_direta",
+      "estado_mantido": "provisorio"
+    },
+    {
+      "id": "kiwi",
+      "nome": "Kiwi",
+      "taxon": "Actinidia deliciosa",
+      "grupo": "pequeno fruto",
+      "fonte_alternativa": "rhs_kiwi",
+      "nota_anterior": null,
+      "nota_nova": "Alporquia aérea sem fonte específica para Actinidia deliciosa. Alternativas: estacas tenras ou mergulhia de rebentos baixos; esta última não é alporquia aérea.",
+      "alporquia": "sem_fonte_direta",
+      "estado_mantido": "provisorio"
+    },
+    {
+      "id": "hortensia",
+      "nome": "Hortênsia",
+      "taxon": "Hydrangea macrophylla",
+      "grupo": "ornamental",
+      "fonte_alternativa": "rhs_hydrangea",
+      "nota_anterior": null,
+      "nota_nova": "Alporquia aérea não validada nesta ficha de Hydrangea macrophylla. Alternativa: estacas tenras no início do verão ou lenhosas no inverno.",
+      "alporquia": "sem_fonte_direta",
+      "estado_mantido": "parcial"
+    },
+    {
+      "id": "roseira",
+      "nome": "Roseira",
+      "taxon": "Rosa spp.",
+      "grupo": "ornamental",
+      "fonte_alternativa": "rhs_rose",
+      "nota_anterior": null,
+      "nota_nova": "Alporquia aérea sem validação específica para a roseira indicada. Alternativa: estacas tenras ou lenhosas; uma planta de estaca não conserva os efeitos de eventual porta-enxerto.",
+      "alporquia": "sem_fonte_direta",
+      "estado_mantido": "provisorio"
+    },
+    {
+      "id": "loureiro",
+      "nome": "Loureiro",
+      "taxon": "Laurus nobilis",
+      "grupo": "aromática",
+      "fonte_alternativa": "rhs_bay",
+      "nota_anterior": null,
+      "nota_nova": "Alporquia aérea sem fonte específica para Laurus nobilis. Alternativa documentada: estacas semilenhosas, preferencialmente no fim do verão ou início do outono.",
+      "alporquia": "sem_fonte_direta",
+      "estado_mantido": "provisorio"
+    }
+  ],
+  "correcao_oliveira": {
+    "id": "oliveira",
+    "categoria": "alp",
+    "mes": "5",
+    "texto_removido": "Ainda em boa altura."
+  },
+  "meses_alterados": []
+}

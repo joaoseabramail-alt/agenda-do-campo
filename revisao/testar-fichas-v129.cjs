@@ -7,13 +7,14 @@ const raw=fs.readFileSync('plantas.json','utf8'),got=sha(raw);
 const old=got===BASE?raw:(process.env.AGENDA_V129_BASE?fs.readFileSync(process.env.AGENDA_V129_BASE,'utf8'):show('a829e80','plantas.json'));
 assert.equal(sha(old),BASE,'Base histórica incorreta');assert.equal(m.base,'a829e80');assert.equal(m.cache,'agenda-v129');
 const expected=make(old);assert.equal(sha(expected),OUTPUT);
+if(got!==BASE&&got!==OUTPUT&&!process.env.AGENDA_V129_BASE)assert.equal(sha(show('8f1248f','plantas.json')),OUTPUT,'OUTPUT publicado v129 incorreto');
 if(process.argv.includes('--aplicar')){assert.equal(got,BASE,'Não aplicar segunda vez');fs.writeFileSync('plantas.json',expected);}
 if(process.argv.includes('--verificar'))assert.equal(got,OUTPUT,'v129 ainda não aplicada');
 let cache;
 if(got===BASE||got===OUTPUT)cache=fs.readFileSync('sw.js','utf8');
 else if(process.env.AGENDA_V129_OUTPUT_COMMIT)cache=show(process.env.AGENDA_V129_OUTPUT_COMMIT,'sw.js');
-else {const revs=cp.execFileSync('git',['log','--all','--format=%H','--','sw.js'],{encoding:'utf8',maxBuffer:10000000}).trim().split('\n');
- cache=revs.map(r=>show(r,'sw.js')).find(s=>/const C=["']agenda-v129["']/.test(s));}
+else cache=show('8f1248f','sw.js');
+
 assert(cache&&/const C=["']agenda-v129["']/.test(cache),'Cache v129 incorreta');
 const prev=JSON.parse(old),next=JSON.parse(expected),before=new Map(prev.plantas.map(p=>[p.id,p]));
 assert.equal(m.auditoria_80.length,80);assert.equal(new Set(m.auditoria_80.map(a=>a.id)).size,80);
