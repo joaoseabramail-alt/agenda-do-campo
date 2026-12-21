@@ -1,0 +1,1571 @@
+{
+  "base": "a829e80",
+  "cache": "agenda-v129",
+  "data_revisao": "2026-12-21",
+  "base_sha256": "f19118b1bc9a46978c2546485ea17fad588e715c29948fa3bf2b06f7fd4054c1",
+  "output_sha256": "0a3c3191173eb41aaa64295f85f3d176ccca1a9c4ef4089870fe75edf68fc183",
+  "fontes": {
+    "rhs_air": {
+      "titulo": "RHS — Air layering plants",
+      "url": "https://www.rhs.org.uk/propagation/air-layering-plants",
+      "seccao": "Plantas adequadas; distinção entre técnicas",
+      "tipo": "tecnica"
+    },
+    "rhs_layer": {
+      "titulo": "RHS — Layering",
+      "url": "https://www.rhs.org.uk/propagation/layering",
+      "seccao": "Mergulhia simples versus alporquia aérea",
+      "tipo": "limite"
+    },
+    "tamu": {
+      "titulo": "Texas A&M AgriLife — Air layering for difficult-to-root plants",
+      "url": "https://aggie-horticulture.tamu.edu/earthkind/landscape/air-layering/",
+      "seccao": "Fruteiras e citrinos indicados entre lenhosas propagadas por alporquia aérea",
+      "tipo": "tecnica"
+    },
+    "ifas_feijoa": {
+      "titulo": "UF/IFAS — Growing Feijoa Fruit in Florida",
+      "url": "https://ask.ifas.ufl.edu/publication/HS1424",
+      "seccao": "Propagation — air layering and ground layering",
+      "tipo": "tecnica"
+    },
+    "olive": {
+      "titulo": "The PAB — Effect of different media and timing factor on rooting of olive through air layering",
+      "url": "https://www.thepab.org/index.php/journal/article/view/251",
+      "seccao": "Ensaio experimental em Peshawar; extrapolação sazonal não validada",
+      "tipo": "tecnica_periodo_regional"
+    },
+    "pomegranate": {
+      "titulo": "MANAGE — Production of quality planting materials / Pomegranate",
+      "url": "https://www.manage.gov.in/publications/eBooks/DAESI_%20Vol%20I_Study%20Material.pdf",
+      "seccao": "Propagação de romãzeira por estacaria e alporquia aérea",
+      "tipo": "tecnica"
+    },
+    "camellia": {
+      "titulo": "American Camellia Society — Air Layering",
+      "url": "https://www.americancamellias.com/education-and-camellia-care/propagation/air-layering",
+      "seccao": "Época ideal indicada: primavera",
+      "tipo": "tecnica_epoca"
+    },
+    "magnolia": {
+      "titulo": "West Virginia University Extension — Magnolia Propagation",
+      "url": "https://extension.wvu.edu/files/d/f5dd98d9-f87a-4f0f-abeb-0f35b42255e5/magnolia-propagation-fact-sheet_digital.pdf",
+      "seccao": "Primavera cedo ou fim de verão para magnólia em geral",
+      "tipo": "tecnica_epoca"
+    },
+    "azalea": {
+      "titulo": "Scottish Rhododendron Society — Propagating Rhododendrons by Air-Layering",
+      "url": "https://scottishrhododendronsociety.org.uk/propagating-rhododendrons-by-air-layering/",
+      "seccao": "Após floração, primavera, conforme híbrido",
+      "tipo": "tecnica_epoca"
+    },
+    "muscadine": {
+      "titulo": "NC State Extension — Propagating Muscadine Grapes",
+      "url": "https://content.ces.ncsu.edu/propagating-muscadine-grapes",
+      "seccao": "Alporquia aérea em muscadíneas; não é validação direta de Vitis vinifera",
+      "tipo": "limite_taxonomico"
+    }
+  },
+  "politica": {
+    "metodo": "Somente alporquia aérea, não mergulhia de solo.",
+    "epoca": "Estação documentada em fonte não prova mês local, nem meses uniformes 4–6.",
+    "inadequada": "A categoria inadequada exige prova negativa específica; não foi comprovada para nenhuma das 80."
+  },
+  "alteracoes": [
+    {
+      "id": "macieira",
+      "fonte": "tamu",
+      "nota_visivel": "A Texas A&M descreve alporquia aérea em macieiras. A muda mantém a copa, mas não o porta-enxerto; confirmar raízes antes de separar.",
+      "estado": "parcial",
+      "revisao": {
+        "estado": "parcial",
+        "data_revisao": "2026-12-21",
+        "alcance": {
+          "verificado": [
+            "tecnica"
+          ],
+          "por_rever": [
+            "meses",
+            "dificuldade"
+          ]
+        },
+        "fontes": [
+          {
+            "titulo": "Texas A&M AgriLife — Air layering for difficult-to-root plants",
+            "url": "https://aggie-horticulture.tamu.edu/earthkind/landscape/air-layering/",
+            "seccao": "Fruteiras e citrinos indicados entre lenhosas propagadas por alporquia aérea",
+            "consultado": "2026-12-21",
+            "sustenta": [
+              "tecnica"
+            ]
+          }
+        ],
+        "nota": "A fonte comprova alporquia aérea para a cultura ou grupo indicado, sem validar cada cultivar, dificuldade, taxa de pega ou os meses abril–junho em Sardoura.",
+        "adaptacao_local": {
+          "estado": "provisoria",
+          "nota": "Confrontar clima, estado do ramo e formação efetiva de raízes; não assumir eficácia pelo calendário."
+        }
+      }
+    },
+    {
+      "id": "pereira",
+      "fonte": "tamu",
+      "nota_visivel": "A Texas A&M descreve alporquia aérea em pereiras. A nova planta fica nas próprias raízes, sem os efeitos do porta-enxerto original.",
+      "estado": "parcial",
+      "revisao": {
+        "estado": "parcial",
+        "data_revisao": "2026-12-21",
+        "alcance": {
+          "verificado": [
+            "tecnica"
+          ],
+          "por_rever": [
+            "meses",
+            "dificuldade"
+          ]
+        },
+        "fontes": [
+          {
+            "titulo": "Texas A&M AgriLife — Air layering for difficult-to-root plants",
+            "url": "https://aggie-horticulture.tamu.edu/earthkind/landscape/air-layering/",
+            "seccao": "Fruteiras e citrinos indicados entre lenhosas propagadas por alporquia aérea",
+            "consultado": "2026-12-21",
+            "sustenta": [
+              "tecnica"
+            ]
+          }
+        ],
+        "nota": "A fonte comprova alporquia aérea para a cultura ou grupo indicado, sem validar cada cultivar, dificuldade, taxa de pega ou os meses abril–junho em Sardoura.",
+        "adaptacao_local": {
+          "estado": "provisoria",
+          "nota": "Confrontar clima, estado do ramo e formação efetiva de raízes; não assumir eficácia pelo calendário."
+        }
+      }
+    },
+    {
+      "id": "laranjeira",
+      "fonte": "tamu",
+      "nota_visivel": "A Texas A&M inclui citrinos entre as árvores que podem ser propagadas por alporquia aérea. Confirmar raízes antes de separar; não conserva o porta-enxerto.",
+      "estado": "parcial",
+      "revisao": {
+        "estado": "parcial",
+        "data_revisao": "2026-12-21",
+        "alcance": {
+          "verificado": [
+            "tecnica"
+          ],
+          "por_rever": [
+            "meses",
+            "dificuldade"
+          ]
+        },
+        "fontes": [
+          {
+            "titulo": "Texas A&M AgriLife — Air layering for difficult-to-root plants",
+            "url": "https://aggie-horticulture.tamu.edu/earthkind/landscape/air-layering/",
+            "seccao": "Fruteiras e citrinos indicados entre lenhosas propagadas por alporquia aérea",
+            "consultado": "2026-12-21",
+            "sustenta": [
+              "tecnica"
+            ]
+          }
+        ],
+        "nota": "A fonte comprova alporquia aérea para a cultura ou grupo indicado, sem validar cada cultivar, dificuldade, taxa de pega ou os meses abril–junho em Sardoura.",
+        "adaptacao_local": {
+          "estado": "provisoria",
+          "nota": "Confrontar clima, estado do ramo e formação efetiva de raízes; não assumir eficácia pelo calendário."
+        }
+      }
+    },
+    {
+      "id": "limoeiro",
+      "fonte": "tamu",
+      "nota_visivel": "A alporquia aérea é documentada para citrinos pela Texas A&M, além da mergulhia referida pela RHS. A muda fica nas próprias raízes; confirmar o enraizamento.",
+      "estado": "parcial",
+      "revisao": {
+        "estado": "parcial",
+        "data_revisao": "2026-12-21",
+        "alcance": {
+          "verificado": [
+            "tecnica"
+          ],
+          "por_rever": [
+            "meses",
+            "dificuldade"
+          ]
+        },
+        "fontes": [
+          {
+            "titulo": "Texas A&M AgriLife — Air layering for difficult-to-root plants",
+            "url": "https://aggie-horticulture.tamu.edu/earthkind/landscape/air-layering/",
+            "seccao": "Fruteiras e citrinos indicados entre lenhosas propagadas por alporquia aérea",
+            "consultado": "2026-12-21",
+            "sustenta": [
+              "tecnica"
+            ]
+          }
+        ],
+        "nota": "A fonte comprova alporquia aérea para a cultura ou grupo indicado, sem validar cada cultivar, dificuldade, taxa de pega ou os meses abril–junho em Sardoura.",
+        "adaptacao_local": {
+          "estado": "provisoria",
+          "nota": "Confrontar clima, estado do ramo e formação efetiva de raízes; não assumir eficácia pelo calendário."
+        }
+      }
+    },
+    {
+      "id": "tangerineira",
+      "fonte": "tamu",
+      "nota_visivel": "A alporquia aérea de citrinos é documentada pela Texas A&M. Não confundir com mergulhia simples e não assumir as características do porta-enxerto.",
+      "estado": "parcial",
+      "revisao": {
+        "estado": "parcial",
+        "data_revisao": "2026-12-21",
+        "alcance": {
+          "verificado": [
+            "tecnica"
+          ],
+          "por_rever": [
+            "meses",
+            "dificuldade"
+          ]
+        },
+        "fontes": [
+          {
+            "titulo": "Texas A&M AgriLife — Air layering for difficult-to-root plants",
+            "url": "https://aggie-horticulture.tamu.edu/earthkind/landscape/air-layering/",
+            "seccao": "Fruteiras e citrinos indicados entre lenhosas propagadas por alporquia aérea",
+            "consultado": "2026-12-21",
+            "sustenta": [
+              "tecnica"
+            ]
+          }
+        ],
+        "nota": "A fonte comprova alporquia aérea para a cultura ou grupo indicado, sem validar cada cultivar, dificuldade, taxa de pega ou os meses abril–junho em Sardoura.",
+        "adaptacao_local": {
+          "estado": "provisoria",
+          "nota": "Confrontar clima, estado do ramo e formação efetiva de raízes; não assumir eficácia pelo calendário."
+        }
+      }
+    },
+    {
+      "id": "feijoa",
+      "fonte": "ifas_feijoa",
+      "nota_visivel": "A UF/IFAS indica alporquia aérea como alternativa para feijoa. Manter o substrato húmido e só separar quando houver raízes suficientes.",
+      "estado": "parcial",
+      "revisao": {
+        "estado": "parcial",
+        "data_revisao": "2026-12-21",
+        "alcance": {
+          "verificado": [
+            "tecnica"
+          ],
+          "por_rever": [
+            "meses",
+            "dificuldade"
+          ]
+        },
+        "fontes": [
+          {
+            "titulo": "UF/IFAS — Growing Feijoa Fruit in Florida",
+            "url": "https://ask.ifas.ufl.edu/publication/HS1424",
+            "seccao": "Propagation — air layering and ground layering",
+            "consultado": "2026-12-21",
+            "sustenta": [
+              "tecnica"
+            ]
+          }
+        ],
+        "nota": "A fonte comprova alporquia aérea para a cultura ou grupo indicado, sem validar cada cultivar, dificuldade, taxa de pega ou os meses abril–junho em Sardoura.",
+        "adaptacao_local": {
+          "estado": "provisoria",
+          "nota": "Confrontar clima, estado do ramo e formação efetiva de raízes; não assumir eficácia pelo calendário."
+        }
+      }
+    },
+    {
+      "id": "oliveira",
+      "fonte": "olive",
+      "nota_visivel": "Há ensaios de alporquia aérea em oliveira, mas noutra região climática. Confirmar enraizamento antes de separar; meses e dificuldade locais por validar.",
+      "estado": "parcial",
+      "revisao": {
+        "estado": "parcial",
+        "data_revisao": "2026-12-21",
+        "alcance": {
+          "verificado": [
+            "tecnica"
+          ],
+          "por_rever": [
+            "meses",
+            "dificuldade"
+          ]
+        },
+        "fontes": [
+          {
+            "titulo": "The PAB — Effect of different media and timing factor on rooting of olive through air layering",
+            "url": "https://www.thepab.org/index.php/journal/article/view/251",
+            "seccao": "Ensaio experimental em Peshawar; extrapolação sazonal não validada",
+            "consultado": "2026-12-21",
+            "sustenta": [
+              "tecnica"
+            ]
+          }
+        ],
+        "nota": "A fonte comprova alporquia aérea para a cultura ou grupo indicado, sem validar cada cultivar, dificuldade, taxa de pega ou os meses abril–junho em Sardoura.",
+        "adaptacao_local": {
+          "estado": "provisoria",
+          "nota": "Confrontar clima, estado do ramo e formação efetiva de raízes; não assumir eficácia pelo calendário."
+        }
+      }
+    },
+    {
+      "id": "romazeira",
+      "fonte": "pomegranate",
+      "nota_visivel": "A alporquia aérea é um método documentado para romãzeira. Escolher ramo saudável e separar apenas depois de formar raízes; a época local não está validada.",
+      "estado": "parcial",
+      "revisao": {
+        "estado": "parcial",
+        "data_revisao": "2026-12-21",
+        "alcance": {
+          "verificado": [
+            "tecnica"
+          ],
+          "por_rever": [
+            "meses",
+            "dificuldade"
+          ]
+        },
+        "fontes": [
+          {
+            "titulo": "MANAGE — Production of quality planting materials / Pomegranate",
+            "url": "https://www.manage.gov.in/publications/eBooks/DAESI_%20Vol%20I_Study%20Material.pdf",
+            "seccao": "Propagação de romãzeira por estacaria e alporquia aérea",
+            "consultado": "2026-12-21",
+            "sustenta": [
+              "tecnica"
+            ]
+          }
+        ],
+        "nota": "A fonte comprova alporquia aérea para a cultura ou grupo indicado, sem validar cada cultivar, dificuldade, taxa de pega ou os meses abril–junho em Sardoura.",
+        "adaptacao_local": {
+          "estado": "provisoria",
+          "nota": "Confrontar clima, estado do ramo e formação efetiva de raízes; não assumir eficácia pelo calendário."
+        }
+      }
+    }
+  ],
+  "auditoria_80": [
+    {
+      "id": "ameixeira",
+      "nome": "Ameixeira",
+      "taxon": "Prunus domestica",
+      "grupo_cultural": "fruteira",
+      "classificacao": "sem_fonte_direta",
+      "estado_previo": "provisorio",
+      "fonte": null,
+      "meses": [
+        4,
+        5,
+        6
+      ],
+      "nota": "Sem fonte direta para alporquia aérea deste táxon; ausência de prova não demonstra inadequação."
+    },
+    {
+      "id": "amendoeira",
+      "nome": "Amendoeira",
+      "taxon": "Prunus dulcis",
+      "grupo_cultural": "fruteira",
+      "classificacao": "sem_fonte_direta",
+      "estado_previo": "provisorio",
+      "fonte": null,
+      "meses": [
+        4,
+        5,
+        6
+      ],
+      "nota": "Sem fonte direta para alporquia aérea deste táxon; ausência de prova não demonstra inadequação."
+    },
+    {
+      "id": "amoreira",
+      "nome": "Amoreira",
+      "taxon": "Morus nigra / Morus alba",
+      "grupo_cultural": "fruteira",
+      "classificacao": "sem_fonte_direta",
+      "estado_previo": "provisorio",
+      "fonte": null,
+      "meses": [
+        4,
+        5,
+        6
+      ],
+      "nota": "Sem fonte direta para alporquia aérea deste táxon; ausência de prova não demonstra inadequação."
+    },
+    {
+      "id": "aveleira",
+      "nome": "Aveleira",
+      "taxon": "Corylus avellana",
+      "grupo_cultural": "fruteira",
+      "classificacao": "documentada_sem_epoca",
+      "estado_previo": "parcial",
+      "fonte": "rhs_air",
+      "meses": [
+        4,
+        5,
+        6
+      ],
+      "nota": "Técnica documentada, sem validação dos três meses ou da dificuldade."
+    },
+    {
+      "id": "castanheiro",
+      "nome": "Castanheiro",
+      "taxon": "Castanea sativa",
+      "grupo_cultural": "fruteira",
+      "classificacao": "sem_fonte_direta",
+      "estado_previo": "provisorio",
+      "fonte": null,
+      "meses": [
+        4,
+        5,
+        6
+      ],
+      "nota": "Sem fonte direta para alporquia aérea deste táxon; ausência de prova não demonstra inadequação."
+    },
+    {
+      "id": "cerejeira",
+      "nome": "Cerejeira",
+      "taxon": "Prunus avium",
+      "grupo_cultural": "fruteira",
+      "classificacao": "sem_fonte_direta",
+      "estado_previo": "provisorio",
+      "fonte": null,
+      "meses": [
+        4,
+        5,
+        6
+      ],
+      "nota": "Sem fonte direta para alporquia aérea deste táxon; ausência de prova não demonstra inadequação."
+    },
+    {
+      "id": "laranjeira",
+      "nome": "Laranjeira",
+      "taxon": "Citrus × sinensis",
+      "grupo_cultural": "fruteira",
+      "classificacao": "documentada_sem_epoca",
+      "estado_previo": "provisorio",
+      "fonte": "tamu",
+      "meses": [
+        4,
+        5,
+        6
+      ],
+      "nota": "Técnica documentada, sem validação dos três meses ou da dificuldade."
+    },
+    {
+      "id": "limoeiro",
+      "nome": "Limoeiro",
+      "taxon": "Citrus × limon",
+      "grupo_cultural": "fruteira",
+      "classificacao": "documentada_sem_epoca",
+      "estado_previo": "provisorio",
+      "fonte": "tamu",
+      "meses": [
+        4,
+        5,
+        6
+      ],
+      "nota": "Técnica documentada, sem validação dos três meses ou da dificuldade."
+    },
+    {
+      "id": "tangerineira",
+      "nome": "Tangerineira",
+      "taxon": "Citrus reticulata",
+      "grupo_cultural": "fruteira",
+      "classificacao": "documentada_sem_epoca",
+      "estado_previo": "provisorio",
+      "fonte": "tamu",
+      "meses": [
+        4,
+        5,
+        6
+      ],
+      "nota": "Técnica documentada, sem validação dos três meses ou da dificuldade."
+    },
+    {
+      "id": "damasqueiro",
+      "nome": "Damasqueiro",
+      "taxon": "Prunus armeniaca",
+      "grupo_cultural": "fruteira",
+      "classificacao": "sem_fonte_direta",
+      "estado_previo": "provisorio",
+      "fonte": null,
+      "meses": [
+        4,
+        5,
+        6
+      ],
+      "nota": "Sem fonte direta para alporquia aérea deste táxon; ausência de prova não demonstra inadequação."
+    },
+    {
+      "id": "diospireiro",
+      "nome": "Diospireiro",
+      "taxon": "Diospyros kaki",
+      "grupo_cultural": "fruteira",
+      "classificacao": "sem_fonte_direta",
+      "estado_previo": "provisorio",
+      "fonte": null,
+      "meses": [
+        4,
+        5,
+        6
+      ],
+      "nota": "Sem fonte direta para alporquia aérea deste táxon; ausência de prova não demonstra inadequação."
+    },
+    {
+      "id": "feijoa",
+      "nome": "Feijoa",
+      "taxon": "Acca sellowiana",
+      "grupo_cultural": "fruteira",
+      "classificacao": "documentada_sem_epoca",
+      "estado_previo": "provisorio",
+      "fonte": "ifas_feijoa",
+      "meses": [
+        4,
+        5,
+        6
+      ],
+      "nota": "Técnica documentada, sem validação dos três meses ou da dificuldade."
+    },
+    {
+      "id": "figueira",
+      "nome": "Figueira",
+      "taxon": "Ficus carica",
+      "grupo_cultural": "fruteira",
+      "classificacao": "documentada_sem_epoca",
+      "estado_previo": "parcial",
+      "fonte": "rhs_air",
+      "meses": [
+        4,
+        5,
+        6,
+        3
+      ],
+      "nota": "Técnica documentada, sem validação dos três meses ou da dificuldade."
+    },
+    {
+      "id": "macieira",
+      "nome": "Macieira",
+      "taxon": "Malus domestica",
+      "grupo_cultural": "fruteira",
+      "classificacao": "documentada_sem_epoca",
+      "estado_previo": "provisorio",
+      "fonte": "tamu",
+      "meses": [
+        4,
+        5,
+        6
+      ],
+      "nota": "Técnica documentada, sem validação dos três meses ou da dificuldade."
+    },
+    {
+      "id": "marmeleiro",
+      "nome": "Marmeleiro",
+      "taxon": "Cydonia oblonga",
+      "grupo_cultural": "fruteira",
+      "classificacao": "sem_fonte_direta",
+      "estado_previo": "provisorio",
+      "fonte": null,
+      "meses": [
+        4,
+        5,
+        6
+      ],
+      "nota": "Sem fonte direta para alporquia aérea deste táxon; ausência de prova não demonstra inadequação."
+    },
+    {
+      "id": "medronheiro",
+      "nome": "Medronheiro",
+      "taxon": "Arbutus unedo",
+      "grupo_cultural": "fruteira",
+      "classificacao": "sem_fonte_direta",
+      "estado_previo": "provisorio",
+      "fonte": null,
+      "meses": [
+        4,
+        5,
+        6
+      ],
+      "nota": "Sem fonte direta para alporquia aérea deste táxon; ausência de prova não demonstra inadequação."
+    },
+    {
+      "id": "nectarina",
+      "nome": "Nectarina",
+      "taxon": "Prunus persica var. nucipersica",
+      "grupo_cultural": "fruteira",
+      "classificacao": "sem_fonte_direta",
+      "estado_previo": "provisorio",
+      "fonte": null,
+      "meses": [
+        4,
+        5,
+        6
+      ],
+      "nota": "Sem fonte direta para alporquia aérea deste táxon; ausência de prova não demonstra inadequação."
+    },
+    {
+      "id": "nespereira",
+      "nome": "Nespereira",
+      "taxon": "Eriobotrya japonica",
+      "grupo_cultural": "fruteira",
+      "classificacao": "sem_fonte_direta",
+      "estado_previo": "provisorio",
+      "fonte": null,
+      "meses": [
+        4,
+        5,
+        6
+      ],
+      "nota": "Sem fonte direta para alporquia aérea deste táxon; ausência de prova não demonstra inadequação."
+    },
+    {
+      "id": "oliveira",
+      "nome": "Oliveira",
+      "taxon": "Olea europaea",
+      "grupo_cultural": "fruteira",
+      "classificacao": "documentada_com_epoca",
+      "estado_previo": "provisorio",
+      "fonte": "olive",
+      "meses": [
+        4,
+        5,
+        6
+      ],
+      "nota": "Época indicada noutra região ou sem correspondência exata com todos os meses de Sardoura; não validada localmente."
+    },
+    {
+      "id": "pereira",
+      "nome": "Pereira",
+      "taxon": "Pyrus communis",
+      "grupo_cultural": "fruteira",
+      "classificacao": "documentada_sem_epoca",
+      "estado_previo": "provisorio",
+      "fonte": "tamu",
+      "meses": [
+        4,
+        5,
+        6
+      ],
+      "nota": "Técnica documentada, sem validação dos três meses ou da dificuldade."
+    },
+    {
+      "id": "pessegueiro",
+      "nome": "Pessegueiro",
+      "taxon": "Prunus persica",
+      "grupo_cultural": "fruteira",
+      "classificacao": "sem_fonte_direta",
+      "estado_previo": "provisorio",
+      "fonte": null,
+      "meses": [
+        4,
+        5,
+        6
+      ],
+      "nota": "Sem fonte direta para alporquia aérea deste táxon; ausência de prova não demonstra inadequação."
+    },
+    {
+      "id": "romazeira",
+      "nome": "Romãzeira",
+      "taxon": "Punica granatum",
+      "grupo_cultural": "fruteira",
+      "classificacao": "documentada_sem_epoca",
+      "estado_previo": "provisorio",
+      "fonte": "pomegranate",
+      "meses": [
+        4,
+        5,
+        6
+      ],
+      "nota": "Técnica documentada, sem validação dos três meses ou da dificuldade."
+    },
+    {
+      "id": "groselheira",
+      "nome": "Groselheira",
+      "taxon": "Ribes rubrum",
+      "grupo_cultural": "pequeno fruto",
+      "classificacao": "sem_fonte_direta",
+      "estado_previo": "provisorio",
+      "fonte": null,
+      "meses": [
+        4,
+        5,
+        6
+      ],
+      "nota": "Sem fonte direta para alporquia aérea deste táxon; ausência de prova não demonstra inadequação."
+    },
+    {
+      "id": "kiwi",
+      "nome": "Kiwi",
+      "taxon": "Actinidia deliciosa",
+      "grupo_cultural": "pequeno fruto",
+      "classificacao": "sem_fonte_direta",
+      "estado_previo": "provisorio",
+      "fonte": null,
+      "meses": [
+        4,
+        5,
+        6
+      ],
+      "nota": "Sem fonte direta para alporquia aérea deste táxon; ausência de prova não demonstra inadequação."
+    },
+    {
+      "id": "mirtilo",
+      "nome": "Mirtilo",
+      "taxon": "Vaccinium corymbosum",
+      "grupo_cultural": "pequeno fruto",
+      "classificacao": "sem_fonte_direta",
+      "estado_previo": "provisorio",
+      "fonte": null,
+      "meses": [
+        4,
+        5,
+        6
+      ],
+      "nota": "Sem fonte direta para alporquia aérea deste táxon; ausência de prova não demonstra inadequação."
+    },
+    {
+      "id": "uva_mesa",
+      "nome": "Uva de mesa",
+      "taxon": "Vitis vinifera (uva de mesa)",
+      "grupo_cultural": "vinha",
+      "classificacao": "sem_fonte_direta",
+      "estado_previo": "parcial",
+      "fonte": null,
+      "meses": [
+        4,
+        5,
+        6
+      ],
+      "nota": "Sem fonte direta para alporquia aérea deste táxon; ausência de prova não demonstra inadequação."
+    },
+    {
+      "id": "videira",
+      "nome": "Videira (vinho)",
+      "taxon": "Vitis vinifera",
+      "grupo_cultural": "vinha",
+      "classificacao": "sem_fonte_direta",
+      "estado_previo": "parcial",
+      "fonte": null,
+      "meses": [
+        4,
+        5,
+        6
+      ],
+      "nota": "Sem fonte direta para alporquia aérea deste táxon; ausência de prova não demonstra inadequação."
+    },
+    {
+      "id": "alecrim",
+      "nome": "Alecrim",
+      "taxon": "Salvia rosmarinus",
+      "grupo_cultural": "aromática",
+      "classificacao": "sem_fonte_direta",
+      "estado_previo": "provisorio",
+      "fonte": null,
+      "meses": [
+        4,
+        5,
+        6
+      ],
+      "nota": "Sem fonte direta para alporquia aérea deste táxon; ausência de prova não demonstra inadequação."
+    },
+    {
+      "id": "lavanda",
+      "nome": "Lavanda",
+      "taxon": "Lavandula spp.",
+      "grupo_cultural": "aromática",
+      "classificacao": "sem_fonte_direta",
+      "estado_previo": "provisorio",
+      "fonte": null,
+      "meses": [
+        4,
+        5,
+        6
+      ],
+      "nota": "Sem fonte direta para alporquia aérea deste táxon; ausência de prova não demonstra inadequação."
+    },
+    {
+      "id": "loureiro",
+      "nome": "Loureiro",
+      "taxon": "Laurus nobilis",
+      "grupo_cultural": "aromática",
+      "classificacao": "sem_fonte_direta",
+      "estado_previo": "provisorio",
+      "fonte": null,
+      "meses": [
+        4,
+        5,
+        6
+      ],
+      "nota": "Sem fonte direta para alporquia aérea deste táxon; ausência de prova não demonstra inadequação."
+    },
+    {
+      "id": "salva",
+      "nome": "Salva",
+      "taxon": "Salvia officinalis",
+      "grupo_cultural": "aromática",
+      "classificacao": "sem_fonte_direta",
+      "estado_previo": "provisorio",
+      "fonte": null,
+      "meses": [
+        4,
+        5,
+        6
+      ],
+      "nota": "Sem fonte direta para alporquia aérea deste táxon; ausência de prova não demonstra inadequação."
+    },
+    {
+      "id": "tomilho",
+      "nome": "Tomilho",
+      "taxon": "Thymus spp.",
+      "grupo_cultural": "aromática",
+      "classificacao": "sem_fonte_direta",
+      "estado_previo": "provisorio",
+      "fonte": null,
+      "meses": [
+        4,
+        5,
+        6
+      ],
+      "nota": "Sem fonte direta para alporquia aérea deste táxon; ausência de prova não demonstra inadequação."
+    },
+    {
+      "id": "amieiro",
+      "nome": "Amieiro",
+      "taxon": "Alnus glutinosa",
+      "grupo_cultural": "florestal",
+      "classificacao": "sem_fonte_direta",
+      "estado_previo": "provisorio",
+      "fonte": null,
+      "meses": [
+        4,
+        5,
+        6
+      ],
+      "nota": "Sem fonte direta para alporquia aérea deste táxon; ausência de prova não demonstra inadequação."
+    },
+    {
+      "id": "arvore_ferro",
+      "nome": "Árvore-de-ferro",
+      "taxon": "Parrotia persica",
+      "grupo_cultural": "ornamental",
+      "classificacao": "sem_fonte_direta",
+      "estado_previo": "provisorio",
+      "fonte": null,
+      "meses": [
+        4,
+        5,
+        6
+      ],
+      "nota": "Sem fonte direta para alporquia aérea deste táxon; ausência de prova não demonstra inadequação."
+    },
+    {
+      "id": "azereiro",
+      "nome": "Azereiro",
+      "taxon": "Prunus lusitanica",
+      "grupo_cultural": "florestal",
+      "classificacao": "sem_fonte_direta",
+      "estado_previo": "provisorio",
+      "fonte": null,
+      "meses": [
+        4,
+        5,
+        6
+      ],
+      "nota": "Sem fonte direta para alporquia aérea deste táxon; ausência de prova não demonstra inadequação."
+    },
+    {
+      "id": "azevinho",
+      "nome": "Azevinho",
+      "taxon": "Ilex aquifolium",
+      "grupo_cultural": "florestal",
+      "classificacao": "sem_fonte_direta",
+      "estado_previo": "provisorio",
+      "fonte": null,
+      "meses": [
+        4,
+        5,
+        6
+      ],
+      "nota": "Sem fonte direta para alporquia aérea deste táxon; ausência de prova não demonstra inadequação."
+    },
+    {
+      "id": "bordo_japones",
+      "nome": "Bordo-japonês",
+      "taxon": "Acer palmatum",
+      "grupo_cultural": "ornamental",
+      "classificacao": "documentada_sem_epoca",
+      "estado_previo": "parcial",
+      "fonte": "rhs_air",
+      "meses": [
+        4,
+        5,
+        6
+      ],
+      "nota": "Técnica documentada, sem validação dos três meses ou da dificuldade."
+    },
+    {
+      "id": "cerejeira_brava",
+      "nome": "Cerejeira-brava",
+      "taxon": "Prunus avium (silvestre)",
+      "grupo_cultural": "florestal",
+      "classificacao": "sem_fonte_direta",
+      "estado_previo": "provisorio",
+      "fonte": null,
+      "meses": [
+        4,
+        5,
+        6
+      ],
+      "nota": "Sem fonte direta para alporquia aérea deste táxon; ausência de prova não demonstra inadequação."
+    },
+    {
+      "id": "cerejeira_japao",
+      "nome": "Cerejeira-do-Japão",
+      "taxon": "Prunus serrulata",
+      "grupo_cultural": "ornamental",
+      "classificacao": "sem_fonte_direta",
+      "estado_previo": "provisorio",
+      "fonte": null,
+      "meses": [
+        4,
+        5,
+        6
+      ],
+      "nota": "Sem fonte direta para alporquia aérea deste táxon; ausência de prova não demonstra inadequação."
+    },
+    {
+      "id": "choupo",
+      "nome": "Choupo",
+      "taxon": "Populus spp.",
+      "grupo_cultural": "florestal",
+      "classificacao": "sem_fonte_direta",
+      "estado_previo": "provisorio",
+      "fonte": null,
+      "meses": [
+        4,
+        5,
+        6
+      ],
+      "nota": "Sem fonte direta para alporquia aérea deste táxon; ausência de prova não demonstra inadequação."
+    },
+    {
+      "id": "cornus_kousa",
+      "nome": "Corniso-japonês",
+      "taxon": "Cornus kousa",
+      "grupo_cultural": "ornamental",
+      "classificacao": "documentada_sem_epoca",
+      "estado_previo": "parcial",
+      "fonte": "rhs_air",
+      "meses": [
+        4,
+        5,
+        6
+      ],
+      "nota": "Técnica documentada, sem validação dos três meses ou da dificuldade."
+    },
+    {
+      "id": "extremosa",
+      "nome": "Extremosa",
+      "taxon": "Lagerstroemia indica",
+      "grupo_cultural": "ornamental",
+      "classificacao": "sem_fonte_direta",
+      "estado_previo": "provisorio",
+      "fonte": null,
+      "meses": [
+        4,
+        5,
+        6
+      ],
+      "nota": "Sem fonte direta para alporquia aérea deste táxon; ausência de prova não demonstra inadequação."
+    },
+    {
+      "id": "freixo",
+      "nome": "Freixo",
+      "taxon": "Fraxinus angustifolia",
+      "grupo_cultural": "florestal",
+      "classificacao": "sem_fonte_direta",
+      "estado_previo": "provisorio",
+      "fonte": null,
+      "meses": [
+        4,
+        5,
+        6
+      ],
+      "nota": "Sem fonte direta para alporquia aérea deste táxon; ausência de prova não demonstra inadequação."
+    },
+    {
+      "id": "ginkgo",
+      "nome": "Ginkgo",
+      "taxon": "Ginkgo biloba",
+      "grupo_cultural": "ornamental",
+      "classificacao": "sem_fonte_direta",
+      "estado_previo": "provisorio",
+      "fonte": null,
+      "meses": [
+        4,
+        5,
+        6
+      ],
+      "nota": "Sem fonte direta para alporquia aérea deste táxon; ausência de prova não demonstra inadequação."
+    },
+    {
+      "id": "liquidambar",
+      "nome": "Liquidâmbar",
+      "taxon": "Liquidambar styraciflua",
+      "grupo_cultural": "ornamental",
+      "classificacao": "sem_fonte_direta",
+      "estado_previo": "provisorio",
+      "fonte": null,
+      "meses": [
+        4,
+        5,
+        6
+      ],
+      "nota": "Sem fonte direta para alporquia aérea deste táxon; ausência de prova não demonstra inadequação."
+    },
+    {
+      "id": "magnolia_grandiflora",
+      "nome": "Magnólia-de-flor-grande",
+      "taxon": "Magnolia grandiflora",
+      "grupo_cultural": "ornamental",
+      "classificacao": "documentada_com_epoca",
+      "estado_previo": "parcial",
+      "fonte": "magnolia",
+      "meses": [
+        4,
+        5,
+        6
+      ],
+      "nota": "Época indicada noutra região ou sem correspondência exata com todos os meses de Sardoura; não validada localmente."
+    },
+    {
+      "id": "magnolia_stellata",
+      "nome": "Magnólia-estrelada",
+      "taxon": "Magnolia stellata",
+      "grupo_cultural": "ornamental",
+      "classificacao": "documentada_com_epoca",
+      "estado_previo": "parcial",
+      "fonte": "magnolia",
+      "meses": [
+        4,
+        5,
+        6
+      ],
+      "nota": "Época indicada noutra região ou sem correspondência exata com todos os meses de Sardoura; não validada localmente."
+    },
+    {
+      "id": "olaia",
+      "nome": "Olaia",
+      "taxon": "Cercis siliquastrum",
+      "grupo_cultural": "ornamental",
+      "classificacao": "sem_fonte_direta",
+      "estado_previo": "provisorio",
+      "fonte": null,
+      "meses": [
+        4,
+        5,
+        6
+      ],
+      "nota": "Sem fonte direta para alporquia aérea deste táxon; ausência de prova não demonstra inadequação."
+    },
+    {
+      "id": "pilriteiro",
+      "nome": "Pilriteiro",
+      "taxon": "Crataegus monogyna",
+      "grupo_cultural": "florestal",
+      "classificacao": "sem_fonte_direta",
+      "estado_previo": "provisorio",
+      "fonte": null,
+      "meses": [
+        4,
+        5,
+        6
+      ],
+      "nota": "Sem fonte direta para alporquia aérea deste táxon; ausência de prova não demonstra inadequação."
+    },
+    {
+      "id": "platano",
+      "nome": "Plátano",
+      "taxon": "Platanus × hispanica",
+      "grupo_cultural": "ornamental",
+      "classificacao": "sem_fonte_direta",
+      "estado_previo": "provisorio",
+      "fonte": null,
+      "meses": [
+        4,
+        5,
+        6
+      ],
+      "nota": "Sem fonte direta para alporquia aérea deste táxon; ausência de prova não demonstra inadequação."
+    },
+    {
+      "id": "salgueiro_cinzento",
+      "nome": "Salgueiro-cinzento",
+      "taxon": "Salix atrocinerea",
+      "grupo_cultural": "florestal",
+      "classificacao": "sem_fonte_direta",
+      "estado_previo": "provisorio",
+      "fonte": null,
+      "meses": [
+        4,
+        5,
+        6
+      ],
+      "nota": "Sem fonte direta para alporquia aérea deste táxon; ausência de prova não demonstra inadequação."
+    },
+    {
+      "id": "sanguinho",
+      "nome": "Sanguinho-de-água",
+      "taxon": "Frangula alnus",
+      "grupo_cultural": "florestal",
+      "classificacao": "sem_fonte_direta",
+      "estado_previo": "provisorio",
+      "fonte": null,
+      "meses": [
+        4,
+        5,
+        6
+      ],
+      "nota": "Sem fonte direta para alporquia aérea deste táxon; ausência de prova não demonstra inadequação."
+    },
+    {
+      "id": "stewartia",
+      "nome": "Stewartia",
+      "taxon": "Stewartia pseudocamellia",
+      "grupo_cultural": "ornamental",
+      "classificacao": "sem_fonte_direta",
+      "estado_previo": "provisorio",
+      "fonte": null,
+      "meses": [
+        4,
+        5,
+        6
+      ],
+      "nota": "Sem fonte direta para alporquia aérea deste táxon; ausência de prova não demonstra inadequação."
+    },
+    {
+      "id": "tilia",
+      "nome": "Tília",
+      "taxon": "Tilia platyphyllos",
+      "grupo_cultural": "ornamental",
+      "classificacao": "sem_fonte_direta",
+      "estado_previo": "provisorio",
+      "fonte": null,
+      "meses": [
+        4,
+        5,
+        6
+      ],
+      "nota": "Sem fonte direta para alporquia aérea deste táxon; ausência de prova não demonstra inadequação."
+    },
+    {
+      "id": "vidoeiro",
+      "nome": "Vidoeiro",
+      "taxon": "Betula pubescens",
+      "grupo_cultural": "florestal",
+      "classificacao": "sem_fonte_direta",
+      "estado_previo": "provisorio",
+      "fonte": null,
+      "meses": [
+        4,
+        5,
+        6
+      ],
+      "nota": "Sem fonte direta para alporquia aérea deste táxon; ausência de prova não demonstra inadequação."
+    },
+    {
+      "id": "aucuba",
+      "nome": "Aucuba",
+      "taxon": "Aucuba japonica",
+      "grupo_cultural": "ornamental",
+      "classificacao": "sem_fonte_direta",
+      "estado_previo": "provisorio",
+      "fonte": null,
+      "meses": [
+        4,
+        5,
+        6
+      ],
+      "nota": "Sem fonte direta para alporquia aérea deste táxon; ausência de prova não demonstra inadequação."
+    },
+    {
+      "id": "azalea",
+      "nome": "Azálea",
+      "taxon": "Rhododendron spp.",
+      "grupo_cultural": "ornamental",
+      "classificacao": "documentada_com_epoca",
+      "estado_previo": "parcial",
+      "fonte": "azalea",
+      "meses": [
+        4,
+        5,
+        6,
+        3
+      ],
+      "nota": "Época indicada noutra região ou sem correspondência exata com todos os meses de Sardoura; não validada localmente."
+    },
+    {
+      "id": "budleia",
+      "nome": "Budleia",
+      "taxon": "Buddleja davidii",
+      "grupo_cultural": "ornamental",
+      "classificacao": "sem_fonte_direta",
+      "estado_previo": "provisorio",
+      "fonte": null,
+      "meses": [
+        4,
+        5,
+        6
+      ],
+      "nota": "Sem fonte direta para alporquia aérea deste táxon; ausência de prova não demonstra inadequação."
+    },
+    {
+      "id": "buganvilia",
+      "nome": "Buganvília",
+      "taxon": "Bougainvillea spp.",
+      "grupo_cultural": "ornamental",
+      "classificacao": "sem_fonte_direta",
+      "estado_previo": "provisorio",
+      "fonte": null,
+      "meses": [
+        4,
+        5,
+        6
+      ],
+      "nota": "Sem fonte direta para alporquia aérea deste táxon; ausência de prova não demonstra inadequação."
+    },
+    {
+      "id": "buxo",
+      "nome": "Buxo",
+      "taxon": "Buxus sempervirens",
+      "grupo_cultural": "ornamental",
+      "classificacao": "sem_fonte_direta",
+      "estado_previo": "provisorio",
+      "fonte": null,
+      "meses": [
+        4,
+        5,
+        6
+      ],
+      "nota": "Sem fonte direta para alporquia aérea deste táxon; ausência de prova não demonstra inadequação."
+    },
+    {
+      "id": "camelia",
+      "nome": "Camélia",
+      "taxon": "Camellia japonica",
+      "grupo_cultural": "ornamental",
+      "classificacao": "documentada_com_epoca",
+      "estado_previo": "parcial",
+      "fonte": "camellia",
+      "meses": [
+        4,
+        5,
+        6,
+        3
+      ],
+      "nota": "Época indicada noutra região ou sem correspondência exata com todos os meses de Sardoura; não validada localmente."
+    },
+    {
+      "id": "folhado",
+      "nome": "Folhado",
+      "taxon": "Viburnum tinus",
+      "grupo_cultural": "ornamental",
+      "classificacao": "documentada_sem_epoca",
+      "estado_previo": "parcial",
+      "fonte": "rhs_air",
+      "meses": [
+        4,
+        5,
+        6
+      ],
+      "nota": "Técnica documentada, sem validação dos três meses ou da dificuldade."
+    },
+    {
+      "id": "forsitia",
+      "nome": "Forsítia",
+      "taxon": "Forsythia × intermedia",
+      "grupo_cultural": "ornamental",
+      "classificacao": "documentada_sem_epoca",
+      "estado_previo": "parcial",
+      "fonte": "rhs_air",
+      "meses": [
+        4,
+        5,
+        6
+      ],
+      "nota": "Técnica documentada, sem validação dos três meses ou da dificuldade."
+    },
+    {
+      "id": "fotinia",
+      "nome": "Fotínia",
+      "taxon": "Photinia × fraseri",
+      "grupo_cultural": "ornamental",
+      "classificacao": "sem_fonte_direta",
+      "estado_previo": "provisorio",
+      "fonte": null,
+      "meses": [
+        4,
+        5,
+        6
+      ],
+      "nota": "Sem fonte direta para alporquia aérea deste táxon; ausência de prova não demonstra inadequação."
+    },
+    {
+      "id": "fucsia",
+      "nome": "Fúcsia",
+      "taxon": "Fuchsia spp.",
+      "grupo_cultural": "ornamental",
+      "classificacao": "sem_fonte_direta",
+      "estado_previo": "provisorio",
+      "fonte": null,
+      "meses": [
+        4,
+        5,
+        6
+      ],
+      "nota": "Sem fonte direta para alporquia aérea deste táxon; ausência de prova não demonstra inadequação."
+    },
+    {
+      "id": "hamamelis",
+      "nome": "Hamamélis",
+      "taxon": "Hamamelis spp.",
+      "grupo_cultural": "ornamental",
+      "classificacao": "documentada_sem_epoca",
+      "estado_previo": "parcial",
+      "fonte": "rhs_air",
+      "meses": [
+        4,
+        5,
+        6
+      ],
+      "nota": "Técnica documentada, sem validação dos três meses ou da dificuldade."
+    },
+    {
+      "id": "hibisco",
+      "nome": "Hibisco",
+      "taxon": "Hibiscus syriacus",
+      "grupo_cultural": "ornamental",
+      "classificacao": "sem_fonte_direta",
+      "estado_previo": "provisorio",
+      "fonte": null,
+      "meses": [
+        4,
+        5,
+        6
+      ],
+      "nota": "Sem fonte direta para alporquia aérea deste táxon; ausência de prova não demonstra inadequação."
+    },
+    {
+      "id": "hortensia",
+      "nome": "Hortênsia",
+      "taxon": "Hydrangea macrophylla",
+      "grupo_cultural": "ornamental",
+      "classificacao": "sem_fonte_direta",
+      "estado_previo": "parcial",
+      "fonte": null,
+      "meses": [
+        4,
+        5,
+        6
+      ],
+      "nota": "Sem fonte direta para alporquia aérea deste táxon; ausência de prova não demonstra inadequação."
+    },
+    {
+      "id": "hortensia_carvalho",
+      "nome": "Hortênsia-folha-de-carvalho",
+      "taxon": "Hydrangea quercifolia",
+      "grupo_cultural": "ornamental",
+      "classificacao": "sem_fonte_direta",
+      "estado_previo": "parcial",
+      "fonte": null,
+      "meses": [
+        4,
+        5,
+        6
+      ],
+      "nota": "Sem fonte direta para alporquia aérea deste táxon; ausência de prova não demonstra inadequação."
+    },
+    {
+      "id": "jasmim",
+      "nome": "Jasmim",
+      "taxon": "Jasminum officinale",
+      "grupo_cultural": "ornamental",
+      "classificacao": "documentada_sem_epoca",
+      "estado_previo": "parcial",
+      "fonte": "rhs_air",
+      "meses": [
+        4,
+        5,
+        6
+      ],
+      "nota": "Técnica documentada, sem validação dos três meses ou da dificuldade."
+    },
+    {
+      "id": "lilas",
+      "nome": "Lilás",
+      "taxon": "Syringa vulgaris",
+      "grupo_cultural": "ornamental",
+      "classificacao": "documentada_com_epoca",
+      "estado_previo": "parcial",
+      "fonte": "rhs_air",
+      "meses": [
+        4,
+        5,
+        6,
+        9,
+        10,
+        11
+      ],
+      "nota": "Época indicada noutra região ou sem correspondência exata com todos os meses de Sardoura; não validada localmente."
+    },
+    {
+      "id": "limpa_garrafas",
+      "nome": "Limpa-garrafas",
+      "taxon": "Callistemon citrinus",
+      "grupo_cultural": "ornamental",
+      "classificacao": "sem_fonte_direta",
+      "estado_previo": "provisorio",
+      "fonte": null,
+      "meses": [
+        4,
+        5,
+        6
+      ],
+      "nota": "Sem fonte direta para alporquia aérea deste táxon; ausência de prova não demonstra inadequação."
+    },
+    {
+      "id": "loendro",
+      "nome": "Loendro",
+      "taxon": "Nerium oleander",
+      "grupo_cultural": "ornamental",
+      "classificacao": "sem_fonte_direta",
+      "estado_previo": "provisorio",
+      "fonte": null,
+      "meses": [
+        4,
+        5,
+        6
+      ],
+      "nota": "Sem fonte direta para alporquia aérea deste táxon; ausência de prova não demonstra inadequação."
+    },
+    {
+      "id": "louro_cerejo",
+      "nome": "Louro-cerejo",
+      "taxon": "Prunus laurocerasus",
+      "grupo_cultural": "ornamental",
+      "classificacao": "sem_fonte_direta",
+      "estado_previo": "provisorio",
+      "fonte": null,
+      "meses": [
+        4,
+        5,
+        6
+      ],
+      "nota": "Sem fonte direta para alporquia aérea deste táxon; ausência de prova não demonstra inadequação."
+    },
+    {
+      "id": "lucia_lima",
+      "nome": "Lúcia-lima",
+      "taxon": "Aloysia citrodora",
+      "grupo_cultural": "aromática",
+      "classificacao": "sem_fonte_direta",
+      "estado_previo": "provisorio",
+      "fonte": null,
+      "meses": [
+        4,
+        5,
+        6
+      ],
+      "nota": "Sem fonte direta para alporquia aérea deste táxon; ausência de prova não demonstra inadequação."
+    },
+    {
+      "id": "osmanto",
+      "nome": "Osmanto",
+      "taxon": "Osmanthus spp.",
+      "grupo_cultural": "ornamental",
+      "classificacao": "sem_fonte_direta",
+      "estado_previo": "provisorio",
+      "fonte": null,
+      "meses": [
+        4,
+        5,
+        6
+      ],
+      "nota": "Sem fonte direta para alporquia aérea deste táxon; ausência de prova não demonstra inadequação."
+    },
+    {
+      "id": "pitosporo",
+      "nome": "Pitósporo",
+      "taxon": "Pittosporum tobira",
+      "grupo_cultural": "ornamental",
+      "classificacao": "sem_fonte_direta",
+      "estado_previo": "provisorio",
+      "fonte": null,
+      "meses": [
+        4,
+        5,
+        6
+      ],
+      "nota": "Sem fonte direta para alporquia aérea deste táxon; ausência de prova não demonstra inadequação."
+    },
+    {
+      "id": "quaresmeira",
+      "nome": "Quaresmeira",
+      "taxon": "Tibouchina urvilleana",
+      "grupo_cultural": "ornamental",
+      "classificacao": "sem_fonte_direta",
+      "estado_previo": "provisorio",
+      "fonte": null,
+      "meses": [
+        4,
+        5,
+        6
+      ],
+      "nota": "Sem fonte direta para alporquia aérea deste táxon; ausência de prova não demonstra inadequação."
+    },
+    {
+      "id": "roseira",
+      "nome": "Roseira",
+      "taxon": "Rosa spp.",
+      "grupo_cultural": "ornamental",
+      "classificacao": "sem_fonte_direta",
+      "estado_previo": "provisorio",
+      "fonte": null,
+      "meses": [
+        4,
+        5,
+        6
+      ],
+      "nota": "Sem fonte direta para alporquia aérea deste táxon; ausência de prova não demonstra inadequação."
+    },
+    {
+      "id": "tamargueira",
+      "nome": "Tamargueira",
+      "taxon": "Tamarix spp.",
+      "grupo_cultural": "ornamental",
+      "classificacao": "sem_fonte_direta",
+      "estado_previo": "provisorio",
+      "fonte": null,
+      "meses": [
+        4,
+        5,
+        6
+      ],
+      "nota": "Sem fonte direta para alporquia aérea deste táxon; ausência de prova não demonstra inadequação."
+    }
+  ],
+  "grupos": {
+    "sem_fonte_direta": 59,
+    "documentada_sem_epoca": 15,
+    "documentada_com_epoca": 6
+  },
+  "inadequada": [],
+  "meses_alterados": []
+}

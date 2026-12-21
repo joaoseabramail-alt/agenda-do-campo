@@ -3328,7 +3328,7 @@
       5,
       6
      ],
-     "nota": "A RHS refere mergulhia no início da primavera, mas não especifica alporquia aérea. Se experimentar alporquia aérea, confirmar enraizamento antes de cortar; planta resultante não conserva as características do porta-enxerto."
+     "nota": "A Texas A&M inclui citrinos entre as árvores que podem ser propagadas por alporquia aérea. Confirmar raízes antes de separar; não conserva o porta-enxerto."
     }
    },
    "poda": [
@@ -3791,33 +3791,32 @@
      }
     },
     "propagacao.alporquia": {
-     "estado": "provisorio",
-     "data_revisao": "2026-12-18",
+     "estado": "parcial",
+     "data_revisao": "2026-12-21",
      "alcance": {
       "verificado": [
-       "identificacao"
+       "tecnica"
       ],
       "por_rever": [
        "meses",
-       "dificuldade",
-       "tecnica"
+       "dificuldade"
       ]
      },
      "fontes": [
       {
-       "titulo": "RHS — Propagação e técnicas",
-       "url": "https://www.rhs.org.uk/plants/55274/citrus-sinensis/details",
-       "seccao": "Propagação / layering",
-       "consultado": "2026-12-18",
+       "titulo": "Texas A&M AgriLife — Air layering for difficult-to-root plants",
+       "url": "https://aggie-horticulture.tamu.edu/earthkind/landscape/air-layering/",
+       "seccao": "Fruteiras e citrinos indicados entre lenhosas propagadas por alporquia aérea",
+       "consultado": "2026-12-21",
        "sustenta": [
-        "identificacao"
+        "tecnica"
        ]
       }
      ],
-     "nota": "A ficha da laranjeira refere layering no início da primavera, sem explicitar se é alporquia aérea. A enxertia comercial tem finalidade distinta. Os meses exatos e a dificuldade para Sardoura não foram validados.",
+     "nota": "A fonte comprova alporquia aérea para a cultura ou grupo indicado, sem validar cada cultivar, dificuldade, taxa de pega ou os meses abril–junho em Sardoura.",
      "adaptacao_local": {
       "estado": "provisoria",
-      "nota": "Ajustar ao desenvolvimento do ramo, humidade e época local; verificar enraizamento antes da separação. Não tomar o calendário como garantia."
+      "nota": "Confrontar clima, estado do ramo e formação efetiva de raízes; não assumir eficácia pelo calendário."
      }
     }
    }
@@ -3870,7 +3869,7 @@
       5,
       6
      ],
-     "nota": "Mergulhia indicada pela RHS no início da primavera; alporquia aérea não especificada. Não separar antes de haver raízes. Em planta enxertada, a nova planta cresce nas próprias raízes, sem as vantagens do porta-enxerto."
+     "nota": "A alporquia aérea é documentada para citrinos pela Texas A&M, além da mergulhia referida pela RHS. A muda fica nas próprias raízes; confirmar o enraizamento."
     }
    },
    "poda": [
@@ -4352,33 +4351,32 @@
      }
     },
     "propagacao.alporquia": {
-     "estado": "provisorio",
-     "data_revisao": "2026-12-18",
+     "estado": "parcial",
+     "data_revisao": "2026-12-21",
      "alcance": {
       "verificado": [
-       "identificacao"
+       "tecnica"
       ],
       "por_rever": [
        "meses",
-       "dificuldade",
-       "tecnica"
+       "dificuldade"
       ]
      },
      "fontes": [
       {
-       "titulo": "RHS — Propagação e técnicas",
-       "url": "https://www.rhs.org.uk/plants/384894/citrus-limon/details",
-       "seccao": "Propagação / layering",
-       "consultado": "2026-12-18",
+       "titulo": "Texas A&M AgriLife — Air layering for difficult-to-root plants",
+       "url": "https://aggie-horticulture.tamu.edu/earthkind/landscape/air-layering/",
+       "seccao": "Fruteiras e citrinos indicados entre lenhosas propagadas por alporquia aérea",
+       "consultado": "2026-12-21",
        "sustenta": [
-        "identificacao"
+        "tecnica"
        ]
       }
      ],
-     "nota": "A ficha Citrus limon cita layering no início da primavera, sem identificar o subtipo; não confirma os meses abril–junho para alporquia aérea. Os meses exatos e a dificuldade para Sardoura não foram validados.",
+     "nota": "A fonte comprova alporquia aérea para a cultura ou grupo indicado, sem validar cada cultivar, dificuldade, taxa de pega ou os meses abril–junho em Sardoura.",
      "adaptacao_local": {
       "estado": "provisoria",
-      "nota": "Ajustar ao desenvolvimento do ramo, humidade e época local; verificar enraizamento antes da separação. Não tomar o calendário como garantia."
+      "nota": "Confrontar clima, estado do ramo e formação efetiva de raízes; não assumir eficácia pelo calendário."
      }
     }
    }
@@ -4431,7 +4429,7 @@
       5,
       6
      ],
-     "nota": "A RHS refere mergulhia no início da primavera, sem confirmar alporquia aérea. Se praticada, manter substrato húmido e verificar raízes antes de separar; perderá as características do porta-enxerto."
+     "nota": "A alporquia aérea de citrinos é documentada pela Texas A&M. Não confundir com mergulhia simples e não assumir as características do porta-enxerto."
     }
    },
    "poda": [
@@ -4884,33 +4882,32 @@
      }
     },
     "propagacao.alporquia": {
-     "estado": "provisorio",
-     "data_revisao": "2026-12-18",
+     "estado": "parcial",
+     "data_revisao": "2026-12-21",
      "alcance": {
       "verificado": [
-       "identificacao"
+       "tecnica"
       ],
       "por_rever": [
        "meses",
-       "dificuldade",
-       "tecnica"
+       "dificuldade"
       ]
      },
      "fontes": [
       {
-       "titulo": "RHS — Propagação e técnicas",
-       "url": "https://www.rhs.org.uk/plants/105707/citrus-reticulata-mandarin-group-f/details",
-       "seccao": "Propagação / layering",
-       "consultado": "2026-12-18",
+       "titulo": "Texas A&M AgriLife — Air layering for difficult-to-root plants",
+       "url": "https://aggie-horticulture.tamu.edu/earthkind/landscape/air-layering/",
+       "seccao": "Fruteiras e citrinos indicados entre lenhosas propagadas por alporquia aérea",
+       "consultado": "2026-12-21",
        "sustenta": [
-        "identificacao"
+        "tecnica"
        ]
       }
      ],
-     "nota": "A ficha Citrus reticulata Mandarin Group cita layering no início da primavera, mas não identifica o método aéreo. Os meses exatos e a dificuldade para Sardoura não foram validados.",
+     "nota": "A fonte comprova alporquia aérea para a cultura ou grupo indicado, sem validar cada cultivar, dificuldade, taxa de pega ou os meses abril–junho em Sardoura.",
      "adaptacao_local": {
       "estado": "provisoria",
-      "nota": "Ajustar ao desenvolvimento do ramo, humidade e época local; verificar enraizamento antes da separação. Não tomar o calendário como garantia."
+      "nota": "Confrontar clima, estado do ramo e formação efetiva de raízes; não assumir eficácia pelo calendário."
      }
     }
    }
@@ -5958,7 +5955,7 @@
       5,
       6
      ],
-     "nota": null
+     "nota": "A UF/IFAS indica alporquia aérea como alternativa para feijoa. Manter o substrato húmido e só separar quando houver raízes suficientes."
     }
    },
    "poda": [
@@ -6412,19 +6409,32 @@
      }
     },
     "propagacao.alporquia": {
-     "estado": "provisorio",
-     "data_revisao": "2026-12-18",
+     "estado": "parcial",
+     "data_revisao": "2026-12-21",
      "alcance": {
-      "verificado": [],
+      "verificado": [
+       "tecnica"
+      ],
       "por_rever": [
-       "texto"
+       "meses",
+       "dificuldade"
       ]
      },
-     "fontes": [],
-     "nota": "Método com parâmetros herdados sem validação documental individual de época e dificuldade. Não tomar os meses ou grau de facilidade como garantia.",
+     "fontes": [
+      {
+       "titulo": "UF/IFAS — Growing Feijoa Fruit in Florida",
+       "url": "https://ask.ifas.ufl.edu/publication/HS1424",
+       "seccao": "Propagation — air layering and ground layering",
+       "consultado": "2026-12-21",
+       "sustenta": [
+        "tecnica"
+       ]
+      }
+     ],
+     "nota": "A fonte comprova alporquia aérea para a cultura ou grupo indicado, sem validar cada cultivar, dificuldade, taxa de pega ou os meses abril–junho em Sardoura.",
      "adaptacao_local": {
       "estado": "provisoria",
-      "nota": "Sardoura: confirmação local pendente; não generalizar os parâmetros herdados."
+      "nota": "Confrontar clima, estado do ramo e formação efetiva de raízes; não assumir eficácia pelo calendário."
      }
     }
    }
@@ -6982,7 +6992,7 @@
       5,
       6
      ],
-     "nota": "A RHS recomenda enxertia ou borbulhia para conservar cultivares de macieira. A alporquia aérea da copa não preserva as características do porta-enxerto nem tem época validada nesta ficha."
+     "nota": "A Texas A&M descreve alporquia aérea em macieiras. A muda mantém a copa, mas não o porta-enxerto; confirmar raízes antes de separar."
     }
    },
    "poda": [
@@ -7461,33 +7471,32 @@
      }
     },
     "propagacao.alporquia": {
-     "estado": "provisorio",
-     "data_revisao": "2026-12-18",
+     "estado": "parcial",
+     "data_revisao": "2026-12-21",
      "alcance": {
       "verificado": [
-       "identificacao"
+       "tecnica"
       ],
       "por_rever": [
        "meses",
-       "dificuldade",
-       "tecnica"
+       "dificuldade"
       ]
      },
      "fontes": [
       {
-       "titulo": "RHS — Propagação e técnicas",
-       "url": "https://www.rhs.org.uk/plants/60558/malus-domestica-f/details",
-       "seccao": "Propagação / layering",
-       "consultado": "2026-12-18",
+       "titulo": "Texas A&M AgriLife — Air layering for difficult-to-root plants",
+       "url": "https://aggie-horticulture.tamu.edu/earthkind/landscape/air-layering/",
+       "seccao": "Fruteiras e citrinos indicados entre lenhosas propagadas por alporquia aérea",
+       "consultado": "2026-12-21",
        "sustenta": [
-        "identificacao"
+        "tecnica"
        ]
       }
      ],
-     "nota": "A ficha de Malus domestica recomenda enxertia e borbulhia para propagação varietal, não valida alporquia aérea da copa. Os meses exatos e a dificuldade para Sardoura não foram validados.",
+     "nota": "A fonte comprova alporquia aérea para a cultura ou grupo indicado, sem validar cada cultivar, dificuldade, taxa de pega ou os meses abril–junho em Sardoura.",
      "adaptacao_local": {
       "estado": "provisoria",
-      "nota": "Ajustar ao desenvolvimento do ramo, humidade e época local; verificar enraizamento antes da separação. Não tomar o calendário como garantia."
+      "nota": "Confrontar clima, estado do ramo e formação efetiva de raízes; não assumir eficácia pelo calendário."
      }
     }
    }
@@ -9962,7 +9971,7 @@
       5,
       6
      ],
-     "nota": null
+     "nota": "Há ensaios de alporquia aérea em oliveira, mas noutra região climática. Confirmar enraizamento antes de separar; meses e dificuldade locais por validar."
     }
    },
    "poda": [
@@ -10454,19 +10463,32 @@
      }
     },
     "propagacao.alporquia": {
-     "estado": "provisorio",
-     "data_revisao": "2026-12-18",
+     "estado": "parcial",
+     "data_revisao": "2026-12-21",
      "alcance": {
-      "verificado": [],
+      "verificado": [
+       "tecnica"
+      ],
       "por_rever": [
-       "texto"
+       "meses",
+       "dificuldade"
       ]
      },
-     "fontes": [],
-     "nota": "Método com parâmetros herdados sem validação documental individual de época e dificuldade. Não tomar os meses ou grau de facilidade como garantia.",
+     "fontes": [
+      {
+       "titulo": "The PAB — Effect of different media and timing factor on rooting of olive through air layering",
+       "url": "https://www.thepab.org/index.php/journal/article/view/251",
+       "seccao": "Ensaio experimental em Peshawar; extrapolação sazonal não validada",
+       "consultado": "2026-12-21",
+       "sustenta": [
+        "tecnica"
+       ]
+      }
+     ],
+     "nota": "A fonte comprova alporquia aérea para a cultura ou grupo indicado, sem validar cada cultivar, dificuldade, taxa de pega ou os meses abril–junho em Sardoura.",
      "adaptacao_local": {
       "estado": "provisoria",
-      "nota": "Sardoura: confirmação local pendente; não generalizar os parâmetros herdados."
+      "nota": "Confrontar clima, estado do ramo e formação efetiva de raízes; não assumir eficácia pelo calendário."
      }
     }
    }
@@ -10515,7 +10537,7 @@
       5,
       6
      ],
-     "nota": "Para conservar uma variedade frutífera, a enxertia em porta-enxerto apropriado é o método habitual. A alporquia aérea pode produzir planta nas próprias raízes; técnica e meses não confirmados para esta pereira."
+     "nota": "A Texas A&M descreve alporquia aérea em pereiras. A nova planta fica nas próprias raízes, sem os efeitos do porta-enxerto original."
     }
    },
    "poda": [
@@ -10975,33 +10997,32 @@
      }
     },
     "propagacao.alporquia": {
-     "estado": "provisorio",
-     "data_revisao": "2026-12-18",
+     "estado": "parcial",
+     "data_revisao": "2026-12-21",
      "alcance": {
       "verificado": [
-       "identificacao"
+       "tecnica"
       ],
       "por_rever": [
        "meses",
-       "dificuldade",
-       "tecnica"
+       "dificuldade"
       ]
      },
      "fontes": [
       {
-       "titulo": "RHS — Propagação e técnicas",
-       "url": "https://www.rhs.org.uk/fruit/fruit-trees/grafting-ornamental",
-       "seccao": "Propagação / layering",
-       "consultado": "2026-12-18",
+       "titulo": "Texas A&M AgriLife — Air layering for difficult-to-root plants",
+       "url": "https://aggie-horticulture.tamu.edu/earthkind/landscape/air-layering/",
+       "seccao": "Fruteiras e citrinos indicados entre lenhosas propagadas por alporquia aérea",
+       "consultado": "2026-12-21",
        "sustenta": [
-        "identificacao"
+        "tecnica"
        ]
       }
      ],
-     "nota": "O guia de fruteiras da RHS explica a função dos porta-enxertos e não valida a alporquia aérea para a pereira. Os meses exatos e a dificuldade para Sardoura não foram validados.",
+     "nota": "A fonte comprova alporquia aérea para a cultura ou grupo indicado, sem validar cada cultivar, dificuldade, taxa de pega ou os meses abril–junho em Sardoura.",
      "adaptacao_local": {
       "estado": "provisoria",
-      "nota": "Ajustar ao desenvolvimento do ramo, humidade e época local; verificar enraizamento antes da separação. Não tomar o calendário como garantia."
+      "nota": "Confrontar clima, estado do ramo e formação efetiva de raízes; não assumir eficácia pelo calendário."
      }
     }
    }
@@ -12034,7 +12055,7 @@
       5,
       6
      ],
-     "nota": null
+     "nota": "A alporquia aérea é um método documentado para romãzeira. Escolher ramo saudável e separar apenas depois de formar raízes; a época local não está validada."
     }
    },
    "poda": [
@@ -12497,19 +12518,32 @@
      }
     },
     "propagacao.alporquia": {
-     "estado": "provisorio",
-     "data_revisao": "2026-12-18",
+     "estado": "parcial",
+     "data_revisao": "2026-12-21",
      "alcance": {
-      "verificado": [],
+      "verificado": [
+       "tecnica"
+      ],
       "por_rever": [
-       "texto"
+       "meses",
+       "dificuldade"
       ]
      },
-     "fontes": [],
-     "nota": "Método com parâmetros herdados sem validação documental individual de época e dificuldade. Não tomar os meses ou grau de facilidade como garantia.",
+     "fontes": [
+      {
+       "titulo": "MANAGE — Production of quality planting materials / Pomegranate",
+       "url": "https://www.manage.gov.in/publications/eBooks/DAESI_%20Vol%20I_Study%20Material.pdf",
+       "seccao": "Propagação de romãzeira por estacaria e alporquia aérea",
+       "consultado": "2026-12-21",
+       "sustenta": [
+        "tecnica"
+       ]
+      }
+     ],
+     "nota": "A fonte comprova alporquia aérea para a cultura ou grupo indicado, sem validar cada cultivar, dificuldade, taxa de pega ou os meses abril–junho em Sardoura.",
      "adaptacao_local": {
       "estado": "provisoria",
-      "nota": "Sardoura: confirmação local pendente; não generalizar os parâmetros herdados."
+      "nota": "Confrontar clima, estado do ramo e formação efetiva de raízes; não assumir eficácia pelo calendário."
      }
     }
    }
