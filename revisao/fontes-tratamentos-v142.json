@@ -1,0 +1,726 @@
+{
+  "versao": "v142",
+  "base": "e24ddb4",
+  "cache": "agenda-v142",
+  "base_treat_sha256": "27e62e6f915cd17d4211798551321a805d7e32a8c8c0928ed1cd86a1c6d356df",
+  "output_treat_sha256": "4dac0e0104c67cbfeacb0ee623a264d24dac2164355f2d7ff8b6fca5f9ad5fba",
+  "plant_sha256": "408713d0e0bf33829d1878d6fb2507fbf2f2e99cff2977f6608a7ad17a9df686",
+  "alteracoes": [
+    {
+      "indice": 32,
+      "grupo": "Pinheiro-manso e pinheiro-bravo",
+      "intervencao": {
+        "meses": [
+          3,
+          4
+        ],
+        "tipo": "monitorizacao",
+        "texto": "Processionária: de janeiro a abril podem descer lagartas dos pinheiros para o solo. Têm pelos urticantes: não toque; afaste crianças e animais. Peça ajuda especializada para intervir.",
+        "revisao": {
+          "estado": "parcial",
+          "data_revisao": "2026-12-22",
+          "alcance": {
+            "verificado": [
+              "texto"
+            ],
+            "por_rever": [
+              "meses"
+            ]
+          },
+          "fontes": [
+            {
+              "titulo": "DGS — A processionária ou lagarta do pinheiro",
+              "url": "https://www.dgs.pt/ficheiros-dos-microsites/norte/processionaria-latgarta-do-pinheiro-pdf.aspx",
+              "seccao": "p. 1: pelos urticantes e procissões de janeiro a abril; p. 3: risco para animais",
+              "consultado": "2026-12-22",
+              "sustenta": [
+                "texto"
+              ]
+            }
+          ],
+          "nota": "A fonte sustenta os sinais e os cuidados referidos, não prova incidência local nem todos os meses em Sardoura.",
+          "adaptacao_local": {
+            "estado": "provisoria",
+            "nota": "Confirmar a ocorrência e o momento na parcela em Sardoura."
+          }
+        }
+      }
+    },
+    {
+      "indice": 32,
+      "grupo": "Pinheiro-manso e pinheiro-bravo",
+      "intervencao": {
+        "meses": [
+          5,
+          11
+        ],
+        "tipo": "monitorizacao",
+        "texto": "Processionária: observe ninhos e lagartas à distância; os pelos são urticantes. Não toque nem tente remover; afaste crianças e animais e recorra a assistência especializada. A descida não é indicada para estes meses.",
+        "revisao": {
+          "estado": "parcial",
+          "data_revisao": "2026-12-22",
+          "alcance": {
+            "verificado": [
+              "texto"
+            ],
+            "por_rever": [
+              "meses"
+            ]
+          },
+          "fontes": [
+            {
+              "titulo": "DGS — A processionária ou lagarta do pinheiro",
+              "url": "https://www.dgs.pt/ficheiros-dos-microsites/norte/processionaria-latgarta-do-pinheiro-pdf.aspx",
+              "seccao": "p. 1: pelos urticantes e procissões de janeiro a abril; p. 3: risco para animais",
+              "consultado": "2026-12-22",
+              "sustenta": [
+                "texto"
+              ]
+            }
+          ],
+          "nota": "A fonte sustenta os sinais e os cuidados referidos, não prova incidência local nem todos os meses em Sardoura.",
+          "adaptacao_local": {
+            "estado": "provisoria",
+            "nota": "Confirmar a ocorrência e o momento na parcela em Sardoura."
+          }
+        }
+      }
+    },
+    {
+      "indice": 7,
+      "grupo": "Citrinos",
+      "intervencao": {
+        "meses": [
+          3
+        ],
+        "tipo": "monitorizacao",
+        "texto": "Mineira: nas folhas novas, procure galerias sinuosas. Afídeos: veja colónias nos rebentos tenros e auxiliares. Evite podas severas que provoquem muita rebentação.",
+        "revisao": {
+          "estado": "parcial",
+          "data_revisao": "2026-12-22",
+          "alcance": {
+            "verificado": [
+              "texto"
+            ],
+            "por_rever": [
+              "meses"
+            ]
+          },
+          "fontes": [
+            {
+              "titulo": "UC IPM — Citrus Leafminer",
+              "url": "https://ipm.ucanr.edu/agriculture/citrus/citrus-leafminer/",
+              "seccao": "Identification and Monitoring: galerias nas folhas tenras; árvores jovens e novas rebentações",
+              "consultado": "2026-12-22",
+              "sustenta": [
+                "texto"
+              ]
+            },
+            {
+              "titulo": "UC IPM — Aphids, Citrus",
+              "url": "https://ipm.ucanr.edu/agriculture/citrus/aphids/",
+              "seccao": "Damage; Management: afídeos nos rebentos jovens, auxiliares e acompanhamento",
+              "consultado": "2026-12-22",
+              "sustenta": [
+                "texto"
+              ]
+            }
+          ],
+          "nota": "A fonte sustenta os sinais e os cuidados referidos, não prova incidência local nem todos os meses em Sardoura.",
+          "adaptacao_local": {
+            "estado": "provisoria",
+            "nota": "Confirmar a ocorrência e o momento na parcela em Sardoura."
+          }
+        }
+      }
+    },
+    {
+      "indice": 7,
+      "grupo": "Citrinos",
+      "intervencao": {
+        "meses": [
+          4,
+          5
+        ],
+        "tipo": "monitorizacao",
+        "texto": "Mineira: veja galerias nas folhas novas. Cochonilha: procure escamas nas folhas e ramos, melada e auxiliares; elimine focos pequenos quando possível.",
+        "revisao": {
+          "estado": "parcial",
+          "data_revisao": "2026-12-22",
+          "alcance": {
+            "verificado": [
+              "texto"
+            ],
+            "por_rever": [
+              "meses"
+            ]
+          },
+          "fontes": [
+            {
+              "titulo": "UC IPM — Citrus Leafminer",
+              "url": "https://ipm.ucanr.edu/agriculture/citrus/citrus-leafminer/",
+              "seccao": "Identification and Monitoring: galerias nas folhas tenras; árvores jovens e novas rebentações",
+              "consultado": "2026-12-22",
+              "sustenta": [
+                "texto"
+              ]
+            },
+            {
+              "titulo": "RHS — Soft scale",
+              "url": "https://www.rhs.org.uk/biodiversity/soft-scale",
+              "seccao": "Symptoms; Management: escamas em folhas e caules, melada e predadores",
+              "consultado": "2026-12-22",
+              "sustenta": [
+                "texto"
+              ]
+            }
+          ],
+          "nota": "A fonte sustenta os sinais e os cuidados referidos, não prova incidência local nem todos os meses em Sardoura.",
+          "adaptacao_local": {
+            "estado": "provisoria",
+            "nota": "Confirmar a ocorrência e o momento na parcela em Sardoura."
+          }
+        }
+      }
+    },
+    {
+      "indice": 7,
+      "grupo": "Citrinos",
+      "intervencao": {
+        "meses": [
+          6
+        ],
+        "tipo": "monitorizacao",
+        "texto": "Cochonilha: observe folhas e ramos, especialmente o verso das folhas; procure escamas, melada e auxiliares. Evite intervir por rotina.",
+        "revisao": {
+          "estado": "parcial",
+          "data_revisao": "2026-12-22",
+          "alcance": {
+            "verificado": [
+              "texto"
+            ],
+            "por_rever": [
+              "meses"
+            ]
+          },
+          "fontes": [
+            {
+              "titulo": "RHS — Soft scale",
+              "url": "https://www.rhs.org.uk/biodiversity/soft-scale",
+              "seccao": "Symptoms; Management: escamas em folhas e caules, melada e predadores",
+              "consultado": "2026-12-22",
+              "sustenta": [
+                "texto"
+              ]
+            }
+          ],
+          "nota": "A fonte sustenta os sinais e os cuidados referidos, não prova incidência local nem todos os meses em Sardoura.",
+          "adaptacao_local": {
+            "estado": "provisoria",
+            "nota": "Confirmar a ocorrência e o momento na parcela em Sardoura."
+          }
+        }
+      }
+    },
+    {
+      "indice": 7,
+      "grupo": "Citrinos",
+      "intervencao": {
+        "meses": [
+          7,
+          8,
+          9
+        ],
+        "tipo": "monitorizacao",
+        "texto": "Afídeos: procure colónias nos rebentos novos e verifique auxiliares. Cochonilha: observe escamas nas folhas e ramos; remova focos pequenos se possível.",
+        "revisao": {
+          "estado": "parcial",
+          "data_revisao": "2026-12-22",
+          "alcance": {
+            "verificado": [
+              "texto"
+            ],
+            "por_rever": [
+              "meses"
+            ]
+          },
+          "fontes": [
+            {
+              "titulo": "UC IPM — Aphids, Citrus",
+              "url": "https://ipm.ucanr.edu/agriculture/citrus/aphids/",
+              "seccao": "Damage; Management: afídeos nos rebentos jovens, auxiliares e acompanhamento",
+              "consultado": "2026-12-22",
+              "sustenta": [
+                "texto"
+              ]
+            },
+            {
+              "titulo": "RHS — Soft scale",
+              "url": "https://www.rhs.org.uk/biodiversity/soft-scale",
+              "seccao": "Symptoms; Management: escamas em folhas e caules, melada e predadores",
+              "consultado": "2026-12-22",
+              "sustenta": [
+                "texto"
+              ]
+            }
+          ],
+          "nota": "A fonte sustenta os sinais e os cuidados referidos, não prova incidência local nem todos os meses em Sardoura.",
+          "adaptacao_local": {
+            "estado": "provisoria",
+            "nota": "Confirmar a ocorrência e o momento na parcela em Sardoura."
+          }
+        }
+      }
+    },
+    {
+      "indice": 7,
+      "grupo": "Citrinos",
+      "intervencao": {
+        "meses": [
+          10,
+          11
+        ],
+        "tipo": "monitorizacao",
+        "texto": "Mineira: procure galerias em folhas novas, se houver rebentação. Afídeos: observe rebentos tenros. Cochonilha: procure escamas e melada; preserve os auxiliares.",
+        "revisao": {
+          "estado": "parcial",
+          "data_revisao": "2026-12-22",
+          "alcance": {
+            "verificado": [
+              "texto"
+            ],
+            "por_rever": [
+              "meses"
+            ]
+          },
+          "fontes": [
+            {
+              "titulo": "UC IPM — Citrus Leafminer",
+              "url": "https://ipm.ucanr.edu/agriculture/citrus/citrus-leafminer/",
+              "seccao": "Identification and Monitoring: galerias nas folhas tenras; árvores jovens e novas rebentações",
+              "consultado": "2026-12-22",
+              "sustenta": [
+                "texto"
+              ]
+            },
+            {
+              "titulo": "UC IPM — Aphids, Citrus",
+              "url": "https://ipm.ucanr.edu/agriculture/citrus/aphids/",
+              "seccao": "Damage; Management: afídeos nos rebentos jovens, auxiliares e acompanhamento",
+              "consultado": "2026-12-22",
+              "sustenta": [
+                "texto"
+              ]
+            },
+            {
+              "titulo": "RHS — Soft scale",
+              "url": "https://www.rhs.org.uk/biodiversity/soft-scale",
+              "seccao": "Symptoms; Management: escamas em folhas e caules, melada e predadores",
+              "consultado": "2026-12-22",
+              "sustenta": [
+                "texto"
+              ]
+            }
+          ],
+          "nota": "A fonte sustenta os sinais e os cuidados referidos, não prova incidência local nem todos os meses em Sardoura.",
+          "adaptacao_local": {
+            "estado": "provisoria",
+            "nota": "Confirmar a ocorrência e o momento na parcela em Sardoura."
+          }
+        }
+      }
+    },
+    {
+      "indice": 8,
+      "grupo": "Castanheiro",
+      "intervencao": {
+        "meses": [
+          4,
+          5,
+          6
+        ],
+        "tipo": "monitorizacao",
+        "texto": "Tinta: observe declínio, amarelecimento e sinais suspeitos no colo, sobretudo em solos húmidos. Cancro: procure lesões e ramos secos; limpe as ferramentas antes de passar a árvores sãs.",
+        "revisao": {
+          "estado": "parcial",
+          "data_revisao": "2026-12-22",
+          "alcance": {
+            "verificado": [
+              "texto"
+            ],
+            "por_rever": [
+              "meses"
+            ]
+          },
+          "fontes": [
+            {
+              "titulo": "Florestas.pt — Pragas e doenças na floresta portuguesa: o que são e como atuam os seus agentes?",
+              "url": "https://florestas.pt/conhecer/pragas-e-doencas-na-floresta-portuguesa-o-que-sao-e-como-atuam-os-seus-agentes/",
+              "seccao": "Doenças das árvores: doença da tinta de castanheiros e carvalhos",
+              "consultado": "2026-12-22",
+              "sustenta": [
+                "texto"
+              ]
+            },
+            {
+              "titulo": "INIAV — Cancro do Castanheiro: Cryphonectria parasitica",
+              "url": "https://www.iniav.pt/images/publicacoes/2021/Cancro_do_Castanheiro__folheto_tecnico.pdf",
+              "seccao": "Sinais e sintomas; Disseminação; Controlo: cancro em tronco e ramos, higiene das ferramentas",
+              "consultado": "2026-12-22",
+              "sustenta": [
+                "texto"
+              ]
+            }
+          ],
+          "nota": "A fonte sustenta os sinais e os cuidados referidos, não prova incidência local nem todos os meses em Sardoura.",
+          "adaptacao_local": {
+            "estado": "provisoria",
+            "nota": "Confirmar a ocorrência e o momento na parcela em Sardoura."
+          }
+        }
+      }
+    },
+    {
+      "indice": 2,
+      "grupo": "Ameixeira e damasqueiro",
+      "intervencao": {
+        "meses": [
+          7,
+          8
+        ],
+        "tipo": "monitorizacao",
+        "texto": "Moniliose: vigie flores murchas e frutos castanhos ou mumificados; retire frutos afetados. Afídeos: veja colónias e folhas enroladas nos rebentos, se existirem.",
+        "revisao": {
+          "estado": "parcial",
+          "data_revisao": "2026-12-22",
+          "alcance": {
+            "verificado": [
+              "texto"
+            ],
+            "por_rever": [
+              "meses"
+            ]
+          },
+          "fontes": [
+            {
+              "titulo": "RHS — Brown rot",
+              "url": "https://www.rhs.org.uk/disease/brown-rot",
+              "seccao": "Symptoms; Non chemical control: mumificação e remoção de frutos",
+              "consultado": "2026-12-22",
+              "sustenta": [
+                "texto"
+              ]
+            }
+          ],
+          "nota": "A fonte sustenta os sinais e os cuidados referidos, não prova incidência local nem todos os meses em Sardoura.",
+          "adaptacao_local": {
+            "estado": "provisoria",
+            "nota": "Confirmar a ocorrência e o momento na parcela em Sardoura."
+          }
+        }
+      }
+    },
+    {
+      "indice": 2,
+      "grupo": "Ameixeira e damasqueiro",
+      "intervencao": {
+        "meses": [
+          5,
+          6
+        ],
+        "tipo": "monitorizacao",
+        "texto": "Moniliose: procure flores e rebentos murchos e, quando houver fruto, manchas de podridão castanha e frutos mumificados. Retire o material afetado.",
+        "revisao": {
+          "estado": "parcial",
+          "data_revisao": "2026-12-22",
+          "alcance": {
+            "verificado": [
+              "texto"
+            ],
+            "por_rever": [
+              "meses"
+            ]
+          },
+          "fontes": [
+            {
+              "titulo": "RHS — Brown rot",
+              "url": "https://www.rhs.org.uk/disease/brown-rot",
+              "seccao": "Symptoms; Non chemical control: mumificação e remoção de frutos",
+              "consultado": "2026-12-22",
+              "sustenta": [
+                "texto"
+              ]
+            }
+          ],
+          "nota": "A fonte sustenta os sinais e os cuidados referidos, não prova incidência local nem todos os meses em Sardoura.",
+          "adaptacao_local": {
+            "estado": "provisoria",
+            "nota": "Confirmar a ocorrência e o momento na parcela em Sardoura."
+          }
+        }
+      }
+    },
+    {
+      "indice": 9,
+      "grupo": "Nogueira",
+      "intervencao": {
+        "meses": [
+          7,
+          8,
+          9
+        ],
+        "tipo": "monitorizacao",
+        "texto": "Bacteriose: procure pequenas manchas angulosas castanhas nas folhas e lesões nos frutos. Antracnose: veja manchas que se alargam após chuva; retire folhas e frutos afetados.",
+        "revisao": {
+          "estado": "parcial",
+          "data_revisao": "2026-12-22",
+          "alcance": {
+            "verificado": [
+              "texto"
+            ],
+            "por_rever": [
+              "meses"
+            ]
+          },
+          "fontes": [
+            {
+              "titulo": "RHS — Walnut leaf blotch",
+              "url": "https://www.rhs.org.uk/disease/walnut-leaf-blotch",
+              "seccao": "Symptoms; Other symptoms on walnut leaves; Non-chemical control: antracnose e bacteriose",
+              "consultado": "2026-12-22",
+              "sustenta": [
+                "texto"
+              ]
+            }
+          ],
+          "nota": "A fonte sustenta os sinais e os cuidados referidos, não prova incidência local nem todos os meses em Sardoura.",
+          "adaptacao_local": {
+            "estado": "provisoria",
+            "nota": "Confirmar a ocorrência e o momento na parcela em Sardoura."
+          }
+        }
+      }
+    },
+    {
+      "indice": 11,
+      "grupo": "Feijoa",
+      "intervencao": {
+        "meses": [
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10
+        ],
+        "tipo": "monitorizacao",
+        "texto": "Cochonilha: veja escamas em folhas e ramos, sobretudo no verso. Manchas foliares: observe forma e evolução; podem ter várias causas. Limpe focos ligeiros e peça diagnóstico se agravarem.",
+        "revisao": {
+          "estado": "provisorio",
+          "data_revisao": "2026-12-22",
+          "alcance": {
+            "verificado": [
+              "texto"
+            ],
+            "por_rever": [
+              "meses"
+            ]
+          },
+          "fontes": [
+            {
+              "titulo": "Tharfield Nursery — Feijoa",
+              "url": "https://tharfield.co.nz/crop.php?fruitid=19_Feijoa",
+              "seccao": "Pests and diseases: scale insects e outras pragas de feijoa",
+              "consultado": "2026-12-22",
+              "sustenta": [
+                "texto"
+              ]
+            },
+            {
+              "titulo": "Tui Garden — What causes the spots on my feijoa trees?",
+              "url": "https://tuigarden.co.nz/garden-questions/what-causes-the-spots-on-my-feijoa-trees/",
+              "seccao": "Resposta técnica: manchas foliares podem ter mais do que uma causa; observar cochonilhas",
+              "consultado": "2026-12-22",
+              "sustenta": [
+                "texto"
+              ]
+            },
+            {
+              "titulo": "Agronomy — Multifunctional Role of Acca sellowiana from Farm Management to Postharvest Life: A Review",
+              "url": "https://www.mdpi.com/2073-4395/12/8/1802",
+              "seccao": "Secção sobre pragas: cochonilhas e outras pragas documentadas para a feijoa",
+              "consultado": "2026-12-22",
+              "sustenta": [
+                "texto"
+              ]
+            }
+          ],
+          "nota": "Cochonilhas documentadas para feijoa; manchas foliares com possíveis causas distintas. Diagnóstico e época locais não confirmados.",
+          "adaptacao_local": {
+            "estado": "provisoria",
+            "nota": "Confirmar a ocorrência e o momento na parcela em Sardoura."
+          }
+        }
+      }
+    },
+    {
+      "indice": 25,
+      "grupo": "Fava, ervilha e feijão",
+      "intervencao": {
+        "meses": [
+          3,
+          4,
+          5
+        ],
+        "tipo": "monitorizacao",
+        "texto": "Ferrugem: na fava e ervilha, procure pústulas castanhas nas folhas; no feijão, o agente é diferente. Observe após períodos húmidos e retire folhas muito afetadas sem espalhar restos.",
+        "revisao": {
+          "estado": "parcial",
+          "data_revisao": "2026-12-22",
+          "alcance": {
+            "verificado": [
+              "texto"
+            ],
+            "por_rever": [
+              "meses"
+            ]
+          },
+          "fontes": [
+            {
+              "titulo": "RHS — Broad bean rust",
+              "url": "https://www.rhs.org.uk/disease/broad-bean-rust",
+              "seccao": "Quick facts; Symptoms; Biology: ferrugem de fava e de algumas leguminosas",
+              "consultado": "2026-12-22",
+              "sustenta": [
+                "texto"
+              ]
+            },
+            {
+              "titulo": "RHS — Runner and French bean rust",
+              "url": "https://www.rhs.org.uk/disease/runner-and-french-bean-rust",
+              "seccao": "Biology: Uromyces appendiculatus em Phaseolus, distinto da ferrugem da fava",
+              "consultado": "2026-12-22",
+              "sustenta": [
+                "texto"
+              ]
+            }
+          ],
+          "nota": "A fonte sustenta os sinais e os cuidados referidos, não prova incidência local nem todos os meses em Sardoura.",
+          "adaptacao_local": {
+            "estado": "provisoria",
+            "nota": "Confirmar a ocorrência e o momento na parcela em Sardoura."
+          }
+        }
+      }
+    },
+    {
+      "indice": 33,
+      "grupo": "Sobreiro",
+      "intervencao": {
+        "meses": [
+          4,
+          5,
+          6,
+          7,
+          8,
+          9
+        ],
+        "tipo": "monitorizacao",
+        "texto": "Phytophthora: vigie folhas a amarelecer ou secar, copa rala e declínio do sobreiro; os sinais não confirmam a causa. Evite encharcar e limpe terra de botas e ferramentas antes de mudar de parcela.",
+        "revisao": {
+          "estado": "parcial",
+          "data_revisao": "2026-12-22",
+          "alcance": {
+            "verificado": [
+              "texto"
+            ],
+            "por_rever": [
+              "meses"
+            ]
+          },
+          "fontes": [
+            {
+              "titulo": "Florestas.pt — Quais as principais pragas e doenças do sobreiro?",
+              "url": "https://florestas.pt/saiba-mais/quais-as-principais-pragas-e-doencas-do-sobreiro/",
+              "seccao": "Doenças do sobreiro: Phytophthora cinnamomi, deterioração de raízes e declínio",
+              "consultado": "2026-12-22",
+              "sustenta": [
+                "texto"
+              ]
+            },
+            {
+              "titulo": "Forest Research — Phytophthora manual — 3. Biosecurity measures",
+              "url": "https://www.forestresearch.gov.uk/tools-and-resources/pests-and-diseases/database/ramorum-disease-phytophthora-ramorum/phytophthora-manual-3-biosecurity-measures",
+              "seccao": "Best practice: limpar terra e restos vegetais de botas, ferramentas e equipamentos",
+              "consultado": "2026-12-22",
+              "sustenta": [
+                "texto"
+              ]
+            }
+          ],
+          "nota": "A fonte sustenta os sinais e os cuidados referidos, não prova incidência local nem todos os meses em Sardoura.",
+          "adaptacao_local": {
+            "estado": "provisoria",
+            "nota": "Confirmar a ocorrência e o momento na parcela em Sardoura."
+          }
+        }
+      }
+    },
+    {
+      "indice": 34,
+      "grupo": "Amieiro",
+      "intervencao": {
+        "meses": [
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10
+        ],
+        "tipo": "monitorizacao",
+        "texto": "Phytophthora: observe escorrências escuras no tronco, copa rala e ramos secos, sobretudo junto à água. Não transporte lama; limpe terra de botas e ferramentas antes de passar a outro local.",
+        "revisao": {
+          "estado": "parcial",
+          "data_revisao": "2026-12-22",
+          "alcance": {
+            "verificado": [
+              "texto"
+            ],
+            "por_rever": [
+              "meses"
+            ]
+          },
+          "fontes": [
+            {
+              "titulo": "Forest Research — Phytophthora disease of alder (Phytophthora alni)",
+              "url": "https://www.forestresearch.gov.uk/tools-and-resources/pests-and-diseases/database/phytophthora-disease-of-alder-phytophthora-alni",
+              "seccao": "Susceptible species; Symptoms; Spread: Phytophthora em Alnus glutinosa",
+              "consultado": "2026-12-22",
+              "sustenta": [
+                "texto"
+              ]
+            },
+            {
+              "titulo": "Forest Research — Phytophthora manual — 3. Biosecurity measures",
+              "url": "https://www.forestresearch.gov.uk/tools-and-resources/pests-and-diseases/database/ramorum-disease-phytophthora-ramorum/phytophthora-manual-3-biosecurity-measures",
+              "seccao": "Best practice: limpar terra e restos vegetais de botas, ferramentas e equipamentos",
+              "consultado": "2026-12-22",
+              "sustenta": [
+                "texto"
+              ]
+            }
+          ],
+          "nota": "A fonte sustenta os sinais e os cuidados referidos, não prova incidência local nem todos os meses em Sardoura.",
+          "adaptacao_local": {
+            "estado": "provisoria",
+            "nota": "Confirmar a ocorrência e o momento na parcela em Sardoura."
+          }
+        }
+      }
+    }
+  ]
+}
