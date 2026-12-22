@@ -10,7 +10,7 @@ const expected=make(old);assert.equal(sha(expected),m.output_sha256);
 if(process.argv.includes('--aplicar')){assert.equal(got,m.base_sha256);fs.writeFileSync('plantas.json',expected);}
 if(process.argv.includes('--verificar'))assert.equal(got,m.output_sha256);
 let cache;if(got===m.base_sha256||got===m.output_sha256)cache=fs.readFileSync('sw.js','utf8');
-else{const commits=cp.execFileSync('git',['log','--all','--format=%H','--','sw.js'],{encoding:'utf8',maxBuffer:10000000}).trim().split('\n');cache=commits.map(c=>show(c,'sw.js')).find(t=>/const C=["']agenda-v136["']/.test(t));}
+else cache=show('6102d1c','sw.js');
 assert(cache&&/const C=["']agenda-v136["']/.test(cache));
 const prev=JSON.parse(old),next=JSON.parse(expected),before=new Map(prev.plantas.map(p=>[p.id,p]));
 assert.equal(m.alteracoes.length,12);assert.deepEqual(m.meses_alterados,[]);assert.deepEqual(m.estados_alterados,[]);

@@ -1,0 +1,163 @@
+{
+  "versao": 137,
+  "base": "6102d1c",
+  "cache": "agenda-v137",
+  "base_sha256": "5ce89ae4e92947677a4475e648b5c7b4e37ff7ec5e336c91c86514ef54f79d17",
+  "output_sha256": "408713d0e0bf33829d1878d6fb2507fbf2f2e99cff2977f6608a7ad17a9df686",
+  "treat_sha256": "e1ab65bd29a836efb38308c93088f4ca623ec7d389eef9fad677efe478009ec2",
+  "alteracoes": [
+    {
+      "id": "macieira",
+      "campo": "propagacao.sementeira.nota",
+      "anterior": "Sementes não conservam a variedade; servem para porta-enxertos. No outono, semeie ao ar livre. Para semear na primavera, faça a estratificação no inverno: meio húmido a 2–4 °C durante 60–90 dias (varia com o lote). Na primavera, use sementes já estratificadas. Confirme sanidade e compatibilidade na enxertia.",
+      "nova": "Sementes para obter porta-enxertos. No outono, semeie ao ar livre. Para semear na primavera, faça a estratificação no inverno: meio húmido a 2–4 °C durante 60–90 dias (varia com o lote). Na primavera, use sementes já estratificadas. Confirme sanidade e compatibilidade na enxertia."
+    },
+    {
+      "id": "pereira",
+      "campo": "propagacao.sementeira.nota",
+      "anterior": "Sementes não conservam a variedade; servem para porta-enxertos. No outono, semeie ao ar livre. Para semear na primavera, faça a estratificação no inverno: meio húmido a 2–4 °C durante 60–90 dias (varia com o lote). Na primavera, use sementes já estratificadas. Confirme sanidade e compatibilidade na enxertia.",
+      "nova": "Sementes para obter porta-enxertos. No outono, semeie ao ar livre. Para semear na primavera, faça a estratificação no inverno: meio húmido a 2–4 °C durante 60–90 dias (varia com o lote). Na primavera, use sementes já estratificadas. Confirme sanidade e compatibilidade na enxertia."
+    },
+    {
+      "id": "cerejeira",
+      "campo": "propagacao.sementeira.nota",
+      "anterior": "Sementes não conservam a variedade; servem para porta-enxertos. No outono, semeie ao ar livre. Para semear na primavera, faça a estratificação no inverno: meio húmido a 2–4 °C durante 90–120 dias (varia com o lote). Na primavera, use sementes já estratificadas. Confirme sanidade e compatibilidade na enxertia.",
+      "nova": "Sementes para obter porta-enxertos. No outono, semeie ao ar livre. Para semear na primavera, faça a estratificação no inverno: meio húmido a 2–4 °C durante 90–120 dias (varia com o lote). Na primavera, use sementes já estratificadas. Confirme sanidade e compatibilidade na enxertia."
+    },
+    {
+      "id": "ameixeira",
+      "campo": "propagacao.sementeira.nota",
+      "anterior": "Sementes não conservam a variedade; servem para porta-enxertos. No outono, semeie ao ar livre. Para semear na primavera, faça a estratificação no inverno: meio húmido a 2–4 °C durante 90–120 dias (varia com o lote). Na primavera, use sementes já estratificadas. Confirme sanidade e compatibilidade na enxertia.",
+      "nova": "Sementes para obter porta-enxertos. No outono, semeie ao ar livre. Para semear na primavera, faça a estratificação no inverno: meio húmido a 2–4 °C durante 90–120 dias (varia com o lote). Na primavera, use sementes já estratificadas. Confirme sanidade e compatibilidade na enxertia."
+    },
+    {
+      "id": "pessegueiro",
+      "campo": "propagacao.sementeira.nota",
+      "anterior": "Sementes não conservam a variedade; servem para porta-enxertos. No outono, semeie ao ar livre. Para semear na primavera, faça a estratificação no inverno: meio húmido a 2–4 °C durante 90–120 dias (varia com o lote). Na primavera, use sementes já estratificadas. Confirme sanidade e compatibilidade na enxertia.",
+      "nova": "Sementes para obter porta-enxertos. No outono, semeie ao ar livre. Para semear na primavera, faça a estratificação no inverno: meio húmido a 2–4 °C durante 90–120 dias (varia com o lote). Na primavera, use sementes já estratificadas. Confirme sanidade e compatibilidade na enxertia."
+    },
+    {
+      "id": "nectarina",
+      "campo": "propagacao.sementeira.nota",
+      "anterior": "Sementes não conservam a variedade; servem para porta-enxertos. No outono, semeie ao ar livre. Para semear na primavera, faça a estratificação no inverno: meio húmido a 2–4 °C durante 90–120 dias (varia com o lote). Na primavera, use sementes já estratificadas. Confirme sanidade e compatibilidade na enxertia.",
+      "nova": "Sementes para obter porta-enxertos. No outono, semeie ao ar livre. Para semear na primavera, faça a estratificação no inverno: meio húmido a 2–4 °C durante 90–120 dias (varia com o lote). Na primavera, use sementes já estratificadas. Confirme sanidade e compatibilidade na enxertia."
+    },
+    {
+      "id": "damasqueiro",
+      "campo": "propagacao.sementeira.nota",
+      "anterior": "Sementes não conservam a variedade; servem para porta-enxertos. No outono, semeie ao ar livre. Para semear na primavera, faça a estratificação no inverno: meio húmido a 2–4 °C durante 30 dias (varia com o lote). Na primavera, use sementes já estratificadas. Confirme sanidade e compatibilidade na enxertia.",
+      "nova": "Sementes para obter porta-enxertos. No outono, semeie ao ar livre. Para semear na primavera, faça a estratificação no inverno: meio húmido a 2–4 °C durante 30 dias (varia com o lote). Na primavera, use sementes já estratificadas. Confirme sanidade e compatibilidade na enxertia."
+    },
+    {
+      "id": "amendoeira",
+      "campo": "propagacao.sementeira.nota",
+      "anterior": "Sementes não conservam a variedade; servem para porta-enxertos. No outono, semeie ao ar livre. Para semear na primavera, faça a estratificação no inverno: meio húmido a 2–4 °C durante 30 dias (varia com o lote). Na primavera, use sementes já estratificadas. Confirme sanidade e compatibilidade na enxertia.",
+      "nova": "Sementes para obter porta-enxertos. No outono, semeie ao ar livre. Para semear na primavera, faça a estratificação no inverno: meio húmido a 2–4 °C durante 30 dias (varia com o lote). Na primavera, use sementes já estratificadas. Confirme sanidade e compatibilidade na enxertia."
+    },
+    {
+      "id": "aveleira",
+      "campo": "propagacao.sementeira.nota",
+      "anterior": "Recolher avelãs maduras e sãs; a semente pode precisar de estratificação fria para germinar. Sementeira não reproduz fielmente a variedade.",
+      "nova": "Recolher avelãs maduras e sãs; a semente pode precisar de estratificação fria para germinar."
+    },
+    {
+      "id": "nespereira",
+      "campo": "propagacao.sementeira.nota",
+      "anterior": "Retirar as sementes de frutos maduros e semear de imediato; não deixar secar ou guardar durante meses. As plantas de semente podem diferir da variedade-mãe.",
+      "nova": "Retirar as sementes de frutos maduros e semear de imediato; não deixar secar ou guardar durante meses."
+    },
+    {
+      "id": "castanheiro_india",
+      "campo": "propagacao.sementeira.nota",
+      "anterior": "Para obter a espécie comum, prefira a semente. Semeie logo após a queda; não deixe as sementes secar. Não conserva uma cultivar selecionada.",
+      "nova": "Para obter a espécie comum, prefira a semente. Semeie logo após a queda; não deixe as sementes secar."
+    },
+    {
+      "id": "magnolia_acuminata",
+      "campo": "nota_variedade",
+      "anterior": "Para conservar uma cultivar ou um híbrido, use propagação vegetativa, como a enxertia.",
+      "nova": "A propagação vegetativa, como a enxertia, permite conservar cultivares ou híbridos identificados."
+    },
+    {
+      "id": "cipreste_macrocarpa",
+      "campo": "nota_variedade",
+      "anterior": "Para conservar uma cultivar como «Goldcrest», use estacas. As plantas de semente podem variar.",
+      "nova": "A cultivar «Goldcrest» pode ser multiplicada por estacas; plantas obtidas de semente podem variar."
+    },
+    {
+      "id": "videira",
+      "campo": "propagacao.enxertia.nota",
+      "anterior": "Vinhos Verdes: 101-14 para Loureiro se adequado; 1103 P/110 R para solos secos. Escolha pela casta, solo, vigor e filoxera; confirme sanidade e afinidade. Problemas do 1103 P com Tempranillo não provam o mesmo no Vinhão.",
+      "nova": "Vinhos Verdes: 101-14 para Loureiro se adequado; 1103 P/110 R para solos secos. Escolha pela casta e vigor; confirme sanidade e afinidade. Problemas do 1103 P com Tempranillo não provam o mesmo no Vinhão."
+    },
+    {
+      "id": "uva_mesa",
+      "campo": "propagacao.enxertia.nota",
+      "anterior": "Escolha material são e porta-enxerto compatível com a variedade, solo e água. 101-14 é opção para solos frescos; 1103 P/110 R para locais mais secos. Confirme a afinidade e a proteção contra filoxera.",
+      "nova": "Escolha material são e porta-enxerto compatível com a variedade, solo e água. 101-14 é opção para solos frescos; 1103 P/110 R para locais mais secos. Confirme a afinidade."
+    },
+    {
+      "id": "laranjeira",
+      "campo": "nota_variedade",
+      "anterior": "Algumas variedades dão plântulas geneticamente iguais à planta-mãe a partir de embriões nucelares, mas também podem surgir plântulas de origem sexual. Para conservar a variedade e beneficiar de um porta-enxerto adequado, use material são para enxertar.",
+      "nova": "Algumas sementes dão plântulas iguais à planta-mãe (embriões nucelares); outras são de origem sexual. Ao enxertar, use material são e um porta-enxerto adequado."
+    },
+    {
+      "id": "limoeiro",
+      "campo": "nota_variedade",
+      "anterior": "Algumas variedades dão plântulas geneticamente iguais à planta-mãe a partir de embriões nucelares, mas também podem surgir plântulas de origem sexual. Para conservar a variedade e beneficiar de um porta-enxerto adequado, use material são para enxertar.",
+      "nova": "Algumas sementes dão plântulas iguais à planta-mãe (embriões nucelares); outras são de origem sexual. Ao enxertar, use material são e um porta-enxerto adequado."
+    },
+    {
+      "id": "tangerineira",
+      "campo": "nota_variedade",
+      "anterior": "Algumas variedades dão plântulas geneticamente iguais à planta-mãe a partir de embriões nucelares, mas também podem surgir plântulas de origem sexual. Para conservar a variedade e beneficiar de um porta-enxerto adequado, use material são para enxertar.",
+      "nova": "Algumas sementes dão plântulas iguais à planta-mãe (embriões nucelares); outras são de origem sexual. Ao enxertar, use material são e um porta-enxerto adequado."
+    },
+    {
+      "id": "macieira",
+      "campo": "propagacao.enxertia.nota",
+      "anterior": "Para manter a cultivar, enxerte garfo/gomo identificado em porta-enxerto de macieira compatível, escolhido pelo vigor e adaptação ao solo. Não assuma compatibilidade com pereira.",
+      "nova": "Enxerte garfo/gomo identificado em porta-enxerto de macieira compatível, escolhido pelo vigor e adaptação ao solo. Não assuma compatibilidade com pereira."
+    },
+    {
+      "id": "cerejeira",
+      "campo": "propagacao.enxertia.nota",
+      "anterior": "Propagar a cultivar por enxertia ou borbulhia em porta-enxerto compatível de cerejeira; não assumir compatibilidade com outras fruteiras de caroço.",
+      "nova": "Use enxertia ou borbulhia em porta-enxerto compatível de cerejeira; não assumir compatibilidade com outras fruteiras de caroço."
+    },
+    {
+      "id": "glicinia",
+      "campo": "propagacao.enxertia.nota",
+      "anterior": "Para conservar cultivares de glicínia-da-china, enxertia de fenda sobre raiz em viveiro. Em casa, prefira mergulhia.",
+      "nova": "Para cultivares de glicínia-da-china, enxertia de fenda sobre raiz em viveiro. Em casa, prefira mergulhia."
+    },
+    {
+      "id": "marmeleiro_japao",
+      "campo": "nota_variedade",
+      "anterior": "Chaenomeles spp. abrange espécies e híbridos de jardim; confirme a identificação e a cultivar. A semente não garante as características da planta-mãe. Para conservar a cultivar, use estacas ou mergulhia de ramo identificado; rebentos da raiz só de plantas não enxertadas.",
+      "nova": "Chaenomeles spp. abrange espécies e híbridos de jardim; confirme a identificação e a cultivar. Para conservar a cultivar, use estacas ou mergulhia de ramo identificado; rebentos da raiz só de plantas não enxertadas."
+    },
+    {
+      "id": "laranjeira",
+      "campo": "propagacao.alporquia.nota",
+      "anterior": "A Texas A&M inclui citrinos entre as árvores que podem ser propagadas por alporquia aérea. Confirmar raízes antes de separar; não conserva o porta-enxerto.",
+      "nova": "A alporquia aérea é possível em citrinos. Confirmar raízes antes de separar; não conserva o porta-enxerto."
+    },
+    {
+      "id": "macieira",
+      "campo": "propagacao.alporquia.nota",
+      "anterior": "A Texas A&M descreve alporquia aérea em macieiras. A muda mantém a copa, mas não o porta-enxerto; confirmar raízes antes de separar.",
+      "nova": "A alporquia aérea pode ser usada em macieiras. A muda mantém a copa, mas não o porta-enxerto; confirmar raízes antes de separar."
+    },
+    {
+      "id": "pereira",
+      "campo": "propagacao.alporquia.nota",
+      "anterior": "A Texas A&M descreve alporquia aérea em pereiras. A nova planta fica nas próprias raízes, sem os efeitos do porta-enxerto original.",
+      "nova": "A alporquia aérea pode ser usada em pereiras. A nova planta fica nas próprias raízes, sem os efeitos do porta-enxerto original."
+    }
+  ],
+  "meses_alterados": [],
+  "estados_alterados": [],
+  "observacao": "Alterar apenas duplicações entre nota geral, nota_variedade e frases automáticas. Nenhuma alteração de calendário, estado ou index.html."
+}
