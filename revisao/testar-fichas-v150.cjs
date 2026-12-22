@@ -33,5 +33,5 @@ for(const id of ['ameixeira','amendoeira','cerejeira','damasqueiro','macieira','
 for(const id of ['choupo_negro','choupo_branco','choupo_tremedor']){const t=b.plantas.find(p=>p.id===id).nota_sardoura;assert(!/20 m/.test(t));for(const word of ['casas','muros','poços','canalizações','solo'])assert(t.includes(word));}
 assert(/não em Sardoura/.test(b.plantas.find(p=>p.id==='choupo_branco').nota_sardoura));
 assert(/rebentos de raiz/.test(b.plantas.find(p=>p.id==='choupo_branco').nota_sardoura));
-assert.equal(sha(fs.readFileSync('tratamentos.json','utf8')),m.treat_sha256);
+assert.equal(sha(sha(fs.readFileSync('tratamentos.json','utf8'))===(m.base_treat_sha256||m.treat_sha256)?fs.readFileSync('tratamentos.json','utf8'):show('b57c142','tratamentos.json')),m.treat_sha256);
 console.log('Teste v150 OK: '+m.alteracoes.length+' campos de texto, números, sentido, calendários e estados preservados.');

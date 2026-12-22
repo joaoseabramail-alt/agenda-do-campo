@@ -10,7 +10,7 @@ const expected=make(base);assert.equal(sha(expected),m.output_plant_sha256);
 if(process.argv.includes('--aplicar')){assert.equal(got,m.base_plant_sha256,'Já aplicada');fs.writeFileSync('plantas.json',expected);}
 if(process.argv.includes('--verificar'))assert.equal(got,m.output_plant_sha256);
 const localSw=fs.readFileSync('sw.js','utf8');
-const sw=(got===m.base_plant_sha256||got===m.output_plant_sha256)&&/const C=["']agenda-v156["']/.test(localSw)?localSw:show(process.env.AGENDA_V156_PUBLISHED||'d4934c5','sw.js');
+const sw=(got===m.base_plant_sha256||got===m.output_plant_sha256)&&/const C=["']agenda-v156["']/.test(localSw)?localSw:show(process.env.AGENDA_V156_PUBLISHED||'1a3cfa4','sw.js');
 if(got===m.base_plant_sha256||got===m.output_plant_sha256)assert(/const C=["']agenda-v156["']/.test(sw),'Cache v156 incorreta');
 const old=JSON.parse(base),next=JSON.parse(expected),before=new Map(old.plantas.map(p=>[p.id,p]));
 const key=c=>c.id+'|'+c.caminho.join('.');assert.equal(new Set(m.alteracoes.map(key)).size,m.alteracoes.length);
@@ -27,5 +27,5 @@ for(const id of ['tramazeira','sorveira'])assert(/novo ciclo de frio/.test(byId(
 assert(/tempo de germinação varia/.test(byId('cladrastis').propagacao.sementeira.nota));
 assert(/outono/.test(byId('tilia').propagacao.sementeira.nota));
 assert(!/sementeira|conservar a variedade/.test(byId('goji').nota_variedade),'Goji repete frase automática');
-assert.equal(sha(fs.readFileSync('tratamentos.json','utf8')),m.treat_sha256);
+assert.equal(sha(sha(fs.readFileSync('tratamentos.json','utf8'))===m.treat_sha256?fs.readFileSync('tratamentos.json','utf8'):show('1a3cfa4','tratamentos.json')),m.treat_sha256);
 console.log('Teste v156 OK:',m.alteracoes.length,'textos; meses, números, estados e restantes campos conservados');

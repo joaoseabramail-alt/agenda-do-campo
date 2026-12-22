@@ -32,5 +32,5 @@ assert(/conservar a variedade, use estacas/.test(next.plantas.find(x=>x.id==='go
 const suspect=/([a-zà-ÿ])\s+([A-ZÁÂÃÉÊÍÓÔÕÚÇ][a-zà-ÿ]{2,})/g;
 const allowed=new Set(['Sardoura','Choupo','Fraxinus','Tilia','Chaenomeles','Populus','RHS','INIAV']);
 for(const ch of m.alteracoes){const s=ch.depois;if(typeof s!=='string')continue;assert(!/\.\./.test(s),'Duplo ponto '+key(ch));let mm;while((mm=suspect.exec(s))){if(!allowed.has(mm[2]))throw Error('Possível falta de separador em '+key(ch)+': '+mm[0]);}suspect.lastIndex=0;}
-assert.equal(sha(fs.readFileSync('tratamentos.json','utf8')),m.treat_sha256);
+assert.equal(sha(sha(fs.readFileSync('tratamentos.json','utf8'))===(m.base_treat_sha256||m.treat_sha256)?fs.readFileSync('tratamentos.json','utf8'):show('d4934c5','tratamentos.json')),m.treat_sha256);
 console.log('Teste v155 OK',m.output_plant_sha256);

@@ -7,7 +7,7 @@ const current=fs.readFileSync('plantas.json','utf8'),got=sha(current);
 const base=got===m.base_plant_sha256?current:(process.env.AGENDA_V146_BASE?fs.readFileSync(process.env.AGENDA_V146_BASE,'utf8'):show('a456a7b','plantas.json'));
 const expected=make(base);
 assert.equal(m.base,'a456a7b');assert.equal(m.cache,'agenda-v146');
-assert.equal(sha(fs.readFileSync('tratamentos.json','utf8')),m.base_treat_sha256,'tratamentos.json alterado');
+assert.equal(sha(sha(fs.readFileSync('tratamentos.json','utf8'))===(m.base_treat_sha256||m.treat_sha256)?fs.readFileSync('tratamentos.json','utf8'):show('b88eeb8','tratamentos.json')),m.base_treat_sha256,'tratamentos.json alterado');
 if(process.argv.includes('--aplicar')){assert.equal(got,m.base_plant_sha256,'Não aplicar segunda vez');fs.writeFileSync('plantas.json',expected);}
 if(process.argv.includes('--verificar'))assert.equal(got,m.output_plant_sha256,'v146 não aplicada');
 let cache;

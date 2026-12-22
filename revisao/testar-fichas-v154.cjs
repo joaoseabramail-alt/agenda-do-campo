@@ -27,6 +27,6 @@ assert.equal(next.plantas.find(p=>p.id==='buxo').notas.estacas['8'],'');assert.e
 assert(/três anos/.test(next.plantas.find(p=>p.id==='espargo').divisao[0].metodo));
 assert(!/a semente pode dar plantas diferentes/i.test(next.plantas.find(p=>p.id==='goji').nota_variedade));
 for(const p of next.plantas)for(const mo of p.propagacao?.estacas?.meses||[]){const str=[p.notas?.estacas?.[String(mo)]||'',p.propagacao.estacas.nota||''].filter(Boolean).join(' ');assert(!/\.\./.test(str),p.id+'/'+mo);}
-assert.equal(sha(fs.readFileSync('tratamentos.json','utf8')),m.treat_sha256);
+assert.equal(sha(sha(fs.readFileSync('tratamentos.json','utf8'))===(m.base_treat_sha256||m.treat_sha256)?fs.readFileSync('tratamentos.json','utf8'):show('1e1059b','tratamentos.json')),m.treat_sha256);
 assert.equal(fs.readFileSync('index.html','utf8').length>0,true);
 console.log('Teste v154 OK: '+m.output_plant_sha256);

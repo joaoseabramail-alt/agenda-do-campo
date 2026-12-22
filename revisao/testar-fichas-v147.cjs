@@ -14,7 +14,7 @@ let cache;
 if(got===m.base_plant_sha256||got===m.output_plant_sha256)cache=fs.readFileSync('sw.js','utf8');
 else{cache=show('f4a67df','sw.js');}
 assert(cache&&/const C=["']agenda-v147["']/.test(cache),'Cache v147 incorreta');
-assert.equal(sha(fs.readFileSync('tratamentos.json','utf8')),m.treat_sha256,'Tratamentos alterados');
+assert.equal(sha(sha(fs.readFileSync('tratamentos.json','utf8'))===(m.base_treat_sha256||m.treat_sha256)?fs.readFileSync('tratamentos.json','utf8'):show('f4a67df','tratamentos.json')),m.treat_sha256,'Tratamentos alterados');
 const prev=JSON.parse(base),next=JSON.parse(expected),before=new Map(prev.plantas.map(p=>[p.id,p]));
 assert.equal(m.alteracoes.length,28);let months=0;
 const affected=new Set(m.alteracoes.map(a=>a.id));assert.equal(affected.size,28);

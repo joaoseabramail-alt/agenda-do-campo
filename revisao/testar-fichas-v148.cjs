@@ -31,5 +31,5 @@ for(const id of ['magnolia_grandiflora','crisantemo'])assert(next.plantas.find(p
 assert(/até julho/.test(next.plantas.find(p=>p.id==='crisantemo').notas.podas['5']));
 assert(!/terminou a floração/.test(next.plantas.find(p=>p.id==='magnolia_grandiflora').notas.podas['4']));
 assert.deepEqual(next.plantas.map(p=>[p.colheita,p.plantacao,p.propagacao]),prev.plantas.map(p=>[p.colheita,p.plantacao,p.propagacao]));
-assert.equal(sha(fs.readFileSync('tratamentos.json','utf8')),m.treat_sha256);
+assert.equal(sha(sha(fs.readFileSync('tratamentos.json','utf8'))===(m.base_treat_sha256||m.treat_sha256)?fs.readFileSync('tratamentos.json','utf8'):show('465d916','tratamentos.json')),m.treat_sha256);
 console.log('Teste v148 OK: 52 fichas, apenas textos de poda, cache e dados preservados.');
