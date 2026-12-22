@@ -9,7 +9,9 @@ assert.equal(sha(base),m.base_plant_sha256);assert.equal(m.base,'1e1059b');asser
 const expected=make(base);assert.equal(sha(expected),m.output_plant_sha256);
 if(process.argv.includes('--aplicar')){assert.equal(got,m.base_plant_sha256,'Já aplicada');fs.writeFileSync('plantas.json',expected);}
 if(process.argv.includes('--verificar'))assert.equal(got,m.output_plant_sha256);
-const sw=got===m.base_plant_sha256||got===m.output_plant_sha256?fs.readFileSync('sw.js','utf8'):show(process.env.AGENDA_V155_PUBLISHED||'1e1059b','sw.js');
+const localSw=fs.readFileSync('sw.js','utf8');
+const sw=(got===m.base_plant_sha256||got===m.output_plant_sha256)&&/const C=["']agenda-v155["']/.test(localSw)?localSw:show('d4934c5','sw.js');
+assert.equal(sha(show('d4934c5','plantas.json')),m.output_plant_sha256,'OUTPUT publicado v155 divergente');
 assert(/const C=["']agenda-v155["']/.test(sw),'Cache v155 incorreta');
 const old=JSON.parse(base),next=JSON.parse(expected),before=new Map(old.plantas.map(p=>[p.id,p]));
 const numbers=s=>(s.match(/\d+/g)||[]).sort();

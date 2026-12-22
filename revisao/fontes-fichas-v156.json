@@ -1,0 +1,529 @@
+{
+  "versao": "v156",
+  "base": "d4934c5",
+  "cache": "agenda-v156",
+  "base_plant_sha256": "31177a94b2c613b9bf2a8c8d1505d50c267631ad27cfa89e5b9e99cd05d9643f",
+  "output_plant_sha256": "5c102111de864fb61019d2e756c8181c07165cf6fbb4c7d7cd2e6299e004c18f",
+  "treat_sha256": "57045e8a6a77ce59cf420616d6f0dbea40ebb2f777c1ff7ca17b2cc83858f676",
+  "alteracoes": [
+    {
+      "id": "aveleira",
+      "caminho": [
+        "propagacao",
+        "sementeira",
+        "nota"
+      ],
+      "antes": "Recolha avelãs maduras e sãs. Semeie; se não germinarem, pode ser preciso guardá-las durante um período de frio húmido para quebrar o repouso da semente.",
+      "depois": "Recolha avelãs maduras e sãs. Semeie no outono, para receberem frio húmido natural no inverno; para semear depois, mantenha-as em frio húmido antes de semear. A germinação pode tardar.",
+      "motivo": "Corrigir ordem: frio antes da sementeira de primavera",
+      "numeros": []
+    },
+    {
+      "id": "tramazeira",
+      "caminho": [
+        "propagacao",
+        "sementeira",
+        "nota"
+      ],
+      "antes": "Retire a polpa. Semeie no outono, ao ar livre, protegido de animais. Para março–abril, prepare antes: 2–4 semanas em meio quente e húmido e depois 16–30 semanas de frio húmido. Pode precisar de novo ciclo e germinar só num ano posterior.",
+      "depois": "Retire a polpa. Semeie no outono, ao ar livre, protegido de animais. Para março–abril, prepare antes: 2–4 semanas em meio quente e húmido e depois 16–30 semanas de frio húmido. Pode precisar de novo ciclo de frio e germinar só num ano posterior.",
+      "motivo": "Explicitar que a repetição é de frio",
+      "numeros": [
+        "16",
+        "2",
+        "30",
+        "4"
+      ]
+    },
+    {
+      "id": "sorveira",
+      "caminho": [
+        "propagacao",
+        "sementeira",
+        "nota"
+      ],
+      "antes": "Retire a polpa. Semeie no outono, ao ar livre, protegido de animais. Para março–abril, prepare antes: 2–4 semanas quentes e húmidas e depois 16–30 semanas de frio húmido. Pode precisar de novo ciclo e germinar só noutro ano.",
+      "depois": "Retire a polpa. Semeie no outono, ao ar livre, protegido de animais. Para março–abril, prepare antes: 2–4 semanas quentes e húmidas e depois 16–30 semanas de frio húmido. Pode precisar de novo ciclo de frio e germinar só noutro ano.",
+      "motivo": "Explicitar que a repetição é de frio",
+      "numeros": [
+        "16",
+        "2",
+        "30",
+        "4"
+      ]
+    },
+    {
+      "id": "cladrastis",
+      "caminho": [
+        "propagacao",
+        "sementeira",
+        "nota"
+      ],
+      "antes": "Deixe as sementes em água morna durante 24 horas para amolecer a casca. Prepare-as depois com 90 dias de frio húmido e semeie.",
+      "depois": "Deixe as sementes em água morna durante 24 horas para amolecer a casca. Depois mantenha-as 90 dias em areia húmida no frio e semeie. O tempo de germinação varia entre sementes.",
+      "motivo": "Repor a variabilidade da germinação",
+      "numeros": [
+        "24",
+        "90"
+      ]
+    },
+    {
+      "id": "tilia",
+      "caminho": [
+        "propagacao",
+        "sementeira",
+        "nota"
+      ],
+      "antes": "Use frutos maduros de Tilia platyphyllos. Semeie no outono ou prepare as sementes com períodos prolongados de humidade e temperatura adequadas. Podem germinar apenas muito mais tarde.",
+      "depois": "Use frutos maduros de Tilia platyphyllos. Semeie no outono em vaso protegido no exterior, para passarem pelo frio natural; a germinação pode demorar bastante.",
+      "motivo": "Fonte específica RHS permite sementeira no exterior, sem protocolo quente/frio universal",
+      "numeros": []
+    },
+    {
+      "id": "goji",
+      "caminho": [
+        "nota_variedade"
+      ],
+      "antes": "A sementeira pode dar plantas diferentes da planta-mãe. Para conservar a variedade, use estacas de uma planta-mãe sã e identificada.",
+      "depois": "Escolha uma planta-mãe sã e identificada.",
+      "motivo": "O aviso automático já explica que a semente não mantém a variedade",
+      "numeros": []
+    },
+    {
+      "id": "hibisco",
+      "caminho": [
+        "propagacao",
+        "sementeira",
+        "nota"
+      ],
+      "antes": "Deixe de molho em água 24 horas. O protocolo consultado dispensa estratificação.",
+      "depois": "Deixe as sementes de molho em água 24 horas e semeie sem preparação prévia no frio.",
+      "motivo": "Retirar referência ao protocolo, conservar 24 horas",
+      "numeros": [
+        "24"
+      ]
+    },
+    {
+      "id": "melia",
+      "caminho": [
+        "propagacao",
+        "sementeira",
+        "nota"
+      ],
+      "antes": "Semeie os caroços com luvas. O protocolo consultado dispensa tratamento prévio. Um caroço pode dar várias plântulas.",
+      "depois": "Semeie os caroços com luvas, sem preparação prévia. Um caroço pode dar várias plantas jovens.",
+      "motivo": "Retirar referência ao protocolo, conservar luvas",
+      "numeros": []
+    },
+    {
+      "id": "pitosporo",
+      "caminho": [
+        "propagacao",
+        "sementeira",
+        "nota"
+      ],
+      "antes": "Um protocolo de viveiro usa duas semanas de estratificação quente e duas de frio antes da sementeira.",
+      "depois": "Antes de semear, mantenha as sementes duas semanas em areia húmida em local quente e depois duas semanas no frio.",
+      "motivo": "Explicar a preparação sequencial, sem referência a viveiro",
+      "numeros": []
+    },
+    {
+      "id": "pistacheiro",
+      "caminho": [
+        "propagacao",
+        "sementeira",
+        "nota"
+      ],
+      "antes": "Use sementes viáveis de viveiro. Um protocolo para P. vera prevê seis semanas de frio húmido antes de passar ao calor.",
+      "depois": "Use sementes viáveis de Pistacia vera. Antes de semear, guarde-as seis semanas em areia húmida no frio e depois passe-as ao calor.",
+      "motivo": "Retirar referência a protocolo sem generalizar espécie",
+      "numeros": []
+    },
+    {
+      "id": "mirtilo",
+      "caminho": [
+        "propagacao",
+        "sementeira",
+        "nota"
+      ],
+      "antes": "Siga o protocolo do lote. Se não germinar em 3–4 semanas, o fornecedor consultado recomenda 2–4 semanas de frio.",
+      "depois": "Semeie em condições protegidas. Se não germinar em 3–4 semanas, mantenha a semente 2–4 semanas em areia húmida no frio antes de tentar novamente.",
+      "motivo": "Substituir fornecedor/lote por instrução sem mudar prazos",
+      "numeros": [
+        "2",
+        "3",
+        "4",
+        "4"
+      ]
+    },
+    {
+      "id": "groselheira",
+      "caminho": [
+        "propagacao",
+        "sementeira",
+        "nota"
+      ],
+      "antes": "Confirme o tratamento do lote. Em Ribes usam-se, por exemplo, 8–12 semanas de frio húmido antes da sementeira.",
+      "depois": "Antes de semear Ribes, mantenha as sementes 8–12 semanas em areia húmida no frio; os resultados podem variar.",
+      "motivo": "Retirar referência a lote e manter duração",
+      "numeros": [
+        "12",
+        "8"
+      ]
+    },
+    {
+      "id": "oliveira",
+      "caminho": [
+        "propagacao",
+        "sementeira",
+        "nota"
+      ],
+      "antes": "Ensaio de viveiro. A parte dura do caroço dificulta a germinação, mesmo após estratificação. Não conte com emergência uniforme.",
+      "depois": "A parte dura do caroço dificulta a germinação mesmo depois de o manter em frio húmido. Não espere que todas as sementes germinem ao mesmo tempo.",
+      "motivo": "Retirar referência ao ensaio de viveiro",
+      "numeros": []
+    },
+    {
+      "id": "cerejeira_brava",
+      "caminho": [
+        "propagacao",
+        "sementeira",
+        "nota"
+      ],
+      "antes": "Limpar o caroço de frutos maduros e semear com proteção contra roedores; a cerejeira-brava tem dormência profunda e variável, podendo precisar de alternância de fases quentes e frias e demorar um ou dois invernos a germinar. Os meses indicam sementeira, não emergência garantida.",
+      "depois": "Limpe o caroço de frutos maduros e semeie protegido de roedores. A semente pode precisar de fases quentes e frias e demorar um ou dois invernos a germinar.",
+      "motivo": "Retirar meta-referência ao calendário e manter demora",
+      "numeros": []
+    },
+    {
+      "id": "loureiro",
+      "caminho": [
+        "propagacao",
+        "sementeira",
+        "nota"
+      ],
+      "antes": "Semear sementes maduras colhidas no outono, de planta feminina frutificada. A germinação do loureiro é lenta e irregular; manter substrato drenado, sem encharcar. O calendário não assegura germinação nesse mês.",
+      "depois": "Semeie no outono sementes maduras de uma planta feminina com frutos, em terra que deixe escorrer a água, sem encharcar. A germinação pode ser lenta e irregular.",
+      "motivo": "Retirar comentário ao calendário e manter requisitos",
+      "numeros": []
+    },
+    {
+      "id": "nogueira",
+      "caminho": [
+        "propagacao",
+        "sementeira",
+        "nota"
+      ],
+      "antes": "Para obter pés de semente, por exemplo para porta-enxertos. No outono deixe o frio atuar naturalmente. Na primavera use sementes já estratificadas em meio húmido a 2–4 °C (referência de 90–120 dias, variável com o lote).",
+      "depois": "Para obter pés de semente, por exemplo para porta-enxertos, semeie no outono para aproveitarem o frio natural. Para semear na primavera, prepare antes em areia húmida a 2–4 °C durante 90–120 dias; a duração varia entre sementes.",
+      "motivo": "Imperativo e explicar frio antes de semear",
+      "numeros": [
+        "120",
+        "2",
+        "4",
+        "90"
+      ]
+    },
+    {
+      "id": "pinheiro_bravo",
+      "caminho": [
+        "propagacao",
+        "sementeira",
+        "nota"
+      ],
+      "antes": "Sementes de pinhas maduras, em alvéolos. A estratificação não é geralmente obrigatória; pode beneficiar sementes armazenadas. Plante enquanto jovem, sem deformar as raízes.",
+      "depois": "Recolha sementes de pinhas maduras e semeie em pequenos recipientes. Em geral, não precisam de frio prévio, mas sementes armazenadas podem beneficiar dele. Plante jovem, sem dobrar as raízes.",
+      "motivo": "Linguagem simples, preservando condição das raízes",
+      "numeros": []
+    },
+    {
+      "id": "diospireiro",
+      "caminho": [
+        "propagacao",
+        "sementeira",
+        "nota"
+      ],
+      "antes": "Para obter porta-enxertos de D. kaki, pode estratificar em frio húmido a 4 °C durante 30 dias.",
+      "depois": "Para obter porta-enxertos de D. kaki, mantenha as sementes em areia húmida a 4 °C durante 30 dias antes de semear.",
+      "motivo": "Explicação direta de estratificação",
+      "numeros": [
+        "30",
+        "4"
+      ]
+    },
+    {
+      "id": "roseira",
+      "caminho": [
+        "propagacao",
+        "sementeira",
+        "nota"
+      ],
+      "antes": "Muitas roseiras precisam de estratificação. Confirme a preparação para a espécie antes de semear.",
+      "depois": "Antes de semear, prepare as sementes com frio húmido quando a espécie o exigir; confirme primeiro qual é a sua roseira.",
+      "motivo": "Explicitar o que fazer mantendo dependência da espécie",
+      "numeros": []
+    },
+    {
+      "id": "azevinho",
+      "caminho": [
+        "propagacao",
+        "sementeira",
+        "nota"
+      ],
+      "antes": "Use sementes de origem legal, de plantas cultivadas. A germinação pode demorar e requer estratificação quente e fria.",
+      "depois": "Use sementes de origem legal, de plantas cultivadas. Antes de semear, mantenha-as em areia húmida primeiro em local quente e depois no frio. Podem demorar a germinar.",
+      "motivo": "Estratificação quente seguida de fria em termos simples",
+      "numeros": []
+    },
+    {
+      "id": "stewartia",
+      "caminho": [
+        "propagacao",
+        "sementeira",
+        "nota"
+      ],
+      "antes": "Semear sementes maduras no outono, em vaso protegido. A dormência pode exigir períodos húmidos quentes e frios; a germinação é lenta e irregular. Não deitar fora cedo os vasos sem emergência.",
+      "depois": "Semeie sementes maduras no outono, em vaso protegido. Podem precisar de períodos húmidos primeiro quentes e depois frios; a germinação é lenta e irregular. Não deite os vasos fora cedo.",
+      "motivo": "Imperativo e explicação de dormência",
+      "numeros": []
+    },
+    {
+      "id": "aucuba",
+      "caminho": [
+        "propagacao",
+        "sementeira",
+        "nota"
+      ],
+      "antes": "Colher bagas maduras no outono e semear em vasos de substrato próprio, bem drenado. Manter no exterior protegido (caixilho frio). A germinação pode demorar até 18 meses; a sementeira não conserva necessariamente o padrão da cultivar.",
+      "depois": "Recolha bagas maduras no outono e semeie em vasos com terra que escoe bem a água, protegidos no exterior. Podem demorar até 18 meses a germinar; as novas plantas podem ter folhas diferentes das da planta-mãe.",
+      "motivo": "Imperativo e simplificação de substrato e cultivar",
+      "numeros": [
+        "18"
+      ]
+    },
+    {
+      "id": "budleia",
+      "caminho": [
+        "propagacao",
+        "sementeira",
+        "nota"
+      ],
+      "antes": "Semeie à superfície de substrato húmido e drenado. Evite a dispersão espontânea.",
+      "depois": "Semeie à superfície de terra húmida que escoe bem a água. Evite espalhar sementes para fora do local.",
+      "motivo": "Substrato explicado",
+      "numeros": []
+    },
+    {
+      "id": "extremosa",
+      "caminho": [
+        "propagacao",
+        "sementeira",
+        "nota"
+      ],
+      "antes": "Um período curto de frio pode favorecer a germinação, mas nem todos os lotes precisam dele.",
+      "depois": "Um período curto em areia húmida no frio pode ajudar a germinar, mas nem todas as sementes precisam dele.",
+      "motivo": "Explicar frio e variabilidade",
+      "numeros": []
+    },
+    {
+      "id": "amoreira",
+      "caminho": [
+        "propagacao",
+        "sementeira",
+        "nota"
+      ],
+      "antes": "Use sementes limpas. O frio húmido prévio pode favorecer a germinação. A duração varia entre espécies e lotes.",
+      "depois": "Use sementes limpas. Guardá-las antes em areia húmida no frio pode ajudar a germinar; a duração varia entre espécies e sementes.",
+      "motivo": "Explicar frio e variabilidade",
+      "numeros": []
+    },
+    {
+      "id": "tuia_gigante",
+      "caminho": [
+        "propagacao",
+        "sementeira",
+        "nota"
+      ],
+      "antes": "Semear no fim do inverno em recipientes, em abrigo frio; a semente não conserva uma cultivar selecionada.",
+      "depois": "Semeie no fim do inverno em recipientes num local frio e abrigado. As plantas nascidas de semente podem ser diferentes de uma variedade selecionada.",
+      "motivo": "Imperativo e cultivar explicado",
+      "numeros": []
+    },
+    {
+      "id": "castanheiro_india",
+      "caminho": [
+        "propagacao",
+        "sementeira",
+        "nota"
+      ],
+      "antes": "Para obter a espécie comum, prefira a semente. Semeie logo após a queda; não deixe as sementes secar.",
+      "depois": "Semeie logo após a queda das sementes para obter a espécie comum. Não as deixe secar.",
+      "motivo": "Imperativo com informação preservada",
+      "numeros": []
+    },
+    {
+      "id": "lima_dedo",
+      "caminho": [
+        "propagacao",
+        "sementeira",
+        "nota"
+      ],
+      "antes": "A semente pode demorar muitos anos a frutificar e dar plantas diferentes da variedade escolhida.",
+      "depois": "Semeie sabendo que as plantas podem demorar muitos anos a dar fruto e sair diferentes da variedade escolhida.",
+      "motivo": "Imperativo e variedade",
+      "numeros": []
+    },
+    {
+      "id": "alfeneiro_japao",
+      "caminho": [
+        "propagacao",
+        "sementeira",
+        "nota"
+      ],
+      "antes": "Evite dispersar frutos e sementes para matas e linhas de água; podem originar novas plantas.",
+      "depois": "Não deixe espalhar frutos nem sementes para matas e linhas de água; podem originar novas plantas.",
+      "motivo": "Imperativo direto",
+      "numeros": []
+    },
+    {
+      "id": "pitosporo_tenuifolium",
+      "caminho": [
+        "nota_variedade"
+      ],
+      "antes": "Para conservar uma cultivar, como as variegadas, prefira propagação vegetativa de uma planta-mãe identificada; a semente pode dar plantas diferentes.",
+      "depois": "Para manter a variedade, use material de uma planta-mãe identificada, incluindo variedades de folhas variegadas.",
+      "motivo": "Remover frase automática duplicada de reprodução varietal",
+      "numeros": []
+    },
+    {
+      "id": "magnolia_acuminata",
+      "caminho": [
+        "nota_variedade"
+      ],
+      "antes": "A propagação vegetativa, como a enxertia, permite conservar cultivares ou híbridos identificados.",
+      "depois": "Use material vegetativo identificado (por exemplo, para enxertia de híbridos ou variedades).",
+      "motivo": "Reduzir duplicação de conservação varietal",
+      "numeros": []
+    },
+    {
+      "id": "castanheiro_india",
+      "caminho": [
+        "nota_variedade"
+      ],
+      "antes": "A semente serve para a espécie comum; para conservar uma cultivar, use material vegetativo da cultivar identificada.",
+      "depois": "Para variedades selecionadas, use material vegetativo da variedade identificada.",
+      "motivo": "Retirar repetição sobre semente e cultivar",
+      "numeros": []
+    },
+    {
+      "id": "lima_dedo",
+      "caminho": [
+        "nota_variedade"
+      ],
+      "antes": "A semente não garante os caracteres da cultivar; a enxertia permite conservar uma seleção identificada.",
+      "depois": "Para manter uma seleção identificada, use material para enxertia.",
+      "motivo": "Frase automática já refere perda varietal por semente",
+      "numeros": []
+    },
+    {
+      "id": "cipreste_macrocarpa",
+      "caminho": [
+        "nota_variedade"
+      ],
+      "antes": "A cultivar «Goldcrest» pode ser multiplicada por estacas; plantas obtidas de semente podem variar.",
+      "depois": "A variedade «Goldcrest» pode ser multiplicada por estacas identificadas.",
+      "motivo": "Remover repetição da variação por semente",
+      "numeros": []
+    },
+    {
+      "id": "marmeleiro_japao",
+      "caminho": [
+        "nota_variedade"
+      ],
+      "antes": "Chaenomeles spp. abrange espécies e híbridos de jardim; confirme a identificação e a cultivar. Para conservar a cultivar, use estacas ou mergulhia de ramo identificado; rebentos da raiz só de plantas não enxertadas.",
+      "depois": "Chaenomeles spp. inclui espécies e híbridos; confirme a variedade. Use estacas ou mergulhia de ramo identificado; rebentos da raiz só em plantas não enxertadas.",
+      "motivo": "Manter diferenças taxonómicas e restrição de raiz",
+      "numeros": []
+    },
+    {
+      "id": "choupo_negro",
+      "caminho": [
+        "nota_variedade"
+      ],
+      "antes": "O Flora-On classifica Populus nigra como exótica em Portugal continental. Confirme a identidade do material: existem híbridos e cultivares frequentes. As árvores femininas produzem sementes com penugem.",
+      "depois": "O Flora-On classifica Populus nigra como exótica em Portugal continental. Confirme a identificação: há híbridos e variedades. As árvores femininas produzem sementes com penugem.",
+      "motivo": "Evitar sobreposição sem perder origem e sexo da árvore",
+      "numeros": []
+    },
+    {
+      "id": "leucadendron",
+      "caminho": [
+        "nota_variedade"
+      ],
+      "antes": "Cultivar híbrida masculina, também conhecida por Bell’s Sunrise. Conserva-se por propagação vegetativa, normalmente por estacas; a semente não reproduz o clone.",
+      "depois": "Variedade híbrida masculina também conhecida por Bell’s Sunrise. Para a manter, use estacas de material identificado.",
+      "motivo": "Remover duplicação da frase automática sobre sementes",
+      "numeros": []
+    },
+    {
+      "id": "mirtilo",
+      "caminho": [
+        "propagacao",
+        "estacas",
+        "nota"
+      ],
+      "antes": "Selecionar ramos saudáveis e manter elevada humidade do ar, com substrato drenante; a pega não é garantida.",
+      "depois": "Escolha ramos saudáveis. Mantenha o ar húmido e a terra leve, com boa drenagem; nem todas as estacas enraízam.",
+      "motivo": "Instrução direta de estacaria",
+      "numeros": []
+    },
+    {
+      "id": "pereira",
+      "caminho": [
+        "propagacao",
+        "estacas",
+        "nota"
+      ],
+      "antes": "Estacas não substituem o porta-enxerto: a pereira nas próprias raízes pode ter vigor diferente. Para conservar a cultivar, preferir enxertia.",
+      "depois": "As estacas deixam a pereira nas próprias raízes, podendo alterar o vigor. Para conservar a variedade com porta-enxerto adequado, prefira enxertia.",
+      "motivo": "Instrução direta de estacaria",
+      "numeros": []
+    },
+    {
+      "id": "tuia_gigante",
+      "caminho": [
+        "propagacao",
+        "estacas",
+        "nota"
+      ],
+      "antes": "Estacas semi-lenhosas no fim do verão, em abrigo com humidade e ventilação controladas. As estacas lenhosas de inverno exigem outro protocolo.",
+      "depois": "No fim do verão, corte ramos do ano com base já firme. Mantenha-os abrigados, húmidos e ventilados. Estacas duras no inverno exigem preparação diferente.",
+      "motivo": "Instrução direta de estacaria",
+      "numeros": []
+    },
+    {
+      "id": "jacaranda",
+      "caminho": [
+        "propagacao",
+        "estacas",
+        "nota"
+      ],
+      "antes": "No início do verão, use estacas semilenhosas de rebentos jovens, em substrato para estacas.",
+      "depois": "No início do verão, corte rebentos jovens com a base já firme e coloque-os em terra própria para enraizar estacas.",
+      "motivo": "Instrução direta de estacaria",
+      "numeros": []
+    },
+    {
+      "id": "arvore_ferro",
+      "caminho": [
+        "propagacao",
+        "estacas",
+        "nota"
+      ],
+      "antes": "Use pontas tenras no início do verão ou ramos do ano com base firme no verão; ponha em substrato drenante, protegidos da murchidão.",
+      "depois": "No início do verão, corte pontas tenras; mais tarde, ramos do ano com a base já firme. Coloque-os em terra que escoe a água e evite que murchem.",
+      "motivo": "Instrução direta de estacaria",
+      "numeros": []
+    }
+  ]
+}
