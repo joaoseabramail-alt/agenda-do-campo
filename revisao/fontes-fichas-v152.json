@@ -1,0 +1,907 @@
+{
+  "versao": "v152",
+  "base": "0e54391",
+  "cache": "agenda-v152",
+  "base_plant_sha256": "beefb42b1cd9eec1cff79cceb90be13ac588a969c2e7e00b92daddcc12ef616b",
+  "output_plant_sha256": "9c9839f1b21cc8d2867f687a9653b9917c3839146d0726896e2422e57eec2562",
+  "treat_sha256": "57045e8a6a77ce59cf420616d6f0dbea40ebb2f777c1ff7ca17b2cc83858f676",
+  "alteracoes": [
+    {
+      "id": "videira",
+      "caminho": [
+        "notas",
+        "enx",
+        "3"
+      ],
+      "antes": "Faça enxertia de ramo com gomos inchados, antes de abrirem.",
+      "depois": "Enxerte um ramo em repouso (garfo) quando os gomos do porta-enxerto estiverem inchados, antes de abrirem."
+    },
+    {
+      "id": "videira",
+      "caminho": [
+        "notas",
+        "enx",
+        "4"
+      ],
+      "antes": "Faça fenda ou à inglesa com ramo de 2–3 gomos, antes do crescimento ativo.",
+      "depois": "Faça fenda ou à inglesa com ramo a enxertar (garfo) de 2–3 gomos ainda em repouso, antes do crescimento ativo."
+    },
+    {
+      "id": "videira",
+      "caminho": [
+        "notas",
+        "enx",
+        "5"
+      ],
+      "antes": "Faça fenda ou à inglesa com 2–3 gomos; seiva a mais pode deslocar o garfo.",
+      "depois": "Faça fenda ou à inglesa com garfo de 2–3 gomos; seiva a mais do porta-enxerto pode deslocá-lo."
+    },
+    {
+      "id": "videira",
+      "caminho": [
+        "notas",
+        "enx",
+        "9"
+      ],
+      "antes": "Use gomo em lasca ou garfo lateral; rebenta na primavera seguinte.",
+      "depois": "Insira gomo em lasca ou garfo lateral no porta-enxerto; o gomo rebenta na primavera seguinte."
+    },
+    {
+      "id": "uva_mesa",
+      "caminho": [
+        "notas",
+        "enx",
+        "3"
+      ],
+      "antes": "Faça enxertia de ramo com gomos inchados, antes de abrirem.",
+      "depois": "Enxerte um ramo em repouso (garfo) quando os gomos do porta-enxerto estiverem inchados, antes de abrirem."
+    },
+    {
+      "id": "uva_mesa",
+      "caminho": [
+        "notas",
+        "enx",
+        "4"
+      ],
+      "antes": "Faça fenda ou à inglesa com ramo de 2–3 gomos, antes do crescimento ativo.",
+      "depois": "Faça fenda ou à inglesa com ramo a enxertar (garfo) de 2–3 gomos ainda em repouso, antes do crescimento ativo."
+    },
+    {
+      "id": "uva_mesa",
+      "caminho": [
+        "notas",
+        "enx",
+        "5"
+      ],
+      "antes": "Faça fenda ou à inglesa com 2–3 gomos; seiva a mais pode deslocar o garfo.",
+      "depois": "Faça fenda ou à inglesa com garfo de 2–3 gomos; seiva a mais do porta-enxerto pode deslocá-lo."
+    },
+    {
+      "id": "uva_mesa",
+      "caminho": [
+        "notas",
+        "enx",
+        "9"
+      ],
+      "antes": "Use gomo em lasca ou garfo lateral; rebenta na primavera seguinte.",
+      "depois": "Insira gomo em lasca ou garfo lateral no porta-enxerto; o gomo rebenta na primavera seguinte."
+    },
+    {
+      "id": "amoreira",
+      "caminho": [
+        "propagacao",
+        "enxertia",
+        "nota"
+      ],
+      "antes": "Para amoreira-negra sobre amoreira-branca de semente, enxerte à inglesa (cortes oblíquos unidos) de meados de março a abril.",
+      "depois": "Para amoreira-negra sobre amoreira-branca de semente, enxerte à inglesa (cortes oblíquos unidos) de meados de março a abril, de preferência em abril."
+    },
+    {
+      "id": "castanheiro",
+      "caminho": [
+        "notas",
+        "enx",
+        "4"
+      ],
+      "antes": "Use à inglesa com ramo em repouso e igual grossura; fenda no tronco mais grosso. Em árvore adulta, coroa só se a casca se soltar.",
+      "depois": "Faça à inglesa com garfo em repouso e igual grossura; fenda se o porta-enxerto for mais grosso. Em árvore adulta, coroa só se a casca soltar."
+    },
+    {
+      "id": "aveleira",
+      "caminho": [
+        "propagacao",
+        "enxertia",
+        "nota"
+      ],
+      "antes": "Enxerte com garfos em repouso só com o porta-enxerto já com folhas e dias perto ou acima de 21 °C. A pega é irregular.",
+      "depois": "Em campo, enxerte com garfos em repouso só quando o porta-enxerto já tiver folhas e os dias estiverem perto ou acima de 21 °C. A pega é irregular."
+    },
+    {
+      "id": "laranjeira",
+      "caminho": [
+        "nota_variedade"
+      ],
+      "antes": "Sementes podem variar. Enxerte material são em planta compatível.",
+      "depois": "As plantas de semente podem sair diferentes da planta-mãe. Enxerte material são em porta-enxerto compatível."
+    },
+    {
+      "id": "limoeiro",
+      "caminho": [
+        "nota_variedade"
+      ],
+      "antes": "Sementes podem variar. Enxerte material são em planta compatível.",
+      "depois": "As plantas de semente podem sair diferentes da planta-mãe. Enxerte material são em porta-enxerto compatível."
+    },
+    {
+      "id": "tangerineira",
+      "caminho": [
+        "nota_variedade"
+      ],
+      "antes": "Sementes podem variar. Enxerte material são em planta compatível.",
+      "depois": "As plantas de semente podem sair diferentes da planta-mãe. Enxerte material são em porta-enxerto compatível."
+    },
+    {
+      "id": "cerejeira",
+      "caminho": [
+        "notas",
+        "enx",
+        "4"
+      ],
+      "antes": "Use à inglesa com ramo em repouso e igual grossura; fenda se o porta-enxerto for mais grosso.",
+      "depois": "Use à inglesa com garfo em repouso e porta-enxerto de igual grossura; fenda se o porta-enxerto for mais grosso."
+    },
+    {
+      "id": "macieira",
+      "caminho": [
+        "notas",
+        "enx",
+        "3"
+      ],
+      "antes": "Use à inglesa com grossuras iguais e ramo dormente; fenda se o porta-enxerto for mais grosso.",
+      "depois": "Use à inglesa com grossuras iguais e garfo dormente; fenda se o porta-enxerto for mais grosso."
+    },
+    {
+      "id": "macieira",
+      "caminho": [
+        "notas",
+        "enx",
+        "4"
+      ],
+      "antes": "Se o porta-enxerto estiver ativo e a casca se soltar, faça coroa com ramo ainda dormente.",
+      "depois": "Se o porta-enxerto estiver ativo e a casca se soltar, faça coroa com garfo ainda dormente."
+    },
+    {
+      "id": "goji",
+      "caminho": [
+        "propagacao",
+        "estacas",
+        "nota"
+      ],
+      "antes": "Estacas lenhosas no repouso ou herbáceas no início do verão; use material de uma planta-mãe identificada para conservar a cultivar.",
+      "depois": "Use ramos maduros e duros no inverno; no início do verão, corte rebentos tenros de planta-mãe identificada para conservar a variedade."
+    },
+    {
+      "id": "goji",
+      "caminho": [
+        "notas",
+        "estacas",
+        "1"
+      ],
+      "antes": "Material lenhoso durante o repouso.",
+      "depois": ""
+    },
+    {
+      "id": "goji",
+      "caminho": [
+        "notas",
+        "estacas",
+        "2"
+      ],
+      "antes": "Material lenhoso durante o repouso.",
+      "depois": ""
+    },
+    {
+      "id": "goji",
+      "caminho": [
+        "notas",
+        "estacas",
+        "6"
+      ],
+      "antes": "Material herbáceo no início do verão, protegido da desidratação.",
+      "depois": ""
+    },
+    {
+      "id": "goji",
+      "caminho": [
+        "notas",
+        "estacas",
+        "7"
+      ],
+      "antes": "Material herbáceo no início do verão, protegido da desidratação.",
+      "depois": ""
+    },
+    {
+      "id": "goji",
+      "caminho": [
+        "notas",
+        "estacas",
+        "12"
+      ],
+      "antes": "Material lenhoso durante o repouso.",
+      "depois": ""
+    },
+    {
+      "id": "ameixeira_jardim",
+      "caminho": [
+        "propagacao",
+        "estacas",
+        "nota"
+      ],
+      "antes": "Lenhosas no repouso; herbáceas no início do verão, com calor de fundo. O enraizamento depende do clone e das condições; o sucesso não é igual em todas as cultivares.",
+      "depois": "Use ramos maduros e duros no repouso; no início do verão, rebentos tenros em vaso aquecido por baixo. O sucesso varia com a variedade."
+    },
+    {
+      "id": "ameixeira_jardim",
+      "caminho": [
+        "notas",
+        "estacas",
+        "1"
+      ],
+      "antes": "Material lenhoso de ramos do ano, durante o repouso.",
+      "depois": ""
+    },
+    {
+      "id": "ameixeira_jardim",
+      "caminho": [
+        "notas",
+        "estacas",
+        "6"
+      ],
+      "antes": "Material herbáceo no início do verão; calor de fundo e humidade controlada.",
+      "depois": ""
+    },
+    {
+      "id": "ameixeira_jardim",
+      "caminho": [
+        "notas",
+        "estacas",
+        "7"
+      ],
+      "antes": "Material herbáceo no início do verão; calor de fundo e humidade controlada.",
+      "depois": ""
+    },
+    {
+      "id": "ameixeira_jardim",
+      "caminho": [
+        "notas",
+        "estacas",
+        "11"
+      ],
+      "antes": "Material lenhoso de ramos do ano, durante o repouso.",
+      "depois": ""
+    },
+    {
+      "id": "ameixeira_jardim",
+      "caminho": [
+        "notas",
+        "estacas",
+        "12"
+      ],
+      "antes": "Material lenhoso de ramos do ano, durante o repouso.",
+      "depois": ""
+    },
+    {
+      "id": "choupo_negro",
+      "caminho": [
+        "propagacao",
+        "estacas",
+        "nota"
+      ],
+      "antes": "Use estacas lenhosas de 20 a 30 cm.",
+      "depois": "Corte ramos maduros e duros com 20 a 30 cm durante o repouso; use material corretamente identificado."
+    },
+    {
+      "id": "marmeleiro_japao",
+      "caminho": [
+        "propagacao",
+        "estacas",
+        "nota"
+      ],
+      "antes": "Estacas semi-lenhosas de rebentos do ano, com a base já firme, de planta-mãe identificada. Enraíze em substrato drenante, mantendo humidade sem encharcar e protegendo do sol forte.",
+      "depois": "Corte ramos do ano, com a base já firme (semilenhosos), de uma variedade identificada. Ponha em terra leve e drenante, húmida sem encharcar; evite sol forte."
+    },
+    {
+      "id": "leucadendron",
+      "caminho": [
+        "propagacao",
+        "estacas",
+        "nota"
+      ],
+      "antes": "Para conservar o clone, estacas semi-lenhosas de planta-mãe identificada, com calor de fundo e humidade controlada; evite encharcar o substrato. Cultivar masculina, também conhecida por Bell’s Sunrise; a semente não reproduz o clone.",
+      "depois": "Para conservar o clone masculino Bell’s Sunrise, corte rebentos semilenhosos da planta identificada. Use calor por baixo e humidade controlada, sem encharcar; a semente não conserva o clone."
+    },
+    {
+      "id": "pitosporo_tenuifolium",
+      "caminho": [
+        "propagacao",
+        "estacas",
+        "nota"
+      ],
+      "antes": "Estacas semi-lenhosas no verão, de planta-mãe identificada; controlar humidade e ventilação, sem encharcar o substrato.",
+      "depois": "No verão, corte rebentos do ano com base firme (semilenhosos), de planta-mãe identificada. Mantenha humidade e ventilação, sem encharcar."
+    },
+    {
+      "id": "hortensia_carvalho",
+      "caminho": [
+        "propagacao",
+        "estacas",
+        "nota"
+      ],
+      "antes": null,
+      "depois": "Corte pontas jovens e tenras (estacas herbáceas) no início do verão, abaixo de um nó; retire as folhas inferiores e mantenha em terra húmida, sem sol direto."
+    },
+    {
+      "id": "lilas",
+      "caminho": [
+        "propagacao",
+        "estacas",
+        "nota"
+      ],
+      "antes": null,
+      "depois": "Corte pontas jovens e tenras no início do verão, depois da floração; ponha a base em terra leve húmida e proteja da secura."
+    },
+    {
+      "id": "azalea",
+      "caminho": [
+        "propagacao",
+        "estacas",
+        "nota"
+      ],
+      "antes": null,
+      "depois": "Corte rebentos do ano com a base já firme (estacas semilenhosas), sem flores; enterre a base em terra ácida e húmida, evitando o encharcamento."
+    },
+    {
+      "id": "bordo_japones",
+      "caminho": [
+        "propagacao",
+        "estacas",
+        "nota"
+      ],
+      "antes": "Hormona; enraíza em 6–12 semanas.",
+      "depois": "Corte pontas jovens e tenras no início do verão; mantenha humidade sem sol forte. Hormona de enraizamento; pode levar 6–12 semanas."
+    },
+    {
+      "id": "liquidambar",
+      "caminho": [
+        "propagacao",
+        "estacas",
+        "nota"
+      ],
+      "antes": "Com hormona; 6–12 semanas.",
+      "depois": "Use rebentos do ano já com a base firme (semilenhosos); ponha em terra leve e húmida. Com hormona, conte 6–12 semanas de enraizamento."
+    },
+    {
+      "id": "limpa_garrafas",
+      "caminho": [
+        "propagacao",
+        "estacas",
+        "nota"
+      ],
+      "antes": "Com hormona; enraíza em 4–8 semanas.",
+      "depois": "Corte rebentos do ano com a base já firme (semilenhosos); use terra drenante e mantenha humidade. Com hormona, conte 4–8 semanas."
+    },
+    {
+      "id": "quaresmeira",
+      "caminho": [
+        "propagacao",
+        "estacas",
+        "nota"
+      ],
+      "antes": "Enraíza em 4–8 semanas. Guarde abrigada no primeiro inverno.",
+      "depois": "No fim da primavera use pontas tenras; no verão, ramos do ano com a base firme (semilenhosos). Enraíze em vaso aquecido por baixo, 4–8 semanas; abrigue no primeiro inverno."
+    },
+    {
+      "id": "jasmim",
+      "caminho": [
+        "propagacao",
+        "estacas",
+        "nota"
+      ],
+      "antes": null,
+      "depois": "Use ramos maduros no repouso ou, no verão, rebentos do ano já com a base firme (semilenhosos). Ponha em terra leve e húmida."
+    },
+    {
+      "id": "jasmim",
+      "caminho": [
+        "notas",
+        "estacas",
+        "6"
+      ],
+      "antes": "Estacas semi-lenhosas.",
+      "depois": "Use rebentos do ano com a base já firme."
+    },
+    {
+      "id": "buxo",
+      "caminho": [
+        "notas",
+        "estacas",
+        "8"
+      ],
+      "antes": "Estacas semi-lenhosas.",
+      "depois": "Use rebentos do ano com a base já firme."
+    },
+    {
+      "id": "buxo",
+      "caminho": [
+        "notas",
+        "estacas",
+        "9"
+      ],
+      "antes": "Estacas semi-lenhosas.",
+      "depois": "Use rebentos do ano com a base já firme."
+    },
+    {
+      "id": "buxo",
+      "caminho": [
+        "propagacao",
+        "estacas",
+        "nota"
+      ],
+      "antes": "Estacas semilenhosas de rebentos firmes do ano, sobretudo do verão ao início do outono; novembro não é confirmado para este tipo de estaca.",
+      "depois": "Corte rebentos sãos do ano com a base já firme (semilenhosos), sobretudo no verão e início do outono."
+    },
+    {
+      "id": "buxo",
+      "caminho": [
+        "revisao",
+        "propagacao.estacas",
+        "nota"
+      ],
+      "antes": "RHS descreve estacas semilenhosas para Buxus sempervirens; a fonte não valida todos os meses que constam da Agenda.",
+      "depois": "RHS descreve estacas semilenhosas para Buxus sempervirens; a fonte não valida todos os meses que constam da Agenda. Novembro não foi confirmado para estacas semilenhosas no confronto com a referência RHS."
+    },
+    {
+      "id": "hortensia_carvalho",
+      "caminho": [
+        "revisao",
+        "propagacao.estacas",
+        "fontes"
+      ],
+      "antes": [
+        {
+          "titulo": "RHS — Softwood cuttings",
+          "url": "https://www.rhs.org.uk/propagation/softwood-cuttings",
+          "seccao": "Suitable for... deciduous magnolias, some maples, Hydrangea, shrubs; not all taxa/cultivars independently checked",
+          "consultado": "2026-12-18",
+          "sustenta": [
+            "tecnica"
+          ]
+        }
+      ],
+      "depois": [
+        {
+          "titulo": "RHS — Softwood cuttings",
+          "url": "https://www.rhs.org.uk/propagation/softwood-cuttings",
+          "seccao": "Suitable for... deciduous magnolias, some maples, Hydrangea, shrubs; not all taxa/cultivars independently checked",
+          "consultado": "2026-12-18",
+          "sustenta": [
+            "tecnica"
+          ]
+        },
+        {
+          "titulo": "Hydrangea quercifolia — RHS Plant Profile",
+          "url": "https://www.rhs.org.uk/plants/8949/hydrangea-quercifolia/details",
+          "seccao": "Propagation",
+          "consultado": "2026-12-22",
+          "sustenta": [
+            "tecnica"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "hortensia_carvalho",
+      "caminho": [
+        "revisao",
+        "propagacao.estacas",
+        "data_revisao"
+      ],
+      "antes": "2026-12-18",
+      "depois": "2026-12-22"
+    },
+    {
+      "id": "lilas",
+      "caminho": [
+        "revisao",
+        "propagacao.estacas",
+        "fontes"
+      ],
+      "antes": [
+        {
+          "titulo": "RHS — Softwood cuttings",
+          "url": "https://www.rhs.org.uk/propagation/softwood-cuttings",
+          "seccao": "Suitable for... deciduous magnolias, some maples, Hydrangea, shrubs; not all taxa/cultivars independently checked",
+          "consultado": "2026-12-18",
+          "sustenta": [
+            "tecnica"
+          ]
+        }
+      ],
+      "depois": [
+        {
+          "titulo": "RHS — Softwood cuttings",
+          "url": "https://www.rhs.org.uk/propagation/softwood-cuttings",
+          "seccao": "Suitable for... deciduous magnolias, some maples, Hydrangea, shrubs; not all taxa/cultivars independently checked",
+          "consultado": "2026-12-18",
+          "sustenta": [
+            "tecnica"
+          ]
+        },
+        {
+          "titulo": "Syringa vulgaris — RHS Plant Profile",
+          "url": "https://www.rhs.org.uk/plants/99011/syringa-vulgaris/details",
+          "seccao": "Propagation",
+          "consultado": "2026-12-22",
+          "sustenta": [
+            "tecnica"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "lilas",
+      "caminho": [
+        "revisao",
+        "propagacao.estacas",
+        "data_revisao"
+      ],
+      "antes": "2026-12-18",
+      "depois": "2026-12-22"
+    },
+    {
+      "id": "azalea",
+      "caminho": [
+        "revisao",
+        "propagacao.estacas",
+        "data_revisao"
+      ],
+      "antes": "2026-12-18",
+      "depois": "2026-12-22"
+    },
+    {
+      "id": "bordo_japones",
+      "caminho": [
+        "revisao",
+        "propagacao.estacas",
+        "fontes"
+      ],
+      "antes": [
+        {
+          "titulo": "RHS — Softwood cuttings",
+          "url": "https://www.rhs.org.uk/propagation/softwood-cuttings",
+          "seccao": "Suitable for... deciduous magnolias, some maples, Hydrangea, shrubs; not all taxa/cultivars independently checked",
+          "consultado": "2026-12-18",
+          "sustenta": [
+            "tecnica"
+          ]
+        }
+      ],
+      "depois": [
+        {
+          "titulo": "RHS — Softwood cuttings",
+          "url": "https://www.rhs.org.uk/propagation/softwood-cuttings",
+          "seccao": "Suitable for... deciduous magnolias, some maples, Hydrangea, shrubs; not all taxa/cultivars independently checked",
+          "consultado": "2026-12-18",
+          "sustenta": [
+            "tecnica"
+          ]
+        },
+        {
+          "titulo": "Acer palmatum — RHS Plant Profile",
+          "url": "https://www.rhs.org.uk/plants/225/acer-palmatum/details",
+          "seccao": "Propagation",
+          "consultado": "2026-12-22",
+          "sustenta": [
+            "tecnica"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bordo_japones",
+      "caminho": [
+        "revisao",
+        "propagacao.estacas",
+        "data_revisao"
+      ],
+      "antes": "2026-12-18",
+      "depois": "2026-12-22"
+    },
+    {
+      "id": "liquidambar",
+      "caminho": [
+        "revisao",
+        "propagacao.estacas",
+        "fontes"
+      ],
+      "antes": [],
+      "depois": [
+        {
+          "titulo": "Liquidambar styraciflua — RHS Plant Profile",
+          "url": "https://www.rhs.org.uk/plants/10334/liquidambar-styraciflua/details",
+          "seccao": "Propagation",
+          "consultado": "2026-12-22",
+          "sustenta": [
+            "tecnica"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "liquidambar",
+      "caminho": [
+        "revisao",
+        "propagacao.estacas",
+        "data_revisao"
+      ],
+      "antes": "2026-12-18",
+      "depois": "2026-12-22"
+    },
+    {
+      "id": "liquidambar",
+      "caminho": [
+        "revisao",
+        "propagacao.estacas",
+        "alcance",
+        "verificado"
+      ],
+      "antes": [],
+      "depois": [
+        "tecnica"
+      ]
+    },
+    {
+      "id": "liquidambar",
+      "caminho": [
+        "revisao",
+        "propagacao.estacas",
+        "alcance",
+        "por_rever"
+      ],
+      "antes": [
+        "texto"
+      ],
+      "depois": [
+        "meses",
+        "dificuldade"
+      ]
+    },
+    {
+      "id": "limpa_garrafas",
+      "caminho": [
+        "revisao",
+        "propagacao.estacas",
+        "fontes"
+      ],
+      "antes": [],
+      "depois": [
+        {
+          "titulo": "Callistemon citrinus — RHS Plant Profile",
+          "url": "https://www.rhs.org.uk/plants/2687/callistemon-citrinus/details",
+          "seccao": "Propagation",
+          "consultado": "2026-12-22",
+          "sustenta": [
+            "tecnica"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "limpa_garrafas",
+      "caminho": [
+        "revisao",
+        "propagacao.estacas",
+        "data_revisao"
+      ],
+      "antes": "2026-12-18",
+      "depois": "2026-12-22"
+    },
+    {
+      "id": "limpa_garrafas",
+      "caminho": [
+        "revisao",
+        "propagacao.estacas",
+        "alcance",
+        "verificado"
+      ],
+      "antes": [],
+      "depois": [
+        "tecnica"
+      ]
+    },
+    {
+      "id": "limpa_garrafas",
+      "caminho": [
+        "revisao",
+        "propagacao.estacas",
+        "alcance",
+        "por_rever"
+      ],
+      "antes": [
+        "texto"
+      ],
+      "depois": [
+        "meses",
+        "dificuldade"
+      ]
+    },
+    {
+      "id": "quaresmeira",
+      "caminho": [
+        "revisao",
+        "propagacao.estacas",
+        "fontes"
+      ],
+      "antes": [],
+      "depois": [
+        {
+          "titulo": "Tibouchina urvilleana — RHS Plant Profile",
+          "url": "https://www.rhs.org.uk/plants/18220/tibouchina-urvilleana/details",
+          "seccao": "Propagation",
+          "consultado": "2026-12-22",
+          "sustenta": [
+            "tecnica"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "quaresmeira",
+      "caminho": [
+        "revisao",
+        "propagacao.estacas",
+        "data_revisao"
+      ],
+      "antes": "2026-12-18",
+      "depois": "2026-12-22"
+    },
+    {
+      "id": "quaresmeira",
+      "caminho": [
+        "revisao",
+        "propagacao.estacas",
+        "alcance",
+        "verificado"
+      ],
+      "antes": [],
+      "depois": [
+        "tecnica"
+      ]
+    },
+    {
+      "id": "quaresmeira",
+      "caminho": [
+        "revisao",
+        "propagacao.estacas",
+        "alcance",
+        "por_rever"
+      ],
+      "antes": [
+        "texto"
+      ],
+      "depois": [
+        "meses",
+        "dificuldade"
+      ]
+    },
+    {
+      "id": "jasmim",
+      "caminho": [
+        "revisao",
+        "propagacao.estacas",
+        "fontes"
+      ],
+      "antes": [],
+      "depois": [
+        {
+          "titulo": "Jasminum officinale — RHS Plant Profile",
+          "url": "https://www.rhs.org.uk/plants/9454/jasminum-officinale/details",
+          "seccao": "Propagation",
+          "consultado": "2026-12-22",
+          "sustenta": [
+            "tecnica"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "jasmim",
+      "caminho": [
+        "revisao",
+        "propagacao.estacas",
+        "data_revisao"
+      ],
+      "antes": "2026-12-18",
+      "depois": "2026-12-22"
+    },
+    {
+      "id": "jasmim",
+      "caminho": [
+        "revisao",
+        "propagacao.estacas",
+        "alcance",
+        "verificado"
+      ],
+      "antes": [],
+      "depois": [
+        "tecnica"
+      ]
+    },
+    {
+      "id": "jasmim",
+      "caminho": [
+        "revisao",
+        "propagacao.estacas",
+        "alcance",
+        "por_rever"
+      ],
+      "antes": [
+        "texto"
+      ],
+      "depois": [
+        "meses",
+        "dificuldade"
+      ]
+    }
+  ],
+  "fontes_novas": [
+    {
+      "id": "hortensia_carvalho",
+      "titulo": "Hydrangea quercifolia — RHS Plant Profile",
+      "url": "https://www.rhs.org.uk/plants/8949/hydrangea-quercifolia/details",
+      "seccao": "Propagation"
+    },
+    {
+      "id": "lilas",
+      "titulo": "Syringa vulgaris — RHS Plant Profile",
+      "url": "https://www.rhs.org.uk/plants/99011/syringa-vulgaris/details",
+      "seccao": "Propagation"
+    },
+    {
+      "id": "azalea",
+      "titulo": "How to grow rhododendrons — RHS Growing Guide",
+      "url": "https://www.rhs.org.uk/plants/rhododendron/growing-guide",
+      "seccao": "Propagating rhododendrons"
+    },
+    {
+      "id": "bordo_japones",
+      "titulo": "Acer palmatum — RHS Plant Profile",
+      "url": "https://www.rhs.org.uk/plants/225/acer-palmatum/details",
+      "seccao": "Propagation"
+    },
+    {
+      "id": "liquidambar",
+      "titulo": "Liquidambar styraciflua — RHS Plant Profile",
+      "url": "https://www.rhs.org.uk/plants/10334/liquidambar-styraciflua/details",
+      "seccao": "Propagation"
+    },
+    {
+      "id": "limpa_garrafas",
+      "titulo": "Callistemon citrinus — RHS Plant Profile",
+      "url": "https://www.rhs.org.uk/plants/2687/callistemon-citrinus/details",
+      "seccao": "Propagation"
+    },
+    {
+      "id": "quaresmeira",
+      "titulo": "Tibouchina urvilleana — RHS Plant Profile",
+      "url": "https://www.rhs.org.uk/plants/18220/tibouchina-urvilleana/details",
+      "seccao": "Propagation"
+    },
+    {
+      "id": "jasmim",
+      "titulo": "Jasminum officinale — RHS Plant Profile",
+      "url": "https://www.rhs.org.uk/plants/9454/jasminum-officinale/details",
+      "seccao": "Propagation"
+    }
+  ]
+}

@@ -4,10 +4,10 @@ process.chdir(path.join(__dirname,'..'));const {sha,make,m}=require('./gerar-fic
 const show=(commit,file)=>cp.execFileSync('git',['show',commit+':'+file],{encoding:'utf8',maxBuffer:10000000});
 const raw=fs.readFileSync('plantas.json','utf8'),got=sha(raw);
 const orig=got===m.base_plant_sha256?raw:(process.env.AGENDA_V151_BASE?fs.readFileSync(process.env.AGENDA_V151_BASE,'utf8'):show('b57c142','plantas.json'));
-assert.equal(sha(orig),m.base_plant_sha256);assert.equal(m.base,'b57c142');assert.equal(m.cache,'agenda-v151');const out=make(orig);
+assert.equal(sha(orig),m.base_plant_sha256);assert.equal(m.base,'b57c142');assert.equal(m.cache,'agenda-v151');const out=make(orig);if(got!==m.base_plant_sha256)assert.equal(sha(show('0e54391','plantas.json')),m.output_plant_sha256,'OUTPUT histórico v151 incorreto');
 if(process.argv.includes('--aplicar')){assert.equal(got,m.base_plant_sha256);fs.writeFileSync('plantas.json',out);}
 if(process.argv.includes('--verificar'))assert.equal(got,m.output_plant_sha256);
-let sw;if(got===m.base_plant_sha256||got===m.output_plant_sha256)sw=fs.readFileSync('sw.js','utf8');else sw=show(process.env.AGENDA_V151_PUBLISHED||'b57c142','sw.js');
+let sw;if(got===m.base_plant_sha256)sw=fs.readFileSync('sw.js','utf8');else sw=show('0e54391','sw.js');
 assert(/const C=["']agenda-v151["']/.test(sw),'Cache v151 não encontrada');
 const a=JSON.parse(orig),b=JSON.parse(out),index=new Map(a.plantas.map(p=>[p.id,p]));
 for(const p of b.plantas){const q=index.get(p.id);assert(q);const c=structuredClone(p);for(const ch of m.alteracoes.filter(c=>c.id===p.id)){let o=c;for(const k of ch.caminho.slice(0,-1))o=o[k];assert.equal(o[ch.caminho.at(-1)],ch.depois);o[ch.caminho.at(-1)]=ch.antes;}assert.deepEqual(c,q,'Alteração fora do âmbito em '+p.id);}

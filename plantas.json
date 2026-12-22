@@ -1132,7 +1132,7 @@
       3,
       4
      ],
-     "nota": "Para amoreira-negra sobre amoreira-branca de semente, enxerte à inglesa (cortes oblíquos unidos) de meados de março a abril."
+     "nota": "Para amoreira-negra sobre amoreira-branca de semente, enxerte à inglesa (cortes oblíquos unidos) de meados de março a abril, de preferência em abril."
     },
     "alporquia": {
      "dificuldade": 1,
@@ -1645,7 +1645,7 @@
       4,
       5
      ],
-     "nota": "Enxerte com garfos em repouso só com o porta-enxerto já com folhas e dias perto ou acima de 21 °C. A pega é irregular."
+     "nota": "Em campo, enxerte com garfos em repouso só quando o porta-enxerto já tiver folhas e os dias estiverem perto ou acima de 21 °C. A pega é irregular."
     },
     "alporquia": {
      "dificuldade": 2,
@@ -2285,7 +2285,7 @@
     "podas": {},
     "enx": {
      "3": "Faça fenda lateral com ramo que ainda não rebentou.",
-     "4": "Use à inglesa com ramo em repouso e igual grossura; fenda no tronco mais grosso. Em árvore adulta, coroa só se a casca se soltar.",
+     "4": "Faça à inglesa com garfo em repouso e igual grossura; fenda se o porta-enxerto for mais grosso. Em árvore adulta, coroa só se a casca soltar.",
      "5": "Em árvore adulta, faça coroa só se a casca se soltar; para flauta (anel de casca com gomo), iguale a grossura dos ramos.",
      "6": "Em Castanea sativa, insira em T um gomo ativo só se a casca se soltar.",
      "8": "Insira em T um gomo dormente só se a casca se soltar; rebenta na primavera seguinte.",
@@ -2906,7 +2906,7 @@
    "notas": {
     "enx": {
      "3": "Só no fim do mês, com porta-enxerto ativo: use ramo do ano anterior, cortado em repouso e guardado no frio.",
-     "4": "Use à inglesa com ramo em repouso e igual grossura; fenda se o porta-enxerto for mais grosso.",
+     "4": "Use à inglesa com garfo em repouso e porta-enxerto de igual grossura; fenda se o porta-enxerto for mais grosso.",
      "8": "Insira em T um gomo dormente só com casca a soltar-se; rebenta na primavera seguinte."
     },
     "podas": {
@@ -3484,7 +3484,7 @@
    "metodo_recomendado": [
     "enxertia"
    ],
-   "nota_variedade": "Sementes podem variar. Enxerte material são em planta compatível.",
+   "nota_variedade": "As plantas de semente podem sair diferentes da planta-mãe. Enxerte material são em porta-enxerto compatível.",
    "revisoes_anteriores": [
     {
      "commit": "7a020da",
@@ -4056,7 +4056,7 @@
    "metodo_recomendado": [
     "enxertia"
    ],
-   "nota_variedade": "Sementes podem variar. Enxerte material são em planta compatível.",
+   "nota_variedade": "As plantas de semente podem sair diferentes da planta-mãe. Enxerte material são em porta-enxerto compatível.",
    "revisoes_anteriores": [
     {
      "commit": "7a020da",
@@ -4624,7 +4624,7 @@
    "metodo_recomendado": [
     "enxertia"
    ],
-   "nota_variedade": "Sementes podem variar. Enxerte material são em planta compatível.",
+   "nota_variedade": "As plantas de semente podem sair diferentes da planta-mãe. Enxerte material são em porta-enxerto compatível.",
    "revisoes_anteriores": [
     {
      "commit": "7a020da",
@@ -7264,8 +7264,8 @@
     },
     "enx": {
      "2": "Una à inglesa ramo e porta-enxerto jovens, ambos ainda em repouso.",
-     "3": "Use à inglesa com grossuras iguais e ramo dormente; fenda se o porta-enxerto for mais grosso.",
-     "4": "Se o porta-enxerto estiver ativo e a casca se soltar, faça coroa com ramo ainda dormente.",
+     "3": "Use à inglesa com grossuras iguais e garfo dormente; fenda se o porta-enxerto for mais grosso.",
+     "4": "Se o porta-enxerto estiver ativo e a casca se soltar, faça coroa com garfo ainda dormente.",
      "8": "No fim do mês, insira em T um gomo dormente se a casca se soltar; rebenta na primavera seguinte.",
      "9": "No início do mês, insira em T um gomo dormente se a casca se soltar; rebenta na primavera seguinte."
     },
@@ -15452,11 +15452,11 @@
      "3": "Se ainda estiver em repouso, plante junto a uma ramada ou parede soalheira."
     },
     "enx": {
-     "3": "Faça enxertia de ramo com gomos inchados, antes de abrirem.",
-     "4": "Faça fenda ou à inglesa com ramo de 2–3 gomos, antes do crescimento ativo.",
-     "5": "Faça fenda ou à inglesa com 2–3 gomos; seiva a mais pode deslocar o garfo.",
+     "3": "Enxerte um ramo em repouso (garfo) quando os gomos do porta-enxerto estiverem inchados, antes de abrirem.",
+     "4": "Faça fenda ou à inglesa com ramo a enxertar (garfo) de 2–3 gomos ainda em repouso, antes do crescimento ativo.",
+     "5": "Faça fenda ou à inglesa com garfo de 2–3 gomos; seiva a mais do porta-enxerto pode deslocá-lo.",
      "8": "Insira gomo em lasca e ate com fita; rebenta na primavera seguinte.",
-     "9": "Use gomo em lasca ou garfo lateral; rebenta na primavera seguinte."
+     "9": "Insira gomo em lasca ou garfo lateral no porta-enxerto; o gomo rebenta na primavera seguinte."
     },
     "colheita": {
      "8": "Prove vários bagos do cacho: devem estar doces e com cor própria. A uva não amadurece depois de cortada. Corte o cacho inteiro pelo pedúnculo, sem esmagar bagos.",
@@ -16014,11 +16014,11 @@
      "12": "Em repouso, depois da queda da folha e antes de abrir gomos, ajuste os cortes à casta, vigor e forma da vinha. Evite chuva, geada forte e feridas grandes; deixe cepas doentes para o fim e desinfete ferramentas."
     },
     "enx": {
-     "3": "Faça enxertia de ramo com gomos inchados, antes de abrirem.",
-     "4": "Faça fenda ou à inglesa com ramo de 2–3 gomos, antes do crescimento ativo.",
-     "5": "Faça fenda ou à inglesa com 2–3 gomos; seiva a mais pode deslocar o garfo.",
+     "3": "Enxerte um ramo em repouso (garfo) quando os gomos do porta-enxerto estiverem inchados, antes de abrirem.",
+     "4": "Faça fenda ou à inglesa com ramo a enxertar (garfo) de 2–3 gomos ainda em repouso, antes do crescimento ativo.",
+     "5": "Faça fenda ou à inglesa com garfo de 2–3 gomos; seiva a mais do porta-enxerto pode deslocá-lo.",
      "8": "Insira gomo em lasca e ate com fita; rebenta na primavera seguinte.",
-     "9": "Use gomo em lasca ou garfo lateral; rebenta na primavera seguinte."
+     "9": "Insira gomo em lasca ou garfo lateral no porta-enxerto; o gomo rebenta na primavera seguinte."
     },
     "plantar": {
      "1": "Mantenha as raízes húmidas e espalhe-as na cova.",
@@ -21427,7 +21427,7 @@
       6,
       7
      ],
-     "nota": "Hormona; enraíza em 6–12 semanas."
+     "nota": "Corte pontas jovens e tenras no início do verão; mantenha humidade sem sol forte. Hormona de enraizamento; pode levar 6–12 semanas."
     },
     "sementeira": {
      "dificuldade": 1,
@@ -21867,7 +21867,7 @@
     },
     "propagacao.estacas": {
      "estado": "parcial",
-     "data_revisao": "2026-12-18",
+     "data_revisao": "2026-12-22",
      "alcance": {
       "verificado": [
        "tecnica"
@@ -21883,6 +21883,15 @@
        "url": "https://www.rhs.org.uk/propagation/softwood-cuttings",
        "seccao": "Suitable for... deciduous magnolias, some maples, Hydrangea, shrubs; not all taxa/cultivars independently checked",
        "consultado": "2026-12-18",
+       "sustenta": [
+        "tecnica"
+       ]
+      },
+      {
+       "titulo": "Acer palmatum — RHS Plant Profile",
+       "url": "https://www.rhs.org.uk/plants/225/acer-palmatum/details",
+       "seccao": "Propagation",
+       "consultado": "2026-12-22",
        "sustenta": [
         "tecnica"
        ]
@@ -26540,7 +26549,7 @@
       6,
       7
      ],
-     "nota": "Com hormona; 6–12 semanas."
+     "nota": "Use rebentos do ano já com a base firme (semilenhosos); ponha em terra leve e húmida. Com hormona, conte 6–12 semanas de enraizamento."
     },
     "sementeira": {
      "dificuldade": 1,
@@ -26954,14 +26963,27 @@
     },
     "propagacao.estacas": {
      "estado": "provisorio",
-     "data_revisao": "2026-12-18",
+     "data_revisao": "2026-12-22",
      "alcance": {
-      "verificado": [],
+      "verificado": [
+       "tecnica"
+      ],
       "por_rever": [
-       "texto"
+       "meses",
+       "dificuldade"
       ]
      },
-     "fontes": [],
+     "fontes": [
+      {
+       "titulo": "Liquidambar styraciflua — RHS Plant Profile",
+       "url": "https://www.rhs.org.uk/plants/10334/liquidambar-styraciflua/details",
+       "seccao": "Propagation",
+       "consultado": "2026-12-22",
+       "sustenta": [
+        "tecnica"
+       ]
+      }
+     ],
      "nota": "Método com parâmetros herdados sem validação documental individual de época e dificuldade. Não tomar os meses ou grau de facilidade como garantia.",
      "adaptacao_local": {
       "estado": "provisoria",
@@ -33361,7 +33383,7 @@
       7,
       8
      ],
-     "nota": null
+     "nota": "Corte rebentos do ano com a base já firme (estacas semilenhosas), sem flores; enterre a base em terra ácida e húmida, evitando o encharcamento."
     },
     "sementeira": {
      "dificuldade": 3,
@@ -33777,7 +33799,7 @@
     },
     "propagacao.estacas": {
      "estado": "parcial",
-     "data_revisao": "2026-12-18",
+     "data_revisao": "2026-12-22",
      "alcance": {
       "verificado": [
        "tecnica"
@@ -34774,7 +34796,7 @@
       9,
       10
      ],
-     "nota": "Estacas semilenhosas de rebentos firmes do ano, sobretudo do verão ao início do outono; novembro não é confirmado para este tipo de estaca."
+     "nota": "Corte rebentos sãos do ano com a base já firme (semilenhosos), sobretudo no verão e início do outono."
     },
     "sementeira": {
      "dificuldade": 3,
@@ -34824,8 +34846,8 @@
    "notas": {
     "estacas": {
      "6": "Use rebentos sãos do ano, quando a base começar a ficar firme.",
-     "8": "Estacas semi-lenhosas.",
-     "9": "Estacas semi-lenhosas."
+     "8": "Use rebentos do ano com a base já firme.",
+     "9": "Use rebentos do ano com a base já firme."
     },
     "plantar": {
      "3": "Mantenha o torrão intacto. Evite plantar em terra gelada ou encharcada.",
@@ -35134,7 +35156,7 @@
        ]
       }
      ],
-     "nota": "RHS descreve estacas semilenhosas para Buxus sempervirens; a fonte não valida todos os meses que constam da Agenda.",
+     "nota": "RHS descreve estacas semilenhosas para Buxus sempervirens; a fonte não valida todos os meses que constam da Agenda. Novembro não foi confirmado para estacas semilenhosas no confronto com a referência RHS.",
      "adaptacao_local": {
       "estado": "provisoria",
       "nota": "Ajustar ao táxon, cultivar, fenologia, humidade do solo e condições de Sardoura; parâmetros operacionais herdados não confirmados."
@@ -39745,7 +39767,7 @@
       6,
       7
      ],
-     "nota": null
+     "nota": "Corte pontas jovens e tenras (estacas herbáceas) no início do verão, abaixo de um nó; retire as folhas inferiores e mantenha em terra húmida, sem sol direto."
     },
     "sementeira": {
      "dificuldade": 2,
@@ -40113,7 +40135,7 @@
     },
     "propagacao.estacas": {
      "estado": "parcial",
-     "data_revisao": "2026-12-18",
+     "data_revisao": "2026-12-22",
      "alcance": {
       "verificado": [
        "tecnica"
@@ -40129,6 +40151,15 @@
        "url": "https://www.rhs.org.uk/propagation/softwood-cuttings",
        "seccao": "Suitable for... deciduous magnolias, some maples, Hydrangea, shrubs; not all taxa/cultivars independently checked",
        "consultado": "2026-12-18",
+       "sustenta": [
+        "tecnica"
+       ]
+      },
+      {
+       "titulo": "Hydrangea quercifolia — RHS Plant Profile",
+       "url": "https://www.rhs.org.uk/plants/8949/hydrangea-quercifolia/details",
+       "seccao": "Propagation",
+       "consultado": "2026-12-22",
        "sustenta": [
         "tecnica"
        ]
@@ -40196,7 +40227,7 @@
       8,
       9
      ],
-     "nota": null
+     "nota": "Use ramos maduros no repouso ou, no verão, rebentos do ano já com a base firme (semilenhosos). Ponha em terra leve e húmida."
     },
     "sementeira": {
      "dificuldade": 2,
@@ -40240,7 +40271,7 @@
    "toxicidade": null,
    "notas": {
     "estacas": {
-     "6": "Estacas semi-lenhosas."
+     "6": "Use rebentos do ano com a base já firme."
     },
     "podas": {
      "9": "Após a floração, retire ramos fracos pela base e encurte os que floriram até um ramo lateral vigoroso. Prenda novos rebentos; evite podar antes de florir."
@@ -40545,14 +40576,27 @@
     },
     "propagacao.estacas": {
      "estado": "provisorio",
-     "data_revisao": "2026-12-18",
+     "data_revisao": "2026-12-22",
      "alcance": {
-      "verificado": [],
+      "verificado": [
+       "tecnica"
+      ],
       "por_rever": [
-       "texto"
+       "meses",
+       "dificuldade"
       ]
      },
-     "fontes": [],
+     "fontes": [
+      {
+       "titulo": "Jasminum officinale — RHS Plant Profile",
+       "url": "https://www.rhs.org.uk/plants/9454/jasminum-officinale/details",
+       "seccao": "Propagation",
+       "consultado": "2026-12-22",
+       "sustenta": [
+        "tecnica"
+       ]
+      }
+     ],
      "nota": "Método com parâmetros herdados sem validação documental individual de época e dificuldade. Não tomar os meses ou grau de facilidade como garantia.",
      "adaptacao_local": {
       "estado": "provisoria",
@@ -40988,7 +41032,7 @@
       5,
       6
      ],
-     "nota": null
+     "nota": "Corte pontas jovens e tenras no início do verão, depois da floração; ponha a base em terra leve húmida e proteja da secura."
     },
     "sementeira": {
      "dificuldade": 2,
@@ -41396,7 +41440,7 @@
     },
     "propagacao.estacas": {
      "estado": "parcial",
-     "data_revisao": "2026-12-18",
+     "data_revisao": "2026-12-22",
      "alcance": {
       "verificado": [
        "tecnica"
@@ -41412,6 +41456,15 @@
        "url": "https://www.rhs.org.uk/propagation/softwood-cuttings",
        "seccao": "Suitable for... deciduous magnolias, some maples, Hydrangea, shrubs; not all taxa/cultivars independently checked",
        "consultado": "2026-12-18",
+       "sustenta": [
+        "tecnica"
+       ]
+      },
+      {
+       "titulo": "Syringa vulgaris — RHS Plant Profile",
+       "url": "https://www.rhs.org.uk/plants/99011/syringa-vulgaris/details",
+       "seccao": "Propagation",
+       "consultado": "2026-12-22",
        "sustenta": [
         "tecnica"
        ]
@@ -41481,7 +41534,7 @@
       8,
       9
      ],
-     "nota": "Com hormona; enraíza em 4–8 semanas."
+     "nota": "Corte rebentos do ano com a base já firme (semilenhosos); use terra drenante e mantenha humidade. Com hormona, conte 4–8 semanas."
     },
     "sementeira": {
      "dificuldade": 1,
@@ -41869,14 +41922,27 @@
     },
     "propagacao.estacas": {
      "estado": "provisorio",
-     "data_revisao": "2026-12-18",
+     "data_revisao": "2026-12-22",
      "alcance": {
-      "verificado": [],
+      "verificado": [
+       "tecnica"
+      ],
       "por_rever": [
-       "texto"
+       "meses",
+       "dificuldade"
       ]
      },
-     "fontes": [],
+     "fontes": [
+      {
+       "titulo": "Callistemon citrinus — RHS Plant Profile",
+       "url": "https://www.rhs.org.uk/plants/2687/callistemon-citrinus/details",
+       "seccao": "Propagation",
+       "consultado": "2026-12-22",
+       "sustenta": [
+        "tecnica"
+       ]
+      }
+     ],
      "nota": "Método com parâmetros herdados sem validação documental individual de época e dificuldade. Não tomar os meses ou grau de facilidade como garantia.",
      "adaptacao_local": {
       "estado": "provisoria",
@@ -44042,7 +44108,7 @@
       8,
       9
      ],
-     "nota": "Enraíza em 4–8 semanas. Guarde abrigada no primeiro inverno."
+     "nota": "No fim da primavera use pontas tenras; no verão, ramos do ano com a base firme (semilenhosos). Enraíze em vaso aquecido por baixo, 4–8 semanas; abrigue no primeiro inverno."
     },
     "sementeira": {
      "dificuldade": 2,
@@ -44405,14 +44471,27 @@
     },
     "propagacao.estacas": {
      "estado": "provisorio",
-     "data_revisao": "2026-12-18",
+     "data_revisao": "2026-12-22",
      "alcance": {
-      "verificado": [],
+      "verificado": [
+       "tecnica"
+      ],
       "por_rever": [
-       "texto"
+       "meses",
+       "dificuldade"
       ]
      },
-     "fontes": [],
+     "fontes": [
+      {
+       "titulo": "Tibouchina urvilleana — RHS Plant Profile",
+       "url": "https://www.rhs.org.uk/plants/18220/tibouchina-urvilleana/details",
+       "seccao": "Propagation",
+       "consultado": "2026-12-22",
+       "sustenta": [
+        "tecnica"
+       ]
+      }
+     ],
      "nota": "Método com parâmetros herdados sem validação documental individual de época e dificuldade. Não tomar os meses ou grau de facilidade como garantia.",
      "adaptacao_local": {
       "estado": "provisoria",
@@ -60391,7 +60470,7 @@
      "meses": [
       2
      ],
-     "nota": "Use estacas lenhosas de 20 a 30 cm."
+     "nota": "Corte ramos maduros e duros com 20 a 30 cm durante o repouso; use material corretamente identificado."
     },
     "sementeira": {
      "dificuldade": 2,
@@ -65641,7 +65720,7 @@
       8,
       9
      ],
-     "nota": "Estacas semi-lenhosas no verão, de planta-mãe identificada; controlar humidade e ventilação, sem encharcar o substrato."
+     "nota": "No verão, corte rebentos do ano com base firme (semilenhosos), de planta-mãe identificada. Mantenha humidade e ventilação, sem encharcar."
     },
     "sementeira": {
      "dificuldade": 3,
@@ -67255,7 +67334,7 @@
       6,
       7
      ],
-     "nota": "Lenhosas no repouso; herbáceas no início do verão, com calor de fundo. O enraizamento depende do clone e das condições; o sucesso não é igual em todas as cultivares."
+     "nota": "Use ramos maduros e duros no repouso; no início do verão, rebentos tenros em vaso aquecido por baixo. O sucesso varia com a variedade."
     },
     "enxertia": {
      "dificuldade": 2,
@@ -67304,11 +67383,11 @@
    "toxicidade": "A polpa dos frutos maduros é comestível, confirmada a espécie. Não coma folhas, ramos ou sementes; não mastigue nem triture os caroços e retire-os antes de fazer sumo, pois contêm compostos cianogénicos.",
    "notas": {
     "estacas": {
-     "1": "Material lenhoso de ramos do ano, durante o repouso.",
-     "6": "Material herbáceo no início do verão; calor de fundo e humidade controlada.",
-     "7": "Material herbáceo no início do verão; calor de fundo e humidade controlada.",
-     "11": "Material lenhoso de ramos do ano, durante o repouso.",
-     "12": "Material lenhoso de ramos do ano, durante o repouso."
+     "1": "",
+     "6": "",
+     "7": "",
+     "11": "",
+     "12": ""
     },
     "colheita": {
      "7": "Colha apenas frutos maduros de espécie identificada. Corte ou rode com cuidado; retire o caroço inteiro e não coma sementes.",
@@ -67725,7 +67804,7 @@
       8,
       9
      ],
-     "nota": "Para conservar o clone, estacas semi-lenhosas de planta-mãe identificada, com calor de fundo e humidade controlada; evite encharcar o substrato. Cultivar masculina, também conhecida por Bell’s Sunrise; a semente não reproduz o clone."
+     "nota": "Para conservar o clone masculino Bell’s Sunrise, corte rebentos semilenhosos da planta identificada. Use calor por baixo e humidade controlada, sem encharcar; a semente não conserva o clone."
     }
    },
    "metodo_recomendado": [
@@ -68496,7 +68575,7 @@
       6,
       7
      ],
-     "nota": "Estacas lenhosas no repouso ou herbáceas no início do verão; use material de uma planta-mãe identificada para conservar a cultivar."
+     "nota": "Use ramos maduros e duros no inverno; no início do verão, corte rebentos tenros de planta-mãe identificada para conservar a variedade."
     },
     "sementeira": {
      "dificuldade": 1,
@@ -68564,11 +68643,11 @@
    "invasora": false,
    "notas": {
     "estacas": {
-     "1": "Material lenhoso durante o repouso.",
-     "2": "Material lenhoso durante o repouso.",
-     "6": "Material herbáceo no início do verão, protegido da desidratação.",
-     "7": "Material herbáceo no início do verão, protegido da desidratação.",
-     "12": "Material lenhoso durante o repouso."
+     "1": "",
+     "2": "",
+     "6": "",
+     "7": "",
+     "12": ""
     },
     "colheita": {
      "7": "Colha bagas plenamente maduras e vermelhas, com cuidado ou sacudindo-as sobre um pano. Não coma frutos verdes; se toma varfarina, fale primeiro com o médico ou farmacêutico.",
@@ -69035,7 +69114,7 @@
       7,
       8
      ],
-     "nota": "Estacas semi-lenhosas de rebentos do ano, com a base já firme, de planta-mãe identificada. Enraíze em substrato drenante, mantendo humidade sem encharcar e protegendo do sol forte."
+     "nota": "Corte ramos do ano, com a base já firme (semilenhosos), de uma variedade identificada. Ponha em terra leve e drenante, húmida sem encharcar; evite sol forte."
     },
     "sementeira": {
      "dificuldade": 2,
