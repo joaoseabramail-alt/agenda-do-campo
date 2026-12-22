@@ -27,6 +27,7 @@ const expected=structuredClone(ot);for(const x of m.tratamentos)expected.tratame
 assert.deepEqual(nt,expected,'Alteração não autorizada em tratamentos');
 for(const p of now.plantas){const q=map.get(p.id);assert.deepEqual(p.colheita,q.colheita);for(const k of ['plantar','plantacao','poda'])assert.deepEqual(p[k],q[k]);}
 // index.html remains unchanged by the patch; tested by source equality during build.
-const sw=sha(currentPlant)===m.base_plant_sha256||sha(currentPlant)===m.output_plant_sha256?fs.readFileSync('sw.js','utf8'):show(process.env.AGENDA_V145_OUTPUT_COMMIT||'4849c0c','sw.js');
+if(sha(currentPlant)!==m.base_plant_sha256&&sha(currentPlant)!==m.output_plant_sha256){assert.equal(sha(show('a456a7b','plantas.json')),m.output_plant_sha256,'OUTPUT v145 publicado incorreto');assert.equal(sha(show('a456a7b','tratamentos.json')),m.output_treat_sha256,'Tratamentos v145 publicados incorretos');}
+const sw=sha(currentPlant)===m.base_plant_sha256||sha(currentPlant)===m.output_plant_sha256?fs.readFileSync('sw.js','utf8'):show('a456a7b','sw.js');
 assert(/const C=["']agenda-v145["']/.test(sw),'Cache v145 incorreta');
 console.log('Teste v145 OK: 20 culturas, '+count+' notas mensais, 1 texto em quaresmeira, 0 meses/estados alterados.');

@@ -623,6 +623,10 @@
      "3": "Em viveiro protegido, garfo à inglesa com lingueta em porta-enxerto jovem ainda dormente.",
      "7": "Borbulha em T se a casca descolar facilmente e o gomo estiver bem formado.",
      "8": "Borbulha em T se a casca descolar facilmente e o gomo estiver bem formado."
+    },
+    "colheita": {
+     "8": "Colha quando a casca verde exterior se abrir. Retire a cobertura, seque as amêndoas sem demora e guarde-as bem secas.",
+     "9": "Colha quando a casca verde exterior se abrir. Retire a cobertura, seque as amêndoas sem demora e guarde-as bem secas."
     }
    },
    "metodo_recomendado": [
@@ -965,10 +969,11 @@
     },
     "colheita": {
      "estado": "parcial",
-     "data_revisao": "2026-12-18",
+     "data_revisao": "2026-12-22",
      "alcance": {
       "verificado": [
-       "tecnica"
+       "tecnica",
+       "texto"
       ],
       "por_rever": [
        "meses"
@@ -983,9 +988,18 @@
        "sustenta": [
         "tecnica"
        ]
+      },
+      {
+       "titulo": "UC IPM — Harvesting and Storing Almonds",
+       "url": "https://ipm.ucanr.edu/home-and-landscape/harvesting-and-storing-almonds/",
+       "seccao": "Harvesting and Storing Almonds",
+       "consultado": "2026-12-22",
+       "sustenta": [
+        "texto"
+       ]
       }
      ],
-     "nota": "Os critérios de maturação são genéricos; os meses já registados não foram validados para cultivar, altitude e microclima de Sardoura.",
+     "nota": "Sinal de maturação e apanha revistos; meses ainda por validar em Sardoura.",
      "adaptacao_local": {
       "estado": "provisoria",
       "nota": "Não há observações fenológicas datadas nesta parcela de Sardoura; a época pode variar com o ano e a cultivar."
@@ -1507,10 +1521,11 @@
     },
     "colheita": {
      "estado": "parcial",
-     "data_revisao": "2026-12-18",
+     "data_revisao": "2026-12-22",
      "alcance": {
       "verificado": [
-       "tecnica"
+       "tecnica",
+       "texto"
       ],
       "por_rever": [
        "meses"
@@ -1525,9 +1540,18 @@
        "sustenta": [
         "tecnica"
        ]
+      },
+      {
+       "titulo": "RHS — How to grow mulberries",
+       "url": "https://www.rhs.org.uk/fruit/mulberries/grow-your-own",
+       "seccao": "Harvesting",
+       "consultado": "2026-12-22",
+       "sustenta": [
+        "texto"
+       ]
       }
      ],
-     "nota": "Os critérios de maturação são genéricos; os meses já registados não foram validados para cultivar, altitude e microclima de Sardoura.",
+     "nota": "Sinal de maturação e apanha revistos; meses ainda por validar em Sardoura.",
      "adaptacao_local": {
       "estado": "provisoria",
       "nota": "Não há observações fenológicas datadas nesta parcela de Sardoura; a época pode variar com o ano e a cultivar."
@@ -1580,6 +1604,12 @@
       "estado": "provisoria",
       "nota": "Sardoura: confirmação local pendente; não generalizar os parâmetros herdados."
      }
+    }
+   },
+   "notas": {
+    "colheita": {
+     "6": "Colha as amoras bem escuras, macias e sumarentas, sem apertar. Apanhe em várias passagens e consuma ou refrigere depressa.",
+     "7": "Colha as amoras bem escuras, macias e sumarentas, sem apertar. Apanhe em várias passagens e consuma ou refrigere depressa."
     }
    }
   },
@@ -1690,6 +1720,9 @@
     "enx": {
      "4": "Em anos quentes, estas condições podem ocorrer a partir de meados de abril.",
      "5": "Em anos tardios, podem surgir só em meados de maio. Evite calor intenso que desidrate o garfo."
+    },
+    "colheita": {
+     "9": "Recolha as avelãs quando ficarem castanhas e se soltarem dos invólucros. Separe as danificadas e ponha as restantes a secar logo."
     }
    },
    "metodo_recomendado": [
@@ -2019,10 +2052,11 @@
     },
     "colheita": {
      "estado": "parcial",
-     "data_revisao": "2026-12-18",
+     "data_revisao": "2026-12-22",
      "alcance": {
       "verificado": [
-       "tecnica"
+       "tecnica",
+       "texto"
       ],
       "por_rever": [
        "meses"
@@ -2037,9 +2071,18 @@
        "sustenta": [
         "tecnica"
        ]
+      },
+      {
+       "titulo": "Oregon State University Extension — Harvesting, Handling, and Storing Nuts from the Home Orchard",
+       "url": "https://extension.oregonstate.edu/sites/extd8/files/documents/12281/harvesting-handling-storing-nuts.pdf",
+       "seccao": "Harvesting / Handling after harvest",
+       "consultado": "2026-12-22",
+       "sustenta": [
+        "texto"
+       ]
       }
      ],
-     "nota": "Os critérios de maturação são genéricos; os meses já registados não foram validados para cultivar, altitude e microclima de Sardoura.",
+     "nota": "Sinal de maturação e apanha revistos; meses ainda por validar em Sardoura.",
      "adaptacao_local": {
       "estado": "provisoria",
       "nota": "Não há observações fenológicas datadas nesta parcela de Sardoura; a época pode variar com o ano e a cultivar."
@@ -5094,6 +5137,10 @@
      "2": "Em viveiro protegido, garfo à inglesa com lingueta em porta-enxerto jovem ainda dormente.",
      "3": "Em viveiro protegido, garfo à inglesa com lingueta em porta-enxerto jovem ainda dormente.",
      "8": "Borbulha em T se a casca descolar facilmente e o gomo estiver bem formado."
+    },
+    "colheita": {
+     "6": "Colha damascos com cor desenvolvida e ligeiramente macios; rode-os com cuidado. Não parta nem coma o miolo do caroço.",
+     "7": "Colha damascos com cor desenvolvida e ligeiramente macios; rode-os com cuidado. Não parta nem coma o miolo do caroço."
     }
    },
    "metodo_recomendado": [
@@ -5379,10 +5426,11 @@
     },
     "colheita": {
      "estado": "parcial",
-     "data_revisao": "2026-12-18",
+     "data_revisao": "2026-12-22",
      "alcance": {
       "verificado": [
-       "tecnica"
+       "tecnica",
+       "texto"
       ],
       "por_rever": [
        "meses"
@@ -5397,9 +5445,18 @@
        "sustenta": [
         "tecnica"
        ]
+      },
+      {
+       "titulo": "RHS — How to grow apricots",
+       "url": "https://www.rhs.org.uk/fruit/apricots/grow-your-own",
+       "seccao": "Harvesting",
+       "consultado": "2026-12-22",
+       "sustenta": [
+        "texto"
+       ]
       }
      ],
-     "nota": "Os critérios de maturação são genéricos; os meses já registados não foram validados para cultivar, altitude e microclima de Sardoura.",
+     "nota": "Sinal de maturação e apanha revistos; meses ainda por validar em Sardoura.",
      "adaptacao_local": {
       "estado": "provisoria",
       "nota": "Não há observações fenológicas datadas nesta parcela de Sardoura; a época pode variar com o ano e a cultivar."
@@ -5945,7 +6002,7 @@
       },
       {
        "titulo": "University of Maryland Extension — Less Common Fruits for a Home Garden",
-       "url": "https://dev.extension.umd.edu/resource/less-common-fruits-home-garden",
+       "url": "https://extension.umd.edu/resource/less-common-fruits-home-garden",
        "seccao": "Persimmon",
        "consultado": "2026-12-22",
        "sustenta": [
@@ -6111,6 +6168,11 @@
     "estacas": {
      "7": "Estacas semi-lenhosas com hormona de enraizamento; enraízam devagar.",
      "8": "Estacas semi-lenhosas com hormona, em abrigo húmido."
+    },
+    "colheita": {
+     "10": "Colha os frutos que caírem sãos ou se soltarem com um toque leve. A casca pode continuar verde; consuma-os ou refrigere cedo.",
+     "11": "Colha os frutos que caírem sãos ou se soltarem com um toque leve. A casca pode continuar verde; consuma-os ou refrigere cedo.",
+     "12": "Colha os frutos que caírem sãos ou se soltarem com um toque leve. A casca pode continuar verde; consuma-os ou refrigere cedo."
     }
    },
    "metodo_recomendado": [
@@ -6442,10 +6504,11 @@
     },
     "colheita": {
      "estado": "parcial",
-     "data_revisao": "2026-12-18",
+     "data_revisao": "2026-12-22",
      "alcance": {
       "verificado": [
-       "tecnica"
+       "tecnica",
+       "texto"
       ],
       "por_rever": [
        "meses"
@@ -6460,9 +6523,18 @@
        "sustenta": [
         "tecnica"
        ]
+      },
+      {
+       "titulo": "UC ANR — Feijoa for Home Landscapes",
+       "url": "https://ucanr.edu/blog/real-dirt/article/feijoa-pineapple-guava",
+       "seccao": "Harvesting",
+       "consultado": "2026-12-22",
+       "sustenta": [
+        "texto"
+       ]
       }
      ],
-     "nota": "Os critérios de maturação são genéricos; os meses já registados não foram validados para cultivar, altitude e microclima de Sardoura.",
+     "nota": "Sinal de maturação e apanha revistos; meses ainda por validar em Sardoura.",
      "adaptacao_local": {
       "estado": "provisoria",
       "nota": "Não há observações fenológicas datadas nesta parcela de Sardoura; a época pode variar com o ano e a cultivar."
@@ -7734,6 +7806,10 @@
     "enx": {
      "4": "Garfo de fenda ou à inglesa ao colo, apenas se o estado vegetativo ainda o permitir.",
      "8": "Em plantas jovens, borbulha em escudo quando a casca descolar facilmente."
+    },
+    "colheita": {
+     "9": "Colha os marmelos firmes, amarelos e muito perfumados, antes das geadas. Corte pelo pé; use-os cozinhados em compotas ou geleias.",
+     "10": "Colha os marmelos firmes, amarelos e muito perfumados, antes das geadas. Corte pelo pé; use-os cozinhados em compotas ou geleias."
     }
    },
    "metodo_recomendado": [
@@ -8071,10 +8147,11 @@
     },
     "colheita": {
      "estado": "parcial",
-     "data_revisao": "2026-12-18",
+     "data_revisao": "2026-12-22",
      "alcance": {
       "verificado": [
-       "tecnica"
+       "tecnica",
+       "texto"
       ],
       "por_rever": [
        "meses"
@@ -8089,9 +8166,18 @@
        "sustenta": [
         "tecnica"
        ]
+      },
+      {
+       "titulo": "RHS — How to Grow Quinces",
+       "url": "https://www.rhs.org.uk/fruit/quince/grow-your-own",
+       "seccao": "Harvesting",
+       "consultado": "2026-12-22",
+       "sustenta": [
+        "texto"
+       ]
       }
      ],
-     "nota": "Os critérios de maturação são genéricos; os meses já registados não foram validados para cultivar, altitude e microclima de Sardoura.",
+     "nota": "Sinal de maturação e apanha revistos; meses ainda por validar em Sardoura.",
      "adaptacao_local": {
       "estado": "provisoria",
       "nota": "Não há observações fenológicas datadas nesta parcela de Sardoura; a época pode variar com o ano e a cultivar."
@@ -8221,6 +8307,11 @@
      "3": "Escolha solo bem drenado e um local abrigado. Adie se houver risco de geada. Prefira um local soalheiro.",
      "10": "Escolha solo bem drenado e um local abrigado. Adie se houver risco de geada. Prefira um local soalheiro.",
      "11": "Escolha solo bem drenado e um local abrigado. Adie se houver risco de geada. Prefira um local soalheiro."
+    },
+    "colheita": {
+     "10": "Colha só medronhos vermelhos e macios, sem esmagar. Consuma ou processe depressa para evitar perdas e fermentação indesejada.",
+     "11": "Colha só medronhos vermelhos e macios, sem esmagar. Consuma ou processe depressa para evitar perdas e fermentação indesejada.",
+     "12": "Colha só medronhos vermelhos e macios, sem esmagar. Consuma ou processe depressa para evitar perdas e fermentação indesejada."
     }
    },
    "revisao": {
@@ -8499,10 +8590,11 @@
     },
     "colheita": {
      "estado": "parcial",
-     "data_revisao": "2026-12-18",
+     "data_revisao": "2026-12-22",
      "alcance": {
       "verificado": [
-       "tecnica"
+       "tecnica",
+       "texto"
       ],
       "por_rever": [
        "meses"
@@ -8517,9 +8609,18 @@
        "sustenta": [
         "tecnica"
        ]
+      },
+      {
+       "titulo": "RHS — Arbutus unedo",
+       "url": "https://www.rhs.org.uk/plants/1473/arbutus-unedo/details",
+       "seccao": "Botanical details / Fruit",
+       "consultado": "2026-12-22",
+       "sustenta": [
+        "texto"
+       ]
       }
      ],
-     "nota": "Os critérios de maturação são genéricos; os meses já registados não foram validados para cultivar, altitude e microclima de Sardoura.",
+     "nota": "Sinal de maturação e apanha revistos; meses ainda por validar em Sardoura.",
      "adaptacao_local": {
       "estado": "provisoria",
       "nota": "Não há observações fenológicas datadas nesta parcela de Sardoura; a época pode variar com o ano e a cultivar."
@@ -8683,6 +8784,10 @@
      "2": "À inglesa em porta-enxerto jovem ainda dormente, com garfo também em repouso.",
      "3": "Só no início do mês, antes da rebentação. À inglesa em porta-enxerto jovem ainda dormente, com garfo também em repouso.",
      "8": "No fim do mês. Borbulha em T de olho dormente, se a casca descolar facilmente. O gomo deverá rebentar na primavera seguinte."
+    },
+    "colheita": {
+     "7": "Colha quando tiver cor de fundo madura e ceder ligeiramente ao toque. Rode ou corte sem ferir; não coma o interior do caroço.",
+     "8": "Colha quando tiver cor de fundo madura e ceder ligeiramente ao toque. Rode ou corte sem ferir; não coma o interior do caroço."
     }
    },
    "revisao": {
@@ -8948,10 +9053,11 @@
     },
     "colheita": {
      "estado": "parcial",
-     "data_revisao": "2026-12-18",
+     "data_revisao": "2026-12-22",
      "alcance": {
       "verificado": [
-       "tecnica"
+       "tecnica",
+       "texto"
       ],
       "por_rever": [
        "meses"
@@ -8966,9 +9072,18 @@
        "sustenta": [
         "tecnica"
        ]
+      },
+      {
+       "titulo": "RHS — How to grow nectarines",
+       "url": "https://www.rhs.org.uk/fruit/nectarines/grow-your-own",
+       "seccao": "Harvesting",
+       "consultado": "2026-12-22",
+       "sustenta": [
+        "texto"
+       ]
       }
      ],
-     "nota": "Os critérios de maturação são genéricos; os meses já registados não foram validados para cultivar, altitude e microclima de Sardoura.",
+     "nota": "Sinal de maturação e apanha revistos; meses ainda por validar em Sardoura.",
      "adaptacao_local": {
       "estado": "provisoria",
       "nota": "Não há observações fenológicas datadas nesta parcela de Sardoura; a época pode variar com o ano e a cultivar."
@@ -9183,6 +9298,10 @@
     "podas": {
      "6": "Poda logo depois da colheita.",
      "7": "Terminar a poda; tire ramos que enchem o centro."
+    },
+    "colheita": {
+     "5": "Colha nêsperas bem coloridas e ligeiramente macias, sem as pisar. Corte o pé com tesoura e consuma ou refrigere rapidamente.",
+     "6": "Colha nêsperas bem coloridas e ligeiramente macias, sem as pisar. Corte o pé com tesoura e consuma ou refrigere rapidamente."
     }
    },
    "metodo_recomendado": [
@@ -9440,10 +9559,11 @@
     },
     "colheita": {
      "estado": "parcial",
-     "data_revisao": "2026-12-18",
+     "data_revisao": "2026-12-22",
      "alcance": {
       "verificado": [
-       "tecnica"
+       "tecnica",
+       "texto"
       ],
       "por_rever": [
        "meses"
@@ -9458,9 +9578,18 @@
        "sustenta": [
         "tecnica"
        ]
+      },
+      {
+       "titulo": "UC Master Gardeners of Sonoma County — Loquats",
+       "url": "https://ucanr.edu/site/mg-sonoma/loquats",
+       "seccao": "Loquat Fruit and Foliage / Harvest",
+       "consultado": "2026-12-22",
+       "sustenta": [
+        "texto"
+       ]
       }
      ],
-     "nota": "Os critérios de maturação são genéricos; os meses já registados não foram validados para cultivar, altitude e microclima de Sardoura.",
+     "nota": "Sinal de maturação e apanha revistos; meses ainda por validar em Sardoura.",
      "adaptacao_local": {
       "estado": "provisoria",
       "nota": "Não há observações fenológicas datadas nesta parcela de Sardoura; a época pode variar com o ano e a cultivar."
@@ -11826,6 +11955,9 @@
     "plantar": {
      "2": "Plante em repouso, sem geada nem encharcamento.",
      "3": "Plante em repouso, sem geada nem encharcamento."
+    },
+    "colheita": {
+     "9": "Colha quando a cobertura exterior se soltar facilmente e os frutos caírem com sacudidelas leves. Retire a cobertura e seque depressa."
     }
    },
    "metodo_recomendado": [
@@ -12133,10 +12265,11 @@
     },
     "colheita": {
      "estado": "parcial",
-     "data_revisao": "2026-12-18",
+     "data_revisao": "2026-12-22",
      "alcance": {
       "verificado": [
-       "tecnica"
+       "tecnica",
+       "texto"
       ],
       "por_rever": [
        "meses"
@@ -12151,9 +12284,18 @@
        "sustenta": [
         "tecnica"
        ]
+      },
+      {
+       "titulo": "UC IPM — Harvest / Pistachio",
+       "url": "https://ipm.ucanr.edu/agriculture/pistachio/harvest/",
+       "seccao": "Harvest / Hulling and drying",
+       "consultado": "2026-12-22",
+       "sustenta": [
+        "texto"
+       ]
       }
      ],
-     "nota": "Os critérios de maturação são genéricos; os meses já registados não foram validados para cultivar, altitude e microclima de Sardoura.",
+     "nota": "Sinal de maturação e apanha revistos; meses ainda por validar em Sardoura.",
      "adaptacao_local": {
       "estado": "provisoria",
       "nota": "Não há observações fenológicas datadas nesta parcela de Sardoura; a época pode variar com o ano e a cultivar."
@@ -12324,6 +12466,11 @@
     "plantar": {
      "2": "Prefira o fim do repouso, antes da rebentação, sem geada nem solo encharcado.",
      "3": "Prefira o fim do repouso, antes da rebentação, sem geada nem solo encharcado."
+    },
+    "colheita": {
+     "9": "Colha romãs pesadas, com cor desenvolvida e som metálico ao bater. Corte o pé com tesoura: não amadurecem depois de colhidas.",
+     "10": "Colha romãs pesadas, com cor desenvolvida e som metálico ao bater. Corte o pé com tesoura: não amadurecem depois de colhidas.",
+     "11": "Colha romãs pesadas, com cor desenvolvida e som metálico ao bater. Corte o pé com tesoura: não amadurecem depois de colhidas."
     }
    },
    "metodo_recomendado": [
@@ -12691,10 +12838,11 @@
     },
     "colheita": {
      "estado": "parcial",
-     "data_revisao": "2026-12-18",
+     "data_revisao": "2026-12-22",
      "alcance": {
       "verificado": [
-       "tecnica"
+       "tecnica",
+       "texto"
       ],
       "por_rever": [
        "meses"
@@ -12709,9 +12857,18 @@
        "sustenta": [
         "tecnica"
        ]
+      },
+      {
+       "titulo": "UC Master Gardeners of Placer County — Pomegranates",
+       "url": "https://ucanr.edu/site/uc-master-gardeners-placer-county/article/pomegranates",
+       "seccao": "Harvesting / picking fruit",
+       "consultado": "2026-12-22",
+       "sustenta": [
+        "texto"
+       ]
       }
      ],
-     "nota": "Os critérios de maturação são genéricos; os meses já registados não foram validados para cultivar, altitude e microclima de Sardoura.",
+     "nota": "Sinal de maturação e apanha revistos; meses ainda por validar em Sardoura.",
      "adaptacao_local": {
       "estado": "provisoria",
       "nota": "Não há observações fenológicas datadas nesta parcela de Sardoura; a época pode variar com o ano e a cultivar."
@@ -12854,7 +13011,14 @@
    "autoctone": null,
    "toxicidade": null,
    "notas": {
-    "podas": {}
+    "podas": {},
+    "colheita": {
+     "6": "Colha framboesas com cor madura que se soltem facilmente. Não aperte; refrigere depressa. Não ficam mais doces depois da apanha.",
+     "7": "Colha framboesas com cor madura que se soltem facilmente. Não aperte; refrigere depressa. Não ficam mais doces depois da apanha.",
+     "8": "Colha framboesas com cor madura que se soltem facilmente. Não aperte; refrigere depressa. Não ficam mais doces depois da apanha.",
+     "9": "Colha framboesas com cor madura que se soltem facilmente. Não aperte; refrigere depressa. Não ficam mais doces depois da apanha.",
+     "10": "Colha framboesas com cor madura que se soltem facilmente. Não aperte; refrigere depressa. Não ficam mais doces depois da apanha."
+    }
    },
    "metodo_recomendado": [
     "divisao"
@@ -13150,10 +13314,11 @@
     },
     "colheita": {
      "estado": "parcial",
-     "data_revisao": "2026-12-18",
+     "data_revisao": "2026-12-22",
      "alcance": {
       "verificado": [
-       "tecnica"
+       "tecnica",
+       "texto"
       ],
       "por_rever": [
        "meses"
@@ -13168,9 +13333,18 @@
        "sustenta": [
         "tecnica"
        ]
+      },
+      {
+       "titulo": "RHS — How to grow raspberries",
+       "url": "https://www.rhs.org.uk/fruit/raspberries/grow-your-own",
+       "seccao": "Harvesting",
+       "consultado": "2026-12-22",
+       "sustenta": [
+        "texto"
+       ]
       }
      ],
-     "nota": "Os critérios de maturação são genéricos; os meses já registados não foram validados para cultivar, altitude e microclima de Sardoura.",
+     "nota": "Sinal de maturação e apanha revistos; meses ainda por validar em Sardoura.",
      "adaptacao_local": {
       "estado": "provisoria",
       "nota": "Não há observações fenológicas datadas nesta parcela de Sardoura; a época pode variar com o ano e a cultivar."
@@ -13580,10 +13754,11 @@
     },
     "colheita": {
      "estado": "parcial",
-     "data_revisao": "2026-12-18",
+     "data_revisao": "2026-12-22",
      "alcance": {
       "verificado": [
-       "tecnica"
+       "tecnica",
+       "texto"
       ],
       "por_rever": [
        "meses"
@@ -13598,9 +13773,18 @@
        "sustenta": [
         "tecnica"
        ]
+      },
+      {
+       "titulo": "RHS — How to grow redcurrants",
+       "url": "https://www.rhs.org.uk/fruit/redcurrants/grow-your-own",
+       "seccao": "Harvesting",
+       "consultado": "2026-12-22",
+       "sustenta": [
+        "texto"
+       ]
       }
      ],
-     "nota": "Os critérios de maturação são genéricos; os meses já registados não foram validados para cultivar, altitude e microclima de Sardoura.",
+     "nota": "Sinal de maturação e apanha revistos; meses ainda por validar em Sardoura.",
      "adaptacao_local": {
       "estado": "provisoria",
       "nota": "Não há observações fenológicas datadas nesta parcela de Sardoura; a época pode variar com o ano e a cultivar."
@@ -13653,6 +13837,12 @@
       "estado": "provisoria",
       "nota": "Sardoura: confirmação local pendente; não generalizar os parâmetros herdados."
      }
+    }
+   },
+   "notas": {
+    "colheita": {
+     "6": "Colha cachos de bagas bem coloridas, cheias e firmes, com tesoura. Manuseie com cuidado e refrigere após colher.",
+     "7": "Colha cachos de bagas bem coloridas, cheias e firmes, com tesoura. Manuseie com cuidado e refrigere após colher."
     }
    }
   },
@@ -14310,6 +14500,11 @@
     "estacas": {
      "6": "Usar pontas jovens, ainda tenras, no fim da primavera/início do verão.",
      "7": "Usar rebentos saudáveis, já parcialmente firmes (estacas semilenhosas)."
+    },
+    "colheita": {
+     "6": "Espere alguns dias depois de os mirtilos ficarem azuis; ficam mais doces na planta. Colha os que se soltam facilmente e arrefeça-os.",
+     "7": "Espere alguns dias depois de os mirtilos ficarem azuis; ficam mais doces na planta. Colha os que se soltam facilmente e arrefeça-os.",
+     "8": "Espere alguns dias depois de os mirtilos ficarem azuis; ficam mais doces na planta. Colha os que se soltam facilmente e arrefeça-os."
     }
    },
    "metodo_recomendado": [
@@ -14575,10 +14770,11 @@
     },
     "colheita": {
      "estado": "parcial",
-     "data_revisao": "2026-12-18",
+     "data_revisao": "2026-12-22",
      "alcance": {
       "verificado": [
-       "tecnica"
+       "tecnica",
+       "texto"
       ],
       "por_rever": [
        "meses"
@@ -14593,9 +14789,18 @@
        "sustenta": [
         "tecnica"
        ]
+      },
+      {
+       "titulo": "Oregon State University Extension — Growing blueberries in your home garden",
+       "url": "https://extension.oregonstate.edu/catalog/ec-1304-growing-blueberries-your-home-garden",
+       "seccao": "Harvesting",
+       "consultado": "2026-12-22",
+       "sustenta": [
+        "texto"
+       ]
       }
      ],
-     "nota": "Os critérios de maturação são genéricos; os meses já registados não foram validados para cultivar, altitude e microclima de Sardoura.",
+     "nota": "Sinal de maturação e apanha revistos; meses ainda por validar em Sardoura.",
      "adaptacao_local": {
       "estado": "provisoria",
       "nota": "Não há observações fenológicas datadas nesta parcela de Sardoura; a época pode variar com o ano e a cultivar."
@@ -14749,6 +14954,12 @@
      "4": "Regue para favorecer o enraizamento. Deixe a coroa ao nível do solo.",
      "8": "Regue para favorecer o enraizamento. Deixe a coroa ao nível do solo.",
      "9": "Regue para favorecer o enraizamento. Deixe a coroa ao nível do solo."
+    },
+    "colheita": {
+     "4": "Colha morangos vermelhos por inteiro, com o pé, sem os apertar. Não ficam mais doces depois de colhidos; refrigere cedo.",
+     "5": "Colha morangos vermelhos por inteiro, com o pé, sem os apertar. Não ficam mais doces depois de colhidos; refrigere cedo.",
+     "6": "Colha morangos vermelhos por inteiro, com o pé, sem os apertar. Não ficam mais doces depois de colhidos; refrigere cedo.",
+     "7": "Colha morangos vermelhos por inteiro, com o pé, sem os apertar. Não ficam mais doces depois de colhidos; refrigere cedo."
     }
    },
    "nota_variedade": "Para conservar a variedade de um morangueiro existente, enraíze estolhos de plantas sãs. Para semear, use sementes de uma variedade vendida para esse fim.",
@@ -14984,10 +15195,11 @@
     },
     "colheita": {
      "estado": "parcial",
-     "data_revisao": "2026-12-18",
+     "data_revisao": "2026-12-22",
      "alcance": {
       "verificado": [
-       "tecnica"
+       "tecnica",
+       "texto"
       ],
       "por_rever": [
        "meses"
@@ -15002,9 +15214,18 @@
        "sustenta": [
         "tecnica"
        ]
+      },
+      {
+       "titulo": "RHS — How to grow strawberries",
+       "url": "https://www.rhs.org.uk/fruit/strawberries/grow-your-own",
+       "seccao": "Harvesting",
+       "consultado": "2026-12-22",
+       "sustenta": [
+        "texto"
+       ]
       }
      ],
-     "nota": "Os critérios de maturação são genéricos; os meses já registados não foram validados para cultivar, altitude e microclima de Sardoura.",
+     "nota": "Sinal de maturação e apanha revistos; meses ainda por validar em Sardoura.",
      "adaptacao_local": {
       "estado": "provisoria",
       "nota": "Não há observações fenológicas datadas nesta parcela de Sardoura; a época pode variar com o ano e a cultivar."
@@ -16684,15 +16905,15 @@
      "9": "Semeie diretamente, por etapas. Para colher sementes, prefira a primavera ou o início do verão."
     },
     "colheita": {
-     "3": "Colher folhas antes da floração; para sementes, esperar que amadureçam e sequem na planta.",
-     "4": "Colher folhas antes da floração; para sementes, esperar que amadureçam e sequem na planta.",
-     "5": "Colher folhas antes da floração; para sementes, esperar que amadureçam e sequem na planta.",
-     "6": "Colher folhas antes da floração; para sementes, esperar que amadureçam e sequem na planta.",
-     "7": "Colher folhas antes da floração; para sementes, esperar que amadureçam e sequem na planta.",
-     "8": "Colher folhas antes da floração; para sementes, esperar que amadureçam e sequem na planta.",
-     "9": "Colher folhas antes da floração; para sementes, esperar que amadureçam e sequem na planta.",
-     "10": "Colher folhas antes da floração; para sementes, esperar que amadureçam e sequem na planta.",
-     "11": "Colher folhas antes da floração; para sementes, esperar que amadureçam e sequem na planta."
+     "3": "Colha folhas antes da floração; para sementes, espere que amadureçam e sequem na planta.",
+     "4": "Colha folhas antes da floração; para sementes, espere que amadureçam e sequem na planta.",
+     "5": "Colha folhas antes da floração; para sementes, espere que amadureçam e sequem na planta.",
+     "6": "Colha folhas antes da floração; para sementes, espere que amadureçam e sequem na planta.",
+     "7": "Colha folhas antes da floração; para sementes, espere que amadureçam e sequem na planta.",
+     "8": "Colha folhas antes da floração; para sementes, espere que amadureçam e sequem na planta.",
+     "9": "Colha folhas antes da floração; para sementes, espere que amadureçam e sequem na planta.",
+     "10": "Colha folhas antes da floração; para sementes, espere que amadureçam e sequem na planta.",
+     "11": "Colha folhas antes da floração; para sementes, espere que amadureçam e sequem na planta."
     }
    },
    "revisao": {
@@ -18146,10 +18367,10 @@
      "6": "Semeie em vasos ao abrigo do frio. No exterior, espere pelo fim das geadas e por noites acima de 10 °C."
     },
     "colheita": {
-     "6": "Colher pontas das hastes durante o crescimento, acima de um par de folhas, sem despir a planta.",
-     "7": "Colher pontas das hastes durante o crescimento, acima de um par de folhas, sem despir a planta.",
-     "8": "Colher pontas das hastes durante o crescimento, acima de um par de folhas, sem despir a planta.",
-     "9": "Colher pontas das hastes durante o crescimento, acima de um par de folhas, sem despir a planta."
+     "6": "Colha pontas das hastes durante o crescimento, acima de um par de folhas, sem despir a planta.",
+     "7": "Colha pontas das hastes durante o crescimento, acima de um par de folhas, sem despir a planta.",
+     "8": "Colha pontas das hastes durante o crescimento, acima de um par de folhas, sem despir a planta.",
+     "9": "Colha pontas das hastes durante o crescimento, acima de um par de folhas, sem despir a planta."
     }
    }
   },
@@ -18205,18 +18426,18 @@
      "8": "Semeie diretamente na terra ou no vaso definitivo. Mantenha a humidade durante a germinação."
     },
     "colheita": {
-     "1": "Colher primeiro as hastes exteriores, preservando o centro da planta para continuar a rebentar.",
-     "2": "Colher primeiro as hastes exteriores, preservando o centro da planta para continuar a rebentar.",
-     "3": "Colher primeiro as hastes exteriores, preservando o centro da planta para continuar a rebentar.",
-     "4": "Colher primeiro as hastes exteriores, preservando o centro da planta para continuar a rebentar.",
-     "5": "Colher primeiro as hastes exteriores, preservando o centro da planta para continuar a rebentar.",
-     "6": "Colher primeiro as hastes exteriores, preservando o centro da planta para continuar a rebentar.",
-     "7": "Colher primeiro as hastes exteriores, preservando o centro da planta para continuar a rebentar.",
-     "8": "Colher primeiro as hastes exteriores, preservando o centro da planta para continuar a rebentar.",
-     "9": "Colher primeiro as hastes exteriores, preservando o centro da planta para continuar a rebentar.",
-     "10": "Colher primeiro as hastes exteriores, preservando o centro da planta para continuar a rebentar.",
-     "11": "Colher primeiro as hastes exteriores, preservando o centro da planta para continuar a rebentar.",
-     "12": "Colher primeiro as hastes exteriores, preservando o centro da planta para continuar a rebentar."
+     "1": "Colha primeiro as hastes exteriores, preservando o centro da planta para continuar a rebentar.",
+     "2": "Colha primeiro as hastes exteriores, preservando o centro da planta para continuar a rebentar.",
+     "3": "Colha primeiro as hastes exteriores, preservando o centro da planta para continuar a rebentar.",
+     "4": "Colha primeiro as hastes exteriores, preservando o centro da planta para continuar a rebentar.",
+     "5": "Colha primeiro as hastes exteriores, preservando o centro da planta para continuar a rebentar.",
+     "6": "Colha primeiro as hastes exteriores, preservando o centro da planta para continuar a rebentar.",
+     "7": "Colha primeiro as hastes exteriores, preservando o centro da planta para continuar a rebentar.",
+     "8": "Colha primeiro as hastes exteriores, preservando o centro da planta para continuar a rebentar.",
+     "9": "Colha primeiro as hastes exteriores, preservando o centro da planta para continuar a rebentar.",
+     "10": "Colha primeiro as hastes exteriores, preservando o centro da planta para continuar a rebentar.",
+     "11": "Colha primeiro as hastes exteriores, preservando o centro da planta para continuar a rebentar.",
+     "12": "Colha primeiro as hastes exteriores, preservando o centro da planta para continuar a rebentar."
     }
    },
    "revisao": {
@@ -45214,9 +45435,9 @@
      "6": "Habitue as mudas ao exterior aos poucos. Transplante só depois de passar o risco de geada, com o solo quente. Mantenha o torrão inteiro."
     },
     "colheita": {
-     "8": "Para guardar, colher com a casca dura e antes das primeiras geadas; conservar o pedúnculo.",
-     "9": "Para guardar, colher com a casca dura e antes das primeiras geadas; conservar o pedúnculo.",
-     "10": "Para guardar, colher com a casca dura e antes das primeiras geadas; conservar o pedúnculo."
+     "8": "Para guardar, colha com a casca dura e antes das primeiras geadas; conserve o pé do fruto.",
+     "9": "Para guardar, colha com a casca dura e antes das primeiras geadas; conserve o pé do fruto.",
+     "10": "Para guardar, colha com a casca dura e antes das primeiras geadas; conserve o pé do fruto."
     }
    },
    "revisao": {
@@ -45560,15 +45781,15 @@
      "8": "Transplante com pelo menos 5 cm e raízes bem formadas."
     },
     "colheita": {
-     "4": "Colher as folhas exteriores com pecíolo pela base; preservar o coração para novas folhas.",
-     "5": "Colher as folhas exteriores com pecíolo pela base; preservar o coração para novas folhas.",
-     "6": "Colher as folhas exteriores com pecíolo pela base; preservar o coração para novas folhas.",
-     "7": "Colher as folhas exteriores com pecíolo pela base; preservar o coração para novas folhas.",
-     "8": "Colher as folhas exteriores com pecíolo pela base; preservar o coração para novas folhas.",
-     "9": "Colher as folhas exteriores com pecíolo pela base; preservar o coração para novas folhas.",
-     "10": "Colher as folhas exteriores com pecíolo pela base; preservar o coração para novas folhas.",
-     "11": "Colher as folhas exteriores com pecíolo pela base; preservar o coração para novas folhas.",
-     "12": "Colher as folhas exteriores com pecíolo pela base; preservar o coração para novas folhas."
+     "4": "Colha as folhas exteriores, incluindo o pé da folha, pela base; preserve o centro para novas folhas.",
+     "5": "Colha as folhas exteriores, incluindo o pé da folha, pela base; preserve o centro para novas folhas.",
+     "6": "Colha as folhas exteriores, incluindo o pé da folha, pela base; preserve o centro para novas folhas.",
+     "7": "Colha as folhas exteriores, incluindo o pé da folha, pela base; preserve o centro para novas folhas.",
+     "8": "Colha as folhas exteriores, incluindo o pé da folha, pela base; preserve o centro para novas folhas.",
+     "9": "Colha as folhas exteriores, incluindo o pé da folha, pela base; preserve o centro para novas folhas.",
+     "10": "Colha as folhas exteriores, incluindo o pé da folha, pela base; preserve o centro para novas folhas.",
+     "11": "Colha as folhas exteriores, incluindo o pé da folha, pela base; preserve o centro para novas folhas.",
+     "12": "Colha as folhas exteriores, incluindo o pé da folha, pela base; preserve o centro para novas folhas."
     }
    },
    "revisao": {
@@ -45902,15 +46123,15 @@
      "11": "Para cultivar no inverno, escolha variedade resistente e proteja as mudas do frio."
     },
     "colheita": {
-     "4": "Colher folhas exteriores das variedades de corte, ou a cabeça formada antes de espigar.",
-     "5": "Colher folhas exteriores das variedades de corte, ou a cabeça formada antes de espigar.",
-     "6": "Colher folhas exteriores das variedades de corte, ou a cabeça formada antes de espigar.",
-     "7": "Colher folhas exteriores das variedades de corte, ou a cabeça formada antes de espigar.",
-     "8": "Colher folhas exteriores das variedades de corte, ou a cabeça formada antes de espigar.",
-     "9": "Colher folhas exteriores das variedades de corte, ou a cabeça formada antes de espigar.",
-     "10": "Colher folhas exteriores das variedades de corte, ou a cabeça formada antes de espigar.",
-     "11": "Colher folhas exteriores das variedades de corte, ou a cabeça formada antes de espigar.",
-     "12": "Colher folhas exteriores das variedades de corte, ou a cabeça formada antes de espigar."
+     "4": "Colha folhas exteriores das variedades de corte, ou a cabeça formada antes de a planta começar a dar flor.",
+     "5": "Colha folhas exteriores das variedades de corte, ou a cabeça formada antes de a planta começar a dar flor.",
+     "6": "Colha folhas exteriores das variedades de corte, ou a cabeça formada antes de a planta começar a dar flor.",
+     "7": "Colha folhas exteriores das variedades de corte, ou a cabeça formada antes de a planta começar a dar flor.",
+     "8": "Colha folhas exteriores das variedades de corte, ou a cabeça formada antes de a planta começar a dar flor.",
+     "9": "Colha folhas exteriores das variedades de corte, ou a cabeça formada antes de a planta começar a dar flor.",
+     "10": "Colha folhas exteriores das variedades de corte, ou a cabeça formada antes de a planta começar a dar flor.",
+     "11": "Colha folhas exteriores das variedades de corte, ou a cabeça formada antes de a planta começar a dar flor.",
+     "12": "Colha folhas exteriores das variedades de corte, ou a cabeça formada antes de a planta começar a dar flor."
     }
    },
    "revisao": {
@@ -46213,8 +46434,8 @@
      "12": "Use dentes sãos e solo bem drenado; escolha uma variedade adequada à plantação de outono/inverno."
     },
     "colheita": {
-     "6": "Colher quando a folhagem começar a amarelecer e os bolbos estiverem formados; secar antes de guardar.",
-     "7": "Colher quando a folhagem começar a amarelecer e os bolbos estiverem formados; secar antes de guardar."
+     "6": "Colha quando a folhagem começar a amarelecer e os bolbos estiverem formados; seque antes de guardar.",
+     "7": "Colha quando a folhagem começar a amarelecer e os bolbos estiverem formados; seque antes de guardar."
     }
    },
    "revisao": {
@@ -46793,14 +47014,14 @@
      "8": "Transplante quando as mudas tiverem 15 a 20 cm."
     },
     "colheita": {
-     "1": "Colher quando atingir a grossura desejada; também pode colher alhos-franceses jovens.",
-     "2": "Colher quando atingir a grossura desejada; também pode colher alhos-franceses jovens.",
-     "3": "Colher quando atingir a grossura desejada; também pode colher alhos-franceses jovens.",
-     "8": "Colher quando atingir a grossura desejada; também pode colher alhos-franceses jovens.",
-     "9": "Colher quando atingir a grossura desejada; também pode colher alhos-franceses jovens.",
-     "10": "Colher quando atingir a grossura desejada; também pode colher alhos-franceses jovens.",
-     "11": "Colher quando atingir a grossura desejada; também pode colher alhos-franceses jovens.",
-     "12": "Colher quando atingir a grossura desejada; também pode colher alhos-franceses jovens."
+     "1": "Colha quando atingir a grossura desejada; também pode colher alhos-franceses jovens.",
+     "2": "Colha quando atingir a grossura desejada; também pode colher alhos-franceses jovens.",
+     "3": "Colha quando atingir a grossura desejada; também pode colher alhos-franceses jovens.",
+     "8": "Colha quando atingir a grossura desejada; também pode colher alhos-franceses jovens.",
+     "9": "Colha quando atingir a grossura desejada; também pode colher alhos-franceses jovens.",
+     "10": "Colha quando atingir a grossura desejada; também pode colher alhos-franceses jovens.",
+     "11": "Colha quando atingir a grossura desejada; também pode colher alhos-franceses jovens.",
+     "12": "Colha quando atingir a grossura desejada; também pode colher alhos-franceses jovens."
     }
    }
   },
@@ -47000,6 +47221,15 @@
        "sustenta": [
         "texto"
        ]
+      },
+      {
+       "titulo": "BfR — Solanine in potatoes: Green and strongly germinating potato tubers should be sorted out",
+       "seccao": "Consumer protection / Recommendations",
+       "url": "https://www.bfr.bund.de/en/press-release/solanine-in-potatoes-green-and-strongly-germinating-potato-tubers-should-be-sorted-out/",
+       "consultado": "2026-12-22",
+       "sustenta": [
+        "texto"
+       ]
       }
      ],
      "nota": "Os sinais e cuidados de colheita têm suporte documental; os meses da ficha não estão validados para cultivar e microclima de Sardoura.",
@@ -47131,9 +47361,9 @@
      "5": "Plantar as ramas."
     },
     "colheita": {
-     "9": "Colher quando a folhagem começar a amarelecer, antes de qualquer geada; evitar ferir os tubérculos.",
-     "10": "Colher quando a folhagem começar a amarelecer, antes de qualquer geada; evitar ferir os tubérculos.",
-     "11": "Colher quando a folhagem começar a amarelecer, antes de qualquer geada; evitar ferir os tubérculos."
+     "9": "Colha quando a folhagem começar a amarelecer, antes de qualquer geada; evite ferir os tubérculos.",
+     "10": "Colha quando a folhagem começar a amarelecer, antes de qualquer geada; evite ferir os tubérculos.",
+     "11": "Colha quando a folhagem começar a amarelecer, antes de qualquer geada; evite ferir os tubérculos."
     }
    },
    "revisao": {
@@ -47412,10 +47642,10 @@
      "6": "Habitue as mudas ao exterior aos poucos. Transplante só depois de passar o risco de geada, com o solo quente. Escolha uma leira soalheira e abrigada."
     },
     "colheita": {
-     "7": "Cortar frutos bem coloridos, firmes e brilhantes, ainda sem perder o brilho; deixar um pouco de pedúnculo.",
-     "8": "Cortar frutos bem coloridos, firmes e brilhantes, ainda sem perder o brilho; deixar um pouco de pedúnculo.",
-     "9": "Cortar frutos bem coloridos, firmes e brilhantes, ainda sem perder o brilho; deixar um pouco de pedúnculo.",
-     "10": "Cortar frutos bem coloridos, firmes e brilhantes, ainda sem perder o brilho; deixar um pouco de pedúnculo."
+     "7": "Corte frutos bem coloridos, firmes e brilhantes, ainda sem perder o brilho; deixe um pouco do pé.",
+     "8": "Corte frutos bem coloridos, firmes e brilhantes, ainda sem perder o brilho; deixe um pouco do pé.",
+     "9": "Corte frutos bem coloridos, firmes e brilhantes, ainda sem perder o brilho; deixe um pouco do pé.",
+     "10": "Corte frutos bem coloridos, firmes e brilhantes, ainda sem perder o brilho; deixe um pouco do pé."
     }
    },
    "revisao": {
@@ -47765,13 +47995,13 @@
      "8": "Passe o torrão inteiro para a terra sem separar as plântulas."
     },
     "colheita": {
-     "5": "Colher raízes tenras, habitualmente com 4–7 cm de diâmetro, antes de ficarem fibrosas.",
-     "6": "Colher raízes tenras, habitualmente com 4–7 cm de diâmetro, antes de ficarem fibrosas.",
-     "7": "Colher raízes tenras, habitualmente com 4–7 cm de diâmetro, antes de ficarem fibrosas.",
-     "8": "Colher raízes tenras, habitualmente com 4–7 cm de diâmetro, antes de ficarem fibrosas.",
-     "9": "Colher raízes tenras, habitualmente com 4–7 cm de diâmetro, antes de ficarem fibrosas.",
-     "10": "Colher raízes tenras, habitualmente com 4–7 cm de diâmetro, antes de ficarem fibrosas.",
-     "11": "Colher raízes tenras, habitualmente com 4–7 cm de diâmetro, antes de ficarem fibrosas."
+     "5": "Colha raízes tenras, habitualmente com 4–7 cm de diâmetro, antes de ficarem fibrosas.",
+     "6": "Colha raízes tenras, habitualmente com 4–7 cm de diâmetro, antes de ficarem fibrosas.",
+     "7": "Colha raízes tenras, habitualmente com 4–7 cm de diâmetro, antes de ficarem fibrosas.",
+     "8": "Colha raízes tenras, habitualmente com 4–7 cm de diâmetro, antes de ficarem fibrosas.",
+     "9": "Colha raízes tenras, habitualmente com 4–7 cm de diâmetro, antes de ficarem fibrosas.",
+     "10": "Colha raízes tenras, habitualmente com 4–7 cm de diâmetro, antes de ficarem fibrosas.",
+     "11": "Colha raízes tenras, habitualmente com 4–7 cm de diâmetro, antes de ficarem fibrosas."
     }
    },
    "revisao": {
@@ -48099,16 +48329,16 @@
      "9": "Use mudas de um alfobre anterior. Adie se o terreno estiver encharcado."
     },
     "colheita": {
-     "1": "Cortar as cabeças ou rebentos quando os botões estiverem fechados, antes de abrirem flores.",
-     "2": "Cortar as cabeças ou rebentos quando os botões estiverem fechados, antes de abrirem flores.",
-     "3": "Cortar as cabeças ou rebentos quando os botões estiverem fechados, antes de abrirem flores.",
-     "6": "Cortar as cabeças ou rebentos quando os botões estiverem fechados, antes de abrirem flores.",
-     "7": "Cortar as cabeças ou rebentos quando os botões estiverem fechados, antes de abrirem flores.",
-     "8": "Cortar as cabeças ou rebentos quando os botões estiverem fechados, antes de abrirem flores.",
-     "9": "Cortar as cabeças ou rebentos quando os botões estiverem fechados, antes de abrirem flores.",
-     "10": "Cortar as cabeças ou rebentos quando os botões estiverem fechados, antes de abrirem flores.",
-     "11": "Cortar as cabeças ou rebentos quando os botões estiverem fechados, antes de abrirem flores.",
-     "12": "Cortar as cabeças ou rebentos quando os botões estiverem fechados, antes de abrirem flores."
+     "1": "Corte as cabeças ou rebentos quando os botões estiverem fechados, antes de abrirem flores.",
+     "2": "Corte as cabeças ou rebentos quando os botões estiverem fechados, antes de abrirem flores.",
+     "3": "Corte as cabeças ou rebentos quando os botões estiverem fechados, antes de abrirem flores.",
+     "6": "Corte as cabeças ou rebentos quando os botões estiverem fechados, antes de abrirem flores.",
+     "7": "Corte as cabeças ou rebentos quando os botões estiverem fechados, antes de abrirem flores.",
+     "8": "Corte as cabeças ou rebentos quando os botões estiverem fechados, antes de abrirem flores.",
+     "9": "Corte as cabeças ou rebentos quando os botões estiverem fechados, antes de abrirem flores.",
+     "10": "Corte as cabeças ou rebentos quando os botões estiverem fechados, antes de abrirem flores.",
+     "11": "Corte as cabeças ou rebentos quando os botões estiverem fechados, antes de abrirem flores.",
+     "12": "Corte as cabeças ou rebentos quando os botões estiverem fechados, antes de abrirem flores."
     }
    },
    "revisao": {
@@ -48426,10 +48656,10 @@
      "12": "Para passar o inverno, escolha uma variedade de outono."
     },
     "colheita": {
-     "5": "Para guardar, colher quando a folhagem amarelecer e tombar; deixar secar antes do armazenamento.",
-     "6": "Para guardar, colher quando a folhagem amarelecer e tombar; deixar secar antes do armazenamento.",
-     "7": "Para guardar, colher quando a folhagem amarelecer e tombar; deixar secar antes do armazenamento.",
-     "8": "Para guardar, colher quando a folhagem amarelecer e tombar; deixar secar antes do armazenamento."
+     "5": "Para guardar, colha quando a folhagem amarelecer e tombar; deixe secar antes de armazenar.",
+     "6": "Para guardar, colha quando a folhagem amarelecer e tombar; deixe secar antes de armazenar.",
+     "7": "Para guardar, colha quando a folhagem amarelecer e tombar; deixe secar antes de armazenar.",
+     "8": "Para guardar, colha quando a folhagem amarelecer e tombar; deixe secar antes de armazenar."
     }
    },
    "revisao": {
@@ -49065,12 +49295,12 @@
      "6": "Espere por tempo ameno. O frio pode antecipar a subida à flor."
     },
     "colheita": {
-     "6": "Nas variedades de folhas, colher folhas tenras; nas de cabeça, cortar quando a cabeça estiver formada, antes de espigar.",
-     "7": "Nas variedades de folhas, colher folhas tenras; nas de cabeça, cortar quando a cabeça estiver formada, antes de espigar.",
-     "8": "Nas variedades de folhas, colher folhas tenras; nas de cabeça, cortar quando a cabeça estiver formada, antes de espigar.",
-     "9": "Nas variedades de folhas, colher folhas tenras; nas de cabeça, cortar quando a cabeça estiver formada, antes de espigar.",
-     "10": "Nas variedades de folhas, colher folhas tenras; nas de cabeça, cortar quando a cabeça estiver formada, antes de espigar.",
-     "11": "Nas variedades de folhas, colher folhas tenras; nas de cabeça, cortar quando a cabeça estiver formada, antes de espigar."
+     "6": "Nas variedades de folhas, colha folhas tenras; nas de cabeça, corte a cabeça formada antes de a planta começar a dar flor.",
+     "7": "Nas variedades de folhas, colha folhas tenras; nas de cabeça, corte a cabeça formada antes de a planta começar a dar flor.",
+     "8": "Nas variedades de folhas, colha folhas tenras; nas de cabeça, corte a cabeça formada antes de a planta começar a dar flor.",
+     "9": "Nas variedades de folhas, colha folhas tenras; nas de cabeça, corte a cabeça formada antes de a planta começar a dar flor.",
+     "10": "Nas variedades de folhas, colha folhas tenras; nas de cabeça, corte a cabeça formada antes de a planta começar a dar flor.",
+     "11": "Nas variedades de folhas, colha folhas tenras; nas de cabeça, corte a cabeça formada antes de a planta começar a dar flor."
     }
    },
    "revisao": {
@@ -49399,16 +49629,16 @@
      "10": "Use mudas de um alfobre anterior. Adie se o terreno estiver encharcado."
     },
     "colheita": {
-     "1": "Colher a cabeça firme e formada, do tamanho pretendido, antes de abrir ou rachar.",
-     "2": "Colher a cabeça firme e formada, do tamanho pretendido, antes de abrir ou rachar.",
-     "5": "Colher a cabeça firme e formada, do tamanho pretendido, antes de abrir ou rachar.",
-     "6": "Colher a cabeça firme e formada, do tamanho pretendido, antes de abrir ou rachar.",
-     "7": "Colher a cabeça firme e formada, do tamanho pretendido, antes de abrir ou rachar.",
-     "8": "Colher a cabeça firme e formada, do tamanho pretendido, antes de abrir ou rachar.",
-     "9": "Colher a cabeça firme e formada, do tamanho pretendido, antes de abrir ou rachar.",
-     "10": "Colher a cabeça firme e formada, do tamanho pretendido, antes de abrir ou rachar.",
-     "11": "Colher a cabeça firme e formada, do tamanho pretendido, antes de abrir ou rachar.",
-     "12": "Colher a cabeça firme e formada, do tamanho pretendido, antes de abrir ou rachar."
+     "1": "Colha a cabeça firme e formada, do tamanho pretendido, antes de abrir ou rachar.",
+     "2": "Colha a cabeça firme e formada, do tamanho pretendido, antes de abrir ou rachar.",
+     "5": "Colha a cabeça firme e formada, do tamanho pretendido, antes de abrir ou rachar.",
+     "6": "Colha a cabeça firme e formada, do tamanho pretendido, antes de abrir ou rachar.",
+     "7": "Colha a cabeça firme e formada, do tamanho pretendido, antes de abrir ou rachar.",
+     "8": "Colha a cabeça firme e formada, do tamanho pretendido, antes de abrir ou rachar.",
+     "9": "Colha a cabeça firme e formada, do tamanho pretendido, antes de abrir ou rachar.",
+     "10": "Colha a cabeça firme e formada, do tamanho pretendido, antes de abrir ou rachar.",
+     "11": "Colha a cabeça firme e formada, do tamanho pretendido, antes de abrir ou rachar.",
+     "12": "Colha a cabeça firme e formada, do tamanho pretendido, antes de abrir ou rachar."
     }
    },
    "revisao": {
@@ -50030,16 +50260,16 @@
      "8": "Transplante com três a cinco folhas verdadeiras."
     },
     "colheita": {
-     "1": "Colher a cabeça compacta, com os botões ainda fechados, antes de se soltar ou descolorir.",
-     "2": "Colher a cabeça compacta, com os botões ainda fechados, antes de se soltar ou descolorir.",
-     "3": "Colher a cabeça compacta, com os botões ainda fechados, antes de se soltar ou descolorir.",
-     "6": "Colher a cabeça compacta, com os botões ainda fechados, antes de se soltar ou descolorir.",
-     "7": "Colher a cabeça compacta, com os botões ainda fechados, antes de se soltar ou descolorir.",
-     "8": "Colher a cabeça compacta, com os botões ainda fechados, antes de se soltar ou descolorir.",
-     "9": "Colher a cabeça compacta, com os botões ainda fechados, antes de se soltar ou descolorir.",
-     "10": "Colher a cabeça compacta, com os botões ainda fechados, antes de se soltar ou descolorir.",
-     "11": "Colher a cabeça compacta, com os botões ainda fechados, antes de se soltar ou descolorir.",
-     "12": "Colher a cabeça compacta, com os botões ainda fechados, antes de se soltar ou descolorir."
+     "1": "Colha a cabeça compacta, com os botões ainda fechados, antes de se soltar ou descolorir.",
+     "2": "Colha a cabeça compacta, com os botões ainda fechados, antes de se soltar ou descolorir.",
+     "3": "Colha a cabeça compacta, com os botões ainda fechados, antes de se soltar ou descolorir.",
+     "6": "Colha a cabeça compacta, com os botões ainda fechados, antes de se soltar ou descolorir.",
+     "7": "Colha a cabeça compacta, com os botões ainda fechados, antes de se soltar ou descolorir.",
+     "8": "Colha a cabeça compacta, com os botões ainda fechados, antes de se soltar ou descolorir.",
+     "9": "Colha a cabeça compacta, com os botões ainda fechados, antes de se soltar ou descolorir.",
+     "10": "Colha a cabeça compacta, com os botões ainda fechados, antes de se soltar ou descolorir.",
+     "11": "Colha a cabeça compacta, com os botões ainda fechados, antes de se soltar ou descolorir.",
+     "12": "Colha a cabeça compacta, com os botões ainda fechados, antes de se soltar ou descolorir."
     }
    }
   },
@@ -50112,18 +50342,18 @@
      "10": "Use mudas de um alfobre anterior. Adie se o terreno estiver encharcado."
     },
     "colheita": {
-     "1": "Colher gradualmente folhas exteriores tenras, mantendo o centro a crescer.",
-     "2": "Colher gradualmente folhas exteriores tenras, mantendo o centro a crescer.",
-     "3": "Colher gradualmente folhas exteriores tenras, mantendo o centro a crescer.",
-     "4": "Colher gradualmente folhas exteriores tenras, mantendo o centro a crescer.",
-     "5": "Colher gradualmente folhas exteriores tenras, mantendo o centro a crescer.",
-     "6": "Colher gradualmente folhas exteriores tenras, mantendo o centro a crescer.",
-     "7": "Colher gradualmente folhas exteriores tenras, mantendo o centro a crescer.",
-     "8": "Colher gradualmente folhas exteriores tenras, mantendo o centro a crescer.",
-     "9": "Colher gradualmente folhas exteriores tenras, mantendo o centro a crescer.",
-     "10": "Colher gradualmente folhas exteriores tenras, mantendo o centro a crescer.",
-     "11": "Colher gradualmente folhas exteriores tenras, mantendo o centro a crescer.",
-     "12": "Colher gradualmente folhas exteriores tenras, mantendo o centro a crescer."
+     "1": "Colha gradualmente folhas exteriores tenras, mantendo o centro a crescer.",
+     "2": "Colha gradualmente folhas exteriores tenras, mantendo o centro a crescer.",
+     "3": "Colha gradualmente folhas exteriores tenras, mantendo o centro a crescer.",
+     "4": "Colha gradualmente folhas exteriores tenras, mantendo o centro a crescer.",
+     "5": "Colha gradualmente folhas exteriores tenras, mantendo o centro a crescer.",
+     "6": "Colha gradualmente folhas exteriores tenras, mantendo o centro a crescer.",
+     "7": "Colha gradualmente folhas exteriores tenras, mantendo o centro a crescer.",
+     "8": "Colha gradualmente folhas exteriores tenras, mantendo o centro a crescer.",
+     "9": "Colha gradualmente folhas exteriores tenras, mantendo o centro a crescer.",
+     "10": "Colha gradualmente folhas exteriores tenras, mantendo o centro a crescer.",
+     "11": "Colha gradualmente folhas exteriores tenras, mantendo o centro a crescer.",
+     "12": "Colha gradualmente folhas exteriores tenras, mantendo o centro a crescer."
     }
    },
    "revisao": {
@@ -50475,16 +50705,16 @@
      "8": "Use mudas de um alfobre anterior. Adie se o terreno estiver encharcado."
     },
     "colheita": {
-     "1": "Colher quando a cabeça enrugada estiver firme e formada; não esperar que rache.",
-     "2": "Colher quando a cabeça enrugada estiver firme e formada; não esperar que rache.",
-     "3": "Colher quando a cabeça enrugada estiver firme e formada; não esperar que rache.",
-     "6": "Colher quando a cabeça enrugada estiver firme e formada; não esperar que rache.",
-     "7": "Colher quando a cabeça enrugada estiver firme e formada; não esperar que rache.",
-     "8": "Colher quando a cabeça enrugada estiver firme e formada; não esperar que rache.",
-     "9": "Colher quando a cabeça enrugada estiver firme e formada; não esperar que rache.",
-     "10": "Colher quando a cabeça enrugada estiver firme e formada; não esperar que rache.",
-     "11": "Colher quando a cabeça enrugada estiver firme e formada; não esperar que rache.",
-     "12": "Colher quando a cabeça enrugada estiver firme e formada; não esperar que rache."
+     "1": "Colha quando a cabeça enrugada estiver firme e formada; não espere que rache.",
+     "2": "Colha quando a cabeça enrugada estiver firme e formada; não espere que rache.",
+     "3": "Colha quando a cabeça enrugada estiver firme e formada; não espere que rache.",
+     "6": "Colha quando a cabeça enrugada estiver firme e formada; não espere que rache.",
+     "7": "Colha quando a cabeça enrugada estiver firme e formada; não espere que rache.",
+     "8": "Colha quando a cabeça enrugada estiver firme e formada; não espere que rache.",
+     "9": "Colha quando a cabeça enrugada estiver firme e formada; não espere que rache.",
+     "10": "Colha quando a cabeça enrugada estiver firme e formada; não espere que rache.",
+     "11": "Colha quando a cabeça enrugada estiver firme e formada; não espere que rache.",
+     "12": "Colha quando a cabeça enrugada estiver firme e formada; não espere que rache."
     }
    },
    "revisao": {
@@ -50832,15 +51062,15 @@
      "9": "Use mudas de um alfobre anterior. Adie se o terreno estiver encharcado."
     },
     "colheita": {
-     "1": "Colher folhas exteriores jovens, conservando o centro de crescimento; ajustar à variedade.",
-     "2": "Colher folhas exteriores jovens, conservando o centro de crescimento; ajustar à variedade.",
-     "6": "Colher folhas exteriores jovens, conservando o centro de crescimento; ajustar à variedade.",
-     "7": "Colher folhas exteriores jovens, conservando o centro de crescimento; ajustar à variedade.",
-     "8": "Colher folhas exteriores jovens, conservando o centro de crescimento; ajustar à variedade.",
-     "9": "Colher folhas exteriores jovens, conservando o centro de crescimento; ajustar à variedade.",
-     "10": "Colher folhas exteriores jovens, conservando o centro de crescimento; ajustar à variedade.",
-     "11": "Colher folhas exteriores jovens, conservando o centro de crescimento; ajustar à variedade.",
-     "12": "Colher folhas exteriores jovens, conservando o centro de crescimento; ajustar à variedade."
+     "1": "Colha folhas exteriores jovens, conservando o centro de crescimento; ajuste à variedade.",
+     "2": "Colha folhas exteriores jovens, conservando o centro de crescimento; ajuste à variedade.",
+     "6": "Colha folhas exteriores jovens, conservando o centro de crescimento; ajuste à variedade.",
+     "7": "Colha folhas exteriores jovens, conservando o centro de crescimento; ajuste à variedade.",
+     "8": "Colha folhas exteriores jovens, conservando o centro de crescimento; ajuste à variedade.",
+     "9": "Colha folhas exteriores jovens, conservando o centro de crescimento; ajuste à variedade.",
+     "10": "Colha folhas exteriores jovens, conservando o centro de crescimento; ajuste à variedade.",
+     "11": "Colha folhas exteriores jovens, conservando o centro de crescimento; ajuste à variedade.",
+     "12": "Colha folhas exteriores jovens, conservando o centro de crescimento; ajuste à variedade."
     }
    },
    "revisao": {
@@ -51395,6 +51625,15 @@
        "sustenta": [
         "texto"
        ]
+      },
+      {
+       "titulo": "BfR — Acute food poisoning: what are possible causes and how can they be prevented?",
+       "seccao": "Plant toxins / Cucurbitacins in bitter courgettes",
+       "url": "https://www.bfr.bund.de/en/service/frequently-asked-questions/topic/acute-food-poisoning-what-are-possible-causes-and-how-can-they-be-prevented/",
+       "consultado": "2026-12-22",
+       "sustenta": [
+        "texto"
+       ]
       }
      ],
      "nota": "Os sinais e cuidados de colheita têm suporte documental; os meses da ficha não estão validados para cultivar e microclima de Sardoura.",
@@ -51549,12 +51788,12 @@
      "9": "Transplante quando as noites já forem amenas."
     },
     "colheita": {
-     "6": "Colher folhas tenras ou a roseta formada antes de espigar; em variedades de corte, repetir a apanha.",
-     "7": "Colher folhas tenras ou a roseta formada antes de espigar; em variedades de corte, repetir a apanha.",
-     "8": "Colher folhas tenras ou a roseta formada antes de espigar; em variedades de corte, repetir a apanha.",
-     "9": "Colher folhas tenras ou a roseta formada antes de espigar; em variedades de corte, repetir a apanha.",
-     "10": "Colher folhas tenras ou a roseta formada antes de espigar; em variedades de corte, repetir a apanha.",
-     "11": "Colher folhas tenras ou a roseta formada antes de espigar; em variedades de corte, repetir a apanha."
+     "6": "Colha folhas tenras ou o conjunto de folhas formado antes de a planta dar flor; em variedades de corte, repita a apanha.",
+     "7": "Colha folhas tenras ou o conjunto de folhas formado antes de a planta dar flor; em variedades de corte, repita a apanha.",
+     "8": "Colha folhas tenras ou o conjunto de folhas formado antes de a planta dar flor; em variedades de corte, repita a apanha.",
+     "9": "Colha folhas tenras ou o conjunto de folhas formado antes de a planta dar flor; em variedades de corte, repita a apanha.",
+     "10": "Colha folhas tenras ou o conjunto de folhas formado antes de a planta dar flor; em variedades de corte, repita a apanha.",
+     "11": "Colha folhas tenras ou o conjunto de folhas formado antes de a planta dar flor; em variedades de corte, repita a apanha."
     }
    },
    "revisao": {
@@ -51858,10 +52097,10 @@
      "11": "No outono use variedades de inverno e evite solos encharcados."
     },
     "colheita": {
-     "3": "Colher as vagens jovens e cheias, antes de os grãos endurecerem; repetir frequentemente.",
-     "4": "Colher as vagens jovens e cheias, antes de os grãos endurecerem; repetir frequentemente.",
-     "5": "Colher as vagens jovens e cheias, antes de os grãos endurecerem; repetir frequentemente.",
-     "6": "Colher as vagens jovens e cheias, antes de os grãos endurecerem; repetir frequentemente."
+     "3": "Colha as vagens jovens e cheias, antes de os grãos endurecerem; repita frequentemente.",
+     "4": "Colha as vagens jovens e cheias, antes de os grãos endurecerem; repita frequentemente.",
+     "5": "Colha as vagens jovens e cheias, antes de os grãos endurecerem; repita frequentemente.",
+     "6": "Colha as vagens jovens e cheias, antes de os grãos endurecerem; repita frequentemente."
     }
    },
    "revisao": {
@@ -52151,10 +52390,10 @@
      "3": "Para formar plantas, semeie em vasos ao abrigo. As coroas em repouso são uma alternativa à sementeira. Não colha no ano de instalação."
     },
     "colheita": {
-     "3": "Cortar turiões quando atingirem tamanho útil; em plantas novas, deixar estabelecer antes de iniciar a colheita.",
-     "4": "Cortar turiões quando atingirem tamanho útil; em plantas novas, deixar estabelecer antes de iniciar a colheita.",
-     "5": "Cortar turiões quando atingirem tamanho útil; em plantas novas, deixar estabelecer antes de iniciar a colheita.",
-     "6": "Cortar turiões quando atingirem tamanho útil; em plantas novas, deixar estabelecer antes de iniciar a colheita."
+     "3": "Corte os rebentos jovens quando atingirem tamanho útil; em plantas novas, deixe-as estabelecer antes de iniciar a colheita.",
+     "4": "Corte os rebentos jovens quando atingirem tamanho útil; em plantas novas, deixe-as estabelecer antes de iniciar a colheita.",
+     "5": "Corte os rebentos jovens quando atingirem tamanho útil; em plantas novas, deixe-as estabelecer antes de iniciar a colheita.",
+     "6": "Corte os rebentos jovens quando atingirem tamanho útil; em plantas novas, deixe-as estabelecer antes de iniciar a colheita."
     }
    },
    "revisao": {
@@ -52505,14 +52744,14 @@
      "11": "Semeie quando o calor aliviar, com solo fresco e bem drenado. Evite encharcamento."
     },
     "colheita": {
-     "1": "Colher folhas exteriores tenras antes de espigar, deixando o centro para rebentar de novo.",
-     "2": "Colher folhas exteriores tenras antes de espigar, deixando o centro para rebentar de novo.",
-     "3": "Colher folhas exteriores tenras antes de espigar, deixando o centro para rebentar de novo.",
-     "4": "Colher folhas exteriores tenras antes de espigar, deixando o centro para rebentar de novo.",
-     "5": "Colher folhas exteriores tenras antes de espigar, deixando o centro para rebentar de novo.",
-     "10": "Colher folhas exteriores tenras antes de espigar, deixando o centro para rebentar de novo.",
-     "11": "Colher folhas exteriores tenras antes de espigar, deixando o centro para rebentar de novo.",
-     "12": "Colher folhas exteriores tenras antes de espigar, deixando o centro para rebentar de novo."
+     "1": "Colha folhas exteriores tenras antes de a planta dar flor, deixando o centro para rebentar de novo.",
+     "2": "Colha folhas exteriores tenras antes de a planta dar flor, deixando o centro para rebentar de novo.",
+     "3": "Colha folhas exteriores tenras antes de a planta dar flor, deixando o centro para rebentar de novo.",
+     "4": "Colha folhas exteriores tenras antes de a planta dar flor, deixando o centro para rebentar de novo.",
+     "5": "Colha folhas exteriores tenras antes de a planta dar flor, deixando o centro para rebentar de novo.",
+     "10": "Colha folhas exteriores tenras antes de a planta dar flor, deixando o centro para rebentar de novo.",
+     "11": "Colha folhas exteriores tenras antes de a planta dar flor, deixando o centro para rebentar de novo.",
+     "12": "Colha folhas exteriores tenras antes de a planta dar flor, deixando o centro para rebentar de novo."
     }
    },
    "revisao": {
@@ -52798,9 +53037,9 @@
      "12": "Para o outono escolha variedades resistentes ao frio. Evite terra encharcada."
     },
     "colheita": {
-     "4": "Para grão tenro, colher vagens cheias ainda relativamente pequenas; não deixar endurecer os grãos.",
-     "5": "Para grão tenro, colher vagens cheias ainda relativamente pequenas; não deixar endurecer os grãos.",
-     "6": "Para grão tenro, colher vagens cheias ainda relativamente pequenas; não deixar endurecer os grãos."
+     "4": "Para grão tenro, colha vagens cheias ainda relativamente pequenas; não deixe endurecer os grãos.",
+     "5": "Para grão tenro, colha vagens cheias ainda relativamente pequenas; não deixe endurecer os grãos.",
+     "6": "Para grão tenro, colha vagens cheias ainda relativamente pequenas; não deixe endurecer os grãos."
     }
    },
    "revisao": {
@@ -53079,11 +53318,11 @@
      "7": "Depois das geadas, com a terra já quente."
     },
     "colheita": {
-     "6": "Para vagem verde, colher vagens tenras antes de o grão avolumar; para feijão seco, esperar que as vagens sequem.",
-     "7": "Para vagem verde, colher vagens tenras antes de o grão avolumar; para feijão seco, esperar que as vagens sequem.",
-     "8": "Para vagem verde, colher vagens tenras antes de o grão avolumar; para feijão seco, esperar que as vagens sequem.",
-     "9": "Para vagem verde, colher vagens tenras antes de o grão avolumar; para feijão seco, esperar que as vagens sequem.",
-     "10": "Para vagem verde, colher vagens tenras antes de o grão avolumar; para feijão seco, esperar que as vagens sequem."
+     "6": "Para vagem verde, colha vagens tenras antes de o grão avolumar; para feijão seco, espere que as vagens sequem.",
+     "7": "Para vagem verde, colha vagens tenras antes de o grão avolumar; para feijão seco, espere que as vagens sequem.",
+     "8": "Para vagem verde, colha vagens tenras antes de o grão avolumar; para feijão seco, espere que as vagens sequem.",
+     "9": "Para vagem verde, colha vagens tenras antes de o grão avolumar; para feijão seco, espere que as vagens sequem.",
+     "10": "Para vagem verde, colha vagens tenras antes de o grão avolumar; para feijão seco, espere que as vagens sequem."
     }
    },
    "revisao": {
@@ -53394,9 +53633,9 @@
      "6": "Habitue as mudas ao exterior aos poucos. Transplante só depois de passar o risco de geada, com o solo quente. Espere que a terra ultrapasse 15 °C. Preserve o torrão."
     },
     "colheita": {
-     "7": "Colher madura na planta: observar mancha de contacto amarelada e gavinha próxima seca; sinais variam com a cultivar.",
-     "8": "Colher madura na planta: observar mancha de contacto amarelada e gavinha próxima seca; sinais variam com a cultivar.",
-     "9": "Colher madura na planta: observar mancha de contacto amarelada e gavinha próxima seca; sinais variam com a cultivar."
+     "7": "Colha madura na planta: observe a mancha amarelada onde assenta no chão e o fio enrolado próximo seco; sinais variam com a variedade.",
+     "8": "Colha madura na planta: observe a mancha amarelada onde assenta no chão e o fio enrolado próximo seco; sinais variam com a variedade.",
+     "9": "Colha madura na planta: observe a mancha amarelada onde assenta no chão e o fio enrolado próximo seco; sinais variam com a variedade."
     }
    },
    "revisao": {
@@ -53734,9 +53973,9 @@
      "6": "Habitue as mudas ao exterior aos poucos. Transplante só depois de passar o risco de geada, com o solo quente. Escolha um local abrigado com noites quentes. Preserve o torrão."
     },
     "colheita": {
-     "7": "Verificar aroma característico e início de separação do pedúnculo nos tipos que se soltam; varia com a cultivar.",
-     "8": "Verificar aroma característico e início de separação do pedúnculo nos tipos que se soltam; varia com a cultivar.",
-     "9": "Verificar aroma característico e início de separação do pedúnculo nos tipos que se soltam; varia com a cultivar."
+     "7": "Verifique aroma característico e início de separação do pé nos tipos que se soltam; varia com a variedade.",
+     "8": "Verifique aroma característico e início de separação do pé nos tipos que se soltam; varia com a variedade.",
+     "9": "Verifique aroma característico e início de separação do pé nos tipos que se soltam; varia com a variedade."
     }
    },
    "revisao": {
@@ -54080,9 +54319,9 @@
      "6": "Adie se houver risco de geada. À profundidade da semente, espere por solo acima de 10 °C e a aquecer."
     },
     "colheita": {
-     "8": "Se for milho-doce, colher espigas quando os estigmas escurecem e os grãos libertam sumo leitoso; não aplicar ao milho para grão seco.",
-     "9": "Se for milho-doce, colher espigas quando os estigmas escurecem e os grãos libertam sumo leitoso; não aplicar ao milho para grão seco.",
-     "10": "Se for milho-doce, colher espigas quando os estigmas escurecem e os grãos libertam sumo leitoso; não aplicar ao milho para grão seco."
+     "8": "Se for milho-doce, colha espigas quando os fios da ponta escurecerem e os grãos libertarem sumo leitoso; não aplique ao milho para grão seco.",
+     "9": "Se for milho-doce, colha espigas quando os fios da ponta escurecerem e os grãos libertarem sumo leitoso; não aplique ao milho para grão seco.",
+     "10": "Se for milho-doce, colha espigas quando os fios da ponta escurecerem e os grãos libertarem sumo leitoso; não aplique ao milho para grão seco."
     }
    },
    "revisao": {
@@ -54368,12 +54607,12 @@
      "9": "Sementeira direta."
     },
     "colheita": {
-     "1": "Colher raízes ainda novas e tenras, antes de ficarem duras ou fibrosas; avaliar tamanho da variedade.",
-     "2": "Colher raízes ainda novas e tenras, antes de ficarem duras ou fibrosas; avaliar tamanho da variedade.",
-     "3": "Colher raízes ainda novas e tenras, antes de ficarem duras ou fibrosas; avaliar tamanho da variedade.",
-     "10": "Colher raízes ainda novas e tenras, antes de ficarem duras ou fibrosas; avaliar tamanho da variedade.",
-     "11": "Colher raízes ainda novas e tenras, antes de ficarem duras ou fibrosas; avaliar tamanho da variedade.",
-     "12": "Colher raízes ainda novas e tenras, antes de ficarem duras ou fibrosas; avaliar tamanho da variedade."
+     "1": "Colha raízes ainda novas e tenras, antes de ficarem duras ou fibrosas; avalie o tamanho da variedade.",
+     "2": "Colha raízes ainda novas e tenras, antes de ficarem duras ou fibrosas; avalie o tamanho da variedade.",
+     "3": "Colha raízes ainda novas e tenras, antes de ficarem duras ou fibrosas; avalie o tamanho da variedade.",
+     "10": "Colha raízes ainda novas e tenras, antes de ficarem duras ou fibrosas; avalie o tamanho da variedade.",
+     "11": "Colha raízes ainda novas e tenras, antes de ficarem duras ou fibrosas; avalie o tamanho da variedade.",
+     "12": "Colha raízes ainda novas e tenras, antes de ficarem duras ou fibrosas; avalie o tamanho da variedade."
     }
    },
    "revisao": {
@@ -54641,11 +54880,11 @@
      "6": "Habitue as mudas ao exterior aos poucos. Transplante só depois de passar o risco de geada, com o solo quente. Espere por temperaturas acima de 12 °C, mesmo à noite."
     },
     "colheita": {
-     "6": "Colher frutos firmes e tenros, antes de amarelecerem; a colheita frequente favorece a produção.",
-     "7": "Colher frutos firmes e tenros, antes de amarelecerem; a colheita frequente favorece a produção.",
-     "8": "Colher frutos firmes e tenros, antes de amarelecerem; a colheita frequente favorece a produção.",
-     "9": "Colher frutos firmes e tenros, antes de amarelecerem; a colheita frequente favorece a produção.",
-     "10": "Colher frutos firmes e tenros, antes de amarelecerem; a colheita frequente favorece a produção."
+     "6": "Colha frutos firmes e tenros, antes de amarelecerem; a colheita frequente favorece a produção.",
+     "7": "Colha frutos firmes e tenros, antes de amarelecerem; a colheita frequente favorece a produção.",
+     "8": "Colha frutos firmes e tenros, antes de amarelecerem; a colheita frequente favorece a produção.",
+     "9": "Colha frutos firmes e tenros, antes de amarelecerem; a colheita frequente favorece a produção.",
+     "10": "Colha frutos firmes e tenros, antes de amarelecerem; a colheita frequente favorece a produção."
     }
    },
    "revisao": {
@@ -54965,10 +55204,10 @@
      "6": "Habitue as mudas ao exterior aos poucos. Transplante só depois de passar o risco de geada, com o solo quente. Espere por noites de pelo menos 12 °C."
     },
     "colheita": {
-     "7": "Colher frutos firmes e brilhantes; a cor e a maturação dependem da variedade e do uso pretendido.",
-     "8": "Colher frutos firmes e brilhantes; a cor e a maturação dependem da variedade e do uso pretendido.",
-     "9": "Colher frutos firmes e brilhantes; a cor e a maturação dependem da variedade e do uso pretendido.",
-     "10": "Colher frutos firmes e brilhantes; a cor e a maturação dependem da variedade e do uso pretendido."
+     "7": "Colha frutos firmes e brilhantes; a cor e a maturação dependem da variedade e do uso pretendido.",
+     "8": "Colha frutos firmes e brilhantes; a cor e a maturação dependem da variedade e do uso pretendido.",
+     "9": "Colha frutos firmes e brilhantes; a cor e a maturação dependem da variedade e do uso pretendido.",
+     "10": "Colha frutos firmes e brilhantes; a cor e a maturação dependem da variedade e do uso pretendido."
     }
    },
    "revisao": {
@@ -55721,16 +55960,16 @@
      "11": "Use variedades de todo o ano. Semeie pequenas quantidades de cada vez e proteja as primeiras do frio."
     },
     "colheita": {
-     "3": "Colher quando a raiz atingir tamanho comestível, antes de ficar fibrosa ou esponjosa.",
-     "4": "Colher quando a raiz atingir tamanho comestível, antes de ficar fibrosa ou esponjosa.",
-     "5": "Colher quando a raiz atingir tamanho comestível, antes de ficar fibrosa ou esponjosa.",
-     "6": "Colher quando a raiz atingir tamanho comestível, antes de ficar fibrosa ou esponjosa.",
-     "7": "Colher quando a raiz atingir tamanho comestível, antes de ficar fibrosa ou esponjosa.",
-     "8": "Colher quando a raiz atingir tamanho comestível, antes de ficar fibrosa ou esponjosa.",
-     "9": "Colher quando a raiz atingir tamanho comestível, antes de ficar fibrosa ou esponjosa.",
-     "10": "Colher quando a raiz atingir tamanho comestível, antes de ficar fibrosa ou esponjosa.",
-     "11": "Colher quando a raiz atingir tamanho comestível, antes de ficar fibrosa ou esponjosa.",
-     "12": "Colher quando a raiz atingir tamanho comestível, antes de ficar fibrosa ou esponjosa."
+     "3": "Colha quando a raiz atingir tamanho comestível, antes de ficar fibrosa ou esponjosa.",
+     "4": "Colha quando a raiz atingir tamanho comestível, antes de ficar fibrosa ou esponjosa.",
+     "5": "Colha quando a raiz atingir tamanho comestível, antes de ficar fibrosa ou esponjosa.",
+     "6": "Colha quando a raiz atingir tamanho comestível, antes de ficar fibrosa ou esponjosa.",
+     "7": "Colha quando a raiz atingir tamanho comestível, antes de ficar fibrosa ou esponjosa.",
+     "8": "Colha quando a raiz atingir tamanho comestível, antes de ficar fibrosa ou esponjosa.",
+     "9": "Colha quando a raiz atingir tamanho comestível, antes de ficar fibrosa ou esponjosa.",
+     "10": "Colha quando a raiz atingir tamanho comestível, antes de ficar fibrosa ou esponjosa.",
+     "11": "Colha quando a raiz atingir tamanho comestível, antes de ficar fibrosa ou esponjosa.",
+     "12": "Colha quando a raiz atingir tamanho comestível, antes de ficar fibrosa ou esponjosa."
     }
    },
    "revisao": {
@@ -56052,11 +56291,11 @@
      "8": "No indeterminado a uma haste, ponderar desponta para amadurecer frutos, conforme a época; no determinado, evitar desponta de rotina."
     },
     "colheita": {
-     "6": "Colher frutos com a cor e maturação da variedade; retirar os danificados ou com podridão.",
-     "7": "Colher frutos com a cor e maturação da variedade; retirar os danificados ou com podridão.",
-     "8": "Colher frutos com a cor e maturação da variedade; retirar os danificados ou com podridão.",
-     "9": "Colher frutos com a cor e maturação da variedade; retirar os danificados ou com podridão.",
-     "10": "Colher frutos com a cor e maturação da variedade; retirar os danificados ou com podridão."
+     "6": "Colha frutos com a cor e maturação da variedade; retire os danificados ou com podridão.",
+     "7": "Colha frutos com a cor e maturação da variedade; retire os danificados ou com podridão.",
+     "8": "Colha frutos com a cor e maturação da variedade; retire os danificados ou com podridão.",
+     "9": "Colha frutos com a cor e maturação da variedade; retire os danificados ou com podridão.",
+     "10": "Colha frutos com a cor e maturação da variedade; retire os danificados ou com podridão."
     }
    },
    "revisao": {
@@ -65406,6 +65645,11 @@
     "plantar": {
      "4": "Em vaso ou junto a uma parede virada a sul, depois das geadas.",
      "5": "Em vaso ou junto a uma parede virada a sul, depois das geadas."
+    },
+    "colheita": {
+     "10": "Colha a lima-dedo bem desenvolvida, com cor típica da variedade. Corte o pé sem furar a casca; aproveite as bolinhas de sumo.",
+     "11": "Colha a lima-dedo bem desenvolvida, com cor típica da variedade. Corte o pé sem furar a casca; aproveite as bolinhas de sumo.",
+     "12": "Colha a lima-dedo bem desenvolvida, com cor típica da variedade. Corte o pé sem furar a casca; aproveite as bolinhas de sumo."
     }
    },
    "revisao": {
@@ -65611,10 +65855,11 @@
     },
     "colheita": {
      "estado": "parcial",
-     "data_revisao": "2026-12-18",
+     "data_revisao": "2026-12-22",
      "alcance": {
       "verificado": [
-       "tecnica"
+       "tecnica",
+       "texto"
       ],
       "por_rever": [
        "meses"
@@ -65629,9 +65874,18 @@
        "sustenta": [
         "tecnica"
        ]
+      },
+      {
+       "titulo": "RHS — Citrus Caviar Lime",
+       "url": "https://www.rhs.org.uk/plants/383412/citrus-caviar-lime/details",
+       "seccao": "Botanical details / Fruit",
+       "consultado": "2026-12-22",
+       "sustenta": [
+        "texto"
+       ]
       }
      ],
-     "nota": "A época de maturação geral fica sustentada; os meses da ficha não foram observados nem certificados em Sardoura.",
+     "nota": "Sinal de maturação e apanha revistos; meses ainda por validar em Sardoura.",
      "adaptacao_local": {
       "estado": "provisoria",
       "nota": "A fenologia de Citrus australasica depende fortemente da cultivar, exposição e temperaturas locais."
@@ -66617,6 +66871,10 @@
      "7": "Material herbáceo no início do verão; calor de fundo e humidade controlada.",
      "11": "Material lenhoso de ramos do ano, durante o repouso.",
      "12": "Material lenhoso de ramos do ano, durante o repouso."
+    },
+    "colheita": {
+     "7": "Colha apenas frutos maduros de espécie identificada. Corte ou rode com cuidado; retire o caroço inteiro e não coma sementes.",
+     "8": "Colha apenas frutos maduros de espécie identificada. Corte ou rode com cuidado; retire o caroço inteiro e não coma sementes."
     }
    },
    "revisao": {
@@ -66776,10 +67034,11 @@
     },
     "colheita": {
      "estado": "parcial",
-     "data_revisao": "2026-12-10",
+     "data_revisao": "2026-12-22",
      "alcance": {
       "verificado": [
-       "tecnica"
+       "tecnica",
+       "texto"
       ],
       "por_rever": [
        "meses"
@@ -66794,13 +67053,22 @@
        "sustenta": [
         "tecnica"
        ]
+      },
+      {
+       "titulo": "RHS — Fruit: harvesting",
+       "url": "https://www.rhs.org.uk/fruit/fruit-trees/harvesting",
+       "seccao": "When is it actually ripe? (regras gerais de Prunus)",
+       "consultado": "2026-12-22",
+       "sustenta": [
+        "texto"
+       ]
       }
      ],
      "adaptacao_local": {
       "estado": "provisoria",
       "nota": "Meses orientativos; não validados por observação em Sardoura."
      },
-     "nota": "Julho–agosto não foi confirmado em Sardoura; algumas cultivares ornamentais dão pouco ou nenhum fruto."
+     "nota": "Sinal de maturação e apanha revistos; meses ainda por validar em Sardoura."
     },
     "plantacao": {
      "estado": "parcial",
@@ -67863,6 +68131,12 @@
      "6": "Material herbáceo no início do verão, protegido da desidratação.",
      "7": "Material herbáceo no início do verão, protegido da desidratação.",
      "12": "Material lenhoso durante o repouso."
+    },
+    "colheita": {
+     "7": "Colha bagas plenamente maduras e vermelhas, com cuidado ou sacudindo-as sobre um pano. Não coma frutos verdes; atenção à varfarina.",
+     "8": "Colha bagas plenamente maduras e vermelhas, com cuidado ou sacudindo-as sobre um pano. Não coma frutos verdes; atenção à varfarina.",
+     "9": "Colha bagas plenamente maduras e vermelhas, com cuidado ou sacudindo-as sobre um pano. Não coma frutos verdes; atenção à varfarina.",
+     "10": "Colha bagas plenamente maduras e vermelhas, com cuidado ou sacudindo-as sobre um pano. Não coma frutos verdes; atenção à varfarina."
     }
    },
    "revisao": {
@@ -67998,10 +68272,11 @@
     },
     "colheita": {
      "estado": "parcial",
-     "data_revisao": "2026-12-10",
+     "data_revisao": "2026-12-22",
      "alcance": {
       "verificado": [
-       "tecnica"
+       "tecnica",
+       "texto"
       ],
       "por_rever": [
        "meses"
@@ -68025,13 +68300,22 @@
        "sustenta": [
         "tecnica"
        ]
+      },
+      {
+       "titulo": "RHS — Goji berries",
+       "url": "https://www.rhs.org.uk/fruit/goji-berries/grow-your-own",
+       "seccao": "Harvesting",
+       "consultado": "2026-12-22",
+       "sustenta": [
+        "texto"
+       ]
       }
      ],
      "adaptacao_local": {
       "estado": "provisoria",
       "nota": "Meses orientativos; não validados por observação em Sardoura."
      },
-     "nota": "Mantém julho–outubro como orientação, só com frutos plenamente maduros; depende da cultivar, maturação e primeiras geadas."
+     "nota": "Sinal de maturação e apanha revistos; meses ainda por validar em Sardoura."
     },
     "toxicidade": {
      "estado": "confirmado",
@@ -68553,7 +68837,7 @@
     },
     "colheita": {
      "estado": "parcial",
-     "data_revisao": "2026-12-16",
+     "data_revisao": "2026-12-22",
      "alcance": {
       "verificado": [
        "texto"
@@ -68580,12 +68864,22 @@
        "sustenta": [
         "texto"
        ]
+      },
+      {
+       "titulo": "RHS — Chaenomeles japonica",
+       "url": "https://www.rhs.org.uk/plants/3461/chaenomeles-japonica/details",
+       "seccao": "Botanical details / Potentially harmful",
+       "consultado": "2026-12-22",
+       "sustenta": [
+        "texto"
+       ]
       }
      ],
      "adaptacao_local": {
       "estado": "provisoria",
       "nota": "Sem validação em Sardoura."
-     }
+     },
+     "nota": "Sinal de maturação e apanha revistos; meses ainda por validar em Sardoura."
     },
     "toxicidade": {
      "estado": "parcial",
@@ -68856,6 +69150,12 @@
       "estado": "provisoria",
       "nota": "Sem validação documental e observação datada na parcela de Santa Maria de Sardoura."
      }
+    }
+   },
+   "notas": {
+    "colheita": {
+     "9": "Colha frutos amarelos e perfumados, com luvas por causa dos espinhos. Cozinhe-os; retire e não coma as sementes.",
+     "10": "Colha frutos amarelos e perfumados, com luvas por causa dos espinhos. Cozinhe-os; retire e não coma as sementes."
     }
    }
   }
