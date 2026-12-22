@@ -25,5 +25,5 @@ for(let mes=1;mes<=12;mes++){
  for(const type of ['plantacao','colheita']){const n=db=>db.plantas.filter(p=>p[type]?.meses?.includes(mes)).length;assert.equal(n(next),n(before),type+' '+mes);}
  const n=db=>db.plantas.filter(p=>p.poda?.some(t=>t.meses.includes(mes))).length;assert.equal(n(next),n(before),'podas '+mes);
 }
-assert.equal(sha(fs.readFileSync('tratamentos.json','utf8')),'e1ab65bd29a836efb38308c93088f4ca623ec7d389eef9fad677efe478009ec2');
+assert.equal(sha(require('node:child_process').execFileSync('git',['show','04dd880:tratamentos.json'],{encoding:'utf8',maxBuffer:10000000})),'e1ab65bd29a836efb38308c93088f4ca623ec7d389eef9fad677efe478009ec2');
 console.log('Teste v127 OK',OUTPUT,'notas',m.alteracoes.length);

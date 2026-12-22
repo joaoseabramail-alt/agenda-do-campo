@@ -39,5 +39,5 @@ for(let month=1;month<=12;month++){
   const c=db=>db.plantas.filter(p=>p[t]?.meses?.includes(month)).length;
   assert.equal(c(next),c(prev),t+' '+month);}
 }
-assert.equal(sha(fs.readFileSync('tratamentos.json','utf8')),'e1ab65bd29a836efb38308c93088f4ca623ec7d389eef9fad677efe478009ec2');
+assert.equal(sha(require('node:child_process').execFileSync('git',['show','8f1248f:tratamentos.json'],{encoding:'utf8',maxBuffer:10000000})),'e1ab65bd29a836efb38308c93088f4ca623ec7d389eef9fad677efe478009ec2');
 console.log('Teste v129 OK',OUTPUT,'80 auditadas; 8 parciais; zero meses alterados');

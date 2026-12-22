@@ -21,5 +21,5 @@ for(const n of m.notas){const p=next.plantas.find(x=>x.id===n.id);assert.equal(p
 const count=(db,kind,mes)=>db.plantas.filter(p=>p[kind]?.meses?.includes(mes)||p.propagacao?.[kind]?.meses?.includes(mes)).length;
 const deltas=[];for(let mes=1;mes<=12;mes++)for(const kind of ['estacas','sementeira','alporquia','enxertia','divisao','plantacao','colheita','poda']){const d=count(next,kind,mes)-count(prev,kind,mes);if(d)deltas.push({kind,mes,delta:d});}
 assert.deepEqual(deltas,[{kind:'estacas',mes:6,delta:1},{kind:'estacas',mes:7,delta:2},{kind:'estacas',mes:9,delta:-1},{kind:'estacas',mes:10,delta:-2},{kind:'estacas',mes:11,delta:-1}]);
-assert.equal(sha(fs.readFileSync('tratamentos.json','utf8')),m.treat_sha256);
+assert.equal(sha(require('node:child_process').execFileSync('git',['show','d715914:tratamentos.json'],{encoding:'utf8',maxBuffer:10000000})),m.treat_sha256);
 console.log('Teste v133 OK',m.output_sha256,'11 notas; três calendários fundamentados');

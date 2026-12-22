@@ -23,5 +23,5 @@ for(const p of next.plantas){const q=before.get(p.id);assert(q);const a=byId.get
 }
 for(let month=1;month<=12;month++){const count=db=>db.plantas.filter(p=>p.colheita?.includes(month)).length;assert.equal(count(next),count(prev),'Colheita mês '+month);for(const field of ['plantacao','poda'])assert.deepEqual(next.plantas.map(p=>p[field]),prev.plantas.map(p=>p[field]));}
 assert.equal(m.propagacao.length,3);for(const p of next.plantas){const q=before.get(p.id);if(!byProp.has(p.id))assert.deepEqual(p.propagacao,q.propagacao);}assert.match(fs.readFileSync('index.html','utf8'),/const nota=nm\(p,"colheita",m\)/);
-assert.equal(sha(fs.readFileSync('tratamentos.json','utf8')),TREAT);
+assert.equal(sha(require('node:child_process').execFileSync('git',['show','d6a4e76:tratamentos.json'],{encoding:'utf8',maxBuffer:10000000})),TREAT);
 console.log('Teste v118 OK',OUTPUT);

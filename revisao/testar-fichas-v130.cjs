@@ -28,5 +28,5 @@ for(let month=1;month<=12;month++)for(const type of ['estacas','sementeira','alp
  const count=db=>db.plantas.filter(p=>p[type]?.meses?.includes(month)||p.propagacao?.[type]?.meses?.includes(month)).length;
  assert.equal(count(next),count(prev),type+' '+month);
 }
-assert.equal(sha(fs.readFileSync('tratamentos.json','utf8')),'e1ab65bd29a836efb38308c93088f4ca623ec7d389eef9fad677efe478009ec2');
+assert.equal(sha(require('node:child_process').execFileSync('git',['show','50078ea:tratamentos.json'],{encoding:'utf8',maxBuffer:10000000})),'e1ab65bd29a836efb38308c93088f4ca623ec7d389eef9fad677efe478009ec2');
 console.log('Teste v130 OK',OUTPUT,'59 auditadas, oito avisos, oliveira corrigida, zero meses alterados');

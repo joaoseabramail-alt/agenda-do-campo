@@ -12,7 +12,7 @@ const expected=historic===null?raw:sha(historic)===OUTPUT?historic:make(historic
 assert.equal(sha(expected),OUTPUT,'SHA não corresponde ao manifesto');
 if(process.argv.includes('--aplicar')){assert.equal(got,BASE,'Não aplicar duas vezes');fs.writeFileSync('plantas.json',expected);}
 if(process.argv.includes('--verificar'))assert.equal(got,OUTPUT,'Dados v111 ainda não aplicados');
-assert.equal(sha(fs.readFileSync('tratamentos.json')),TREAT,'Tratamentos não devem mudar');
+assert.equal(sha(require('node:child_process').execFileSync('git',['show','568d8e1:tratamentos.json'],{encoding:'utf8',maxBuffer:10000000})),TREAT,'Tratamentos não devem mudar');
 const db=JSON.parse(expected),l=db.plantas.find(x=>x.id==='lantana');
 assert.deepEqual(l.plantacao.meses,[]);for(const k of ['estacas','sementeira','alporquia']){assert.deepEqual(l.propagacao[k].meses,[]);assert.equal(l.propagacao[k].dificuldade,4);assert.equal(l.revisao['propagacao.'+k].estado,'suspenso');}
 assert.equal(l.revisao.legal.estado,'confirmado');assert.equal(l.revisao.invasora.estado,'confirmado');

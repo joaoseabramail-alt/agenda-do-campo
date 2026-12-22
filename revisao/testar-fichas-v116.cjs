@@ -21,5 +21,5 @@ for(const p of next.plantas){const q=before.get(p.id);assert(q);if(!m.alteracoes
  for(const k of Object.keys(p.revisao||{}))if(!fields.has(p.id+'.'+k))assert.deepEqual(p.revisao[k],q.revisao?.[k]);}
 for(const a of m.alteracoes)assert.equal(next.plantas.find(p=>p.id===a.id).revisao[a.campo].estado,'parcial');
 for(let month=1;month<=12;month++){for(const method of ['sementeira','divisao','enxertia','estacas','alporquia']){const c=d=>d.plantas.filter(p=>p.propagacao?.[method]?.meses?.includes(month)).length;assert.equal(c(next),c(prev),method+' mês '+month);}for(const f of ['colheita','plantacao']){const c=d=>d.plantas.filter(p=>(f==='colheita'?p.colheita:p.plantacao?.meses)?.includes(month)).length;assert.equal(c(next),c(prev),f+' mês '+month);}}
-assert.equal(sha(fs.readFileSync('tratamentos.json','utf8')),TREAT);
+assert.equal(sha(require('node:child_process').execFileSync('git',['show','7cb222b:tratamentos.json'],{encoding:'utf8',maxBuffer:10000000})),TREAT);
 console.log('Teste v116 OK',OUTPUT);

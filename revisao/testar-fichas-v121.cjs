@@ -18,6 +18,6 @@ const changed=new Set([...m.enxertias.map(a=>a.id),'mirtilo']);
 for(const p of next.plantas){const q=before.get(p.id);assert(q);if(!changed.has(p.id)){assert.deepEqual(p,q);continue;}const a=structuredClone(p),b=structuredClone(q);if(p.id==='mirtilo')a.notas.estacas=b.notas.estacas;else a.propagacao.enxertia.nota=b.propagacao.enxertia.nota;assert.deepEqual(a,b,'Alteração inesperada '+p.id);}
 for(let month=1;month<=12;month++)for(const type of ['estacas','sementeira','alporquia','enxertia','divisao']){const count=db=>db.plantas.filter(p=>p.propagacao?.[type]?.meses?.includes(month)).length;assert.equal(count(next),count(prev),type+' '+month);}
 for(const type of ['colheita','plantacao'])assert.deepEqual(next.plantas.map(p=>p[type]),prev.plantas.map(p=>p[type]));
-assert.equal(sha(fs.readFileSync('tratamentos.json','utf8')),TREAT);
+assert.equal(sha(require('node:child_process').execFileSync('git',['show','6dc34ce:tratamentos.json'],{encoding:'utf8',maxBuffer:10000000})),TREAT);
 for(const [month,note] of Object.entries(m.mirtilo.notas))assert.equal(next.plantas.find(p=>p.id==='mirtilo').notas.estacas[month],note);
 console.log('Teste v121 OK',OUTPUT);

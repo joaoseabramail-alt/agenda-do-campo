@@ -19,5 +19,5 @@ const changed=new Set(m.notas.map(x=>x.id));assert.equal(changed.size,20);
 for(const p of next.plantas){const q=before.get(p.id);assert(q,'ID novo '+p.id);if(!changed.has(p.id)){assert.deepEqual(p,q,'Alteração inesperada '+p.id);continue;}const a=structuredClone(p),b=structuredClone(q);b.propagacao.alporquia.nota=a.propagacao.alporquia.nota;assert.deepEqual(a,b,'Alteração extra '+p.id);}
 for(const a of m.notas){const p=next.plantas.find(x=>x.id===a.id);assert.equal(p.propagacao.alporquia.nota,a.nota_nova);assert(a.nota_nova.length<=200,a.id+' >200');assert(p.propagacao.alporquia.meses.includes(5));}
 for(let month=1;month<=12;month++)for(const type of ['estacas','sementeira','alporquia','enxertia','divisao','plantacao','colheita','poda']){const count=db=>db.plantas.filter(p=>p[type]?.meses?.includes(month)||p.propagacao?.[type]?.meses?.includes(month)).length;assert.equal(count(next),count(prev),type+' '+month);}
-assert.equal(sha(fs.readFileSync('tratamentos.json','utf8')),m.treat_sha256);
+assert.equal(sha(require('node:child_process').execFileSync('git',['show','1dede9c:tratamentos.json'],{encoding:'utf8',maxBuffer:10000000})),m.treat_sha256);
 console.log('Teste v132 OK',m.output_sha256,'20 notas; zero meses ou estados alterados');

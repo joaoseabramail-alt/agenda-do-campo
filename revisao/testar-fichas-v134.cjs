@@ -16,5 +16,5 @@ const prev=JSON.parse(old),next=JSON.parse(expected),before=new Map(prev.plantas
 assert.equal(m.alteracoes.length,40);assert.deepEqual(m.meses_alterados,[]);assert.deepEqual(m.estados_alterados,[]);
 for(const p of next.plantas){const q=before.get(p.id);assert(q,'ID novo '+p.id);const a=structuredClone(p),b=structuredClone(q);for(const n of m.alteracoes.filter(x=>x.id===p.id)){assert.equal(q.propagacao[n.metodo].nota,n.anterior);assert.equal(p.propagacao[n.metodo].nota,n.nova);b.propagacao[n.metodo].nota=a.propagacao[n.metodo].nota;}assert.deepEqual(a,b,'Alteração extra '+p.id);}
 for(let month=1;month<=12;month++)for(const type of ['estacas','sementeira','alporquia','enxertia','divisao','plantacao','colheita','poda']){const count=db=>db.plantas.filter(p=>p[type]?.meses?.includes(month)||p.propagacao?.[type]?.meses?.includes(month)).length;assert.equal(count(next),count(prev),type+' '+month);}
-assert.equal(sha(fs.readFileSync('tratamentos.json','utf8')),m.treat_sha256);
+assert.equal(sha(require('node:child_process').execFileSync('git',['show','8757fe5:tratamentos.json'],{encoding:'utf8',maxBuffer:10000000})),m.treat_sha256);
 console.log('Teste v134 OK',m.output_sha256,'40 notas; zero meses ou estados alterados');

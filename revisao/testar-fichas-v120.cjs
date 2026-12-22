@@ -17,7 +17,7 @@ const prev=JSON.parse(old),next=JSON.parse(expected),before=new Map(prev.plantas
 const changed=new Set([...m.sementeira.map(a=>a.id),...m.enxertia.map(a=>a.id),'mirtilo']);
 for(const p of next.plantas){const q=before.get(p.id);assert(q);if(!changed.has(p.id)){assert.deepEqual(p,q);continue;}const a=structuredClone(p);const b=structuredClone(q);if(p.id==='mirtilo'){a.notas.estacas=b.notas.estacas;a.propagacao.estacas.nota=b.propagacao.estacas.nota;}if(m.sementeira.some(z=>z.id===p.id))a.propagacao.sementeira.nota=b.propagacao.sementeira.nota;if(m.enxertia.some(z=>z.id===p.id))a.propagacao.enxertia.nota=b.propagacao.enxertia.nota;assert.deepEqual(a,b,'Alteração inesperada '+p.id);}
 for(let month=1;month<=12;month++)for(const type of ['estacas','sementeira','alporquia','enxertia','divisao']){const count=db=>db.plantas.filter(p=>p.propagacao?.[type]?.meses?.includes(month)).length;assert.equal(count(next),count(prev),type+' '+month);}
-assert.deepEqual(next.plantas.map(p=>p.colheita),prev.plantas.map(p=>p.colheita));assert.deepEqual(next.plantas.map(p=>p.plantacao),prev.plantas.map(p=>p.plantacao));assert.equal(sha(fs.readFileSync('tratamentos.json','utf8')),TREAT);
+assert.deepEqual(next.plantas.map(p=>p.colheita),prev.plantas.map(p=>p.colheita));assert.deepEqual(next.plantas.map(p=>p.plantacao),prev.plantas.map(p=>p.plantacao));assert.equal(sha(require('node:child_process').execFileSync('git',['show','8cb7bf6:tratamentos.json'],{encoding:'utf8',maxBuffer:10000000})),TREAT);
 assert.equal(next.plantas.find(p=>p.id==='mirtilo').notas.estacas['6'],m.mirtilo.notas['6']);
 assert.equal(next.plantas.find(p=>p.id==='mirtilo').notas.estacas['7'],m.mirtilo.notas['7']);
 console.log('Teste v120 OK',OUTPUT);

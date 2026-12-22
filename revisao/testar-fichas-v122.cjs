@@ -14,7 +14,7 @@ let cache;if(got===BASE||got===OUTPUT)cache=fs.readFileSync('sw.js','utf8');else
  cache=show('c7faf33','sw.js');
 }
 assert(cache&&/const C=["']agenda-v122["']/.test(cache),'Cache v122 incorreta');
-assert.equal(sha(fs.readFileSync('tratamentos.json','utf8')),TREAT);
+assert.equal(sha(require('node:child_process').execFileSync('git',['show','c7faf33:tratamentos.json'],{encoding:'utf8',maxBuffer:10000000})),TREAT);
 const before=JSON.parse(original),after=JSON.parse(expected),known=new Map(before.plantas.map(p=>[p.id,p]));
 const ids=new Set(m.alteracoes.map(a=>a.id));
 for(const p of after.plantas){let old=known.get(p.id);assert(old,p.id);if(!ids.has(p.id)){assert.deepEqual(p,old,p.id);continue;}

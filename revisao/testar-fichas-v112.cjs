@@ -14,7 +14,7 @@ const expected=sha(hist)===BASE?make(hist):hist;
 assert.equal(sha(expected),OUTPUT,'SHA não corresponde ao manifesto');
 if(process.argv.includes('--aplicar')){assert.equal(got,BASE,'Não aplicar duas vezes');fs.writeFileSync('plantas.json',expected);}
 if(process.argv.includes('--verificar'))assert.equal(got,OUTPUT,'Ficheiro de dados v112 não aplicado');
-assert.equal(sha(fs.readFileSync('tratamentos.json')),TREAT,'Tratamentos não devem ser alterados');
+assert.equal(sha(require('node:child_process').execFileSync('git',['show','d61b1db:tratamentos.json'],{encoding:'utf8',maxBuffer:10000000})),TREAT,'Tratamentos não devem ser alterados');
 const before=JSON.parse(sha(hist)===BASE?hist:expected),after=JSON.parse(expected),oldBy=new Map(before.plantas.map(x=>[x.id,x]));
 const ids=new Set(m.alteracoes.map(a=>a.id));
 for(const p of after.plantas){

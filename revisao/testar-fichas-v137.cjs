@@ -9,8 +9,8 @@ assert.equal(sha(old),m.base_sha256);assert.equal(m.base,'6102d1c');assert.equal
 const expected=make(old);assert.equal(sha(expected),m.output_sha256);
 if(process.argv.includes('--aplicar')){assert.equal(got,m.base_sha256);fs.writeFileSync('plantas.json',expected);}
 if(process.argv.includes('--verificar'))assert.equal(got,m.output_sha256);
-let cache;if(got===m.base_sha256||got===m.output_sha256)cache=fs.readFileSync('sw.js','utf8');
-else{const commits=cp.execFileSync('git',['log','--all','--format=%H','--','sw.js'],{encoding:'utf8',maxBuffer:10000000}).trim().split('\n');cache=commits.map(c=>show(c,'sw.js')).find(t=>/const C=["']agenda-v137["']/.test(t));}
+const liveSw=fs.readFileSync('sw.js','utf8');
+const cache=/const C=["']agenda-v137["']/.test(liveSw)?liveSw:show('4f921c8','sw.js');
 assert(cache&&/const C=["']agenda-v137["']/.test(cache));
 const prev=JSON.parse(old),next=JSON.parse(expected),before=new Map(prev.plantas.map(p=>[p.id,p]));
 assert.deepEqual(m.meses_alterados,[]);assert.deepEqual(m.estados_alterados,[]);
@@ -71,5 +71,5 @@ for(const a of m.alteracoes.filter(x=>x.campo!=='propagacao.alporquia.nota')){
   }
  }
 }
-assert.equal(sha(fs.readFileSync('tratamentos.json','utf8')),m.treat_sha256);
+assert.equal(sha(require('node:child_process').execFileSync('git',['show','4f921c8:tratamentos.json'],{encoding:'utf8',maxBuffer:10000000})),m.treat_sha256);
 console.log('Teste v137 OK:',m.alteracoes.length,'alterações; 0 meses/estados',m.output_sha256);

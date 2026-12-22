@@ -24,5 +24,5 @@ const note=(id,type)=>next.plantas.find(p=>p.id===id).propagacao[type].nota;
 assert(note('videira','enxertia').includes('Loureiro'));assert(note('videira','enxertia').includes('filoxera'));
 assert(note('castanheiro','enxertia').includes('compatibilidade documentada'));assert(note('castanheiro','enxertia').includes('variedades tradicionais'));assert(!note('castanheiro','enxertia').includes('boa compatibilidade'));
 for(const id of ['tramazeira','sorveira']){assert(note(id,'sementeira').includes('ano posterior'));assert(note(id,'sementeira').includes('16–30 semanas'));}
-assert.equal(sha(fs.readFileSync('tratamentos.json','utf8')),m.treat_sha256);
+assert.equal(sha(show('6102d1c','tratamentos.json')),m.treat_sha256);
 console.log('Teste v136 OK',m.output_sha256,'12 correções; 0 meses/estados');

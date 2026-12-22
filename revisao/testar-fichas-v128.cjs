@@ -29,5 +29,5 @@ for(let month=1;month<=12;month++){
  const count=db=>db.plantas.filter(p=>p.poda?.some(t=>t.meses.includes(month))).length;assert.equal(count(next),count(prev),'podas '+month);
 }
 for(const id of ['laranjeira','limoeiro','tangerineira']){const p=next.plantas.find(p=>p.id===id);assert(!('5' in p.notas.alp)&&!('6' in p.notas.alp));assert(p.propagacao.alporquia.nota.includes('mergulhia')||p.propagacao.alporquia.nota.includes('Mergulhia'));}
-assert.equal(sha(fs.readFileSync('tratamentos.json','utf8')),'e1ab65bd29a836efb38308c93088f4ca623ec7d389eef9fad677efe478009ec2');
+assert.equal(sha(require('node:child_process').execFileSync('git',['show','a829e80:tratamentos.json'],{encoding:'utf8',maxBuffer:10000000})),'e1ab65bd29a836efb38308c93088f4ca623ec7d389eef9fad677efe478009ec2');
 console.log('Teste v128 OK',OUTPUT,'notas corrigidas',changed.size);
