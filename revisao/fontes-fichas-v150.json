@@ -1,0 +1,339 @@
+{
+  "versao": "v150",
+  "base": "9af4948",
+  "cache": "agenda-v150",
+  "base_plant_sha256": "34aa878b518d002ea3251b611f88d66ff1fe5283a1ffd6f89f34adad419f6f26",
+  "output_plant_sha256": "5c5f72122107d1050fe414f60a80a63349fedd022ff6fc270dbc3393674e3c56",
+  "treat_sha256": "57045e8a6a77ce59cf420616d6f0dbea40ebb2f777c1ff7ca17b2cc83858f676",
+  "alteracoes": [
+    {
+      "id": "abobora",
+      "caminho": [
+        "notas",
+        "plantar",
+        "5"
+      ],
+      "antes": "Em vasos individuais, ao abrigo do frio. Use sementes de variedades adaptadas ao verão local. Para transplantar, use mudas de uma sementeira anterior. Habitue as mudas ao exterior aos poucos. Transplante só depois de passar o risco de geada, com o solo quente. Mantenha o torrão inteiro.",
+      "depois": "Se ainda não semeou, use vaso individual protegido do frio e variedade adaptada ao verão local. Se já tem mudas, habitue-as ao exterior e transplante só após as geadas, com solo quente e terra intacta nas raízes.",
+      "motivo": "Separar sementeira e transplante, conservando condições térmicas e geada.",
+      "algarismos_conservados": true
+    },
+    {
+      "id": "curgete",
+      "caminho": [
+        "notas",
+        "plantar",
+        "5"
+      ],
+      "antes": "Em vasos individuais, ao abrigo do frio. Semeie em abril ou no início de maio. Para transplantar, use mudas de uma sementeira anterior. Habitue as mudas ao exterior aos poucos. Transplante só depois de passar o risco de geada, com o solo quente. Mantenha o torrão inteiro.",
+      "depois": "Se ainda não semeou, use vaso individual protegido do frio em abril ou no início de maio. Se já tem mudas, habitue-as ao exterior e transplante só após as geadas, com solo quente e terra intacta nas raízes.",
+      "motivo": "Separar sementeira e transplante, conservando condições térmicas e geada.",
+      "algarismos_conservados": true
+    },
+    {
+      "id": "melancia",
+      "caminho": [
+        "notas",
+        "plantar",
+        "5"
+      ],
+      "antes": "Em vasos individuais, ao abrigo do frio. Conte cerca de três semanas até ao transplante. Para transplantar, use mudas de uma sementeira anterior. Habitue as mudas ao exterior aos poucos. Transplante só depois de passar o risco de geada, com o solo quente. Espere que a terra ultrapasse 15 °C. Preserve o torrão.",
+      "depois": "Se ainda não semeou, use vaso individual protegido do frio; conte cerca de três semanas até transplantar. Se já tem mudas, habitue-as ao exterior e plante após as geadas, com solo acima de 15 °C e terra intacta nas raízes.",
+      "motivo": "Separar sementeira e transplante, conservando condições térmicas e geada.",
+      "algarismos_conservados": true
+    },
+    {
+      "id": "melao",
+      "caminho": [
+        "notas",
+        "plantar",
+        "5"
+      ],
+      "antes": "Em abrigo quente e luminoso. Use vasos individuais a 18–21 °C. Para transplantar, use mudas de uma sementeira anterior. Habitue as mudas ao exterior aos poucos. Transplante só depois de passar o risco de geada, com o solo quente. Escolha um local abrigado com noites quentes. Preserve o torrão.",
+      "depois": "Se ainda não semeou, use vaso individual em abrigo quente e luminoso, a 18–21 °C. Se já tem mudas, habitue-as ao exterior e plante após as geadas, em solo quente, local abrigado e com noites quentes. Preserve a terra nas raízes.",
+      "motivo": "Separar sementeira e transplante, conservando condições térmicas e geada.",
+      "algarismos_conservados": true
+    },
+    {
+      "id": "pepino",
+      "caminho": [
+        "notas",
+        "plantar",
+        "5"
+      ],
+      "antes": "Em vasos individuais, ao abrigo do frio. Para cultivo ao ar livre, comece no fim de abril. Para transplantar, use mudas de uma sementeira anterior. Habitue as mudas ao exterior aos poucos. Transplante só depois de passar o risco de geada, com o solo quente. Espere por temperaturas acima de 12 °C, mesmo à noite.",
+      "depois": "Se ainda não semeou, use vaso individual protegido do frio; para o exterior, comece no fim de abril. Se já tem mudas, habitue-as ao exterior e transplante após as geadas, com solo quente e mais de 12 °C mesmo à noite.",
+      "motivo": "Separar sementeira e transplante, conservando condições térmicas e geada.",
+      "algarismos_conservados": true
+    },
+    {
+      "id": "choupo_negro",
+      "caminho": [
+        "nota_sardoura"
+      ],
+      "antes": "Raízes vigorosas e extensas: evite a proximidade de casas, muros, poços e canalizações. A distância adequada depende do solo, da árvore adulta e das construções; 20 m não é uma garantia de segurança.",
+      "depois": "Afaste de casas, muros, poços e canalizações: as raízes crescem muito; a distância depende do solo, da árvore adulta e das construções.",
+      "motivo": "Eliminar 20 m como limiar e repetir apenas riscos úteis. Identidade e rebentos no choupo-branco.",
+      "algarismos_conservados": false
+    },
+    {
+      "id": "choupo_branco",
+      "caminho": [
+        "nota_sardoura"
+      ],
+      "antes": "Raízes vigorosas e extensas: evite a proximidade de casas, muros, poços e canalizações. A distância adequada depende do solo, da árvore adulta e das construções; 20 m não é uma garantia de segurança. Em Portugal, é considerada nativa apenas no quadrante sudeste; não a trate como autóctone de Sardoura. Pode emitir muitos rebentos de raiz.",
+      "depois": "Afaste de casas, muros, poços e canalizações: as raízes crescem muito; a distância depende do solo, da árvore adulta e das construções. Em Portugal, só é nativa no sudeste, não em Sardoura; pode lançar muitos rebentos de raiz.",
+      "motivo": "Eliminar 20 m como limiar e repetir apenas riscos úteis. Identidade e rebentos no choupo-branco.",
+      "algarismos_conservados": false
+    },
+    {
+      "id": "choupo_tremedor",
+      "caminho": [
+        "nota_sardoura"
+      ],
+      "antes": "Raízes vigorosas e extensas: evite a proximidade de casas, muros, poços e canalizações. A distância adequada depende do solo, da árvore adulta e das construções; 20 m não é uma garantia de segurança.",
+      "depois": "Afaste de casas, muros, poços e canalizações: as raízes crescem muito; a distância depende do solo, da árvore adulta e das construções.",
+      "motivo": "Eliminar 20 m como limiar e repetir apenas riscos úteis. Identidade e rebentos no choupo-branco.",
+      "algarismos_conservados": false
+    },
+    {
+      "id": "poligala",
+      "caminho": [
+        "plantacao",
+        "o_que"
+      ],
+      "antes": "torrão; adiar se solo encharcado ou gelado; evitar plantação em calor ou seca intensos",
+      "depois": "com terra agarrada às raízes; evite solo encharcado ou gelado e calor ou seca intensos",
+      "motivo": "Substituir torrão e infinitivos por expressão clara, preservando todos os impedimentos.",
+      "algarismos_conservados": true
+    },
+    {
+      "id": "ameixeira",
+      "caminho": [
+        "propagacao",
+        "sementeira",
+        "nota"
+      ],
+      "antes": "Sementes para obter porta-enxertos. No outono, semeie ao ar livre. Para semear na primavera, faça a estratificação no inverno: meio húmido a 2–4 °C durante 90–120 dias (varia com o lote). Na primavera, use sementes já estratificadas. Confirme sanidade e compatibilidade na enxertia.",
+      "depois": "Semeie fora no outono. Para a primavera, deixe no inverno em meio húmido a 2–4 °C por 90–120 dias (varia com o lote). Na primavera, semeie após esse frio; confirme sanidade e compatibilidade dos porta-enxertos.",
+      "motivo": "Eliminar repetições; frio no inverno antes da sementeira de primavera.",
+      "algarismos_conservados": true
+    },
+    {
+      "id": "amendoeira",
+      "caminho": [
+        "propagacao",
+        "sementeira",
+        "nota"
+      ],
+      "antes": "Sementes para obter porta-enxertos. No outono, semeie ao ar livre. Para semear na primavera, faça a estratificação no inverno: meio húmido a 2–4 °C durante 30 dias (varia com o lote). Na primavera, use sementes já estratificadas. Confirme sanidade e compatibilidade na enxertia.",
+      "depois": "Semeie fora no outono. Para a primavera, deixe no inverno em meio húmido a 2–4 °C por 30 dias (varia com o lote). Na primavera, semeie após esse frio; confirme sanidade e compatibilidade dos porta-enxertos.",
+      "motivo": "Eliminar repetições; frio no inverno antes da sementeira de primavera.",
+      "algarismos_conservados": true
+    },
+    {
+      "id": "cerejeira",
+      "caminho": [
+        "propagacao",
+        "sementeira",
+        "nota"
+      ],
+      "antes": "Sementes para obter porta-enxertos. No outono, semeie ao ar livre. Para semear na primavera, faça a estratificação no inverno: meio húmido a 2–4 °C durante 90–120 dias (varia com o lote). Na primavera, use sementes já estratificadas. Confirme sanidade e compatibilidade na enxertia.",
+      "depois": "Semeie fora no outono. Para a primavera, deixe no inverno em meio húmido a 2–4 °C por 90–120 dias (varia com o lote). Na primavera, semeie após esse frio; confirme sanidade e compatibilidade dos porta-enxertos.",
+      "motivo": "Eliminar repetições; frio no inverno antes da sementeira de primavera.",
+      "algarismos_conservados": true
+    },
+    {
+      "id": "damasqueiro",
+      "caminho": [
+        "propagacao",
+        "sementeira",
+        "nota"
+      ],
+      "antes": "Sementes para obter porta-enxertos. No outono, semeie ao ar livre. Para semear na primavera, faça a estratificação no inverno: meio húmido a 2–4 °C durante 30 dias (varia com o lote). Na primavera, use sementes já estratificadas. Confirme sanidade e compatibilidade na enxertia.",
+      "depois": "Semeie fora no outono. Para a primavera, deixe no inverno em meio húmido a 2–4 °C por 30 dias (varia com o lote). Na primavera, semeie após esse frio; confirme sanidade e compatibilidade dos porta-enxertos.",
+      "motivo": "Eliminar repetições; frio no inverno antes da sementeira de primavera.",
+      "algarismos_conservados": true
+    },
+    {
+      "id": "macieira",
+      "caminho": [
+        "propagacao",
+        "sementeira",
+        "nota"
+      ],
+      "antes": "Sementes para obter porta-enxertos. No outono, semeie ao ar livre. Para semear na primavera, faça a estratificação no inverno: meio húmido a 2–4 °C durante 60–90 dias (varia com o lote). Na primavera, use sementes já estratificadas. Confirme sanidade e compatibilidade na enxertia.",
+      "depois": "Semeie fora no outono. Para a primavera, deixe no inverno em meio húmido a 2–4 °C por 60–90 dias (varia com o lote). Na primavera, semeie após esse frio; confirme sanidade e compatibilidade dos porta-enxertos.",
+      "motivo": "Eliminar repetições; frio no inverno antes da sementeira de primavera.",
+      "algarismos_conservados": true
+    },
+    {
+      "id": "nectarina",
+      "caminho": [
+        "propagacao",
+        "sementeira",
+        "nota"
+      ],
+      "antes": "Sementes para obter porta-enxertos. No outono, semeie ao ar livre. Para semear na primavera, faça a estratificação no inverno: meio húmido a 2–4 °C durante 90–120 dias (varia com o lote). Na primavera, use sementes já estratificadas. Confirme sanidade e compatibilidade na enxertia.",
+      "depois": "Semeie fora no outono. Para a primavera, deixe no inverno em meio húmido a 2–4 °C por 90–120 dias (varia com o lote). Na primavera, semeie após esse frio; confirme sanidade e compatibilidade dos porta-enxertos.",
+      "motivo": "Eliminar repetições; frio no inverno antes da sementeira de primavera.",
+      "algarismos_conservados": true
+    },
+    {
+      "id": "pereira",
+      "caminho": [
+        "propagacao",
+        "sementeira",
+        "nota"
+      ],
+      "antes": "Sementes para obter porta-enxertos. No outono, semeie ao ar livre. Para semear na primavera, faça a estratificação no inverno: meio húmido a 2–4 °C durante 60–90 dias (varia com o lote). Na primavera, use sementes já estratificadas. Confirme sanidade e compatibilidade na enxertia.",
+      "depois": "Semeie fora no outono. Para a primavera, deixe no inverno em meio húmido a 2–4 °C por 60–90 dias (varia com o lote). Na primavera, semeie após esse frio; confirme sanidade e compatibilidade dos porta-enxertos.",
+      "motivo": "Eliminar repetições; frio no inverno antes da sementeira de primavera.",
+      "algarismos_conservados": true
+    },
+    {
+      "id": "pessegueiro",
+      "caminho": [
+        "propagacao",
+        "sementeira",
+        "nota"
+      ],
+      "antes": "Sementes para obter porta-enxertos. No outono, semeie ao ar livre. Para semear na primavera, faça a estratificação no inverno: meio húmido a 2–4 °C durante 90–120 dias (varia com o lote). Na primavera, use sementes já estratificadas. Confirme sanidade e compatibilidade na enxertia.",
+      "depois": "Semeie fora no outono. Para a primavera, deixe no inverno em meio húmido a 2–4 °C por 90–120 dias (varia com o lote). Na primavera, semeie após esse frio; confirme sanidade e compatibilidade dos porta-enxertos.",
+      "motivo": "Eliminar repetições; frio no inverno antes da sementeira de primavera.",
+      "algarismos_conservados": true
+    },
+    {
+      "id": "magnolia_acuminata",
+      "caminho": [
+        "propagacao",
+        "sementeira",
+        "nota"
+      ],
+      "antes": "Semeie após estratificação em frio húmido. Prepare com antecedência (120 dias no protocolo do fornecedor, a ajustar ao lote).",
+      "depois": "O fornecedor indica 120 dias de frio húmido (ajuste ao lote). Prepare a semente antes de semear na primavera.",
+      "motivo": "Retirar redundância com aviso automático e nota_variedade; simplificar linguagem sem perder números.",
+      "algarismos_conservados": true
+    },
+    {
+      "id": "cipreste_macrocarpa",
+      "caminho": [
+        "propagacao",
+        "sementeira",
+        "nota"
+      ],
+      "antes": "Semeie após estratificação em frio húmido. Prepare com antecedência (30 dias no protocolo do fornecedor, a ajustar ao lote).",
+      "depois": "No protocolo do fornecedor, deixe a semente 30 dias em frio húmido (ajuste ao lote); só depois semeie.",
+      "motivo": "Retirar redundância com aviso automático e nota_variedade; simplificar linguagem sem perder números.",
+      "algarismos_conservados": true
+    },
+    {
+      "id": "choupo_negro",
+      "caminho": [
+        "propagacao",
+        "sementeira",
+        "nota"
+      ],
+      "antes": "Recolher sementes quando as cápsulas maduras abrem e semear imediatamente à superfície de substrato húmido. Não deixar secar; a viabilidade reduz-se rapidamente. Os meses abril–junho são indicativos: observar a libertação real da semente.",
+      "depois": "Colha sementes ao abrir das cápsulas e semeie logo à superfície de terra húmida; não deixe secar: perdem viabilidade depressa. Abril–junho é indicativo: observe a libertação.",
+      "motivo": "Retirar redundância com aviso automático e nota_variedade; simplificar linguagem sem perder números.",
+      "algarismos_conservados": true
+    },
+    {
+      "id": "tramazeira",
+      "caminho": [
+        "propagacao",
+        "sementeira",
+        "nota"
+      ],
+      "antes": "Retire a polpa dos frutos maduros. No outono, semeie fora, protegido de animais, para receber frio natural. Em março–abril, use semente pré-tratada: 2–4 semanas quentes e húmidas, depois 16–30 semanas de frio húmido. Pode precisar de novo ciclo e germinar só num ano posterior.",
+      "depois": "Retire a polpa. No outono, semeie fora, protegido de animais. Para março–abril, prepare antes: 2–4 semanas em meio quente e húmido, depois 16–30 semanas de frio húmido; pode germinar só num ano posterior.",
+      "motivo": "Retirar redundância com aviso automático e nota_variedade; simplificar linguagem sem perder números.",
+      "algarismos_conservados": true
+    },
+    {
+      "id": "sorveira",
+      "caminho": [
+        "propagacao",
+        "sementeira",
+        "nota"
+      ],
+      "antes": "Retire a polpa dos frutos maduros. No outono, semeie fora, protegido de animais, para receber frio natural. Em março–abril, use semente pré-tratada: 2–4 semanas quentes e húmidas, depois 16–30 semanas de frio húmido. Pode precisar de novo ciclo e germinar só num ano posterior.",
+      "depois": "Retire a polpa. No outono, semeie fora, protegido de animais. Para março–abril, prepare antes: 2–4 semanas quentes e húmidas, depois 16–30 semanas de frio húmido; pode germinar só noutro ano.",
+      "motivo": "Retirar redundância com aviso automático e nota_variedade; simplificar linguagem sem perder números.",
+      "algarismos_conservados": true
+    },
+    {
+      "id": "teixo",
+      "caminho": [
+        "propagacao",
+        "sementeira",
+        "nota"
+      ],
+      "antes": "A sementeira do teixo pode exigir um longo pré-tratamento em fases quentes e frias; a germinação pode demorar mais de uma estação. As sementes são muito tóxicas: usar luvas e mantê-las afastadas de crianças e animais; nunca ingerir.",
+      "depois": "Prepare a semente antes de semear: pode exigir fases quentes e frias e só germinar noutra estação. Sementes muito tóxicas: use luvas, afaste de crianças e animais e nunca as ingira.",
+      "motivo": "Retirar redundância com aviso automático e nota_variedade; simplificar linguagem sem perder números.",
+      "algarismos_conservados": true
+    },
+    {
+      "id": "lima_dedo",
+      "caminho": [
+        "propagacao",
+        "sementeira",
+        "nota"
+      ],
+      "antes": "A descendência pode diferir da cultivar e demorar muitos anos a frutificar; não é o método preferido para obter fruto de uma variedade escolhida.",
+      "depois": "A semente pode demorar muitos anos a frutificar e dar plantas diferentes da variedade escolhida.",
+      "motivo": "Retirar redundância com aviso automático e nota_variedade; simplificar linguagem sem perder números.",
+      "algarismos_conservados": true
+    },
+    {
+      "id": "ameixeira_jardim",
+      "caminho": [
+        "propagacao",
+        "sementeira",
+        "nota"
+      ],
+      "antes": "Semeie os caroços no outono, em viveiro protegido de roedores. A dormência é profunda: um inverno pode não bastar e a germinação pode prolongar-se por mais de uma estação.",
+      "depois": "Semeie caroços no outono, protegidos de roedores. Um inverno de frio pode não bastar: podem germinar numa estação posterior.",
+      "motivo": "Retirar redundância com aviso automático e nota_variedade; simplificar linguagem sem perder números.",
+      "algarismos_conservados": true
+    },
+    {
+      "id": "alfeneiro_japao",
+      "caminho": [
+        "propagacao",
+        "sementeira",
+        "nota"
+      ],
+      "antes": "A semente não conserva uma cultivar selecionada. Contenha a frutificação e a regeneração espontânea; evite dispersar sementes para matas e linhas de água.",
+      "depois": "Evite dispersar frutos e sementes para matas e linhas de água; podem originar novas plantas.",
+      "motivo": "Retirar redundância com aviso automático e nota_variedade; simplificar linguagem sem perder números.",
+      "algarismos_conservados": true
+    },
+    {
+      "id": "goji",
+      "caminho": [
+        "propagacao",
+        "sementeira",
+        "nota"
+      ],
+      "antes": "Semear em abrigo luminoso na primavera; a germinação é favorecida a 18–20 °C. A semente não garante os caracteres de uma cultivar.",
+      "depois": "Na primavera, semeie em abrigo luminoso; a germinação é favorecida a 18–20 °C.",
+      "motivo": "Retirar redundância com aviso automático e nota_variedade; simplificar linguagem sem perder números.",
+      "algarismos_conservados": true
+    },
+    {
+      "id": "marmeleiro_japao",
+      "caminho": [
+        "propagacao",
+        "sementeira",
+        "nota"
+      ],
+      "antes": "Semeie sementes frescas no outono, em recipiente com substrato drenante, ao ar livre ou em abrigo frio. O frio húmido pode ajudar a quebrar a dormência. A germinação pode ser irregular.",
+      "depois": "Semeie sementes frescas no outono, em vaso com terra drenante, fora ou em abrigo frio. O frio húmido pode ajudar; germinação irregular.",
+      "motivo": "Retirar redundância com aviso automático e nota_variedade; simplificar linguagem sem perder números.",
+      "algarismos_conservados": true
+    }
+  ]
+}

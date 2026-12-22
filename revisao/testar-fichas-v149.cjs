@@ -9,7 +9,8 @@ assert.equal(sha(base),m.base_plant_sha256);assert.equal(m.base,'465d916');asser
 const result=make(base);assert.equal(sha(result),m.output_plant_sha256);
 if(process.argv.includes('--aplicar')){assert.equal(got,m.base_plant_sha256,'v149 já aplicada');fs.writeFileSync('plantas.json',result);}
 if(process.argv.includes('--verificar'))assert.equal(got,m.output_plant_sha256,'v149 não aplicada');
-const cache=(got===m.base_plant_sha256||got===m.output_plant_sha256)?fs.readFileSync('sw.js','utf8'):(process.env.AGENDA_V149_SW?fs.readFileSync(process.env.AGENDA_V149_SW,'utf8'):show(cp.execFileSync('git',['log','--all','--format=%H','--','sw.js'],{encoding:'utf8',maxBuffer:10000000}).trim().split('\n').find(c=>/agenda-v149/.test(show(c,'sw.js'))),'sw.js'));
+const cache=(got===m.base_plant_sha256||got===m.output_plant_sha256)?fs.readFileSync('sw.js','utf8'):(process.env.AGENDA_V149_SW?fs.readFileSync(process.env.AGENDA_V149_SW,'utf8'):show('9af4948','sw.js'));
+if(got!==m.base_plant_sha256&&got!==m.output_plant_sha256)assert.equal(sha(show('9af4948','plantas.json')),m.output_plant_sha256,'OUTPUT v149 divergente');
 assert(/const C=["']agenda-v149["']/.test(cache),'Cache incorreta');
 assert.equal(sha(fs.readFileSync('tratamentos.json','utf8')),m.treat_sha256,'tratamentos.json mudou');
 const prev=JSON.parse(base),next=JSON.parse(result),old=new Map(prev.plantas.map(p=>[p.id,p]));
