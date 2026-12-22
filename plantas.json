@@ -590,7 +590,7 @@
       2,
       12
      ],
-     "tipo": "No repouso e em tempo seco, limite a poda de manutenção ao necessário, ajustando-a à idade e à condução. Retire madeira doente e desinfete as ferramentas. Se houver doença do chumbo, prefira a poda de verão; fevereiro não garante que a árvore ainda esteja em repouso"
+     "tipo": "No repouso e com tempo seco, retire só madeira doente e ramos necessários à idade e forma da árvore; desinfete as ferramentas. Se houver doença do chumbo, prefira o verão. Em fevereiro confirme que ainda está em repouso."
     }
    ],
    "colheita": [
@@ -1151,7 +1151,7 @@
       12,
       1
      ],
-     "tipo": "Pode apenas se necessário, depois da queda da folha e ainda em repouso, preferindo o fim do outono ou início do inverno. Retire ramos cruzados ou danificados e evite cortes grandes. Não adie até à subida da seiva: as amoreiras podem perder muita seiva pelos cortes"
+     "tipo": "Depois da queda das folhas, retire ramos cruzados ou danificados, sem grandes cortes. Faça-o antes de a seiva subir: os cortes tardios podem perder muita seiva."
     }
    ],
    "colheita": [
@@ -1664,13 +1664,13 @@
       1,
       2
      ],
-     "tipo": "Em plantas estabelecidas, desbaste a madeira congestionada e renove os ramos velhos gradualmente, preservando madeira com flores. Em tronco único, mantenha as pernadas principais; em touceira, conserve os caules necessários à estrutura e renovação. Não corte toda a touceira por rotina"
+     "tipo": "Nos exemplares adultos, retire alguns ramos velhos pela base, sem cortar os que têm flores. Em árvore, conserve os ramos principais; em vários caules, mantenha os necessários à renovação. Não corte tudo."
     },
     {
      "meses": [
       5
      ],
-     "tipo": "Retire rebentos novos da base que não sejam necessários à condução ou renovação; em tronco único, mantenha o tronco livre desses rebentos"
+     "tipo": "Retire da base os rebentos dispensáveis; se tiver tronco único, deixe-o livre. Conserve os rebentos necessários à renovação."
     }
    ],
    "colheita": [
@@ -2252,7 +2252,7 @@
       2,
       3
      ],
-     "tipo": "Nos jovens, intervenha pouco e retire apenas ramos mal inseridos. Nos adultos, faça poda moderada para luz e arejamento, privilegiando cortes pequenos. Escolha dias frios e secos e desinfete as ferramentas; perante cancro, peça orientação para a poda sanitária"
+     "tipo": "Nos jovens, retire só ramos mal colocados. Nos adultos, abra ligeiramente a copa com cortes pequenos, em dias frios e secos; desinfete ferramentas. Se houver cancro, peça orientação para a poda sanitária."
     }
    ],
    "colheita": [
@@ -3435,7 +3435,7 @@
       4,
       5
      ],
-     "tipo": "Poda ligeira fora do risco de geada, ajustada à cultivar e à colheita. Cultivares tardias e produções sobrepostas podem exigir outra época; não aplique uma data única a todos os citrinos"
+     "tipo": "Fora do risco de geada, retire ramos secos, cruzados ou mal colocados e abra só o necessário a copa. Ajuste à variedade e à colheita: frutos tardios podem exigir outra altura. Evite podas fortes."
     }
    ],
    "colheita": [
@@ -3993,7 +3993,7 @@
       4,
       5
      ],
-     "tipo": "Poda ligeira fora do risco de geada, ajustada à cultivar e à colheita. Cultivares tardias e produções sobrepostas podem exigir outra época; não aplique uma data única a todos os citrinos"
+     "tipo": "Fora do risco de geada, retire ramos secos, cruzados ou mal colocados e abra só o necessário a copa. Ajuste à variedade e à colheita: frutos tardios podem exigir outra altura. Evite podas fortes."
     }
    ],
    "colheita": [
@@ -4577,7 +4577,7 @@
       4,
       5
      ],
-     "tipo": "Poda ligeira fora do risco de geada, ajustada à cultivar e à colheita. Cultivares tardias e produções sobrepostas podem exigir outra época; não aplique uma data única a todos os citrinos"
+     "tipo": "Fora do risco de geada, retire ramos secos, cruzados ou mal colocados e abra só o necessário a copa. Ajuste à variedade e à colheita: frutos tardios podem exigir outra altura. Evite podas fortes."
     }
    ],
    "colheita": [
@@ -5657,7 +5657,7 @@
       1,
       2
      ],
-     "tipo": "Em repouso e antes do abrolhamento, faça desbaste ligeiro dos ramos mortos, cruzados ou fracos. Preserve madeira de um ano e as pontas produtivas; evite encurtar todos os ramos por igual"
+     "tipo": "Antes da abertura dos gomos, retire ramos secos, cruzados ou fracos. Conserve os ramos do ano anterior e as pontas que podem produzir fruto; não encurte todos da mesma maneira."
     }
    ],
    "colheita": [
@@ -6688,7 +6688,7 @@
       3,
       4
      ],
-     "tipo": "Depois das geadas fortes, faça apenas a limpeza e renovação necessárias. Nas cultivares com figos lampos, preserve ramos do ano anterior e as suas pontas; evite encurtá-los por rotina. A poda depende da cultivar e do objetivo de colher lampos ou vindimos"
+     "tipo": "Depois das geadas, retire apenas ramos necessários à limpeza e renovação. Nas variedades com figos lampos, preserve as pontas dos ramos do ano anterior; ajuste a poda aos figos lampos ou vindimos pretendidos."
     }
    ],
    "colheita": [
@@ -7223,13 +7223,13 @@
       1,
       2
      ],
-     "tipo": "Em árvores adultas de copa livre e em repouso, após a queda da folha e antes do abrolhamento, retire ramos mortos e cruzados e desbaste a copa. Preserve a madeira de frutificação; não encurte todos os rebentos, sobretudo nas variedades que frutificam nas pontas. Evite poda severa"
+     "tipo": "Em árvores adultas e em repouso, retire ramos mortos ou cruzados e abra a copa. Guarde madeira com fruto, sobretudo nas variedades que frutificam nas pontas. Evite cortar todos os rebentos e fazer poda forte."
     },
     {
      "meses": [
       11
      ],
-     "tipo": "Só começar depois da queda total da folha. Em árvores adultas de copa livre e em repouso, após a queda da folha e antes do abrolhamento, retire ramos mortos e cruzados e desbaste a copa. Preserve a madeira de frutificação; não encurte todos os rebentos, sobretudo nas variedades que frutificam nas pontas. Evite poda severa"
+     "tipo": "Só depois da queda das folhas e ainda em repouso, retire ramos mortos ou cruzados; não corte antes de a árvore parar de crescer."
     }
    ],
    "colheita": [
@@ -7257,10 +7257,10 @@
    "toxicidade": "Não mastigue nem triture sementes de maçã. Retire o caroço central ao preparar alimentos para crianças.",
    "notas": {
     "podas": {
-     "1": "Em árvores adultas de copa livre e em repouso, após a queda da folha e antes do abrolhamento, retire ramos mortos e cruzados e desbaste a copa. Preserve a madeira de frutificação; não encurte todos os rebentos, sobretudo nas variedades que frutificam nas pontas. Evite poda severa.",
-     "2": "Em árvores adultas de copa livre e em repouso, após a queda da folha e antes do abrolhamento, retire ramos mortos e cruzados e desbaste a copa. Preserve a madeira de frutificação; não encurte todos os rebentos, sobretudo nas variedades que frutificam nas pontas. Evite poda severa.",
-     "11": "Em árvores adultas de copa livre e em repouso, após a queda da folha e antes do abrolhamento, retire ramos mortos e cruzados e desbaste a copa. Preserve a madeira de frutificação; não encurte todos os rebentos, sobretudo nas variedades que frutificam nas pontas. Evite poda severa.",
-     "12": "Em árvores adultas de copa livre e em repouso, após a queda da folha e antes do abrolhamento, retire ramos mortos e cruzados e desbaste a copa. Preserve a madeira de frutificação; não encurte todos os rebentos, sobretudo nas variedades que frutificam nas pontas. Evite poda severa."
+     "1": "Em árvores adultas e em repouso, retire ramos mortos ou cruzados e abra a copa. Guarde madeira com fruto, sobretudo nas variedades que frutificam nas pontas. Evite cortar todos os rebentos e fazer poda forte.",
+     "2": "Em árvores adultas e em repouso, retire ramos mortos ou cruzados e abra a copa. Guarde madeira com fruto, sobretudo nas variedades que frutificam nas pontas. Evite cortar todos os rebentos e fazer poda forte.",
+     "11": "Só depois da queda das folhas e ainda em repouso, retire ramos mortos ou cruzados; não corte antes de a árvore parar de crescer.",
+     "12": "Em árvores adultas e em repouso, retire ramos mortos ou cruzados e abra a copa. Guarde madeira com fruto, sobretudo nas variedades que frutificam nas pontas. Evite cortar todos os rebentos e fazer poda forte."
     },
     "enx": {
      "2": "À inglesa em porta-enxerto jovem ainda dormente, com garfo também em repouso.",
@@ -7799,13 +7799,13 @@
       1,
       2
      ],
-     "tipo": "Em repouso, faça apenas desbaste ligeiro de ramos mortos, danificados ou cruzados. Preserve as pontas dos ramos do ano anterior, importantes para a frutificação; evite encurtar a copa toda"
+     "tipo": "Em repouso, retire ramos mortos ou cruzados e abra pouco a copa. Conserve as pontas dos ramos do ano anterior, onde pode dar fruto; não encurte tudo."
     },
     {
      "meses": [
       11
      ],
-     "tipo": "Só após a queda das folhas e ainda em repouso. Em repouso, faça apenas desbaste ligeiro de ramos mortos, danificados ou cruzados. Preserve as pontas dos ramos do ano anterior, importantes para a frutificação; evite encurtar a copa toda"
+     "tipo": "Só após a queda das folhas, e com a árvore em repouso, retire os ramos mortos ou cruzados. Preserve as pontas produtivas."
     }
    ],
    "colheita": [
@@ -10317,7 +10317,7 @@
       3,
       4
      ],
-     "tipo": "Poda moderada de produção, ajustada ao vigor, depois da colheita e fora dos períodos de geada forte. Trabalhe em tempo seco; retire ramos com tumores e desinfete as ferramentas após árvores afetadas. Evite cortes severos"
+     "tipo": "Depois da colheita, e sem geada forte, retire ramos a mais conforme o vigor, para dar luz à copa. Em tempo seco, retire ramos com tumores e desinfete ferramentas entre árvores afetadas. Não faça cortes fortes."
     }
    ],
    "colheita": [
@@ -10343,9 +10343,9 @@
    "toxicidade": null,
    "notas": {
     "podas": {
-     "2": "Poda moderada de produção, ajustada ao vigor, depois da colheita e fora dos períodos de geada forte. Trabalhe em tempo seco; retire ramos com tumores e desinfete as ferramentas após árvores afetadas. Evite cortes severos. Se persistir risco de geada forte, adie a poda.",
-     "3": "Poda moderada de produção, ajustada ao vigor, depois da colheita e fora dos períodos de geada forte. Trabalhe em tempo seco; retire ramos com tumores e desinfete as ferramentas após árvores afetadas. Evite cortes severos. Se persistir risco de geada forte, adie a poda.",
-     "4": "Poda moderada de produção, ajustada ao vigor, depois da colheita e fora dos períodos de geada forte. Trabalhe em tempo seco; retire ramos com tumores e desinfete as ferramentas após árvores afetadas. Evite cortes severos. Se persistir risco de geada forte, adie a poda."
+     "2": "Depois da colheita e fora do risco de geada, retire ramos em excesso para dar luz. Em tempo seco, corte ramos com tumores e desinfete ferramentas. Evite poda forte. Adie se ainda houver risco de geada forte.",
+     "3": "Depois da colheita e fora do risco de geada, retire ramos em excesso para dar luz. Em tempo seco, corte ramos com tumores e desinfete ferramentas. Evite poda forte.",
+     "4": "Depois da colheita e fora do risco de geada, retire ramos em excesso para dar luz. Em tempo seco, corte ramos com tumores e desinfete ferramentas. Evite poda forte."
     },
     "alp": {},
     "enx": {
@@ -10894,13 +10894,13 @@
       1,
       2
      ],
-     "tipo": "Em árvores adultas de copa livre e em repouso, após a queda da folha e antes do abrolhamento, retire ramos mortos e cruzados e desbaste a copa. Preserve a madeira de frutificação; não encurte todos os rebentos, sobretudo nas variedades que frutificam nas pontas. Evite poda severa"
+     "tipo": "Em árvores adultas e em repouso, retire ramos mortos ou cruzados e abra a copa. Guarde madeira com fruto, sobretudo nas variedades que frutificam nas pontas. Evite cortar todos os rebentos e fazer poda forte."
     },
     {
      "meses": [
       11
      ],
-     "tipo": "Só começar depois da queda total da folha. Em árvores adultas de copa livre e em repouso, após a queda da folha e antes do abrolhamento, retire ramos mortos e cruzados e desbaste a copa. Preserve a madeira de frutificação; não encurte todos os rebentos, sobretudo nas variedades que frutificam nas pontas. Evite poda severa"
+     "tipo": "Só depois da queda das folhas e ainda em repouso, retire ramos mortos ou cruzados; não corte antes de a árvore parar de crescer."
     }
    ],
    "colheita": [
@@ -10928,10 +10928,10 @@
    "toxicidade": "Não mastigue nem triture sementes de pera. Retire o caroço central ao preparar alimentos para crianças.",
    "notas": {
     "podas": {
-     "1": "Em árvores adultas de copa livre e em repouso, após a queda da folha e antes do abrolhamento, retire ramos mortos e cruzados e desbaste a copa. Preserve a madeira de frutificação; não encurte todos os rebentos, sobretudo nas variedades que frutificam nas pontas. Evite poda severa.",
-     "2": "Em árvores adultas de copa livre e em repouso, após a queda da folha e antes do abrolhamento, retire ramos mortos e cruzados e desbaste a copa. Preserve a madeira de frutificação; não encurte todos os rebentos, sobretudo nas variedades que frutificam nas pontas. Evite poda severa.",
-     "11": "Em árvores adultas de copa livre e em repouso, após a queda da folha e antes do abrolhamento, retire ramos mortos e cruzados e desbaste a copa. Preserve a madeira de frutificação; não encurte todos os rebentos, sobretudo nas variedades que frutificam nas pontas. Evite poda severa.",
-     "12": "Em árvores adultas de copa livre e em repouso, após a queda da folha e antes do abrolhamento, retire ramos mortos e cruzados e desbaste a copa. Preserve a madeira de frutificação; não encurte todos os rebentos, sobretudo nas variedades que frutificam nas pontas. Evite poda severa."
+     "1": "Em árvores adultas e em repouso, retire ramos mortos ou cruzados e abra a copa. Guarde madeira com fruto, sobretudo nas variedades que frutificam nas pontas. Evite cortar todos os rebentos e fazer poda forte.",
+     "2": "Em árvores adultas e em repouso, retire ramos mortos ou cruzados e abra a copa. Guarde madeira com fruto, sobretudo nas variedades que frutificam nas pontas. Evite cortar todos os rebentos e fazer poda forte.",
+     "11": "Só depois da queda das folhas e ainda em repouso, retire ramos mortos ou cruzados; não corte antes de a árvore parar de crescer.",
+     "12": "Em árvores adultas e em repouso, retire ramos mortos ou cruzados e abra a copa. Guarde madeira com fruto, sobretudo nas variedades que frutificam nas pontas. Evite cortar todos os rebentos e fazer poda forte."
     },
     "enx": {
      "2": "Enxertia de fenda, quando os gomos do porta-enxerto começam a inchar.",
@@ -11969,7 +11969,7 @@
       1,
       2
      ],
-     "tipo": "Em repouso, distinga formação de manutenção: nos jovens, selecione pernadas bem distribuídas; nos adultos, retire ramos partidos ou sobrepostos e desbaste seletivamente para entrar luz. Evite encurtar todos os ramos produtivos por igual; se despontar, preserve gomos vegetativos acima dos florais"
+     "tipo": "Na árvore jovem em repouso, escolha ramos principais bem distribuídos. Na adulta, retire ramos partidos ou cruzados para entrar luz. Não corte todas as pontas com fruto; conserve gomos de folha acima dos de flor."
     }
    ],
    "colheita": [
@@ -12474,7 +12474,7 @@
       1,
       2
      ],
-     "tipo": "Na manutenção de inverno, retire ramos mortos, cruzados ou fracos e renove gradualmente a estrutura. Preserve os ramos curtos produtivos e os rebentos bem colocados necessários à renovação; retire os restantes rebentos da base conforme a forma conduzida"
+     "tipo": "No inverno, retire ramos secos, cruzados e fracos; substitua aos poucos os velhos. Guarde os ramos curtos produtivos e os novos bem colocados. Corte os rebentos da base que não servirão à forma escolhida."
     }
    ],
    "colheita": [
@@ -13004,14 +13004,14 @@
      "meses": [
       2
      ],
-     "tipo": "Só nas remontantes conduzidas para uma única colheita de outono, corte todas as varas rente ao solo no fim do inverno. Nas variedades de verão, conserve as varas novas que vão frutificar; a condução das remontantes para duas colheitas exige outra poda"
+     "tipo": "Só nas variedades que voltam a dar fruto e se destinam a uma colheita de outono, corte todas as varas rente ao chão no fim do inverno. Nas de verão, guarde as varas novas; para duas colheitas, a poda é diferente."
     },
     {
      "meses": [
       8,
       9
      ],
-     "tipo": "Nas variedades de verão, após a colheita corte só as varas que deram fruto e conserve as novas"
+     "tipo": "Nas variedades de verão, depois da colheita, corte pela base só as varas que já deram fruto e conserve as novas."
     }
    ],
    "colheita": [
@@ -13484,7 +13484,7 @@
       1,
       2
      ],
-     "tipo": "Na groselheira vermelha adulta, pode em repouso para manter ramos bem espaçados. Preserve os ramos curtos produtivos; renove apenas os ramos velhos menos produtivos e conserve os substitutos. Não aplique a renovação intensa usada na groselheira preta"
+     "tipo": "Na groselheira vermelha adulta, retire em repouso os ramos velhos menos produtivos, sem eliminar os ramos curtos com fruto. Não faça a poda forte usada na groselheira preta."
     }
    ],
    "colheita": [
@@ -13939,14 +13939,14 @@
       1,
       2
      ],
-     "tipo": "Em plantas adultas, em repouso e antes da subida da seiva, renove nas plantas femininas a madeira que frutificou, conservando ramos sãos de um ano, bem distribuídos. Nos machos, reserve a poda principal para depois da floração. Pode em tempo seco, deixando as plantas com PSA para o fim; retire a lenha doente e desinfete as ferramentas"
+     "tipo": "Nas fêmeas adultas, em repouso e antes da subida da seiva, substitua ramos que deram fruto por ramos sãos de um ano. Nos machos, faça a poda principal após a floração. Tempo seco; deixe plantas com PSA para o fim, retire lenha doente e desinfete ferramentas."
     },
     {
      "meses": [
       6,
       7
      ],
-     "tipo": "Nas femininas, controle rebentos excessivos sem eliminar os necessários à renovação; nos machos, faça a poda principal depois da floração"
+     "tipo": "Nas fêmeas, retire rebentos em excesso, mas guarde os necessários à renovação. Nos machos, faça a poda principal após a floração."
     }
    ],
    "colheita": [
@@ -14500,7 +14500,7 @@
       1,
       2
      ],
-     "tipo": "Nos primeiros dois anos, limite os cortes a madeira danificada ou que se cruza. Nos adultos, antes do abrolhamento, retire ramos mortos, fracos ou rasteiros e renove gradualmente os mais velhos pela base, preservando gomos florais e ramos vigorosos de várias idades"
+     "tipo": "Nos dois primeiros anos, retire só ramos danificados ou cruzados. No adulto, antes de os gomos abrirem, retire ramos fracos e rasteiros; corte alguns dos mais velhos pela base e preserve ramos fortes com flores."
     }
    ],
    "colheita": [
@@ -14527,7 +14527,7 @@
    "toxicidade": null,
    "notas": {
     "podas": {
-     "2": "Nos primeiros dois anos, limite os cortes a madeira danificada ou que se cruza. Nos adultos, antes do abrolhamento, retire ramos mortos, fracos ou rasteiros e renove gradualmente os mais velhos pela base, preservando gomos florais e ramos vigorosos de várias idades."
+     "2": "Nos dois primeiros anos, retire só ramos danificados ou cruzados. No adulto, antes de os gomos abrirem, retire ramos fracos e rasteiros; corte alguns dos mais velhos pela base e preserve ramos fortes com flores."
     },
     "plantar": {
      "1": "Plante em terra ácida e fresca, sem encharcar.",
@@ -15408,14 +15408,14 @@
       1,
       2
      ],
-     "tipo": "Pode em repouso, depois da queda da folha e antes do abrolhamento, em tempo seco e sem geada forte. A poda curta ou longa depende da casta, do vigor e da fertilidade dos gomos; não é sempre mais longa do que na uva de vinho. Evite cortes grandes e pode cepas doentes no fim, com ferramentas desinfetadas"
+     "tipo": "Em repouso, depois da queda da folha e antes de abrir gomos, pode com tempo seco e sem geada forte. Ajuste o comprimento dos cortes à variedade, vigor e gomos férteis; evite grandes feridas. Deixe cepas doentes para o fim e desinfete ferramentas."
     },
     {
      "meses": [
       5,
       6
      ],
-     "tipo": "Se houver excesso de produção, ajuste a monda ao vigor, à idade e ao vingamento. Desbaste bagos apenas quando necessário em cachos apertados, depois do vingamento; não imponha o mesmo número de cachos a todas as plantas"
+     "tipo": "Se houver frutos a mais, retire alguns cachos conforme vigor e idade; só desbaste bagos dos cachos muito apertados depois de os frutos pegarem. Não imponha o mesmo número a todas as plantas."
     }
    ],
    "colheita": [
@@ -15441,10 +15441,10 @@
    "toxicidade": null,
    "notas": {
     "podas": {
-     "1": "Pode em repouso, depois da queda da folha e antes do abrolhamento, em tempo seco e sem geada forte. A poda curta ou longa depende da casta, do vigor e da fertilidade dos gomos; não é sempre mais longa do que na uva de vinho. Evite cortes grandes e pode cepas doentes no fim, com ferramentas desinfetadas.",
-     "2": "Pode em repouso, depois da queda da folha e antes do abrolhamento, em tempo seco e sem geada forte. A poda curta ou longa depende da casta, do vigor e da fertilidade dos gomos; não é sempre mais longa do que na uva de vinho. Evite cortes grandes e pode cepas doentes no fim, com ferramentas desinfetadas.",
-     "5": "Se houver excesso de produção, ajuste a monda ao vigor, à idade e ao vingamento. Desbaste bagos apenas quando necessário em cachos apertados, depois do vingamento; não imponha o mesmo número de cachos a todas as plantas.",
-     "6": "Se houver excesso de produção, ajuste a monda ao vigor, à idade e ao vingamento. Desbaste bagos apenas quando necessário em cachos apertados, depois do vingamento; não imponha o mesmo número de cachos a todas as plantas."
+     "1": "Em repouso, depois da queda da folha e antes de abrir gomos, pode com tempo seco e sem geada forte. Ajuste o comprimento dos cortes à variedade, vigor e gomos férteis; evite grandes feridas. Deixe cepas doentes para o fim e desinfete ferramentas.",
+     "2": "Em repouso, depois da queda da folha e antes de abrir gomos, pode com tempo seco e sem geada forte. Ajuste o comprimento dos cortes à variedade, vigor e gomos férteis; evite grandes feridas. Deixe cepas doentes para o fim e desinfete ferramentas.",
+     "5": "Se houver frutos a mais, retire alguns cachos conforme vigor e idade; só desbaste bagos dos cachos muito apertados depois de os frutos pegarem. Não imponha o mesmo número a todas as plantas.",
+     "6": "Se houver frutos a mais, retire alguns cachos conforme vigor e idade; só desbaste bagos dos cachos muito apertados depois de os frutos pegarem. Não imponha o mesmo número a todas as plantas."
     },
     "plantar": {
      "1": "Mantenha as raízes húmidas e plante junto a uma ramada ou parede soalheira.",
@@ -15970,7 +15970,7 @@
       2,
       3
      ],
-     "tipo": "Em repouso, depois da queda da folha e antes do abrolhamento; evite chuva e geadas fortes. Ajuste a carga à casta, ao vigor e à condução; evite cortes grandes e pode as cepas doentes por último, com ferramentas desinfetadas"
+     "tipo": "Em repouso, depois da queda da folha e antes de abrir gomos, ajuste os cortes à casta, vigor e forma da vinha. Evite chuva, geada forte e feridas grandes; deixe cepas doentes para o fim e desinfete ferramentas."
     },
     {
      "meses": [
@@ -15979,7 +15979,7 @@
       7,
       4
      ],
-     "tipo": "Desladroamento dos rebentos dispensáveis; desponta segundo o vigor e a floração, nunca antes desta"
+     "tipo": "Retire rebentos inúteis do tronco e corte pontas excessivas só depois de começar a floração, conforme o vigor."
     }
    ],
    "colheita": [
@@ -16004,14 +16004,14 @@
    "toxicidade": null,
    "notas": {
     "podas": {
-     "1": "Em repouso, depois da queda da folha e antes do abrolhamento; evite chuva e geadas fortes. Ajuste a carga à casta, ao vigor e à condução; evite cortes grandes e pode as cepas doentes por último, com ferramentas desinfetadas.",
-     "2": "Em repouso, depois da queda da folha e antes do abrolhamento; evite chuva e geadas fortes. Ajuste a carga à casta, ao vigor e à condução; evite cortes grandes e pode as cepas doentes por último, com ferramentas desinfetadas.",
-     "3": "Só terminar se os gomos ainda não abrolharam; março não é um prazo garantido para todas as castas. Em repouso, depois da queda da folha e antes do abrolhamento; evite chuva e geadas fortes. Ajuste a carga à casta, ao vigor e à condução; evite cortes grandes e pode as cepas doentes por último, com ferramentas desinfetadas.",
-     "4": "Com os rebentos já visíveis, retire os ladrões do tronco que não vão servir para renovar a estrutura.",
-     "5": "Retire rebentos inúteis do tronco; corte a ponta dos muito vigorosos só depois de começar a floração. Preserve folhas junto dos cachos e adapte à casta.",
-     "6": "Retire rebentos inúteis do tronco; corte a ponta dos muito vigorosos só depois de começar a floração. Preserve folhas junto dos cachos e adapte à casta.",
-     "7": "Retire rebentos inúteis do tronco; corte a ponta dos muito vigorosos só depois de começar a floração. Preserve folhas junto dos cachos e adapte à casta.",
-     "12": "Em repouso, depois da queda da folha e antes do abrolhamento; evite chuva e geadas fortes. Ajuste a carga à casta, ao vigor e à condução; evite cortes grandes e pode as cepas doentes por último, com ferramentas desinfetadas."
+     "1": "Em repouso, depois da queda da folha e antes de abrir gomos, ajuste os cortes à casta, vigor e forma da vinha. Evite chuva, geada forte e feridas grandes; deixe cepas doentes para o fim e desinfete ferramentas.",
+     "2": "Em repouso, depois da queda da folha e antes de abrir gomos, ajuste os cortes à casta, vigor e forma da vinha. Evite chuva, geada forte e feridas grandes; deixe cepas doentes para o fim e desinfete ferramentas.",
+     "3": "Só termine se os gomos ainda não abriram; março pode ser tarde para algumas castas. Em repouso, evite chuva e geadas; ajuste os cortes à casta e ao vigor. Deixe cepas doentes para o fim e desinfete ferramentas.",
+     "4": "Retire do tronco os rebentos novos que não vão servir para renovar a estrutura.",
+     "5": "Retire rebentos inúteis do tronco. Só após começar a floração, corte pontas muito vigorosas; preserve folhas junto dos cachos e ajuste à casta.",
+     "6": "Retire rebentos inúteis do tronco. Só após começar a floração, corte pontas muito vigorosas; preserve folhas junto dos cachos e ajuste à casta.",
+     "7": "Retire rebentos inúteis do tronco. Só após começar a floração, corte pontas muito vigorosas; preserve folhas junto dos cachos e ajuste à casta.",
+     "12": "Em repouso, depois da queda da folha e antes de abrir gomos, ajuste os cortes à casta, vigor e forma da vinha. Evite chuva, geada forte e feridas grandes; deixe cepas doentes para o fim e desinfete ferramentas."
     },
     "enx": {
      "3": "Enxerte de garfo pouco antes do abrolhamento, com os gomos do porta-enxerto inchados.",
@@ -17697,7 +17697,7 @@
       3,
       4
      ],
-     "tipo": "Em exemplares livres, faça só os cortes necessários para equilibrar a copa. Espere pela primavera para avaliar e retirar pontas atingidas pelo frio; não confunda esta limpeza com tosquia regular de topiaria ou com renovação forte"
+     "tipo": "Na primavera, retire pontas danificadas pelo frio e ramos que desequilibrem a copa. Não apare árvores livres como se fossem sebes nem faça renovação forte por rotina."
     }
    ],
    "plantacao": {
@@ -20034,7 +20034,7 @@
       1,
       2
      ],
-     "tipo": "A árvore-de-ferro geralmente dispensa poda regular. Preserve o porte natural, de um ou vários troncos; retire apenas ramos danificados ou que se rocem. A formação de um tronco único, se desejada, faz-se gradualmente na árvore jovem, sem cortar toda a copa"
+     "tipo": "Conserve a forma natural e retire só ramos danificados ou que se roçam. Se quiser um tronco único, corrija aos poucos os ramos concorrentes enquanto a árvore é jovem."
     }
    ],
    "plantacao": {
@@ -22427,7 +22427,7 @@
       1,
       2
      ],
-     "tipo": "No carvalho-dos-pântanos jovem, preserve o eixo central e corrija gradualmente ramos que competem com ele. Os ramos inferiores pendentes fazem parte do porte natural: conserve-os quando houver espaço e eleve a copa só se for necessário libertar a passagem"
+     "tipo": "Na árvore jovem, conserve o tronco central e retire aos poucos ramos que competem com ele. Mantenha os ramos baixos pendentes quando houver espaço; só eleve a copa se taparem a passagem."
     }
    ],
    "plantacao": {
@@ -22891,7 +22891,7 @@
       1,
       2
      ],
-     "tipo": "Selecione o eixo apenas em árvores jovens conduzidas em fuste. Preserve o porte natural; ramos grandes exigem avaliação técnica"
+     "tipo": "Só nas árvores jovens conduzidas para tronco direito, escolha o ramo central e retire os concorrentes aos poucos. Mantenha a forma natural; peça avaliação antes de cortar ramos grandes."
     }
    ],
    "plantacao": {
@@ -24827,7 +24827,7 @@
       2,
       3
      ],
-     "tipo": "O Cornus kousa dispensa poda regular, sobretudo depois de estabelecido. Se necessário, retire seletivamente madeira morta, danificada ou ramos que se rocem. Nos jovens, faça só pequenos ajustes de formação; preserve a ramificação natural e não o corte rente como os cornus cultivados pelos caules coloridos"
+     "tipo": "Evite podar por rotina. Se necessário, retire ramos secos, danificados ou que se roçam. Na árvore jovem, corrija só a formação e conserve a ramificação natural; não corte tudo rente como nos cornizos de caules coloridos."
     }
    ],
    "plantacao": {
@@ -25283,7 +25283,7 @@
       2,
       3
      ],
-     "tipo": "A extremosa estabelecida pode precisar de pouca ou nenhuma poda. No fim do repouso, retire apenas ramos mortos, danificados ou cruzados e rebentos indesejados da base, preservando a estrutura. Não encurte sistematicamente os troncos e pernadas: a desponta severa da copa origina rebentos frágeis e pode prejudicar a floração"
+     "tipo": "No fim do repouso, retire só ramos mortos, cruzados ou danificados e rebentos dispensáveis da base. Não corte drasticamente os troncos nem os ramos principais: surgem rebentos frágeis e pode perder flores."
     }
    ],
    "plantacao": {
@@ -26130,7 +26130,7 @@
       1,
       2
      ],
-     "tipo": "O ginkgo precisa de pouca poda. Na formação de uma árvore jovem de tronco único, preserve o eixo dominante e corrija apenas ramos concorrentes ou mal inseridos, com pequenos cortes. Na árvore estabelecida, conserve o porte natural e não encurte regularmente a copa"
+     "tipo": "Na árvore jovem, preserve o tronco central e retire apenas ramos concorrentes ou mal colocados. Nos adultos, mantenha a forma natural: não encurte a copa por rotina."
     }
    ],
    "plantacao": {
@@ -26572,7 +26572,7 @@
       1,
       2
      ],
-     "tipo": "O liquidâmbar geralmente forma uma copa regular com pouca intervenção. Nos jovens, conserve o eixo central e corrija seletivamente os ramos que competem com ele. Preserve a forma natural; a remoção de ramos baixos só se justifica quando for preciso libertar a passagem"
+     "tipo": "Na árvore jovem, conserve o tronco central e retire apenas ramos que competem com ele. Na adulta, mantenha a forma natural; só retire ramos baixos se dificultarem a passagem."
     }
    ],
    "plantacao": {
@@ -27035,7 +27035,7 @@
       6,
       8
      ],
-     "tipo": "Poda leve de forma"
+     "tipo": "Na árvore livre, na primavera e ao iniciar o crescimento, retire só ramos mortos ou cruzados até à origem. Evite cortes grandes; numa planta conduzida em parede, faça só um aparo leve no verão."
     }
    ],
    "plantacao": {
@@ -27057,9 +27057,9 @@
    "toxicidade": null,
    "notas": {
     "podas": {
-     "4": "Corte só ramos mortos, cruzados ou mal colocados, até um ramo lateral ou ao tronco. Evite podas fortes; confirme que já terminou a floração.",
-     "5": "Corte só ramos mortos, cruzados ou mal colocados, até um ramo lateral ou ao tronco. Evite podas fortes; confirme que já terminou a floração.",
-     "6": "Corte só ramos mortos, cruzados ou mal colocados, até um ramo lateral ou ao tronco. Evite podas fortes; confirme que já terminou a floração.",
+     "4": "Na árvore livre, na primavera, ao iniciar o crescimento, retire só ramos mortos ou cruzados até à origem. Evite cortes grandes; a floração ocorre no verão.",
+     "5": "Na árvore livre, na primavera, ao iniciar o crescimento, retire só ramos mortos ou cruzados até à origem. Evite cortes grandes; a floração ocorre no verão.",
+     "6": "Na árvore livre, na primavera, ao iniciar o crescimento, retire só ramos mortos ou cruzados até à origem. Evite cortes grandes; a floração ocorre no verão.",
      "8": "Para exemplares conduzidos em parede, faça só o aparo ligeiro necessário no verão."
     }
    },
@@ -28854,7 +28854,7 @@
       1,
       2
      ],
-     "tipo": "Desrame apenas se necessário, preservando o colar do ramo. Cumpra o MADC e elimine os sobrantes segundo as regras do nemátodo do pinheiro"
+     "tipo": "Só se necessário, retire ramos baixos sem ferir o anel inchado na base de cada ramo. Faça antes o Manifesto de Abate, Desramação e Circulação de Madeira de Coníferas exigido pelo ICNF; cumpra as regras do nemátodo e dos sobrantes."
     }
    ],
    "plantacao": {
@@ -29319,7 +29319,7 @@
       1,
       2
      ],
-     "tipo": "No plátano jovem, faça apenas correções de formação, preservando a estrutura. Num adulto de porte livre, não corte toda a copa por rotina. A manutenção de uma árvore já conduzida em cabeça exige um plano próprio e avaliação por arborista; não confunda essa condução com amputar pernadas grandes de uma árvore não preparada"
+     "tipo": "Na árvore jovem, corrija só a estrutura. Na adulta, não corte a copa toda. Se já foi conduzida com cortes regulares nos mesmos pontos, peça plano próprio a um arborista; não faça grandes cortes numa árvore livre."
     }
    ],
    "plantacao": {
@@ -31106,7 +31106,7 @@
       2,
       3
      ],
-     "tipo": "A stewartia precisa de pouca poda. Preserve a ramificação natural, incluindo vários troncos quando fazem parte do porte desejado. Num exemplar jovem conduzido em tronco único, faça só pequenas correções se houver um eixo concorrente; evite reduzir a copa regularmente"
+     "tipo": "Evite podar por rotina; conserve os ramos naturais, mesmo vários troncos. Se quiser um tronco único numa árvore jovem, retire aos poucos ramos concorrentes. Não encurte a copa regularmente."
     }
    ],
    "plantacao": {
@@ -31540,14 +31540,14 @@
       1,
       2
      ],
-     "tipo": "Na tília jovem de porte livre, faça apenas as correções necessárias à formação, preservando o eixo principal e ramos bem distribuídos. Nos adultos, mantenha a estrutura; uma copa conduzida em cabeça ou em espaldeira precisa de um plano próprio, não de cortes fortes improvisados"
+     "tipo": "Na árvore jovem, conserve o tronco central e ramos bem distribuídos. Na adulta, mantenha a estrutura; árvores aparadas repetidamente nos mesmos pontos ou em parede exigem um plano próprio, não cortes fortes improvisados."
     },
     {
      "meses": [
       3,
       4
      ],
-     "tipo": "Se a tília produzir rebentos indesejados na base ou no tronco, avalie a sua remoção no início da primavera, sem ferir a casca. Esta limpeza é distinta da poda das pernadas e só é necessária se quiser manter o tronco livre"
+     "tipo": "Se quiser o tronco livre, retire rebentos indesejados da base e do tronco sem ferir a casca. Isto não substitui a poda dos ramos principais."
     }
    ],
    "plantacao": {
@@ -32957,7 +32957,7 @@
       3,
       4
      ],
-     "tipo": "Na aucuba isolada, pode só se for preciso corrigir a forma: encurte seletivamente rebentos demasiado longos e retire pontas mortas até crescimento são, na primavera. Se estiver muito crescida ou despida na base, a renovação deve ser faseada, sem confundir esse trabalho com o aparo de manutenção"
+     "tipo": "Na primavera, retire pontas mortas até madeira sã e encurte apenas rebentos longos que estraguem a forma. Se estiver despida na base, renove aos poucos; não confunda com o aparo leve."
     }
    ],
    "plantacao": {
@@ -33849,7 +33849,7 @@
       3,
       4
      ],
-     "tipo": "Na Buddleja davidii estabelecida, quando os gomos começam a crescer e passou o frio forte, encurte os ramos do ano anterior até gomos vivos numa estrutura baixa. Ajuste a altura ao porte e à cultivar; não aplique a mesma poda às espécies que florescem na madeira do ano anterior"
+     "tipo": "Na Buddleja davidii adulta, quando os gomos crescerem e passar o frio forte, encurte os ramos do ano anterior até gomos vivos. Ajuste à variedade e ao porte; não faça isto nas espécies que florescem em ramos velhos."
     }
    ],
    "plantacao": {
@@ -34336,7 +34336,7 @@
       3,
       4
      ],
-     "tipo": "Depois do frio e antes do crescimento forte, retire ramos danificados e encurte laterais que excedam o suporte, preservando a estrutura principal. Floresce no crescimento do ano; ajuste a intensidade ao vigor e não faça poda forte numa planta debilitada pelo inverno"
+     "tipo": "Depois do frio, retire ramos danificados e encurte os laterais que saem do suporte, conservando os principais. Floresce nos rebentos novos; evite poda forte se a planta estiver debilitada."
     }
    ],
    "plantacao": {
@@ -35668,7 +35668,7 @@
       6,
       7
      ],
-     "tipo": "Despontar as pontas até julho para ficar mais compacto"
+     "tipo": "Corte a ponta de cada rebento acima de duas folhas para ramificar; pare até julho, para não atrasar a formação dos botões de flor."
     }
    ],
    "plantacao": {
@@ -36040,9 +36040,9 @@
      "6": "Aclimate ao exterior e espere que passe o risco de geada. Em locais frios prefira vaso com abrigo no inverno."
     },
     "podas": {
-     "5": "Corte a ponta de cada rebento acima de um par de folhas para estimular ramos laterais; pare a meio do verão para permitir a formação de botões.",
-     "6": "Corte a ponta de cada rebento acima de um par de folhas para estimular ramos laterais; pare a meio do verão para permitir a formação de botões.",
-     "7": "Corte a ponta de cada rebento acima de um par de folhas para estimular ramos laterais; pare a meio do verão para permitir a formação de botões."
+     "5": "Corte a ponta de cada rebento acima de duas folhas para ramificar; pare até julho, para não atrasar a formação dos botões de flor.",
+     "6": "Corte a ponta de cada rebento acima de duas folhas para ramificar; pare até julho, para não atrasar a formação dos botões de flor.",
+     "7": "Corte a ponta de cada rebento acima de duas folhas para ramificar; pare até julho, para não atrasar a formação dos botões de flor."
     }
    }
   },
@@ -37424,7 +37424,7 @@
       3,
       4
      ],
-     "tipo": "Nas fúcsias rústicas, espere que o crescimento novo mostre a madeira viva depois do frio. Retire as partes mortas até gomos sãos e proteja os rebentos novos da base durante o corte. Se toda a parte aérea morreu, corte só a madeira morta; não aplique a mesma regra às fúcsias sensíveis mantidas em abrigo"
+     "tipo": "Depois do frio, espere que apareçam rebentos para reconhecer a madeira viva. Corte só a parte morta até gomos sãos e poupe rebentos da base. Não use esta regra nas fúcsias sensíveis guardadas em abrigo."
     }
    ],
    "plantacao": {
@@ -38346,7 +38346,7 @@
      "meses": [
       3
      ],
-     "tipo": "A hamamélis geralmente dispensa poda regular. Se precisar de ajustar a forma, faça-o depois da floração, preservando o porte natural e os gomos florais. Março é apenas um lembrete para os tipos de floração invernal; identifique a espécie ou cultivar, pois há hamamélis que florescem no outono"
+     "tipo": "Só se preciso, retire ramos mal colocados depois de florir, sem alterar a forma nem os gomos florais. Março vale para variedades que florescem no inverno; outras dão flor no outono."
     }
    ],
    "plantacao": {
@@ -38789,7 +38789,7 @@
       3,
       4
      ],
-     "tipo": "Neste Hibiscus syriacus, conserve a estrutura do arbusto e retire madeira morta ou danificada, desbastando ligeiramente só se necessário. Floresce nos rebentos do ano; não imponha poda forte anual nem confunda esta ficha com o hibisco tropical"
+     "tipo": "Neste Hibiscus syriacus, retire ramos mortos e abra ligeiramente a copa, se necessário. Floresce em rebentos novos; evite poda forte todos os anos nem confunda com o hibisco tropical."
     }
    ],
    "plantacao": {
@@ -39238,7 +39238,7 @@
       3,
       4
      ],
-     "tipo": "Na Hydrangea macrophylla, espere que passe o frio forte e se distingam os gomos vivos. Retire a flor seca cortando apenas até ao primeiro par de gomos sãos abaixo dela; preserve os ramos vivos com gomos florais. Não corte todas as hastes rente ao solo: nas cultivares tradicionais perderia a floração seguinte"
+     "tipo": "Depois do frio forte, procure gomos vivos. Na Hydrangea macrophylla, corte a flor seca só até ao primeiro par de gomos sãos; conserve ramos vivos com futuros botões. Não corte todas as hastes pelo chão."
     }
    ],
    "plantacao": {
@@ -44039,7 +44039,7 @@
       3,
       4
      ],
-     "tipo": "Na quaresmeira abrigada, ao retomar o crescimento, desponte os rebentos jovens para favorecer a ramificação e encurte seletivamente os que excedam o espaço, acima de gomos vivos. Evite reduzir indiscriminadamente a madeira velha; no exterior, adie os cortes enquanto houver risco de geada"
+     "tipo": "Quando voltar a crescer e não houver geada, corte as pontas dos rebentos jovens acima de gomos vivos e encurte só os que saem do espaço. Não corte fundo na madeira velha."
     }
    ],
    "plantacao": {
@@ -44465,26 +44465,26 @@
       2,
       3
      ],
-     "tipo": "Identifique o tipo antes de cortar. Nas roseiras arbustivas remontantes, faça a poda principal no fim do inverno, conforme o vigor e a retoma do crescimento, retirando madeira morta ou cruzada. Nas trepadeiras, preserve e conduza os ramos principais. Não aplique esta poda às de floração única, nem uma quota universal de ramos ou gomos"
+     "tipo": "Primeiro identifique o tipo. Nas arbustivas que voltam a florir, retire ramos mortos ou cruzados no fim do inverno. Nas trepadeiras, conserve os ramos principais. Não aplique esta poda às de floração única nem corte um número fixo de gomos."
     },
     {
      "meses": [
       11
      ],
-     "tipo": "Faça apenas limpeza necessária e prenda os ramos compridos sujeitos ao vento; não trate novembro como uma poda principal igual para todas as roseiras"
+     "tipo": "Em novembro, retire só madeira morta e prenda ramos longos sujeitos ao vento. Não faça já a poda principal de todas as roseiras."
     },
     {
      "meses": [
       10
      ],
-     "tipo": "Retire flores murchas se quiser prolongar a floração. Deixe-as nas roseiras de frutos decorativos"
+     "tipo": "Retire flores secas se quiser estimular novas flores; conserve-as se desejar frutos decorativos."
     },
     {
      "meses": [
       7,
       8
      ],
-     "tipo": "Nas roseiras de floração única, pode depois de terminarem as flores, renovando seletivamente os ramos velhos e conservando os novos. Nas trepadeiras de floração única, conduza os ramos de substituição; se pretende frutos decorativos, tenha em conta que esta poda os retira"
+     "tipo": "Nas roseiras de floração única, após florir, retire alguns ramos velhos e guarde os novos. Nas trepadeiras, prenda os substitutos; esta poda pode retirar os frutos decorativos."
     }
    ],
    "plantacao": {
@@ -44506,8 +44506,8 @@
    "toxicidade": null,
    "notas": {
     "podas": {
-     "2": "Identifique o tipo antes de cortar. Nas roseiras arbustivas remontantes, faça a poda principal no fim do inverno, conforme o vigor e a retoma do crescimento, retirando madeira morta ou cruzada. Nas trepadeiras, preserve e conduza os ramos principais. Não aplique esta poda às de floração única, nem uma quota universal de ramos ou gomos.",
-     "11": "Faça apenas limpeza necessária e prenda os ramos compridos sujeitos ao vento; não trate novembro como uma poda principal igual para todas as roseiras."
+     "2": "Primeiro identifique o tipo. Nas arbustivas que voltam a florir, retire ramos mortos ou cruzados no fim do inverno. Nas trepadeiras, conserve os ramos principais. Não aplique esta poda às de floração única nem corte um número fixo de gomos.",
+     "11": "Em novembro, retire só madeira morta e prenda ramos longos sujeitos ao vento. Não faça já a poda principal de todas as roseiras."
     },
     "alp": {},
     "enx": {
@@ -44968,7 +44968,7 @@
       3,
       4
      ],
-     "tipo": "Quando houver crescimento ativo na primavera, desponte as pontas jovens para estimular a ramificação. Nas plantas que passaram o inverno em abrigo, retire partes secas e ajuste a poda ao modo de conservação; não imponha o mesmo corte forte a todos os Pelargonium"
+     "tipo": "Na primavera, quando voltar a crescer, corte as pontas dos rebentos jovens para ramificar. Se passou o inverno em abrigo, retire partes secas; não corte forte todas as variedades da mesma forma."
     }
    ],
    "plantacao": {
@@ -58297,7 +58297,7 @@
       4,
       5
      ],
-     "tipo": "No jacarandá ao ar livre, espere que passe o risco de geada e se distinga a madeira viva. Nos jovens, faça só correções de formação para obter tronco e ramos principais bem distribuídos. Nos adultos, preserve a copa natural; ramos grandes ou uniões frágeis devem ser avaliados por arborista"
+     "tipo": "Depois da geada, retire ramos mortos e, na árvore jovem, corrija aos poucos o tronco e ramos principais. Na adulta, conserve a copa; peça arborista para ramos grandes ou ligações frágeis."
     }
    ],
    "plantacao": {
@@ -58710,7 +58710,7 @@
       1,
       2
      ],
-     "tipo": "Na mélia jovem, corrija cedo os eixos concorrentes e favoreça ramos principais bem distribuídos. Na árvore adulta, avalie ramos partidos ou uniões frágeis; a suscetibilidade à quebra justifica avaliação estrutural, não uma redução forte anual de toda a copa"
+     "tipo": "Na árvore jovem, escolha cedo o tronco central e ramos principais bem afastados. Na adulta, peça avaliação para ramos partidos ou ligações frágeis; não reduza a copa toda por rotina."
     }
    ],
    "plantacao": {
@@ -62106,7 +62106,7 @@
       2,
       3
      ],
-     "tipo": "Só executar poda previamente autorizada pelo ICNF, destinada a melhorar as características produtivas; não é uma recomendação de poda anual"
+     "tipo": "Pode a azinheira apenas com autorização prévia do ICNF, para o objetivo produtivo autorizado. Não faça poda anual por rotina."
     }
    ],
    "plantacao": {
@@ -63945,7 +63945,7 @@
       1,
       2
      ],
-     "tipo": "Poda mínima em repouso; desinfete as ferramentas. Suspeita de grafiose exige avaliação e saneamento atempados, sem esperar pela época de poda"
+     "tipo": "Em repouso, retire apenas ramos mortos ou cruzados e desinfete as ferramentas. Se suspeitar de grafiose, peça avaliação e retire material infetado atempadamente, sem esperar pelo inverno."
     }
    ],
    "plantacao": {
@@ -64767,7 +64767,7 @@
       1,
       2
      ],
-     "tipo": "Desramação de formação apenas se necessária, sem cortar o colar do ramo nem deixar cortes rentes ao tronco; cumprir o MADC e eliminar os sobrantes segundo as regras do nemátodo"
+     "tipo": "Só se necessário, retire ramos baixos sem ferir o anel inchado na base de cada ramo. Faça antes o Manifesto de Abate, Desramação e Circulação de Madeira de Coníferas exigido pelo ICNF; cumpra as regras do nemátodo e dos sobrantes."
     }
    ],
    "plantacao": {
@@ -68039,14 +68039,14 @@
       7,
       8
      ],
-     "tipo": "Num exemplar em árvore, pouca poda; se necessária, corrija no verão. Em sebe, apare ligeiramente conforme o crescimento"
+     "tipo": "Na árvore isolada, corte pouco e só para corrigir a forma. Em sebe, apare ligeiramente segundo o crescimento."
     },
     {
      "meses": [
       7,
       8
      ],
-     "tipo": "Para conter a dispersão, retire as inflorescências antes da formação dos frutos; adapte a intervenção à floração observada"
+     "tipo": "Antes de formar frutos, retire os cachos de flores se quiser travar a dispersão; observe quando floresce."
     }
    ],
    "plantacao": {
@@ -68486,14 +68486,14 @@
       2,
       3
      ],
-     "tipo": "No fim do inverno ou início da primavera, faça poda ligeira: retire ramos mortos ou mal colocados e encurte só os excessivos, conservando estrutura produtiva. Uma poda forte pode reduzir a colheita seguinte"
+     "tipo": "No fim do inverno, retire ramos mortos ou mal colocados e encurte só os excessivos, conservando ramos produtivos. Evite poda forte: pode reduzir a próxima colheita."
     },
     {
      "meses": [
       6,
       7
      ],
-     "tipo": "No verão, retire os rebentos da base e das raízes que não forem necessários, para a planta não se espalhar"
+     "tipo": "No verão, retire rebentos dispensáveis que nascem na base ou nas raízes para conter a expansão."
     }
    ],
    "plantacao": {

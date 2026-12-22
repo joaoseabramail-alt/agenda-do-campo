@@ -7,11 +7,12 @@ const current=fs.readFileSync('plantas.json','utf8'),got=sha(current);
 const base=got===m.base_plant_sha256?current:(process.env.AGENDA_V147_BASE?fs.readFileSync(process.env.AGENDA_V147_BASE,'utf8'):show('b88eeb8','plantas.json'));
 assert.equal(m.base,'b88eeb8');assert.equal(m.cache,'agenda-v147');
 const expected=make(base);
+if(got!==m.base_plant_sha256&&got!==m.output_plant_sha256)assert.equal(sha(show('f4a67df','plantas.json')),m.output_plant_sha256,'OUTPUT publicado v147 divergente');
 if(process.argv.includes('--aplicar')){assert.equal(got,m.base_plant_sha256,'Não aplicar segunda vez');fs.writeFileSync('plantas.json',expected);}
 if(process.argv.includes('--verificar'))assert.equal(got,m.output_plant_sha256,'v147 não aplicada');
 let cache;
 if(got===m.base_plant_sha256||got===m.output_plant_sha256)cache=fs.readFileSync('sw.js','utf8');
-else{const commits=cp.execFileSync('git',['log','--all','--format=%H','--','sw.js'],{encoding:'utf8',maxBuffer:10000000}).trim().split('\n');cache=commits.map(c=>show(c,'sw.js')).find(s=>/const C=["']agenda-v147["']/.test(s));}
+else{cache=show('f4a67df','sw.js');}
 assert(cache&&/const C=["']agenda-v147["']/.test(cache),'Cache v147 incorreta');
 assert.equal(sha(fs.readFileSync('tratamentos.json','utf8')),m.treat_sha256,'Tratamentos alterados');
 const prev=JSON.parse(base),next=JSON.parse(expected),before=new Map(prev.plantas.map(p=>[p.id,p]));
