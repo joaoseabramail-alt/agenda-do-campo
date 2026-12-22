@@ -1,0 +1,88 @@
+{
+  "versao": 136,
+  "base": "01dc01a",
+  "cache": "agenda-v136",
+  "base_sha256": "2f16945b2bb0fb2e5c0beaae48b1baa2b06ae77a9281e3c6abf0fee67625b76d",
+  "output_sha256": "5ce89ae4e92947677a4475e648b5c7b4e37ff7ec5e336c91c86514ef54f79d17",
+  "treat_sha256": "e1ab65bd29a836efb38308c93088f4ca623ec7d389eef9fad677efe478009ec2",
+  "alteracoes": [
+    {
+      "id": "macieira",
+      "metodo": "sementeira",
+      "anterior": "Sementes úteis para obter porta-enxertos, não para reproduzir fielmente a variedade. No outono, deixe atuar o frio natural; na primavera, estratifique em meio húmido a 2–4 °C durante cerca de 60–90 dias (varia com o lote). Antes de enxertar, confirme a sanidade e a compatibilidade com a cultivar.",
+      "nova": "Sementes não conservam a variedade; servem para porta-enxertos. No outono, semeie ao ar livre. Para semear na primavera, faça a estratificação no inverno: meio húmido a 2–4 °C durante 60–90 dias (varia com o lote). Na primavera, use sementes já estratificadas. Confirme sanidade e compatibilidade na enxertia."
+    },
+    {
+      "id": "pereira",
+      "metodo": "sementeira",
+      "anterior": "Sementes úteis para obter porta-enxertos, não para reproduzir fielmente a variedade. No outono, deixe atuar o frio natural; na primavera, estratifique em meio húmido a 2–4 °C durante cerca de 60–90 dias (varia com o lote). Antes de enxertar, confirme a sanidade e a compatibilidade com a cultivar.",
+      "nova": "Sementes não conservam a variedade; servem para porta-enxertos. No outono, semeie ao ar livre. Para semear na primavera, faça a estratificação no inverno: meio húmido a 2–4 °C durante 60–90 dias (varia com o lote). Na primavera, use sementes já estratificadas. Confirme sanidade e compatibilidade na enxertia."
+    },
+    {
+      "id": "cerejeira",
+      "metodo": "sementeira",
+      "anterior": "Sementes úteis para obter porta-enxertos, não para reproduzir fielmente a variedade. No outono, deixe atuar o frio natural; na primavera, estratifique em meio húmido a 2–4 °C durante cerca de 90–120 dias (varia com o lote). Antes de enxertar, confirme a sanidade e a compatibilidade com a cultivar.",
+      "nova": "Sementes não conservam a variedade; servem para porta-enxertos. No outono, semeie ao ar livre. Para semear na primavera, faça a estratificação no inverno: meio húmido a 2–4 °C durante 90–120 dias (varia com o lote). Na primavera, use sementes já estratificadas. Confirme sanidade e compatibilidade na enxertia."
+    },
+    {
+      "id": "ameixeira",
+      "metodo": "sementeira",
+      "anterior": "Sementes úteis para obter porta-enxertos, não para reproduzir fielmente a variedade. No outono, deixe atuar o frio natural; na primavera, estratifique em meio húmido a 2–4 °C durante cerca de 90–120 dias (varia com o lote). Antes de enxertar, confirme a sanidade e a compatibilidade com a cultivar.",
+      "nova": "Sementes não conservam a variedade; servem para porta-enxertos. No outono, semeie ao ar livre. Para semear na primavera, faça a estratificação no inverno: meio húmido a 2–4 °C durante 90–120 dias (varia com o lote). Na primavera, use sementes já estratificadas. Confirme sanidade e compatibilidade na enxertia."
+    },
+    {
+      "id": "pessegueiro",
+      "metodo": "sementeira",
+      "anterior": "Sementes úteis para obter porta-enxertos, não para reproduzir fielmente a variedade. No outono, deixe atuar o frio natural; na primavera, estratifique em meio húmido a 2–4 °C durante cerca de 90–120 dias (varia com o lote). Antes de enxertar, confirme a sanidade e a compatibilidade com a cultivar.",
+      "nova": "Sementes não conservam a variedade; servem para porta-enxertos. No outono, semeie ao ar livre. Para semear na primavera, faça a estratificação no inverno: meio húmido a 2–4 °C durante 90–120 dias (varia com o lote). Na primavera, use sementes já estratificadas. Confirme sanidade e compatibilidade na enxertia."
+    },
+    {
+      "id": "nectarina",
+      "metodo": "sementeira",
+      "anterior": "Sementes úteis para obter porta-enxertos, não para reproduzir fielmente a variedade. No outono, deixe atuar o frio natural; na primavera, estratifique em meio húmido a 2–4 °C durante cerca de 90–120 dias (varia com o lote). Antes de enxertar, confirme a sanidade e a compatibilidade com a cultivar.",
+      "nova": "Sementes não conservam a variedade; servem para porta-enxertos. No outono, semeie ao ar livre. Para semear na primavera, faça a estratificação no inverno: meio húmido a 2–4 °C durante 90–120 dias (varia com o lote). Na primavera, use sementes já estratificadas. Confirme sanidade e compatibilidade na enxertia."
+    },
+    {
+      "id": "damasqueiro",
+      "metodo": "sementeira",
+      "anterior": "Sementes úteis para obter porta-enxertos, não para reproduzir fielmente a variedade. No outono, deixe atuar o frio natural; na primavera, estratifique em meio húmido a 2–4 °C durante cerca de 30 dias (varia com o lote). Antes de enxertar, confirme a sanidade e a compatibilidade com a cultivar.",
+      "nova": "Sementes não conservam a variedade; servem para porta-enxertos. No outono, semeie ao ar livre. Para semear na primavera, faça a estratificação no inverno: meio húmido a 2–4 °C durante 30 dias (varia com o lote). Na primavera, use sementes já estratificadas. Confirme sanidade e compatibilidade na enxertia."
+    },
+    {
+      "id": "amendoeira",
+      "metodo": "sementeira",
+      "anterior": "Sementes úteis para obter porta-enxertos, não para reproduzir fielmente a variedade. No outono, deixe atuar o frio natural; na primavera, estratifique em meio húmido a 2–4 °C durante cerca de 30 dias (varia com o lote). Antes de enxertar, confirme a sanidade e a compatibilidade com a cultivar.",
+      "nova": "Sementes não conservam a variedade; servem para porta-enxertos. No outono, semeie ao ar livre. Para semear na primavera, faça a estratificação no inverno: meio húmido a 2–4 °C durante 30 dias (varia com o lote). Na primavera, use sementes já estratificadas. Confirme sanidade e compatibilidade na enxertia."
+    },
+    {
+      "id": "videira",
+      "metodo": "enxertia",
+      "anterior": "Escolha o porta-enxerto pela casta, solo, vigor e resistência à filoxera. 101-14 pode servir solos mais frescos; 1103 P/110 R, os mais secos. Confirme sanidade e afinidade: há incompatibilidades varietais.",
+      "nova": "Vinhos Verdes: 101-14 para Loureiro se adequado; 1103 P/110 R para solos secos. Escolha pela casta, solo, vigor e filoxera; confirme sanidade e afinidade. Problemas do 1103 P com Tempranillo não provam o mesmo no Vinhão."
+    },
+    {
+      "id": "castanheiro",
+      "metodo": "enxertia",
+      "anterior": "Judia/Longal: Marsol (CA07) tem boa compatibilidade relatada. Evite Maruxa/90044 como porta-enxerto sem ensaio. Identifique o clone e confirme o par variedade/porta-enxerto.",
+      "nova": "Judia/Longal: Marsol (CA07) tem compatibilidade documentada. Não use Maruxa/90044 como porta-enxerto de variedades tradicionais sem ensaio. Identifique o clone e confirme o par."
+    },
+    {
+      "id": "tramazeira",
+      "metodo": "sementeira",
+      "anterior": "Retire a polpa dos frutos maduros. No outono, semeie fora, protegido de animais, para receber frio natural. Em março–abril, use semente pré-tratada: 2–4 semanas quentes e húmidas, depois 16–30 semanas de frio húmido. Pode precisar de mais um ciclo.",
+      "nova": "Retire a polpa dos frutos maduros. No outono, semeie fora, protegido de animais, para receber frio natural. Em março–abril, use semente pré-tratada: 2–4 semanas quentes e húmidas, depois 16–30 semanas de frio húmido. Pode precisar de novo ciclo e germinar só num ano posterior."
+    },
+    {
+      "id": "sorveira",
+      "metodo": "sementeira",
+      "anterior": "Retire a polpa dos frutos maduros. No outono, semeie fora, protegido de animais, para receber frio natural. Em março–abril, use semente pré-tratada: 2–4 semanas quentes e húmidas, depois 16–30 semanas de frio húmido. Pode precisar de mais um ciclo.",
+      "nova": "Retire a polpa dos frutos maduros. No outono, semeie fora, protegido de animais, para receber frio natural. Em março–abril, use semente pré-tratada: 2–4 semanas quentes e húmidas, depois 16–30 semanas de frio húmido. Pode precisar de novo ciclo e germinar só num ano posterior."
+    }
+  ],
+  "meses_alterados": [],
+  "estados_alterados": [],
+  "auditoria": {
+    "v135_25_notas_gerais_mais_1_mensal": "Comparação integral anterior/novo por campo; 12 correções de sentido nesta ronda. Restantes alterações mantidas.",
+    "v134_40_notas": "Comparados textos anteriores/novos do manifesto; sem outras regressões inequívocas identificadas nesta passagem."
+  }
+}

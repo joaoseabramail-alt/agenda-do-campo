@@ -9,9 +9,9 @@ assert.equal(sha(old),m.base_sha256);assert.equal(m.base,'8757fe5');assert.equal
 const expected=make(old);assert.equal(sha(expected),m.output_sha256);
 if(process.argv.includes('--aplicar')){assert.equal(got,m.base_sha256);fs.writeFileSync('plantas.json',expected);}
 if(process.argv.includes('--verificar'))assert.equal(got,m.output_sha256);
-let cache;if(got===m.base_sha256||got===m.output_sha256)cache=fs.readFileSync('sw.js','utf8');
-else if(process.env.AGENDA_V135_OUTPUT_COMMIT){cache=show(process.env.AGENDA_V135_OUTPUT_COMMIT,'sw.js');assert.equal(sha(show(process.env.AGENDA_V135_OUTPUT_COMMIT,'plantas.json')),m.output_sha256);}
-else{const commits=cp.execFileSync('git',['log','--all','--format=%H','--','sw.js'],{encoding:'utf8',maxBuffer:10000000}).trim().split('\n');cache=commits.map(c=>show(c,'sw.js')).find(t=>/const C=["']agenda-v135["']/.test(t));}
+let cache;
+if(got===m.base_sha256 || (got===m.output_sha256 && /const C=["']agenda-v135["']/.test(fs.readFileSync('sw.js','utf8')))) cache=fs.readFileSync('sw.js','utf8');
+else {assert.equal(sha(show('01dc01a','plantas.json')),m.output_sha256,'OUTPUT v135 histórico');cache=show('01dc01a','sw.js');}
 assert(cache&&/const C=["']agenda-v135["']/.test(cache));
 const prev=JSON.parse(old),next=JSON.parse(expected),before=new Map(prev.plantas.map(p=>[p.id,p]));
 assert.deepEqual(m.meses_alterados,[]);assert.deepEqual(m.estados_alterados,[]);
