@@ -1628,7 +1628,7 @@
       6,
       7
      ],
-     "nota": null
+     "nota": "Estacas de junho–julho sem protocolo confirmado para esta espécie. Para multiplicar a aveleira, prefira mergulhia ou rebentos enraizados."
     },
     "sementeira": {
      "dificuldade": 1,
@@ -2128,15 +2128,25 @@
     },
     "propagacao.estacas": {
      "estado": "provisorio",
-     "data_revisao": "2026-12-18",
+     "data_revisao": "2026-12-22",
      "alcance": {
-      "verificado": [],
-      "por_rever": [
+      "verificado": [
        "texto"
-      ]
+      ],
+      "por_rever": []
      },
-     "fontes": [],
-     "nota": "Método com parâmetros herdados sem validação documental individual de época e dificuldade. Não tomar os meses ou grau de facilidade como garantia.",
+     "fontes": [
+      {
+       "titulo": "RHS — Corylus avellana",
+       "url": "https://www.rhs.org.uk/plants/4511/corylus-avellana-f/details",
+       "seccao": "Propagation",
+       "consultado": "2026-12-22",
+       "sustenta": [
+        "texto"
+       ]
+      }
+     ],
+     "nota": "Método com parâmetros herdados sem validação documental individual de época e dificuldade. Não tomar os meses ou grau de facilidade como garantia. Revisão v153: instruções de utilização e ressalvas por espécie; meses e dificuldade anteriores mantidos.",
      "adaptacao_local": {
       "estado": "provisoria",
       "nota": "Sardoura: confirmação local pendente; não generalizar os parâmetros herdados."
@@ -8273,7 +8283,7 @@
       9,
       10
      ],
-     "nota": null
+     "nota": "No fim do verão, use rebentos do ano com a base já firme (semilenhosos), mantendo humidade sem encharcar; outubro não está confirmado."
     },
     "sementeira": {
      "dificuldade": 2,
@@ -8693,15 +8703,25 @@
     },
     "propagacao.estacas": {
      "estado": "provisorio",
-     "data_revisao": "2026-12-18",
+     "data_revisao": "2026-12-22",
      "alcance": {
-      "verificado": [],
-      "por_rever": [
+      "verificado": [
        "texto"
-      ]
+      ],
+      "por_rever": []
      },
-     "fontes": [],
-     "nota": "Método com parâmetros herdados sem validação documental individual de época e dificuldade. Não tomar os meses ou grau de facilidade como garantia.",
+     "fontes": [
+      {
+       "titulo": "RHS — Arbutus unedo",
+       "url": "https://www.rhs.org.uk/plants/1473/arbutus-unedo/details",
+       "seccao": "Propagation",
+       "consultado": "2026-12-22",
+       "sustenta": [
+        "texto"
+       ]
+      }
+     ],
+     "nota": "Método com parâmetros herdados sem validação documental individual de época e dificuldade. Não tomar os meses ou grau de facilidade como garantia. Revisão v153: instruções de utilização e ressalvas por espécie; meses e dificuldade anteriores mantidos.",
      "adaptacao_local": {
       "estado": "provisoria",
       "nota": "Sardoura: confirmação local pendente; não generalizar os parâmetros herdados."
@@ -9254,7 +9274,7 @@
       7,
       8
      ],
-     "nota": null
+     "nota": "No verão, corte ramos do ano com a base já firme (semilenhosos); proteja-os da perda de água. Prefira enxertia para variedades de fruto."
     },
     "sementeira": {
      "dificuldade": 1,
@@ -9698,15 +9718,25 @@
     },
     "propagacao.estacas": {
      "estado": "provisorio",
-     "data_revisao": "2026-12-18",
+     "data_revisao": "2026-12-22",
      "alcance": {
-      "verificado": [],
-      "por_rever": [
+      "verificado": [
        "texto"
-      ]
+      ],
+      "por_rever": []
      },
-     "fontes": [],
-     "nota": "Método com parâmetros herdados sem validação documental individual de época e dificuldade. Não tomar os meses ou grau de facilidade como garantia.",
+     "fontes": [
+      {
+       "titulo": "RHS — Eriobotrya japonica",
+       "url": "https://www.rhs.org.uk/plants/6735/eriobotrya-japonica-f/details",
+       "seccao": "Propagation",
+       "consultado": "2026-12-22",
+       "sustenta": [
+        "texto"
+       ]
+      }
+     ],
+     "nota": "Método com parâmetros herdados sem validação documental individual de época e dificuldade. Não tomar os meses ou grau de facilidade como garantia. Revisão v153: instruções de utilização e ressalvas por espécie; meses e dificuldade anteriores mantidos.",
      "adaptacao_local": {
       "estado": "provisoria",
       "nota": "Sardoura: confirmação local pendente; não generalizar os parâmetros herdados."
@@ -13032,7 +13062,7 @@
    },
    "divisao": [
     {
-     "metodo": "Separar rebentos de raiz",
+     "metodo": "No repouso, escolha um rebento novo com raízes próprias, de planta sã. Separe com pá e replante logo; evite rebentos de plantas com sintomas de doença",
      "meses": [
       11,
       12,
@@ -13423,15 +13453,34 @@
     },
     "divisao": {
      "estado": "provisorio",
-     "data_revisao": "2026-12-18",
+     "data_revisao": "2026-12-22",
      "alcance": {
-      "verificado": [],
-      "por_rever": [
+      "verificado": [
        "texto"
-      ]
+      ],
+      "por_rever": []
      },
-     "fontes": [],
-     "nota": "Campo presente sem registo documental suficiente; não considerar validado ou não aplicável por ausência de fonte.",
+     "fontes": [
+      {
+       "titulo": "RHS — How to grow raspberries",
+       "url": "https://www.rhs.org.uk/fruit/raspberries/grow-your-own",
+       "seccao": "Propagating / Suckers",
+       "consultado": "2026-12-22",
+       "sustenta": [
+        "texto"
+       ]
+      },
+      {
+       "titulo": "RHS — Propagating using suckers",
+       "url": "https://www.rhs.org.uk/propagation/suckers",
+       "seccao": "How to propagate using suckers",
+       "consultado": "2026-12-22",
+       "sustenta": [
+        "texto"
+       ]
+      }
+     ],
+     "nota": "Campo presente sem registo documental suficiente; não considerar validado ou não aplicável por ausência de fonte. Revisão v153: instruções de utilização e ressalvas por espécie; meses e dificuldade anteriores mantidos.",
      "adaptacao_local": {
       "estado": "provisoria",
       "nota": "Sardoura: confirmação local pendente; não generalizar os parâmetros herdados."
@@ -14970,7 +15019,7 @@
    },
    "divisao": [
     {
-     "metodo": "Enraizar os estolhos ainda ligados à planta-mãe e separá-los quando tiverem raízes",
+     "metodo": "Prenda à terra os rebentos rastejantes com uma plantinha na ponta. Quando tiver raízes firmes, corte a ligação à planta-mãe e replante; escolha plantas sãs",
      "meses": [
       6,
       7,
@@ -15347,15 +15396,25 @@
     },
     "divisao": {
      "estado": "provisorio",
-     "data_revisao": "2026-12-18",
+     "data_revisao": "2026-12-22",
      "alcance": {
-      "verificado": [],
-      "por_rever": [
+      "verificado": [
        "texto"
-      ]
+      ],
+      "por_rever": []
      },
-     "fontes": [],
-     "nota": "Campo presente sem registo documental suficiente; não considerar validado ou não aplicável por ausência de fonte.",
+     "fontes": [
+      {
+       "titulo": "RHS — How to grow strawberries",
+       "url": "https://www.rhs.org.uk/fruit/strawberries/grow-your-own",
+       "seccao": "Propagating / Runners",
+       "consultado": "2026-12-22",
+       "sustenta": [
+        "texto"
+       ]
+      }
+     ],
+     "nota": "Campo presente sem registo documental suficiente; não considerar validado ou não aplicável por ausência de fonte. Revisão v153: instruções de utilização e ressalvas por espécie; meses e dificuldade anteriores mantidos.",
      "adaptacao_local": {
       "estado": "provisoria",
       "nota": "Sardoura: confirmação local pendente; não generalizar os parâmetros herdados."
@@ -19601,7 +19660,7 @@
       7,
       8
      ],
-     "nota": null
+     "nota": "A fonte indica estacas de ramos maduros no repouso, não no verão. Para junho–agosto, não há protocolo confirmado; prefira sementeira."
     },
     "sementeira": {
      "dificuldade": 1,
@@ -19953,15 +20012,25 @@
     },
     "propagacao.estacas": {
      "estado": "provisorio",
-     "data_revisao": "2026-12-18",
+     "data_revisao": "2026-12-22",
      "alcance": {
-      "verificado": [],
-      "por_rever": [
+      "verificado": [
        "texto"
-      ]
+      ],
+      "por_rever": []
      },
-     "fontes": [],
-     "nota": "Método com parâmetros herdados sem validação documental individual de época e dificuldade. Não tomar os meses ou grau de facilidade como garantia.",
+     "fontes": [
+      {
+       "titulo": "RHS — Alnus glutinosa",
+       "url": "https://www.rhs.org.uk/plants/897/alnus-glutinosa/details",
+       "seccao": "Propagation",
+       "consultado": "2026-12-22",
+       "sustenta": [
+        "texto"
+       ]
+      }
+     ],
+     "nota": "Método com parâmetros herdados sem validação documental individual de época e dificuldade. Não tomar os meses ou grau de facilidade como garantia. Revisão v153: instruções de utilização e ressalvas por espécie; meses e dificuldade anteriores mantidos.",
      "adaptacao_local": {
       "estado": "provisoria",
       "nota": "Sardoura: confirmação local pendente; não generalizar os parâmetros herdados."
@@ -20000,7 +20069,7 @@
       7,
       8
      ],
-     "nota": null
+     "nota": "Use pontas tenras no início do verão ou ramos do ano com base firme no verão; ponha em substrato drenante, protegidos da murchidão."
     },
     "sementeira": {
      "dificuldade": 3,
@@ -20356,15 +20425,25 @@
     },
     "propagacao.estacas": {
      "estado": "provisorio",
-     "data_revisao": "2026-12-18",
+     "data_revisao": "2026-12-22",
      "alcance": {
-      "verificado": [],
-      "por_rever": [
+      "verificado": [
        "texto"
-      ]
+      ],
+      "por_rever": []
      },
-     "fontes": [],
-     "nota": "Método com parâmetros herdados sem validação documental individual de época e dificuldade. Não tomar os meses ou grau de facilidade como garantia.",
+     "fontes": [
+      {
+       "titulo": "RHS — Parrotia persica",
+       "url": "https://www.rhs.org.uk/plants/12341/parrotia-persica/details",
+       "seccao": "Propagation",
+       "consultado": "2026-12-22",
+       "sustenta": [
+        "texto"
+       ]
+      }
+     ],
+     "nota": "Método com parâmetros herdados sem validação documental individual de época e dificuldade. Não tomar os meses ou grau de facilidade como garantia. Revisão v153: instruções de utilização e ressalvas por espécie; meses e dificuldade anteriores mantidos.",
      "adaptacao_local": {
       "estado": "provisoria",
       "nota": "Sardoura: confirmação local pendente; não generalizar os parâmetros herdados."
@@ -24802,7 +24881,7 @@
       7,
       8
      ],
-     "nota": null
+     "nota": "Use rebentos com base já firme no fim do verão, ou ramos maduros no repouso. Junho–julho não estão confirmados; a enxertia é alternativa."
     },
     "sementeira": {
      "dificuldade": 3,
@@ -25159,10 +25238,11 @@
     },
     "propagacao.estacas": {
      "estado": "parcial",
-     "data_revisao": "2026-12-18",
+     "data_revisao": "2026-12-22",
      "alcance": {
       "verificado": [
-       "tecnica"
+       "tecnica",
+       "texto"
       ],
       "por_rever": [
        "meses",
@@ -25178,9 +25258,18 @@
        "sustenta": [
         "tecnica"
        ]
+      },
+      {
+       "titulo": "RHS — Cornus kousa",
+       "url": "https://www.rhs.org.uk/plants/4391/cornus-kousa/details",
+       "seccao": "Propagation",
+       "consultado": "2026-12-22",
+       "sustenta": [
+        "texto"
+       ]
       }
      ],
-     "nota": "A fonte RHS descreve estacaria herbácea em Cornus ornamental, sem validação específica da taxa de sucesso de C. kousa.",
+     "nota": "A fonte RHS descreve estacaria herbácea em Cornus ornamental, sem validação específica da taxa de sucesso de C. kousa. Revisão v153: instruções de utilização e ressalvas por espécie; meses e dificuldade anteriores mantidos.",
      "adaptacao_local": {
       "estado": "provisoria",
       "nota": "Ajustar ao táxon, cultivar, fenologia, humidade do solo e condições de Sardoura; parâmetros operacionais herdados não confirmados."
@@ -25265,7 +25354,7 @@
       7,
       8
      ],
-     "nota": null
+     "nota": "Use pontas tenras no fim da primavera; no verão, ramos do ano com base firme. Proteja do sol forte e da desidratação."
     },
     "sementeira": {
      "dificuldade": 1,
@@ -25604,15 +25693,25 @@
     },
     "propagacao.estacas": {
      "estado": "provisorio",
-     "data_revisao": "2026-12-18",
+     "data_revisao": "2026-12-22",
      "alcance": {
-      "verificado": [],
-      "por_rever": [
+      "verificado": [
        "texto"
-      ]
+      ],
+      "por_rever": []
      },
-     "fontes": [],
-     "nota": "Método com parâmetros herdados sem validação documental individual de época e dificuldade. Não tomar os meses ou grau de facilidade como garantia.",
+     "fontes": [
+      {
+       "titulo": "RHS — Lagerstroemia indica",
+       "url": "https://www.rhs.org.uk/plants/100448/lagerstroemia-indica/details",
+       "seccao": "Propagation",
+       "consultado": "2026-12-22",
+       "sustenta": [
+        "texto"
+       ]
+      }
+     ],
+     "nota": "Método com parâmetros herdados sem validação documental individual de época e dificuldade. Não tomar os meses ou grau de facilidade como garantia. Revisão v153: instruções de utilização e ressalvas por espécie; meses e dificuldade anteriores mantidos.",
      "adaptacao_local": {
       "estado": "provisoria",
       "nota": "Sardoura: confirmação local pendente; não generalizar os parâmetros herdados."
@@ -25652,7 +25751,7 @@
       7,
       8
      ],
-     "nota": null
+     "nota": "Estacas de junho–agosto sem protocolo confirmado para este freixo. Para novas plantas, prefira sementeira; para variedade escolhida, enxertia."
     },
     "sementeira": {
      "dificuldade": 2,
@@ -26023,15 +26122,25 @@
     },
     "propagacao.estacas": {
      "estado": "provisorio",
-     "data_revisao": "2026-12-18",
+     "data_revisao": "2026-12-22",
      "alcance": {
-      "verificado": [],
-      "por_rever": [
+      "verificado": [
        "texto"
-      ]
+      ],
+      "por_rever": []
      },
-     "fontes": [],
-     "nota": "Método com parâmetros herdados sem validação documental individual de época e dificuldade. Não tomar os meses ou grau de facilidade como garantia.",
+     "fontes": [
+      {
+       "titulo": "RHS — Fraxinus angustifolia",
+       "url": "https://www.rhs.org.uk/plants/7300/fraxinus-angustifolia/details",
+       "seccao": "Propagation",
+       "consultado": "2026-12-22",
+       "sustenta": [
+        "texto"
+       ]
+      }
+     ],
+     "nota": "Método com parâmetros herdados sem validação documental individual de época e dificuldade. Não tomar os meses ou grau de facilidade como garantia. Revisão v153: instruções de utilização e ressalvas por espécie; meses e dificuldade anteriores mantidos.",
      "adaptacao_local": {
       "estado": "provisoria",
       "nota": "Sardoura: confirmação local pendente; não generalizar os parâmetros herdados."
@@ -27982,7 +28091,7 @@
       6,
       7
      ],
-     "nota": null
+     "nota": "Use ramos do ano com a base já firme (semilenhosos); junho–julho podem ser cedo. A sementeira é uma alternativa documentada."
     },
     "sementeira": {
      "dificuldade": 2,
@@ -28367,15 +28476,25 @@
     },
     "propagacao.estacas": {
      "estado": "provisorio",
-     "data_revisao": "2026-12-18",
+     "data_revisao": "2026-12-22",
      "alcance": {
-      "verificado": [],
-      "por_rever": [
+      "verificado": [
        "texto"
-      ]
+      ],
+      "por_rever": []
      },
-     "fontes": [],
-     "nota": "Método com parâmetros herdados sem validação documental individual de época e dificuldade. Não tomar os meses ou grau de facilidade como garantia.",
+     "fontes": [
+      {
+       "titulo": "RHS — Cercis siliquastrum",
+       "url": "https://www.rhs.org.uk/plants/24283/cercis-siliquastrum/details",
+       "seccao": "Propagation",
+       "consultado": "2026-12-22",
+       "sustenta": [
+        "texto"
+       ]
+      }
+     ],
+     "nota": "Método com parâmetros herdados sem validação documental individual de época e dificuldade. Não tomar os meses ou grau de facilidade como garantia. Revisão v153: instruções de utilização e ressalvas por espécie; meses e dificuldade anteriores mantidos.",
      "adaptacao_local": {
       "estado": "provisoria",
       "nota": "Sardoura: confirmação local pendente; não generalizar os parâmetros herdados."
@@ -28421,7 +28540,7 @@
       7,
       8
      ],
-     "nota": null
+     "nota": "Estacas difíceis e sem época fiável nesta fonte. Para obter plantas, prefira sementes; para conservar uma variedade escolhida, enxertia."
     },
     "sementeira": {
      "dificuldade": 3,
@@ -28779,15 +28898,25 @@
     },
     "propagacao.estacas": {
      "estado": "provisorio",
-     "data_revisao": "2026-12-18",
+     "data_revisao": "2026-12-22",
      "alcance": {
-      "verificado": [],
-      "por_rever": [
+      "verificado": [
        "texto"
-      ]
+      ],
+      "por_rever": []
      },
-     "fontes": [],
-     "nota": "Método com parâmetros herdados sem validação documental individual de época e dificuldade. Não tomar os meses ou grau de facilidade como garantia.",
+     "fontes": [
+      {
+       "titulo": "RHS — How to grow hawthorn",
+       "url": "https://www.rhs.org.uk/plants/hawthorn/growing-guide",
+       "seccao": "Propagation / Hardwood cuttings",
+       "consultado": "2026-12-22",
+       "sustenta": [
+        "texto"
+       ]
+      }
+     ],
+     "nota": "Método com parâmetros herdados sem validação documental individual de época e dificuldade. Não tomar os meses ou grau de facilidade como garantia. Revisão v153: instruções de utilização e ressalvas por espécie; meses e dificuldade anteriores mantidos.",
      "adaptacao_local": {
       "estado": "provisoria",
       "nota": "Sardoura: confirmação local pendente; não generalizar os parâmetros herdados."
@@ -31116,7 +31245,7 @@
       7,
       8
      ],
-     "nota": null
+     "nota": "Corte pontas tenras no início do verão ou rebentos com base firme mais tarde; mantenha humidade, sem encharcar."
     },
     "sementeira": {
      "dificuldade": 3,
@@ -31468,15 +31597,25 @@
     },
     "propagacao.estacas": {
      "estado": "provisorio",
-     "data_revisao": "2026-12-18",
+     "data_revisao": "2026-12-22",
      "alcance": {
-      "verificado": [],
-      "por_rever": [
+      "verificado": [
        "texto"
-      ]
+      ],
+      "por_rever": []
      },
-     "fontes": [],
-     "nota": "Método com parâmetros herdados sem validação documental individual de época e dificuldade. Não tomar os meses ou grau de facilidade como garantia.",
+     "fontes": [
+      {
+       "titulo": "RHS — Stewartia pseudocamellia",
+       "url": "https://www.rhs.org.uk/plants/17794/stewartia-pseudocamellia/details",
+       "seccao": "Propagation",
+       "consultado": "2026-12-22",
+       "sustenta": [
+        "texto"
+       ]
+      }
+     ],
+     "nota": "Método com parâmetros herdados sem validação documental individual de época e dificuldade. Não tomar os meses ou grau de facilidade como garantia. Revisão v153: instruções de utilização e ressalvas por espécie; meses e dificuldade anteriores mantidos.",
      "adaptacao_local": {
       "estado": "provisoria",
       "nota": "Sardoura: confirmação local pendente; não generalizar os parâmetros herdados."
@@ -31546,7 +31685,7 @@
       7,
       8
      ],
-     "nota": null
+     "nota": "Estacas de verão sem protocolo confirmado para esta tília. Prefira sementeira ou rebentos de raiz com raízes próprias, no repouso."
     },
     "sementeira": {
      "dificuldade": 3,
@@ -31944,15 +32083,25 @@
     },
     "propagacao.estacas": {
      "estado": "provisorio",
-     "data_revisao": "2026-12-18",
+     "data_revisao": "2026-12-22",
      "alcance": {
-      "verificado": [],
-      "por_rever": [
+      "verificado": [
        "texto"
-      ]
+      ],
+      "por_rever": []
      },
-     "fontes": [],
-     "nota": "Método com parâmetros herdados sem validação documental individual de época e dificuldade. Não tomar os meses ou grau de facilidade como garantia.",
+     "fontes": [
+      {
+       "titulo": "RHS — Tilia platyphyllos",
+       "url": "https://www.rhs.org.uk/plants/18239/tilia-platyphyllos/details",
+       "seccao": "Propagation",
+       "consultado": "2026-12-22",
+       "sustenta": [
+        "texto"
+       ]
+      }
+     ],
+     "nota": "Método com parâmetros herdados sem validação documental individual de época e dificuldade. Não tomar os meses ou grau de facilidade como garantia. Revisão v153: instruções de utilização e ressalvas por espécie; meses e dificuldade anteriores mantidos.",
      "adaptacao_local": {
       "estado": "provisoria",
       "nota": "Sardoura: confirmação local pendente; não generalizar os parâmetros herdados."
@@ -32023,7 +32172,7 @@
       6,
       7
      ],
-     "nota": null
+     "nota": "Use pontas tenras e flexíveis da rebentação, na primavera ou início do verão. Proteja da secura; julho fica por confirmar."
     },
     "sementeira": {
      "dificuldade": 1,
@@ -32426,15 +32575,34 @@
     },
     "propagacao.estacas": {
      "estado": "provisorio",
-     "data_revisao": "2026-12-18",
+     "data_revisao": "2026-12-22",
      "alcance": {
-      "verificado": [],
-      "por_rever": [
+      "verificado": [
        "texto"
-      ]
+      ],
+      "por_rever": []
      },
-     "fontes": [],
-     "nota": "Método com parâmetros herdados sem validação documental individual de época e dificuldade. Não tomar os meses ou grau de facilidade como garantia.",
+     "fontes": [
+      {
+       "titulo": "RHS — Betula pubescens",
+       "url": "https://www.rhs.org.uk/plants/2269/betula-pubescens/details",
+       "seccao": "Propagation",
+       "consultado": "2026-12-22",
+       "sustenta": [
+        "texto"
+       ]
+      },
+      {
+       "titulo": "RHS — How to grow birch",
+       "url": "https://www.rhs.org.uk/plants/birch/how-to-grow-birch",
+       "seccao": "Propagation",
+       "consultado": "2026-12-22",
+       "sustenta": [
+        "texto"
+       ]
+      }
+     ],
+     "nota": "Método com parâmetros herdados sem validação documental individual de época e dificuldade. Não tomar os meses ou grau de facilidade como garantia. Revisão v153: instruções de utilização e ressalvas por espécie; meses e dificuldade anteriores mantidos.",
      "adaptacao_local": {
       "estado": "provisoria",
       "nota": "Sardoura: confirmação local pendente; não generalizar os parâmetros herdados."
@@ -34845,7 +35013,7 @@
    "autoctone": true,
    "notas": {
     "estacas": {
-     "6": "Use rebentos sãos do ano, quando a base começar a ficar firme.",
+     "6": "",
      "8": "Use rebentos do ano com a base já firme.",
      "9": "Use rebentos do ano com a base já firme."
     },
@@ -35732,7 +35900,7 @@
    },
    "divisao": [
     {
-     "metodo": "Divisão da touceira",
+     "metodo": "Na primavera, levante a planta com novos rebentos; separe partes com raízes e gomos, replante e regue. Rejeite partes doentes ou sem raízes",
      "meses": [
       3,
       4
@@ -36071,15 +36239,25 @@
     },
     "divisao": {
      "estado": "provisorio",
-     "data_revisao": "2026-12-18",
+     "data_revisao": "2026-12-22",
      "alcance": {
-      "verificado": [],
-      "por_rever": [
+      "verificado": [
        "texto"
-      ]
+      ],
+      "por_rever": []
      },
-     "fontes": [],
-     "nota": "Campo presente sem registo documental suficiente; não considerar validado ou não aplicável por ausência de fonte.",
+     "fontes": [
+      {
+       "titulo": "RHS — Perennials: dividing for vigour",
+       "url": "https://www.rhs.org.uk/plants/types/perennials/dividing",
+       "seccao": "How to divide perennials",
+       "consultado": "2026-12-22",
+       "sustenta": [
+        "texto"
+       ]
+      }
+     ],
+     "nota": "Campo presente sem registo documental suficiente; não considerar validado ou não aplicável por ausência de fonte. Revisão v153: instruções de utilização e ressalvas por espécie; meses e dificuldade anteriores mantidos.",
      "adaptacao_local": {
       "estado": "provisoria",
       "nota": "Sardoura: confirmação local pendente; não generalizar os parâmetros herdados."
@@ -37957,7 +38135,7 @@
    },
    "divisao": [
     {
-     "metodo": "Mergulhia serpenteada: enterre troços de um ramo flexível ainda ligado à planta-mãe",
+     "metodo": "No verão, deite um ramo flexível, enterre troços alternados e deixe as pontas à luz. Separe cada parte só depois de ter raízes; não corte antes",
      "meses": [
       6,
       7,
@@ -38334,15 +38512,25 @@
     },
     "divisao": {
      "estado": "provisorio",
-     "data_revisao": "2026-12-18",
+     "data_revisao": "2026-12-22",
      "alcance": {
-      "verificado": [],
-      "por_rever": [
+      "verificado": [
        "texto"
-      ]
+      ],
+      "por_rever": []
      },
-     "fontes": [],
-     "nota": "Campo presente sem registo documental suficiente; não considerar validado ou não aplicável por ausência de fonte.",
+     "fontes": [
+      {
+       "titulo": "RHS — Layering plants",
+       "url": "https://www.rhs.org.uk/propagation/layering",
+       "seccao": "Serpentine layering",
+       "consultado": "2026-12-22",
+       "sustenta": [
+        "texto"
+       ]
+      }
+     ],
+     "nota": "Campo presente sem registo documental suficiente; não considerar validado ou não aplicável por ausência de fonte. Revisão v153: instruções de utilização e ressalvas por espécie; meses e dificuldade anteriores mantidos.",
      "adaptacao_local": {
       "estado": "provisoria",
       "nota": "Sardoura: confirmação local pendente; não generalizar os parâmetros herdados."
@@ -38807,7 +38995,7 @@
       7,
       8
      ],
-     "nota": null
+     "nota": "No fim da primavera, use pontas tenras e flexíveis; no verão, ramos com base firme. Enraíze em vaso protegido, sem deixar murchar."
     },
     "sementeira": {
      "dificuldade": 1,
@@ -39214,15 +39402,25 @@
     },
     "propagacao.estacas": {
      "estado": "provisorio",
-     "data_revisao": "2026-12-18",
+     "data_revisao": "2026-12-22",
      "alcance": {
-      "verificado": [],
-      "por_rever": [
+      "verificado": [
        "texto"
-      ]
+      ],
+      "por_rever": []
      },
-     "fontes": [],
-     "nota": "Método com parâmetros herdados sem validação documental individual de época e dificuldade. Não tomar os meses ou grau de facilidade como garantia.",
+     "fontes": [
+      {
+       "titulo": "RHS — How to grow hardy hibiscus",
+       "url": "https://www.rhs.org.uk/plants/hibiscus/hardy/growing-guide",
+       "seccao": "Propagating / Cuttings",
+       "consultado": "2026-12-22",
+       "sustenta": [
+        "texto"
+       ]
+      }
+     ],
+     "nota": "Método com parâmetros herdados sem validação documental individual de época e dificuldade. Não tomar os meses ou grau de facilidade como garantia. Revisão v153: instruções de utilização e ressalvas por espécie; meses e dificuldade anteriores mantidos.",
      "adaptacao_local": {
       "estado": "provisoria",
       "nota": "Sardoura: confirmação local pendente; não generalizar os parâmetros herdados."
@@ -40271,7 +40469,7 @@
    "toxicidade": null,
    "notas": {
     "estacas": {
-     "6": "Use rebentos do ano com a base já firme."
+     "6": ""
     },
     "podas": {
      "9": "Após a floração, retire ramos fracos pela base e encurte os que floriram até um ramo lateral vigoroso. Prenda novos rebentos; evite podar antes de florir."
@@ -42827,7 +43025,7 @@
       7,
       8
      ],
-     "nota": null
+     "nota": "Na primavera ou início do verão, corte rebentos novos ainda tenros, sem flor; ponha logo em substrato drenante e mantenha humidade sem encharcar."
     },
     "sementeira": {
      "dificuldade": 3,
@@ -43156,15 +43354,34 @@
     },
     "propagacao.estacas": {
      "estado": "provisorio",
-     "data_revisao": "2026-12-18",
+     "data_revisao": "2026-12-22",
      "alcance": {
-      "verificado": [],
-      "por_rever": [
+      "verificado": [
        "texto"
-      ]
+      ],
+      "por_rever": []
      },
-     "fontes": [],
-     "nota": "Método com parâmetros herdados sem validação documental individual de época e dificuldade. Não tomar os meses ou grau de facilidade como garantia.",
+     "fontes": [
+      {
+       "titulo": "RHS — Cuttings: softwood",
+       "url": "https://www.rhs.org.uk/propagation/softwood-cuttings",
+       "seccao": "Aftercare / taking cuttings",
+       "consultado": "2026-12-22",
+       "sustenta": [
+        "texto"
+       ]
+      },
+      {
+       "titulo": "RHS — Aloysia triphylla",
+       "url": "https://www.rhs.org.uk/plants/990/aloysia-triphylla/details",
+       "seccao": "Propagation",
+       "consultado": "2026-12-22",
+       "sustenta": [
+        "texto"
+       ]
+      }
+     ],
+     "nota": "Método com parâmetros herdados sem validação documental individual de época e dificuldade. Não tomar os meses ou grau de facilidade como garantia. Revisão v153: instruções de utilização e ressalvas por espécie; meses e dificuldade anteriores mantidos.",
      "adaptacao_local": {
       "estado": "provisoria",
       "nota": "Sardoura: confirmação local pendente; não generalizar os parâmetros herdados."
@@ -52865,7 +53082,7 @@
    ],
    "divisao": [
     {
-     "metodo": "Divisão de coroas",
+     "metodo": "Com a planta em repouso, levante uma coroa adulta; divida-a em partes com raízes e gomos vivos. Replante logo, sem colher rebentos no ano de instalação",
      "meses": [
       2,
       3
@@ -53175,15 +53392,25 @@
     },
     "divisao": {
      "estado": "provisorio",
-     "data_revisao": "2026-12-18",
+     "data_revisao": "2026-12-22",
      "alcance": {
-      "verificado": [],
-      "por_rever": [
+      "verificado": [
        "texto"
-      ]
+      ],
+      "por_rever": []
      },
-     "fontes": [],
-     "nota": "Campo presente sem registo documental suficiente; não considerar validado ou não aplicável por ausência de fonte.",
+     "fontes": [
+      {
+       "titulo": "RHS — How to grow asparagus",
+       "url": "https://www.rhs.org.uk/vegetables/asparagus/grow-your-own",
+       "seccao": "Propagating by division / Planting crowns",
+       "consultado": "2026-12-22",
+       "sustenta": [
+        "texto"
+       ]
+      }
+     ],
+     "nota": "Campo presente sem registo documental suficiente; não considerar validado ou não aplicável por ausência de fonte. Revisão v153: instruções de utilização e ressalvas por espécie; meses e dificuldade anteriores mantidos.",
      "adaptacao_local": {
       "estado": "provisoria",
       "nota": "Sardoura: confirmação local pendente; não generalizar os parâmetros herdados."
@@ -57174,7 +57401,7 @@
    },
    "divisao": [
     {
-     "metodo": "Separação de bolbilhos",
+     "metodo": "Quando as folhas secarem, levante o bolbo e separe os bolbinhos firmes da base. Guarde em local seco e ventilado; replante os maiores no outono",
      "meses": [
       6,
       7,
@@ -57436,15 +57663,25 @@
     },
     "divisao": {
      "estado": "provisorio",
-     "data_revisao": "2026-12-18",
+     "data_revisao": "2026-12-22",
      "alcance": {
-      "verificado": [],
-      "por_rever": [
+      "verificado": [
        "texto"
-      ]
+      ],
+      "por_rever": []
      },
-     "fontes": [],
-     "nota": "Campo presente sem registo documental suficiente; não considerar validado ou não aplicável por ausência de fonte.",
+     "fontes": [
+      {
+       "titulo": "RHS — Bulbs: propagation",
+       "url": "https://www.rhs.org.uk/plants/types/bulbs/propagation",
+       "seccao": "Division / offsets",
+       "consultado": "2026-12-22",
+       "sustenta": [
+        "texto"
+       ]
+      }
+     ],
+     "nota": "Campo presente sem registo documental suficiente; não considerar validado ou não aplicável por ausência de fonte. Revisão v153: instruções de utilização e ressalvas por espécie; meses e dificuldade anteriores mantidos.",
      "adaptacao_local": {
       "estado": "provisoria",
       "nota": "Sardoura: confirmação local pendente; não generalizar os parâmetros herdados."
@@ -57471,7 +57708,7 @@
    },
    "divisao": [
     {
-     "metodo": "Divisão de bolbos",
+     "metodo": "Quando as folhas amarelecerem, separe os bolbinhos ligados ao bolbo-mãe. Replante os sadios; não arranque enquanto a folhagem estiver verde",
      "meses": [
       6,
       7,
@@ -57719,15 +57956,34 @@
     },
     "divisao": {
      "estado": "provisorio",
-     "data_revisao": "2026-12-18",
+     "data_revisao": "2026-12-22",
      "alcance": {
-      "verificado": [],
-      "por_rever": [
+      "verificado": [
        "texto"
-      ]
+      ],
+      "por_rever": []
      },
-     "fontes": [],
-     "nota": "Campo presente sem registo documental suficiente; não considerar validado ou não aplicável por ausência de fonte.",
+     "fontes": [
+      {
+       "titulo": "RHS — Bulbs: propagation",
+       "url": "https://www.rhs.org.uk/plants/types/bulbs/propagation",
+       "seccao": "Division / offsets",
+       "consultado": "2026-12-22",
+       "sustenta": [
+        "texto"
+       ]
+      },
+      {
+       "titulo": "RHS — Narcissus assoanus",
+       "url": "https://www.rhs.org.uk/plants/24054/narcissus-assoanus-13/details",
+       "seccao": "Propagation",
+       "consultado": "2026-12-22",
+       "sustenta": [
+        "texto"
+       ]
+      }
+     ],
+     "nota": "Campo presente sem registo documental suficiente; não considerar validado ou não aplicável por ausência de fonte. Revisão v153: instruções de utilização e ressalvas por espécie; meses e dificuldade anteriores mantidos.",
      "adaptacao_local": {
       "estado": "provisoria",
       "nota": "Sardoura: confirmação local pendente; não generalizar os parâmetros herdados."
@@ -57782,7 +58038,7 @@
    },
    "divisao": [
     {
-     "metodo": "Separação de bolbilhos",
+     "metodo": "Quando as folhas amarelecerem, levante o bolbo e separe os bolbinhos sadios. Deixe-os secar e guarde-os ventilados; replante no outono",
      "meses": [
       6,
       7
@@ -58023,15 +58279,25 @@
     },
     "divisao": {
      "estado": "provisorio",
-     "data_revisao": "2026-12-18",
+     "data_revisao": "2026-12-22",
      "alcance": {
-      "verificado": [],
-      "por_rever": [
+      "verificado": [
        "texto"
-      ]
+      ],
+      "por_rever": []
      },
-     "fontes": [],
-     "nota": "Campo presente sem registo documental suficiente; não considerar validado ou não aplicável por ausência de fonte.",
+     "fontes": [
+      {
+       "titulo": "RHS — Bulbs: propagation",
+       "url": "https://www.rhs.org.uk/plants/types/bulbs/propagation",
+       "seccao": "Division / offsets",
+       "consultado": "2026-12-22",
+       "sustenta": [
+        "texto"
+       ]
+      }
+     ],
+     "nota": "Campo presente sem registo documental suficiente; não considerar validado ou não aplicável por ausência de fonte. Revisão v153: instruções de utilização e ressalvas por espécie; meses e dificuldade anteriores mantidos.",
      "adaptacao_local": {
       "estado": "provisoria",
       "nota": "Sardoura: confirmação local pendente; não generalizar os parâmetros herdados."
@@ -58058,7 +58324,7 @@
    },
    "divisao": [
     {
-     "metodo": "Escolha folha, estaca ou divisão conforme a espécie identificada",
+     "metodo": "Identifique a espécie. Só separe rebentos laterais quando tiverem raízes próprias; use ferramenta limpa, deixe o corte cicatrizar e replante em terra bem drenada",
      "meses": [
       3,
       4,
@@ -58311,15 +58577,25 @@
     },
     "divisao": {
      "estado": "provisorio",
-     "data_revisao": "2026-12-18",
+     "data_revisao": "2026-12-22",
      "alcance": {
-      "verificado": [],
-      "por_rever": [
+      "verificado": [
        "texto"
-      ]
+      ],
+      "por_rever": []
      },
-     "fontes": [],
-     "nota": "Campo presente sem registo documental suficiente; não considerar validado ou não aplicável por ausência de fonte.",
+     "fontes": [
+      {
+       "titulo": "RHS — How to grow cacti and succulents",
+       "url": "https://www.rhs.org.uk/plants/types/cacti-succulents/houseplants/growing-guide",
+       "seccao": "Propagation",
+       "consultado": "2026-12-22",
+       "sustenta": [
+        "texto"
+       ]
+      }
+     ],
+     "nota": "Campo presente sem registo documental suficiente; não considerar validado ou não aplicável por ausência de fonte. Revisão v153: instruções de utilização e ressalvas por espécie; meses e dificuldade anteriores mantidos.",
      "adaptacao_local": {
       "estado": "provisoria",
       "nota": "Sardoura: confirmação local pendente; não generalizar os parâmetros herdados."
@@ -60899,7 +61175,7 @@
    },
    "divisao": [
     {
-     "metodo": "Separe rebentos de raiz já enraizados, com um pedaço da raiz-mãe",
+     "metodo": "No repouso, escolha um rebento com raízes próprias, ainda ligado à raiz-mãe. Corte com parte dessa raiz e replante logo; evite danificar a árvore-mãe",
      "meses": [
       11,
       12,
@@ -61269,15 +61545,34 @@
     },
     "divisao": {
      "estado": "provisorio",
-     "data_revisao": "2026-12-18",
+     "data_revisao": "2026-12-22",
      "alcance": {
-      "verificado": [],
-      "por_rever": [
+      "verificado": [
        "texto"
-      ]
+      ],
+      "por_rever": []
      },
-     "fontes": [],
-     "nota": "Campo presente sem registo documental suficiente; não considerar validado ou não aplicável por ausência de fonte.",
+     "fontes": [
+      {
+       "titulo": "RHS — Populus alba",
+       "url": "https://www.rhs.org.uk/plants/13503/populus-alba/details",
+       "seccao": "Propagation",
+       "consultado": "2026-12-22",
+       "sustenta": [
+        "texto"
+       ]
+      },
+      {
+       "titulo": "RHS — Propagating using suckers",
+       "url": "https://www.rhs.org.uk/propagation/suckers",
+       "seccao": "How to propagate using suckers",
+       "consultado": "2026-12-22",
+       "sustenta": [
+        "texto"
+       ]
+      }
+     ],
+     "nota": "Campo presente sem registo documental suficiente; não considerar validado ou não aplicável por ausência de fonte. Revisão v153: instruções de utilização e ressalvas por espécie; meses e dificuldade anteriores mantidos.",
      "adaptacao_local": {
       "estado": "provisoria",
       "nota": "Sardoura: confirmação local pendente; não generalizar os parâmetros herdados."
@@ -61340,7 +61635,7 @@
    },
    "divisao": [
     {
-     "metodo": "Separe rebentos de raiz já enraizados",
+     "metodo": "No repouso, escolha um rebento com raízes próprias. Separe-o da raiz-mãe com cuidado e replante logo; evite ferir muitas raízes da árvore",
      "meses": [
       11,
       12,
@@ -61719,15 +62014,34 @@
     },
     "divisao": {
      "estado": "provisorio",
-     "data_revisao": "2026-12-18",
+     "data_revisao": "2026-12-22",
      "alcance": {
-      "verificado": [],
-      "por_rever": [
+      "verificado": [
        "texto"
-      ]
+      ],
+      "por_rever": []
      },
-     "fontes": [],
-     "nota": "Campo presente sem registo documental suficiente; não considerar validado ou não aplicável por ausência de fonte.",
+     "fontes": [
+      {
+       "titulo": "RHS — Populus tremula",
+       "url": "https://www.rhs.org.uk/plants/13520/populus-tremula/details",
+       "seccao": "Propagation",
+       "consultado": "2026-12-22",
+       "sustenta": [
+        "texto"
+       ]
+      },
+      {
+       "titulo": "RHS — Propagating using suckers",
+       "url": "https://www.rhs.org.uk/propagation/suckers",
+       "seccao": "How to propagate using suckers",
+       "consultado": "2026-12-22",
+       "sustenta": [
+        "texto"
+       ]
+      }
+     ],
+     "nota": "Campo presente sem registo documental suficiente; não considerar validado ou não aplicável por ausência de fonte. Revisão v153: instruções de utilização e ressalvas por espécie; meses e dificuldade anteriores mantidos.",
      "adaptacao_local": {
       "estado": "provisoria",
       "nota": "Sardoura: confirmação local pendente; não generalizar os parâmetros herdados."
@@ -63172,7 +63486,7 @@
    },
    "divisao": [
     {
-     "metodo": "Separe rebentos de raiz já enraizados",
+     "metodo": "Se houver rebento de raiz já enraizado, separe-o no repouso com algumas raízes e replante. Confirme que não é rebento de porta-enxerto",
      "meses": [
       11,
       12,
@@ -63553,15 +63867,25 @@
     },
     "divisao": {
      "estado": "provisorio",
-     "data_revisao": "2026-12-18",
+     "data_revisao": "2026-12-22",
      "alcance": {
-      "verificado": [],
-      "por_rever": [
+      "verificado": [
        "texto"
-      ]
+      ],
+      "por_rever": []
      },
-     "fontes": [],
-     "nota": "Campo presente sem registo documental suficiente; não considerar validado ou não aplicável por ausência de fonte.",
+     "fontes": [
+      {
+       "titulo": "RHS — Propagating using suckers",
+       "url": "https://www.rhs.org.uk/propagation/suckers",
+       "seccao": "How to propagate using suckers",
+       "consultado": "2026-12-22",
+       "sustenta": [
+        "texto"
+       ]
+      }
+     ],
+     "nota": "Campo presente sem registo documental suficiente; não considerar validado ou não aplicável por ausência de fonte. Revisão v153: instruções de utilização e ressalvas por espécie; meses e dificuldade anteriores mantidos.",
      "adaptacao_local": {
       "estado": "provisoria",
       "nota": "Sardoura: confirmação local pendente; não generalizar os parâmetros herdados."
@@ -64038,7 +64362,7 @@
    },
    "divisao": [
     {
-     "metodo": "Separe rebentos de raiz já enraizados",
+     "metodo": "No repouso, separe um rebento de raiz que tenha raízes próprias; replante logo. Evite material com sintomas de doença ou vindo de enxertia",
      "meses": [
       11,
       12,
@@ -64398,15 +64722,25 @@
     },
     "divisao": {
      "estado": "provisorio",
-     "data_revisao": "2026-12-18",
+     "data_revisao": "2026-12-22",
      "alcance": {
-      "verificado": [],
-      "por_rever": [
+      "verificado": [
        "texto"
-      ]
+      ],
+      "por_rever": []
      },
-     "fontes": [],
-     "nota": "Campo presente sem registo documental suficiente; não considerar validado ou não aplicável por ausência de fonte.",
+     "fontes": [
+      {
+       "titulo": "RHS — Propagating using suckers",
+       "url": "https://www.rhs.org.uk/propagation/suckers",
+       "seccao": "How to propagate using suckers",
+       "consultado": "2026-12-22",
+       "sustenta": [
+        "texto"
+       ]
+      }
+     ],
+     "nota": "Campo presente sem registo documental suficiente; não considerar validado ou não aplicável por ausência de fonte. Revisão v153: instruções de utilização e ressalvas por espécie; meses e dificuldade anteriores mantidos.",
      "adaptacao_local": {
       "estado": "provisoria",
       "nota": "Sardoura: confirmação local pendente; não generalizar os parâmetros herdados."
@@ -67334,7 +67668,7 @@
       6,
       7
      ],
-     "nota": "Use ramos maduros e duros no repouso; no início do verão, rebentos tenros em vaso aquecido por baixo. O sucesso varia com a variedade."
+     "nota": "Use ramos maduros e duros no repouso; no início do verão, corte rebentos tenros e enraíze em vaso aquecido por baixo, com humidade controlada. O sucesso varia com a variedade."
     },
     "enxertia": {
      "dificuldade": 2,
@@ -67428,7 +67762,7 @@
     },
     "propagacao.estacas": {
      "estado": "parcial",
-     "data_revisao": "2026-12-10",
+     "data_revisao": "2026-12-22",
      "alcance": {
       "verificado": [
        "tecnica",
@@ -67459,13 +67793,22 @@
         "tecnica",
         "texto"
        ]
+      },
+      {
+       "titulo": "RHS — Cuttings: softwood",
+       "url": "https://www.rhs.org.uk/propagation/softwood-cuttings",
+       "seccao": "Aftercare / taking cuttings",
+       "consultado": "2026-12-22",
+       "sustenta": [
+        "texto"
+       ]
       }
      ],
      "adaptacao_local": {
       "estado": "provisoria",
       "nota": "Meses orientativos; não validados por observação em Sardoura."
      },
-     "nota": "Junho–julho acrescentado para herbáceas. O ensaio de lenhosas é de porta-enxertos e ambiente controlado; não valida a dificuldade 2 de uma cultivar ornamental nem um protocolo doméstico."
+     "nota": "Junho–julho acrescentado para herbáceas. O ensaio de lenhosas é de porta-enxertos e ambiente controlado; não valida a dificuldade 2 de uma cultivar ornamental nem um protocolo doméstico. Revisão v153: instruções de utilização e ressalvas por espécie; meses e dificuldade anteriores mantidos."
     },
     "propagacao.enxertia": {
      "estado": "parcial",
@@ -68575,7 +68918,7 @@
       6,
       7
      ],
-     "nota": "Use ramos maduros e duros no inverno; no início do verão, corte rebentos tenros de planta-mãe identificada para conservar a variedade."
+     "nota": "No inverno, use ramos maduros e duros; no início do verão, corte pontas tenras e mantenha-as protegidas da desidratação."
     },
     "sementeira": {
      "dificuldade": 1,
@@ -68659,7 +69002,7 @@
    "revisao": {
     "propagacao.estacas": {
      "estado": "parcial",
-     "data_revisao": "2026-12-10",
+     "data_revisao": "2026-12-22",
      "alcance": {
       "verificado": [
        "tecnica",
@@ -68680,12 +69023,22 @@
         "tecnica",
         "texto"
        ]
+      },
+      {
+       "titulo": "RHS — Cuttings: softwood",
+       "url": "https://www.rhs.org.uk/propagation/softwood-cuttings",
+       "seccao": "Aftercare / taking cuttings",
+       "consultado": "2026-12-22",
+       "sustenta": [
+        "texto"
+       ]
       }
      ],
      "adaptacao_local": {
       "estado": "provisoria",
       "nota": "Meses orientativos; não validados por observação em Sardoura."
-     }
+     },
+     "nota": "Revisão v153: instruções de utilização e ressalvas por espécie; meses e dificuldade anteriores mantidos."
     },
     "propagacao.sementeira": {
      "estado": "parcial",

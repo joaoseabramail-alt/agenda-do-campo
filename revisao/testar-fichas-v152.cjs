@@ -5,9 +5,10 @@ const show=(commit,file)=>cp.execFileSync('git',['show',commit+':'+file],{encodi
 const raw=fs.readFileSync('plantas.json','utf8'),got=sha(raw);
 const orig=got===m.base_plant_sha256?raw:(process.env.AGENDA_V152_BASE?fs.readFileSync(process.env.AGENDA_V152_BASE,'utf8'):show('0e54391','plantas.json'));
 assert.equal(sha(orig),m.base_plant_sha256);assert.equal(m.base,'0e54391');assert.equal(m.cache,'agenda-v152');const out=make(orig);
+if(got!==m.base_plant_sha256&&got!==m.output_plant_sha256)assert.equal(sha(show('502c2c8','plantas.json')),m.output_plant_sha256,'OUTPUT publicado v152 incorreto');
 if(process.argv.includes('--aplicar')){assert.equal(got,m.base_plant_sha256);fs.writeFileSync('plantas.json',out);}
 if(process.argv.includes('--verificar'))assert.equal(got,m.output_plant_sha256);
-let sw;if(got===m.base_plant_sha256||got===m.output_plant_sha256)sw=fs.readFileSync('sw.js','utf8');else{const commit=process.env.AGENDA_V152_PUBLISHED;if(!commit)throw Error('Indique AGENDA_V152_PUBLISHED para validar cache histórica');sw=show(commit,'sw.js');}
+let sw=fs.readFileSync('sw.js','utf8');if(!/const C=[\"']agenda-v152[\"']/.test(sw))sw=show('502c2c8','sw.js');
 assert(/const C=["']agenda-v152["']/.test(sw),'Cache v152 não encontrada');
 const before=JSON.parse(orig),after=JSON.parse(out),index=new Map(before.plantas.map(p=>[p.id,p]));
 for(const p of after.plantas){const q=index.get(p.id);assert(q);const c=structuredClone(p);for(const ch of m.alteracoes.filter(c=>c.id===p.id)){let o=c;for(const k of ch.caminho.slice(0,-1))o=o[k];assert.deepEqual(o[ch.caminho.at(-1)],ch.depois);o[ch.caminho.at(-1)]=ch.antes;}assert.deepEqual(c,q,'Alteração inesperada '+p.id);}
