@@ -9,8 +9,10 @@ assert.equal(sha(base),m.base_plant_sha256);assert.equal(m.base,'2539d3f');asser
 const expected=make(base);assert.equal(sha(expected),m.output_plant_sha256);
 if(process.argv.includes('--aplicar')){assert.equal(got,m.base_plant_sha256,'Já aplicada');fs.writeFileSync('plantas.json',expected);}
 if(process.argv.includes('--verificar'))assert.equal(got,m.output_plant_sha256);
-let sw=fs.readFileSync('sw.js','utf8');if(!/const C=["']agenda-v154["']/.test(sw)){
- const published=process.env.AGENDA_V154_PUBLISHED;if(!published)throw Error('Cache v154 histórica requer AGENDA_V154_PUBLISHED');sw=show(published,'sw.js');}
+let sw;if(got===m.base_plant_sha256||got===m.output_plant_sha256){
+ // A árvore já pode pertencer à v155: não ler cache corrente como v154.
+ sw=got===m.output_plant_sha256&&/const C=["']agenda-v154["']/.test(fs.readFileSync('sw.js','utf8'))?fs.readFileSync('sw.js','utf8'):show('1e1059b','sw.js');
+}else sw=show('1e1059b','sw.js');
 assert(/const C=["']agenda-v154["']/.test(sw));
 const old=JSON.parse(base),next=JSON.parse(expected),before=new Map(old.plantas.map(p=>[p.id,p]));
 for(const p of next.plantas){const q=before.get(p.id);assert(q);const c=structuredClone(p);for(const ch of m.alteracoes.filter(c=>c.id===p.id).reverse()){let x=c;for(const k of ch.caminho.slice(0,-1))x=x[k];assert.deepEqual(x[ch.caminho.at(-1)],ch.depois);x[ch.caminho.at(-1)]=ch.antes;}assert.deepEqual(c,q,'Alteração não autorizada '+p.id);}

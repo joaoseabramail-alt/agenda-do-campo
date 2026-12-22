@@ -53,32 +53,36 @@ Base: `2539d3f` • cache: `agenda-v154` • espécies revistas: 13.
 ### Aveleira
 
 - **Antes:** Estacas de junho–julho sem protocolo confirmado para esta espécie. Para multiplicar a aveleira, prefira mergulhia ou rebentos enraizados.
-- **Depois:** Estacas de junho–julho sem protocolo confirmado para esta espécie. Para multiplicar a aveleira, prefira mergulhia ou rebentos enraizados.
+- **Depois:** Sem calendário recomendado de estacaria. Prefira os métodos de propagação indicados na ficha.
 - **Meses:** jun, jul → —
+- **Situação:** estacaria suspensa; a nota armazenada é a apresentada em «Depois», embora não exista mês de execução.
 - **Decisão:** A ficha específica RHS recomenda sementeira, mergulhia ou rebentos enraizados, mas não oferece protocolo de estacas.
 - **Corylus avellana**, secção *Propagation*: “Propagate by seed, layering or stooling or removing rooted suckers” — https://www.rhs.org.uk/plants/4511/corylus-avellana-f/details
 
 ### Freixo
 
 - **Antes:** Estacas de junho–agosto sem protocolo confirmado para este freixo. Para novas plantas, prefira sementeira; para variedade escolhida, enxertia.
-- **Depois:** Estacas de junho–agosto sem protocolo confirmado para este freixo. Para novas plantas, prefira sementeira; para variedade escolhida, enxertia.
+- **Depois:** Sem calendário recomendado de estacaria. Prefira os métodos de propagação indicados na ficha.
 - **Meses:** jun, jul, ago → —
+- **Situação:** estacaria suspensa; a nota armazenada é a apresentada em «Depois», embora não exista mês de execução.
 - **Decisão:** A ficha específica RHS de Fraxinus angustifolia identifica sementeira ou enxertia, não estacas.
 - **Fraxinus angustifolia**, secção *Propagation*: “Propagate by seed or grafting” — https://www.rhs.org.uk/plants/7300/fraxinus-angustifolia/details
 
 ### Pilriteiro
 
 - **Antes:** Estacas difíceis e sem época fiável nesta fonte. Para obter plantas, prefira sementes; para conservar uma variedade escolhida, enxertia.
-- **Depois:** Estacas difíceis e sem época fiável nesta fonte. Para obter plantas, prefira sementes; para conservar uma variedade escolhida, enxertia.
+- **Depois:** Sem calendário recomendado de estacaria. Prefira os métodos de propagação indicados na ficha.
 - **Meses:** jun, jul, ago → —
+- **Situação:** estacaria suspensa; a nota armazenada é a apresentada em «Depois», embora não exista mês de execução.
 - **Decisão:** A ficha RHS específica recomenda semente ou enxertia de inverno, sem protocolo de estacas para o verão.
 - **Crataegus monogyna**, secção *Propagation*: “Propagate by seed, or grafting in winter” — https://www.rhs.org.uk/plants/4775/crataegus-monogyna/details
 
 ### Tília
 
 - **Antes:** Estacas de verão sem protocolo confirmado para esta tília. Prefira sementeira ou rebentos de raiz com raízes próprias, no repouso.
-- **Depois:** Estacas de verão sem protocolo confirmado para esta tília. Prefira sementeira ou rebentos de raiz com raízes próprias, no repouso.
+- **Depois:** Sem calendário recomendado de estacaria. Prefira os métodos de propagação indicados na ficha.
 - **Meses:** jun, jul, ago → —
+- **Situação:** estacaria suspensa; a nota armazenada é a apresentada em «Depois», embora não exista mês de execução.
 - **Decisão:** A ficha específica RHS cita sementeira, borbulhia ou rebentos enraizados no inverno, não estacas de verão.
 - **Tilia platyphyllos**, secção *Propagation*: “Propagate by seed ... chip budding ... suckers in winter” — https://www.rhs.org.uk/plants/18239/tilia-platyphyllos/details
 
