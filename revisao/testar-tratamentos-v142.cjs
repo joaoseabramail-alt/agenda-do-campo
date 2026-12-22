@@ -38,5 +38,8 @@ for(let idx=0;idx<before.tratamentos.length;idx++){
 }
 assert.equal(m.alteracoes.length,15);assert.equal(after.tratamentos.reduce((a,g)=>a+g.intervencoes.length,0),146);
 assert.equal(sha(fs.readFileSync('plantas.json','utf8')),m.plant_sha256,'plantas.json alterado');
-const sw=fs.readFileSync('sw.js','utf8');if(!/const C=["']agenda-v142["']/.test(sw)){const commits=cp.execFileSync('git',['log','--all','--format=%H','--','sw.js'],{encoding:'utf8',maxBuffer:10000000}).trim().split('\n');assert(commits.some(c=>/const C=["']agenda-v142["']/.test(show(c,'sw.js'))),'Cache histórica v142 inválida');}
+// A BASE continua e24ddb4; a versão publicada é 1866b00.
+const pub=got===m.base_treat_sha256||got===m.output_treat_sha256?fs.readFileSync('sw.js','utf8'):show('1866b00','sw.js');
+assert(/const C=["']agenda-v142["']/.test(pub),'Cache publicada v142 inválida');
+if(got!==m.base_treat_sha256&&got!==m.output_treat_sha256)assert.equal(sha(show('1866b00','tratamentos.json')),m.output_treat_sha256,'OUTPUT publicado v142 incorreto');
 console.log('Teste v142 OK: 15 novas intervenções, cobertura integral de 9 grupos e 131 intervenções antigas preservadas.');

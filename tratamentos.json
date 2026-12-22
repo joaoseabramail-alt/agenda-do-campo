@@ -6539,6 +6539,43 @@
       },
       "nota": "Verificação da finalidade limitada à existência de usos; nenhum produto comercial, dose, intervalo ou programa de aplicações foi validado. Acrescenta março: o aviso regional de 12/03/2021 documenta lagartas já ativas. A monitorização #0 fica para a ronda B; em março mantém-se também o lembrete geral do grupo."
      }
+    },
+    {
+     "meses": [
+      10
+     ],
+     "tipo": "monitorizacao",
+     "texto": "Traça-do-buxo: abra a copa e procure lagartas, teias e folhas roídas. Retire manualmente focos pequenos com segurança.",
+     "revisao": {
+      "estado": "parcial",
+      "data_revisao": "2026-12-22",
+      "alcance": {
+       "verificado": [
+        "texto",
+        "tecnica"
+       ],
+       "por_rever": [
+        "meses"
+       ]
+      },
+      "fontes": [
+       {
+        "titulo": "RHS — Box tree caterpillar",
+        "url": "https://www.rhs.org.uk/biodiversity/box-tree-caterpillar",
+        "seccao": "Symptoms; Biology; Management",
+        "consultado": "2026-12-22",
+        "sustenta": [
+         "texto",
+         "tecnica"
+        ]
+       }
+      ],
+      "adaptacao_local": {
+       "estado": "provisoria",
+       "nota": "A fonte comprova sintomas e cuidados, não a ocorrência nem os meses em Sardoura."
+      },
+      "nota": "Monitorização por sintomas, sem diagnóstico automático. Meses conservados do calendário de vigiar."
+     }
     }
    ],
    "revisao": {
@@ -6690,6 +6727,106 @@
       },
       "nota": "Verificação da finalidade limitada à existência de usos; nenhum produto comercial, dose, intervalo ou programa de aplicações foi validado. Meses herdados mantidos como lembrete; não constituem uma janela exclusiva de risco."
      }
+    },
+    {
+     "meses": [
+      3,
+      7,
+      8,
+      9,
+      10
+     ],
+     "tipo": "monitorizacao",
+     "texto": "Oídio: procure pó branco nos rebentos. Ferrugem: pústulas alaranjadas sob as folhas. Mancha-negra: manchas escuras e queda de folhas. Recolha folhas caídas.",
+     "revisao": {
+      "estado": "parcial",
+      "data_revisao": "2026-12-22",
+      "alcance": {
+       "verificado": [
+        "texto",
+        "tecnica"
+       ],
+       "por_rever": [
+        "meses"
+       ]
+      },
+      "fontes": [
+       {
+        "titulo": "RHS — Rose powdery mildew",
+        "url": "https://www.rhs.org.uk/disease/rose-powdery-mildew",
+        "seccao": "Symptoms; Control",
+        "consultado": "2026-12-22",
+        "sustenta": [
+         "texto",
+         "tecnica"
+        ]
+       },
+       {
+        "titulo": "RHS — Rose rust",
+        "url": "https://www.rhs.org.uk/disease/rose-rust",
+        "seccao": "Symptoms; Control",
+        "consultado": "2026-12-22",
+        "sustenta": [
+         "texto",
+         "tecnica"
+        ]
+       },
+       {
+        "titulo": "RHS — Rose black spot",
+        "url": "https://www.rhs.org.uk/disease/rose-black-spot",
+        "seccao": "Symptoms; Control",
+        "consultado": "2026-12-22",
+        "sustenta": [
+         "texto",
+         "tecnica"
+        ]
+       }
+      ],
+      "adaptacao_local": {
+       "estado": "provisoria",
+       "nota": "A fonte comprova sintomas e cuidados, não a ocorrência nem os meses em Sardoura."
+      },
+      "nota": "Monitorização por sintomas, sem diagnóstico automático. Meses conservados do calendário de vigiar."
+     }
+    },
+    {
+     "meses": [
+      4,
+      5,
+      6
+     ],
+     "tipo": "monitorizacao",
+     "texto": "Ferrugem da roseira: procure pústulas alaranjadas no verso das folhas; recolha folhas caídas doentes.",
+     "revisao": {
+      "estado": "parcial",
+      "data_revisao": "2026-12-22",
+      "alcance": {
+       "verificado": [
+        "texto",
+        "tecnica"
+       ],
+       "por_rever": [
+        "meses"
+       ]
+      },
+      "fontes": [
+       {
+        "titulo": "RHS — Rose rust",
+        "url": "https://www.rhs.org.uk/disease/rose-rust",
+        "seccao": "Symptoms; Control",
+        "consultado": "2026-12-22",
+        "sustenta": [
+         "texto",
+         "tecnica"
+        ]
+       }
+      ],
+      "adaptacao_local": {
+       "estado": "provisoria",
+       "nota": "A fonte comprova sintomas e cuidados, não a ocorrência nem os meses em Sardoura."
+      },
+      "nota": "Monitorização por sintomas, sem diagnóstico automático. Meses conservados do calendário de vigiar."
+     }
     }
    ],
    "revisao": {
@@ -6826,6 +6963,96 @@
        "nota": "Calendário indicativo, sem validação na parcela em Sardoura."
       }
      }
+    },
+    {
+     "meses": [
+      3,
+      4,
+      7,
+      8,
+      9,
+      10
+     ],
+     "tipo": "monitorizacao",
+     "texto": "Cochonilha: veja escamas e massas brancas no verso das folhas. Clorose: se amarelecerem com nervuras verdes, confirme pH, drenagem e rega antes de corrigir.",
+     "revisao": {
+      "estado": "parcial",
+      "data_revisao": "2026-12-22",
+      "alcance": {
+       "verificado": [
+        "texto",
+        "tecnica"
+       ],
+       "por_rever": [
+        "meses"
+       ]
+      },
+      "fontes": [
+       {
+        "titulo": "RHS — Cushion scale",
+        "url": "https://www.rhs.org.uk/biodiversity/cushion-scale",
+        "seccao": "Symptoms; Management",
+        "consultado": "2026-12-22",
+        "sustenta": [
+         "texto",
+         "tecnica"
+        ]
+       },
+       {
+        "titulo": "RHS — Chlorosis",
+        "url": "https://www.rhs.org.uk/problems/chlorosis",
+        "seccao": "Symptoms; Causes; Control",
+        "consultado": "2026-12-22",
+        "sustenta": [
+         "texto",
+         "tecnica"
+        ]
+       }
+      ],
+      "adaptacao_local": {
+       "estado": "provisoria",
+       "nota": "A fonte comprova sintomas e cuidados, não a ocorrência nem os meses em Sardoura."
+      },
+      "nota": "Monitorização por sintomas, sem diagnóstico automático. Meses conservados do calendário de vigiar."
+     }
+    },
+    {
+     "meses": [
+      5,
+      6
+     ],
+     "tipo": "monitorizacao",
+     "texto": "Clorose: amarelecimento entre nervuras verdes; consulte também a indicação cultural sobre pH, rega e drenagem.",
+     "revisao": {
+      "estado": "parcial",
+      "data_revisao": "2026-12-22",
+      "alcance": {
+       "verificado": [
+        "texto",
+        "tecnica"
+       ],
+       "por_rever": [
+        "meses"
+       ]
+      },
+      "fontes": [
+       {
+        "titulo": "RHS — Chlorosis",
+        "url": "https://www.rhs.org.uk/problems/chlorosis",
+        "seccao": "Symptoms; Causes; Control",
+        "consultado": "2026-12-22",
+        "sustenta": [
+         "texto",
+         "tecnica"
+        ]
+       }
+      ],
+      "adaptacao_local": {
+       "estado": "provisoria",
+       "nota": "A fonte comprova sintomas e cuidados, não a ocorrência nem os meses em Sardoura."
+      },
+      "nota": "Monitorização por sintomas, sem diagnóstico automático. Meses conservados do calendário de vigiar."
+     }
     }
    ],
    "revisao": {
@@ -6914,6 +7141,96 @@
        "nota": "Calendário indicativo, sem validação na parcela em Sardoura."
       }
      }
+    },
+    {
+     "meses": [
+      3,
+      6,
+      7,
+      8,
+      9,
+      10
+     ],
+     "tipo": "monitorizacao",
+     "texto": "Psila: folhas novas com bordos grossos, curvados e amarelados. Cochonilha: veja escamas em folhas e ramos. Poucos insetos podem ser tolerados; favoreça auxiliares.",
+     "revisao": {
+      "estado": "parcial",
+      "data_revisao": "2026-12-22",
+      "alcance": {
+       "verificado": [
+        "texto",
+        "tecnica"
+       ],
+       "por_rever": [
+        "meses"
+       ]
+      },
+      "fontes": [
+       {
+        "titulo": "RHS — Bay sucker",
+        "url": "https://www.rhs.org.uk/biodiversity/bay-sucker",
+        "seccao": "Symptoms; Management",
+        "consultado": "2026-12-22",
+        "sustenta": [
+         "texto",
+         "tecnica"
+        ]
+       },
+       {
+        "titulo": "RHS — Bay tree: growing guide",
+        "url": "https://www.rhs.org.uk/plants/bay-tree/growing-guide",
+        "seccao": "Common problems: bay suckers and scale insects",
+        "consultado": "2026-12-22",
+        "sustenta": [
+         "texto",
+         "tecnica"
+        ]
+       }
+      ],
+      "adaptacao_local": {
+       "estado": "provisoria",
+       "nota": "A fonte comprova sintomas e cuidados, não a ocorrência nem os meses em Sardoura."
+      },
+      "nota": "Monitorização por sintomas, sem diagnóstico automático. Meses conservados do calendário de vigiar."
+     }
+    },
+    {
+     "meses": [
+      4,
+      5
+     ],
+     "tipo": "monitorizacao",
+     "texto": "Cochonilha: procure escamas nas folhas e ramos e vigie a evolução; conserve os insetos auxiliares.",
+     "revisao": {
+      "estado": "parcial",
+      "data_revisao": "2026-12-22",
+      "alcance": {
+       "verificado": [
+        "texto",
+        "tecnica"
+       ],
+       "por_rever": [
+        "meses"
+       ]
+      },
+      "fontes": [
+       {
+        "titulo": "RHS — Bay tree: growing guide",
+        "url": "https://www.rhs.org.uk/plants/bay-tree/growing-guide",
+        "seccao": "Common problems: bay suckers and scale insects",
+        "consultado": "2026-12-22",
+        "sustenta": [
+         "texto",
+         "tecnica"
+        ]
+       }
+      ],
+      "adaptacao_local": {
+       "estado": "provisoria",
+       "nota": "A fonte comprova sintomas e cuidados, não a ocorrência nem os meses em Sardoura."
+      },
+      "nota": "Monitorização por sintomas, sem diagnóstico automático. Meses conservados do calendário de vigiar."
+     }
     }
    ],
    "revisao": {
@@ -7001,6 +7318,115 @@
        "estado": "provisoria",
        "nota": "Calendário indicativo, sem validação na parcela em Sardoura."
       }
+     }
+    },
+    {
+     "meses": [
+      3,
+      4,
+      5,
+      7,
+      8,
+      9
+     ],
+     "tipo": "monitorizacao",
+     "texto": "Processionária-do-carvalho: lagartas/ninhos podem ter pelos urticantes. Não toque; afaste crianças e animais e chame ajuda especializada. Oídio: veja pó branco nas folhas.",
+     "revisao": {
+      "estado": "parcial",
+      "data_revisao": "2026-12-22",
+      "alcance": {
+       "verificado": [
+        "texto",
+        "tecnica"
+       ],
+       "por_rever": [
+        "meses"
+       ]
+      },
+      "fontes": [
+       {
+        "titulo": "EPPO — Thaumetopoea processionea: Datasheet",
+        "url": "https://gd.eppo.int/taxon/THAUPR/datasheet",
+        "seccao": "Biology; Host plants; Symptoms",
+        "consultado": "2026-12-22",
+        "sustenta": [
+         "texto",
+         "tecnica"
+        ]
+       },
+       {
+        "titulo": "Forest Research — Oak processionary moth (Thaumetopoea processionea)",
+        "url": "https://www.forestresearch.gov.uk/tools-and-resources/pests-and-diseases/database/oak-processionary-moth-thaumetopoea-processionea",
+        "seccao": "Symptoms; Health risks; Identification",
+        "consultado": "2026-12-22",
+        "sustenta": [
+         "texto",
+         "tecnica"
+        ]
+       },
+       {
+        "titulo": "RHS — Powdery mildews",
+        "url": "https://www.rhs.org.uk/disease/powdery-mildews",
+        "seccao": "Symptoms; Non-chemical control",
+        "consultado": "2026-12-22",
+        "sustenta": [
+         "texto",
+         "tecnica"
+        ]
+       }
+      ],
+      "adaptacao_local": {
+       "estado": "provisoria",
+       "nota": "A fonte comprova sintomas e cuidados, não a ocorrência nem os meses em Sardoura."
+      },
+      "nota": "Monitorização por sintomas, sem diagnóstico automático. Meses conservados do calendário de vigiar."
+     }
+    },
+    {
+     "meses": [
+      6
+     ],
+     "tipo": "monitorizacao",
+     "texto": "Processionária-do-carvalho: cuidado com ninhos e lagartas de pelos urticantes; não toque e afaste crianças e animais. Peça ajuda especializada.",
+     "revisao": {
+      "estado": "parcial",
+      "data_revisao": "2026-12-22",
+      "alcance": {
+       "verificado": [
+        "texto",
+        "tecnica"
+       ],
+       "por_rever": [
+        "meses"
+       ]
+      },
+      "fontes": [
+       {
+        "titulo": "EPPO — Thaumetopoea processionea: Datasheet",
+        "url": "https://gd.eppo.int/taxon/THAUPR/datasheet",
+        "seccao": "Biology; Host plants; Symptoms",
+        "consultado": "2026-12-22",
+        "sustenta": [
+         "texto",
+         "tecnica"
+        ]
+       },
+       {
+        "titulo": "Forest Research — Oak processionary moth (Thaumetopoea processionea)",
+        "url": "https://www.forestresearch.gov.uk/tools-and-resources/pests-and-diseases/database/oak-processionary-moth-thaumetopoea-processionea",
+        "seccao": "Symptoms; Health risks; Identification",
+        "consultado": "2026-12-22",
+        "sustenta": [
+         "texto",
+         "tecnica"
+        ]
+       }
+      ],
+      "adaptacao_local": {
+       "estado": "provisoria",
+       "nota": "A fonte comprova sintomas e cuidados, não a ocorrência nem os meses em Sardoura."
+      },
+      "nota": "Monitorização por sintomas, sem diagnóstico automático. Meses conservados do calendário de vigiar."
      }
     }
    ],
@@ -7296,7 +7722,7 @@
       11
      ],
      "tipo": "monitorizacao",
-     "texto": "Processionária: observe ninhos e lagartas à distância; os pelos são urticantes. Não toque nem tente remover; afaste crianças e animais e recorra a assistência especializada. A descida não é indicada para estes meses.",
+     "texto": "Processionária: observe ninhos e lagartas à distância; os pelos são urticantes. Não toque nem tente remover; afaste crianças e animais e recorra a assistência especializada.",
      "revisao": {
       "estado": "parcial",
       "data_revisao": "2026-12-22",
@@ -7710,6 +8136,59 @@
        "nota": "Meses indicativos, sem validação na parcela em Sardoura."
       }
      }
+    },
+    {
+     "meses": [
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+     ],
+     "tipo": "monitorizacao",
+     "texto": "Antracnose: procure manchas junto às nervuras, folhas a cair e ramos secos após tempo húmido. Tigre-do-plátano: veja pontilhado claro e insetos no verso. Evite transportar folhas doentes.",
+     "revisao": {
+      "estado": "parcial",
+      "data_revisao": "2026-12-22",
+      "alcance": {
+       "verificado": [
+        "texto",
+        "tecnica"
+       ],
+       "por_rever": [
+        "meses"
+       ]
+      },
+      "fontes": [
+       {
+        "titulo": "RHS — Plane anthracnose",
+        "url": "https://www.rhs.org.uk/disease/plane-anthracnose",
+        "seccao": "Symptoms; Non-chemical control",
+        "consultado": "2026-12-22",
+        "sustenta": [
+         "texto",
+         "tecnica"
+        ]
+       },
+       {
+        "titulo": "University of Minnesota Extension — Lace bugs",
+        "url": "https://extension.umn.edu/garden-and-home/yard-and-garden/yard-and-garden-insects/lace-bugs",
+        "seccao": "How to identify lace bugs; Damage; Management",
+        "consultado": "2026-12-22",
+        "sustenta": [
+         "texto",
+         "tecnica"
+        ]
+       }
+      ],
+      "adaptacao_local": {
+       "estado": "provisoria",
+       "nota": "A fonte comprova sintomas e cuidados, não a ocorrência nem os meses em Sardoura."
+      },
+      "nota": "Monitorização por sintomas, sem diagnóstico automático. Meses conservados do calendário de vigiar."
+     }
     }
    ],
    "revisao": {
@@ -7806,6 +8285,143 @@
        "estado": "provisoria",
        "nota": "Calendário indicativo, sem validação na parcela em Sardoura."
       }
+     }
+    },
+    {
+     "meses": [
+      4,
+      5
+     ],
+     "tipo": "monitorizacao",
+     "texto": "Oídio: procure pó branco nas folhas e rebentos, sobretudo com vegetação densa; favoreça arejamento.",
+     "revisao": {
+      "estado": "parcial",
+      "data_revisao": "2026-12-22",
+      "alcance": {
+       "verificado": [
+        "texto",
+        "tecnica"
+       ],
+       "por_rever": [
+        "meses"
+       ]
+      },
+      "fontes": [
+       {
+        "titulo": "RHS — Hydrangea paniculata",
+        "url": "https://www.rhs.org.uk/plants/8944/hydrangea-paniculata/details",
+        "seccao": "Pests; Diseases",
+        "consultado": "2026-12-22",
+        "sustenta": [
+         "texto",
+         "tecnica"
+        ]
+       },
+       {
+        "titulo": "UC IPM — Powdery Mildew on Ornamentals",
+        "url": "https://ipm.ucanr.edu/home-and-landscape/powdery-mildew-on-ornamentals/",
+        "seccao": "Identification and damage; Management",
+        "consultado": "2026-12-22",
+        "sustenta": [
+         "texto",
+         "tecnica"
+        ]
+       }
+      ],
+      "adaptacao_local": {
+       "estado": "provisoria",
+       "nota": "A fonte comprova sintomas e cuidados, não a ocorrência nem os meses em Sardoura."
+      },
+      "nota": "Monitorização por sintomas, sem diagnóstico automático. Meses conservados do calendário de vigiar."
+     }
+    },
+    {
+     "meses": [
+      6,
+      7,
+      8,
+      9,
+      10
+     ],
+     "tipo": "monitorizacao",
+     "texto": "Clorose: folhas amarelas com nervuras verdes; verifique solo e rega. Oídio: pó branco em folhas e rebentos; favoreça arejamento sem molhar desnecessariamente a copa.",
+     "revisao": {
+      "estado": "parcial",
+      "data_revisao": "2026-12-22",
+      "alcance": {
+       "verificado": [
+        "texto",
+        "tecnica"
+       ],
+       "por_rever": [
+        "meses"
+       ]
+      },
+      "fontes": [
+       {
+        "titulo": "RHS — Chlorosis",
+        "url": "https://www.rhs.org.uk/problems/chlorosis",
+        "seccao": "Symptoms; Causes; Control",
+        "consultado": "2026-12-22",
+        "sustenta": [
+         "texto",
+         "tecnica"
+        ]
+       },
+       {
+        "titulo": "UC IPM — Powdery Mildew on Ornamentals",
+        "url": "https://ipm.ucanr.edu/home-and-landscape/powdery-mildew-on-ornamentals/",
+        "seccao": "Identification and damage; Management",
+        "consultado": "2026-12-22",
+        "sustenta": [
+         "texto",
+         "tecnica"
+        ]
+       }
+      ],
+      "adaptacao_local": {
+       "estado": "provisoria",
+       "nota": "A fonte comprova sintomas e cuidados, não a ocorrência nem os meses em Sardoura."
+      },
+      "nota": "Monitorização por sintomas, sem diagnóstico automático. Meses conservados do calendário de vigiar."
+     }
+    },
+    {
+     "meses": [
+      4,
+      5
+     ],
+     "tipo": "monitorizacao",
+     "texto": "Clorose: se as folhas novas amarelecerem entre nervuras, confirme o pH e a drenagem; consulte a indicação cultural do mês.",
+     "revisao": {
+      "estado": "parcial",
+      "data_revisao": "2026-12-22",
+      "alcance": {
+       "verificado": [
+        "texto",
+        "tecnica"
+       ],
+       "por_rever": [
+        "meses"
+       ]
+      },
+      "fontes": [
+       {
+        "titulo": "RHS — Chlorosis",
+        "url": "https://www.rhs.org.uk/problems/chlorosis",
+        "seccao": "Symptoms; Causes; Control",
+        "consultado": "2026-12-22",
+        "sustenta": [
+         "texto",
+         "tecnica"
+        ]
+       }
+      ],
+      "adaptacao_local": {
+       "estado": "provisoria",
+       "nota": "A fonte comprova sintomas e cuidados, não a ocorrência nem os meses em Sardoura."
+      },
+      "nota": "Monitorização por sintomas, sem diagnóstico automático. Meses conservados do calendário de vigiar."
      }
     }
    ],
@@ -7918,6 +8534,103 @@
       },
       "nota": "Verificação da finalidade limitada à existência de usos; nenhum produto comercial, dose, intervalo ou programa de aplicações foi validado. Meses herdados mantidos como lembrete; não constituem uma janela exclusiva de risco."
      }
+    },
+    {
+     "meses": [
+      5,
+      8,
+      9
+     ],
+     "tipo": "monitorizacao",
+     "texto": "Oídio: procure pó branco em folhas novas. Afídeos: veja colónias nos rebentos e no verso das folhas; favoreça auxiliares e o arejamento.",
+     "revisao": {
+      "estado": "parcial",
+      "data_revisao": "2026-12-22",
+      "alcance": {
+       "verificado": [
+        "texto",
+        "tecnica"
+       ],
+       "por_rever": [
+        "meses"
+       ]
+      },
+      "fontes": [
+       {
+        "titulo": "UC Master Gardeners Sonoma — Lagerstroemia (Crape Myrtle)",
+        "url": "https://ucanr.edu/site/mg-sonoma/lagerstroemia-crape-myrtle",
+        "seccao": "Common problems",
+        "consultado": "2026-12-22",
+        "sustenta": [
+         "texto",
+         "tecnica"
+        ]
+       },
+       {
+        "titulo": "UC IPM — Powdery Mildew on Ornamentals",
+        "url": "https://ipm.ucanr.edu/home-and-landscape/powdery-mildew-on-ornamentals/",
+        "seccao": "Identification and damage; Management",
+        "consultado": "2026-12-22",
+        "sustenta": [
+         "texto",
+         "tecnica"
+        ]
+       },
+       {
+        "titulo": "RHS — Aphids",
+        "url": "https://www.rhs.org.uk/biodiversity/aphids",
+        "seccao": "Symptoms; Management",
+        "consultado": "2026-12-22",
+        "sustenta": [
+         "texto",
+         "tecnica"
+        ]
+       }
+      ],
+      "adaptacao_local": {
+       "estado": "provisoria",
+       "nota": "A fonte comprova sintomas e cuidados, não a ocorrência nem os meses em Sardoura."
+      },
+      "nota": "Monitorização por sintomas, sem diagnóstico automático. Meses conservados do calendário de vigiar."
+     }
+    },
+    {
+     "meses": [
+      6,
+      7
+     ],
+     "tipo": "monitorizacao",
+     "texto": "Afídeos: procure colónias nos rebentos novos e verso das folhas; preserve joaninhas e outros auxiliares.",
+     "revisao": {
+      "estado": "parcial",
+      "data_revisao": "2026-12-22",
+      "alcance": {
+       "verificado": [
+        "texto",
+        "tecnica"
+       ],
+       "por_rever": [
+        "meses"
+       ]
+      },
+      "fontes": [
+       {
+        "titulo": "RHS — Aphids",
+        "url": "https://www.rhs.org.uk/biodiversity/aphids",
+        "seccao": "Symptoms; Management",
+        "consultado": "2026-12-22",
+        "sustenta": [
+         "texto",
+         "tecnica"
+        ]
+       }
+      ],
+      "adaptacao_local": {
+       "estado": "provisoria",
+       "nota": "A fonte comprova sintomas e cuidados, não a ocorrência nem os meses em Sardoura."
+      },
+      "nota": "Monitorização por sintomas, sem diagnóstico automático. Meses conservados do calendário de vigiar."
+     }
     }
    ],
    "revisao": {
@@ -8016,6 +8729,116 @@
        "nota": "Calendário indicativo, sem validação na parcela em Sardoura."
       }
      }
+    },
+    {
+     "meses": [
+      3,
+      7,
+      8,
+      9,
+      10
+     ],
+     "tipo": "monitorizacao",
+     "texto": "Planta muito tóxica: use luvas. Afídeos: procure colónias amarelas nos rebentos. Cochonilha: veja escamas claras nas folhas e caules; não mexa em focos sem proteção.",
+     "revisao": {
+      "estado": "parcial",
+      "data_revisao": "2026-12-22",
+      "alcance": {
+       "verificado": [
+        "texto",
+        "tecnica"
+       ],
+       "por_rever": [
+        "meses"
+       ]
+      },
+      "fontes": [
+       {
+        "titulo": "RHS — Oleander scale",
+        "url": "https://www.rhs.org.uk/biodiversity/oleander-scale",
+        "seccao": "Symptoms; Management",
+        "consultado": "2026-12-22",
+        "sustenta": [
+         "texto",
+         "tecnica"
+        ]
+       },
+       {
+        "titulo": "RHS — Nerium oleander",
+        "url": "https://www.rhs.org.uk/plants/98456/nerium-oleander-l/details",
+        "seccao": "Toxicity; Pests",
+        "consultado": "2026-12-22",
+        "sustenta": [
+         "texto",
+         "tecnica"
+        ]
+       },
+       {
+        "titulo": "RHS — Aphids",
+        "url": "https://www.rhs.org.uk/biodiversity/aphids",
+        "seccao": "Symptoms; Management",
+        "consultado": "2026-12-22",
+        "sustenta": [
+         "texto",
+         "tecnica"
+        ]
+       }
+      ],
+      "adaptacao_local": {
+       "estado": "provisoria",
+       "nota": "A fonte comprova sintomas e cuidados, não a ocorrência nem os meses em Sardoura."
+      },
+      "nota": "Monitorização por sintomas, sem diagnóstico automático. Meses conservados do calendário de vigiar."
+     }
+    },
+    {
+     "meses": [
+      4,
+      5,
+      6
+     ],
+     "tipo": "monitorizacao",
+     "texto": "Planta tóxica: use luvas. Cochonilha: procure escamas nas folhas e caules e evite tocar sem proteção.",
+     "revisao": {
+      "estado": "parcial",
+      "data_revisao": "2026-12-22",
+      "alcance": {
+       "verificado": [
+        "texto",
+        "tecnica"
+       ],
+       "por_rever": [
+        "meses"
+       ]
+      },
+      "fontes": [
+       {
+        "titulo": "RHS — Oleander scale",
+        "url": "https://www.rhs.org.uk/biodiversity/oleander-scale",
+        "seccao": "Symptoms; Management",
+        "consultado": "2026-12-22",
+        "sustenta": [
+         "texto",
+         "tecnica"
+        ]
+       },
+       {
+        "titulo": "RHS — Nerium oleander",
+        "url": "https://www.rhs.org.uk/plants/98456/nerium-oleander-l/details",
+        "seccao": "Toxicity; Pests",
+        "consultado": "2026-12-22",
+        "sustenta": [
+         "texto",
+         "tecnica"
+        ]
+       }
+      ],
+      "adaptacao_local": {
+       "estado": "provisoria",
+       "nota": "A fonte comprova sintomas e cuidados, não a ocorrência nem os meses em Sardoura."
+      },
+      "nota": "Monitorização por sintomas, sem diagnóstico automático. Meses conservados do calendário de vigiar."
+     }
     }
    ],
    "revisao": {
@@ -8102,6 +8925,95 @@
        "estado": "provisoria",
        "nota": "Meses indicativos, sem validação na parcela em Sardoura."
       }
+     }
+    },
+    {
+     "meses": [
+      4,
+      5,
+      6,
+      9,
+      10
+     ],
+     "tipo": "monitorizacao",
+     "texto": "Ácaros: procure pontilhado claro e pequenos insetos no verso das folhas, sobretudo em calor seco. Cochonilha: veja escamas em folhas e ramos; preserve auxiliares.",
+     "revisao": {
+      "estado": "provisorio",
+      "data_revisao": "2026-12-22",
+      "alcance": {
+       "verificado": [
+        "texto",
+        "tecnica"
+       ],
+       "por_rever": [
+        "meses"
+       ]
+      },
+      "fontes": [
+       {
+        "titulo": "NParks — Tibouchina urvilleana",
+        "url": "https://www.nparks.gov.sg/florafaunaweb/flora/2/5/2513",
+        "seccao": "Plant care and pests",
+        "consultado": "2026-12-22",
+        "sustenta": [
+         "texto",
+         "tecnica"
+        ]
+       },
+       {
+        "titulo": "UC IPM — Spider Mites",
+        "url": "https://ipm.ucanr.edu/home-and-landscape/spider-mites/",
+        "seccao": "Identification; Management",
+        "consultado": "2026-12-22",
+        "sustenta": [
+         "texto",
+         "tecnica"
+        ]
+       }
+      ],
+      "adaptacao_local": {
+       "estado": "provisoria",
+       "nota": "Fontes do género/espécie para os inimigos; sem confirmação de pressão nem meses locais."
+      },
+      "nota": "Monitorização por sintomas, sem diagnóstico automático. Meses conservados do calendário de vigiar."
+     }
+    },
+    {
+     "meses": [
+      7,
+      8
+     ],
+     "tipo": "monitorizacao",
+     "texto": "Cochonilha: procure escamas aderentes em folhas e caules; diferencie de outros insetos antes de atuar.",
+     "revisao": {
+      "estado": "provisorio",
+      "data_revisao": "2026-12-22",
+      "alcance": {
+       "verificado": [
+        "texto",
+        "tecnica"
+       ],
+       "por_rever": [
+        "meses"
+       ]
+      },
+      "fontes": [
+       {
+        "titulo": "NParks — Tibouchina urvilleana",
+        "url": "https://www.nparks.gov.sg/florafaunaweb/flora/2/5/2513",
+        "seccao": "Plant care and pests",
+        "consultado": "2026-12-22",
+        "sustenta": [
+         "texto",
+         "tecnica"
+        ]
+       }
+      ],
+      "adaptacao_local": {
+       "estado": "provisoria",
+       "nota": "A fonte comprova sintomas e cuidados, não a ocorrência nem os meses em Sardoura."
+      },
+      "nota": "Monitorização por sintomas, sem diagnóstico automático. Meses conservados do calendário de vigiar."
      }
     }
    ],
@@ -8192,6 +9104,46 @@
        "estado": "provisoria",
        "nota": "Calendário indicativo, sem validação na parcela em Sardoura."
       }
+     }
+    },
+    {
+     "meses": [
+      4,
+      5,
+      10,
+      11
+     ],
+     "tipo": "monitorizacao",
+     "texto": "Borboleta-do-gerânio: examine botões, flores e caules; procure furos e galerias de lagartas. Retire e elimine partes infestadas, sem as compostar.",
+     "revisao": {
+      "estado": "parcial",
+      "data_revisao": "2026-12-22",
+      "alcance": {
+       "verificado": [
+        "texto",
+        "tecnica"
+       ],
+       "por_rever": [
+        "meses"
+       ]
+      },
+      "fontes": [
+       {
+        "titulo": "DRAP Algarve — Ficha de Divulgação n.º 14/2013: Borboleta-da-sardinheira",
+        "url": "https://drapalgarve.gov.pt/images/pdf/Fitossanidade/avisos_agricolas/ORNAM_FD_EAA_14marsalli.pdf",
+        "seccao": "p. 2, Bioecologia; Sintomas",
+        "consultado": "2026-12-22",
+        "sustenta": [
+         "texto",
+         "tecnica"
+        ]
+       }
+      ],
+      "adaptacao_local": {
+       "estado": "provisoria",
+       "nota": "A fonte comprova sintomas e cuidados, não a ocorrência nem os meses em Sardoura."
+      },
+      "nota": "Monitorização por sintomas, sem diagnóstico automático. Meses conservados do calendário de vigiar."
      }
     }
    ],
