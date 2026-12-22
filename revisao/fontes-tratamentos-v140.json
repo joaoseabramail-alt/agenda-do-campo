@@ -1,0 +1,813 @@
+{
+  "versao": "v140",
+  "base": "6668493",
+  "cache": "agenda-v140",
+  "base_treat_sha256": "50cb42d0ecf6d82efefef89ef626a02fa7791ed6f8793b6ccd9399d48f928c0b",
+  "plant_sha256": "408713d0e0bf33829d1878d6fb2507fbf2f2e99cff2977f6608a7ad17a9df686",
+  "grupos": [
+    {
+      "grupo": "Macieira e pereira",
+      "indice": 0,
+      "nova": {
+        "meses": [
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9
+        ],
+        "tipo": "monitorizacao",
+        "texto": "Pedrado: examine folhas após chuva. Bichado: procure furos nos frutos e verifique armadilhas. Fogo bacteriano: flores escurecidas ou rebentos em gancho são suspeitos; não corte nem mova material suspeito sem orientação; contacte a DGAV.",
+        "revisao": {
+          "estado": "parcial",
+          "data_revisao": "2026-12-22",
+          "alcance": {
+            "verificado": [
+              "texto",
+              "tecnica"
+            ],
+            "por_rever": [
+              "meses"
+            ]
+          },
+          "fontes": [
+            {
+              "titulo": "DGAV — Fogo bacteriano: o que é, como se propaga e o que pode fazer para travá-lo",
+              "url": "https://www.dgav.pt/destaques/noticias/fogo-bacteriano-o-que-e-como-se-propaga-e-o-que-pode-fazer-para-trava-lo/",
+              "seccao": "O que fazer em caso de suspeita? — comunicação e restrição de movimentações",
+              "consultado": "2026-12-22",
+              "sustenta": [
+                "texto",
+                "tecnica"
+              ]
+            },
+            {
+              "titulo": "RHS — Apple scab and pear scab",
+              "url": "https://www.rhs.org.uk/disease/apple-and-pear-scab",
+              "seccao": "Symptoms; Control",
+              "consultado": "2026-12-22",
+              "sustenta": [
+                "texto",
+                "tecnica"
+              ]
+            },
+            {
+              "titulo": "RHS — Codling moth",
+              "url": "https://www.rhs.org.uk/biodiversity/codling-moth",
+              "seccao": "Symptoms; Management — pheromone traps",
+              "consultado": "2026-12-22",
+              "sustenta": [
+                "texto",
+                "tecnica"
+              ]
+            }
+          ],
+          "adaptacao_local": {
+            "estado": "provisoria",
+            "nota": "Meses herdados de vigiar, não comprovados por esta fonte para cada parcela de Sardoura."
+          },
+          "nota": "Intervenção complementar para impedir que problemas listados em vigiar desapareçam da interface quando já há outras monitorizações. Não comprova meses nem diagnósticos."
+        }
+      }
+    },
+    {
+      "grupo": "Pessegueiro e nectarina",
+      "indice": 1,
+      "nova": {
+        "meses": [
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "tipo": "monitorizacao",
+        "texto": "Lepra: procure folhas inchadas e enroladas na rebentação. Moniliose: vigie flores e ramos secos e frutos com podridão castanha; retire frutos caídos e mumificados sem espalhar restos doentes.",
+        "revisao": {
+          "estado": "parcial",
+          "data_revisao": "2026-12-22",
+          "alcance": {
+            "verificado": [
+              "texto",
+              "tecnica"
+            ],
+            "por_rever": [
+              "meses"
+            ]
+          },
+          "fontes": [
+            {
+              "titulo": "RHS — Top 10 garden diseases of 2022",
+              "url": "https://www.rhs.org.uk/science/2022-diseases",
+              "seccao": "Brown rot of fruit and peach leaf curl",
+              "consultado": "2026-12-22",
+              "sustenta": [
+                "texto",
+                "tecnica"
+              ]
+            },
+            {
+              "titulo": "RHS — Peach leaf curl",
+              "url": "https://www.rhs.org.uk/disease/peach-leaf-curl",
+              "seccao": "Quick facts; Symptoms; Control",
+              "consultado": "2026-12-22",
+              "sustenta": [
+                "texto",
+                "tecnica"
+              ]
+            }
+          ],
+          "adaptacao_local": {
+            "estado": "provisoria",
+            "nota": "Meses herdados de vigiar, não comprovados por esta fonte para cada parcela de Sardoura."
+          },
+          "nota": "Intervenção complementar para impedir que problemas listados em vigiar desapareçam da interface quando já há outras monitorizações. Não comprova meses nem diagnósticos."
+        }
+      }
+    },
+    {
+      "grupo": "Cerejeira",
+      "indice": 3,
+      "nova": {
+        "meses": [
+          3,
+          4,
+          5,
+          6,
+          7
+        ],
+        "tipo": "monitorizacao",
+        "texto": "Mosca-da-cereja: verifique frutos e armadilhas na frutificação. Cancro bacteriano: vigie raminhos que secam e feridas na casca, sobretudo após frio e chuva; evite ferimentos e registe os ramos suspeitos.",
+        "revisao": {
+          "estado": "parcial",
+          "data_revisao": "2026-12-22",
+          "alcance": {
+            "verificado": [
+              "texto",
+              "tecnica"
+            ],
+            "por_rever": [
+              "meses"
+            ]
+          },
+          "fontes": [
+            {
+              "titulo": "CCDR-Norte — Circular n.º 18/2024, Entre Douro e Minho (13 de dezembro)",
+              "url": "https://agricultura.ccdr-n.pt/component/phocadownload/category/73-avisos-agricolas?download=800%3Acirc-18-2024-entre-douro-e-minho-13-dez-2024",
+              "seccao": "p. 8 — Prunóideas: cancro bacteriano",
+              "consultado": "2026-12-22",
+              "sustenta": [
+                "texto",
+                "tecnica"
+              ]
+            },
+            {
+              "titulo": "RHS — Bacterial canker",
+              "url": "https://www.rhs.org.uk/disease/bacterial-canker",
+              "seccao": "Symptoms; Control",
+              "consultado": "2026-12-22",
+              "sustenta": [
+                "texto",
+                "tecnica"
+              ]
+            }
+          ],
+          "adaptacao_local": {
+            "estado": "provisoria",
+            "nota": "Meses herdados de vigiar, não comprovados por esta fonte para cada parcela de Sardoura."
+          },
+          "nota": "Intervenção complementar para impedir que problemas listados em vigiar desapareçam da interface quando já há outras monitorizações. Não comprova meses nem diagnósticos."
+        }
+      }
+    },
+    {
+      "grupo": "Oliveira",
+      "indice": 5,
+      "nova": {
+        "meses": [
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11
+        ],
+        "tipo": "monitorizacao",
+        "texto": "Olho-de-pavão: procure nas folhas manchas circulares escuras, por vezes com halo amarelo, e queda prematura; após períodos húmidos, veja também o interior da copa. Mosca-da-azeitona: observe frutos e capturas nas armadilhas.",
+        "revisao": {
+          "estado": "parcial",
+          "data_revisao": "2026-12-22",
+          "alcance": {
+            "verificado": [
+              "texto",
+              "tecnica"
+            ],
+            "por_rever": [
+              "meses"
+            ]
+          },
+          "fontes": [
+            {
+              "titulo": "RHS — Olive scab",
+              "url": "https://www.rhs.org.uk/disease/olive-scab",
+              "seccao": "Quick facts; Symptoms; Control",
+              "consultado": "2026-12-22",
+              "sustenta": [
+                "texto",
+                "tecnica"
+              ]
+            }
+          ],
+          "adaptacao_local": {
+            "estado": "provisoria",
+            "nota": "Meses herdados de vigiar, não comprovados por esta fonte para cada parcela de Sardoura."
+          },
+          "nota": "Intervenção complementar para impedir que problemas listados em vigiar desapareçam da interface quando já há outras monitorizações. Não comprova meses nem diagnósticos."
+        }
+      }
+    },
+    {
+      "grupo": "Tomate",
+      "indice": 17,
+      "nova": {
+        "meses": [
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10
+        ],
+        "tipo": "monitorizacao",
+        "texto": "Mosca-branca: toque levemente na planta e procure adultos brancos e ninfas no verso das folhas; mantenha boa ventilação. Míldio: vigie manchas após tempo húmido. Tuta: acompanhe armadilhas e galerias.",
+        "revisao": {
+          "estado": "parcial",
+          "data_revisao": "2026-12-22",
+          "alcance": {
+            "verificado": [
+              "texto",
+              "tecnica"
+            ],
+            "por_rever": [
+              "meses"
+            ]
+          },
+          "fontes": [
+            {
+              "titulo": "RHS — Glasshouse whitefly",
+              "url": "https://www.rhs.org.uk/biodiversity/glasshouse-whitefly",
+              "seccao": "Symptoms; Management",
+              "consultado": "2026-12-22",
+              "sustenta": [
+                "texto",
+                "tecnica"
+              ]
+            },
+            {
+              "titulo": "RHS — Tomato blight",
+              "url": "https://www.rhs.org.uk/disease/tomato-blight",
+              "seccao": "Symptoms; Control — Non-chemical control",
+              "consultado": "2026-12-22",
+              "sustenta": [
+                "texto",
+                "tecnica"
+              ]
+            }
+          ],
+          "adaptacao_local": {
+            "estado": "provisoria",
+            "nota": "Meses herdados de vigiar, não comprovados por esta fonte para cada parcela de Sardoura."
+          },
+          "nota": "Intervenção complementar para impedir que problemas listados em vigiar desapareçam da interface quando já há outras monitorizações. Não comprova meses nem diagnósticos."
+        }
+      }
+    },
+    {
+      "grupo": "Melancia, melão e pepino",
+      "indice": 21,
+      "nova": {
+        "meses": [
+          5,
+          6,
+          7,
+          8,
+          9
+        ],
+        "tipo": "monitorizacao",
+        "texto": "Ácaros: com calor e secura, examine o verso das folhas e o pontilhado claro; procure teias finas. Oídio: observe pó branco. Míldio: procure manchas angulares depois de humidade; reduza o molhamento foliar.",
+        "revisao": {
+          "estado": "parcial",
+          "data_revisao": "2026-12-22",
+          "alcance": {
+            "verificado": [
+              "texto",
+              "tecnica"
+            ],
+            "por_rever": [
+              "meses"
+            ]
+          },
+          "fontes": [
+            {
+              "titulo": "RHS — Glasshouse red spider mite",
+              "url": "https://www.rhs.org.uk/biodiversity/glasshouse-red-spider-mite",
+              "seccao": "Symptoms; Management",
+              "consultado": "2026-12-22",
+              "sustenta": [
+                "texto",
+                "tecnica"
+              ]
+            },
+            {
+              "titulo": "RHS — Courgette, marrow, pumpkin and squash problems",
+              "url": "https://www.rhs.org.uk/problems/courgette-marrow-pumpkin-and-squash",
+              "seccao": "Invertebrates",
+              "consultado": "2026-12-22",
+              "sustenta": [
+                "texto",
+                "tecnica"
+              ]
+            }
+          ],
+          "adaptacao_local": {
+            "estado": "provisoria",
+            "nota": "Meses herdados de vigiar, não comprovados por esta fonte para cada parcela de Sardoura."
+          },
+          "nota": "Intervenção complementar para impedir que problemas listados em vigiar desapareçam da interface quando já há outras monitorizações. Não comprova meses nem diagnósticos."
+        }
+      }
+    },
+    {
+      "grupo": "Morangueiro",
+      "indice": 15,
+      "nova": {
+        "meses": [
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10
+        ],
+        "tipo": "monitorizacao",
+        "texto": "Oídio: procure margens das folhas enroladas e pó esbranquiçado no verso, sobretudo em tempo seco e húmido. Botrytis: vigie flores e frutos com bolor cinzento após chuva; retire frutos doentes.",
+        "revisao": {
+          "estado": "parcial",
+          "data_revisao": "2026-12-22",
+          "alcance": {
+            "verificado": [
+              "texto",
+              "tecnica"
+            ],
+            "por_rever": [
+              "meses"
+            ]
+          },
+          "fontes": [
+            {
+              "titulo": "UC IPM — Powdery Mildew: Strawberry",
+              "url": "https://ipm.ucanr.edu/agriculture/strawberry/powdery-mildew/",
+              "seccao": "Symptoms and Signs; Cultural Control",
+              "consultado": "2026-12-22",
+              "sustenta": [
+                "texto",
+                "tecnica"
+              ]
+            },
+            {
+              "titulo": "RHS — Grey mould",
+              "url": "https://www.rhs.org.uk/disease/grey-mould",
+              "seccao": "Symptoms; Non-chemical control",
+              "consultado": "2026-12-22",
+              "sustenta": [
+                "texto",
+                "tecnica"
+              ]
+            }
+          ],
+          "adaptacao_local": {
+            "estado": "provisoria",
+            "nota": "Meses herdados de vigiar, não comprovados por esta fonte para cada parcela de Sardoura."
+          },
+          "nota": "Intervenção complementar para impedir que problemas listados em vigiar desapareçam da interface quando já há outras monitorizações. Não comprova meses nem diagnósticos."
+        }
+      }
+    },
+    {
+      "grupo": "Figueira",
+      "indice": 10,
+      "nova": {
+        "meses": [
+          5,
+          6,
+          7,
+          8,
+          9
+        ],
+        "tipo": "monitorizacao",
+        "texto": "Cochonilhas: observe ramos e verso das folhas, procurando carapaças e melada. Podridão dos figos: na maturação procure frutos a azedar, com bolhas e cheiro fermentado; retire frutos caídos ou deteriorados.",
+        "revisao": {
+          "estado": "parcial",
+          "data_revisao": "2026-12-22",
+          "alcance": {
+            "verificado": [
+              "texto",
+              "tecnica"
+            ],
+            "por_rever": [
+              "meses"
+            ]
+          },
+          "fontes": [
+            {
+              "titulo": "UGA Cooperative Extension — Home Garden Figs (Circular 945)",
+              "url": "https://site.extension.uga.edu/colquittag/files/2023/10/Figs.pdf",
+              "seccao": "p. 5–6 — Fig Diseases: Souring",
+              "consultado": "2026-12-22",
+              "sustenta": [
+                "texto",
+                "tecnica"
+              ]
+            }
+          ],
+          "adaptacao_local": {
+            "estado": "provisoria",
+            "nota": "Meses herdados de vigiar, não comprovados por esta fonte para cada parcela de Sardoura."
+          },
+          "nota": "Intervenção complementar para impedir que problemas listados em vigiar desapareçam da interface quando já há outras monitorizações. Não comprova meses nem diagnósticos."
+        }
+      }
+    },
+    {
+      "grupo": "Kiwi",
+      "indice": 13,
+      "nova": {
+        "meses": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12
+        ],
+        "tipo": "monitorizacao",
+        "texto": "PSA (cancro bacteriano): examine folhas com manchas necróticas, ramos secos e feridas, especialmente após chuva ou vento. Não transporte material suspeito; antes de cortes, peça orientação fitossanitária à CCDR-Norte/DGAV; desinfete ferramentas.",
+        "revisao": {
+          "estado": "parcial",
+          "data_revisao": "2026-12-22",
+          "alcance": {
+            "verificado": [
+              "texto",
+              "tecnica"
+            ],
+            "por_rever": [
+              "meses"
+            ]
+          },
+          "fontes": [
+            {
+              "titulo": "CCDR-Norte — Circular n.º 13/2026, Entre Douro e Minho",
+              "url": "https://snaabackoffice.dgav.pt/snaabackoffice/Content/docs/circulares/CIRC_13_EAEDM_2026_compressed.pdf",
+              "seccao": "p. 2 — Actinídea: bacteriose da actinídea (PSA), prevenir a dispersão",
+              "consultado": "2026-12-22",
+              "sustenta": [
+                "texto",
+                "tecnica"
+              ]
+            },
+            {
+              "titulo": "DGAV — Medidas em Actinidia Lindl.: requisitos a cumprir, Reg. (UE) 2021/2285",
+              "url": "https://www.dgav.pt/wp-content/uploads/2022/03/PSA_medidas_Kiwi_2022.pdf",
+              "seccao": "p. 1–2 — PSA (RNQP), requisitos para material de propagação",
+              "consultado": "2026-12-22",
+              "sustenta": [
+                "texto",
+                "tecnica"
+              ]
+            }
+          ],
+          "adaptacao_local": {
+            "estado": "provisoria",
+            "nota": "Meses herdados de vigiar, não comprovados por esta fonte para cada parcela de Sardoura."
+          },
+          "nota": "Intervenção complementar para impedir que problemas listados em vigiar desapareçam da interface quando já há outras monitorizações. Não comprova meses nem diagnósticos."
+        }
+      }
+    },
+    {
+      "grupo": "Framboeseira e groselheira",
+      "indice": 16,
+      "nova": {
+        "meses": [
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9
+        ],
+        "tipo": "monitorizacao",
+        "texto": "Botrytis: após tempo húmido, procure bolor cinzento em flores e frutos; retire material afetado. Ferrugem: na framboeseira procure pústulas amarelas/alaranjadas no verso das folhas; areje os ramos.",
+        "revisao": {
+          "estado": "parcial",
+          "data_revisao": "2026-12-22",
+          "alcance": {
+            "verificado": [
+              "texto",
+              "tecnica"
+            ],
+            "por_rever": [
+              "meses"
+            ]
+          },
+          "fontes": [
+            {
+              "titulo": "RHS — Grey mould",
+              "url": "https://www.rhs.org.uk/disease/grey-mould",
+              "seccao": "Symptoms; Non-chemical control",
+              "consultado": "2026-12-22",
+              "sustenta": [
+                "texto",
+                "tecnica"
+              ]
+            },
+            {
+              "titulo": "RHS — Raspberry rust",
+              "url": "https://www.rhs.org.uk/disease/raspberry-rust",
+              "seccao": "Symptoms; Control — Non-chemical control",
+              "consultado": "2026-12-22",
+              "sustenta": [
+                "texto",
+                "tecnica"
+              ]
+            }
+          ],
+          "adaptacao_local": {
+            "estado": "provisoria",
+            "nota": "Meses herdados de vigiar, não comprovados por esta fonte para cada parcela de Sardoura."
+          },
+          "nota": "Intervenção complementar para impedir que problemas listados em vigiar desapareçam da interface quando já há outras monitorizações. Não comprova meses nem diagnósticos."
+        }
+      }
+    },
+    {
+      "grupo": "Romãzeira",
+      "indice": 12,
+      "nova": {
+        "meses": [
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10
+        ],
+        "tipo": "monitorizacao",
+        "texto": "Afídeos: observe rebentos e verso das folhas novas na primavera. Podridão dos frutos: procure frutos descoloridos ou rachados; retire restos de frutos velhos. A podridão por Alternaria pode afetar o interior sem sinais externos.",
+        "revisao": {
+          "estado": "parcial",
+          "data_revisao": "2026-12-22",
+          "alcance": {
+            "verificado": [
+              "texto",
+              "tecnica"
+            ],
+            "por_rever": [
+              "meses"
+            ]
+          },
+          "fontes": [
+            {
+              "titulo": "RHS — Aphids",
+              "url": "https://www.rhs.org.uk/biodiversity/aphids",
+              "seccao": "Symptoms; Non-chemical control",
+              "consultado": "2026-12-22",
+              "sustenta": [
+                "texto",
+                "tecnica"
+              ]
+            },
+            {
+              "titulo": "UC IPM — Alternaria Fruit Rot (Black Heart): Pomegranate",
+              "url": "https://ipm.ucanr.edu/agriculture/pomegranate/alternaria-fruit-rot-black-heart/",
+              "seccao": "Symptoms and Signs; Management",
+              "consultado": "2026-12-22",
+              "sustenta": [
+                "texto",
+                "tecnica"
+              ]
+            }
+          ],
+          "adaptacao_local": {
+            "estado": "provisoria",
+            "nota": "Meses herdados de vigiar, não comprovados por esta fonte para cada parcela de Sardoura."
+          },
+          "nota": "Intervenção complementar para impedir que problemas listados em vigiar desapareçam da interface quando já há outras monitorizações. Não comprova meses nem diagnósticos."
+        }
+      }
+    },
+    {
+      "grupo": "Pimento e beringela",
+      "indice": 19,
+      "nova": {
+        "meses": [
+          5,
+          6,
+          7,
+          8,
+          9,
+          10
+        ],
+        "tipo": "monitorizacao",
+        "texto": "Afídeos: procure colónias nos rebentos. Ácaros: examine o verso das folhas e pontos claros em tempo quente. Mosca-branca: ao agitar a planta procure adultos brancos e ninfas; areje a cultura.",
+        "revisao": {
+          "estado": "parcial",
+          "data_revisao": "2026-12-22",
+          "alcance": {
+            "verificado": [
+              "texto",
+              "tecnica"
+            ],
+            "por_rever": [
+              "meses"
+            ]
+          },
+          "fontes": [
+            {
+              "titulo": "RHS — Aphids",
+              "url": "https://www.rhs.org.uk/biodiversity/aphids",
+              "seccao": "Symptoms; Non-chemical control",
+              "consultado": "2026-12-22",
+              "sustenta": [
+                "texto",
+                "tecnica"
+              ]
+            },
+            {
+              "titulo": "RHS — Glasshouse red spider mite",
+              "url": "https://www.rhs.org.uk/biodiversity/glasshouse-red-spider-mite",
+              "seccao": "Symptoms; Management",
+              "consultado": "2026-12-22",
+              "sustenta": [
+                "texto",
+                "tecnica"
+              ]
+            },
+            {
+              "titulo": "RHS — Glasshouse whitefly",
+              "url": "https://www.rhs.org.uk/biodiversity/glasshouse-whitefly",
+              "seccao": "Symptoms; Management",
+              "consultado": "2026-12-22",
+              "sustenta": [
+                "texto",
+                "tecnica"
+              ]
+            }
+          ],
+          "adaptacao_local": {
+            "estado": "provisoria",
+            "nota": "Meses herdados de vigiar, não comprovados por esta fonte para cada parcela de Sardoura."
+          },
+          "nota": "Intervenção complementar para impedir que problemas listados em vigiar desapareçam da interface quando já há outras monitorizações. Não comprova meses nem diagnósticos."
+        }
+      }
+    },
+    {
+      "grupo": "Couves e brócolos",
+      "indice": 22,
+      "nova": {
+        "meses": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12
+        ],
+        "tipo": "monitorizacao",
+        "texto": "Lagartas: procure ovos e folhas roídas, inclusive no verso. Pulgões: observe colónias nos rebentos. Lesmas: procure furos e rastos após chuva ou ao anoitecer; use rede adequada contra borboletas.",
+        "revisao": {
+          "estado": "parcial",
+          "data_revisao": "2026-12-22",
+          "alcance": {
+            "verificado": [
+              "texto",
+              "tecnica"
+            ],
+            "por_rever": [
+              "meses"
+            ]
+          },
+          "fontes": [
+            {
+              "titulo": "RHS — Cabbage caterpillars",
+              "url": "https://www.rhs.org.uk/biodiversity/cabbage-caterpillars",
+              "seccao": "Non-chemical control — inspect eggs and caterpillars; fine netting",
+              "consultado": "2026-12-22",
+              "sustenta": [
+                "texto",
+                "tecnica"
+              ]
+            },
+            {
+              "titulo": "RHS — Mealy cabbage aphid",
+              "url": "https://www.rhs.org.uk/biodiversity/mealy-cabbage-aphid",
+              "seccao": "Symptoms; Management",
+              "consultado": "2026-12-22",
+              "sustenta": [
+                "texto",
+                "tecnica"
+              ]
+            }
+          ],
+          "adaptacao_local": {
+            "estado": "provisoria",
+            "nota": "Meses herdados de vigiar, não comprovados por esta fonte para cada parcela de Sardoura."
+          },
+          "nota": "Intervenção complementar para impedir que problemas listados em vigiar desapareçam da interface quando já há outras monitorizações. Não comprova meses nem diagnósticos."
+        }
+      }
+    }
+  ],
+  "output_treat_sha256": "cd999b3bf48fe5350a575bc223bab1d0c553f3e729402814aa46b55eb99b0c84",
+  "tokens": {
+    "Macieira e pereira": [
+      "pedrado",
+      "bichado",
+      "fogo bacteriano"
+    ],
+    "Pessegueiro e nectarina": [
+      "lepra",
+      "moniliose"
+    ],
+    "Cerejeira": [
+      "mosca-da-cereja",
+      "cancro bacteriano"
+    ],
+    "Oliveira": [
+      "mosca-da-azeitona",
+      "olho-de-pavão"
+    ],
+    "Tomate": [
+      "míldio",
+      "tuta",
+      "mosca-branca"
+    ],
+    "Melancia, melão e pepino": [
+      "oídio",
+      "míldio",
+      "ácaros"
+    ],
+    "Morangueiro": [
+      "botrytis",
+      "oídio"
+    ],
+    "Figueira": [
+      "cochonilhas",
+      "podridão"
+    ],
+    "Kiwi": [
+      "psa"
+    ],
+    "Framboeseira e groselheira": [
+      "botrytis",
+      "ferrugem"
+    ],
+    "Romãzeira": [
+      "afídeos",
+      "podridão"
+    ],
+    "Pimento e beringela": [
+      "afídeos",
+      "ácaros",
+      "mosca-branca"
+    ],
+    "Couves e brócolos": [
+      "lagartas",
+      "pulgões",
+      "lesmas"
+    ]
+  }
+}
