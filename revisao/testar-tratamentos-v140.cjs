@@ -11,7 +11,7 @@ if(process.argv.includes('--aplicar')){assert.equal(got,m.base_treat_sha256);fs.
 if(process.argv.includes('--verificar'))assert.equal(got,m.output_treat_sha256);
 const prev=JSON.parse(original),next=JSON.parse(expected);assert.equal(prev.tratamentos.length,next.tratamentos.length);
 assert.equal(sha(fs.readFileSync('plantas.json','utf8')),m.plant_sha256);assert(!/agenda-v139/.test(fs.readFileSync('sw.js','utf8')));
-let sw;if(got===m.base_treat_sha256||got===m.output_treat_sha256)sw=fs.readFileSync('sw.js','utf8');else{const versions=cp.execFileSync('git',['log','--all','--format=%H','--','sw.js'],{encoding:'utf8',maxBuffer:10000000}).trim().split('\n');sw=versions.map(c=>show(c,'sw.js')).find(x=>/const C=['"]agenda-v140['"]/.test(x));}assert(sw&&/const C=['"]agenda-v140['"]/.test(sw));
+let sw;if(got===m.base_treat_sha256)sw=fs.readFileSync('sw.js','utf8');else sw=show('426d3d9','sw.js');assert(sw&&/const C=['"]agenda-v140['"]/.test(sw));
 for(let idx=0;idx<prev.tratamentos.length;idx++){
  const a=prev.tratamentos[idx],b=next.tratamentos[idx],update=m.grupos.find(r=>r.indice===idx);
  for(const field of ['grupo','especies','problemas','vigiar'])assert.deepEqual(a[field],b[field],field+' '+a.grupo);
