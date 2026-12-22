@@ -1,0 +1,212 @@
+{
+  "base": "9964387",
+  "cache": "agenda-v132",
+  "data_revisao": "2026-12-21",
+  "base_sha256": "32d01dbca7cc770f7cbf2a24180e07a0928468b5437d91d7bfd19f35be13eed0",
+  "output_sha256": "a5464f0dd1f078dc318c0cf803f37bede8ab880a12a4ad4ec0f3a3603cef553f",
+  "treat_sha256": "e1ab65bd29a836efb38308c93088f4ca623ec7d389eef9fad677efe478009ec2",
+  "notas": [
+    {
+      "id": "alecrim",
+      "nome": "Alecrim",
+      "taxon": "Salvia rosmarinus",
+      "nota_anterior": null,
+      "nota_nova": "Alporquia aérea sem fonte específica; a RHS documenta mergulhia de ramos baixos na primavera ou outono e estacas para conservar a planta. Não confundir as técnicas.",
+      "fonte_titulo": "RHS, How to grow rosemary — Propagating",
+      "fonte_url": "https://www.rhs.org.uk/herbs/rosemary/grow-your-own",
+      "alcance": "alternativa_documentada_alporquia_nao_validada"
+    },
+    {
+      "id": "aucuba",
+      "nome": "Aucuba",
+      "taxon": "Aucuba japonica",
+      "nota_anterior": null,
+      "nota_nova": "Alporquia aérea sem fonte específica. A RHS recomenda estacas semilenhosas ou mergulhia de ramos junto ao solo; esta última não comprova alporquia aérea.",
+      "fonte_titulo": "RHS, How to grow aucuba — Propagating",
+      "fonte_url": "https://www.rhs.org.uk/plants/aucuba/growing-guide",
+      "alcance": "alternativa_documentada_alporquia_nao_validada"
+    },
+    {
+      "id": "azalea",
+      "nome": "Azálea",
+      "taxon": "Rhododendron spp.",
+      "nota_anterior": null,
+      "nota_nova": "Alporquia aérea não comprovada para toda a ficha Rhododendron spp. A RHS documenta mergulhia simples em azáleas; confirmar táxon e técnica antes de executar.",
+      "fonte_titulo": "RHS, Layering plants — Species",
+      "fonte_url": "https://www.rhs.org.uk/propagation/layering",
+      "alcance": "alternativa_documentada_alporquia_nao_validada"
+    },
+    {
+      "id": "budleia",
+      "nome": "Budleia",
+      "taxon": "Buddleja davidii",
+      "nota_anterior": null,
+      "nota_nova": "Alporquia aérea sem fonte específica para Buddleja davidii. Em alternativa, a RHS documenta estacas; a propagação por estacas lenhosas é uma opção.",
+      "fonte_titulo": "RHS, Hardwood cuttings — Suitable plants",
+      "fonte_url": "https://www.rhs.org.uk/propagation/hardwood-cuttings",
+      "alcance": "alternativa_documentada_alporquia_nao_validada"
+    },
+    {
+      "id": "buxo",
+      "nome": "Buxo",
+      "taxon": "Buxus sempervirens",
+      "nota_anterior": null,
+      "nota_nova": "Alporquia aérea sem fonte específica para Buxus sempervirens. Preferir estacas semilenhosas, técnica documentada pela RHS para buxos.",
+      "fonte_titulo": "RHS, Semi-ripe cuttings — Suitable plants",
+      "fonte_url": "https://www.rhs.org.uk/propagation/semi-ripe-cuttings",
+      "alcance": "alternativa_documentada_alporquia_nao_validada"
+    },
+    {
+      "id": "folhado",
+      "nome": "Folhado",
+      "taxon": "Viburnum tinus",
+      "nota_anterior": null,
+      "nota_nova": "Alporquia aérea sem fonte específica para Viburnum tinus. A RHS documenta estacas semilenhosas no verão como alternativa de propagação.",
+      "fonte_titulo": "RHS, Viburnum tinus — Propagation",
+      "fonte_url": "https://www.rhs.org.uk/plants/18950/viburnum-tinus/details",
+      "alcance": "alternativa_documentada_alporquia_nao_validada"
+    },
+    {
+      "id": "fotinia",
+      "nome": "Fotínia",
+      "taxon": "Photinia × fraseri",
+      "nota_anterior": null,
+      "nota_nova": "Alporquia aérea sem fonte específica para Photinia × fraseri. Para cultivares, a RHS recomenda estacas tenras no início do verão ou semilenhosas mais tarde.",
+      "fonte_titulo": "RHS, How to grow photinia — Propagating",
+      "fonte_url": "https://www.rhs.org.uk/plants/photinia/growing-guide",
+      "alcance": "alternativa_documentada_alporquia_nao_validada"
+    },
+    {
+      "id": "hortensia_carvalho",
+      "nome": "Hortênsia-folha-de-carvalho",
+      "taxon": "Hydrangea quercifolia",
+      "nota_anterior": null,
+      "nota_nova": "Alporquia aérea sem fonte específica para Hydrangea quercifolia. A RHS recomenda estacas tenras; a mergulhia de hortênsias trepadeiras não valida esta técnica.",
+      "fonte_titulo": "RHS, Hydrangea quercifolia — Propagation",
+      "fonte_url": "https://www.rhs.org.uk/plants/8949/hydrangea-quercifolia/details",
+      "alcance": "alternativa_documentada_alporquia_nao_validada"
+    },
+    {
+      "id": "loendro",
+      "nome": "Loendro",
+      "taxon": "Nerium oleander",
+      "nota_anterior": null,
+      "nota_nova": "A RHS documenta alporquia aérea de primavera para Nerium oleander. Abril–junho e a dificuldade em Sardoura não foram validados mês a mês; manusear com luvas: planta tóxica.",
+      "fonte_titulo": "RHS, Nerium oleander — Propagation",
+      "fonte_url": "https://www.rhs.org.uk/plants/98456/nerium-oleander-l/details",
+      "alcance": "alporquia_aerea_documentada_na_primavera"
+    },
+    {
+      "id": "louro_cerejo",
+      "nome": "Louro-cerejo",
+      "taxon": "Prunus laurocerasus",
+      "nota_anterior": null,
+      "nota_nova": "Alporquia aérea sem fonte específica para Prunus laurocerasus. A RHS documenta estacas semilenhosas no fim do verão ou lenhosas no inverno.",
+      "fonte_titulo": "RHS, Prunus laurocerasus — Propagation",
+      "fonte_url": "https://www.rhs.org.uk/plants/13977/prunus-laurocerasus/details",
+      "alcance": "alternativa_documentada_alporquia_nao_validada"
+    },
+    {
+      "id": "pitosporo",
+      "nome": "Pitósporo",
+      "taxon": "Pittosporum tobira",
+      "nota_anterior": null,
+      "nota_nova": "Alporquia aérea sem fonte específica para Pittosporum tobira. A RHS indica sementeira ou estacas semilenhosas; mergulhia simples do género não valida alporquia aérea.",
+      "fonte_titulo": "RHS, Pittosporum tobira — Propagation",
+      "fonte_url": "https://www.rhs.org.uk/plants/13205/pittosporum-tobira/details",
+      "alcance": "alternativa_documentada_alporquia_nao_validada"
+    },
+    {
+      "id": "tomilho",
+      "nome": "Tomilho",
+      "taxon": "Thymus spp.",
+      "nota_anterior": null,
+      "nota_nova": "Alporquia aérea sem fonte específica para Thymus spp. Para T. vulgaris, a RHS documenta divisão e estacas basais enraizadas; não generalizar a todo o género.",
+      "fonte_titulo": "RHS, Thymus vulgaris — Propagation",
+      "fonte_url": "https://www.rhs.org.uk/plants/18213/thymus-vulgaris/details",
+      "alcance": "alternativa_documentada_alporquia_nao_validada"
+    },
+    {
+      "id": "azevinho",
+      "nome": "Azevinho",
+      "taxon": "Ilex aquifolium",
+      "nota_anterior": null,
+      "nota_nova": "Alporquia aérea sem fonte específica para Ilex aquifolium. A RHS documenta estacas semilenhosas no fim do verão ou estacas lenhosas com calor de fundo.",
+      "fonte_titulo": "RHS, Ilex aquifolium — Propagation",
+      "fonte_url": "https://www.rhs.org.uk/plants/9087/ilex-aquifolium/details",
+      "alcance": "alternativa_documentada_alporquia_nao_validada"
+    },
+    {
+      "id": "cerejeira",
+      "nome": "Cerejeira",
+      "taxon": "Prunus avium",
+      "nota_anterior": null,
+      "nota_nova": "Alporquia aérea sem fonte específica para Prunus avium. Para conservar a variedade, preferir enxertia ou borbulhia em porta-enxerto compatível.",
+      "fonte_titulo": "RHS, Prunus avium — Propagation",
+      "fonte_url": "https://www.rhs.org.uk/plants/13950/prunus-avium/details",
+      "alcance": "alternativa_documentada_alporquia_nao_validada"
+    },
+    {
+      "id": "cerejeira_brava",
+      "nome": "Cerejeira-brava",
+      "taxon": "Prunus avium (silvestre)",
+      "nota_anterior": null,
+      "nota_nova": "Alporquia aérea sem fonte específica para Prunus avium silvestre. A RHS documenta enxertia/borbulhia e, com cuidados, estacas tenras no início do verão.",
+      "fonte_titulo": "RHS, Prunus avium — Propagation",
+      "fonte_url": "https://www.rhs.org.uk/plants/13950/prunus-avium/details",
+      "alcance": "alternativa_documentada_alporquia_nao_validada"
+    },
+    {
+      "id": "ginkgo",
+      "nome": "Ginkgo",
+      "taxon": "Ginkgo biloba",
+      "nota_anterior": null,
+      "nota_nova": "Alporquia aérea sem fonte específica para Ginkgo biloba. A RHS documenta sementeira ou estacas semilenhosas; para cultivares, confirmar propagação vegetativa.",
+      "fonte_titulo": "RHS, Ginkgo biloba — Propagation",
+      "fonte_url": "https://www.rhs.org.uk/plants/7990/ginkgo-biloba/details",
+      "alcance": "alternativa_documentada_alporquia_nao_validada"
+    },
+    {
+      "id": "sanguinho",
+      "nome": "Sanguinho-de-água",
+      "taxon": "Frangula alnus",
+      "nota_anterior": null,
+      "nota_nova": "Alporquia aérea sem fonte específica para Frangula alnus. Alternativa: sementeira com cuidados de dormência já descritos na ficha; época de alporquia não validada.",
+      "fonte_titulo": "RHS, Frangula alnus — identificação; protocolo de sementeira previamente revisto na ficha",
+      "fonte_url": "https://www.rhs.org.uk/plants/158867/frangula-alnus/details",
+      "alcance": "alternativa_documentada_alporquia_nao_validada"
+    },
+    {
+      "id": "damasqueiro",
+      "nome": "Damasqueiro",
+      "taxon": "Prunus armeniaca",
+      "nota_anterior": null,
+      "nota_nova": "Alporquia aérea sem fonte específica para Prunus armeniaca. Para conservar a cultivar, preferir borbulhia ou enxertia num porta-enxerto compatível.",
+      "fonte_titulo": "RHS, Fruit tree rootstocks — grafted fruit trees",
+      "fonte_url": "https://www.rhs.org.uk/fruit/fruit-trees/rootstocks",
+      "alcance": "alternativa_documentada_alporquia_nao_validada"
+    },
+    {
+      "id": "nectarina",
+      "nome": "Nectarina",
+      "taxon": "Prunus persica var. nucipersica",
+      "nota_anterior": null,
+      "nota_nova": "Alporquia aérea sem fonte específica para nectarina. Para conservar a cultivar, usar borbulhia ou enxertia em porta-enxerto compatível.",
+      "fonte_titulo": "RHS, Fruit tree rootstocks — grafted fruit trees",
+      "fonte_url": "https://www.rhs.org.uk/fruit/fruit-trees/rootstocks",
+      "alcance": "alternativa_documentada_alporquia_nao_validada"
+    },
+    {
+      "id": "pessegueiro",
+      "nome": "Pessegueiro",
+      "taxon": "Prunus persica",
+      "nota_anterior": null,
+      "nota_nova": "Alporquia aérea sem fonte específica para pessegueiro. A propagação varietal faz-se preferencialmente por borbulhia/enxertia sobre porta-enxerto compatível.",
+      "fonte_titulo": "RHS, Fruit tree rootstocks — grafted fruit trees",
+      "fonte_url": "https://www.rhs.org.uk/fruit/fruit-trees/rootstocks",
+      "alcance": "alternativa_documentada_alporquia_nao_validada"
+    }
+  ],
+  "meses_alterados": [],
+  "estados_alterados": []
+}

@@ -11,7 +11,7 @@ if(process.argv.includes('--aplicar')){assert.equal(got,BASE,'Não aplicar segun
 if(process.argv.includes('--verificar'))assert.equal(got,OUTPUT,'v131 não aplicada');
 let cache;if(got===BASE||got===OUTPUT)cache=fs.readFileSync('sw.js','utf8');
 else if(process.env.AGENDA_V131_OUTPUT_COMMIT){cache=show(process.env.AGENDA_V131_OUTPUT_COMMIT,'sw.js');assert.equal(sha(show(process.env.AGENDA_V131_OUTPUT_COMMIT,'plantas.json')),OUTPUT,'OUTPUT publicado v131 incorreto');}
-else{const revs=cp.execFileSync('git',['log','--all','--format=%H','--','sw.js'],{encoding:'utf8',maxBuffer:10000000}).trim().split('\n');cache=revs.map(r=>show(r,'sw.js')).find(s=>/const C=["']agenda-v131["']/.test(s));}
+else{cache=show('9964387','sw.js');assert.equal(sha(show('9964387','plantas.json')),OUTPUT,'OUTPUT publicado v131 incorreto');}
 assert(cache&&/const C=["']agenda-v131["']/.test(cache),'Cache v131 incorreta');
 const prev=JSON.parse(old),next=JSON.parse(expected),before=new Map(prev.plantas.map(p=>[p.id,p]));
 assert.equal(m.notas_removidas.length,16);assert.equal(m.alternativas.length,6);assert.deepEqual(m.meses_alterados,[]);assert.deepEqual(m.estados_alterados,[]);
