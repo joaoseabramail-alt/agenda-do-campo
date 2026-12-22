@@ -1,0 +1,244 @@
+{
+  "base": "1dede9c",
+  "cache": "agenda-v133",
+  "data_revisao": "2026-12-22",
+  "base_sha256": "a5464f0dd1f078dc318c0cf803f37bede8ab880a12a4ad4ec0f3a3603cef553f",
+  "output_sha256": "39413be6043df59dadd696973d1c7e54069712f321930730b1be6d01da3c3f58",
+  "treat_sha256": "e1ab65bd29a836efb38308c93088f4ca623ec7d389eef9fad677efe478009ec2",
+  "notas": [
+    {
+      "id": "budleia",
+      "nome": "Budleia",
+      "taxon": "Buddleja davidii",
+      "metodo": "estacas",
+      "nota_anterior": null,
+      "nota_nova": "Usar estacas tenras na primavera/início do verão ou semilenhosas no verão; rebentos lenhosos no outono. Maio e setembro dependem do material disponível.",
+      "fonte_titulo": "RHS — Buddleja davidii; propagação",
+      "fonte_url": "https://www.rhs.org.uk/plants/2448/buddleja-davidii/details",
+      "meses_anteriores": [
+        5,
+        6,
+        7,
+        8,
+        9
+      ]
+    },
+    {
+      "id": "ginkgo",
+      "nome": "Ginkgo",
+      "taxon": "Ginkgo biloba",
+      "metodo": "estacas",
+      "nota_anterior": null,
+      "nota_nova": "Estacas semilenhosas de rebentos do ano, quando a base já está firme. A RHS confirma o método, mas não valida individualmente junho–agosto em Sardoura.",
+      "fonte_titulo": "RHS — Ginkgo biloba; propagação",
+      "fonte_url": "https://www.rhs.org.uk/plants/7990/ginkgo-biloba/details",
+      "meses_anteriores": [
+        6,
+        7,
+        8
+      ]
+    },
+    {
+      "id": "sanguinho",
+      "nome": "Sanguinho-de-água",
+      "taxon": "Frangula alnus",
+      "metodo": "estacas",
+      "nota_anterior": null,
+      "nota_nova": "A RHS indica estacas semilenhosas no início do verão; julho e agosto da ficha não estão validados por essa referência. Escolher rebentos parcialmente firmes.",
+      "fonte_titulo": "RHS — Frangula alnus; propagação",
+      "fonte_url": "https://www.rhs.org.uk/plants/158867/frangula-alnus/details",
+      "meses_anteriores": [
+        6,
+        7,
+        8
+      ]
+    },
+    {
+      "id": "cerejeira_brava",
+      "nome": "Cerejeira-brava",
+      "taxon": "Prunus avium (silvestre)",
+      "metodo": "estacas",
+      "nota_anterior": null,
+      "nota_nova": "Estacas tenras no início do verão, com calor de fundo; método difícil e menos habitual que a enxertia. A RHS não confirma julho como época específica.",
+      "fonte_titulo": "RHS — Prunus avium; propagação",
+      "fonte_url": "https://www.rhs.org.uk/plants/13950/prunus-avium/details",
+      "meses_anteriores": [
+        6,
+        7
+      ]
+    },
+    {
+      "id": "pitosporo",
+      "nome": "Pitósporo",
+      "taxon": "Pittosporum tobira",
+      "metodo": "estacas",
+      "nota_anterior": null,
+      "nota_nova": "Estacas semilenhosas de rebentos do ano, com a base já firme. A RHS confirma o método para Pittosporum tobira; julho–setembro dependem da maturação.",
+      "fonte_titulo": "RHS — Pittosporum tobira; propagação",
+      "fonte_url": "https://www.rhs.org.uk/plants/13205/pittosporum-tobira/details",
+      "meses_anteriores": [
+        7,
+        8,
+        9
+      ]
+    },
+    {
+      "id": "folhado",
+      "nome": "Folhado",
+      "taxon": "Viburnum tinus",
+      "metodo": "estacas",
+      "nota_anterior": null,
+      "nota_nova": "Estacas semilenhosas no verão, segundo a RHS; não assumir outubro como adequado apenas por constar do calendário anterior. Escolher ramos parcialmente firmes.",
+      "fonte_titulo": "RHS — Viburnum tinus; propagação",
+      "fonte_url": "https://www.rhs.org.uk/plants/18950/viburnum-tinus/details",
+      "meses_anteriores": [
+        8,
+        9,
+        10
+      ],
+      "meses_novos": [
+        7,
+        8,
+        9
+      ]
+    },
+    {
+      "id": "azereiro",
+      "nome": "Azereiro",
+      "taxon": "Prunus lusitanica",
+      "metodo": "estacas",
+      "nota_anterior": null,
+      "nota_nova": "A RHS indica estacas tenras no início do verão; há também referência a estacas semilenhosas com talão em julho/agosto. Setembro–outubro não validados.",
+      "fonte_titulo": "RHS — Prunus lusitanica; propagação",
+      "fonte_url": "https://www.rhs.org.uk/plants/14003/prunus-lusitanica/details",
+      "meses_anteriores": [
+        8,
+        9,
+        10
+      ],
+      "meses_novos": [
+        6,
+        7,
+        8
+      ]
+    },
+    {
+      "id": "louro_cerejo",
+      "nome": "Louro-cerejo",
+      "taxon": "Prunus laurocerasus",
+      "metodo": "estacas",
+      "nota_anterior": null,
+      "nota_nova": "Estacas semilenhosas do fim do verão ao outono ou lenhosas do fim do outono ao inverno. Julho do calendário anterior não é confirmado pela RHS.",
+      "fonte_titulo": "RHS — Prunus laurocerasus; propagação",
+      "fonte_url": "https://www.rhs.org.uk/plants/13977/prunus-laurocerasus/details",
+      "meses_anteriores": [
+        7,
+        8,
+        9,
+        10
+      ]
+    },
+    {
+      "id": "buxo",
+      "nome": "Buxo",
+      "taxon": "Buxus sempervirens",
+      "metodo": "estacas",
+      "nota_anterior": null,
+      "nota_nova": "Estacas semilenhosas de rebentos firmes do ano, sobretudo do verão ao início do outono; novembro não é confirmado para este tipo de estaca.",
+      "fonte_titulo": "RHS — Buxus sempervirens; propagação",
+      "fonte_url": "https://www.rhs.org.uk/plants/2579/buxus-sempervirens/details",
+      "meses_anteriores": [
+        6,
+        8,
+        9,
+        10,
+        11
+      ],
+      "meses_novos": [
+        6,
+        8,
+        9,
+        10
+      ]
+    },
+    {
+      "id": "fotinia",
+      "nome": "Fotínia",
+      "taxon": "Photinia × fraseri",
+      "metodo": "sementeira",
+      "nota_anterior": null,
+      "nota_nova": "Semear sementes maduras de frutos viáveis; a germinação e outubro–novembro não estão confirmados. Sendo híbrido, a descendência não conserva necessariamente a cultivar.",
+      "fonte_titulo": "RHS — Propagation techniques; variedades não fiéis por semente",
+      "fonte_url": "https://www.rhs.org.uk/propagation/techniques",
+      "meses_anteriores": [
+        10,
+        11
+      ]
+    },
+    {
+      "id": "louro_cerejo",
+      "nome": "Louro-cerejo",
+      "taxon": "Prunus laurocerasus",
+      "metodo": "sementeira",
+      "nota_anterior": null,
+      "nota_nova": "Recolher frutos maduros, separar e limpar as sementes e semear no outono. Sementes e folhas são tóxicas por ingestão; manusear sem ingerir.",
+      "fonte_titulo": "RHS — Prunus laurocerasus; propagação e toxicidade",
+      "fonte_url": "https://www.rhs.org.uk/plants/13977/prunus-laurocerasus/details",
+      "meses_anteriores": [
+        10,
+        11
+      ]
+    }
+  ],
+  "meses_alterados": [
+    {
+      "id": "folhado",
+      "metodo": "estacas",
+      "anterior": [
+        8,
+        9,
+        10
+      ],
+      "novo": [
+        7,
+        8,
+        9
+      ],
+      "justificacao": "RHS estacas semilenhosas no verão; outubro não sustentado"
+    },
+    {
+      "id": "azereiro",
+      "metodo": "estacas",
+      "anterior": [
+        8,
+        9,
+        10
+      ],
+      "novo": [
+        6,
+        7,
+        8
+      ],
+      "justificacao": "RHS estacas tenras no início do verão e PFAF semilenhosas em julho/agosto; setembro/outubro sem apoio"
+    },
+    {
+      "id": "buxo",
+      "metodo": "estacas",
+      "anterior": [
+        6,
+        8,
+        9,
+        10,
+        11
+      ],
+      "novo": [
+        6,
+        8,
+        9,
+        10
+      ],
+      "justificacao": "RHS estacas semilenhosas no verão; EBTS até meados do outono, novembro não sustentado"
+    }
+  ],
+  "estados_alterados": []
+}
