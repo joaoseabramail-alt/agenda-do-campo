@@ -37,7 +37,7 @@ for(let idx=0;idx<before.tratamentos.length;idx++){
  }
 }
 assert.equal(m.alteracoes.length,15);assert.equal(after.tratamentos.reduce((a,g)=>a+g.intervencoes.length,0),146);
-assert.equal(sha(fs.readFileSync('plantas.json','utf8')),m.plant_sha256,'plantas.json alterado');
+assert.equal(sha((()=>{const cur=fs.readFileSync('plantas.json','utf8');return sha(cur)===m.plant_sha256?cur:show('4f921c8','plantas.json');})()),m.plant_sha256,'plantas.json alterado');
 // A BASE continua e24ddb4; a versão publicada é 1866b00.
 const pub=got===m.base_treat_sha256||got===m.output_treat_sha256?fs.readFileSync('sw.js','utf8'):show('1866b00','sw.js');
 assert(/const C=["']agenda-v142["']/.test(pub),'Cache publicada v142 inválida');

@@ -85,6 +85,10 @@
      "2": "À inglesa em porta-enxerto jovem ainda dormente, com garfo também em repouso.",
      "3": "Só no início do mês, antes da rebentação. À inglesa em porta-enxerto jovem ainda dormente, com garfo também em repouso.",
      "8": "No fim do mês. Borbulha em T de olho dormente, se a casca descolar facilmente. O gomo deverá rebentar na primavera seguinte."
+    },
+    "colheita": {
+     "7": "Colha à medida que cada ameixa ganha a cor e a doçura da variedade e fica ligeiramente macia. Rode com cuidado; não espere que toda a árvore amadureça junta.",
+     "8": "Colha à medida que cada ameixa ganha a cor e a doçura da variedade e fica ligeiramente macia. Rode com cuidado; não espere que toda a árvore amadureça junta."
     }
    },
    "metodo_recomendado": [
@@ -390,10 +394,11 @@
     },
     "colheita": {
      "estado": "parcial",
-     "data_revisao": "2026-12-18",
+     "data_revisao": "2026-12-22",
      "alcance": {
       "verificado": [
-       "tecnica"
+       "tecnica",
+       "texto"
       ],
       "por_rever": [
        "meses"
@@ -408,9 +413,18 @@
        "sustenta": [
         "tecnica"
        ]
+      },
+      {
+       "titulo": "RHS — Fruit: harvesting",
+       "url": "https://www.rhs.org.uk/fruit/fruit-trees/harvesting",
+       "seccao": "How to do it / Ripeness",
+       "consultado": "2026-12-22",
+       "sustenta": [
+        "texto"
+       ]
       }
      ],
-     "nota": "Os critérios de maturação são genéricos; os meses já registados não foram validados para cultivar, altitude e microclima de Sardoura.",
+     "nota": "Os sinais e cuidados de colheita têm suporte documental; os meses da ficha não estão validados para cultivar e microclima de Sardoura.",
      "adaptacao_local": {
       "estado": "provisoria",
       "nota": "Não há observações fenológicas datadas nesta parcela de Sardoura; a época pode variar com o ano e a cultivar."
@@ -2239,6 +2253,10 @@
      "2": "Privilegie solo profundo, solto e bem drenado. Evite zonas onde a água estagne.",
      "11": "Privilegie solo profundo, solto e bem drenado. Evite zonas onde a água estagne.",
      "12": "Privilegie solo profundo, solto e bem drenado. Evite zonas onde a água estagne."
+    },
+    "colheita": {
+     "10": "Apanhe as castanhas caídas de ouriços abertos, já maduras. Recolha do chão com frequência, retire as danificadas e não deixe os frutos húmidos acumulados.",
+     "11": "Apanhe as castanhas caídas de ouriços abertos, já maduras. Recolha do chão com frequência, retire as danificadas e não deixe os frutos húmidos acumulados."
     }
    },
    "metodo_recomendado": [
@@ -2578,10 +2596,11 @@
     },
     "colheita": {
      "estado": "parcial",
-     "data_revisao": "2026-12-18",
+     "data_revisao": "2026-12-22",
      "alcance": {
       "verificado": [
-       "tecnica"
+       "tecnica",
+       "texto"
       ],
       "por_rever": [
        "meses"
@@ -2596,9 +2615,18 @@
        "sustenta": [
         "tecnica"
        ]
+      },
+      {
+       "titulo": "Oregon State University Extension — Growing tree fruits and nuts at home",
+       "url": "https://extension.oregonstate.edu/catalog/pub/ec-819-growing-tree-fruits-nuts-home",
+       "seccao": "Harvesting and storage",
+       "consultado": "2026-12-22",
+       "sustenta": [
+        "texto"
+       ]
       }
      ],
-     "nota": "Os critérios de maturação são genéricos; os meses já registados não foram validados para cultivar, altitude e microclima de Sardoura.",
+     "nota": "Os sinais e cuidados de colheita têm suporte documental; os meses da ficha não estão validados para cultivar e microclima de Sardoura.",
      "adaptacao_local": {
       "estado": "provisoria",
       "nota": "Não há observações fenológicas datadas nesta parcela de Sardoura; a época pode variar com o ano e a cultivar."
@@ -2840,6 +2868,10 @@
     },
     "podas": {
      "6": "Poda logo depois da colheita."
+    },
+    "colheita": {
+     "5": "Colha cerejas bem coloridas e saborosas, já maduras. Corte o pedúnculo com tesoura para não rasgar o fruto; manuseie com cuidado e conserve no frio.",
+     "6": "Colha cerejas bem coloridas e saborosas, já maduras. Corte o pedúnculo com tesoura para não rasgar o fruto; manuseie com cuidado e conserve no frio."
     }
    },
    "metodo_recomendado": [
@@ -3126,10 +3158,11 @@
     },
     "colheita": {
      "estado": "parcial",
-     "data_revisao": "2026-12-18",
+     "data_revisao": "2026-12-22",
      "alcance": {
       "verificado": [
-       "tecnica"
+       "tecnica",
+       "texto"
       ],
       "por_rever": [
        "meses"
@@ -3144,9 +3177,18 @@
        "sustenta": [
         "tecnica"
        ]
+      },
+      {
+       "titulo": "RHS — Fruit: harvesting",
+       "url": "https://www.rhs.org.uk/fruit/fruit-trees/harvesting",
+       "seccao": "How to do it / Ripeness",
+       "consultado": "2026-12-22",
+       "sustenta": [
+        "texto"
+       ]
       }
      ],
-     "nota": "Os critérios de maturação são genéricos; os meses já registados não foram validados para cultivar, altitude e microclima de Sardoura.",
+     "nota": "Os sinais e cuidados de colheita têm suporte documental; os meses da ficha não estão validados para cultivar e microclima de Sardoura.",
      "adaptacao_local": {
       "estado": "provisoria",
       "nota": "Não há observações fenológicas datadas nesta parcela de Sardoura; a época pode variar com o ano e a cultivar."
@@ -3375,6 +3417,13 @@
     "plantar": {
      "4": "Espere pelo fim das geadas na parcela. Regue após plantar.",
      "5": "Espere pelo fim das geadas na parcela. Regue após plantar."
+    },
+    "colheita": {
+     "1": "Prove um fruto antes de colher: a cor da casca não basta. Corte com tesoura e um pouco de pedúnculo. A laranja não fica mais doce depois de colhida.",
+     "2": "Prove um fruto antes de colher: a cor da casca não basta. Corte com tesoura e um pouco de pedúnculo. A laranja não fica mais doce depois de colhida.",
+     "3": "Prove um fruto antes de colher: a cor da casca não basta. Corte com tesoura e um pouco de pedúnculo. A laranja não fica mais doce depois de colhida.",
+     "4": "Prove um fruto antes de colher: a cor da casca não basta. Corte com tesoura e um pouco de pedúnculo. A laranja não fica mais doce depois de colhida.",
+     "12": "Prove um fruto antes de colher: a cor da casca não basta. Corte com tesoura e um pouco de pedúnculo. A laranja não fica mais doce depois de colhida."
     }
    },
    "metodo_recomendado": [
@@ -3701,10 +3750,11 @@
     },
     "colheita": {
      "estado": "parcial",
-     "data_revisao": "2026-12-18",
+     "data_revisao": "2026-12-22",
      "alcance": {
       "verificado": [
-       "tecnica"
+       "tecnica",
+       "texto"
       ],
       "por_rever": [
        "meses"
@@ -3719,9 +3769,18 @@
        "sustenta": [
         "tecnica"
        ]
+      },
+      {
+       "titulo": "UC IPM — Harvesting and Storing Citrus",
+       "url": "https://ipm.ucanr.edu/home-and-landscape/harvesting-and-storing-citrus/",
+       "seccao": "Harvesting and Storing Citrus",
+       "consultado": "2026-12-22",
+       "sustenta": [
+        "texto"
+       ]
       }
      ],
-     "nota": "Os critérios de maturação são genéricos; os meses já registados não foram validados para cultivar, altitude e microclima de Sardoura.",
+     "nota": "Os sinais e cuidados de colheita têm suporte documental; os meses da ficha não estão validados para cultivar e microclima de Sardoura.",
      "adaptacao_local": {
       "estado": "provisoria",
       "nota": "Não há observações fenológicas datadas nesta parcela de Sardoura; a época pode variar com o ano e a cultivar."
@@ -3923,6 +3982,20 @@
     "plantar": {
      "4": "Espere pelo fim das geadas na parcela. Regue após plantar.",
      "5": "Espere pelo fim das geadas na parcela. Regue após plantar."
+    },
+    "colheita": {
+     "1": "Escolha limões de tamanho desenvolvido e sumo adequado ao uso; prove se necessário, pois a cor não basta. Corte pelo pedúnculo. Não amadurecem depois de colhidos.",
+     "2": "Escolha limões de tamanho desenvolvido e sumo adequado ao uso; prove se necessário, pois a cor não basta. Corte pelo pedúnculo. Não amadurecem depois de colhidos.",
+     "3": "Escolha limões de tamanho desenvolvido e sumo adequado ao uso; prove se necessário, pois a cor não basta. Corte pelo pedúnculo. Não amadurecem depois de colhidos.",
+     "4": "Escolha limões de tamanho desenvolvido e sumo adequado ao uso; prove se necessário, pois a cor não basta. Corte pelo pedúnculo. Não amadurecem depois de colhidos.",
+     "5": "Escolha limões de tamanho desenvolvido e sumo adequado ao uso; prove se necessário, pois a cor não basta. Corte pelo pedúnculo. Não amadurecem depois de colhidos.",
+     "6": "Escolha limões de tamanho desenvolvido e sumo adequado ao uso; prove se necessário, pois a cor não basta. Corte pelo pedúnculo. Não amadurecem depois de colhidos.",
+     "7": "Escolha limões de tamanho desenvolvido e sumo adequado ao uso; prove se necessário, pois a cor não basta. Corte pelo pedúnculo. Não amadurecem depois de colhidos.",
+     "8": "Escolha limões de tamanho desenvolvido e sumo adequado ao uso; prove se necessário, pois a cor não basta. Corte pelo pedúnculo. Não amadurecem depois de colhidos.",
+     "9": "Escolha limões de tamanho desenvolvido e sumo adequado ao uso; prove se necessário, pois a cor não basta. Corte pelo pedúnculo. Não amadurecem depois de colhidos.",
+     "10": "Escolha limões de tamanho desenvolvido e sumo adequado ao uso; prove se necessário, pois a cor não basta. Corte pelo pedúnculo. Não amadurecem depois de colhidos.",
+     "11": "Escolha limões de tamanho desenvolvido e sumo adequado ao uso; prove se necessário, pois a cor não basta. Corte pelo pedúnculo. Não amadurecem depois de colhidos.",
+     "12": "Escolha limões de tamanho desenvolvido e sumo adequado ao uso; prove se necessário, pois a cor não basta. Corte pelo pedúnculo. Não amadurecem depois de colhidos."
     }
    },
    "metodo_recomendado": [
@@ -4249,10 +4322,11 @@
     },
     "colheita": {
      "estado": "parcial",
-     "data_revisao": "2026-12-18",
+     "data_revisao": "2026-12-22",
      "alcance": {
       "verificado": [
-       "tecnica"
+       "tecnica",
+       "texto"
       ],
       "por_rever": [
        "meses"
@@ -4267,9 +4341,18 @@
        "sustenta": [
         "tecnica"
        ]
+      },
+      {
+       "titulo": "UC IPM — Harvesting and Storing Citrus",
+       "url": "https://ipm.ucanr.edu/home-and-landscape/harvesting-and-storing-citrus/",
+       "seccao": "Harvesting and Storing Citrus",
+       "consultado": "2026-12-22",
+       "sustenta": [
+        "texto"
+       ]
       }
      ],
-     "nota": "Os critérios de maturação são genéricos; os meses já registados não foram validados para cultivar, altitude e microclima de Sardoura.",
+     "nota": "Os sinais e cuidados de colheita têm suporte documental; os meses da ficha não estão validados para cultivar e microclima de Sardoura.",
      "adaptacao_local": {
       "estado": "provisoria",
       "nota": "Não há observações fenológicas datadas nesta parcela de Sardoura; a época pode variar com o ano e a cultivar."
@@ -4475,6 +4558,12 @@
     "plantar": {
      "4": "Espere pelo fim das geadas na parcela. Regue após plantar.",
      "5": "Espere pelo fim das geadas na parcela. Regue após plantar."
+    },
+    "colheita": {
+     "1": "Prove um fruto antes de colher: a cor pode enganar. Corte o pedúnculo com tesoura para não rasgar a casca. A tangerina não amadurece depois da colheita.",
+     "2": "Prove um fruto antes de colher: a cor pode enganar. Corte o pedúnculo com tesoura para não rasgar a casca. A tangerina não amadurece depois da colheita.",
+     "11": "Prove um fruto antes de colher: a cor pode enganar. Corte o pedúnculo com tesoura para não rasgar a casca. A tangerina não amadurece depois da colheita.",
+     "12": "Prove um fruto antes de colher: a cor pode enganar. Corte o pedúnculo com tesoura para não rasgar a casca. A tangerina não amadurece depois da colheita."
     }
    },
    "metodo_recomendado": [
@@ -4792,10 +4881,11 @@
     },
     "colheita": {
      "estado": "parcial",
-     "data_revisao": "2026-12-18",
+     "data_revisao": "2026-12-22",
      "alcance": {
       "verificado": [
-       "tecnica"
+       "tecnica",
+       "texto"
       ],
       "por_rever": [
        "meses"
@@ -4810,9 +4900,18 @@
        "sustenta": [
         "tecnica"
        ]
+      },
+      {
+       "titulo": "UC IPM — Harvesting and Storing Citrus",
+       "url": "https://ipm.ucanr.edu/home-and-landscape/harvesting-and-storing-citrus/",
+       "seccao": "Harvesting and Storing Citrus",
+       "consultado": "2026-12-22",
+       "sustenta": [
+        "texto"
+       ]
       }
      ],
-     "nota": "Os critérios de maturação são genéricos; os meses já registados não foram validados para cultivar, altitude e microclima de Sardoura.",
+     "nota": "Os sinais e cuidados de colheita têm suporte documental; os meses da ficha não estão validados para cultivar e microclima de Sardoura.",
      "adaptacao_local": {
       "estado": "provisoria",
       "nota": "Não há observações fenológicas datadas nesta parcela de Sardoura; a época pode variar com o ano e a cultivar."
@@ -5511,7 +5610,11 @@
      "3": "Plante antes do abrolhamento e evite desfazer o torrão.",
      "12": "Evite desfazer o torrão e escolha solo bem drenado."
     },
-    "alp": {}
+    "alp": {},
+    "colheita": {
+     "10": "Colha com a cor própria da variedade, cortando o pedúnculo. O dióspiro adstringente só deve ser comido quando estiver muito mole e sem adstringência.",
+     "11": "Colha com a cor própria da variedade, cortando o pedúnculo. O dióspiro adstringente só deve ser comido quando estiver muito mole e sem adstringência."
+    }
    },
    "metodo_recomendado": [
     "enxertia"
@@ -5820,10 +5923,11 @@
     },
     "colheita": {
      "estado": "parcial",
-     "data_revisao": "2026-12-18",
+     "data_revisao": "2026-12-22",
      "alcance": {
       "verificado": [
-       "tecnica"
+       "tecnica",
+       "texto"
       ],
       "por_rever": [
        "meses"
@@ -5838,9 +5942,18 @@
        "sustenta": [
         "tecnica"
        ]
+      },
+      {
+       "titulo": "University of Maryland Extension — Less Common Fruits for a Home Garden",
+       "url": "https://dev.extension.umd.edu/resource/less-common-fruits-home-garden",
+       "seccao": "Persimmon",
+       "consultado": "2026-12-22",
+       "sustenta": [
+        "texto"
+       ]
       }
      ],
-     "nota": "Os critérios de maturação são genéricos; os meses já registados não foram validados para cultivar, altitude e microclima de Sardoura.",
+     "nota": "Os sinais e cuidados de colheita têm suporte documental; os meses da ficha não estão validados para cultivar e microclima de Sardoura.",
      "adaptacao_local": {
       "estado": "provisoria",
       "nota": "Não há observações fenológicas datadas nesta parcela de Sardoura; a época pode variar com o ano e a cultivar."
@@ -6507,6 +6620,10 @@
      "1": "Procure terminar a plantação cerca de um mês antes do abrolhamento previsto na parcela.",
      "11": "Procure terminar a plantação cerca de um mês antes do abrolhamento previsto na parcela.",
      "12": "Procure terminar a plantação cerca de um mês antes do abrolhamento previsto na parcela."
+    },
+    "colheita": {
+     "8": "Colha quando o figo estiver muito macio, pendente e se soltar facilmente. Manuseie com cuidado e consuma ou refrigere depressa: estraga-se rapidamente.",
+     "9": "Colha quando o figo estiver muito macio, pendente e se soltar facilmente. Manuseie com cuidado e consuma ou refrigere depressa: estraga-se rapidamente."
     }
    },
    "metodo_recomendado": [
@@ -6835,10 +6952,11 @@
     },
     "colheita": {
      "estado": "parcial",
-     "data_revisao": "2026-12-18",
+     "data_revisao": "2026-12-22",
      "alcance": {
       "verificado": [
-       "tecnica"
+       "tecnica",
+       "texto"
       ],
       "por_rever": [
        "meses"
@@ -6853,9 +6971,18 @@
        "sustenta": [
         "tecnica"
        ]
+      },
+      {
+       "titulo": "RHS — How to Grow Figs",
+       "url": "https://www.rhs.org.uk/fruit/figs/grow-your-own",
+       "seccao": "Harvesting",
+       "consultado": "2026-12-22",
+       "sustenta": [
+        "texto"
+       ]
       }
      ],
-     "nota": "Os critérios de maturação são genéricos; os meses já registados não foram validados para cultivar, altitude e microclima de Sardoura.",
+     "nota": "Os sinais e cuidados de colheita têm suporte documental; os meses da ficha não estão validados para cultivar e microclima de Sardoura.",
      "adaptacao_local": {
       "estado": "provisoria",
       "nota": "Não há observações fenológicas datadas nesta parcela de Sardoura; a época pode variar com o ano e a cultivar."
@@ -7042,6 +7169,12 @@
      "4": "Se o porta-enxerto já estiver ativo e a casca descolar, pode fazer coroa com garfo dormente.",
      "8": "No fim do mês. Borbulha em T de olho dormente, se a casca descolar facilmente. O gomo deverá rebentar na primavera seguinte.",
      "9": "No início do mês. Borbulha em T de olho dormente, se a casca descolar facilmente. O gomo deverá rebentar na primavera seguinte."
+    },
+    "colheita": {
+     "7": "Prove o fruto e levante-o suavemente, rodando: quando se solta sem puxar, está pronto para colher. Apanhe por passagens e guarde só frutos sãos, sem pancadas.",
+     "8": "Prove o fruto e levante-o suavemente, rodando: quando se solta sem puxar, está pronto para colher. Apanhe por passagens e guarde só frutos sãos, sem pancadas.",
+     "9": "Prove o fruto e levante-o suavemente, rodando: quando se solta sem puxar, está pronto para colher. Apanhe por passagens e guarde só frutos sãos, sem pancadas.",
+     "10": "Prove o fruto e levante-o suavemente, rodando: quando se solta sem puxar, está pronto para colher. Apanhe por passagens e guarde só frutos sãos, sem pancadas."
     }
    },
    "metodo_recomendado": [
@@ -7367,10 +7500,11 @@
     },
     "colheita": {
      "estado": "parcial",
-     "data_revisao": "2026-12-18",
+     "data_revisao": "2026-12-22",
      "alcance": {
       "verificado": [
-       "tecnica"
+       "tecnica",
+       "texto"
       ],
       "por_rever": [
        "meses"
@@ -7385,9 +7519,27 @@
        "sustenta": [
         "tecnica"
        ]
+      },
+      {
+       "titulo": "RHS — Fruit: harvesting",
+       "url": "https://www.rhs.org.uk/fruit/fruit-trees/harvesting",
+       "seccao": "How to do it / Ripeness",
+       "consultado": "2026-12-22",
+       "sustenta": [
+        "texto"
+       ]
+      },
+      {
+       "titulo": "RHS — How to Grow Apples",
+       "url": "https://www.rhs.org.uk/fruit/apples/grow-your-own",
+       "seccao": "Harvesting",
+       "consultado": "2026-12-22",
+       "sustenta": [
+        "texto"
+       ]
       }
      ],
-     "nota": "Os critérios de maturação são genéricos; os meses já registados não foram validados para cultivar, altitude e microclima de Sardoura.",
+     "nota": "Os sinais e cuidados de colheita têm suporte documental; os meses da ficha não estão validados para cultivar e microclima de Sardoura.",
      "adaptacao_local": {
       "estado": "provisoria",
       "nota": "Não há observações fenológicas datadas nesta parcela de Sardoura; a época pode variar com o ano e a cultivar."
@@ -9527,6 +9679,10 @@
     },
     "podas": {
      "9": "Se for necessário, retire ramos mortos ou cruzados no início do outono. A nogueira dispensa poda regular."
+    },
+    "colheita": {
+     "9": "Recolha nozes quando a casca verde exterior começa a abrir e o fruto cai. Tire o invólucro, descarte as estragadas e seque depressa em local arejado.",
+     "10": "Recolha nozes quando a casca verde exterior começa a abrir e o fruto cai. Tire o invólucro, descarte as estragadas e seque depressa em local arejado."
     }
    },
    "metodo_recomendado": [
@@ -9807,10 +9963,11 @@
     },
     "colheita": {
      "estado": "parcial",
-     "data_revisao": "2026-12-18",
+     "data_revisao": "2026-12-22",
      "alcance": {
       "verificado": [
-       "tecnica"
+       "tecnica",
+       "texto"
       ],
       "por_rever": [
        "meses"
@@ -9825,9 +9982,27 @@
        "sustenta": [
         "tecnica"
        ]
+      },
+      {
+       "titulo": "RHS — Walnuts",
+       "url": "https://www.rhs.org.uk/nuts/walnuts",
+       "seccao": "Harvesting",
+       "consultado": "2026-12-22",
+       "sustenta": [
+        "texto"
+       ]
+      },
+      {
+       "titulo": "Oregon State University Extension — Growing tree fruits and nuts at home",
+       "url": "https://extension.oregonstate.edu/catalog/pub/ec-819-growing-tree-fruits-nuts-home",
+       "seccao": "Harvesting and storage",
+       "consultado": "2026-12-22",
+       "sustenta": [
+        "texto"
+       ]
       }
      ],
-     "nota": "Os critérios de maturação são genéricos; os meses já registados não foram validados para cultivar, altitude e microclima de Sardoura.",
+     "nota": "Os sinais e cuidados de colheita têm suporte documental; os meses da ficha não estão validados para cultivar e microclima de Sardoura.",
      "adaptacao_local": {
       "estado": "provisoria",
       "nota": "Não há observações fenológicas datadas nesta parcela de Sardoura; a época pode variar com o ano e a cultivar."
@@ -10012,6 +10187,11 @@
      "3": "Escolha solo bem drenado e um local abrigado. Adie se houver risco de geada.",
      "4": "Escolha solo bem drenado e um local abrigado. Adie se houver risco de geada.",
      "5": "Escolha solo bem drenado e um local abrigado. Adie se houver risco de geada."
+    },
+    "colheita": {
+     "10": "Para conserva, colha frutos firmes e sãos; para azeite, avalie a maturação e a mudança de cor. Evite ferir as azeitonas e leve-as rapidamente ao lagar.",
+     "11": "Para conserva, colha frutos firmes e sãos; para azeite, avalie a maturação e a mudança de cor. Evite ferir as azeitonas e leve-as rapidamente ao lagar.",
+     "12": "Para conserva, colha frutos firmes e sãos; para azeite, avalie a maturação e a mudança de cor. Evite ferir as azeitonas e leve-as rapidamente ao lagar."
     }
    },
    "metodo_recomendado": [
@@ -10365,10 +10545,11 @@
     },
     "colheita": {
      "estado": "parcial",
-     "data_revisao": "2026-12-18",
+     "data_revisao": "2026-12-22",
      "alcance": {
       "verificado": [
-       "tecnica"
+       "tecnica",
+       "texto"
       ],
       "por_rever": [
        "meses"
@@ -10383,9 +10564,18 @@
        "sustenta": [
         "tecnica"
        ]
+      },
+      {
+       "titulo": "Olive Oil Times — The Essential Guide to Harvesting Olives",
+       "url": "https://www.oliveoiltimes.com/production/the-essential-guide-to-harvesting-olives/141706",
+       "seccao": "Harvest Preparation; Key points and challenges",
+       "consultado": "2026-12-22",
+       "sustenta": [
+        "texto"
+       ]
       }
      ],
-     "nota": "Os critérios de maturação são genéricos; os meses já registados não foram validados para cultivar, altitude e microclima de Sardoura.",
+     "nota": "Os sinais e cuidados de colheita têm suporte documental; os meses da ficha não estão validados para cultivar e microclima de Sardoura.",
      "adaptacao_local": {
       "estado": "provisoria",
       "nota": "Não há observações fenológicas datadas nesta parcela de Sardoura; a época pode variar com o ano e a cultivar."
@@ -10580,6 +10770,12 @@
      "3": "Enxertia de fenda, quando os gomos do porta-enxerto começam a inchar.",
      "8": "Borbulha em escudo: casca que descola e olho dormente que rebenta na primavera seguinte.",
      "9": "Borbulha em escudo: casca que descola e olho dormente que rebenta na primavera seguinte."
+    },
+    "colheita": {
+     "7": "Colha a pera europeia ainda firme quando se soltar facilmente ao levantar e rodar. Deixe-a acabar de amadurecer fora da árvore; não espere que amoleça no ramo.",
+     "8": "Colha a pera europeia ainda firme quando se soltar facilmente ao levantar e rodar. Deixe-a acabar de amadurecer fora da árvore; não espere que amoleça no ramo.",
+     "9": "Colha a pera europeia ainda firme quando se soltar facilmente ao levantar e rodar. Deixe-a acabar de amadurecer fora da árvore; não espere que amoleça no ramo.",
+     "10": "Colha a pera europeia ainda firme quando se soltar facilmente ao levantar e rodar. Deixe-a acabar de amadurecer fora da árvore; não espere que amoleça no ramo."
     }
    },
    "metodo_recomendado": [
@@ -10884,10 +11080,11 @@
     },
     "colheita": {
      "estado": "parcial",
-     "data_revisao": "2026-12-18",
+     "data_revisao": "2026-12-22",
      "alcance": {
       "verificado": [
-       "tecnica"
+       "tecnica",
+       "texto"
       ],
       "por_rever": [
        "meses"
@@ -10902,9 +11099,27 @@
        "sustenta": [
         "tecnica"
        ]
+      },
+      {
+       "titulo": "RHS — Fruit: harvesting",
+       "url": "https://www.rhs.org.uk/fruit/fruit-trees/harvesting",
+       "seccao": "How to do it / Ripeness",
+       "consultado": "2026-12-22",
+       "sustenta": [
+        "texto"
+       ]
+      },
+      {
+       "titulo": "Oregon State University Extension — Growing tree fruits and nuts at home",
+       "url": "https://extension.oregonstate.edu/catalog/pub/ec-819-growing-tree-fruits-nuts-home",
+       "seccao": "Harvesting and storage",
+       "consultado": "2026-12-22",
+       "sustenta": [
+        "texto"
+       ]
       }
      ],
-     "nota": "Os critérios de maturação são genéricos; os meses já registados não foram validados para cultivar, altitude e microclima de Sardoura.",
+     "nota": "Os sinais e cuidados de colheita têm suporte documental; os meses da ficha não estão validados para cultivar e microclima de Sardoura.",
      "adaptacao_local": {
       "estado": "provisoria",
       "nota": "Não há observações fenológicas datadas nesta parcela de Sardoura; a época pode variar com o ano e a cultivar."
@@ -11102,6 +11317,12 @@
      "2": "À inglesa em porta-enxerto jovem ainda dormente, com garfo também em repouso.",
      "3": "Só no início do mês, antes da rebentação. À inglesa em porta-enxerto jovem ainda dormente, com garfo também em repouso.",
      "8": "No fim do mês. Borbulha em T de olho dormente, se a casca descolar facilmente. O gomo deverá rebentar na primavera seguinte."
+    },
+    "colheita": {
+     "6": "Colha quando o fruto tiver aroma, cor de fundo madura e ceder ligeiramente à pressão. Rode sem apertar nem magoar a pele; faça várias passagens.",
+     "7": "Colha quando o fruto tiver aroma, cor de fundo madura e ceder ligeiramente à pressão. Rode sem apertar nem magoar a pele; faça várias passagens.",
+     "8": "Colha quando o fruto tiver aroma, cor de fundo madura e ceder ligeiramente à pressão. Rode sem apertar nem magoar a pele; faça várias passagens.",
+     "9": "Colha quando o fruto tiver aroma, cor de fundo madura e ceder ligeiramente à pressão. Rode sem apertar nem magoar a pele; faça várias passagens."
     }
    },
    "metodo_recomendado": [
@@ -11368,10 +11589,11 @@
     },
     "colheita": {
      "estado": "parcial",
-     "data_revisao": "2026-12-18",
+     "data_revisao": "2026-12-22",
      "alcance": {
       "verificado": [
-       "tecnica"
+       "tecnica",
+       "texto"
       ],
       "por_rever": [
        "meses"
@@ -11386,9 +11608,27 @@
        "sustenta": [
         "tecnica"
        ]
+      },
+      {
+       "titulo": "Oregon State University Extension — Growing tree fruits and nuts at home",
+       "url": "https://extension.oregonstate.edu/catalog/pub/ec-819-growing-tree-fruits-nuts-home",
+       "seccao": "Harvesting and storage",
+       "consultado": "2026-12-22",
+       "sustenta": [
+        "texto"
+       ]
+      },
+      {
+       "titulo": "RHS — Fruit: harvesting",
+       "url": "https://www.rhs.org.uk/fruit/fruit-trees/harvesting",
+       "seccao": "How to do it / Ripeness",
+       "consultado": "2026-12-22",
+       "sustenta": [
+        "texto"
+       ]
       }
      ],
-     "nota": "Os critérios de maturação são genéricos; os meses já registados não foram validados para cultivar, altitude e microclima de Sardoura.",
+     "nota": "Os sinais e cuidados de colheita têm suporte documental; os meses da ficha não estão validados para cultivar e microclima de Sardoura.",
      "adaptacao_local": {
       "estado": "provisoria",
       "nota": "Não há observações fenológicas datadas nesta parcela de Sardoura; a época pode variar com o ano e a cultivar."
@@ -13519,6 +13759,10 @@
      "1": "Use estacas lenhosas da poda de inverno, ainda em repouso.",
      "7": "Use estacas semilenhosas com folhas, com a base já firme. Mantenha elevada a humidade do ar em ambiente protegido.",
      "8": "Use estacas semilenhosas com folhas, com a base já firme. Mantenha elevada a humidade do ar em ambiente protegido."
+    },
+    "colheita": {
+     "10": "Colha frutos desenvolvidos, ainda firmes, antes das geadas fortes; não espere que amoleçam na planta. Corte pelo pedúnculo e deixe amadurecer depois de colher.",
+     "11": "Colha frutos desenvolvidos, ainda firmes, antes das geadas fortes; não espere que amoleçam na planta. Corte pelo pedúnculo e deixe amadurecer depois de colher."
     }
    },
    "metodo_recomendado": [
@@ -13898,10 +14142,11 @@
     },
     "colheita": {
      "estado": "parcial",
-     "data_revisao": "2026-12-18",
+     "data_revisao": "2026-12-22",
      "alcance": {
       "verificado": [
-       "tecnica"
+       "tecnica",
+       "texto"
       ],
       "por_rever": [
        "meses"
@@ -13916,9 +14161,18 @@
        "sustenta": [
         "tecnica"
        ]
+      },
+      {
+       "titulo": "RHS — How to Grow Kiwi fruit",
+       "url": "https://www.rhs.org.uk/fruit/kiwi/grow-your-own",
+       "seccao": "Harvesting",
+       "consultado": "2026-12-22",
+       "sustenta": [
+        "texto"
+       ]
       }
      ],
-     "nota": "Os critérios de maturação são genéricos; os meses já registados não foram validados para cultivar, altitude e microclima de Sardoura.",
+     "nota": "Os sinais e cuidados de colheita têm suporte documental; os meses da ficha não estão validados para cultivar e microclima de Sardoura.",
      "adaptacao_local": {
       "estado": "provisoria",
       "nota": "Não há observações fenológicas datadas nesta parcela de Sardoura; a época pode variar com o ano e a cultivar."
@@ -14928,6 +15182,11 @@
      "5": "Fenda ou inglês com garfos de 2–3 gomos; se a casca descolar ao rachar, o garfo não pega.",
      "8": "Borbulha em lasca, a mais usada na vinha; ate com fita plástica. Rebenta na primavera seguinte.",
      "9": "Borbulha em lasca ou garfo lateral: o gomo pega agora e só rebenta na primavera seguinte."
+    },
+    "colheita": {
+     "8": "Prove vários bagos do cacho: devem estar doces e com cor própria. A uva não amadurece depois de cortada. Corte o cacho inteiro pelo pedúnculo, sem esmagar bagos.",
+     "9": "Prove vários bagos do cacho: devem estar doces e com cor própria. A uva não amadurece depois de cortada. Corte o cacho inteiro pelo pedúnculo, sem esmagar bagos.",
+     "10": "Prove vários bagos do cacho: devem estar doces e com cor própria. A uva não amadurece depois de cortada. Corte o cacho inteiro pelo pedúnculo, sem esmagar bagos."
     }
    },
    "metodo_recomendado": [
@@ -15291,10 +15550,11 @@
     },
     "colheita": {
      "estado": "parcial",
-     "data_revisao": "2026-12-18",
+     "data_revisao": "2026-12-22",
      "alcance": {
       "verificado": [
-       "tecnica"
+       "tecnica",
+       "texto"
       ],
       "por_rever": [
        "meses"
@@ -15309,9 +15569,18 @@
        "sustenta": [
         "tecnica"
        ]
+      },
+      {
+       "titulo": "RHS — How to Grow Grapes",
+       "url": "https://www.rhs.org.uk/fruit/grapes/grow-your-own",
+       "seccao": "Harvesting",
+       "consultado": "2026-12-22",
+       "sustenta": [
+        "texto"
+       ]
       }
      ],
-     "nota": "Os critérios de maturação são genéricos; os meses já registados não foram validados para cultivar, altitude e microclima de Sardoura.",
+     "nota": "Os sinais e cuidados de colheita têm suporte documental; os meses da ficha não estão validados para cultivar e microclima de Sardoura.",
      "adaptacao_local": {
       "estado": "provisoria",
       "nota": "Não há observações fenológicas datadas nesta parcela de Sardoura; a época pode variar com o ano e a cultivar."
@@ -15480,6 +15749,10 @@
      "1": "Mantenha as raízes húmidas e espalhe-as na cova.",
      "2": "Mantenha as raízes húmidas e espalhe-as na cova.",
      "3": "Em terra fria e húmida, planta-se mais tarde; plante ainda em repouso, com as raízes húmidas."
+    },
+    "colheita": {
+     "9": "Prove bagos de várias zonas e meça o açúcar com refratómetro; confirme também acidez e sanidade antes da vindima. Corte cachos sãos e leve-os depressa à adega.",
+     "10": "Prove bagos de várias zonas e meça o açúcar com refratómetro; confirme também acidez e sanidade antes da vindima. Corte cachos sãos e leve-os depressa à adega."
     }
    },
    "metodo_recomendado": [
@@ -15843,10 +16116,11 @@
     },
     "colheita": {
      "estado": "parcial",
-     "data_revisao": "2026-12-18",
+     "data_revisao": "2026-12-22",
      "alcance": {
       "verificado": [
-       "tecnica"
+       "tecnica",
+       "texto"
       ],
       "por_rever": [
        "meses"
@@ -15861,9 +16135,18 @@
        "sustenta": [
         "tecnica"
        ]
+      },
+      {
+       "titulo": "University of Minnesota Extension — How to measure grape cluster ripeness",
+       "url": "https://blog-fruit-vegetable-ipm.extension.umn.edu/2024/08/madeline-wimmer-extension-educator-and.html",
+       "seccao": "Measuring sugar, pH and titratable acidity",
+       "consultado": "2026-12-22",
+       "sustenta": [
+        "texto"
+       ]
       }
      ],
-     "nota": "Os critérios de maturação são genéricos; os meses já registados não foram validados para cultivar, altitude e microclima de Sardoura.",
+     "nota": "Os sinais e cuidados de colheita têm suporte documental; os meses da ficha não estão validados para cultivar e microclima de Sardoura.",
      "adaptacao_local": {
       "estado": "provisoria",
       "nota": "Não há observações fenológicas datadas nesta parcela de Sardoura; a época pode variar com o ano e a cultivar."
@@ -46553,6 +46836,12 @@
     "plantar": {
      "3": "Use batata-semente certificada. Espere que a terra aqueça e drene. Faça a amontoa para proteger os rebentos de geadas tardias.",
      "4": "Use batata-semente certificada. Espere que a terra aqueça e drene. Faça a amontoa para proteger os rebentos de geadas tardias."
+    },
+    "colheita": {
+     "5": "Nas precoces, desenterre quando os tubérculos tiverem bom tamanho; para guardar, espere pela rama amarela. Colha sem ferir. Nunca coma batatas verdes ou muito greladas.",
+     "6": "Nas precoces, desenterre quando os tubérculos tiverem bom tamanho; para guardar, espere pela rama amarela. Colha sem ferir. Nunca coma batatas verdes ou muito greladas.",
+     "7": "Nas precoces, desenterre quando os tubérculos tiverem bom tamanho; para guardar, espere pela rama amarela. Colha sem ferir. Nunca coma batatas verdes ou muito greladas.",
+     "8": "Nas precoces, desenterre quando os tubérculos tiverem bom tamanho; para guardar, espere pela rama amarela. Colha sem ferir. Nunca coma batatas verdes ou muito greladas."
     }
    },
    "revisao": {
@@ -46684,7 +46973,7 @@
     },
     "colheita": {
      "estado": "parcial",
-     "data_revisao": "2026-12-18",
+     "data_revisao": "2026-12-22",
      "alcance": {
       "verificado": [
        "texto"
@@ -46702,9 +46991,18 @@
        "sustenta": [
         "texto"
        ]
+      },
+      {
+       "titulo": "RHS — How to Grow Potatoes",
+       "url": "https://www.rhs.org.uk/vegetables/potatoes/grow-your-own",
+       "seccao": "Harvesting / Storing",
+       "consultado": "2026-12-22",
+       "sustenta": [
+        "texto"
+       ]
       }
      ],
-     "nota": "A fonte sustenta apenas o princípio geral da técnica ou o critério de maturação, não os meses indicados na ficha, nem todas as instruções herdadas. Verificar cultivar, contexto e estado da planta.",
+     "nota": "Os sinais e cuidados de colheita têm suporte documental; os meses da ficha não estão validados para cultivar e microclima de Sardoura.",
      "adaptacao_local": {
       "estado": "provisoria",
       "nota": "Não há observações fenológicas ou análise de solo de Sardoura que validem o calendário ou a necessidade efetiva."
@@ -48477,6 +48775,16 @@
      "7": "Semeie pouco de cada vez em terra solta e sem pedras. Proteja as sementeiras precoces.",
      "8": "Semeie pouco de cada vez em terra solta e sem pedras. Proteja as sementeiras precoces.",
      "9": "Semeie pouco de cada vez em terra solta e sem pedras. Proteja as sementeiras precoces."
+    },
+    "colheita": {
+     "5": "Afaste a terra e veja o diâmetro da raiz junto ao colo. Arranque quando tiver tamanho e cor adequados; solte primeiro a terra para não partir a cenoura.",
+     "6": "Afaste a terra e veja o diâmetro da raiz junto ao colo. Arranque quando tiver tamanho e cor adequados; solte primeiro a terra para não partir a cenoura.",
+     "7": "Afaste a terra e veja o diâmetro da raiz junto ao colo. Arranque quando tiver tamanho e cor adequados; solte primeiro a terra para não partir a cenoura.",
+     "8": "Afaste a terra e veja o diâmetro da raiz junto ao colo. Arranque quando tiver tamanho e cor adequados; solte primeiro a terra para não partir a cenoura.",
+     "9": "Afaste a terra e veja o diâmetro da raiz junto ao colo. Arranque quando tiver tamanho e cor adequados; solte primeiro a terra para não partir a cenoura.",
+     "10": "Afaste a terra e veja o diâmetro da raiz junto ao colo. Arranque quando tiver tamanho e cor adequados; solte primeiro a terra para não partir a cenoura.",
+     "11": "Afaste a terra e veja o diâmetro da raiz junto ao colo. Arranque quando tiver tamanho e cor adequados; solte primeiro a terra para não partir a cenoura.",
+     "12": "Afaste a terra e veja o diâmetro da raiz junto ao colo. Arranque quando tiver tamanho e cor adequados; solte primeiro a terra para não partir a cenoura."
     }
    },
    "revisao": {
@@ -48608,7 +48916,7 @@
     },
     "colheita": {
      "estado": "parcial",
-     "data_revisao": "2026-12-18",
+     "data_revisao": "2026-12-22",
      "alcance": {
       "verificado": [
        "texto"
@@ -48628,7 +48936,7 @@
        ]
       }
      ],
-     "nota": "A fonte sustenta apenas o princípio geral da técnica ou o critério de maturação, não os meses indicados na ficha, nem todas as instruções herdadas. Verificar cultivar, contexto e estado da planta.",
+     "nota": "Os sinais e cuidados de colheita têm suporte documental; os meses da ficha não estão validados para cultivar e microclima de Sardoura.",
      "adaptacao_local": {
       "estado": "provisoria",
       "nota": "Não há observações fenológicas ou análise de solo de Sardoura que validem o calendário ou a necessidade efetiva."
@@ -50872,6 +51180,13 @@
      "5": "Em vasos individuais, ao abrigo do frio. Semeie em abril ou no início de maio. Para transplantar, use mudas de uma sementeira anterior. Habitue as mudas ao exterior aos poucos. Transplante só depois de passar o risco de geada, com o solo quente. Mantenha o torrão inteiro.",
      "6": "Habitue as mudas ao exterior aos poucos. Transplante só depois de passar o risco de geada, com o solo quente. Mantenha o torrão inteiro.",
      "7": "Habitue as mudas ao exterior aos poucos. Transplante só depois de passar o risco de geada, com o solo quente. Mantenha o torrão inteiro."
+    },
+    "colheita": {
+     "6": "Colha frutos jovens, firmes e de casca tenra, antes de terem sementes duras. Corte com faca ou tesoura e volte a colher frequentemente. Rejeite frutos muito amargos.",
+     "7": "Colha frutos jovens, firmes e de casca tenra, antes de terem sementes duras. Corte com faca ou tesoura e volte a colher frequentemente. Rejeite frutos muito amargos.",
+     "8": "Colha frutos jovens, firmes e de casca tenra, antes de terem sementes duras. Corte com faca ou tesoura e volte a colher frequentemente. Rejeite frutos muito amargos.",
+     "9": "Colha frutos jovens, firmes e de casca tenra, antes de terem sementes duras. Corte com faca ou tesoura e volte a colher frequentemente. Rejeite frutos muito amargos.",
+     "10": "Colha frutos jovens, firmes e de casca tenra, antes de terem sementes duras. Corte com faca ou tesoura e volte a colher frequentemente. Rejeite frutos muito amargos."
     }
    },
    "revisao": {
@@ -51062,7 +51377,7 @@
     },
     "colheita": {
      "estado": "parcial",
-     "data_revisao": "2026-12-18",
+     "data_revisao": "2026-12-22",
      "alcance": {
       "verificado": [
        "texto"
@@ -51082,7 +51397,7 @@
        ]
       }
      ],
-     "nota": "A fonte sustenta apenas o princípio geral da técnica ou o critério de maturação, não os meses indicados na ficha, nem todas as instruções herdadas. Verificar cultivar, contexto e estado da planta.",
+     "nota": "Os sinais e cuidados de colheita têm suporte documental; os meses da ficha não estão validados para cultivar e microclima de Sardoura.",
      "adaptacao_local": {
       "estado": "provisoria",
       "nota": "Não há observações fenológicas ou análise de solo de Sardoura que validem o calendário ou a necessidade efetiva."
@@ -54995,6 +55310,13 @@
      "4": "Manter protegido; endurecer gradualmente antes do transplante. Não decidir por uma data fixa do fim das geadas.",
      "5": "Transplantar após aclimatação, sem risco de geada e com noites suficientemente quentes; adiar se continuar frio.",
      "6": "Transplantar plantas aclimatadas; manter rega regular durante a instalação."
+    },
+    "colheita": {
+     "6": "Colha verde-claro, ainda tenro e imaturo, em regra com 3,5–5,5 cm. Corte pelo pedúnculo sem rasgar a planta; apanhe várias vezes ao longo da produção.",
+     "7": "Colha verde-claro, ainda tenro e imaturo, em regra com 3,5–5,5 cm. Corte pelo pedúnculo sem rasgar a planta; apanhe várias vezes ao longo da produção.",
+     "8": "Colha verde-claro, ainda tenro e imaturo, em regra com 3,5–5,5 cm. Corte pelo pedúnculo sem rasgar a planta; apanhe várias vezes ao longo da produção.",
+     "9": "Colha verde-claro, ainda tenro e imaturo, em regra com 3,5–5,5 cm. Corte pelo pedúnculo sem rasgar a planta; apanhe várias vezes ao longo da produção.",
+     "10": "Colha verde-claro, ainda tenro e imaturo, em regra com 3,5–5,5 cm. Corte pelo pedúnculo sem rasgar a planta; apanhe várias vezes ao longo da produção."
     }
    },
    "foto": "Pimento-padrón",
@@ -55091,10 +55413,11 @@
     },
     "colheita": {
      "estado": "parcial",
-     "data_revisao": "2026-11-26",
+     "data_revisao": "2026-12-22",
      "alcance": {
       "verificado": [
-       "tecnica"
+       "tecnica",
+       "texto"
       ],
       "por_rever": [
        "meses"
@@ -55109,13 +55432,22 @@
        "sustenta": [
         "tecnica"
        ]
+      },
+      {
+       "titulo": "Concello de Padrón — Os pementos",
+       "url": "https://www.padron.gal/padron/item/387-os-pementos-3?print=1&tmpl=component",
+       "seccao": "Os pementos; recolección en estado inmaduro precoz",
+       "consultado": "2026-12-22",
+       "sustenta": [
+        "texto"
+       ]
       }
      ],
      "adaptacao_local": {
       "estado": "provisoria",
       "nota": "Referência técnica geral; não confirma os meses nem o comportamento desta planta em Sardoura."
      },
-     "nota": "Colheita verde para consumo; maturação completa para semente. Junho–outubro não foi validado localmente."
+     "nota": "Os sinais e cuidados de colheita têm suporte documental; os meses da ficha não estão validados para cultivar e microclima de Sardoura."
     },
     "rega": {
      "estado": "parcial",

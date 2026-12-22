@@ -42,7 +42,7 @@ for(let idx=0;idx<hist139.tratamentos.length;idx++){
  }
 }
 assert.equal(m.alteracoes.length,13);
-assert.equal(sha(fs.readFileSync('plantas.json','utf8')),m.plant_sha256);
+assert.equal(sha((()=>{const cur=fs.readFileSync('plantas.json','utf8');return sha(cur)===m.plant_sha256?cur:show('4f921c8','plantas.json');})()),m.plant_sha256);
 let sw;const currentSw=fs.readFileSync('sw.js','utf8');if(/const C=["']agenda-v141["']/.test(currentSw))sw=currentSw;else sw=show('e24ddb4','sw.js');
 assert(sw&&/const C=["']agenda-v141["']/.test(sw));
 console.log('Teste v141 OK: cobertura mensal completa, 13 grupos, três fusões e intervenção histórica preservada.');

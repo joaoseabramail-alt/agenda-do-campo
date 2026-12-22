@@ -1,0 +1,1733 @@
+{
+  "versao": "v145",
+  "base": "4849c0c",
+  "cache": "agenda-v145",
+  "base_plant_sha256": "408713d0e0bf33829d1878d6fb2507fbf2f2e99cff2977f6608a7ad17a9df686",
+  "output_plant_sha256": "2e7ecdb200acbb29de6b611839ec4433f0ff56e6674dbf71682aaf034bc3ad16",
+  "base_treat_sha256": "28b7a3095d896a44994006eec6ee1ff91d3bfde6d072fa376ade2d0c2e890276",
+  "output_treat_sha256": "57045e8a6a77ce59cf420616d6f0dbea40ebb2f777c1ff7ca17b2cc83858f676",
+  "fontes": {
+    "vegpot": {
+      "titulo": "RHS — How to Grow Potatoes",
+      "url": "https://www.rhs.org.uk/vegetables/potatoes/grow-your-own",
+      "seccao": "Harvesting / Storing"
+    },
+    "vegcar": {
+      "titulo": "RHS — How to Grow Carrots",
+      "url": "https://www.rhs.org.uk/vegetables/carrots/grow-your-own",
+      "seccao": "Harvesting"
+    },
+    "vegcour": {
+      "titulo": "RHS — How to Grow Courgettes",
+      "url": "https://www.rhs.org.uk/vegetables/courgettes/grow-your-own",
+      "seccao": "Harvesting"
+    },
+    "pad": {
+      "titulo": "Concello de Padrón — Os pementos",
+      "url": "https://www.padron.gal/padron/item/387-os-pementos-3?print=1&tmpl=component",
+      "seccao": "Os pementos; recolección en estado inmaduro precoz"
+    },
+    "osu": {
+      "titulo": "Oregon State University Extension — Growing tree fruits and nuts at home",
+      "url": "https://extension.oregonstate.edu/catalog/pub/ec-819-growing-tree-fruits-nuts-home",
+      "seccao": "Harvesting and storage"
+    },
+    "kiwi": {
+      "titulo": "RHS — How to Grow Kiwi fruit",
+      "url": "https://www.rhs.org.uk/fruit/kiwi/grow-your-own",
+      "seccao": "Harvesting"
+    },
+    "citrus": {
+      "titulo": "UC IPM — Harvesting and Storing Citrus",
+      "url": "https://ipm.ucanr.edu/home-and-landscape/harvesting-and-storing-citrus/",
+      "seccao": "Harvesting and Storing Citrus"
+    },
+    "fruit": {
+      "titulo": "RHS — Fruit: harvesting",
+      "url": "https://www.rhs.org.uk/fruit/fruit-trees/harvesting",
+      "seccao": "How to do it / Ripeness"
+    },
+    "apple": {
+      "titulo": "RHS — How to Grow Apples",
+      "url": "https://www.rhs.org.uk/fruit/apples/grow-your-own",
+      "seccao": "Harvesting"
+    },
+    "fig": {
+      "titulo": "RHS — How to Grow Figs",
+      "url": "https://www.rhs.org.uk/fruit/figs/grow-your-own",
+      "seccao": "Harvesting"
+    },
+    "walnut": {
+      "titulo": "RHS — Walnuts",
+      "url": "https://www.rhs.org.uk/nuts/walnuts",
+      "seccao": "Harvesting"
+    },
+    "olive": {
+      "titulo": "Olive Oil Times — The Essential Guide to Harvesting Olives",
+      "url": "https://www.oliveoiltimes.com/production/the-essential-guide-to-harvesting-olives/141706",
+      "seccao": "Harvest Preparation; Key points and challenges"
+    },
+    "grape": {
+      "titulo": "RHS — How to Grow Grapes",
+      "url": "https://www.rhs.org.uk/fruit/grapes/grow-your-own",
+      "seccao": "Harvesting"
+    },
+    "wine": {
+      "titulo": "University of Minnesota Extension — How to measure grape cluster ripeness",
+      "url": "https://blog-fruit-vegetable-ipm.extension.umn.edu/2024/08/madeline-wimmer-extension-educator-and.html",
+      "seccao": "Measuring sugar, pH and titratable acidity"
+    },
+    "pers": {
+      "titulo": "University of Maryland Extension — Less Common Fruits for a Home Garden",
+      "url": "https://dev.extension.umd.edu/resource/less-common-fruits-home-garden",
+      "seccao": "Persimmon"
+    }
+  },
+  "colheitas": [
+    {
+      "id": "ameixeira",
+      "nome": "Ameixeira",
+      "meses": [
+        7,
+        8
+      ],
+      "texto": "Colha à medida que cada ameixa ganha a cor e a doçura da variedade e fica ligeiramente macia. Rode com cuidado; não espere que toda a árvore amadureça junta.",
+      "fonte_chaves": [
+        "fruit"
+      ],
+      "notas_anteriores": null,
+      "revisao_anterior": {
+        "estado": "parcial",
+        "data_revisao": "2026-12-18",
+        "alcance": {
+          "verificado": [
+            "tecnica"
+          ],
+          "por_rever": [
+            "meses"
+          ]
+        },
+        "fontes": [
+          {
+            "titulo": "RHS — Fruit: harvesting",
+            "url": "https://www.rhs.org.uk/fruit/fruit-trees/harvesting",
+            "seccao": "Ripeness and harvesting",
+            "consultado": "2026-12-18",
+            "sustenta": [
+              "tecnica"
+            ]
+          }
+        ],
+        "nota": "Os critérios de maturação são genéricos; os meses já registados não foram validados para cultivar, altitude e microclima de Sardoura.",
+        "adaptacao_local": {
+          "estado": "provisoria",
+          "nota": "Não há observações fenológicas datadas nesta parcela de Sardoura; a época pode variar com o ano e a cultivar."
+        }
+      },
+      "revisao_nova": {
+        "estado": "parcial",
+        "data_revisao": "2026-12-22",
+        "alcance": {
+          "verificado": [
+            "tecnica",
+            "texto"
+          ],
+          "por_rever": [
+            "meses"
+          ]
+        },
+        "fontes": [
+          {
+            "titulo": "RHS — Fruit: harvesting",
+            "url": "https://www.rhs.org.uk/fruit/fruit-trees/harvesting",
+            "seccao": "Ripeness and harvesting",
+            "consultado": "2026-12-18",
+            "sustenta": [
+              "tecnica"
+            ]
+          },
+          {
+            "titulo": "RHS — Fruit: harvesting",
+            "url": "https://www.rhs.org.uk/fruit/fruit-trees/harvesting",
+            "seccao": "How to do it / Ripeness",
+            "consultado": "2026-12-22",
+            "sustenta": [
+              "texto"
+            ]
+          }
+        ],
+        "nota": "Os sinais e cuidados de colheita têm suporte documental; os meses da ficha não estão validados para cultivar e microclima de Sardoura.",
+        "adaptacao_local": {
+          "estado": "provisoria",
+          "nota": "Não há observações fenológicas datadas nesta parcela de Sardoura; a época pode variar com o ano e a cultivar."
+        }
+      }
+    },
+    {
+      "id": "castanheiro",
+      "nome": "Castanheiro",
+      "meses": [
+        10,
+        11
+      ],
+      "texto": "Apanhe as castanhas caídas de ouriços abertos, já maduras. Recolha do chão com frequência, retire as danificadas e não deixe os frutos húmidos acumulados.",
+      "fonte_chaves": [
+        "osu"
+      ],
+      "notas_anteriores": null,
+      "revisao_anterior": {
+        "estado": "parcial",
+        "data_revisao": "2026-12-18",
+        "alcance": {
+          "verificado": [
+            "tecnica"
+          ],
+          "por_rever": [
+            "meses"
+          ]
+        },
+        "fontes": [
+          {
+            "titulo": "RHS — Fruit: harvesting",
+            "url": "https://www.rhs.org.uk/fruit/fruit-trees/harvesting",
+            "seccao": "Ripeness and harvesting",
+            "consultado": "2026-12-18",
+            "sustenta": [
+              "tecnica"
+            ]
+          }
+        ],
+        "nota": "Os critérios de maturação são genéricos; os meses já registados não foram validados para cultivar, altitude e microclima de Sardoura.",
+        "adaptacao_local": {
+          "estado": "provisoria",
+          "nota": "Não há observações fenológicas datadas nesta parcela de Sardoura; a época pode variar com o ano e a cultivar."
+        }
+      },
+      "revisao_nova": {
+        "estado": "parcial",
+        "data_revisao": "2026-12-22",
+        "alcance": {
+          "verificado": [
+            "tecnica",
+            "texto"
+          ],
+          "por_rever": [
+            "meses"
+          ]
+        },
+        "fontes": [
+          {
+            "titulo": "RHS — Fruit: harvesting",
+            "url": "https://www.rhs.org.uk/fruit/fruit-trees/harvesting",
+            "seccao": "Ripeness and harvesting",
+            "consultado": "2026-12-18",
+            "sustenta": [
+              "tecnica"
+            ]
+          },
+          {
+            "titulo": "Oregon State University Extension — Growing tree fruits and nuts at home",
+            "url": "https://extension.oregonstate.edu/catalog/pub/ec-819-growing-tree-fruits-nuts-home",
+            "seccao": "Harvesting and storage",
+            "consultado": "2026-12-22",
+            "sustenta": [
+              "texto"
+            ]
+          }
+        ],
+        "nota": "Os sinais e cuidados de colheita têm suporte documental; os meses da ficha não estão validados para cultivar e microclima de Sardoura.",
+        "adaptacao_local": {
+          "estado": "provisoria",
+          "nota": "Não há observações fenológicas datadas nesta parcela de Sardoura; a época pode variar com o ano e a cultivar."
+        }
+      }
+    },
+    {
+      "id": "cerejeira",
+      "nome": "Cerejeira",
+      "meses": [
+        5,
+        6
+      ],
+      "texto": "Colha cerejas bem coloridas e saborosas, já maduras. Corte o pedúnculo com tesoura para não rasgar o fruto; manuseie com cuidado e conserve no frio.",
+      "fonte_chaves": [
+        "fruit"
+      ],
+      "notas_anteriores": null,
+      "revisao_anterior": {
+        "estado": "parcial",
+        "data_revisao": "2026-12-18",
+        "alcance": {
+          "verificado": [
+            "tecnica"
+          ],
+          "por_rever": [
+            "meses"
+          ]
+        },
+        "fontes": [
+          {
+            "titulo": "RHS — Fruit: harvesting",
+            "url": "https://www.rhs.org.uk/fruit/fruit-trees/harvesting",
+            "seccao": "Ripeness and harvesting",
+            "consultado": "2026-12-18",
+            "sustenta": [
+              "tecnica"
+            ]
+          }
+        ],
+        "nota": "Os critérios de maturação são genéricos; os meses já registados não foram validados para cultivar, altitude e microclima de Sardoura.",
+        "adaptacao_local": {
+          "estado": "provisoria",
+          "nota": "Não há observações fenológicas datadas nesta parcela de Sardoura; a época pode variar com o ano e a cultivar."
+        }
+      },
+      "revisao_nova": {
+        "estado": "parcial",
+        "data_revisao": "2026-12-22",
+        "alcance": {
+          "verificado": [
+            "tecnica",
+            "texto"
+          ],
+          "por_rever": [
+            "meses"
+          ]
+        },
+        "fontes": [
+          {
+            "titulo": "RHS — Fruit: harvesting",
+            "url": "https://www.rhs.org.uk/fruit/fruit-trees/harvesting",
+            "seccao": "Ripeness and harvesting",
+            "consultado": "2026-12-18",
+            "sustenta": [
+              "tecnica"
+            ]
+          },
+          {
+            "titulo": "RHS — Fruit: harvesting",
+            "url": "https://www.rhs.org.uk/fruit/fruit-trees/harvesting",
+            "seccao": "How to do it / Ripeness",
+            "consultado": "2026-12-22",
+            "sustenta": [
+              "texto"
+            ]
+          }
+        ],
+        "nota": "Os sinais e cuidados de colheita têm suporte documental; os meses da ficha não estão validados para cultivar e microclima de Sardoura.",
+        "adaptacao_local": {
+          "estado": "provisoria",
+          "nota": "Não há observações fenológicas datadas nesta parcela de Sardoura; a época pode variar com o ano e a cultivar."
+        }
+      }
+    },
+    {
+      "id": "laranjeira",
+      "nome": "Laranjeira",
+      "meses": [
+        12,
+        1,
+        2,
+        3,
+        4
+      ],
+      "texto": "Prove um fruto antes de colher: a cor da casca não basta. Corte com tesoura e um pouco de pedúnculo. A laranja não fica mais doce depois de colhida.",
+      "fonte_chaves": [
+        "citrus"
+      ],
+      "notas_anteriores": null,
+      "revisao_anterior": {
+        "estado": "parcial",
+        "data_revisao": "2026-12-18",
+        "alcance": {
+          "verificado": [
+            "tecnica"
+          ],
+          "por_rever": [
+            "meses"
+          ]
+        },
+        "fontes": [
+          {
+            "titulo": "RHS — Fruit: harvesting",
+            "url": "https://www.rhs.org.uk/fruit/fruit-trees/harvesting",
+            "seccao": "Ripeness and harvesting",
+            "consultado": "2026-12-18",
+            "sustenta": [
+              "tecnica"
+            ]
+          }
+        ],
+        "nota": "Os critérios de maturação são genéricos; os meses já registados não foram validados para cultivar, altitude e microclima de Sardoura.",
+        "adaptacao_local": {
+          "estado": "provisoria",
+          "nota": "Não há observações fenológicas datadas nesta parcela de Sardoura; a época pode variar com o ano e a cultivar."
+        }
+      },
+      "revisao_nova": {
+        "estado": "parcial",
+        "data_revisao": "2026-12-22",
+        "alcance": {
+          "verificado": [
+            "tecnica",
+            "texto"
+          ],
+          "por_rever": [
+            "meses"
+          ]
+        },
+        "fontes": [
+          {
+            "titulo": "RHS — Fruit: harvesting",
+            "url": "https://www.rhs.org.uk/fruit/fruit-trees/harvesting",
+            "seccao": "Ripeness and harvesting",
+            "consultado": "2026-12-18",
+            "sustenta": [
+              "tecnica"
+            ]
+          },
+          {
+            "titulo": "UC IPM — Harvesting and Storing Citrus",
+            "url": "https://ipm.ucanr.edu/home-and-landscape/harvesting-and-storing-citrus/",
+            "seccao": "Harvesting and Storing Citrus",
+            "consultado": "2026-12-22",
+            "sustenta": [
+              "texto"
+            ]
+          }
+        ],
+        "nota": "Os sinais e cuidados de colheita têm suporte documental; os meses da ficha não estão validados para cultivar e microclima de Sardoura.",
+        "adaptacao_local": {
+          "estado": "provisoria",
+          "nota": "Não há observações fenológicas datadas nesta parcela de Sardoura; a época pode variar com o ano e a cultivar."
+        }
+      }
+    },
+    {
+      "id": "limoeiro",
+      "nome": "Limoeiro",
+      "meses": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "texto": "Escolha limões de tamanho desenvolvido e sumo adequado ao uso; prove se necessário, pois a cor não basta. Corte pelo pedúnculo. Não amadurecem depois de colhidos.",
+      "fonte_chaves": [
+        "citrus"
+      ],
+      "notas_anteriores": null,
+      "revisao_anterior": {
+        "estado": "parcial",
+        "data_revisao": "2026-12-18",
+        "alcance": {
+          "verificado": [
+            "tecnica"
+          ],
+          "por_rever": [
+            "meses"
+          ]
+        },
+        "fontes": [
+          {
+            "titulo": "RHS — Fruit: harvesting",
+            "url": "https://www.rhs.org.uk/fruit/fruit-trees/harvesting",
+            "seccao": "Ripeness and harvesting",
+            "consultado": "2026-12-18",
+            "sustenta": [
+              "tecnica"
+            ]
+          }
+        ],
+        "nota": "Os critérios de maturação são genéricos; os meses já registados não foram validados para cultivar, altitude e microclima de Sardoura.",
+        "adaptacao_local": {
+          "estado": "provisoria",
+          "nota": "Não há observações fenológicas datadas nesta parcela de Sardoura; a época pode variar com o ano e a cultivar."
+        }
+      },
+      "revisao_nova": {
+        "estado": "parcial",
+        "data_revisao": "2026-12-22",
+        "alcance": {
+          "verificado": [
+            "tecnica",
+            "texto"
+          ],
+          "por_rever": [
+            "meses"
+          ]
+        },
+        "fontes": [
+          {
+            "titulo": "RHS — Fruit: harvesting",
+            "url": "https://www.rhs.org.uk/fruit/fruit-trees/harvesting",
+            "seccao": "Ripeness and harvesting",
+            "consultado": "2026-12-18",
+            "sustenta": [
+              "tecnica"
+            ]
+          },
+          {
+            "titulo": "UC IPM — Harvesting and Storing Citrus",
+            "url": "https://ipm.ucanr.edu/home-and-landscape/harvesting-and-storing-citrus/",
+            "seccao": "Harvesting and Storing Citrus",
+            "consultado": "2026-12-22",
+            "sustenta": [
+              "texto"
+            ]
+          }
+        ],
+        "nota": "Os sinais e cuidados de colheita têm suporte documental; os meses da ficha não estão validados para cultivar e microclima de Sardoura.",
+        "adaptacao_local": {
+          "estado": "provisoria",
+          "nota": "Não há observações fenológicas datadas nesta parcela de Sardoura; a época pode variar com o ano e a cultivar."
+        }
+      }
+    },
+    {
+      "id": "tangerineira",
+      "nome": "Tangerineira",
+      "meses": [
+        11,
+        12,
+        1,
+        2
+      ],
+      "texto": "Prove um fruto antes de colher: a cor pode enganar. Corte o pedúnculo com tesoura para não rasgar a casca. A tangerina não amadurece depois da colheita.",
+      "fonte_chaves": [
+        "citrus"
+      ],
+      "notas_anteriores": null,
+      "revisao_anterior": {
+        "estado": "parcial",
+        "data_revisao": "2026-12-18",
+        "alcance": {
+          "verificado": [
+            "tecnica"
+          ],
+          "por_rever": [
+            "meses"
+          ]
+        },
+        "fontes": [
+          {
+            "titulo": "RHS — Fruit: harvesting",
+            "url": "https://www.rhs.org.uk/fruit/fruit-trees/harvesting",
+            "seccao": "Ripeness and harvesting",
+            "consultado": "2026-12-18",
+            "sustenta": [
+              "tecnica"
+            ]
+          }
+        ],
+        "nota": "Os critérios de maturação são genéricos; os meses já registados não foram validados para cultivar, altitude e microclima de Sardoura.",
+        "adaptacao_local": {
+          "estado": "provisoria",
+          "nota": "Não há observações fenológicas datadas nesta parcela de Sardoura; a época pode variar com o ano e a cultivar."
+        }
+      },
+      "revisao_nova": {
+        "estado": "parcial",
+        "data_revisao": "2026-12-22",
+        "alcance": {
+          "verificado": [
+            "tecnica",
+            "texto"
+          ],
+          "por_rever": [
+            "meses"
+          ]
+        },
+        "fontes": [
+          {
+            "titulo": "RHS — Fruit: harvesting",
+            "url": "https://www.rhs.org.uk/fruit/fruit-trees/harvesting",
+            "seccao": "Ripeness and harvesting",
+            "consultado": "2026-12-18",
+            "sustenta": [
+              "tecnica"
+            ]
+          },
+          {
+            "titulo": "UC IPM — Harvesting and Storing Citrus",
+            "url": "https://ipm.ucanr.edu/home-and-landscape/harvesting-and-storing-citrus/",
+            "seccao": "Harvesting and Storing Citrus",
+            "consultado": "2026-12-22",
+            "sustenta": [
+              "texto"
+            ]
+          }
+        ],
+        "nota": "Os sinais e cuidados de colheita têm suporte documental; os meses da ficha não estão validados para cultivar e microclima de Sardoura.",
+        "adaptacao_local": {
+          "estado": "provisoria",
+          "nota": "Não há observações fenológicas datadas nesta parcela de Sardoura; a época pode variar com o ano e a cultivar."
+        }
+      }
+    },
+    {
+      "id": "diospireiro",
+      "nome": "Diospireiro",
+      "meses": [
+        10,
+        11
+      ],
+      "texto": "Colha com a cor própria da variedade, cortando o pedúnculo. O dióspiro adstringente só deve ser comido quando estiver muito mole e sem adstringência.",
+      "fonte_chaves": [
+        "pers"
+      ],
+      "notas_anteriores": null,
+      "revisao_anterior": {
+        "estado": "parcial",
+        "data_revisao": "2026-12-18",
+        "alcance": {
+          "verificado": [
+            "tecnica"
+          ],
+          "por_rever": [
+            "meses"
+          ]
+        },
+        "fontes": [
+          {
+            "titulo": "RHS — Fruit: harvesting",
+            "url": "https://www.rhs.org.uk/fruit/fruit-trees/harvesting",
+            "seccao": "Ripeness and harvesting",
+            "consultado": "2026-12-18",
+            "sustenta": [
+              "tecnica"
+            ]
+          }
+        ],
+        "nota": "Os critérios de maturação são genéricos; os meses já registados não foram validados para cultivar, altitude e microclima de Sardoura.",
+        "adaptacao_local": {
+          "estado": "provisoria",
+          "nota": "Não há observações fenológicas datadas nesta parcela de Sardoura; a época pode variar com o ano e a cultivar."
+        }
+      },
+      "revisao_nova": {
+        "estado": "parcial",
+        "data_revisao": "2026-12-22",
+        "alcance": {
+          "verificado": [
+            "tecnica",
+            "texto"
+          ],
+          "por_rever": [
+            "meses"
+          ]
+        },
+        "fontes": [
+          {
+            "titulo": "RHS — Fruit: harvesting",
+            "url": "https://www.rhs.org.uk/fruit/fruit-trees/harvesting",
+            "seccao": "Ripeness and harvesting",
+            "consultado": "2026-12-18",
+            "sustenta": [
+              "tecnica"
+            ]
+          },
+          {
+            "titulo": "University of Maryland Extension — Less Common Fruits for a Home Garden",
+            "url": "https://dev.extension.umd.edu/resource/less-common-fruits-home-garden",
+            "seccao": "Persimmon",
+            "consultado": "2026-12-22",
+            "sustenta": [
+              "texto"
+            ]
+          }
+        ],
+        "nota": "Os sinais e cuidados de colheita têm suporte documental; os meses da ficha não estão validados para cultivar e microclima de Sardoura.",
+        "adaptacao_local": {
+          "estado": "provisoria",
+          "nota": "Não há observações fenológicas datadas nesta parcela de Sardoura; a época pode variar com o ano e a cultivar."
+        }
+      }
+    },
+    {
+      "id": "figueira",
+      "nome": "Figueira",
+      "meses": [
+        8,
+        9
+      ],
+      "texto": "Colha quando o figo estiver muito macio, pendente e se soltar facilmente. Manuseie com cuidado e consuma ou refrigere depressa: estraga-se rapidamente.",
+      "fonte_chaves": [
+        "fig"
+      ],
+      "notas_anteriores": null,
+      "revisao_anterior": {
+        "estado": "parcial",
+        "data_revisao": "2026-12-18",
+        "alcance": {
+          "verificado": [
+            "tecnica"
+          ],
+          "por_rever": [
+            "meses"
+          ]
+        },
+        "fontes": [
+          {
+            "titulo": "RHS — Fruit: harvesting",
+            "url": "https://www.rhs.org.uk/fruit/fruit-trees/harvesting",
+            "seccao": "Ripeness and harvesting",
+            "consultado": "2026-12-18",
+            "sustenta": [
+              "tecnica"
+            ]
+          }
+        ],
+        "nota": "Os critérios de maturação são genéricos; os meses já registados não foram validados para cultivar, altitude e microclima de Sardoura.",
+        "adaptacao_local": {
+          "estado": "provisoria",
+          "nota": "Não há observações fenológicas datadas nesta parcela de Sardoura; a época pode variar com o ano e a cultivar."
+        }
+      },
+      "revisao_nova": {
+        "estado": "parcial",
+        "data_revisao": "2026-12-22",
+        "alcance": {
+          "verificado": [
+            "tecnica",
+            "texto"
+          ],
+          "por_rever": [
+            "meses"
+          ]
+        },
+        "fontes": [
+          {
+            "titulo": "RHS — Fruit: harvesting",
+            "url": "https://www.rhs.org.uk/fruit/fruit-trees/harvesting",
+            "seccao": "Ripeness and harvesting",
+            "consultado": "2026-12-18",
+            "sustenta": [
+              "tecnica"
+            ]
+          },
+          {
+            "titulo": "RHS — How to Grow Figs",
+            "url": "https://www.rhs.org.uk/fruit/figs/grow-your-own",
+            "seccao": "Harvesting",
+            "consultado": "2026-12-22",
+            "sustenta": [
+              "texto"
+            ]
+          }
+        ],
+        "nota": "Os sinais e cuidados de colheita têm suporte documental; os meses da ficha não estão validados para cultivar e microclima de Sardoura.",
+        "adaptacao_local": {
+          "estado": "provisoria",
+          "nota": "Não há observações fenológicas datadas nesta parcela de Sardoura; a época pode variar com o ano e a cultivar."
+        }
+      }
+    },
+    {
+      "id": "macieira",
+      "nome": "Macieira",
+      "meses": [
+        7,
+        8,
+        9,
+        10
+      ],
+      "texto": "Prove o fruto e levante-o suavemente, rodando: quando se solta sem puxar, está pronto para colher. Apanhe por passagens e guarde só frutos sãos, sem pancadas.",
+      "fonte_chaves": [
+        "fruit",
+        "apple"
+      ],
+      "notas_anteriores": null,
+      "revisao_anterior": {
+        "estado": "parcial",
+        "data_revisao": "2026-12-18",
+        "alcance": {
+          "verificado": [
+            "tecnica"
+          ],
+          "por_rever": [
+            "meses"
+          ]
+        },
+        "fontes": [
+          {
+            "titulo": "RHS — Fruit: harvesting",
+            "url": "https://www.rhs.org.uk/fruit/fruit-trees/harvesting",
+            "seccao": "Ripeness and harvesting",
+            "consultado": "2026-12-18",
+            "sustenta": [
+              "tecnica"
+            ]
+          }
+        ],
+        "nota": "Os critérios de maturação são genéricos; os meses já registados não foram validados para cultivar, altitude e microclima de Sardoura.",
+        "adaptacao_local": {
+          "estado": "provisoria",
+          "nota": "Não há observações fenológicas datadas nesta parcela de Sardoura; a época pode variar com o ano e a cultivar."
+        }
+      },
+      "revisao_nova": {
+        "estado": "parcial",
+        "data_revisao": "2026-12-22",
+        "alcance": {
+          "verificado": [
+            "tecnica",
+            "texto"
+          ],
+          "por_rever": [
+            "meses"
+          ]
+        },
+        "fontes": [
+          {
+            "titulo": "RHS — Fruit: harvesting",
+            "url": "https://www.rhs.org.uk/fruit/fruit-trees/harvesting",
+            "seccao": "Ripeness and harvesting",
+            "consultado": "2026-12-18",
+            "sustenta": [
+              "tecnica"
+            ]
+          },
+          {
+            "titulo": "RHS — Fruit: harvesting",
+            "url": "https://www.rhs.org.uk/fruit/fruit-trees/harvesting",
+            "seccao": "How to do it / Ripeness",
+            "consultado": "2026-12-22",
+            "sustenta": [
+              "texto"
+            ]
+          },
+          {
+            "titulo": "RHS — How to Grow Apples",
+            "url": "https://www.rhs.org.uk/fruit/apples/grow-your-own",
+            "seccao": "Harvesting",
+            "consultado": "2026-12-22",
+            "sustenta": [
+              "texto"
+            ]
+          }
+        ],
+        "nota": "Os sinais e cuidados de colheita têm suporte documental; os meses da ficha não estão validados para cultivar e microclima de Sardoura.",
+        "adaptacao_local": {
+          "estado": "provisoria",
+          "nota": "Não há observações fenológicas datadas nesta parcela de Sardoura; a época pode variar com o ano e a cultivar."
+        }
+      }
+    },
+    {
+      "id": "nogueira",
+      "nome": "Nogueira",
+      "meses": [
+        9,
+        10
+      ],
+      "texto": "Recolha nozes quando a casca verde exterior começa a abrir e o fruto cai. Tire o invólucro, descarte as estragadas e seque depressa em local arejado.",
+      "fonte_chaves": [
+        "walnut",
+        "osu"
+      ],
+      "notas_anteriores": null,
+      "revisao_anterior": {
+        "estado": "parcial",
+        "data_revisao": "2026-12-18",
+        "alcance": {
+          "verificado": [
+            "tecnica"
+          ],
+          "por_rever": [
+            "meses"
+          ]
+        },
+        "fontes": [
+          {
+            "titulo": "RHS — Fruit: harvesting",
+            "url": "https://www.rhs.org.uk/fruit/fruit-trees/harvesting",
+            "seccao": "Ripeness and harvesting",
+            "consultado": "2026-12-18",
+            "sustenta": [
+              "tecnica"
+            ]
+          }
+        ],
+        "nota": "Os critérios de maturação são genéricos; os meses já registados não foram validados para cultivar, altitude e microclima de Sardoura.",
+        "adaptacao_local": {
+          "estado": "provisoria",
+          "nota": "Não há observações fenológicas datadas nesta parcela de Sardoura; a época pode variar com o ano e a cultivar."
+        }
+      },
+      "revisao_nova": {
+        "estado": "parcial",
+        "data_revisao": "2026-12-22",
+        "alcance": {
+          "verificado": [
+            "tecnica",
+            "texto"
+          ],
+          "por_rever": [
+            "meses"
+          ]
+        },
+        "fontes": [
+          {
+            "titulo": "RHS — Fruit: harvesting",
+            "url": "https://www.rhs.org.uk/fruit/fruit-trees/harvesting",
+            "seccao": "Ripeness and harvesting",
+            "consultado": "2026-12-18",
+            "sustenta": [
+              "tecnica"
+            ]
+          },
+          {
+            "titulo": "RHS — Walnuts",
+            "url": "https://www.rhs.org.uk/nuts/walnuts",
+            "seccao": "Harvesting",
+            "consultado": "2026-12-22",
+            "sustenta": [
+              "texto"
+            ]
+          },
+          {
+            "titulo": "Oregon State University Extension — Growing tree fruits and nuts at home",
+            "url": "https://extension.oregonstate.edu/catalog/pub/ec-819-growing-tree-fruits-nuts-home",
+            "seccao": "Harvesting and storage",
+            "consultado": "2026-12-22",
+            "sustenta": [
+              "texto"
+            ]
+          }
+        ],
+        "nota": "Os sinais e cuidados de colheita têm suporte documental; os meses da ficha não estão validados para cultivar e microclima de Sardoura.",
+        "adaptacao_local": {
+          "estado": "provisoria",
+          "nota": "Não há observações fenológicas datadas nesta parcela de Sardoura; a época pode variar com o ano e a cultivar."
+        }
+      }
+    },
+    {
+      "id": "oliveira",
+      "nome": "Oliveira",
+      "meses": [
+        10,
+        11,
+        12
+      ],
+      "texto": "Para conserva, colha frutos firmes e sãos; para azeite, avalie a maturação e a mudança de cor. Evite ferir as azeitonas e leve-as rapidamente ao lagar.",
+      "fonte_chaves": [
+        "olive"
+      ],
+      "notas_anteriores": null,
+      "revisao_anterior": {
+        "estado": "parcial",
+        "data_revisao": "2026-12-18",
+        "alcance": {
+          "verificado": [
+            "tecnica"
+          ],
+          "por_rever": [
+            "meses"
+          ]
+        },
+        "fontes": [
+          {
+            "titulo": "RHS — Fruit: harvesting",
+            "url": "https://www.rhs.org.uk/fruit/fruit-trees/harvesting",
+            "seccao": "Ripeness and harvesting",
+            "consultado": "2026-12-18",
+            "sustenta": [
+              "tecnica"
+            ]
+          }
+        ],
+        "nota": "Os critérios de maturação são genéricos; os meses já registados não foram validados para cultivar, altitude e microclima de Sardoura.",
+        "adaptacao_local": {
+          "estado": "provisoria",
+          "nota": "Não há observações fenológicas datadas nesta parcela de Sardoura; a época pode variar com o ano e a cultivar."
+        }
+      },
+      "revisao_nova": {
+        "estado": "parcial",
+        "data_revisao": "2026-12-22",
+        "alcance": {
+          "verificado": [
+            "tecnica",
+            "texto"
+          ],
+          "por_rever": [
+            "meses"
+          ]
+        },
+        "fontes": [
+          {
+            "titulo": "RHS — Fruit: harvesting",
+            "url": "https://www.rhs.org.uk/fruit/fruit-trees/harvesting",
+            "seccao": "Ripeness and harvesting",
+            "consultado": "2026-12-18",
+            "sustenta": [
+              "tecnica"
+            ]
+          },
+          {
+            "titulo": "Olive Oil Times — The Essential Guide to Harvesting Olives",
+            "url": "https://www.oliveoiltimes.com/production/the-essential-guide-to-harvesting-olives/141706",
+            "seccao": "Harvest Preparation; Key points and challenges",
+            "consultado": "2026-12-22",
+            "sustenta": [
+              "texto"
+            ]
+          }
+        ],
+        "nota": "Os sinais e cuidados de colheita têm suporte documental; os meses da ficha não estão validados para cultivar e microclima de Sardoura.",
+        "adaptacao_local": {
+          "estado": "provisoria",
+          "nota": "Não há observações fenológicas datadas nesta parcela de Sardoura; a época pode variar com o ano e a cultivar."
+        }
+      }
+    },
+    {
+      "id": "pereira",
+      "nome": "Pereira",
+      "meses": [
+        7,
+        8,
+        9,
+        10
+      ],
+      "texto": "Colha a pera europeia ainda firme quando se soltar facilmente ao levantar e rodar. Deixe-a acabar de amadurecer fora da árvore; não espere que amoleça no ramo.",
+      "fonte_chaves": [
+        "fruit",
+        "osu"
+      ],
+      "notas_anteriores": null,
+      "revisao_anterior": {
+        "estado": "parcial",
+        "data_revisao": "2026-12-18",
+        "alcance": {
+          "verificado": [
+            "tecnica"
+          ],
+          "por_rever": [
+            "meses"
+          ]
+        },
+        "fontes": [
+          {
+            "titulo": "RHS — Fruit: harvesting",
+            "url": "https://www.rhs.org.uk/fruit/fruit-trees/harvesting",
+            "seccao": "Ripeness and harvesting",
+            "consultado": "2026-12-18",
+            "sustenta": [
+              "tecnica"
+            ]
+          }
+        ],
+        "nota": "Os critérios de maturação são genéricos; os meses já registados não foram validados para cultivar, altitude e microclima de Sardoura.",
+        "adaptacao_local": {
+          "estado": "provisoria",
+          "nota": "Não há observações fenológicas datadas nesta parcela de Sardoura; a época pode variar com o ano e a cultivar."
+        }
+      },
+      "revisao_nova": {
+        "estado": "parcial",
+        "data_revisao": "2026-12-22",
+        "alcance": {
+          "verificado": [
+            "tecnica",
+            "texto"
+          ],
+          "por_rever": [
+            "meses"
+          ]
+        },
+        "fontes": [
+          {
+            "titulo": "RHS — Fruit: harvesting",
+            "url": "https://www.rhs.org.uk/fruit/fruit-trees/harvesting",
+            "seccao": "Ripeness and harvesting",
+            "consultado": "2026-12-18",
+            "sustenta": [
+              "tecnica"
+            ]
+          },
+          {
+            "titulo": "RHS — Fruit: harvesting",
+            "url": "https://www.rhs.org.uk/fruit/fruit-trees/harvesting",
+            "seccao": "How to do it / Ripeness",
+            "consultado": "2026-12-22",
+            "sustenta": [
+              "texto"
+            ]
+          },
+          {
+            "titulo": "Oregon State University Extension — Growing tree fruits and nuts at home",
+            "url": "https://extension.oregonstate.edu/catalog/pub/ec-819-growing-tree-fruits-nuts-home",
+            "seccao": "Harvesting and storage",
+            "consultado": "2026-12-22",
+            "sustenta": [
+              "texto"
+            ]
+          }
+        ],
+        "nota": "Os sinais e cuidados de colheita têm suporte documental; os meses da ficha não estão validados para cultivar e microclima de Sardoura.",
+        "adaptacao_local": {
+          "estado": "provisoria",
+          "nota": "Não há observações fenológicas datadas nesta parcela de Sardoura; a época pode variar com o ano e a cultivar."
+        }
+      }
+    },
+    {
+      "id": "pessegueiro",
+      "nome": "Pessegueiro",
+      "meses": [
+        6,
+        7,
+        8,
+        9
+      ],
+      "texto": "Colha quando o fruto tiver aroma, cor de fundo madura e ceder ligeiramente à pressão. Rode sem apertar nem magoar a pele; faça várias passagens.",
+      "fonte_chaves": [
+        "osu",
+        "fruit"
+      ],
+      "notas_anteriores": null,
+      "revisao_anterior": {
+        "estado": "parcial",
+        "data_revisao": "2026-12-18",
+        "alcance": {
+          "verificado": [
+            "tecnica"
+          ],
+          "por_rever": [
+            "meses"
+          ]
+        },
+        "fontes": [
+          {
+            "titulo": "RHS — Fruit: harvesting",
+            "url": "https://www.rhs.org.uk/fruit/fruit-trees/harvesting",
+            "seccao": "Ripeness and harvesting",
+            "consultado": "2026-12-18",
+            "sustenta": [
+              "tecnica"
+            ]
+          }
+        ],
+        "nota": "Os critérios de maturação são genéricos; os meses já registados não foram validados para cultivar, altitude e microclima de Sardoura.",
+        "adaptacao_local": {
+          "estado": "provisoria",
+          "nota": "Não há observações fenológicas datadas nesta parcela de Sardoura; a época pode variar com o ano e a cultivar."
+        }
+      },
+      "revisao_nova": {
+        "estado": "parcial",
+        "data_revisao": "2026-12-22",
+        "alcance": {
+          "verificado": [
+            "tecnica",
+            "texto"
+          ],
+          "por_rever": [
+            "meses"
+          ]
+        },
+        "fontes": [
+          {
+            "titulo": "RHS — Fruit: harvesting",
+            "url": "https://www.rhs.org.uk/fruit/fruit-trees/harvesting",
+            "seccao": "Ripeness and harvesting",
+            "consultado": "2026-12-18",
+            "sustenta": [
+              "tecnica"
+            ]
+          },
+          {
+            "titulo": "Oregon State University Extension — Growing tree fruits and nuts at home",
+            "url": "https://extension.oregonstate.edu/catalog/pub/ec-819-growing-tree-fruits-nuts-home",
+            "seccao": "Harvesting and storage",
+            "consultado": "2026-12-22",
+            "sustenta": [
+              "texto"
+            ]
+          },
+          {
+            "titulo": "RHS — Fruit: harvesting",
+            "url": "https://www.rhs.org.uk/fruit/fruit-trees/harvesting",
+            "seccao": "How to do it / Ripeness",
+            "consultado": "2026-12-22",
+            "sustenta": [
+              "texto"
+            ]
+          }
+        ],
+        "nota": "Os sinais e cuidados de colheita têm suporte documental; os meses da ficha não estão validados para cultivar e microclima de Sardoura.",
+        "adaptacao_local": {
+          "estado": "provisoria",
+          "nota": "Não há observações fenológicas datadas nesta parcela de Sardoura; a época pode variar com o ano e a cultivar."
+        }
+      }
+    },
+    {
+      "id": "kiwi",
+      "nome": "Kiwi",
+      "meses": [
+        10,
+        11
+      ],
+      "texto": "Colha frutos desenvolvidos, ainda firmes, antes das geadas fortes; não espere que amoleçam na planta. Corte pelo pedúnculo e deixe amadurecer depois de colher.",
+      "fonte_chaves": [
+        "kiwi"
+      ],
+      "notas_anteriores": null,
+      "revisao_anterior": {
+        "estado": "parcial",
+        "data_revisao": "2026-12-18",
+        "alcance": {
+          "verificado": [
+            "tecnica"
+          ],
+          "por_rever": [
+            "meses"
+          ]
+        },
+        "fontes": [
+          {
+            "titulo": "RHS — Fruit: harvesting",
+            "url": "https://www.rhs.org.uk/fruit/fruit-trees/harvesting",
+            "seccao": "Ripeness and harvesting",
+            "consultado": "2026-12-18",
+            "sustenta": [
+              "tecnica"
+            ]
+          }
+        ],
+        "nota": "Os critérios de maturação são genéricos; os meses já registados não foram validados para cultivar, altitude e microclima de Sardoura.",
+        "adaptacao_local": {
+          "estado": "provisoria",
+          "nota": "Não há observações fenológicas datadas nesta parcela de Sardoura; a época pode variar com o ano e a cultivar."
+        }
+      },
+      "revisao_nova": {
+        "estado": "parcial",
+        "data_revisao": "2026-12-22",
+        "alcance": {
+          "verificado": [
+            "tecnica",
+            "texto"
+          ],
+          "por_rever": [
+            "meses"
+          ]
+        },
+        "fontes": [
+          {
+            "titulo": "RHS — Fruit: harvesting",
+            "url": "https://www.rhs.org.uk/fruit/fruit-trees/harvesting",
+            "seccao": "Ripeness and harvesting",
+            "consultado": "2026-12-18",
+            "sustenta": [
+              "tecnica"
+            ]
+          },
+          {
+            "titulo": "RHS — How to Grow Kiwi fruit",
+            "url": "https://www.rhs.org.uk/fruit/kiwi/grow-your-own",
+            "seccao": "Harvesting",
+            "consultado": "2026-12-22",
+            "sustenta": [
+              "texto"
+            ]
+          }
+        ],
+        "nota": "Os sinais e cuidados de colheita têm suporte documental; os meses da ficha não estão validados para cultivar e microclima de Sardoura.",
+        "adaptacao_local": {
+          "estado": "provisoria",
+          "nota": "Não há observações fenológicas datadas nesta parcela de Sardoura; a época pode variar com o ano e a cultivar."
+        }
+      }
+    },
+    {
+      "id": "uva_mesa",
+      "nome": "Uva de mesa",
+      "meses": [
+        8,
+        9,
+        10
+      ],
+      "texto": "Prove vários bagos do cacho: devem estar doces e com cor própria. A uva não amadurece depois de cortada. Corte o cacho inteiro pelo pedúnculo, sem esmagar bagos.",
+      "fonte_chaves": [
+        "grape"
+      ],
+      "notas_anteriores": null,
+      "revisao_anterior": {
+        "estado": "parcial",
+        "data_revisao": "2026-12-18",
+        "alcance": {
+          "verificado": [
+            "tecnica"
+          ],
+          "por_rever": [
+            "meses"
+          ]
+        },
+        "fontes": [
+          {
+            "titulo": "RHS — Fruit: harvesting",
+            "url": "https://www.rhs.org.uk/fruit/fruit-trees/harvesting",
+            "seccao": "Ripeness and harvesting",
+            "consultado": "2026-12-18",
+            "sustenta": [
+              "tecnica"
+            ]
+          }
+        ],
+        "nota": "Os critérios de maturação são genéricos; os meses já registados não foram validados para cultivar, altitude e microclima de Sardoura.",
+        "adaptacao_local": {
+          "estado": "provisoria",
+          "nota": "Não há observações fenológicas datadas nesta parcela de Sardoura; a época pode variar com o ano e a cultivar."
+        }
+      },
+      "revisao_nova": {
+        "estado": "parcial",
+        "data_revisao": "2026-12-22",
+        "alcance": {
+          "verificado": [
+            "tecnica",
+            "texto"
+          ],
+          "por_rever": [
+            "meses"
+          ]
+        },
+        "fontes": [
+          {
+            "titulo": "RHS — Fruit: harvesting",
+            "url": "https://www.rhs.org.uk/fruit/fruit-trees/harvesting",
+            "seccao": "Ripeness and harvesting",
+            "consultado": "2026-12-18",
+            "sustenta": [
+              "tecnica"
+            ]
+          },
+          {
+            "titulo": "RHS — How to Grow Grapes",
+            "url": "https://www.rhs.org.uk/fruit/grapes/grow-your-own",
+            "seccao": "Harvesting",
+            "consultado": "2026-12-22",
+            "sustenta": [
+              "texto"
+            ]
+          }
+        ],
+        "nota": "Os sinais e cuidados de colheita têm suporte documental; os meses da ficha não estão validados para cultivar e microclima de Sardoura.",
+        "adaptacao_local": {
+          "estado": "provisoria",
+          "nota": "Não há observações fenológicas datadas nesta parcela de Sardoura; a época pode variar com o ano e a cultivar."
+        }
+      }
+    },
+    {
+      "id": "videira",
+      "nome": "Videira (vinho)",
+      "meses": [
+        9,
+        10
+      ],
+      "texto": "Prove bagos de várias zonas e meça o açúcar com refratómetro; confirme também acidez e sanidade antes da vindima. Corte cachos sãos e leve-os depressa à adega.",
+      "fonte_chaves": [
+        "wine"
+      ],
+      "notas_anteriores": null,
+      "revisao_anterior": {
+        "estado": "parcial",
+        "data_revisao": "2026-12-18",
+        "alcance": {
+          "verificado": [
+            "tecnica"
+          ],
+          "por_rever": [
+            "meses"
+          ]
+        },
+        "fontes": [
+          {
+            "titulo": "RHS — Fruit: harvesting",
+            "url": "https://www.rhs.org.uk/fruit/fruit-trees/harvesting",
+            "seccao": "Ripeness and harvesting",
+            "consultado": "2026-12-18",
+            "sustenta": [
+              "tecnica"
+            ]
+          }
+        ],
+        "nota": "Os critérios de maturação são genéricos; os meses já registados não foram validados para cultivar, altitude e microclima de Sardoura.",
+        "adaptacao_local": {
+          "estado": "provisoria",
+          "nota": "Não há observações fenológicas datadas nesta parcela de Sardoura; a época pode variar com o ano e a cultivar."
+        }
+      },
+      "revisao_nova": {
+        "estado": "parcial",
+        "data_revisao": "2026-12-22",
+        "alcance": {
+          "verificado": [
+            "tecnica",
+            "texto"
+          ],
+          "por_rever": [
+            "meses"
+          ]
+        },
+        "fontes": [
+          {
+            "titulo": "RHS — Fruit: harvesting",
+            "url": "https://www.rhs.org.uk/fruit/fruit-trees/harvesting",
+            "seccao": "Ripeness and harvesting",
+            "consultado": "2026-12-18",
+            "sustenta": [
+              "tecnica"
+            ]
+          },
+          {
+            "titulo": "University of Minnesota Extension — How to measure grape cluster ripeness",
+            "url": "https://blog-fruit-vegetable-ipm.extension.umn.edu/2024/08/madeline-wimmer-extension-educator-and.html",
+            "seccao": "Measuring sugar, pH and titratable acidity",
+            "consultado": "2026-12-22",
+            "sustenta": [
+              "texto"
+            ]
+          }
+        ],
+        "nota": "Os sinais e cuidados de colheita têm suporte documental; os meses da ficha não estão validados para cultivar e microclima de Sardoura.",
+        "adaptacao_local": {
+          "estado": "provisoria",
+          "nota": "Não há observações fenológicas datadas nesta parcela de Sardoura; a época pode variar com o ano e a cultivar."
+        }
+      }
+    },
+    {
+      "id": "batata",
+      "nome": "Batata",
+      "meses": [
+        5,
+        6,
+        7,
+        8
+      ],
+      "texto": "Nas precoces, desenterre quando os tubérculos tiverem bom tamanho; para guardar, espere pela rama amarela. Colha sem ferir. Nunca coma batatas verdes ou muito greladas.",
+      "fonte_chaves": [
+        "vegpot"
+      ],
+      "notas_anteriores": null,
+      "revisao_anterior": {
+        "estado": "parcial",
+        "data_revisao": "2026-12-18",
+        "alcance": {
+          "verificado": [
+            "texto"
+          ],
+          "por_rever": [
+            "meses"
+          ]
+        },
+        "fontes": [
+          {
+            "titulo": "RHS — How to grow potatoes",
+            "url": "https://www.rhs.org.uk/vegetables/potatoes/grow-your-own",
+            "seccao": "Harvesting",
+            "consultado": "2026-12-18",
+            "sustenta": [
+              "texto"
+            ]
+          }
+        ],
+        "nota": "A fonte sustenta apenas o princípio geral da técnica ou o critério de maturação, não os meses indicados na ficha, nem todas as instruções herdadas. Verificar cultivar, contexto e estado da planta.",
+        "adaptacao_local": {
+          "estado": "provisoria",
+          "nota": "Não há observações fenológicas ou análise de solo de Sardoura que validem o calendário ou a necessidade efetiva."
+        }
+      },
+      "revisao_nova": {
+        "estado": "parcial",
+        "data_revisao": "2026-12-22",
+        "alcance": {
+          "verificado": [
+            "texto"
+          ],
+          "por_rever": [
+            "meses"
+          ]
+        },
+        "fontes": [
+          {
+            "titulo": "RHS — How to grow potatoes",
+            "url": "https://www.rhs.org.uk/vegetables/potatoes/grow-your-own",
+            "seccao": "Harvesting",
+            "consultado": "2026-12-18",
+            "sustenta": [
+              "texto"
+            ]
+          },
+          {
+            "titulo": "RHS — How to Grow Potatoes",
+            "url": "https://www.rhs.org.uk/vegetables/potatoes/grow-your-own",
+            "seccao": "Harvesting / Storing",
+            "consultado": "2026-12-22",
+            "sustenta": [
+              "texto"
+            ]
+          }
+        ],
+        "nota": "Os sinais e cuidados de colheita têm suporte documental; os meses da ficha não estão validados para cultivar e microclima de Sardoura.",
+        "adaptacao_local": {
+          "estado": "provisoria",
+          "nota": "Não há observações fenológicas ou análise de solo de Sardoura que validem o calendário ou a necessidade efetiva."
+        }
+      }
+    },
+    {
+      "id": "cenoura",
+      "nome": "Cenoura",
+      "meses": [
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "texto": "Afaste a terra e veja o diâmetro da raiz junto ao colo. Arranque quando tiver tamanho e cor adequados; solte primeiro a terra para não partir a cenoura.",
+      "fonte_chaves": [
+        "vegcar"
+      ],
+      "notas_anteriores": null,
+      "revisao_anterior": {
+        "estado": "parcial",
+        "data_revisao": "2026-12-18",
+        "alcance": {
+          "verificado": [
+            "texto"
+          ],
+          "por_rever": [
+            "meses"
+          ]
+        },
+        "fontes": [
+          {
+            "titulo": "RHS — How to grow carrots",
+            "url": "https://www.rhs.org.uk/vegetables/carrots/grow-your-own",
+            "seccao": "Harvesting",
+            "consultado": "2026-12-18",
+            "sustenta": [
+              "texto"
+            ]
+          }
+        ],
+        "nota": "A fonte sustenta apenas o princípio geral da técnica ou o critério de maturação, não os meses indicados na ficha, nem todas as instruções herdadas. Verificar cultivar, contexto e estado da planta.",
+        "adaptacao_local": {
+          "estado": "provisoria",
+          "nota": "Não há observações fenológicas ou análise de solo de Sardoura que validem o calendário ou a necessidade efetiva."
+        }
+      },
+      "revisao_nova": {
+        "estado": "parcial",
+        "data_revisao": "2026-12-22",
+        "alcance": {
+          "verificado": [
+            "texto"
+          ],
+          "por_rever": [
+            "meses"
+          ]
+        },
+        "fontes": [
+          {
+            "titulo": "RHS — How to grow carrots",
+            "url": "https://www.rhs.org.uk/vegetables/carrots/grow-your-own",
+            "seccao": "Harvesting",
+            "consultado": "2026-12-18",
+            "sustenta": [
+              "texto"
+            ]
+          }
+        ],
+        "nota": "Os sinais e cuidados de colheita têm suporte documental; os meses da ficha não estão validados para cultivar e microclima de Sardoura.",
+        "adaptacao_local": {
+          "estado": "provisoria",
+          "nota": "Não há observações fenológicas ou análise de solo de Sardoura que validem o calendário ou a necessidade efetiva."
+        }
+      }
+    },
+    {
+      "id": "curgete",
+      "nome": "Curgete",
+      "meses": [
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "texto": "Colha frutos jovens, firmes e de casca tenra, antes de terem sementes duras. Corte com faca ou tesoura e volte a colher frequentemente. Rejeite frutos muito amargos.",
+      "fonte_chaves": [
+        "vegcour"
+      ],
+      "notas_anteriores": null,
+      "revisao_anterior": {
+        "estado": "parcial",
+        "data_revisao": "2026-12-18",
+        "alcance": {
+          "verificado": [
+            "texto"
+          ],
+          "por_rever": [
+            "meses"
+          ]
+        },
+        "fontes": [
+          {
+            "titulo": "RHS — How to grow courgettes",
+            "url": "https://www.rhs.org.uk/vegetables/courgettes/grow-your-own",
+            "seccao": "Harvesting",
+            "consultado": "2026-12-18",
+            "sustenta": [
+              "texto"
+            ]
+          }
+        ],
+        "nota": "A fonte sustenta apenas o princípio geral da técnica ou o critério de maturação, não os meses indicados na ficha, nem todas as instruções herdadas. Verificar cultivar, contexto e estado da planta.",
+        "adaptacao_local": {
+          "estado": "provisoria",
+          "nota": "Não há observações fenológicas ou análise de solo de Sardoura que validem o calendário ou a necessidade efetiva."
+        }
+      },
+      "revisao_nova": {
+        "estado": "parcial",
+        "data_revisao": "2026-12-22",
+        "alcance": {
+          "verificado": [
+            "texto"
+          ],
+          "por_rever": [
+            "meses"
+          ]
+        },
+        "fontes": [
+          {
+            "titulo": "RHS — How to grow courgettes",
+            "url": "https://www.rhs.org.uk/vegetables/courgettes/grow-your-own",
+            "seccao": "Harvesting",
+            "consultado": "2026-12-18",
+            "sustenta": [
+              "texto"
+            ]
+          }
+        ],
+        "nota": "Os sinais e cuidados de colheita têm suporte documental; os meses da ficha não estão validados para cultivar e microclima de Sardoura.",
+        "adaptacao_local": {
+          "estado": "provisoria",
+          "nota": "Não há observações fenológicas ou análise de solo de Sardoura que validem o calendário ou a necessidade efetiva."
+        }
+      }
+    },
+    {
+      "id": "pimento_padron",
+      "nome": "Pimento Padrón",
+      "meses": [
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "texto": "Colha verde-claro, ainda tenro e imaturo, em regra com 3,5–5,5 cm. Corte pelo pedúnculo sem rasgar a planta; apanhe várias vezes ao longo da produção.",
+      "fonte_chaves": [
+        "pad"
+      ],
+      "notas_anteriores": null,
+      "revisao_anterior": {
+        "estado": "parcial",
+        "data_revisao": "2026-11-26",
+        "alcance": {
+          "verificado": [
+            "tecnica"
+          ],
+          "por_rever": [
+            "meses"
+          ]
+        },
+        "fontes": [
+          {
+            "titulo": "Concello de Padrón — Os pementos",
+            "url": "https://www.padron.gal/padron/item/387-os-pementos-3",
+            "seccao": "Descrição dos ecótipos, colheita precoce e capsicinoides",
+            "consultado": "2026-11-26",
+            "sustenta": [
+              "tecnica"
+            ]
+          }
+        ],
+        "adaptacao_local": {
+          "estado": "provisoria",
+          "nota": "Referência técnica geral; não confirma os meses nem o comportamento desta planta em Sardoura."
+        },
+        "nota": "Colheita verde para consumo; maturação completa para semente. Junho–outubro não foi validado localmente."
+      },
+      "revisao_nova": {
+        "estado": "parcial",
+        "data_revisao": "2026-12-22",
+        "alcance": {
+          "verificado": [
+            "tecnica",
+            "texto"
+          ],
+          "por_rever": [
+            "meses"
+          ]
+        },
+        "fontes": [
+          {
+            "titulo": "Concello de Padrón — Os pementos",
+            "url": "https://www.padron.gal/padron/item/387-os-pementos-3",
+            "seccao": "Descrição dos ecótipos, colheita precoce e capsicinoides",
+            "consultado": "2026-11-26",
+            "sustenta": [
+              "tecnica"
+            ]
+          },
+          {
+            "titulo": "Concello de Padrón — Os pementos",
+            "url": "https://www.padron.gal/padron/item/387-os-pementos-3?print=1&tmpl=component",
+            "seccao": "Os pementos; recolección en estado inmaduro precoz",
+            "consultado": "2026-12-22",
+            "sustenta": [
+              "texto"
+            ]
+          }
+        ],
+        "adaptacao_local": {
+          "estado": "provisoria",
+          "nota": "Referência técnica geral; não confirma os meses nem o comportamento desta planta em Sardoura."
+        },
+        "nota": "Os sinais e cuidados de colheita têm suporte documental; os meses da ficha não estão validados para cultivar e microclima de Sardoura."
+      }
+    }
+  ],
+  "tratamentos": [
+    {
+      "grupo": "Quaresmeira",
+      "i": 39,
+      "j": 1,
+      "antes": "Ácaros (guia geral UC IPM): procure pontilhado claro e pequenos ácaros no verso das folhas, sobretudo em calor seco. Cochonilha: veja escamas em folhas e ramos; preserve auxiliares.",
+      "depois": "Ácaros: procure pontilhado claro e pequenos ácaros no verso das folhas, sobretudo em calor seco. Cochonilha: veja escamas em folhas e ramos; preserve auxiliares."
+    }
+  ]
+}

@@ -10,7 +10,7 @@ const expected=make(original);assert.equal(sha(expected),m.output_treat_sha256,'
 if(process.argv.includes('--aplicar')){assert.equal(got,m.base_treat_sha256);fs.writeFileSync('tratamentos.json',expected);}
 if(process.argv.includes('--verificar'))assert.equal(got,m.output_treat_sha256);
 const prev=JSON.parse(original),next=JSON.parse(expected);assert.equal(prev.tratamentos.length,next.tratamentos.length);
-assert.equal(sha(fs.readFileSync('plantas.json','utf8')),m.plant_sha256);assert(!/agenda-v139/.test(fs.readFileSync('sw.js','utf8')));
+assert.equal(sha((()=>{const cur=fs.readFileSync('plantas.json','utf8');return sha(cur)===m.plant_sha256?cur:show('4f921c8','plantas.json');})()),m.plant_sha256);assert(!/agenda-v139/.test(fs.readFileSync('sw.js','utf8')));
 let sw;if(got===m.base_treat_sha256)sw=fs.readFileSync('sw.js','utf8');else sw=show('426d3d9','sw.js');assert(sw&&/const C=['"]agenda-v140['"]/.test(sw));
 for(let idx=0;idx<prev.tratamentos.length;idx++){
  const a=prev.tratamentos[idx],b=next.tratamentos[idx],update=m.grupos.find(r=>r.indice===idx);

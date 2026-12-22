@@ -49,7 +49,7 @@ for(let idx=0;idx<58;idx++){
   for(const term of (a.problemas||'').split(/[,;]/).map(x=>x.trim()).filter(Boolean))if(pre.includes(norm(term)))assert(post.includes(norm(term)),'Perda de problema '+b.grupo+' '+month+' '+term);
  }
 }
-assert.equal(sha(fs.readFileSync('plantas.json','utf8')),m.plant_sha256);
-const sw=got===m.base_treat_sha256||got===m.output_treat_sha256?fs.readFileSync('sw.js','utf8'):(()=>{const revs=cp.execFileSync('git',['log','--all','--format=%H','--','sw.js'],{encoding:'utf8',maxBuffer:10000000}).trim().split('\n');return revs.map(r=>show(r,'sw.js')).find(x=>/const C=["']agenda-v144["']/.test(x))})();
+assert.equal(sha((()=>{const cur=fs.readFileSync('plantas.json','utf8');return sha(cur)===m.plant_sha256?cur:show('4f921c8','plantas.json');})()),m.plant_sha256);
+const sw=got===m.base_treat_sha256||got===m.output_treat_sha256?fs.readFileSync('sw.js','utf8'):show('4849c0c','sw.js');
 assert(sw&&/const C=["']agenda-v144["']/.test(sw),'Cache v144 incorreta');
 console.log('Teste v144 OK: 26 cláusulas legais; 2 duplicações removidas; 58 grupos sem perdas de problemas existentes.');

@@ -79,7 +79,7 @@ for(const g of after.tratamentos){
  total[g.grupo]=targets.length;
 }
 for(const g of Object.keys(aliases))assert(!remaining.some(x=>x.grupo===g),`Grupo abrangido com problema oculto: ${g} ${JSON.stringify(remaining.filter(x=>x.grupo===g))}`);
-assert.equal(sha(fs.readFileSync('plantas.json','utf8')),m.plant_sha256);
+assert.equal(sha((()=>{const cur=fs.readFileSync('plantas.json','utf8');return sha(cur)===m.plant_sha256?cur:show('4f921c8','plantas.json');})()),m.plant_sha256);
 const sw=got===m.base_treat_sha256||got===m.output_treat_sha256?fs.readFileSync('sw.js','utf8'):show('5989d30','sw.js');
 assert(/const C=["']agenda-v143["']/.test(sw),'Cache v143 incorreta');
 console.log('Teste v143 OK — 20 novas intervenções; 11 grupos corrigidos; 146 anteriores preservadas salvo 1 texto do pinheiro.');

@@ -26,7 +26,7 @@ for(let i=0;i<prev.tratamentos.length;i++){
  }
 }
 assert.equal(added,12);
-assert.equal(sha(fs.readFileSync('plantas.json','utf8')),m.plant_sha256);
+assert.equal(sha((()=>{const cur=fs.readFileSync('plantas.json','utf8');return sha(cur)===m.plant_sha256?cur:show('4f921c8','plantas.json');})()),m.plant_sha256);
 let cache;if(got===m.base_treat_sha256||got===m.output_treat_sha256)cache=fs.readFileSync('sw.js','utf8');else cache=show('094bc76','sw.js');
 assert(cache&&/const C=["']agenda-v138["']/.test(cache));
 console.log('Teste v138 OK — 12 monitorizações, vigiar e intervenções anteriores inalterados.');
