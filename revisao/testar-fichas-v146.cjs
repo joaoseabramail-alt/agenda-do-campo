@@ -12,7 +12,7 @@ if(process.argv.includes('--aplicar')){assert.equal(got,m.base_plant_sha256,'Nã
 if(process.argv.includes('--verificar'))assert.equal(got,m.output_plant_sha256,'v146 não aplicada');
 let cache;
 if(got===m.base_plant_sha256||got===m.output_plant_sha256)cache=fs.readFileSync('sw.js','utf8');
-else {const commits=cp.execFileSync('git',['log','--all','--format=%H','--','sw.js'],{encoding:'utf8',maxBuffer:10000000}).trim().split('\n');const match=commits.find(rev=>/const C=["']agenda-v146["']/.test(show(rev,'sw.js')));assert(match,'Commit histórico v146 não encontrado');cache=show(match,'sw.js');assert.equal(sha(show(match,'plantas.json')),m.output_plant_sha256,'OUTPUT v146 histórico');}
+else {cache=show('b88eeb8','sw.js');assert.equal(sha(show('b88eeb8','plantas.json')),m.output_plant_sha256,'OUTPUT v146 histórico');}
 assert(/const C=["']agenda-v146["']/.test(cache),'Cache errada');
 const old=JSON.parse(base),now=JSON.parse(expected),before=new Map(old.plantas.map(p=>[p.id,p]));
 assert.equal(m.novas.length,19);assert.equal(m.antigas.length,33);

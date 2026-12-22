@@ -2910,7 +2910,9 @@
      "8": "Borbulha em T de olho dormente, se a casca descolar facilmente. O gomo deverá rebentar na primavera seguinte."
     },
     "podas": {
-     "6": "Poda logo depois da colheita."
+     "6": "Após a colheita e com tempo seco, retire ramos secos ou cruzados até madeira sã e reduza os compridos a laterais. Evite poda de inverno: mais risco de cancro.",
+     "7": "Após a colheita e com tempo seco, retire ramos secos ou cruzados até madeira sã e reduza os compridos a laterais. Evite poda de inverno: mais risco de cancro.",
+     "8": "Após a colheita e com tempo seco, retire ramos secos ou cruzados até madeira sã e reduza os compridos a laterais. Evite poda de inverno: mais risco de cancro."
     },
     "colheita": {
      "5": "Colha cerejas bem coloridas e saborosas, já maduras. Corte o pedúnculo com tesoura para não rasgar o fruto; manuseie com cuidado e conserve no frio.",
@@ -3261,14 +3263,14 @@
     },
     "poda": {
      "estado": "parcial",
-     "data_revisao": "2026-12-18",
+     "data_revisao": "2026-12-22",
      "alcance": {
       "verificado": [
-       "tecnica"
+       "tecnica",
+       "texto"
       ],
       "por_rever": [
-       "meses",
-       "texto"
+       "meses"
       ]
      },
      "fontes": [
@@ -3276,9 +3278,19 @@
        "titulo": "RHS — How to grow cherries",
        "url": "https://www.rhs.org.uk/fruit/cherries/grow-your-own",
        "seccao": "Pruning and Training",
-       "consultado": "2026-12-18",
+       "consultado": "2026-12-22",
        "sustenta": [
-        "tecnica"
+        "tecnica",
+        "texto"
+       ]
+      },
+      {
+       "titulo": "RHS — How to summer prune trained stone fruit trees",
+       "url": "https://www.rhs.org.uk/advice/grow-your-own/features/summer-pruning-trained-stone-fruit",
+       "seccao": "Before you prune stone fruits; How to prune stone fruits",
+       "consultado": "2026-12-22",
+       "sustenta": [
+        "texto"
        ]
       }
      ],
@@ -5141,6 +5153,11 @@
     "colheita": {
      "6": "Colha damascos com cor desenvolvida e ligeiramente macios; rode-os com cuidado. Não parta nem coma o miolo do caroço.",
      "7": "Colha damascos com cor desenvolvida e ligeiramente macios; rode-os com cuidado. Não parta nem coma o miolo do caroço."
+    },
+    "podas": {
+     "6": "Depois de colher, num período seco, retire ramos doentes ou cruzados até madeira sã e abra ligeiramente a copa. Não pode no inverno: aumenta o risco de cancro.",
+     "7": "Depois de colher, num período seco, retire ramos doentes ou cruzados até madeira sã e abra ligeiramente a copa. Não pode no inverno: aumenta o risco de cancro.",
+     "8": "Depois de colher, num período seco, retire ramos doentes ou cruzados até madeira sã e abra ligeiramente a copa. Não pode no inverno: aumenta o risco de cancro."
     }
    },
    "metodo_recomendado": [
@@ -5464,14 +5481,14 @@
     },
     "poda": {
      "estado": "parcial",
-     "data_revisao": "2026-12-18",
+     "data_revisao": "2026-12-22",
      "alcance": {
       "verificado": [
-       "tecnica"
+       "tecnica",
+       "texto"
       ],
       "por_rever": [
-       "meses",
-       "texto"
+       "meses"
       ]
      },
      "fontes": [
@@ -5479,9 +5496,19 @@
        "titulo": "RHS — How to grow apricots",
        "url": "https://www.rhs.org.uk/fruit/apricots/grow-your-own",
        "seccao": "Pruning and Training",
-       "consultado": "2026-12-18",
+       "consultado": "2026-12-22",
        "sustenta": [
-        "tecnica"
+        "tecnica",
+        "texto"
+       ]
+      },
+      {
+       "titulo": "RHS — How to grow apricots",
+       "url": "https://www.rhs.org.uk/fruit/apricots/grow-your-own",
+       "seccao": "Pruning and Training",
+       "consultado": "2026-12-22",
+       "sustenta": [
+        "texto"
        ]
       }
      ],
@@ -9296,8 +9323,8 @@
     },
     "alp": {},
     "podas": {
-     "6": "Poda logo depois da colheita.",
-     "7": "Terminar a poda; tire ramos que enchem o centro."
+     "6": "Logo após colher, retire ramos secos ou cruzados pela base e encurte os longos até uma ramificação lateral. Evite cortes fortes, que podem reduzir a floração.",
+     "7": "Logo após colher, retire ramos secos ou cruzados pela base e encurte os longos até uma ramificação lateral. Evite cortes fortes, que podem reduzir a floração."
     },
     "colheita": {
      "5": "Colha nêsperas bem coloridas e ligeiramente macias, sem as pisar. Corte o pé com tesoura e consuma ou refrigere rapidamente.",
@@ -9610,15 +9637,27 @@
     },
     "poda": {
      "estado": "provisorio",
-     "data_revisao": "2026-12-18",
+     "data_revisao": "2026-12-22",
      "alcance": {
-      "verificado": [],
+      "verificado": [
+       "texto"
+      ],
       "por_rever": [
        "meses",
        "tecnica"
       ]
      },
-     "fontes": [],
+     "fontes": [
+      {
+       "titulo": "RHS — Shrubs and trees: light pruning",
+       "url": "https://www.rhs.org.uk/plants/types/trees/trees-shrubs-light-pruning",
+       "seccao": "When to lightly prune",
+       "consultado": "2026-12-22",
+       "sustenta": [
+        "texto"
+       ]
+      }
+     ],
      "nota": "Poda ainda sem validação bibliográfica específica; a espécie, a forma de condução, o estado vegetativo e o tempo seco devem determinar a intervenção. Não executar só por surgir no calendário.",
      "adaptacao_local": {
       "estado": "provisoria",
@@ -14960,6 +14999,10 @@
      "5": "Colha morangos vermelhos por inteiro, com o pé, sem os apertar. Não ficam mais doces depois de colhidos; refrigere cedo.",
      "6": "Colha morangos vermelhos por inteiro, com o pé, sem os apertar. Não ficam mais doces depois de colhidos; refrigere cedo.",
      "7": "Colha morangos vermelhos por inteiro, com o pé, sem os apertar. Não ficam mais doces depois de colhidos; refrigere cedo."
+    },
+    "podas": {
+     "7": "Após a colheita das variedades de verão, corte folhas velhas a cerca de 10 cm da coroa; retire rebentos rastejantes que não queira enraizar. Evite cortar a coroa.",
+     "8": "Após a colheita das variedades de verão, corte folhas velhas a cerca de 10 cm da coroa; retire rebentos rastejantes que não queira enraizar. Evite cortar a coroa."
     }
    },
    "nota_variedade": "Para conservar a variedade de um morangueiro existente, enraíze estolhos de plantas sãs. Para semear, use sementes de uma variedade vendida para esse fim.",
@@ -15233,10 +15276,11 @@
     },
     "poda": {
      "estado": "parcial",
-     "data_revisao": "2026-12-18",
+     "data_revisao": "2026-12-22",
      "alcance": {
       "verificado": [
-       "tecnica"
+       "tecnica",
+       "texto"
       ],
       "por_rever": [
        "meses"
@@ -15247,9 +15291,19 @@
        "titulo": "RHS — How to grow strawberries",
        "url": "https://www.rhs.org.uk/fruit/strawberries/grow-your-own",
        "seccao": "After harvest: leaf removal for summer-fruiting cultivars; not perpetual ones",
-       "consultado": "2026-12-18",
+       "consultado": "2026-12-22",
        "sustenta": [
-        "tecnica"
+        "tecnica",
+        "texto"
+       ]
+      },
+      {
+       "titulo": "RHS — How to grow strawberries",
+       "url": "https://www.rhs.org.uk/fruit/strawberries/grow-your-own",
+       "seccao": "After harvesting",
+       "consultado": "2026-12-22",
+       "sustenta": [
+        "texto"
        ]
       }
      ],
@@ -15954,9 +16008,9 @@
      "2": "Em repouso, depois da queda da folha e antes do abrolhamento; evite chuva e geadas fortes. Ajuste a carga à casta, ao vigor e à condução; evite cortes grandes e pode as cepas doentes por último, com ferramentas desinfetadas.",
      "3": "Só terminar se os gomos ainda não abrolharam; março não é um prazo garantido para todas as castas. Em repouso, depois da queda da folha e antes do abrolhamento; evite chuva e geadas fortes. Ajuste a carga à casta, ao vigor e à condução; evite cortes grandes e pode as cepas doentes por último, com ferramentas desinfetadas.",
      "4": "Com os rebentos já visíveis, retire os ladrões do tronco que não vão servir para renovar a estrutura.",
-     "5": "Desladroamento; só despontar a partir da floração, conforme o vigor.",
-     "6": "Desponta conforme o vigor, depois do início da floração; evite retirar demasiada folha.",
-     "7": "Desponta dos rebentos.",
+     "5": "Retire rebentos inúteis do tronco; corte a ponta dos muito vigorosos só depois de começar a floração. Preserve folhas junto dos cachos e adapte à casta.",
+     "6": "Retire rebentos inúteis do tronco; corte a ponta dos muito vigorosos só depois de começar a floração. Preserve folhas junto dos cachos e adapte à casta.",
+     "7": "Retire rebentos inúteis do tronco; corte a ponta dos muito vigorosos só depois de começar a floração. Preserve folhas junto dos cachos e adapte à casta.",
      "12": "Em repouso, depois da queda da folha e antes do abrolhamento; evite chuva e geadas fortes. Ajuste a carga à casta, ao vigor e à condução; evite cortes grandes e pode as cepas doentes por último, com ferramentas desinfetadas."
     },
     "enx": {
@@ -15990,7 +16044,7 @@
    "revisao": {
     "poda": {
      "estado": "parcial",
-     "data_revisao": "2026-11-20",
+     "data_revisao": "2026-12-22",
      "alcance": {
       "verificado": [
        "texto",
@@ -16019,6 +16073,15 @@
        "sustenta": [
         "texto",
         "tecnica"
+       ]
+      },
+      {
+       "titulo": "RHS — Grapes: rod and spur pruning",
+       "url": "https://www.rhs.org.uk/fruit/grapes/rod-and-spur-pruning-system",
+       "seccao": "Spring and summer",
+       "consultado": "2026-12-22",
+       "sustenta": [
+        "texto"
        ]
       }
      ],
@@ -18256,10 +18319,11 @@
     },
     "poda": {
      "estado": "parcial",
-     "data_revisao": "2026-12-18",
+     "data_revisao": "2026-12-22",
      "alcance": {
       "verificado": [
-       "tecnica"
+       "tecnica",
+       "texto"
       ],
       "por_rever": [
        "meses"
@@ -18270,9 +18334,19 @@
        "titulo": "RHS — How to grow basil — care",
        "url": "https://www.rhs.org.uk/herbs/basil/grow-your-own",
        "seccao": "How to grow basil — care",
-       "consultado": "2026-12-18",
+       "consultado": "2026-12-22",
        "sustenta": [
-        "tecnica"
+        "tecnica",
+        "texto"
+       ]
+      },
+      {
+       "titulo": "RHS — How to grow basil",
+       "url": "https://www.rhs.org.uk/herbs/basil/grow-your-own",
+       "seccao": "Harvesting; Pinching out",
+       "consultado": "2026-12-22",
+       "sustenta": [
+        "texto"
        ]
       }
      ],
@@ -18371,6 +18445,12 @@
      "7": "Colha pontas das hastes durante o crescimento, acima de um par de folhas, sem despir a planta.",
      "8": "Colha pontas das hastes durante o crescimento, acima de um par de folhas, sem despir a planta.",
      "9": "Colha pontas das hastes durante o crescimento, acima de um par de folhas, sem despir a planta."
+    },
+    "podas": {
+     "5": "Corte a ponta de cada haste logo acima de um par de folhas, deixando rebentos laterais; retire botões florais cedo. Não corte a planta rente ao solo.",
+     "6": "Corte a ponta de cada haste logo acima de um par de folhas, deixando rebentos laterais; retire botões florais cedo. Não corte a planta rente ao solo.",
+     "7": "Corte a ponta de cada haste logo acima de um par de folhas, deixando rebentos laterais; retire botões florais cedo. Não corte a planta rente ao solo.",
+     "8": "Corte a ponta de cada haste logo acima de um par de folhas, deixando rebentos laterais; retire botões florais cedo. Não corte a planta rente ao solo."
     }
    }
   },
@@ -19364,10 +19444,11 @@
     },
     "poda": {
      "estado": "parcial",
-     "data_revisao": "2026-12-18",
+     "data_revisao": "2026-12-22",
      "alcance": {
       "verificado": [
-       "tecnica"
+       "tecnica",
+       "texto"
       ],
       "por_rever": [
        "meses"
@@ -19378,9 +19459,19 @@
        "titulo": "RHS — How to grow thyme — care",
        "url": "https://www.rhs.org.uk/herbs/thyme/grow-your-own",
        "seccao": "How to grow thyme — care",
-       "consultado": "2026-12-18",
+       "consultado": "2026-12-22",
        "sustenta": [
-        "tecnica"
+        "tecnica",
+        "texto"
+       ]
+      },
+      {
+       "titulo": "RHS — How to grow thyme",
+       "url": "https://www.rhs.org.uk/herbs/thyme/grow-your-own",
+       "seccao": "Pruning and Training",
+       "consultado": "2026-12-22",
+       "sustenta": [
+        "texto"
        ]
       }
      ],
@@ -19487,6 +19578,10 @@
     "plantar": {
      "4": "Escolha solo bem drenado e um local abrigado. Adie se houver risco de geada.",
      "5": "Escolha solo bem drenado e um local abrigado. Adie se houver risco de geada."
+    },
+    "podas": {
+     "6": "Depois de florir, corte só as pontas verdes, logo acima de folhas, para conservar a planta compacta. Não corte fundo na madeira velha: pode não rebentar.",
+     "7": "Depois de florir, corte só as pontas verdes, logo acima de folhas, para conservar a planta compacta. Não corte fundo na madeira velha: pode não rebentar."
     }
    }
   },
@@ -20666,10 +20761,11 @@
     },
     "poda": {
      "estado": "parcial",
-     "data_revisao": "2026-12-18",
+     "data_revisao": "2026-12-22",
      "alcance": {
       "verificado": [
-       "tecnica"
+       "tecnica",
+       "texto"
       ],
       "por_rever": [
        "meses"
@@ -20683,6 +20779,15 @@
        "consultado": "2026-12-18",
        "sustenta": [
         "tecnica"
+       ]
+      },
+      {
+       "titulo": "RHS — Pruning hedges",
+       "url": "https://www.rhs.org.uk/plants/types/hedges/pruning-hedges",
+       "seccao": "Nesting birds; When to prune hedges",
+       "consultado": "2026-12-22",
+       "sustenta": [
+        "texto"
        ]
       }
      ],
@@ -20789,6 +20894,11 @@
      "3": "Mantenha o torrão intacto. Evite plantar em terra gelada ou encharcada.",
      "10": "Mantenha o torrão intacto. Evite plantar em terra gelada ou encharcada.",
      "11": "Mantenha o torrão intacto. Evite plantar em terra gelada ou encharcada."
+    },
+    "podas": {
+     "6": "Apare só as pontas verdes da sebe, sem cortar fundo em madeira velha. Retire ramos secos pela base; antes de cortar, confirme que não há ninhos ocupados.",
+     "7": "Apare só as pontas verdes da sebe, sem cortar fundo em madeira velha. Retire ramos secos pela base; antes de cortar, confirme que não há ninhos ocupados.",
+     "8": "Apare só as pontas verdes da sebe, sem cortar fundo em madeira velha. Retire ramos secos pela base; antes de cortar, confirme que não há ninhos ocupados."
     }
    }
   },
@@ -21375,7 +21485,11 @@
     11
    ],
    "notas": {
-    "alp": {}
+    "alp": {},
+    "podas": {
+     "7": "Retire apenas ramos mortos ou que se cruzam, junto à sua origem, sem deixar tocos. Evite cortes grandes; se puder, reserve a poda para o repouso.",
+     "8": "Retire apenas ramos mortos ou que se cruzam, junto à sua origem, sem deixar tocos. Evite cortes grandes; se puder, reserve a poda para o repouso."
+    }
    },
    "metodo_recomendado": [
     "enxertia",
@@ -21652,7 +21766,7 @@
     },
     "poda": {
      "estado": "parcial",
-     "data_revisao": "2026-12-18",
+     "data_revisao": "2026-12-22",
      "alcance": {
       "verificado": [
        "texto",
@@ -21673,6 +21787,15 @@
         "texto",
         "tecnica",
         "meses"
+       ]
+      },
+      {
+       "titulo": "RHS — Shrubs and trees: light pruning",
+       "url": "https://www.rhs.org.uk/plants/types/trees/trees-shrubs-light-pruning",
+       "seccao": "When to lightly prune",
+       "consultado": "2026-12-22",
+       "sustenta": [
+        "texto"
        ]
       }
      ],
@@ -23258,7 +23381,9 @@
    "toxicidade": "Não mastigue nem triture os caroços das cerejas: a semente interior pode libertar compostos tóxicos.",
    "notas": {
     "podas": {
-     "7": "Poda de formação no verão (menos risco de cancro); evite podar no inverno."
+     "6": "Em verão seco, escolha ramos bem espaçados; retire os concorrentes e cruzados pela base, com cortes pequenos. Evite o inverno para reduzir o risco de cancro.",
+     "7": "Em verão seco, escolha ramos bem espaçados; retire os concorrentes e cruzados pela base, com cortes pequenos. Evite o inverno para reduzir o risco de cancro.",
+     "8": "Em verão seco, escolha ramos bem espaçados; retire os concorrentes e cruzados pela base, com cortes pequenos. Evite o inverno para reduzir o risco de cancro."
     },
     "plantar": {
      "1": "Plante em repouso. Adie se o solo estiver gelado ou encharcado.",
@@ -23513,10 +23638,11 @@
     },
     "poda": {
      "estado": "parcial",
-     "data_revisao": "2026-12-18",
+     "data_revisao": "2026-12-22",
      "alcance": {
       "verificado": [
-       "tecnica"
+       "tecnica",
+       "texto"
       ],
       "por_rever": [
        "meses"
@@ -23530,6 +23656,15 @@
        "consultado": "2026-12-18",
        "sustenta": [
         "tecnica"
+       ]
+      },
+      {
+       "titulo": "RHS — How to summer prune trained stone fruit trees",
+       "url": "https://www.rhs.org.uk/advice/grow-your-own/features/summer-pruning-trained-stone-fruit",
+       "seccao": "Before you prune stone fruits; How to prune stone fruits",
+       "consultado": "2026-12-22",
+       "sustenta": [
+        "texto"
        ]
       }
      ],
@@ -23734,6 +23869,11 @@
      "3": "Garfo antes da rebentação.",
      "7": "Borbulha em lasca a partir de meados do verão.",
      "8": "Borbulha em lasca."
+    },
+    "podas": {
+     "6": "Com tempo seco no verão, retire só ramos secos, cruzados ou mal orientados até um ramo lateral. Evite podas fortes e cortes de inverno: maior risco de cancro.",
+     "7": "Com tempo seco no verão, retire só ramos secos, cruzados ou mal orientados até um ramo lateral. Evite podas fortes e cortes de inverno: maior risco de cancro.",
+     "8": "Com tempo seco no verão, retire só ramos secos, cruzados ou mal orientados até um ramo lateral. Evite podas fortes e cortes de inverno: maior risco de cancro."
     }
    },
    "metodo_recomendado": [
@@ -24037,10 +24177,11 @@
     },
     "poda": {
      "estado": "parcial",
-     "data_revisao": "2026-12-18",
+     "data_revisao": "2026-12-22",
      "alcance": {
       "verificado": [
-       "tecnica"
+       "tecnica",
+       "texto"
       ],
       "por_rever": [
        "meses"
@@ -24054,6 +24195,15 @@
        "consultado": "2026-12-18",
        "sustenta": [
         "tecnica"
+       ]
+      },
+      {
+       "titulo": "RHS — How to grow ornamental cherries",
+       "url": "https://www.rhs.org.uk/plants/prunus/large-prunus-ornamental-cherry/growing-guide",
+       "seccao": "Pruning and Training",
+       "consultado": "2026-12-22",
+       "sustenta": [
+        "texto"
        ]
       }
      ],
@@ -26907,6 +27057,9 @@
    "toxicidade": null,
    "notas": {
     "podas": {
+     "4": "Corte só ramos mortos, cruzados ou mal colocados, até um ramo lateral ou ao tronco. Evite podas fortes; confirme que já terminou a floração.",
+     "5": "Corte só ramos mortos, cruzados ou mal colocados, até um ramo lateral ou ao tronco. Evite podas fortes; confirme que já terminou a floração.",
+     "6": "Corte só ramos mortos, cruzados ou mal colocados, até um ramo lateral ou ao tronco. Evite podas fortes; confirme que já terminou a floração.",
      "8": "Para exemplares conduzidos em parede, faça só o aparo ligeiro necessário no verão."
     }
    },
@@ -27181,7 +27334,7 @@
     },
     "poda": {
      "estado": "parcial",
-     "data_revisao": "2026-12-18",
+     "data_revisao": "2026-12-22",
      "alcance": {
       "verificado": [
        "texto",
@@ -27196,10 +27349,19 @@
        "titulo": "RHS — How to grow magnolias",
        "url": "https://www.rhs.org.uk/plants/magnolia/growing-guide",
        "seccao": "Evergreen magnolias: poda ligeira; livres na primavera; conduzidas em parede no verão",
-       "consultado": "2026-12-18",
+       "consultado": "2026-12-22",
        "sustenta": [
         "texto",
         "tecnica"
+       ]
+      },
+      {
+       "titulo": "RHS — How to grow magnolias",
+       "url": "https://www.rhs.org.uk/plants/magnolia/growing-guide",
+       "seccao": "Pruning and Training",
+       "consultado": "2026-12-22",
+       "sustenta": [
+        "texto"
        ]
       }
      ],
@@ -27369,7 +27531,12 @@
    "exposicao": "Sol ou meia-sombra.",
    "autoctone": null,
    "toxicidade": null,
-   "notas": {},
+   "notas": {
+    "podas": {
+     "4": "Depois de florir, retire apenas ramos secos ou que se cruzam, pela base. Faça cortes pequenos; evite encurtar toda a copa.",
+     "5": "Depois de florir, retire apenas ramos secos ou que se cruzam, pela base. Faça cortes pequenos; evite encurtar toda a copa."
+    }
+   },
    "revisao": {
     "propagacao.enxertia": {
      "estado": "parcial",
@@ -27610,7 +27777,7 @@
     },
     "poda": {
      "estado": "parcial",
-     "data_revisao": "2026-12-18",
+     "data_revisao": "2026-12-22",
      "alcance": {
       "verificado": [
        "texto",
@@ -27625,10 +27792,19 @@
        "titulo": "RHS — Shrubs and trees: light pruning",
        "url": "https://www.rhs.org.uk/plants/types/trees/trees-shrubs-light-pruning",
        "seccao": "Grupo 1: magnólias caducas; poda leve e risco de sangramento",
-       "consultado": "2026-12-18",
+       "consultado": "2026-12-22",
        "sustenta": [
         "texto",
         "tecnica"
+       ]
+      },
+      {
+       "titulo": "RHS — Shrubs and trees: light pruning",
+       "url": "https://www.rhs.org.uk/plants/types/trees/trees-shrubs-light-pruning",
+       "seccao": "When to lightly prune",
+       "consultado": "2026-12-22",
+       "sustenta": [
+        "texto"
        ]
       }
      ],
@@ -28099,15 +28275,27 @@
     },
     "poda": {
      "estado": "provisorio",
-     "data_revisao": "2026-12-18",
+     "data_revisao": "2026-12-22",
      "alcance": {
-      "verificado": [],
+      "verificado": [
+       "texto"
+      ],
       "por_rever": [
        "meses",
        "tecnica"
       ]
      },
-     "fontes": [],
+     "fontes": [
+      {
+       "titulo": "RHS — Shrubs and trees: light pruning",
+       "url": "https://www.rhs.org.uk/plants/types/trees/trees-shrubs-light-pruning",
+       "seccao": "When to lightly prune",
+       "consultado": "2026-12-22",
+       "sustenta": [
+        "texto"
+       ]
+      }
+     ],
      "nota": "Poda ainda sem validação bibliográfica específica; a espécie, a forma de condução, o estado vegetativo e o tempo seco devem determinar a intervenção. Não executar só por surgir no calendário.",
      "adaptacao_local": {
       "estado": "provisoria",
@@ -28177,6 +28365,12 @@
       "estado": "provisoria",
       "nota": "Sardoura: confirmação local pendente; não generalizar os parâmetros herdados."
      }
+    }
+   },
+   "notas": {
+    "podas": {
+     "5": "Depois da floração, retire só ramos secos, cruzados ou danificados, pela base ou até um ramo lateral. Evite cortes grandes e poda intensa.",
+     "6": "Depois da floração, retire só ramos secos, cruzados ou danificados, pela base ou até um ramo lateral. Evite cortes grandes e poda intensa."
     }
    }
   },
@@ -32125,10 +32319,11 @@
     },
     "poda": {
      "estado": "parcial",
-     "data_revisao": "2026-12-18",
+     "data_revisao": "2026-12-22",
      "alcance": {
       "verificado": [
-       "tecnica"
+       "tecnica",
+       "texto"
       ],
       "por_rever": [
        "meses"
@@ -32139,9 +32334,19 @@
        "titulo": "RHS — Light pruning — Betula",
        "url": "https://www.rhs.org.uk/plants/types/trees/trees-shrubs-light-pruning",
        "seccao": "Light pruning — Betula",
-       "consultado": "2026-12-18",
+       "consultado": "2026-12-22",
        "sustenta": [
-        "tecnica"
+        "tecnica",
+        "texto"
+       ]
+      },
+      {
+       "titulo": "RHS — Shrubs and trees: light pruning",
+       "url": "https://www.rhs.org.uk/plants/types/trees/trees-shrubs-light-pruning",
+       "seccao": "When to lightly prune",
+       "consultado": "2026-12-22",
+       "sustenta": [
+        "texto"
        ]
       }
      ],
@@ -32198,6 +32403,12 @@
       "estado": "provisoria",
       "nota": "Sardoura: confirmação local pendente; não generalizar os parâmetros herdados."
      }
+    }
+   },
+   "notas": {
+    "podas": {
+     "7": "Retire apenas ramos mortos ou mal colocados até ao ponto de origem; evite cortes grandes. Prefira o fim do verão, para reduzir a perda de seiva.",
+     "8": "Retire apenas ramos mortos ou mal colocados até ao ponto de origem; evite cortes grandes. Prefira o fim do verão, para reduzir a perda de seiva."
     }
    }
   },
@@ -33189,6 +33400,10 @@
      "4": "Mantenha o torrão intacto. Evite plantar em terra gelada ou encharcada.",
      "10": "Mantenha o torrão intacto. Evite plantar em terra gelada ou encharcada.",
      "11": "Mantenha o torrão intacto. Evite plantar em terra gelada ou encharcada."
+    },
+    "podas": {
+     "5": "Após a floração, retire flores murchas sem ferir os rebentos novos; corte pontas compridas acima de uma folha. Evite poda forte. Use luvas.",
+     "6": "Após a floração, retire flores murchas sem ferir os rebentos novos; corte pontas compridas acima de uma folha. Evite poda forte. Use luvas."
     }
    },
    "metodo_recomendado": [
@@ -33478,10 +33693,11 @@
     },
     "poda": {
      "estado": "parcial",
-     "data_revisao": "2026-12-18",
+     "data_revisao": "2026-12-22",
      "alcance": {
       "verificado": [
-       "tecnica"
+       "tecnica",
+       "texto"
       ],
       "por_rever": [
        "meses"
@@ -33495,6 +33711,15 @@
        "consultado": "2026-12-18",
        "sustenta": [
         "tecnica"
+       ]
+      },
+      {
+       "titulo": "RHS — Pruning evergreen shrubs",
+       "url": "https://www.rhs.org.uk/plants/types/shrubs/evergreen-pruning-guide",
+       "seccao": "Early flowering evergreen shrubs",
+       "consultado": "2026-12-22",
+       "sustenta": [
+        "texto"
        ]
       }
      ],
@@ -34576,6 +34801,13 @@
      "3": "Mantenha o torrão intacto. Evite plantar em terra gelada ou encharcada.",
      "10": "Mantenha o torrão intacto. Evite plantar em terra gelada ou encharcada.",
      "11": "Mantenha o torrão intacto. Evite plantar em terra gelada ou encharcada."
+    },
+    "podas": {
+     "5": "Apare só as pontas verdes para manter a forma; retire ramos secos até madeira sã. Use luvas e confirme que não há ninhos ocupados antes de cortar a sebe.",
+     "6": "Apare só as pontas verdes para manter a forma; retire ramos secos até madeira sã. Use luvas e confirme que não há ninhos ocupados antes de cortar a sebe.",
+     "7": "Apare só as pontas verdes para manter a forma; retire ramos secos até madeira sã. Use luvas e confirme que não há ninhos ocupados antes de cortar a sebe.",
+     "8": "Apare só as pontas verdes para manter a forma; retire ramos secos até madeira sã. Use luvas e confirme que não há ninhos ocupados antes de cortar a sebe.",
+     "9": "Apare só as pontas verdes para manter a forma; retire ramos secos até madeira sã. Use luvas e confirme que não há ninhos ocupados antes de cortar a sebe."
     }
    },
    "revisao": {
@@ -34797,10 +35029,11 @@
     },
     "poda": {
      "estado": "parcial",
-     "data_revisao": "2026-12-18",
+     "data_revisao": "2026-12-22",
      "alcance": {
       "verificado": [
-       "tecnica"
+       "tecnica",
+       "texto"
       ],
       "por_rever": [
        "meses"
@@ -34814,6 +35047,15 @@
        "consultado": "2026-12-18",
        "sustenta": [
         "tecnica"
+       ]
+      },
+      {
+       "titulo": "RHS — Pruning evergreen shrubs",
+       "url": "https://www.rhs.org.uk/plants/types/shrubs/evergreen-pruning-guide",
+       "seccao": "Early flowering evergreen shrubs",
+       "consultado": "2026-12-22",
+       "sustenta": [
+        "texto"
        ]
       }
      ],
@@ -34994,6 +35236,10 @@
     },
     "estacas": {
      "7": "Estacas semi-lenhosas."
+    },
+    "podas": {
+     "4": "Depois de florir, retire ramos secos ou cruzados pela base; encurte só os que saem da forma, acima de uma folha. Evite cortes fortes.",
+     "5": "Depois de florir, retire ramos secos ou cruzados pela base; encurte só os que saem da forma, acima de uma folha. Evite cortes fortes."
     }
    },
    "metodo_recomendado": [
@@ -35232,10 +35478,11 @@
     },
     "poda": {
      "estado": "parcial",
-     "data_revisao": "2026-12-18",
+     "data_revisao": "2026-12-22",
      "alcance": {
       "verificado": [
-       "tecnica"
+       "tecnica",
+       "texto"
       ],
       "por_rever": [
        "meses"
@@ -35249,6 +35496,15 @@
        "consultado": "2026-12-18",
        "sustenta": [
         "tecnica"
+       ]
+      },
+      {
+       "titulo": "RHS — Pruning evergreen shrubs",
+       "url": "https://www.rhs.org.uk/plants/types/shrubs/evergreen-pruning-guide",
+       "seccao": "Early flowering evergreen shrubs",
+       "consultado": "2026-12-22",
+       "sustenta": [
+        "texto"
        ]
       }
      ],
@@ -35664,7 +35920,7 @@
     },
     "poda": {
      "estado": "parcial",
-     "data_revisao": "2026-12-18",
+     "data_revisao": "2026-12-22",
      "alcance": {
       "verificado": [
        "texto",
@@ -35679,10 +35935,19 @@
        "titulo": "RHS — How to grow chrysanthemums",
        "url": "https://www.rhs.org.uk/plants/chrysanthemum/growing-guide",
        "seccao": "Ongoing Care — Pinching out em início a meados do verão",
-       "consultado": "2026-12-18",
+       "consultado": "2026-12-22",
        "sustenta": [
         "texto",
         "tecnica"
+       ]
+      },
+      {
+       "titulo": "RHS — How to grow chrysanthemums",
+       "url": "https://www.rhs.org.uk/plants/chrysanthemum/growing-guide",
+       "seccao": "Pinching out (stopping)",
+       "consultado": "2026-12-22",
+       "sustenta": [
+        "texto"
        ]
       }
      ],
@@ -35773,6 +36038,11 @@
     "plantar": {
      "5": "Aclimate ao exterior e espere que passe o risco de geada. Em locais frios prefira vaso com abrigo no inverno.",
      "6": "Aclimate ao exterior e espere que passe o risco de geada. Em locais frios prefira vaso com abrigo no inverno."
+    },
+    "podas": {
+     "5": "Corte a ponta de cada rebento acima de um par de folhas para estimular ramos laterais; pare a meio do verão para permitir a formação de botões.",
+     "6": "Corte a ponta de cada rebento acima de um par de folhas para estimular ramos laterais; pare a meio do verão para permitir a formação de botões.",
+     "7": "Corte a ponta de cada rebento acima de um par de folhas para estimular ramos laterais; pare a meio do verão para permitir a formação de botões."
     }
    }
   },
@@ -36025,10 +36295,11 @@
     },
     "poda": {
      "estado": "parcial",
-     "data_revisao": "2026-12-18",
+     "data_revisao": "2026-12-22",
      "alcance": {
       "verificado": [
-       "tecnica"
+       "tecnica",
+       "texto"
       ],
       "por_rever": [
        "meses"
@@ -36042,6 +36313,15 @@
        "consultado": "2026-12-18",
        "sustenta": [
         "tecnica"
+       ]
+      },
+      {
+       "titulo": "RHS — Pruning hedges",
+       "url": "https://www.rhs.org.uk/plants/types/hedges/pruning-hedges",
+       "seccao": "Nesting birds; When to prune hedges",
+       "consultado": "2026-12-22",
+       "sustenta": [
+        "texto"
        ]
       }
      ],
@@ -36184,6 +36464,12 @@
       "nota": "Ajustar ao táxon, cultivar, fenologia, humidade do solo e condições de Sardoura; parâmetros operacionais herdados não confirmados."
      }
     }
+   },
+   "notas": {
+    "podas": {
+     "4": "Depois da floração, corte ramos compridos até um ramo lateral com folhas e retire os secos pela base. Se for sebe, confirme primeiro que não há ninhos ocupados.",
+     "5": "Depois da floração, corte ramos compridos até um ramo lateral com folhas e retire os secos pela base. Se for sebe, confirme primeiro que não há ninhos ocupados."
+    }
    }
   },
   {
@@ -36275,6 +36561,9 @@
      "5": "Use rebentos tenros sem flor.",
      "6": "Use rebentos tenros sem flor.",
      "12": "Use estacas lenhosas de ramos sãos durante o repouso, após a queda das folhas e antes da rebentação."
+    },
+    "podas": {
+     "4": "Logo após florir, corte os ramos floridos até um rebento jovem mais abaixo e retire pela base os mais velhos. Não adie: perderia flores do ano seguinte."
     }
    },
    "revisao": {
@@ -36574,10 +36863,11 @@
     },
     "poda": {
      "estado": "parcial",
-     "data_revisao": "2026-12-18",
+     "data_revisao": "2026-12-22",
      "alcance": {
       "verificado": [
-       "tecnica"
+       "tecnica",
+       "texto"
       ],
       "por_rever": [
        "meses"
@@ -36588,9 +36878,19 @@
        "titulo": "RHS — How to grow forsythia — pruning",
        "url": "https://www.rhs.org.uk/plants/forsythia/growing-guide",
        "seccao": "How to grow forsythia — pruning",
-       "consultado": "2026-12-18",
+       "consultado": "2026-12-22",
        "sustenta": [
-        "tecnica"
+        "tecnica",
+        "texto"
+       ]
+      },
+      {
+       "titulo": "RHS — How to grow forsythia",
+       "url": "https://www.rhs.org.uk/plants/forsythia/growing-guide",
+       "seccao": "Pruning",
+       "consultado": "2026-12-22",
+       "sustenta": [
+        "texto"
        ]
       }
      ],
@@ -39911,6 +40211,9 @@
    "notas": {
     "estacas": {
      "6": "Estacas semi-lenhosas."
+    },
+    "podas": {
+     "9": "Após a floração, retire ramos fracos pela base e encurte os que floriram até um ramo lateral vigoroso. Prenda novos rebentos; evite podar antes de florir."
     }
    },
    "revisao": {
@@ -40141,10 +40444,11 @@
     },
     "poda": {
      "estado": "parcial",
-     "data_revisao": "2026-12-18",
+     "data_revisao": "2026-12-22",
      "alcance": {
       "verificado": [
-       "tecnica"
+       "tecnica",
+       "texto"
       ],
       "por_rever": [
        "meses"
@@ -40155,9 +40459,19 @@
        "titulo": "RHS — How to grow jasmine — pruning",
        "url": "https://www.rhs.org.uk/plants/jasmine/growing-guide",
        "seccao": "How to grow jasmine — pruning",
-       "consultado": "2026-12-18",
+       "consultado": "2026-12-22",
        "sustenta": [
-        "tecnica"
+        "tecnica",
+        "texto"
+       ]
+      },
+      {
+       "titulo": "RHS — How to grow jasmine",
+       "url": "https://www.rhs.org.uk/plants/jasmine/growing-guide",
+       "seccao": "Pruning and Training",
+       "consultado": "2026-12-22",
+       "sustenta": [
+        "texto"
        ]
       }
      ],
@@ -40703,7 +41017,8 @@
    "toxicidade": null,
    "notas": {
     "podas": {
-     "5": "Poda depois da floração."
+     "5": "Logo após florir, corte os cachos secos acima de um par de folhas e reduza ramos longos até um rebento lateral. Evite cortar mais tarde: tira flores futuras.",
+     "6": "Logo após florir, corte os cachos secos acima de um par de folhas e reduza ramos longos até um rebento lateral. Evite cortar mais tarde: tira flores futuras."
     }
    },
    "metodo_recomendado": [
@@ -40981,10 +41296,11 @@
     },
     "poda": {
      "estado": "parcial",
-     "data_revisao": "2026-12-18",
+     "data_revisao": "2026-12-22",
      "alcance": {
       "verificado": [
-       "tecnica"
+       "tecnica",
+       "texto"
       ],
       "por_rever": [
        "meses"
@@ -40998,6 +41314,15 @@
        "consultado": "2026-12-18",
        "sustenta": [
         "tecnica"
+       ]
+      },
+      {
+       "titulo": "RHS — How to grow lilacs",
+       "url": "https://www.rhs.org.uk/plants/lilac/how-to-grow-lilacs",
+       "seccao": "Regular pruning",
+       "consultado": "2026-12-22",
+       "sustenta": [
+        "texto"
        ]
       }
      ],
@@ -41177,6 +41502,10 @@
     "plantar": {
      "5": "Aclimate ao exterior e espere que passe o risco de geada. Em locais frios prefira vaso com abrigo no inverno.",
      "6": "Aclimate ao exterior e espere que passe o risco de geada. Em locais frios prefira vaso com abrigo no inverno."
+    },
+    "podas": {
+     "7": "Após a floração, corte hastes floridas até um rebento lateral jovem e retire madeira seca. Evite cortar fundo em madeira velha ou eliminar muitos rebentos.",
+     "8": "Após a floração, corte hastes floridas até um rebento lateral jovem e retire madeira seca. Evite cortar fundo em madeira velha ou eliminar muitos rebentos."
     }
    },
    "revisao": {
@@ -41421,15 +41750,27 @@
     },
     "poda": {
      "estado": "provisorio",
-     "data_revisao": "2026-12-18",
+     "data_revisao": "2026-12-22",
      "alcance": {
-      "verificado": [],
+      "verificado": [
+       "texto"
+      ],
       "por_rever": [
        "meses",
        "tecnica"
       ]
      },
-     "fontes": [],
+     "fontes": [
+      {
+       "titulo": "RHS — Climbers and wall shrubs: pruning",
+       "url": "https://www.rhs.org.uk/plants/types/climbers/established-pruning-guide",
+       "seccao": "How and when to prune",
+       "consultado": "2026-12-22",
+       "sustenta": [
+        "texto"
+       ]
+      }
+     ],
      "nota": "Poda ainda sem validação bibliográfica específica; a espécie, a forma de condução, o estado vegetativo e o tempo seco devem determinar a intervenção. Não executar só por surgir no calendário.",
      "adaptacao_local": {
       "estado": "provisoria",
@@ -41605,6 +41946,10 @@
     "plantar": {
      "5": "Aclimate ao exterior e espere que passe o risco de geada. Em locais frios prefira vaso com abrigo no inverno.",
      "6": "Aclimate ao exterior e espere que passe o risco de geada. Em locais frios prefira vaso com abrigo no inverno."
+    },
+    "podas": {
+     "9": "Após a floração, retire ramos secos pela base e encurte os longos até um ramo lateral. Use luvas: seiva tóxica. Não queime restos nem toque no rosto.",
+     "10": "Após a floração, retire ramos secos pela base e encurte os longos até um ramo lateral. Use luvas: seiva tóxica. Não queime restos nem toque no rosto."
     }
    },
    "revisao": {
@@ -41908,15 +42253,27 @@
     },
     "poda": {
      "estado": "provisorio",
-     "data_revisao": "2026-12-18",
+     "data_revisao": "2026-12-22",
      "alcance": {
-      "verificado": [],
+      "verificado": [
+       "texto"
+      ],
       "por_rever": [
        "meses",
        "tecnica"
       ]
      },
-     "fontes": [],
+     "fontes": [
+      {
+       "titulo": "RHS — Nerium oleander L.",
+       "url": "https://www.rhs.org.uk/plants/98456/nerium-oleander-l/details/",
+       "seccao": "Potentially harmful; Pruning",
+       "consultado": "2026-12-22",
+       "sustenta": [
+        "texto"
+       ]
+      }
+     ],
      "nota": "Poda ainda sem validação bibliográfica específica; a espécie, a forma de condução, o estado vegetativo e o tempo seco devem determinar a intervenção. Não executar só por surgir no calendário.",
      "adaptacao_local": {
       "estado": "provisoria",
@@ -42035,7 +42392,10 @@
      "11": "Mantenha o torrão intacto. Evite plantar em terra gelada ou encharcada."
     },
     "podas": {
-     "8": "Segundo corte de sebe; use tesoura de mão nas plantas de folha grande."
+     "6": "Antes de aparar a sebe, verifique ninhos ocupados. Corte ramos alongados até uma folha ou ramo lateral; use tesoura de mão para não rasgar folhas.",
+     "7": "Antes de aparar a sebe, verifique ninhos ocupados. Corte ramos alongados até uma folha ou ramo lateral; use tesoura de mão para não rasgar folhas.",
+     "8": "Segundo corte de sebe; use tesoura de mão nas plantas de folha grande.",
+     "9": "Antes de aparar a sebe, verifique ninhos ocupados. Corte ramos alongados até uma folha ou ramo lateral; use tesoura de mão para não rasgar folhas."
     },
     "alp": {},
     "estacas": {
@@ -42253,10 +42613,11 @@
     },
     "poda": {
      "estado": "parcial",
-     "data_revisao": "2026-12-18",
+     "data_revisao": "2026-12-22",
      "alcance": {
       "verificado": [
-       "tecnica"
+       "tecnica",
+       "texto"
       ],
       "por_rever": [
        "meses"
@@ -42270,6 +42631,15 @@
        "consultado": "2026-12-18",
        "sustenta": [
         "tecnica"
+       ]
+      },
+      {
+       "titulo": "RHS — Pruning hedges",
+       "url": "https://www.rhs.org.uk/plants/types/hedges/pruning-hedges",
+       "seccao": "Nesting birds; When to prune hedges",
+       "consultado": "2026-12-22",
+       "sustenta": [
+        "texto"
        ]
       }
      ],
@@ -43049,15 +43419,27 @@
     },
     "poda": {
      "estado": "provisorio",
-     "data_revisao": "2026-12-18",
+     "data_revisao": "2026-12-22",
      "alcance": {
-      "verificado": [],
+      "verificado": [
+       "texto"
+      ],
       "por_rever": [
        "meses",
        "tecnica"
       ]
      },
-     "fontes": [],
+     "fontes": [
+      {
+       "titulo": "RHS — Pruning evergreen shrubs",
+       "url": "https://www.rhs.org.uk/plants/types/shrubs/evergreen-pruning-guide",
+       "seccao": "Early flowering evergreen shrubs",
+       "consultado": "2026-12-22",
+       "sustenta": [
+        "texto"
+       ]
+      }
+     ],
      "nota": "Poda ainda sem validação bibliográfica específica; a espécie, a forma de condução, o estado vegetativo e o tempo seco devem determinar a intervenção. Não executar só por surgir no calendário.",
      "adaptacao_local": {
       "estado": "provisoria",
@@ -43143,6 +43525,11 @@
       "estado": "provisoria",
       "nota": "Sardoura: confirmação local pendente; não generalizar os parâmetros herdados."
      }
+    }
+   },
+   "notas": {
+    "podas": {
+     "5": "Depois de florir, encurte só ramos fora da forma, acima de uma folha ou rebento lateral, e retire madeira seca. Evite cortar toda a copa."
     }
    }
   },
@@ -56285,9 +56672,9 @@
      "6": "Habitue as mudas ao exterior aos poucos. Transplante só depois de passar o risco de geada, com o solo quente. Escolha mudas com cerca de quatro folhas verdadeiras."
     },
     "podas": {
-     "5": "Só em tomate indeterminado conduzido a uma haste: retirar ladrões. Nos determinados, conservar os rebentos laterais.",
-     "6": "No indeterminado a uma haste, continuar a retirar ladrões. No determinado, não retirar sistematicamente.",
-     "7": "No indeterminado a uma haste, retirar ladrões; remover folhas baixas apenas se necessário para arejar ou por sanidade.",
+     "5": "Só no tomate indeterminado conduzido a uma haste, retire rebentos entre folha e caule. No determinado/arbustivo, conserve-os; tire folhas baixas apenas por sanidade.",
+     "6": "Só no tomate indeterminado conduzido a uma haste, retire rebentos entre folha e caule. No determinado/arbustivo, conserve-os; tire folhas baixas apenas por sanidade.",
+     "7": "Só no tomate indeterminado conduzido a uma haste, retire rebentos entre folha e caule. No determinado/arbustivo, conserve-os; tire folhas baixas apenas por sanidade.",
      "8": "No indeterminado a uma haste, ponderar desponta para amadurecer frutos, conforme a época; no determinado, evitar desponta de rotina."
     },
     "colheita": {
@@ -56516,10 +56903,11 @@
     },
     "poda": {
      "estado": "parcial",
-     "data_revisao": "2026-12-18",
+     "data_revisao": "2026-12-22",
      "alcance": {
       "verificado": [
-       "tecnica"
+       "tecnica",
+       "texto"
       ],
       "por_rever": [
        "meses"
@@ -56530,9 +56918,19 @@
        "titulo": "RHS — How to grow tomatoes",
        "url": "https://www.rhs.org.uk/vegetables/tomatoes/grow-your-own",
        "seccao": "Remove side shoots on cordon tomatoes, but retain on bush varieties",
-       "consultado": "2026-12-18",
+       "consultado": "2026-12-22",
        "sustenta": [
-        "tecnica"
+        "tecnica",
+        "texto"
+       ]
+      },
+      {
+       "titulo": "RHS — How to grow tomatoes",
+       "url": "https://www.rhs.org.uk/vegetables/tomatoes/grow-your-own",
+       "seccao": "Cordons: removing side-shoots",
+       "consultado": "2026-12-22",
+       "sustenta": [
+        "texto"
        ]
       }
      ],
@@ -68133,10 +68531,10 @@
      "12": "Material lenhoso durante o repouso."
     },
     "colheita": {
-     "7": "Colha bagas plenamente maduras e vermelhas, com cuidado ou sacudindo-as sobre um pano. Não coma frutos verdes; atenção à varfarina.",
-     "8": "Colha bagas plenamente maduras e vermelhas, com cuidado ou sacudindo-as sobre um pano. Não coma frutos verdes; atenção à varfarina.",
-     "9": "Colha bagas plenamente maduras e vermelhas, com cuidado ou sacudindo-as sobre um pano. Não coma frutos verdes; atenção à varfarina.",
-     "10": "Colha bagas plenamente maduras e vermelhas, com cuidado ou sacudindo-as sobre um pano. Não coma frutos verdes; atenção à varfarina."
+     "7": "Colha bagas plenamente maduras e vermelhas, com cuidado ou sacudindo-as sobre um pano. Não coma frutos verdes; se toma varfarina, fale primeiro com o médico ou farmacêutico.",
+     "8": "Colha bagas plenamente maduras e vermelhas, com cuidado ou sacudindo-as sobre um pano. Não coma frutos verdes; se toma varfarina, fale primeiro com o médico ou farmacêutico.",
+     "9": "Colha bagas plenamente maduras e vermelhas, com cuidado ou sacudindo-as sobre um pano. Não coma frutos verdes; se toma varfarina, fale primeiro com o médico ou farmacêutico.",
+     "10": "Colha bagas plenamente maduras e vermelhas, com cuidado ou sacudindo-as sobre um pano. Não coma frutos verdes; se toma varfarina, fale primeiro com o médico ou farmacêutico."
     }
    },
    "revisao": {
