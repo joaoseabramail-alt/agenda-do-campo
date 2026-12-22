@@ -27,7 +27,7 @@
       3,
       4
      ],
-     "nota": "Semeie fora no outono. Para a primavera, deixe no inverno em meio húmido a 2–4 °C por 90–120 dias (varia com o lote). Na primavera, semeie após esse frio; confirme sanidade e compatibilidade dos porta-enxertos.",
+     "nota": "Serve para obter porta-enxertos. Semeie fora no outono. Para a primavera, deixe no inverno em meio húmido a 2–4 °C por 90–120 dias (varia com o lote). Na primavera, semeie após esse frio; confirme sanidade e compatibilidade dos porta-enxertos.",
      "fiel_variedade": false
     },
     "enxertia": {
@@ -37,7 +37,7 @@
       3,
       8
      ],
-     "nota": "Usar garfo ou borbulha da cultivar em porta-enxerto comprovadamente compatível; não assumir que qualquer Prunus serve. Confirmar época pela fase vegetativa."
+     "nota": "Use garfo (ramo com gomos) ou borbulha da variedade em planta que dá as raízes (porta-enxerto) compatível; nem todos os Prunus são compatíveis."
     },
     "alporquia": {
      "dificuldade": 2,
@@ -82,9 +82,9 @@
    "toxicidade": "Não mastigue nem coma a amêndoa do interior do caroço da ameixa; retire os caroços ao preparar alimentos.",
    "notas": {
     "enx": {
-     "2": "À inglesa em porta-enxerto jovem ainda dormente, com garfo também em repouso.",
-     "3": "Só no início do mês, antes da rebentação. À inglesa em porta-enxerto jovem ainda dormente, com garfo também em repouso.",
-     "8": "No fim do mês. Borbulha em T de olho dormente, se a casca descolar facilmente. O gomo deverá rebentar na primavera seguinte."
+     "2": "Faça à inglesa (cortes oblíquos unidos), com ramo e porta-enxerto jovens ainda em repouso.",
+     "3": "Só no início do mês, antes de rebentar: faça à inglesa com ramo e porta-enxerto ainda em repouso.",
+     "8": "No fim do mês, insira um gomo com casca em T, se a casca se soltar; só rebenta na primavera seguinte."
     },
     "colheita": {
      "7": "Colha à medida que cada ameixa ganha a cor e a doçura da variedade e fica ligeiramente macia. Rode com cuidado; não espere que toda a árvore amadureça junta.",
@@ -560,7 +560,7 @@
       3,
       4
      ],
-     "nota": "Semeie fora no outono. Para a primavera, deixe no inverno em meio húmido a 2–4 °C por 30 dias (varia com o lote). Na primavera, semeie após esse frio; confirme sanidade e compatibilidade dos porta-enxertos.",
+     "nota": "Serve para obter porta-enxertos. Semeie fora no outono. Para a primavera, deixe no inverno em meio húmido a 2–4 °C por 30 dias (varia com o lote). Na primavera, semeie após esse frio; confirme sanidade e compatibilidade dos porta-enxertos.",
      "fiel_variedade": false
     },
     "enxertia": {
@@ -619,10 +619,10 @@
      "3": "Com risco de geadas de inverno, prefira o fim do inverno. Plante de raiz nua apenas antes da rebentação, sem geada nem encharcamento."
     },
     "enx": {
-     "2": "Em viveiro protegido, garfo à inglesa com lingueta em porta-enxerto jovem ainda dormente.",
-     "3": "Em viveiro protegido, garfo à inglesa com lingueta em porta-enxerto jovem ainda dormente.",
-     "7": "Borbulha em T se a casca descolar facilmente e o gomo estiver bem formado.",
-     "8": "Borbulha em T se a casca descolar facilmente e o gomo estiver bem formado."
+     "2": "Em viveiro protegido, una à inglesa com lingueta um ramo com gomos a porta-enxerto jovem ainda em repouso.",
+     "3": "Em viveiro protegido, una à inglesa com lingueta um ramo com gomos a porta-enxerto jovem ainda em repouso.",
+     "7": "Insira em T um gomo bem formado, só se a casca se soltar.",
+     "8": "Insira em T um gomo bem formado, só se a casca se soltar."
     },
     "colheita": {
      "8": "Colha quando a casca verde exterior se abrir. Retire a cobertura, seque as amêndoas sem demora e guarde-as bem secas.",
@@ -1132,7 +1132,7 @@
       3,
       4
      ],
-     "nota": "Para amoreira-negra sobre amoreira-branca de semente, enxertia à inglesa a partir de meados de março, de preferência em abril."
+     "nota": "Para amoreira-negra sobre amoreira-branca de semente, enxerte à inglesa (cortes oblíquos unidos) de meados de março a abril."
     },
     "alporquia": {
      "dificuldade": 1,
@@ -1645,7 +1645,7 @@
       4,
       5
      ],
-     "nota": "Em campo, espere por folhas abertas no porta-enxerto e dias perto ou acima de 21 °C. Use garfos ainda dormentes. A pega é irregular."
+     "nota": "Enxerte com garfos em repouso só com o porta-enxerto já com folhas e dias perto ou acima de 21 °C. A pega é irregular."
     },
     "alporquia": {
      "dificuldade": 2,
@@ -2234,7 +2234,7 @@
       8,
       9
      ],
-     "nota": "Judia/Longal: Marsol (CA07) tem compatibilidade documentada. Não use Maruxa/90044 como porta-enxerto de variedades tradicionais sem ensaio. Identifique o clone e confirme o par."
+     "nota": "Marsol (CA07): compatível com Judia/Longal segundo documentação. Não use Maruxa/90044 em variedades tradicionais sem ensaio. Identifique o clone."
     },
     "alporquia": {
      "dificuldade": 3,
@@ -2284,12 +2284,12 @@
    "notas": {
     "podas": {},
     "enx": {
-     "3": "Fenda lateral com garfo ainda dormente.",
-     "4": "À inglesa com garfo dormente e diâmetros iguais; fenda se o porta-enxerto for mais grosso. Em árvore adulta, coroa só com casca a descolar.",
-     "5": "Em árvores adultas, coroa se a casca descolar. Para flauta, escolha ramos de diâmetro semelhante.",
-     "6": "Em Castanea sativa, borbulha em T de gomo ativo, se a casca descolar.",
-     "8": "Borbulha em T de olho dormente, se a casca descolar facilmente. O gomo deverá rebentar na primavera seguinte.",
-     "9": "Borbulha em T de olho dormente, se a casca descolar facilmente. O gomo deverá rebentar na primavera seguinte."
+     "3": "Faça fenda lateral com ramo que ainda não rebentou.",
+     "4": "Use à inglesa com ramo em repouso e igual grossura; fenda no tronco mais grosso. Em árvore adulta, coroa só se a casca se soltar.",
+     "5": "Em árvore adulta, faça coroa só se a casca se soltar; para flauta (anel de casca com gomo), iguale a grossura dos ramos.",
+     "6": "Em Castanea sativa, insira em T um gomo ativo só se a casca se soltar.",
+     "8": "Insira em T um gomo dormente só se a casca se soltar; rebenta na primavera seguinte.",
+     "9": "Insira em T um gomo dormente só se a casca se soltar; rebenta na primavera seguinte."
     },
     "plantar": {
      "1": "Privilegie solo profundo, solto e bem drenado. Evite zonas onde a água estagne.",
@@ -2850,7 +2850,7 @@
       3,
       4
      ],
-     "nota": "Semeie fora no outono. Para a primavera, deixe no inverno em meio húmido a 2–4 °C por 90–120 dias (varia com o lote). Na primavera, semeie após esse frio; confirme sanidade e compatibilidade dos porta-enxertos.",
+     "nota": "Serve para obter porta-enxertos. Semeie fora no outono. Para a primavera, deixe no inverno em meio húmido a 2–4 °C por 90–120 dias (varia com o lote). Na primavera, semeie após esse frio; confirme sanidade e compatibilidade dos porta-enxertos.",
      "fiel_variedade": false
     },
     "enxertia": {
@@ -2860,7 +2860,7 @@
       4,
       8
      ],
-     "nota": "Use enxertia ou borbulhia em porta-enxerto compatível de cerejeira; não assumir compatibilidade com outras fruteiras de caroço."
+     "nota": "Use porta-enxerto de cerejeira comprovadamente compatível; não presuma compatibilidade com outras fruteiras de caroço."
     },
     "alporquia": {
      "dificuldade": 2,
@@ -2905,9 +2905,9 @@
    "toxicidade": "Não mastigue nem triture os caroços das cerejas: a semente interior pode libertar compostos tóxicos.",
    "notas": {
     "enx": {
-     "3": "No fim do mês, se o porta-enxerto já estiver ativo, use garfos do ano anterior colhidos em repouso e conservados no frio.",
-     "4": "À inglesa, com garfo dormente e porta-enxerto de diâmetro semelhante, ou de fenda se o porta-enxerto for mais grosso.",
-     "8": "Borbulha em T de olho dormente, se a casca descolar facilmente. O gomo deverá rebentar na primavera seguinte."
+     "3": "Só no fim do mês, com porta-enxerto ativo: use ramo do ano anterior, cortado em repouso e guardado no frio.",
+     "4": "Use à inglesa com ramo em repouso e igual grossura; fenda se o porta-enxerto for mais grosso.",
+     "8": "Insira em T um gomo dormente só com casca a soltar-se; rebenta na primavera seguinte."
     },
     "podas": {
      "6": "Após a colheita e com tempo seco, retire ramos secos ou cruzados até madeira sã e reduza os compridos a laterais. Evite poda de inverno: mais risco de cancro.",
@@ -3416,7 +3416,7 @@
       8,
       9
      ],
-     "nota": "Borbulha em T quando a casca do porta-enxerto descola com facilidade."
+     "nota": "Faça borbulhia em T apenas quando a casca da planta que dá as raízes se soltar facilmente."
     },
     "alporquia": {
      "dificuldade": 1,
@@ -3463,9 +3463,9 @@
    "notas": {
     "podas": {},
     "enx": {
-     "4": "Só em locais já quentes. Se a casca resistir, espere por maio ou junho.",
-     "8": "Só no fim do mês, com nova circulação de seiva, para olho dormente.",
-     "9": "Para olho dormente, enquanto houver calor para a união pegar. Proteja da geada."
+     "4": "Só com calor: se a casca resistir, adie para maio ou junho.",
+     "8": "Só no fim do mês, com seiva a circular; insira gomo dormente, que rebenta na primavera seguinte.",
+     "9": "Insira gomo dormente enquanto houver calor para a união pegar. Proteja da geada."
     },
     "alp": {},
     "estacas": {},
@@ -3484,7 +3484,7 @@
    "metodo_recomendado": [
     "enxertia"
    ],
-   "nota_variedade": "Algumas sementes dão plântulas iguais à planta-mãe (embriões nucelares); outras são de origem sexual. Ao enxertar, use material são e um porta-enxerto adequado.",
+   "nota_variedade": "Sementes podem variar. Enxerte material são em planta compatível.",
    "revisoes_anteriores": [
     {
      "commit": "7a020da",
@@ -3974,7 +3974,7 @@
       8,
       9
      ],
-     "nota": "Borbulha em T quando a casca do porta-enxerto descola com facilidade."
+     "nota": "Faça borbulhia em T apenas quando a casca da planta que dá as raízes se soltar facilmente."
     },
     "alporquia": {
      "dificuldade": 1,
@@ -4028,9 +4028,9 @@
    "notas": {
     "podas": {},
     "enx": {
-     "4": "Só em locais já quentes. Se a casca resistir, espere por maio ou junho.",
-     "8": "Só no fim do mês, com nova circulação de seiva, para olho dormente.",
-     "9": "Para olho dormente, enquanto houver calor para a união pegar. Proteja da geada."
+     "4": "Só com calor: se a casca resistir, adie para maio ou junho.",
+     "8": "Só no fim do mês, com seiva a circular; insira gomo dormente, que rebenta na primavera seguinte.",
+     "9": "Insira gomo dormente enquanto houver calor para a união pegar. Proteja da geada."
     },
     "alp": {},
     "estacas": {},
@@ -4056,7 +4056,7 @@
    "metodo_recomendado": [
     "enxertia"
    ],
-   "nota_variedade": "Algumas sementes dão plântulas iguais à planta-mãe (embriões nucelares); outras são de origem sexual. Ao enxertar, use material são e um porta-enxerto adequado.",
+   "nota_variedade": "Sementes podem variar. Enxerte material são em planta compatível.",
    "revisoes_anteriores": [
     {
      "commit": "7a020da",
@@ -4558,7 +4558,7 @@
       8,
       9
      ],
-     "nota": "Borbulha em T quando a casca do porta-enxerto descola com facilidade."
+     "nota": "Faça borbulhia em T apenas quando a casca da planta que dá as raízes se soltar facilmente."
     },
     "alporquia": {
      "dificuldade": 1,
@@ -4604,9 +4604,9 @@
    "notas": {
     "podas": {},
     "enx": {
-     "4": "Só em locais já quentes. Se a casca resistir, espere por maio ou junho.",
-     "8": "Só no fim do mês, com nova circulação de seiva, para olho dormente.",
-     "9": "Para olho dormente, enquanto houver calor para a união pegar. Proteja da geada."
+     "4": "Só com calor: se a casca resistir, adie para maio ou junho.",
+     "8": "Só no fim do mês, com seiva a circular; insira gomo dormente, que rebenta na primavera seguinte.",
+     "9": "Insira gomo dormente enquanto houver calor para a união pegar. Proteja da geada."
     },
     "alp": {},
     "estacas": {},
@@ -4624,7 +4624,7 @@
    "metodo_recomendado": [
     "enxertia"
    ],
-   "nota_variedade": "Algumas sementes dão plântulas iguais à planta-mãe (embriões nucelares); outras são de origem sexual. Ao enxertar, use material são e um porta-enxerto adequado.",
+   "nota_variedade": "Sementes podem variar. Enxerte material são em planta compatível.",
    "revisoes_anteriores": [
     {
      "commit": "7a020da",
@@ -5091,7 +5091,7 @@
       3,
       4
      ],
-     "nota": "Semeie fora no outono. Para a primavera, deixe no inverno em meio húmido a 2–4 °C por 30 dias (varia com o lote). Na primavera, semeie após esse frio; confirme sanidade e compatibilidade dos porta-enxertos.",
+     "nota": "Serve para obter porta-enxertos. Semeie fora no outono. Para a primavera, deixe no inverno em meio húmido a 2–4 °C por 30 dias (varia com o lote). Na primavera, semeie após esse frio; confirme sanidade e compatibilidade dos porta-enxertos.",
      "fiel_variedade": false
     },
     "enxertia": {
@@ -5146,9 +5146,9 @@
    "toxicidade": "Não coma a amêndoa que está dentro do caroço do damasco: pode ser prejudicial. A polpa madura é comestível.",
    "notas": {
     "enx": {
-     "2": "Em viveiro protegido, garfo à inglesa com lingueta em porta-enxerto jovem ainda dormente.",
-     "3": "Em viveiro protegido, garfo à inglesa com lingueta em porta-enxerto jovem ainda dormente.",
-     "8": "Borbulha em T se a casca descolar facilmente e o gomo estiver bem formado."
+     "2": "Em viveiro protegido, faça à inglesa com lingueta num porta-enxerto jovem ainda em repouso.",
+     "3": "Em viveiro protegido, faça à inglesa com lingueta num porta-enxerto jovem ainda em repouso.",
+     "8": "Insira em T um gomo já bem formado, só se a casca se soltar."
     },
     "colheita": {
      "6": "Colha damascos com cor desenvolvida e ligeiramente macios; rode-os com cuidado. Não parta nem coma o miolo do caroço.",
@@ -5685,8 +5685,8 @@
    "notas": {
     "podas": {},
     "enx": {
-     "3": "Borbulha em lasca no início do mês, se o porta-enxerto estiver a iniciar o crescimento.",
-     "4": "Enxertia lateral de garfo (veneer). O melhor resultado do ensaio foi com Fuyu sobre Diospyros kaki."
+     "3": "No início do mês, use borbulha em lasca se a planta que dá as raízes começar a crescer.",
+     "4": "Faça enxertia lateral com ramo (veneer); em ensaio, Fuyu sobre Diospyros kaki deu melhor resultado."
     },
     "plantar": {
      "1": "Evite desfazer o torrão e não plante com o solo encharcado.",
@@ -6141,7 +6141,7 @@
      "meses": [
       3
      ],
-     "nota": "Ensaio de viveiro no início de março, em fenda sobre plântula de feijoa. A madeira racha facilmente e a pega é incerta."
+     "nota": "Para enxertar, experimente fenda sobre muda de feijoa no início de março, em viveiro; a madeira racha facilmente e a pega é incerta."
     },
     "alporquia": {
      "dificuldade": 2,
@@ -6669,7 +6669,7 @@
      "meses": [
       4
      ],
-     "nota": "Prefira estacas. Para reenxertar um tronco grosso, a coroa é uma opção histórica de primavera. Avance apenas se a casca descolar e o látex tiver parado de escorrer."
+     "nota": "Prefira estacas. Para mudar a variedade num tronco grosso, faça enxertia de coroa na primavera só quando a casca soltar e o látex parar de escorrer."
     },
     "alporquia": {
      "dificuldade": 1,
@@ -7192,7 +7192,7 @@
       3,
       4
      ],
-     "nota": "Semeie fora no outono. Para a primavera, deixe no inverno em meio húmido a 2–4 °C por 60–90 dias (varia com o lote). Na primavera, semeie após esse frio; confirme sanidade e compatibilidade dos porta-enxertos.",
+     "nota": "Serve para obter porta-enxertos. Semeie fora no outono. Para a primavera, deixe no inverno em meio húmido a 2–4 °C por 60–90 dias (varia com o lote). Na primavera, semeie após esse frio; confirme sanidade e compatibilidade dos porta-enxertos.",
      "fiel_variedade": false
     },
     "enxertia": {
@@ -7204,7 +7204,7 @@
       8,
       9
      ],
-     "nota": "Enxerte garfo/gomo identificado em porta-enxerto de macieira compatível, escolhido pelo vigor e adaptação ao solo. Não assuma compatibilidade com pereira."
+     "nota": "Use garfo ou gomo identificado em porta-enxerto de macieira compatível com o solo e o vigor desejado; não presuma compatibilidade com pereira."
     },
     "alporquia": {
      "dificuldade": 2,
@@ -7263,11 +7263,11 @@
      "12": "Em árvores adultas de copa livre e em repouso, depois da queda das folhas e antes de abrir gomos, retire ramos mortos ou cruzados e abra a copa. Preserve madeira de frutificação e pontas produtivas; não encurte todos os rebentos nem faça poda forte."
     },
     "enx": {
-     "2": "À inglesa em porta-enxerto jovem ainda dormente, com garfo também em repouso.",
-     "3": "À inglesa, com garfo dormente e porta-enxerto de diâmetro semelhante, ou de fenda se o porta-enxerto for mais grosso.",
-     "4": "Se o porta-enxerto já estiver ativo e a casca descolar, pode fazer coroa com garfo dormente.",
-     "8": "No fim do mês. Borbulha em T de olho dormente, se a casca descolar facilmente. O gomo deverá rebentar na primavera seguinte.",
-     "9": "No início do mês. Borbulha em T de olho dormente, se a casca descolar facilmente. O gomo deverá rebentar na primavera seguinte."
+     "2": "Una à inglesa ramo e porta-enxerto jovens, ambos ainda em repouso.",
+     "3": "Use à inglesa com grossuras iguais e ramo dormente; fenda se o porta-enxerto for mais grosso.",
+     "4": "Se o porta-enxerto estiver ativo e a casca se soltar, faça coroa com ramo ainda dormente.",
+     "8": "No fim do mês, insira em T um gomo dormente se a casca se soltar; rebenta na primavera seguinte.",
+     "9": "No início do mês, insira em T um gomo dormente se a casca se soltar; rebenta na primavera seguinte."
     },
     "colheita": {
      "7": "Prove o fruto e levante-o suavemente, rodando: quando se solta sem puxar, está pronto para colher. Apanhe por passagens e guarde só frutos sãos, sem pancadas.",
@@ -7831,8 +7831,8 @@
    "toxicidade": null,
    "notas": {
     "enx": {
-     "4": "Garfo de fenda ou à inglesa ao colo, apenas se o estado vegetativo ainda o permitir.",
-     "8": "Em plantas jovens, borbulha em escudo quando a casca descolar facilmente."
+     "4": "Faça fenda ou à inglesa junto à base, só se o estado de crescimento ainda permitir.",
+     "8": "Em planta jovem, insira gomo com casca (escudo) só se a casca do porta-enxerto se soltar."
     },
     "colheita": {
      "9": "Colha os marmelos firmes, amarelos e muito perfumados, antes das geadas. Corte pelo pé; use-os cozinhados em compotas ou geleias.",
@@ -8750,7 +8750,7 @@
       3,
       4
      ],
-     "nota": "Semeie fora no outono. Para a primavera, deixe no inverno em meio húmido a 2–4 °C por 90–120 dias (varia com o lote). Na primavera, semeie após esse frio; confirme sanidade e compatibilidade dos porta-enxertos.",
+     "nota": "Serve para obter porta-enxertos. Semeie fora no outono. Para a primavera, deixe no inverno em meio húmido a 2–4 °C por 90–120 dias (varia com o lote). Na primavera, semeie após esse frio; confirme sanidade e compatibilidade dos porta-enxertos.",
      "fiel_variedade": false
     },
     "enxertia": {
@@ -8808,9 +8808,9 @@
    ],
    "notas": {
     "enx": {
-     "2": "À inglesa em porta-enxerto jovem ainda dormente, com garfo também em repouso.",
-     "3": "Só no início do mês, antes da rebentação. À inglesa em porta-enxerto jovem ainda dormente, com garfo também em repouso.",
-     "8": "No fim do mês. Borbulha em T de olho dormente, se a casca descolar facilmente. O gomo deverá rebentar na primavera seguinte."
+     "2": "Faça à inglesa com ramo e porta-enxerto ainda em repouso.",
+     "3": "Só no início do mês, antes de rebentar: faça à inglesa com ramo e porta-enxerto em repouso.",
+     "8": "No fim do mês, insira em T um gomo dormente só se a casca se soltar; rebenta na primavera seguinte."
     },
     "colheita": {
      "7": "Colha quando tiver cor de fundo madura e ceder ligeiramente ao toque. Rode ou corte sem ferir; não coma o interior do caroço.",
@@ -9272,7 +9272,7 @@
       4,
       5
      ],
-     "nota": "Borbulha em escudo ou placa, em porta-enxerto compatível com a casca a descolar facilmente."
+     "nota": "Use borbulha em escudo (gomo com casca) ou em placa num porta-enxerto compatível, só com a casca a soltar-se."
     },
     "alporquia": {
      "dificuldade": 2,
@@ -9792,7 +9792,7 @@
       8,
       9
      ],
-     "nota": "Confirme sanidade e compatibilidade do porta-enxerto. J. hindsii e híbridos Paradox podem sofrer doença da linha negra na união (vírus cherry leafroll); avalie o risco local."
+     "nota": "Confirme sanidade e compatibilidade. J. hindsii e híbridos Paradox podem sofrer doença da linha negra na união (vírus cherry leafroll)."
     },
     "alporquia": {
      "dificuldade": 4,
@@ -9839,11 +9839,11 @@
      "12": "Escolha terreno profundo e bem drenado. Reserve espaço para a copa adulta."
     },
     "enx": {
-     "4": "Garfo à inglesa só depois de o porta-enxerto ter folhas. Adie se houver muito fluxo de seiva ou chuva forte próxima.",
-     "5": "Garfo à inglesa só depois de o porta-enxerto ter folhas. Adie se houver muito fluxo de seiva ou chuva forte próxima.",
-     "6": "Em viveiro vigoroso, borbulha de junho com gomos do ano já formados. Exige acompanhamento intensivo.",
-     "8": "No fim do mês, borbulha de placa ou em T, se a casca descolar.",
-     "9": "Até meados do mês, borbulha de placa ou em T, se a casca descolar."
+     "4": "Una à inglesa só depois de o porta-enxerto ter folhas; adie com seiva excessiva ou chuva forte prevista.",
+     "5": "Una à inglesa só depois de o porta-enxerto ter folhas; adie com seiva excessiva ou chuva forte prevista.",
+     "6": "Em viveiro vigoroso, insira gomo do ano já formado; requer cuidados intensivos.",
+     "8": "No fim do mês, insira gomo com casca em placa ou T, se a casca se soltar.",
+     "9": "Até meados do mês, insira gomo com casca em placa ou T, se a casca se soltar."
     },
     "podas": {
      "9": "Se for necessário, retire ramos mortos ou cruzados no início do outono. A nogueira dispensa poda regular."
@@ -10298,7 +10298,7 @@
       3,
       4
      ],
-     "nota": "Para enxertia de coroa sob a casca, esperar pelo início da circulação da seiva e confirmar que a casca descola facilmente. Utilizar material sadio de variedade identificada e porta-enxerto compatível; não executar com casca presa nem assumir março/abril como datas fixas."
+     "nota": "Faça coroa só com seiva a circular e casca a soltar-se. Use ramo são de variedade conhecida e porta-enxerto compatível; não fixe março/abril como regra."
     },
     "alporquia": {
      "dificuldade": 1,
@@ -10349,7 +10349,7 @@
     },
     "alp": {},
     "enx": {
-     "3": "Apenas no fim do mês e se a seiva já circular."
+     "3": "Só no fim do mês, se a seiva já circular e a casca se soltar."
     },
     "plantar": {
      "3": "Escolha solo bem drenado e um local abrigado. Adie se houver risco de geada.",
@@ -10864,7 +10864,7 @@
       3,
       4
      ],
-     "nota": "Semeie fora no outono. Para a primavera, deixe no inverno em meio húmido a 2–4 °C por 60–90 dias (varia com o lote). Na primavera, semeie após esse frio; confirme sanidade e compatibilidade dos porta-enxertos.",
+     "nota": "Serve para obter porta-enxertos. Semeie fora no outono. Para a primavera, deixe no inverno em meio húmido a 2–4 °C por 60–90 dias (varia com o lote). Na primavera, semeie após esse frio; confirme sanidade e compatibilidade dos porta-enxertos.",
      "fiel_variedade": false
     },
     "enxertia": {
@@ -10875,7 +10875,7 @@
       8,
       9
      ],
-     "nota": "Usar porta-enxerto de pereira ou marmeleiro comprovadamente compatível com a cultivar; alguns pares exigem intermediário. O vigor e a adaptação ao solo dependem do porta-enxerto."
+     "nota": "Enxerte em pereira ou marmeleiro comprovadamente compatível com a variedade; alguns pares exigem ramo intermédio. Escolha também pelo vigor e solo."
     },
     "alporquia": {
      "dificuldade": 2,
@@ -10934,10 +10934,10 @@
      "12": "Em árvores adultas de copa livre e em repouso, depois da queda das folhas e antes de abrir gomos, retire ramos mortos ou cruzados e abra a copa. Preserve madeira de frutificação e pontas produtivas; não encurte todos os rebentos nem faça poda forte."
     },
     "enx": {
-     "2": "Enxertia de fenda, quando os gomos do porta-enxerto começam a inchar.",
-     "3": "Enxertia de fenda, quando os gomos do porta-enxerto começam a inchar.",
-     "8": "Borbulha em escudo: casca que descola e olho dormente que rebenta na primavera seguinte.",
-     "9": "Borbulha em escudo: casca que descola e olho dormente que rebenta na primavera seguinte."
+     "2": "Faça enxertia de fenda quando os gomos do porta-enxerto começarem a inchar.",
+     "3": "Faça enxertia de fenda quando os gomos do porta-enxerto começarem a inchar.",
+     "8": "Insira gomo com casca (escudo) só com casca a soltar-se; o gomo rebenta na primavera seguinte.",
+     "9": "Insira gomo com casca (escudo) só com casca a soltar-se; o gomo rebenta na primavera seguinte."
     },
     "colheita": {
      "7": "Colha a pera europeia ainda firme quando se soltar facilmente ao levantar e rodar. Deixe-a acabar de amadurecer fora da árvore; não espere que amoleça no ramo.",
@@ -11424,7 +11424,7 @@
       3,
       4
      ],
-     "nota": "Semeie fora no outono. Para a primavera, deixe no inverno em meio húmido a 2–4 °C por 90–120 dias (varia com o lote). Na primavera, semeie após esse frio; confirme sanidade e compatibilidade dos porta-enxertos.",
+     "nota": "Serve para obter porta-enxertos. Semeie fora no outono. Para a primavera, deixe no inverno em meio húmido a 2–4 °C por 90–120 dias (varia com o lote). Na primavera, semeie após esse frio; confirme sanidade e compatibilidade dos porta-enxertos.",
      "fiel_variedade": false
     },
     "enxertia": {
@@ -11482,9 +11482,9 @@
    "notas": {
     "podas": {},
     "enx": {
-     "2": "À inglesa em porta-enxerto jovem ainda dormente, com garfo também em repouso.",
-     "3": "Só no início do mês, antes da rebentação. À inglesa em porta-enxerto jovem ainda dormente, com garfo também em repouso.",
-     "8": "No fim do mês. Borbulha em T de olho dormente, se a casca descolar facilmente. O gomo deverá rebentar na primavera seguinte."
+     "2": "Faça à inglesa com ramo e porta-enxerto jovens ainda em repouso.",
+     "3": "Só no início do mês, antes de rebentar: faça à inglesa com ramo e porta-enxerto em repouso.",
+     "8": "No fim do mês, insira em T um gomo dormente se a casca se soltar; rebenta na primavera seguinte."
     },
     "colheita": {
      "6": "Colha quando o fruto tiver aroma, cor de fundo madura e ceder ligeiramente à pressão. Rode sem apertar nem magoar a pele; faça várias passagens.",
@@ -11955,7 +11955,7 @@
       7,
       8
      ],
-     "nota": "Enxerte de borbulha em T no início do verão, enquanto a casca do porta-enxerto descolar."
+     "nota": "Enxerte um gomo em T no início do verão, enquanto a casca da planta que dá as raízes se soltar facilmente."
     },
     "alporquia": {
      "dificuldade": 4,
@@ -12456,7 +12456,7 @@
       3,
       4
      ],
-     "nota": "Prefira estacas lenhosas. Para mudar de variedade por enxertia, use a fenda apenas antes da rebentação."
+     "nota": "Prefira estacas lenhosas; para mudar de variedade, enxerte de fenda apenas antes de a planta começar a rebentar."
     },
     "alporquia": {
      "dificuldade": 1,
@@ -12500,7 +12500,7 @@
    "notas": {
     "enx": {
      "3": "Em porta-enxerto grosso, espere pelo início da circulação da seiva.",
-     "4": "Só se a planta ainda não tiver rebentado. Referência histórica para a fenda ao colo."
+     "4": "Só antes de rebentar; faça fenda junto à base, segundo a técnica tradicional."
     },
     "plantar": {
      "2": "Prefira o fim do repouso, antes da rebentação, sem geada nem solo encharcado.",
@@ -13978,11 +13978,11 @@
     },
     "alp": {},
     "enx": {
-     "3": "Garfo lateral com o porta-enxerto mais adiantado que o garfo.",
-     "4": "Garfo lateral com o porta-enxerto mais adiantado que o garfo, ou borbulha em lasca.",
-     "5": "Coroa se a casca descolar, ou borbulha em lasca.",
-     "8": "Borbulha em T de olho dormente, se a casca descolar facilmente. O gomo deverá rebentar na primavera seguinte.",
-     "9": "Borbulha em T de olho dormente, se a casca descolar facilmente. O gomo deverá rebentar na primavera seguinte. Em alternativa, borbulha em lasca."
+     "3": "Faça enxertia lateral com o porta-enxerto mais avançado no crescimento que o ramo a enxertar.",
+     "4": "Faça enxertia lateral com o porta-enxerto mais avançado que o ramo, ou insira gomo em lasca.",
+     "5": "Faça coroa só com casca a soltar-se; em alternativa, insira gomo em lasca.",
+     "8": "Insira em T um gomo dormente só se a casca se soltar; rebenta na primavera seguinte.",
+     "9": "Insira em T um gomo dormente só com casca a soltar-se; rebenta na primavera seguinte. Em alternativa, use lasca."
     },
     "estacas": {
      "1": "Use estacas lenhosas da poda de inverno, ainda em repouso.",
@@ -15389,7 +15389,7 @@
       8,
       9
      ],
-     "nota": "Escolha material são e porta-enxerto compatível com a variedade, solo e água. 101-14 é opção para solos frescos; 1103 P/110 R para locais mais secos. Confirme a afinidade."
+     "nota": "101-14 para solo fresco; 1103 P/110 R para solo seco. Use material são; confirme afinidade com a variedade e água disponível."
     },
     "alporquia": {
      "dificuldade": 1,
@@ -15452,11 +15452,11 @@
      "3": "Se ainda estiver em repouso, plante junto a uma ramada ou parede soalheira."
     },
     "enx": {
-     "3": "Enxerte de garfo pouco antes do abrolhamento, com os gomos do porta-enxerto inchados.",
-     "4": "Fenda ou inglês com garfos de 2–3 gomos, antes de o porta-enxerto crescer ativamente.",
-     "5": "Fenda ou inglês com garfos de 2–3 gomos; se a casca descolar ao rachar, o garfo não pega.",
-     "8": "Borbulha em lasca, a mais usada na vinha; ate com fita plástica. Rebenta na primavera seguinte.",
-     "9": "Borbulha em lasca ou garfo lateral: o gomo pega agora e só rebenta na primavera seguinte."
+     "3": "Faça enxertia de ramo com gomos inchados, antes de abrirem.",
+     "4": "Faça fenda ou à inglesa com ramo de 2–3 gomos, antes do crescimento ativo.",
+     "5": "Faça fenda ou à inglesa com 2–3 gomos; seiva a mais pode deslocar o garfo.",
+     "8": "Insira gomo em lasca e ate com fita; rebenta na primavera seguinte.",
+     "9": "Use gomo em lasca ou garfo lateral; rebenta na primavera seguinte."
     },
     "colheita": {
      "8": "Prove vários bagos do cacho: devem estar doces e com cor própria. A uva não amadurece depois de cortada. Corte o cacho inteiro pelo pedúnculo, sem esmagar bagos.",
@@ -15467,7 +15467,7 @@
    "metodo_recomendado": [
     "enxertia"
    ],
-   "nota_variedade": "Use um porta-enxerto resistente à filoxera e adequado ao terreno.",
+   "nota_variedade": "Use porta-enxerto resistente à filoxera e adequado ao solo.",
    "revisoes_anteriores": [
     {
      "commit": "7a020da",
@@ -15950,7 +15950,7 @@
       8,
       9
      ],
-     "nota": "Vinhos Verdes: 101-14 para Loureiro se adequado; 1103 P/110 R para solos secos. Escolha pela casta e vigor; confirme sanidade e afinidade. Problemas do 1103 P com Tempranillo não provam o mesmo no Vinhão."
+     "nota": "Loureiro: 101-14 se o solo permitir; 1103 P/110 R em solos secos. Use material são e confirme a afinidade com a casta."
     },
     "alporquia": {
      "dificuldade": 1,
@@ -16014,11 +16014,11 @@
      "12": "Em repouso, depois da queda da folha e antes de abrir gomos, ajuste os cortes à casta, vigor e forma da vinha. Evite chuva, geada forte e feridas grandes; deixe cepas doentes para o fim e desinfete ferramentas."
     },
     "enx": {
-     "3": "Enxerte de garfo pouco antes do abrolhamento, com os gomos do porta-enxerto inchados.",
-     "4": "Fenda ou inglês com garfos de 2–3 gomos, antes de o porta-enxerto crescer ativamente.",
-     "5": "Fenda ou inglês com garfos de 2–3 gomos; se a casca descolar ao rachar, o garfo não pega.",
-     "8": "Borbulha em lasca, a mais usada na vinha; ate com fita plástica. Rebenta na primavera seguinte.",
-     "9": "Borbulha em lasca ou garfo lateral: o gomo pega agora e só rebenta na primavera seguinte."
+     "3": "Faça enxertia de ramo com gomos inchados, antes de abrirem.",
+     "4": "Faça fenda ou à inglesa com ramo de 2–3 gomos, antes do crescimento ativo.",
+     "5": "Faça fenda ou à inglesa com 2–3 gomos; seiva a mais pode deslocar o garfo.",
+     "8": "Insira gomo em lasca e ate com fita; rebenta na primavera seguinte.",
+     "9": "Use gomo em lasca ou garfo lateral; rebenta na primavera seguinte."
     },
     "plantar": {
      "1": "Mantenha as raízes húmidas e espalhe-as na cova.",
@@ -16033,7 +16033,7 @@
    "metodo_recomendado": [
     "enxertia"
    ],
-   "nota_variedade": "Use um porta-enxerto resistente à filoxera e adequado ao terreno.",
+   "nota_variedade": "Use porta-enxerto resistente à filoxera e adequado ao solo.",
    "revisoes_anteriores": [
     {
      "commit": "7a020da",
@@ -45848,7 +45848,7 @@
    "notas": {
     "plantar": {
      "4": "Em vasos individuais, ao abrigo do frio. Use sementes de variedades adaptadas ao verão local.",
-     "5": "Se ainda não semeou, use vaso individual protegido do frio e variedade adaptada ao verão local. Se já tem mudas, habitue-as ao exterior e transplante só após as geadas, com solo quente e terra intacta nas raízes.",
+     "5": "Se ainda não semeou, use vaso individual protegido do frio e variedade adaptada ao verão local. Se já tem mudas, habitue-as ao exterior aos poucos e transplante só após as geadas, com solo quente e terra intacta nas raízes.",
      "6": "Habitue as mudas ao exterior aos poucos. Transplante só depois de passar o risco de geada, com o solo quente. Mantenha o torrão inteiro."
     },
     "colheita": {
@@ -51824,7 +51824,7 @@
    "notas": {
     "plantar": {
      "4": "Em vasos individuais, ao abrigo do frio. Semeie em abril ou no início de maio.",
-     "5": "Se ainda não semeou, use vaso individual protegido do frio em abril ou no início de maio. Se já tem mudas, habitue-as ao exterior e transplante só após as geadas, com solo quente e terra intacta nas raízes.",
+     "5": "Se ainda não semeou, use vaso individual protegido do frio em abril ou no início de maio. Se já tem mudas, habitue-as ao exterior aos poucos e transplante só após as geadas, com solo quente e terra intacta nas raízes.",
      "6": "Habitue as mudas ao exterior aos poucos. Transplante só depois de passar o risco de geada, com o solo quente. Mantenha o torrão inteiro.",
      "7": "Habitue as mudas ao exterior aos poucos. Transplante só depois de passar o risco de geada, com o solo quente. Mantenha o torrão inteiro."
     },
@@ -54046,7 +54046,7 @@
    "notas": {
     "plantar": {
      "4": "Em vasos individuais, ao abrigo do frio. Conte cerca de três semanas até ao transplante.",
-     "5": "Se ainda não semeou, use vaso individual protegido do frio; conte cerca de três semanas até transplantar. Se já tem mudas, habitue-as ao exterior e plante após as geadas, com solo acima de 15 °C e terra intacta nas raízes.",
+     "5": "Se ainda não semeou, use vaso individual protegido do frio; conte cerca de três semanas até transplantar. Se já tem mudas, habitue-as ao exterior aos poucos e plante após as geadas, com solo acima de 15 °C e terra intacta nas raízes.",
      "6": "Habitue as mudas ao exterior aos poucos. Transplante só depois de passar o risco de geada, com o solo quente. Espere que a terra ultrapasse 15 °C. Preserve o torrão."
     },
     "colheita": {
@@ -54386,7 +54386,7 @@
    "notas": {
     "plantar": {
      "4": "Em abrigo quente e luminoso. Use vasos individuais a 18–21 °C.",
-     "5": "Se ainda não semeou, use vaso individual em abrigo quente e luminoso, a 18–21 °C. Se já tem mudas, habitue-as ao exterior e plante após as geadas, em solo quente, local abrigado e com noites quentes. Preserve a terra nas raízes.",
+     "5": "Se ainda não semeou, use vaso individual em abrigo quente e luminoso, a 18–21 °C. Se já tem mudas, habitue-as ao exterior aos poucos e plante após as geadas, em solo quente, local abrigado e com noites quentes. Preserve a terra nas raízes.",
      "6": "Habitue as mudas ao exterior aos poucos. Transplante só depois de passar o risco de geada, com o solo quente. Escolha um local abrigado com noites quentes. Preserve o torrão."
     },
     "colheita": {
@@ -55293,7 +55293,7 @@
    "notas": {
     "plantar": {
      "4": "Em vasos individuais, ao abrigo do frio. Para cultivo ao ar livre, comece no fim de abril.",
-     "5": "Se ainda não semeou, use vaso individual protegido do frio; para o exterior, comece no fim de abril. Se já tem mudas, habitue-as ao exterior e transplante após as geadas, com solo quente e mais de 12 °C mesmo à noite.",
+     "5": "Se ainda não semeou, use vaso individual protegido do frio; para o exterior, comece no fim de abril. Se já tem mudas, habitue-as ao exterior aos poucos e transplante após as geadas, com solo quente e mais de 12 °C mesmo à noite.",
      "6": "Habitue as mudas ao exterior aos poucos. Transplante só depois de passar o risco de geada, com o solo quente. Espere por temperaturas acima de 12 °C, mesmo à noite."
     },
     "colheita": {
@@ -60815,7 +60815,7 @@
       5,
       6
      ],
-     "nota": "Recolher sementes maduras na abertura das cápsulas e semear logo em substrato húmido, evitando a secagem. A germinação é rápida quando as condições são favoráveis; não aplicar automaticamente o calendário do choupo-negro."
+     "nota": "Recolha as sementes quando as cápsulas abrirem e semeie logo em substrato húmido. Não deixe secar; podem germinar depressa. Não aplique automaticamente os meses do choupo-negro."
     }
    },
    "divisao": [
@@ -62592,7 +62592,7 @@
       10,
       11
      ],
-     "nota": "Retire a polpa. No outono, semeie fora, protegido de animais. Para março–abril, prepare antes: 2–4 semanas em meio quente e húmido, depois 16–30 semanas de frio húmido; pode germinar só num ano posterior.",
+     "nota": "Retire a polpa. No outono, semeie fora, protegido de animais. Para março–abril, prepare antes: 2–4 semanas em meio quente e húmido, depois 16–30 semanas de frio húmido; pode precisar de novo ciclo de frio e germinar só num ano posterior.",
      "fiel_variedade": false
     },
     "estacas": {
@@ -63080,7 +63080,7 @@
       10,
       11
      ],
-     "nota": "Retire a polpa. No outono, semeie fora, protegido de animais. Para março–abril, prepare antes: 2–4 semanas quentes e húmidas, depois 16–30 semanas de frio húmido; pode germinar só noutro ano."
+     "nota": "Retire a polpa. No outono, semeie fora, protegido de animais. Para março–abril, prepare antes: 2–4 semanas quentes e húmidas, depois 16–30 semanas de frio húmido; pode precisar de novo ciclo de frio e germinar só noutro ano."
     },
     "estacas": {
      "dificuldade": 3,
@@ -67263,14 +67263,14 @@
       7,
       8
      ],
-     "nota": "Borbulha em lasca para conservar uma cultivar identificada, em porta-enxerto compatível; não confundir rebentos do porta-enxerto com a cultivar."
+     "nota": "Use borbulha em lasca de uma planta-mãe da variedade desejada sobre porta-enxerto compatível; não recolha rebentos debaixo da enxertia."
     }
    },
    "metodo_recomendado": [
     "enxertia",
     "estacas"
    ],
-   "nota_variedade": "A semente não garante a cultivar de folha roxa. Use estacas ou enxertos de uma planta-mãe identificada; não colha material abaixo do ponto de enxertia.",
+   "nota_variedade": "Sementes não garantem folhas roxas. Use planta-mãe identificada e nunca recolha rebentos debaixo da enxertia.",
    "poda": [
     {
      "meses": [

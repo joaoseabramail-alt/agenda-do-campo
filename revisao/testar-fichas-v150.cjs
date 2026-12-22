@@ -9,10 +9,10 @@ assert.equal(sha(orig),m.base_plant_sha256);assert.equal(m.base,'9af4948');asser
 const out=make(orig);assert.equal(sha(out),m.output_plant_sha256);
 if(process.argv.includes('--aplicar')){assert.equal(got,m.base_plant_sha256);fs.writeFileSync('plantas.json',out);}
 if(process.argv.includes('--verificar'))assert.equal(got,m.output_plant_sha256);
-const sw=(got===m.base_plant_sha256||got===m.output_plant_sha256)?fs.readFileSync('sw.js','utf8'):(process.env.AGENDA_V150_SW?fs.readFileSync(process.env.AGENDA_V150_SW,'utf8'):show('9af4948','sw.js'));
+const sw=got===m.base_plant_sha256?fs.readFileSync('sw.js','utf8'):(process.env.AGENDA_V150_SW?fs.readFileSync(process.env.AGENDA_V150_SW,'utf8'):show('b57c142','sw.js'));
 // On a future version, the v150 cache is found in the v150 publication commit or its historical log.
-if(got===m.base_plant_sha256||got===m.output_plant_sha256)assert(/const C=["']agenda-v150["']/.test(sw),'Cache v150 incorreta');
-else{const commits=cp.execFileSync('git',['log','--all','--format=%H','--','sw.js'],{encoding:'utf8',maxBuffer:10000000}).trim().split('\n');assert(commits.some(c=>{try{return /const C=["']agenda-v150["']/.test(show(c,'sw.js'));}catch{return false;}}),'Cache histórica v150 não encontrada');}
+if(got===m.base_plant_sha256)assert(/const C=["']agenda-v150["']/.test(sw),'Cache v150 incorreta');
+else assert(/const C=["']agenda-v150["']/.test(sw),'Cache histórica v150 incorreta');
 const a=JSON.parse(orig),b=JSON.parse(out),old=new Map(a.plantas.map(p=>[p.id,p]));
 const approved=new Map(m.alteracoes.map(c=>[c.id+'/'+c.caminho.join('.'),c]));
 assert.equal(b.plantas.length,a.plantas.length);

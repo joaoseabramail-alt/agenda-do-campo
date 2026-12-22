@@ -1,0 +1,1108 @@
+{
+  "versao": "v151",
+  "base": "b57c142",
+  "cache": "agenda-v151",
+  "base_plant_sha256": "5c5f72122107d1050fe414f60a80a63349fedd022ff6fc270dbc3393674e3c56",
+  "output_plant_sha256": "beefb42b1cd9eec1cff79cceb90be13ac588a969c2e7e00b92daddcc12ef616b",
+  "treat_sha256": "57045e8a6a77ce59cf420616d6f0dbea40ebb2f777c1ff7ca17b2cc83858f676",
+  "alteracoes": [
+    {
+      "id": "ameixeira",
+      "caminho": [
+        "propagacao",
+        "sementeira",
+        "nota"
+      ],
+      "antes": "Semeie fora no outono. Para a primavera, deixe no inverno em meio húmido a 2–4 °C por 90–120 dias (varia com o lote). Na primavera, semeie após esse frio; confirme sanidade e compatibilidade dos porta-enxertos.",
+      "depois": "Serve para obter porta-enxertos. Semeie fora no outono. Para a primavera, deixe no inverno em meio húmido a 2–4 °C por 90–120 dias (varia com o lote). Na primavera, semeie após esse frio; confirme sanidade e compatibilidade dos porta-enxertos."
+    },
+    {
+      "id": "amendoeira",
+      "caminho": [
+        "propagacao",
+        "sementeira",
+        "nota"
+      ],
+      "antes": "Semeie fora no outono. Para a primavera, deixe no inverno em meio húmido a 2–4 °C por 30 dias (varia com o lote). Na primavera, semeie após esse frio; confirme sanidade e compatibilidade dos porta-enxertos.",
+      "depois": "Serve para obter porta-enxertos. Semeie fora no outono. Para a primavera, deixe no inverno em meio húmido a 2–4 °C por 30 dias (varia com o lote). Na primavera, semeie após esse frio; confirme sanidade e compatibilidade dos porta-enxertos."
+    },
+    {
+      "id": "cerejeira",
+      "caminho": [
+        "propagacao",
+        "sementeira",
+        "nota"
+      ],
+      "antes": "Semeie fora no outono. Para a primavera, deixe no inverno em meio húmido a 2–4 °C por 90–120 dias (varia com o lote). Na primavera, semeie após esse frio; confirme sanidade e compatibilidade dos porta-enxertos.",
+      "depois": "Serve para obter porta-enxertos. Semeie fora no outono. Para a primavera, deixe no inverno em meio húmido a 2–4 °C por 90–120 dias (varia com o lote). Na primavera, semeie após esse frio; confirme sanidade e compatibilidade dos porta-enxertos."
+    },
+    {
+      "id": "damasqueiro",
+      "caminho": [
+        "propagacao",
+        "sementeira",
+        "nota"
+      ],
+      "antes": "Semeie fora no outono. Para a primavera, deixe no inverno em meio húmido a 2–4 °C por 30 dias (varia com o lote). Na primavera, semeie após esse frio; confirme sanidade e compatibilidade dos porta-enxertos.",
+      "depois": "Serve para obter porta-enxertos. Semeie fora no outono. Para a primavera, deixe no inverno em meio húmido a 2–4 °C por 30 dias (varia com o lote). Na primavera, semeie após esse frio; confirme sanidade e compatibilidade dos porta-enxertos."
+    },
+    {
+      "id": "macieira",
+      "caminho": [
+        "propagacao",
+        "sementeira",
+        "nota"
+      ],
+      "antes": "Semeie fora no outono. Para a primavera, deixe no inverno em meio húmido a 2–4 °C por 60–90 dias (varia com o lote). Na primavera, semeie após esse frio; confirme sanidade e compatibilidade dos porta-enxertos.",
+      "depois": "Serve para obter porta-enxertos. Semeie fora no outono. Para a primavera, deixe no inverno em meio húmido a 2–4 °C por 60–90 dias (varia com o lote). Na primavera, semeie após esse frio; confirme sanidade e compatibilidade dos porta-enxertos."
+    },
+    {
+      "id": "nectarina",
+      "caminho": [
+        "propagacao",
+        "sementeira",
+        "nota"
+      ],
+      "antes": "Semeie fora no outono. Para a primavera, deixe no inverno em meio húmido a 2–4 °C por 90–120 dias (varia com o lote). Na primavera, semeie após esse frio; confirme sanidade e compatibilidade dos porta-enxertos.",
+      "depois": "Serve para obter porta-enxertos. Semeie fora no outono. Para a primavera, deixe no inverno em meio húmido a 2–4 °C por 90–120 dias (varia com o lote). Na primavera, semeie após esse frio; confirme sanidade e compatibilidade dos porta-enxertos."
+    },
+    {
+      "id": "pereira",
+      "caminho": [
+        "propagacao",
+        "sementeira",
+        "nota"
+      ],
+      "antes": "Semeie fora no outono. Para a primavera, deixe no inverno em meio húmido a 2–4 °C por 60–90 dias (varia com o lote). Na primavera, semeie após esse frio; confirme sanidade e compatibilidade dos porta-enxertos.",
+      "depois": "Serve para obter porta-enxertos. Semeie fora no outono. Para a primavera, deixe no inverno em meio húmido a 2–4 °C por 60–90 dias (varia com o lote). Na primavera, semeie após esse frio; confirme sanidade e compatibilidade dos porta-enxertos."
+    },
+    {
+      "id": "pessegueiro",
+      "caminho": [
+        "propagacao",
+        "sementeira",
+        "nota"
+      ],
+      "antes": "Semeie fora no outono. Para a primavera, deixe no inverno em meio húmido a 2–4 °C por 90–120 dias (varia com o lote). Na primavera, semeie após esse frio; confirme sanidade e compatibilidade dos porta-enxertos.",
+      "depois": "Serve para obter porta-enxertos. Semeie fora no outono. Para a primavera, deixe no inverno em meio húmido a 2–4 °C por 90–120 dias (varia com o lote). Na primavera, semeie após esse frio; confirme sanidade e compatibilidade dos porta-enxertos."
+    },
+    {
+      "id": "abobora",
+      "caminho": [
+        "notas",
+        "plantar",
+        "5"
+      ],
+      "antes": "Se ainda não semeou, use vaso individual protegido do frio e variedade adaptada ao verão local. Se já tem mudas, habitue-as ao exterior e transplante só após as geadas, com solo quente e terra intacta nas raízes.",
+      "depois": "Se ainda não semeou, use vaso individual protegido do frio e variedade adaptada ao verão local. Se já tem mudas, habitue-as ao exterior aos poucos e transplante só após as geadas, com solo quente e terra intacta nas raízes."
+    },
+    {
+      "id": "curgete",
+      "caminho": [
+        "notas",
+        "plantar",
+        "5"
+      ],
+      "antes": "Se ainda não semeou, use vaso individual protegido do frio em abril ou no início de maio. Se já tem mudas, habitue-as ao exterior e transplante só após as geadas, com solo quente e terra intacta nas raízes.",
+      "depois": "Se ainda não semeou, use vaso individual protegido do frio em abril ou no início de maio. Se já tem mudas, habitue-as ao exterior aos poucos e transplante só após as geadas, com solo quente e terra intacta nas raízes."
+    },
+    {
+      "id": "melancia",
+      "caminho": [
+        "notas",
+        "plantar",
+        "5"
+      ],
+      "antes": "Se ainda não semeou, use vaso individual protegido do frio; conte cerca de três semanas até transplantar. Se já tem mudas, habitue-as ao exterior e plante após as geadas, com solo acima de 15 °C e terra intacta nas raízes.",
+      "depois": "Se ainda não semeou, use vaso individual protegido do frio; conte cerca de três semanas até transplantar. Se já tem mudas, habitue-as ao exterior aos poucos e plante após as geadas, com solo acima de 15 °C e terra intacta nas raízes."
+    },
+    {
+      "id": "melao",
+      "caminho": [
+        "notas",
+        "plantar",
+        "5"
+      ],
+      "antes": "Se ainda não semeou, use vaso individual em abrigo quente e luminoso, a 18–21 °C. Se já tem mudas, habitue-as ao exterior e plante após as geadas, em solo quente, local abrigado e com noites quentes. Preserve a terra nas raízes.",
+      "depois": "Se ainda não semeou, use vaso individual em abrigo quente e luminoso, a 18–21 °C. Se já tem mudas, habitue-as ao exterior aos poucos e plante após as geadas, em solo quente, local abrigado e com noites quentes. Preserve a terra nas raízes."
+    },
+    {
+      "id": "pepino",
+      "caminho": [
+        "notas",
+        "plantar",
+        "5"
+      ],
+      "antes": "Se ainda não semeou, use vaso individual protegido do frio; para o exterior, comece no fim de abril. Se já tem mudas, habitue-as ao exterior e transplante após as geadas, com solo quente e mais de 12 °C mesmo à noite.",
+      "depois": "Se ainda não semeou, use vaso individual protegido do frio; para o exterior, comece no fim de abril. Se já tem mudas, habitue-as ao exterior aos poucos e transplante após as geadas, com solo quente e mais de 12 °C mesmo à noite."
+    },
+    {
+      "id": "tramazeira",
+      "caminho": [
+        "propagacao",
+        "sementeira",
+        "nota"
+      ],
+      "antes": "Retire a polpa. No outono, semeie fora, protegido de animais. Para março–abril, prepare antes: 2–4 semanas em meio quente e húmido, depois 16–30 semanas de frio húmido; pode germinar só num ano posterior.",
+      "depois": "Retire a polpa. No outono, semeie fora, protegido de animais. Para março–abril, prepare antes: 2–4 semanas em meio quente e húmido, depois 16–30 semanas de frio húmido; pode precisar de novo ciclo de frio e germinar só num ano posterior."
+    },
+    {
+      "id": "sorveira",
+      "caminho": [
+        "propagacao",
+        "sementeira",
+        "nota"
+      ],
+      "antes": "Retire a polpa. No outono, semeie fora, protegido de animais. Para março–abril, prepare antes: 2–4 semanas quentes e húmidas, depois 16–30 semanas de frio húmido; pode germinar só noutro ano.",
+      "depois": "Retire a polpa. No outono, semeie fora, protegido de animais. Para março–abril, prepare antes: 2–4 semanas quentes e húmidas, depois 16–30 semanas de frio húmido; pode precisar de novo ciclo de frio e germinar só noutro ano."
+    },
+    {
+      "id": "choupo_branco",
+      "caminho": [
+        "propagacao",
+        "sementeira",
+        "nota"
+      ],
+      "antes": "Recolher sementes maduras na abertura das cápsulas e semear logo em substrato húmido, evitando a secagem. A germinação é rápida quando as condições são favoráveis; não aplicar automaticamente o calendário do choupo-negro.",
+      "depois": "Recolha as sementes quando as cápsulas abrirem e semeie logo em substrato húmido. Não deixe secar; podem germinar depressa. Não aplique automaticamente os meses do choupo-negro."
+    },
+    {
+      "id": "ameixeira",
+      "caminho": [
+        "propagacao",
+        "enxertia",
+        "nota"
+      ],
+      "antes": "Usar garfo ou borbulha da cultivar em porta-enxerto comprovadamente compatível; não assumir que qualquer Prunus serve. Confirmar época pela fase vegetativa.",
+      "depois": "Use garfo (ramo com gomos) ou borbulha da variedade em planta que dá as raízes (porta-enxerto) compatível; nem todos os Prunus são compatíveis."
+    },
+    {
+      "id": "amoreira",
+      "caminho": [
+        "propagacao",
+        "enxertia",
+        "nota"
+      ],
+      "antes": "Para amoreira-negra sobre amoreira-branca de semente, enxertia à inglesa a partir de meados de março, de preferência em abril.",
+      "depois": "Para amoreira-negra sobre amoreira-branca de semente, enxerte à inglesa (cortes oblíquos unidos) de meados de março a abril."
+    },
+    {
+      "id": "aveleira",
+      "caminho": [
+        "propagacao",
+        "enxertia",
+        "nota"
+      ],
+      "antes": "Em campo, espere por folhas abertas no porta-enxerto e dias perto ou acima de 21 °C. Use garfos ainda dormentes. A pega é irregular.",
+      "depois": "Enxerte com garfos em repouso só com o porta-enxerto já com folhas e dias perto ou acima de 21 °C. A pega é irregular."
+    },
+    {
+      "id": "castanheiro",
+      "caminho": [
+        "propagacao",
+        "enxertia",
+        "nota"
+      ],
+      "antes": "Judia/Longal: Marsol (CA07) tem compatibilidade documentada. Não use Maruxa/90044 como porta-enxerto de variedades tradicionais sem ensaio. Identifique o clone e confirme o par.",
+      "depois": "Marsol (CA07): compatível com Judia/Longal segundo documentação. Não use Maruxa/90044 em variedades tradicionais sem ensaio. Identifique o clone."
+    },
+    {
+      "id": "cerejeira",
+      "caminho": [
+        "propagacao",
+        "enxertia",
+        "nota"
+      ],
+      "antes": "Use enxertia ou borbulhia em porta-enxerto compatível de cerejeira; não assumir compatibilidade com outras fruteiras de caroço.",
+      "depois": "Use porta-enxerto de cerejeira comprovadamente compatível; não presuma compatibilidade com outras fruteiras de caroço."
+    },
+    {
+      "id": "feijoa",
+      "caminho": [
+        "propagacao",
+        "enxertia",
+        "nota"
+      ],
+      "antes": "Ensaio de viveiro no início de março, em fenda sobre plântula de feijoa. A madeira racha facilmente e a pega é incerta.",
+      "depois": "Para enxertar, experimente fenda sobre muda de feijoa no início de março, em viveiro; a madeira racha facilmente e a pega é incerta."
+    },
+    {
+      "id": "figueira",
+      "caminho": [
+        "propagacao",
+        "enxertia",
+        "nota"
+      ],
+      "antes": "Prefira estacas. Para reenxertar um tronco grosso, a coroa é uma opção histórica de primavera. Avance apenas se a casca descolar e o látex tiver parado de escorrer.",
+      "depois": "Prefira estacas. Para mudar a variedade num tronco grosso, faça enxertia de coroa na primavera só quando a casca soltar e o látex parar de escorrer."
+    },
+    {
+      "id": "macieira",
+      "caminho": [
+        "propagacao",
+        "enxertia",
+        "nota"
+      ],
+      "antes": "Enxerte garfo/gomo identificado em porta-enxerto de macieira compatível, escolhido pelo vigor e adaptação ao solo. Não assuma compatibilidade com pereira.",
+      "depois": "Use garfo ou gomo identificado em porta-enxerto de macieira compatível com o solo e o vigor desejado; não presuma compatibilidade com pereira."
+    },
+    {
+      "id": "nespereira",
+      "caminho": [
+        "propagacao",
+        "enxertia",
+        "nota"
+      ],
+      "antes": "Borbulha em escudo ou placa, em porta-enxerto compatível com a casca a descolar facilmente.",
+      "depois": "Use borbulha em escudo (gomo com casca) ou em placa num porta-enxerto compatível, só com a casca a soltar-se."
+    },
+    {
+      "id": "nogueira",
+      "caminho": [
+        "propagacao",
+        "enxertia",
+        "nota"
+      ],
+      "antes": "Confirme sanidade e compatibilidade do porta-enxerto. J. hindsii e híbridos Paradox podem sofrer doença da linha negra na união (vírus cherry leafroll); avalie o risco local.",
+      "depois": "Confirme sanidade e compatibilidade. J. hindsii e híbridos Paradox podem sofrer doença da linha negra na união (vírus cherry leafroll)."
+    },
+    {
+      "id": "oliveira",
+      "caminho": [
+        "propagacao",
+        "enxertia",
+        "nota"
+      ],
+      "antes": "Para enxertia de coroa sob a casca, esperar pelo início da circulação da seiva e confirmar que a casca descola facilmente. Utilizar material sadio de variedade identificada e porta-enxerto compatível; não executar com casca presa nem assumir março/abril como datas fixas.",
+      "depois": "Faça coroa só com seiva a circular e casca a soltar-se. Use ramo são de variedade conhecida e porta-enxerto compatível; não fixe março/abril como regra."
+    },
+    {
+      "id": "pereira",
+      "caminho": [
+        "propagacao",
+        "enxertia",
+        "nota"
+      ],
+      "antes": "Usar porta-enxerto de pereira ou marmeleiro comprovadamente compatível com a cultivar; alguns pares exigem intermediário. O vigor e a adaptação ao solo dependem do porta-enxerto.",
+      "depois": "Enxerte em pereira ou marmeleiro comprovadamente compatível com a variedade; alguns pares exigem ramo intermédio. Escolha também pelo vigor e solo."
+    },
+    {
+      "id": "pistacheiro",
+      "caminho": [
+        "propagacao",
+        "enxertia",
+        "nota"
+      ],
+      "antes": "Enxerte de borbulha em T no início do verão, enquanto a casca do porta-enxerto descolar.",
+      "depois": "Enxerte um gomo em T no início do verão, enquanto a casca da planta que dá as raízes se soltar facilmente."
+    },
+    {
+      "id": "romazeira",
+      "caminho": [
+        "propagacao",
+        "enxertia",
+        "nota"
+      ],
+      "antes": "Prefira estacas lenhosas. Para mudar de variedade por enxertia, use a fenda apenas antes da rebentação.",
+      "depois": "Prefira estacas lenhosas; para mudar de variedade, enxerte de fenda apenas antes de a planta começar a rebentar."
+    },
+    {
+      "id": "uva_mesa",
+      "caminho": [
+        "propagacao",
+        "enxertia",
+        "nota"
+      ],
+      "antes": "Escolha material são e porta-enxerto compatível com a variedade, solo e água. 101-14 é opção para solos frescos; 1103 P/110 R para locais mais secos. Confirme a afinidade.",
+      "depois": "101-14 para solo fresco; 1103 P/110 R para solo seco. Use material são; confirme afinidade com a variedade e água disponível."
+    },
+    {
+      "id": "videira",
+      "caminho": [
+        "propagacao",
+        "enxertia",
+        "nota"
+      ],
+      "antes": "Vinhos Verdes: 101-14 para Loureiro se adequado; 1103 P/110 R para solos secos. Escolha pela casta e vigor; confirme sanidade e afinidade. Problemas do 1103 P com Tempranillo não provam o mesmo no Vinhão.",
+      "depois": "Loureiro: 101-14 se o solo permitir; 1103 P/110 R em solos secos. Use material são e confirme a afinidade com a casta."
+    },
+    {
+      "id": "ameixeira_jardim",
+      "caminho": [
+        "propagacao",
+        "enxertia",
+        "nota"
+      ],
+      "antes": "Borbulha em lasca para conservar uma cultivar identificada, em porta-enxerto compatível; não confundir rebentos do porta-enxerto com a cultivar.",
+      "depois": "Use borbulha em lasca de uma planta-mãe da variedade desejada sobre porta-enxerto compatível; não recolha rebentos debaixo da enxertia."
+    },
+    {
+      "id": "laranjeira",
+      "caminho": [
+        "propagacao",
+        "enxertia",
+        "nota"
+      ],
+      "antes": "Borbulha em T quando a casca do porta-enxerto descola com facilidade.",
+      "depois": "Faça borbulhia em T apenas quando a casca da planta que dá as raízes se soltar facilmente."
+    },
+    {
+      "id": "limoeiro",
+      "caminho": [
+        "propagacao",
+        "enxertia",
+        "nota"
+      ],
+      "antes": "Borbulha em T quando a casca do porta-enxerto descola com facilidade.",
+      "depois": "Faça borbulhia em T apenas quando a casca da planta que dá as raízes se soltar facilmente."
+    },
+    {
+      "id": "tangerineira",
+      "caminho": [
+        "propagacao",
+        "enxertia",
+        "nota"
+      ],
+      "antes": "Borbulha em T quando a casca do porta-enxerto descola com facilidade.",
+      "depois": "Faça borbulhia em T apenas quando a casca da planta que dá as raízes se soltar facilmente."
+    },
+    {
+      "id": "laranjeira",
+      "caminho": [
+        "nota_variedade"
+      ],
+      "antes": "Algumas sementes dão plântulas iguais à planta-mãe (embriões nucelares); outras são de origem sexual. Ao enxertar, use material são e um porta-enxerto adequado.",
+      "depois": "Sementes podem variar. Enxerte material são em planta compatível."
+    },
+    {
+      "id": "limoeiro",
+      "caminho": [
+        "nota_variedade"
+      ],
+      "antes": "Algumas sementes dão plântulas iguais à planta-mãe (embriões nucelares); outras são de origem sexual. Ao enxertar, use material são e um porta-enxerto adequado.",
+      "depois": "Sementes podem variar. Enxerte material são em planta compatível."
+    },
+    {
+      "id": "tangerineira",
+      "caminho": [
+        "nota_variedade"
+      ],
+      "antes": "Algumas sementes dão plântulas iguais à planta-mãe (embriões nucelares); outras são de origem sexual. Ao enxertar, use material são e um porta-enxerto adequado.",
+      "depois": "Sementes podem variar. Enxerte material são em planta compatível."
+    },
+    {
+      "id": "videira",
+      "caminho": [
+        "nota_variedade"
+      ],
+      "antes": "Use um porta-enxerto resistente à filoxera e adequado ao terreno.",
+      "depois": "Use porta-enxerto resistente à filoxera e adequado ao solo."
+    },
+    {
+      "id": "uva_mesa",
+      "caminho": [
+        "nota_variedade"
+      ],
+      "antes": "Use um porta-enxerto resistente à filoxera e adequado ao terreno.",
+      "depois": "Use porta-enxerto resistente à filoxera e adequado ao solo."
+    },
+    {
+      "id": "ameixeira_jardim",
+      "caminho": [
+        "nota_variedade"
+      ],
+      "antes": "A semente não garante a cultivar de folha roxa. Use estacas ou enxertos de uma planta-mãe identificada; não colha material abaixo do ponto de enxertia.",
+      "depois": "Sementes não garantem folhas roxas. Use planta-mãe identificada e nunca recolha rebentos debaixo da enxertia."
+    },
+    {
+      "id": "ameixeira",
+      "caminho": [
+        "notas",
+        "enx",
+        "2"
+      ],
+      "antes": "À inglesa em porta-enxerto jovem ainda dormente, com garfo também em repouso.",
+      "depois": "Faça à inglesa (cortes oblíquos unidos), com ramo e porta-enxerto jovens ainda em repouso."
+    },
+    {
+      "id": "ameixeira",
+      "caminho": [
+        "notas",
+        "enx",
+        "3"
+      ],
+      "antes": "Só no início do mês, antes da rebentação. À inglesa em porta-enxerto jovem ainda dormente, com garfo também em repouso.",
+      "depois": "Só no início do mês, antes de rebentar: faça à inglesa com ramo e porta-enxerto ainda em repouso."
+    },
+    {
+      "id": "ameixeira",
+      "caminho": [
+        "notas",
+        "enx",
+        "8"
+      ],
+      "antes": "No fim do mês. Borbulha em T de olho dormente, se a casca descolar facilmente. O gomo deverá rebentar na primavera seguinte.",
+      "depois": "No fim do mês, insira um gomo com casca em T, se a casca se soltar; só rebenta na primavera seguinte."
+    },
+    {
+      "id": "amendoeira",
+      "caminho": [
+        "notas",
+        "enx",
+        "2"
+      ],
+      "antes": "Em viveiro protegido, garfo à inglesa com lingueta em porta-enxerto jovem ainda dormente.",
+      "depois": "Em viveiro protegido, una à inglesa com lingueta um ramo com gomos a porta-enxerto jovem ainda em repouso."
+    },
+    {
+      "id": "amendoeira",
+      "caminho": [
+        "notas",
+        "enx",
+        "3"
+      ],
+      "antes": "Em viveiro protegido, garfo à inglesa com lingueta em porta-enxerto jovem ainda dormente.",
+      "depois": "Em viveiro protegido, una à inglesa com lingueta um ramo com gomos a porta-enxerto jovem ainda em repouso."
+    },
+    {
+      "id": "amendoeira",
+      "caminho": [
+        "notas",
+        "enx",
+        "7"
+      ],
+      "antes": "Borbulha em T se a casca descolar facilmente e o gomo estiver bem formado.",
+      "depois": "Insira em T um gomo bem formado, só se a casca se soltar."
+    },
+    {
+      "id": "amendoeira",
+      "caminho": [
+        "notas",
+        "enx",
+        "8"
+      ],
+      "antes": "Borbulha em T se a casca descolar facilmente e o gomo estiver bem formado.",
+      "depois": "Insira em T um gomo bem formado, só se a casca se soltar."
+    },
+    {
+      "id": "castanheiro",
+      "caminho": [
+        "notas",
+        "enx",
+        "3"
+      ],
+      "antes": "Fenda lateral com garfo ainda dormente.",
+      "depois": "Faça fenda lateral com ramo que ainda não rebentou."
+    },
+    {
+      "id": "castanheiro",
+      "caminho": [
+        "notas",
+        "enx",
+        "4"
+      ],
+      "antes": "À inglesa com garfo dormente e diâmetros iguais; fenda se o porta-enxerto for mais grosso. Em árvore adulta, coroa só com casca a descolar.",
+      "depois": "Use à inglesa com ramo em repouso e igual grossura; fenda no tronco mais grosso. Em árvore adulta, coroa só se a casca se soltar."
+    },
+    {
+      "id": "castanheiro",
+      "caminho": [
+        "notas",
+        "enx",
+        "5"
+      ],
+      "antes": "Em árvores adultas, coroa se a casca descolar. Para flauta, escolha ramos de diâmetro semelhante.",
+      "depois": "Em árvore adulta, faça coroa só se a casca se soltar; para flauta (anel de casca com gomo), iguale a grossura dos ramos."
+    },
+    {
+      "id": "castanheiro",
+      "caminho": [
+        "notas",
+        "enx",
+        "6"
+      ],
+      "antes": "Em Castanea sativa, borbulha em T de gomo ativo, se a casca descolar.",
+      "depois": "Em Castanea sativa, insira em T um gomo ativo só se a casca se soltar."
+    },
+    {
+      "id": "castanheiro",
+      "caminho": [
+        "notas",
+        "enx",
+        "8"
+      ],
+      "antes": "Borbulha em T de olho dormente, se a casca descolar facilmente. O gomo deverá rebentar na primavera seguinte.",
+      "depois": "Insira em T um gomo dormente só se a casca se soltar; rebenta na primavera seguinte."
+    },
+    {
+      "id": "castanheiro",
+      "caminho": [
+        "notas",
+        "enx",
+        "9"
+      ],
+      "antes": "Borbulha em T de olho dormente, se a casca descolar facilmente. O gomo deverá rebentar na primavera seguinte.",
+      "depois": "Insira em T um gomo dormente só se a casca se soltar; rebenta na primavera seguinte."
+    },
+    {
+      "id": "cerejeira",
+      "caminho": [
+        "notas",
+        "enx",
+        "3"
+      ],
+      "antes": "No fim do mês, se o porta-enxerto já estiver ativo, use garfos do ano anterior colhidos em repouso e conservados no frio.",
+      "depois": "Só no fim do mês, com porta-enxerto ativo: use ramo do ano anterior, cortado em repouso e guardado no frio."
+    },
+    {
+      "id": "cerejeira",
+      "caminho": [
+        "notas",
+        "enx",
+        "4"
+      ],
+      "antes": "À inglesa, com garfo dormente e porta-enxerto de diâmetro semelhante, ou de fenda se o porta-enxerto for mais grosso.",
+      "depois": "Use à inglesa com ramo em repouso e igual grossura; fenda se o porta-enxerto for mais grosso."
+    },
+    {
+      "id": "cerejeira",
+      "caminho": [
+        "notas",
+        "enx",
+        "8"
+      ],
+      "antes": "Borbulha em T de olho dormente, se a casca descolar facilmente. O gomo deverá rebentar na primavera seguinte.",
+      "depois": "Insira em T um gomo dormente só com casca a soltar-se; rebenta na primavera seguinte."
+    },
+    {
+      "id": "laranjeira",
+      "caminho": [
+        "notas",
+        "enx",
+        "4"
+      ],
+      "antes": "Só em locais já quentes. Se a casca resistir, espere por maio ou junho.",
+      "depois": "Só com calor: se a casca resistir, adie para maio ou junho."
+    },
+    {
+      "id": "laranjeira",
+      "caminho": [
+        "notas",
+        "enx",
+        "8"
+      ],
+      "antes": "Só no fim do mês, com nova circulação de seiva, para olho dormente.",
+      "depois": "Só no fim do mês, com seiva a circular; insira gomo dormente, que rebenta na primavera seguinte."
+    },
+    {
+      "id": "laranjeira",
+      "caminho": [
+        "notas",
+        "enx",
+        "9"
+      ],
+      "antes": "Para olho dormente, enquanto houver calor para a união pegar. Proteja da geada.",
+      "depois": "Insira gomo dormente enquanto houver calor para a união pegar. Proteja da geada."
+    },
+    {
+      "id": "limoeiro",
+      "caminho": [
+        "notas",
+        "enx",
+        "4"
+      ],
+      "antes": "Só em locais já quentes. Se a casca resistir, espere por maio ou junho.",
+      "depois": "Só com calor: se a casca resistir, adie para maio ou junho."
+    },
+    {
+      "id": "limoeiro",
+      "caminho": [
+        "notas",
+        "enx",
+        "8"
+      ],
+      "antes": "Só no fim do mês, com nova circulação de seiva, para olho dormente.",
+      "depois": "Só no fim do mês, com seiva a circular; insira gomo dormente, que rebenta na primavera seguinte."
+    },
+    {
+      "id": "limoeiro",
+      "caminho": [
+        "notas",
+        "enx",
+        "9"
+      ],
+      "antes": "Para olho dormente, enquanto houver calor para a união pegar. Proteja da geada.",
+      "depois": "Insira gomo dormente enquanto houver calor para a união pegar. Proteja da geada."
+    },
+    {
+      "id": "tangerineira",
+      "caminho": [
+        "notas",
+        "enx",
+        "4"
+      ],
+      "antes": "Só em locais já quentes. Se a casca resistir, espere por maio ou junho.",
+      "depois": "Só com calor: se a casca resistir, adie para maio ou junho."
+    },
+    {
+      "id": "tangerineira",
+      "caminho": [
+        "notas",
+        "enx",
+        "8"
+      ],
+      "antes": "Só no fim do mês, com nova circulação de seiva, para olho dormente.",
+      "depois": "Só no fim do mês, com seiva a circular; insira gomo dormente, que rebenta na primavera seguinte."
+    },
+    {
+      "id": "tangerineira",
+      "caminho": [
+        "notas",
+        "enx",
+        "9"
+      ],
+      "antes": "Para olho dormente, enquanto houver calor para a união pegar. Proteja da geada.",
+      "depois": "Insira gomo dormente enquanto houver calor para a união pegar. Proteja da geada."
+    },
+    {
+      "id": "damasqueiro",
+      "caminho": [
+        "notas",
+        "enx",
+        "2"
+      ],
+      "antes": "Em viveiro protegido, garfo à inglesa com lingueta em porta-enxerto jovem ainda dormente.",
+      "depois": "Em viveiro protegido, faça à inglesa com lingueta num porta-enxerto jovem ainda em repouso."
+    },
+    {
+      "id": "damasqueiro",
+      "caminho": [
+        "notas",
+        "enx",
+        "3"
+      ],
+      "antes": "Em viveiro protegido, garfo à inglesa com lingueta em porta-enxerto jovem ainda dormente.",
+      "depois": "Em viveiro protegido, faça à inglesa com lingueta num porta-enxerto jovem ainda em repouso."
+    },
+    {
+      "id": "damasqueiro",
+      "caminho": [
+        "notas",
+        "enx",
+        "8"
+      ],
+      "antes": "Borbulha em T se a casca descolar facilmente e o gomo estiver bem formado.",
+      "depois": "Insira em T um gomo já bem formado, só se a casca se soltar."
+    },
+    {
+      "id": "diospireiro",
+      "caminho": [
+        "notas",
+        "enx",
+        "3"
+      ],
+      "antes": "Borbulha em lasca no início do mês, se o porta-enxerto estiver a iniciar o crescimento.",
+      "depois": "No início do mês, use borbulha em lasca se a planta que dá as raízes começar a crescer."
+    },
+    {
+      "id": "diospireiro",
+      "caminho": [
+        "notas",
+        "enx",
+        "4"
+      ],
+      "antes": "Enxertia lateral de garfo (veneer). O melhor resultado do ensaio foi com Fuyu sobre Diospyros kaki.",
+      "depois": "Faça enxertia lateral com ramo (veneer); em ensaio, Fuyu sobre Diospyros kaki deu melhor resultado."
+    },
+    {
+      "id": "macieira",
+      "caminho": [
+        "notas",
+        "enx",
+        "2"
+      ],
+      "antes": "À inglesa em porta-enxerto jovem ainda dormente, com garfo também em repouso.",
+      "depois": "Una à inglesa ramo e porta-enxerto jovens, ambos ainda em repouso."
+    },
+    {
+      "id": "macieira",
+      "caminho": [
+        "notas",
+        "enx",
+        "3"
+      ],
+      "antes": "À inglesa, com garfo dormente e porta-enxerto de diâmetro semelhante, ou de fenda se o porta-enxerto for mais grosso.",
+      "depois": "Use à inglesa com grossuras iguais e ramo dormente; fenda se o porta-enxerto for mais grosso."
+    },
+    {
+      "id": "macieira",
+      "caminho": [
+        "notas",
+        "enx",
+        "4"
+      ],
+      "antes": "Se o porta-enxerto já estiver ativo e a casca descolar, pode fazer coroa com garfo dormente.",
+      "depois": "Se o porta-enxerto estiver ativo e a casca se soltar, faça coroa com ramo ainda dormente."
+    },
+    {
+      "id": "macieira",
+      "caminho": [
+        "notas",
+        "enx",
+        "8"
+      ],
+      "antes": "No fim do mês. Borbulha em T de olho dormente, se a casca descolar facilmente. O gomo deverá rebentar na primavera seguinte.",
+      "depois": "No fim do mês, insira em T um gomo dormente se a casca se soltar; rebenta na primavera seguinte."
+    },
+    {
+      "id": "macieira",
+      "caminho": [
+        "notas",
+        "enx",
+        "9"
+      ],
+      "antes": "No início do mês. Borbulha em T de olho dormente, se a casca descolar facilmente. O gomo deverá rebentar na primavera seguinte.",
+      "depois": "No início do mês, insira em T um gomo dormente se a casca se soltar; rebenta na primavera seguinte."
+    },
+    {
+      "id": "marmeleiro",
+      "caminho": [
+        "notas",
+        "enx",
+        "4"
+      ],
+      "antes": "Garfo de fenda ou à inglesa ao colo, apenas se o estado vegetativo ainda o permitir.",
+      "depois": "Faça fenda ou à inglesa junto à base, só se o estado de crescimento ainda permitir."
+    },
+    {
+      "id": "marmeleiro",
+      "caminho": [
+        "notas",
+        "enx",
+        "8"
+      ],
+      "antes": "Em plantas jovens, borbulha em escudo quando a casca descolar facilmente.",
+      "depois": "Em planta jovem, insira gomo com casca (escudo) só se a casca do porta-enxerto se soltar."
+    },
+    {
+      "id": "nectarina",
+      "caminho": [
+        "notas",
+        "enx",
+        "2"
+      ],
+      "antes": "À inglesa em porta-enxerto jovem ainda dormente, com garfo também em repouso.",
+      "depois": "Faça à inglesa com ramo e porta-enxerto ainda em repouso."
+    },
+    {
+      "id": "nectarina",
+      "caminho": [
+        "notas",
+        "enx",
+        "3"
+      ],
+      "antes": "Só no início do mês, antes da rebentação. À inglesa em porta-enxerto jovem ainda dormente, com garfo também em repouso.",
+      "depois": "Só no início do mês, antes de rebentar: faça à inglesa com ramo e porta-enxerto em repouso."
+    },
+    {
+      "id": "nectarina",
+      "caminho": [
+        "notas",
+        "enx",
+        "8"
+      ],
+      "antes": "No fim do mês. Borbulha em T de olho dormente, se a casca descolar facilmente. O gomo deverá rebentar na primavera seguinte.",
+      "depois": "No fim do mês, insira em T um gomo dormente só se a casca se soltar; rebenta na primavera seguinte."
+    },
+    {
+      "id": "nogueira",
+      "caminho": [
+        "notas",
+        "enx",
+        "4"
+      ],
+      "antes": "Garfo à inglesa só depois de o porta-enxerto ter folhas. Adie se houver muito fluxo de seiva ou chuva forte próxima.",
+      "depois": "Una à inglesa só depois de o porta-enxerto ter folhas; adie com seiva excessiva ou chuva forte prevista."
+    },
+    {
+      "id": "nogueira",
+      "caminho": [
+        "notas",
+        "enx",
+        "5"
+      ],
+      "antes": "Garfo à inglesa só depois de o porta-enxerto ter folhas. Adie se houver muito fluxo de seiva ou chuva forte próxima.",
+      "depois": "Una à inglesa só depois de o porta-enxerto ter folhas; adie com seiva excessiva ou chuva forte prevista."
+    },
+    {
+      "id": "nogueira",
+      "caminho": [
+        "notas",
+        "enx",
+        "6"
+      ],
+      "antes": "Em viveiro vigoroso, borbulha de junho com gomos do ano já formados. Exige acompanhamento intensivo.",
+      "depois": "Em viveiro vigoroso, insira gomo do ano já formado; requer cuidados intensivos."
+    },
+    {
+      "id": "nogueira",
+      "caminho": [
+        "notas",
+        "enx",
+        "8"
+      ],
+      "antes": "No fim do mês, borbulha de placa ou em T, se a casca descolar.",
+      "depois": "No fim do mês, insira gomo com casca em placa ou T, se a casca se soltar."
+    },
+    {
+      "id": "nogueira",
+      "caminho": [
+        "notas",
+        "enx",
+        "9"
+      ],
+      "antes": "Até meados do mês, borbulha de placa ou em T, se a casca descolar.",
+      "depois": "Até meados do mês, insira gomo com casca em placa ou T, se a casca se soltar."
+    },
+    {
+      "id": "oliveira",
+      "caminho": [
+        "notas",
+        "enx",
+        "3"
+      ],
+      "antes": "Apenas no fim do mês e se a seiva já circular.",
+      "depois": "Só no fim do mês, se a seiva já circular e a casca se soltar."
+    },
+    {
+      "id": "pereira",
+      "caminho": [
+        "notas",
+        "enx",
+        "2"
+      ],
+      "antes": "Enxertia de fenda, quando os gomos do porta-enxerto começam a inchar.",
+      "depois": "Faça enxertia de fenda quando os gomos do porta-enxerto começarem a inchar."
+    },
+    {
+      "id": "pereira",
+      "caminho": [
+        "notas",
+        "enx",
+        "3"
+      ],
+      "antes": "Enxertia de fenda, quando os gomos do porta-enxerto começam a inchar.",
+      "depois": "Faça enxertia de fenda quando os gomos do porta-enxerto começarem a inchar."
+    },
+    {
+      "id": "pereira",
+      "caminho": [
+        "notas",
+        "enx",
+        "8"
+      ],
+      "antes": "Borbulha em escudo: casca que descola e olho dormente que rebenta na primavera seguinte.",
+      "depois": "Insira gomo com casca (escudo) só com casca a soltar-se; o gomo rebenta na primavera seguinte."
+    },
+    {
+      "id": "pereira",
+      "caminho": [
+        "notas",
+        "enx",
+        "9"
+      ],
+      "antes": "Borbulha em escudo: casca que descola e olho dormente que rebenta na primavera seguinte.",
+      "depois": "Insira gomo com casca (escudo) só com casca a soltar-se; o gomo rebenta na primavera seguinte."
+    },
+    {
+      "id": "pessegueiro",
+      "caminho": [
+        "notas",
+        "enx",
+        "2"
+      ],
+      "antes": "À inglesa em porta-enxerto jovem ainda dormente, com garfo também em repouso.",
+      "depois": "Faça à inglesa com ramo e porta-enxerto jovens ainda em repouso."
+    },
+    {
+      "id": "pessegueiro",
+      "caminho": [
+        "notas",
+        "enx",
+        "3"
+      ],
+      "antes": "Só no início do mês, antes da rebentação. À inglesa em porta-enxerto jovem ainda dormente, com garfo também em repouso.",
+      "depois": "Só no início do mês, antes de rebentar: faça à inglesa com ramo e porta-enxerto em repouso."
+    },
+    {
+      "id": "pessegueiro",
+      "caminho": [
+        "notas",
+        "enx",
+        "8"
+      ],
+      "antes": "No fim do mês. Borbulha em T de olho dormente, se a casca descolar facilmente. O gomo deverá rebentar na primavera seguinte.",
+      "depois": "No fim do mês, insira em T um gomo dormente se a casca se soltar; rebenta na primavera seguinte."
+    },
+    {
+      "id": "romazeira",
+      "caminho": [
+        "notas",
+        "enx",
+        "4"
+      ],
+      "antes": "Só se a planta ainda não tiver rebentado. Referência histórica para a fenda ao colo.",
+      "depois": "Só antes de rebentar; faça fenda junto à base, segundo a técnica tradicional."
+    },
+    {
+      "id": "kiwi",
+      "caminho": [
+        "notas",
+        "enx",
+        "3"
+      ],
+      "antes": "Garfo lateral com o porta-enxerto mais adiantado que o garfo.",
+      "depois": "Faça enxertia lateral com o porta-enxerto mais avançado no crescimento que o ramo a enxertar."
+    },
+    {
+      "id": "kiwi",
+      "caminho": [
+        "notas",
+        "enx",
+        "4"
+      ],
+      "antes": "Garfo lateral com o porta-enxerto mais adiantado que o garfo, ou borbulha em lasca.",
+      "depois": "Faça enxertia lateral com o porta-enxerto mais avançado que o ramo, ou insira gomo em lasca."
+    },
+    {
+      "id": "kiwi",
+      "caminho": [
+        "notas",
+        "enx",
+        "5"
+      ],
+      "antes": "Coroa se a casca descolar, ou borbulha em lasca.",
+      "depois": "Faça coroa só com casca a soltar-se; em alternativa, insira gomo em lasca."
+    },
+    {
+      "id": "kiwi",
+      "caminho": [
+        "notas",
+        "enx",
+        "8"
+      ],
+      "antes": "Borbulha em T de olho dormente, se a casca descolar facilmente. O gomo deverá rebentar na primavera seguinte.",
+      "depois": "Insira em T um gomo dormente só se a casca se soltar; rebenta na primavera seguinte."
+    },
+    {
+      "id": "kiwi",
+      "caminho": [
+        "notas",
+        "enx",
+        "9"
+      ],
+      "antes": "Borbulha em T de olho dormente, se a casca descolar facilmente. O gomo deverá rebentar na primavera seguinte. Em alternativa, borbulha em lasca.",
+      "depois": "Insira em T um gomo dormente só com casca a soltar-se; rebenta na primavera seguinte. Em alternativa, use lasca."
+    },
+    {
+      "id": "uva_mesa",
+      "caminho": [
+        "notas",
+        "enx",
+        "3"
+      ],
+      "antes": "Enxerte de garfo pouco antes do abrolhamento, com os gomos do porta-enxerto inchados.",
+      "depois": "Faça enxertia de ramo com gomos inchados, antes de abrirem."
+    },
+    {
+      "id": "uva_mesa",
+      "caminho": [
+        "notas",
+        "enx",
+        "4"
+      ],
+      "antes": "Fenda ou inglês com garfos de 2–3 gomos, antes de o porta-enxerto crescer ativamente.",
+      "depois": "Faça fenda ou à inglesa com ramo de 2–3 gomos, antes do crescimento ativo."
+    },
+    {
+      "id": "uva_mesa",
+      "caminho": [
+        "notas",
+        "enx",
+        "5"
+      ],
+      "antes": "Fenda ou inglês com garfos de 2–3 gomos; se a casca descolar ao rachar, o garfo não pega.",
+      "depois": "Faça fenda ou à inglesa com 2–3 gomos; seiva a mais pode deslocar o garfo."
+    },
+    {
+      "id": "uva_mesa",
+      "caminho": [
+        "notas",
+        "enx",
+        "8"
+      ],
+      "antes": "Borbulha em lasca, a mais usada na vinha; ate com fita plástica. Rebenta na primavera seguinte.",
+      "depois": "Insira gomo em lasca e ate com fita; rebenta na primavera seguinte."
+    },
+    {
+      "id": "uva_mesa",
+      "caminho": [
+        "notas",
+        "enx",
+        "9"
+      ],
+      "antes": "Borbulha em lasca ou garfo lateral: o gomo pega agora e só rebenta na primavera seguinte.",
+      "depois": "Use gomo em lasca ou garfo lateral; rebenta na primavera seguinte."
+    },
+    {
+      "id": "videira",
+      "caminho": [
+        "notas",
+        "enx",
+        "3"
+      ],
+      "antes": "Enxerte de garfo pouco antes do abrolhamento, com os gomos do porta-enxerto inchados.",
+      "depois": "Faça enxertia de ramo com gomos inchados, antes de abrirem."
+    },
+    {
+      "id": "videira",
+      "caminho": [
+        "notas",
+        "enx",
+        "4"
+      ],
+      "antes": "Fenda ou inglês com garfos de 2–3 gomos, antes de o porta-enxerto crescer ativamente.",
+      "depois": "Faça fenda ou à inglesa com ramo de 2–3 gomos, antes do crescimento ativo."
+    },
+    {
+      "id": "videira",
+      "caminho": [
+        "notas",
+        "enx",
+        "5"
+      ],
+      "antes": "Fenda ou inglês com garfos de 2–3 gomos; se a casca descolar ao rachar, o garfo não pega.",
+      "depois": "Faça fenda ou à inglesa com 2–3 gomos; seiva a mais pode deslocar o garfo."
+    },
+    {
+      "id": "videira",
+      "caminho": [
+        "notas",
+        "enx",
+        "8"
+      ],
+      "antes": "Borbulha em lasca, a mais usada na vinha; ate com fita plástica. Rebenta na primavera seguinte.",
+      "depois": "Insira gomo em lasca e ate com fita; rebenta na primavera seguinte."
+    },
+    {
+      "id": "videira",
+      "caminho": [
+        "notas",
+        "enx",
+        "9"
+      ],
+      "antes": "Borbulha em lasca ou garfo lateral: o gomo pega agora e só rebenta na primavera seguinte.",
+      "depois": "Use gomo em lasca ou garfo lateral; rebenta na primavera seguinte."
+    }
+  ]
+}
