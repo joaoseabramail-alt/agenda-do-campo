@@ -1623,12 +1623,9 @@
    "autoctone": true,
    "propagacao": {
     "estacas": {
-     "dificuldade": 3,
-     "meses": [
-      6,
-      7
-     ],
-     "nota": "Estacas de junho–julho sem protocolo confirmado para esta espécie. Para multiplicar a aveleira, prefira mergulhia ou rebentos enraizados."
+     "dificuldade": 4,
+     "meses": [],
+     "nota": "Sem calendário recomendado de estacaria. Prefira os métodos de propagação indicados na ficha."
     },
     "sementeira": {
      "dificuldade": 1,
@@ -2127,13 +2124,17 @@
      }
     },
     "propagacao.estacas": {
-     "estado": "provisorio",
+     "estado": "suspenso",
      "data_revisao": "2026-12-22",
      "alcance": {
       "verificado": [
        "texto"
       ],
-      "por_rever": []
+      "por_rever": [
+       "meses",
+       "tecnica",
+       "dificuldade"
+      ]
      },
      "fontes": [
       {
@@ -2146,7 +2147,7 @@
        ]
       }
      ],
-     "nota": "Método com parâmetros herdados sem validação documental individual de época e dificuldade. Não tomar os meses ou grau de facilidade como garantia. Revisão v153: instruções de utilização e ressalvas por espécie; meses e dificuldade anteriores mantidos.",
+     "nota": "Revisão v154: A ficha específica RHS recomenda sementeira, mergulhia ou rebentos enraizados, mas não oferece protocolo de estacas. A suspensão não significa impossibilidade botânica; os meses são uma adaptação provisória a Sardoura. Texto anterior: Estacas de junho–julho sem protocolo confirmado para esta espécie. Para multiplicar a aveleira, prefira mergulhia ou rebentos enraizados.",
      "adaptacao_local": {
       "estado": "provisoria",
       "nota": "Sardoura: confirmação local pendente; não generalizar os parâmetros herdados."
@@ -8280,10 +8281,9 @@
      "dificuldade": 3,
      "meses": [
       8,
-      9,
-      10
+      9
      ],
-     "nota": "No fim do verão, use rebentos do ano com a base já firme (semilenhosos), mantendo humidade sem encharcar; outubro não está confirmado."
+     "nota": "No fim do verão, corte rebentos do ano com a base firme (semilenhosos). Mantenha humidade sem encharcar; o enraizamento pode ser irregular."
     },
     "sementeira": {
      "dificuldade": 2,
@@ -8719,9 +8719,18 @@
        "sustenta": [
         "texto"
        ]
+      },
+      {
+       "titulo": "RHS — Cuttings: semi-ripe",
+       "url": "https://www.rhs.org.uk/propagation/semi-ripe-cuttings",
+       "seccao": "When to take semi-ripe cuttings",
+       "consultado": "2026-12-22",
+       "sustenta": [
+        "texto"
+       ]
       }
      ],
-     "nota": "Método com parâmetros herdados sem validação documental individual de época e dificuldade. Não tomar os meses ou grau de facilidade como garantia. Revisão v153: instruções de utilização e ressalvas por espécie; meses e dificuldade anteriores mantidos.",
+     "nota": "Revisão v154: RHS especifica o fim do verão; outubro retirado como época habitual, mantendo agosto–setembro para Sardoura. A época é indicativa para Sardoura e depende da maturação real do ramo.",
      "adaptacao_local": {
       "estado": "provisoria",
       "nota": "Sardoura: confirmação local pendente; não generalizar os parâmetros herdados."
@@ -19656,11 +19665,12 @@
     "estacas": {
      "dificuldade": 3,
      "meses": [
-      6,
-      7,
-      8
+      11,
+      12,
+      1,
+      2
      ],
-     "nota": "A fonte indica estacas de ramos maduros no repouso, não no verão. Para junho–agosto, não há protocolo confirmado; prefira sementeira."
+     "nota": "Com a árvore sem folhas e em repouso, corte ramos maduros do ano, sãos, e mantenha as estacas em solo drenante, protegidas de geadas fortes."
     },
     "sementeira": {
      "dificuldade": 1,
@@ -20028,9 +20038,18 @@
        "sustenta": [
         "texto"
        ]
+      },
+      {
+       "titulo": "RHS — Hardwood Cuttings",
+       "url": "https://www.rhs.org.uk/propagation/hardwood-cuttings",
+       "seccao": "When to take hardwood cuttings",
+       "consultado": "2026-12-22",
+       "sustenta": [
+        "texto"
+       ]
       }
      ],
-     "nota": "Método com parâmetros herdados sem validação documental individual de época e dificuldade. Não tomar os meses ou grau de facilidade como garantia. Revisão v153: instruções de utilização e ressalvas por espécie; meses e dificuldade anteriores mantidos.",
+     "nota": "Revisão v154: RHS específica indica ramos lenhosos e guia RHS situa recolha de meados de outono a fim do inverno; substitui verão por novembro–fevereiro. A época é indicativa para Sardoura e depende da maturação real do ramo.",
      "adaptacao_local": {
       "estado": "provisoria",
       "nota": "Sardoura: confirmação local pendente; não generalizar os parâmetros herdados."
@@ -24877,11 +24896,15 @@
     "estacas": {
      "dificuldade": 3,
      "meses": [
-      6,
       7,
-      8
+      8,
+      9,
+      11,
+      12,
+      1,
+      2
      ],
-     "nota": "Use rebentos com base já firme no fim do verão, ou ramos maduros no repouso. Junho–julho não estão confirmados; a enxertia é alternativa."
+     "nota": "De julho a setembro, corte ramos do ano com base firme. No repouso de novembro a fevereiro, use ramos maduros; a enxertia também é opção."
     },
     "sementeira": {
      "dificuldade": 3,
@@ -25267,9 +25290,27 @@
        "sustenta": [
         "texto"
        ]
+      },
+      {
+       "titulo": "RHS — Cuttings: semi-ripe",
+       "url": "https://www.rhs.org.uk/propagation/semi-ripe-cuttings",
+       "seccao": "When to take semi-ripe cuttings",
+       "consultado": "2026-12-22",
+       "sustenta": [
+        "texto"
+       ]
+      },
+      {
+       "titulo": "RHS — Hardwood Cuttings",
+       "url": "https://www.rhs.org.uk/propagation/hardwood-cuttings",
+       "seccao": "When to take hardwood cuttings",
+       "consultado": "2026-12-22",
+       "sustenta": [
+        "texto"
+       ]
       }
      ],
-     "nota": "A fonte RHS descreve estacaria herbácea em Cornus ornamental, sem validação específica da taxa de sucesso de C. kousa. Revisão v153: instruções de utilização e ressalvas por espécie; meses e dificuldade anteriores mantidos.",
+     "nota": "Revisão v154: RHS confirma estacas semilenhosas e lenhosas; janelas gerais julho–setembro e novembro–fevereiro, ajustadas ao estado dos rebentos. A época é indicativa para Sardoura e depende da maturação real do ramo.",
      "adaptacao_local": {
       "estado": "provisoria",
       "nota": "Ajustar ao táxon, cultivar, fenologia, humidade do solo e condições de Sardoura; parâmetros operacionais herdados não confirmados."
@@ -25745,13 +25786,9 @@
    "autoctone": true,
    "propagacao": {
     "estacas": {
-     "dificuldade": 3,
-     "meses": [
-      6,
-      7,
-      8
-     ],
-     "nota": "Estacas de junho–agosto sem protocolo confirmado para este freixo. Para novas plantas, prefira sementeira; para variedade escolhida, enxertia."
+     "dificuldade": 4,
+     "meses": [],
+     "nota": "Sem calendário recomendado de estacaria. Prefira os métodos de propagação indicados na ficha."
     },
     "sementeira": {
      "dificuldade": 2,
@@ -26121,13 +26158,17 @@
      }
     },
     "propagacao.estacas": {
-     "estado": "provisorio",
+     "estado": "suspenso",
      "data_revisao": "2026-12-22",
      "alcance": {
       "verificado": [
        "texto"
       ],
-      "por_rever": []
+      "por_rever": [
+       "meses",
+       "tecnica",
+       "dificuldade"
+      ]
      },
      "fontes": [
       {
@@ -26140,7 +26181,7 @@
        ]
       }
      ],
-     "nota": "Método com parâmetros herdados sem validação documental individual de época e dificuldade. Não tomar os meses ou grau de facilidade como garantia. Revisão v153: instruções de utilização e ressalvas por espécie; meses e dificuldade anteriores mantidos.",
+     "nota": "Revisão v154: A ficha específica RHS de Fraxinus angustifolia identifica sementeira ou enxertia, não estacas. A suspensão não significa impossibilidade botânica; os meses são uma adaptação provisória a Sardoura. Texto anterior: Estacas de junho–agosto sem protocolo confirmado para este freixo. Para novas plantas, prefira sementeira; para variedade escolhida, enxertia.",
      "adaptacao_local": {
       "estado": "provisoria",
       "nota": "Sardoura: confirmação local pendente; não generalizar os parâmetros herdados."
@@ -28088,10 +28129,11 @@
     "estacas": {
      "dificuldade": 3,
      "meses": [
-      6,
-      7
+      7,
+      8,
+      9
      ],
-     "nota": "Use ramos do ano com a base já firme (semilenhosos); junho–julho podem ser cedo. A sementeira é uma alternativa documentada."
+     "nota": "No verão, escolha ramos do ano com a base firme e a ponta flexível. Faça estacas semilenhosas em vaso protegido da desidratação."
     },
     "sementeira": {
      "dificuldade": 2,
@@ -28492,9 +28534,18 @@
        "sustenta": [
         "texto"
        ]
+      },
+      {
+       "titulo": "RHS — Cuttings: semi-ripe",
+       "url": "https://www.rhs.org.uk/propagation/semi-ripe-cuttings",
+       "seccao": "When to take semi-ripe cuttings",
+       "consultado": "2026-12-22",
+       "sustenta": [
+        "texto"
+       ]
       }
      ],
-     "nota": "Método com parâmetros herdados sem validação documental individual de época e dificuldade. Não tomar os meses ou grau de facilidade como garantia. Revisão v153: instruções de utilização e ressalvas por espécie; meses e dificuldade anteriores mantidos.",
+     "nota": "Revisão v154: Estacas semilenhosas documentadas na RHS; janela geral julho–setembro, sem confirmação individual do mês local. A época é indicativa para Sardoura e depende da maturação real do ramo.",
      "adaptacao_local": {
       "estado": "provisoria",
       "nota": "Sardoura: confirmação local pendente; não generalizar os parâmetros herdados."
@@ -28534,13 +28585,9 @@
    "autoctone": true,
    "propagacao": {
     "estacas": {
-     "dificuldade": 3,
-     "meses": [
-      6,
-      7,
-      8
-     ],
-     "nota": "Estacas difíceis e sem época fiável nesta fonte. Para obter plantas, prefira sementes; para conservar uma variedade escolhida, enxertia."
+     "dificuldade": 4,
+     "meses": [],
+     "nota": "Sem calendário recomendado de estacaria. Prefira os métodos de propagação indicados na ficha."
     },
     "sementeira": {
      "dificuldade": 3,
@@ -28897,13 +28944,17 @@
      }
     },
     "propagacao.estacas": {
-     "estado": "provisorio",
+     "estado": "suspenso",
      "data_revisao": "2026-12-22",
      "alcance": {
       "verificado": [
        "texto"
       ],
-      "por_rever": []
+      "por_rever": [
+       "meses",
+       "tecnica",
+       "dificuldade"
+      ]
      },
      "fontes": [
       {
@@ -28914,9 +28965,18 @@
        "sustenta": [
         "texto"
        ]
+      },
+      {
+       "titulo": "RHS — Crataegus monogyna",
+       "url": "https://www.rhs.org.uk/plants/4775/crataegus-monogyna/details",
+       "seccao": "Propagation",
+       "consultado": "2026-12-22",
+       "sustenta": [
+        "texto"
+       ]
       }
      ],
-     "nota": "Método com parâmetros herdados sem validação documental individual de época e dificuldade. Não tomar os meses ou grau de facilidade como garantia. Revisão v153: instruções de utilização e ressalvas por espécie; meses e dificuldade anteriores mantidos.",
+     "nota": "Revisão v154: A ficha RHS específica recomenda semente ou enxertia de inverno, sem protocolo de estacas para o verão. A suspensão não significa impossibilidade botânica; os meses são uma adaptação provisória a Sardoura. Texto anterior: Estacas difíceis e sem época fiável nesta fonte. Para obter plantas, prefira sementes; para conservar uma variedade escolhida, enxertia.",
      "adaptacao_local": {
       "estado": "provisoria",
       "nota": "Sardoura: confirmação local pendente; não generalizar os parâmetros herdados."
@@ -31679,13 +31739,9 @@
    "tipo_lua": "a",
    "propagacao": {
     "estacas": {
-     "dificuldade": 3,
-     "meses": [
-      6,
-      7,
-      8
-     ],
-     "nota": "Estacas de verão sem protocolo confirmado para esta tília. Prefira sementeira ou rebentos de raiz com raízes próprias, no repouso."
+     "dificuldade": 4,
+     "meses": [],
+     "nota": "Sem calendário recomendado de estacaria. Prefira os métodos de propagação indicados na ficha."
     },
     "sementeira": {
      "dificuldade": 3,
@@ -32082,13 +32138,17 @@
      }
     },
     "propagacao.estacas": {
-     "estado": "provisorio",
+     "estado": "suspenso",
      "data_revisao": "2026-12-22",
      "alcance": {
       "verificado": [
        "texto"
       ],
-      "por_rever": []
+      "por_rever": [
+       "meses",
+       "tecnica",
+       "dificuldade"
+      ]
      },
      "fontes": [
       {
@@ -32101,7 +32161,7 @@
        ]
       }
      ],
-     "nota": "Método com parâmetros herdados sem validação documental individual de época e dificuldade. Não tomar os meses ou grau de facilidade como garantia. Revisão v153: instruções de utilização e ressalvas por espécie; meses e dificuldade anteriores mantidos.",
+     "nota": "Revisão v154: A ficha específica RHS cita sementeira, borbulhia ou rebentos enraizados no inverno, não estacas de verão. A suspensão não significa impossibilidade botânica; os meses são uma adaptação provisória a Sardoura. Texto anterior: Estacas de verão sem protocolo confirmado para esta tília. Prefira sementeira ou rebentos de raiz com raízes próprias, no repouso.",
      "adaptacao_local": {
       "estado": "provisoria",
       "nota": "Sardoura: confirmação local pendente; não generalizar os parâmetros herdados."
@@ -32169,10 +32229,9 @@
      "dificuldade": 3,
      "meses": [
       5,
-      6,
-      7
+      6
      ],
-     "nota": "Use pontas tenras e flexíveis da rebentação, na primavera ou início do verão. Proteja da secura; julho fica por confirmar."
+     "nota": "Na primavera ou início do verão, corte pontas tenras e flexíveis da rebentação. Proteja-as da secura."
     },
     "sementeira": {
      "dificuldade": 1,
@@ -32600,9 +32659,18 @@
        "sustenta": [
         "texto"
        ]
+      },
+      {
+       "titulo": "RHS — Cuttings: softwood",
+       "url": "https://www.rhs.org.uk/propagation/softwood-cuttings",
+       "seccao": "When to take softwood cuttings",
+       "consultado": "2026-12-22",
+       "sustenta": [
+        "texto"
+       ]
       }
      ],
-     "nota": "Método com parâmetros herdados sem validação documental individual de época e dificuldade. Não tomar os meses ou grau de facilidade como garantia. Revisão v153: instruções de utilização e ressalvas por espécie; meses e dificuldade anteriores mantidos.",
+     "nota": "Revisão v154: Estacas tenras: guia geral RHS situa recolha em abril–junho; julho retirado como época ordinária. A época é indicativa para Sardoura e depende da maturação real do ramo.",
      "adaptacao_local": {
       "estado": "provisoria",
       "nota": "Sardoura: confirmação local pendente; não generalizar os parâmetros herdados."
@@ -35014,8 +35082,8 @@
    "notas": {
     "estacas": {
      "6": "",
-     "8": "Use rebentos do ano com a base já firme.",
-     "9": "Use rebentos do ano com a base já firme."
+     "8": "",
+     "9": ""
     },
     "plantar": {
      "3": "Mantenha o torrão intacto. Evite plantar em terra gelada ou encharcada.",
@@ -53082,7 +53150,7 @@
    ],
    "divisao": [
     {
-     "metodo": "Com a planta em repouso, levante uma coroa adulta; divida-a em partes com raízes e gomos vivos. Replante logo, sem colher rebentos no ano de instalação",
+     "metodo": "Com a planta em repouso, levante uma coroa adulta; divida-a em partes com raízes e gomos vivos. Replante logo, sem colher rebentos no ano de instalação Não divida a mesma coroa mais de uma vez em três anos",
      "meses": [
       2,
       3
@@ -53410,7 +53478,7 @@
        ]
       }
      ],
-     "nota": "Campo presente sem registo documental suficiente; não considerar validado ou não aplicável por ausência de fonte. Revisão v153: instruções de utilização e ressalvas por espécie; meses e dificuldade anteriores mantidos.",
+     "nota": "Campo presente sem registo documental suficiente; não considerar validado ou não aplicável por ausência de fonte. Revisão v153: instruções de utilização e ressalvas por espécie; meses e dificuldade anteriores mantidos; não divida a mesma coroa mais de uma vez em cada três anos.",
      "adaptacao_local": {
       "estado": "provisoria",
       "nota": "Sardoura: confirmação local pendente; não generalizar os parâmetros herdados."
@@ -68982,7 +69050,7 @@
    "exposicao": "Sol pleno.",
    "autoctone": false,
    "toxicidade": "Consuma apenas frutos bem maduros e de espécie identificada. Se toma varfarina, fale com o médico ou farmacêutico antes de consumir goji, incluindo chá ou sumo: há relatos de interação com hemorragia.",
-   "nota_variedade": "A semente pode dar plantas diferentes. Para conservar uma cultivar selecionada, use estacas ou rebentos enraizados de uma planta-mãe identificada.",
+   "nota_variedade": "Use material de uma planta-mãe sã e identificada.",
    "invasora": false,
    "notas": {
     "estacas": {
