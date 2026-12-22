@@ -1,0 +1,252 @@
+{
+  "versao": "v134",
+  "base": "d715914",
+  "cache": "agenda-v134",
+  "base_sha256": "39413be6043df59dadd696973d1c7e54069712f321930730b1be6d01da3c3f58",
+  "treat_sha256": "e1ab65bd29a836efb38308c93088f4ca623ec7d389eef9fad677efe478009ec2",
+  "alteracoes": [
+    {
+      "id": "folhado",
+      "metodo": "estacas",
+      "anterior": "Estacas semilenhosas no verão, segundo a RHS; não assumir outubro como adequado apenas por constar do calendário anterior. Escolher ramos parcialmente firmes.",
+      "nova": "Faça estacas semilenhosas no verão, com rebentos parcialmente firmes. A pega em setembro pode variar; não conte com outubro como época segura."
+    },
+    {
+      "id": "louro_cerejo",
+      "metodo": "estacas",
+      "anterior": "Estacas semilenhosas do fim do verão ao outono ou lenhosas do fim do outono ao inverno. Julho do calendário anterior não é confirmado pela RHS.",
+      "nova": "Faça estacas semilenhosas no fim do verão e outono, ou lenhosas do fim do outono ao inverno. Julho pode ser cedo para material semilenhoso."
+    },
+    {
+      "id": "sanguinho",
+      "metodo": "estacas",
+      "anterior": "A RHS indica estacas semilenhosas no início do verão; julho e agosto da ficha não estão validados por essa referência. Escolher rebentos parcialmente firmes.",
+      "nova": "Corte rebentos parcialmente firmes no início do verão. Em julho e agosto, confirme a maturação do ramo; a pega pode ser menos previsível."
+    },
+    {
+      "id": "hortensia",
+      "metodo": "alporquia",
+      "anterior": "Alporquia aérea não validada nesta ficha de Hydrangea macrophylla. Alternativa: estacas tenras no início do verão ou lenhosas no inverno.",
+      "nova": "A alporquia aérea nesta hortênsia tem resultado incerto. Para multiplicar a planta, prefira estacas tenras no início do verão ou lenhosas no inverno."
+    },
+    {
+      "id": "azereiro",
+      "metodo": "estacas",
+      "anterior": "A RHS indica estacas tenras no início do verão; há também referência a estacas semilenhosas com talão em julho/agosto. Setembro–outubro não validados.",
+      "nova": "Use estacas tenras no início do verão ou semilenhosas com talão em julho/agosto. Evite contar com setembro ou outubro sem condições de enraizamento controladas."
+    },
+    {
+      "id": "cerejeira_brava",
+      "metodo": "estacas",
+      "anterior": "Estacas tenras no início do verão, com calor de fundo; método difícil e menos habitual que a enxertia. A RHS não confirma julho como época específica.",
+      "nova": "Experimente estacas tenras no início do verão, com calor de fundo. É um método difícil; julho pode resultar pior se os rebentos já estiverem demasiado firmes."
+    },
+    {
+      "id": "ginkgo",
+      "metodo": "estacas",
+      "anterior": "Estacas semilenhosas de rebentos do ano, quando a base já está firme. A RHS confirma o método, mas não valida individualmente junho–agosto em Sardoura.",
+      "nova": "Use estacas semilenhosas de rebentos do ano, quando a base estiver firme. Entre junho e agosto, escolha pelo estado do ramo, não apenas pelo mês."
+    },
+    {
+      "id": "oliveira",
+      "metodo": "alporquia",
+      "anterior": "Há ensaios de alporquia aérea em oliveira, mas noutra região climática. Confirmar enraizamento antes de separar; meses e dificuldade locais por validar.",
+      "nova": "Pode tentar alporquia aérea, mantendo o substrato húmido e separando só depois de haver raízes. A resposta varia com o clima; abril–junho não garante sucesso."
+    },
+    {
+      "id": "romazeira",
+      "metodo": "alporquia",
+      "anterior": "A alporquia aérea é um método documentado para romãzeira. Escolher ramo saudável e separar apenas depois de formar raízes; a época local não está validada.",
+      "nova": "Pode fazer alporquia aérea num ramo saudável; mantenha o substrato húmido e separe só após formar raízes. Ajuste a época ao crescimento e ao calor."
+    },
+    {
+      "id": "aveleira",
+      "metodo": "alporquia",
+      "anterior": "Alporquia aérea em ramo ainda preso à aveleira, com substrato húmido acima do solo. A RHS confirma a técnica; escolher ramo vigoroso e separar apenas depois de formar raízes. Meses indicativos.",
+      "nova": "Pode fazer alporquia aérea num ramo vigoroso, com substrato húmido acima do solo. Separe apenas depois de formar raízes; ajuste a época à atividade da planta."
+    },
+    {
+      "id": "castanheiro",
+      "metodo": "alporquia",
+      "anterior": "Alporquia aérea sem validação específica para castanheiro. Para conservar Judia ou Longal, usar enxertia em porta-enxerto de compatibilidade comprovada; não confundir com mergulhia.",
+      "nova": "A alporquia aérea do castanheiro tem sucesso incerto. Para conservar Judia ou Longal, prefira enxertia em porta-enxerto de compatibilidade comprovada; não confunda com mergulhia."
+    },
+    {
+      "id": "cerejeira",
+      "metodo": "alporquia",
+      "anterior": "Alporquia aérea sem fonte específica para Prunus avium. Para conservar a variedade, preferir enxertia ou borbulhia em porta-enxerto compatível.",
+      "nova": "A alporquia aérea da cerejeira tem sucesso incerto. Para conservar a variedade, prefira enxertia ou borbulhia em porta-enxerto compatível."
+    },
+    {
+      "id": "damasqueiro",
+      "metodo": "alporquia",
+      "anterior": "Alporquia aérea sem fonte específica para Prunus armeniaca. Para conservar a cultivar, preferir borbulhia ou enxertia num porta-enxerto compatível.",
+      "nova": "A alporquia aérea do damasqueiro tem sucesso incerto. Para conservar a variedade, prefira borbulhia ou enxertia em porta-enxerto compatível."
+    },
+    {
+      "id": "nectarina",
+      "metodo": "alporquia",
+      "anterior": "Alporquia aérea sem fonte específica para nectarina. Para conservar a cultivar, usar borbulhia ou enxertia em porta-enxerto compatível.",
+      "nova": "A alporquia aérea da nectarina tem sucesso incerto. Para conservar a variedade, prefira borbulhia ou enxertia em porta-enxerto compatível."
+    },
+    {
+      "id": "pessegueiro",
+      "metodo": "alporquia",
+      "anterior": "Alporquia aérea sem fonte específica para pessegueiro. A propagação varietal faz-se preferencialmente por borbulhia/enxertia sobre porta-enxerto compatível.",
+      "nova": "A alporquia aérea do pessegueiro tem sucesso incerto. Para conservar a variedade, prefira borbulhia ou enxertia em porta-enxerto compatível."
+    },
+    {
+      "id": "medronheiro",
+      "metodo": "alporquia",
+      "anterior": "Alporquia aérea sem fonte específica para Arbutus unedo. Alternativas documentadas: sementeira ou estacas semilenhosas no fim do verão; não assumir facilidade de enraizamento.",
+      "nova": "A alporquia aérea do medronheiro tem sucesso incerto. Em alternativa, use sementes ou estacas semilenhosas no fim do verão; o enraizamento pode ser irregular."
+    },
+    {
+      "id": "kiwi",
+      "metodo": "alporquia",
+      "anterior": "Alporquia aérea sem fonte específica para Actinidia deliciosa. Alternativas: estacas tenras ou mergulhia de rebentos baixos; esta última não é alporquia aérea.",
+      "nova": "A alporquia aérea do kiwi tem sucesso incerto. Para multiplicar a planta, prefira estacas tenras ou mergulhia de rebentos baixos; não são a mesma técnica."
+    },
+    {
+      "id": "mirtilo",
+      "metodo": "alporquia",
+      "anterior": "Alporquia aérea sem fonte específica para Vaccinium corymbosum. Alternativa documentada: estacas de rebentos tenros no fim da primavera ou semilenhosos no início do verão.",
+      "nova": "A alporquia aérea do mirtilo tem sucesso incerto. Prefira estacas tenras no fim da primavera ou semilenhosas no início do verão."
+    },
+    {
+      "id": "uva_mesa",
+      "metodo": "alporquia",
+      "anterior": "Alporquia aérea sem validação específica para Vitis vinifera de mesa. Alternativa: estacas lenhosas; para plantar, preferir muda certificada enxertada em porta-enxerto adequado.",
+      "nova": "A alporquia aérea da uva de mesa tem sucesso incerto. Pode usar estacas lenhosas; para plantar, prefira videiras certificadas enxertadas em porta-enxerto adequado."
+    },
+    {
+      "id": "videira",
+      "metodo": "alporquia",
+      "anterior": "Alporquia aérea sem validação específica para Vitis vinifera. Alternativa: estacas lenhosas; para instalar vinha, preferir videiras certificadas enxertadas em porta-enxerto resistente à filoxera.",
+      "nova": "A alporquia aérea da videira tem sucesso incerto. Pode usar estacas lenhosas; para instalar vinha, prefira plantas certificadas enxertadas em porta-enxerto resistente à filoxera."
+    },
+    {
+      "id": "alecrim",
+      "metodo": "alporquia",
+      "anterior": "Alporquia aérea sem fonte específica; a RHS documenta mergulhia de ramos baixos na primavera ou outono e estacas para conservar a planta. Não confundir as técnicas.",
+      "nova": "A alporquia aérea do alecrim tem sucesso incerto. Prefira mergulhia de ramos baixos na primavera ou outono, ou estacas; a mergulhia não é alporquia aérea."
+    },
+    {
+      "id": "loureiro",
+      "metodo": "alporquia",
+      "anterior": "Alporquia aérea sem fonte específica para Laurus nobilis. Alternativa documentada: estacas semilenhosas, preferencialmente no fim do verão ou início do outono.",
+      "nova": "A alporquia aérea do loureiro tem sucesso incerto. Prefira estacas semilenhosas no fim do verão ou início do outono."
+    },
+    {
+      "id": "amieiro",
+      "metodo": "alporquia",
+      "anterior": "Alporquia aérea sem fonte específica para Alnus glutinosa. Alternativa documentada: sementeira ou estacas lenhosas; não extrapolar a época da estacaria para a alporquia aérea.",
+      "nova": "A alporquia aérea do amieiro tem sucesso incerto. Prefira sementeira ou estacas lenhosas; não use os meses da estacaria para decidir a alporquia."
+    },
+    {
+      "id": "azereiro",
+      "metodo": "alporquia",
+      "anterior": "Alporquia aérea sem fonte específica para Prunus lusitanica. Alternativa documentada: estacas tenras no início do verão; os meses da alporquia aérea continuam por validar.",
+      "nova": "A alporquia aérea do azereiro tem sucesso incerto. Prefira estacas tenras no início do verão; os meses da estacaria não servem para prever a alporquia."
+    },
+    {
+      "id": "azevinho",
+      "metodo": "alporquia",
+      "anterior": "Alporquia aérea sem fonte específica para Ilex aquifolium. A RHS documenta estacas semilenhosas no fim do verão ou estacas lenhosas com calor de fundo.",
+      "nova": "A alporquia aérea do azevinho tem sucesso incerto. Experimente estacas semilenhosas no fim do verão ou lenhosas com calor de fundo."
+    },
+    {
+      "id": "cerejeira_brava",
+      "metodo": "alporquia",
+      "anterior": "Alporquia aérea sem fonte específica para Prunus avium silvestre. A RHS documenta enxertia/borbulhia e, com cuidados, estacas tenras no início do verão.",
+      "nova": "A alporquia aérea da cerejeira-brava tem sucesso incerto. Prefira enxertia ou borbulhia; estacas tenras no início do verão são outra opção, mas difícil."
+    },
+    {
+      "id": "freixo",
+      "metodo": "alporquia",
+      "anterior": "Alporquia aérea sem fonte específica para Fraxinus angustifolia. Alternativa documentada: sementeira ou enxertia; confirmar o material e não aplicar protocolos de outra espécie de freixo.",
+      "nova": "A alporquia aérea do freixo-de-folha-estreita tem sucesso incerto. Prefira sementeira ou enxertia; confirme a espécie antes de escolher o método."
+    },
+    {
+      "id": "ginkgo",
+      "metodo": "alporquia",
+      "anterior": "Alporquia aérea sem fonte específica para Ginkgo biloba. A RHS documenta sementeira ou estacas semilenhosas; para cultivares, confirmar propagação vegetativa.",
+      "nova": "A alporquia aérea do ginkgo tem sucesso incerto. Pode multiplicar por semente ou estacas semilenhosas; para uma cultivar, prefira propagação vegetativa."
+    },
+    {
+      "id": "platano",
+      "metodo": "alporquia",
+      "anterior": "Alporquia aérea sem fonte específica para Platanus × hispanica. Alternativa documentada: estacas lenhosas de inverno ou rebentos de raiz na época adequada.",
+      "nova": "A alporquia aérea deste plátano tem sucesso incerto. Prefira estacas lenhosas de inverno ou rebentos de raiz na época adequada."
+    },
+    {
+      "id": "salgueiro_cinzento",
+      "metodo": "alporquia",
+      "anterior": "Alporquia aérea sem fonte específica para Salix atrocinerea (não confundir com Salix cinerea). Alternativas documentadas: estacas lenhosas ou mergulhia; esta última não é alporquia aérea.",
+      "nova": "A alporquia aérea de Salix atrocinerea tem sucesso incerto. Prefira estacas lenhosas ou mergulhia comum; não confunda com Salix cinerea."
+    },
+    {
+      "id": "sanguinho",
+      "metodo": "alporquia",
+      "anterior": "Alporquia aérea sem fonte específica para Frangula alnus. Alternativa: sementeira com cuidados de dormência já descritos na ficha; época de alporquia não validada.",
+      "nova": "A alporquia aérea do sanguinho-de-água tem sucesso incerto. Prefira sementeira, preparando as sementes para a dormência; a época de sementeira não determina a da alporquia."
+    },
+    {
+      "id": "aucuba",
+      "metodo": "alporquia",
+      "anterior": "Alporquia aérea sem fonte específica. A RHS recomenda estacas semilenhosas ou mergulhia de ramos junto ao solo; esta última não comprova alporquia aérea.",
+      "nova": "A alporquia aérea da aucuba tem sucesso incerto. Prefira estacas semilenhosas ou mergulhia de ramos junto ao solo; esta última é outra técnica."
+    },
+    {
+      "id": "azalea",
+      "metodo": "alporquia",
+      "anterior": "Alporquia aérea não comprovada para toda a ficha Rhododendron spp. A RHS documenta mergulhia simples em azáleas; confirmar táxon e técnica antes de executar.",
+      "nova": "A alporquia aérea pode não funcionar da mesma forma em todas as azáleas. Prefira mergulhia simples de ramos baixos e confirme a espécie antes de escolher o método."
+    },
+    {
+      "id": "budleia",
+      "metodo": "alporquia",
+      "anterior": "Alporquia aérea sem fonte específica para Buddleja davidii. Em alternativa, a RHS documenta estacas; a propagação por estacas lenhosas é uma opção.",
+      "nova": "A alporquia aérea da budleia tem sucesso incerto. Prefira estacas; as estacas lenhosas são uma opção de propagação."
+    },
+    {
+      "id": "buxo",
+      "metodo": "alporquia",
+      "anterior": "Alporquia aérea sem fonte específica para Buxus sempervirens. Preferir estacas semilenhosas, técnica documentada pela RHS para buxos.",
+      "nova": "A alporquia aérea do buxo tem sucesso incerto. Prefira estacas semilenhosas, usando rebentos saudáveis e substrato drenante."
+    },
+    {
+      "id": "folhado",
+      "metodo": "alporquia",
+      "anterior": "Alporquia aérea sem fonte específica para Viburnum tinus. A RHS documenta estacas semilenhosas no verão como alternativa de propagação.",
+      "nova": "A alporquia aérea do folhado tem sucesso incerto. Prefira estacas semilenhosas no verão."
+    },
+    {
+      "id": "hortensia_carvalho",
+      "metodo": "alporquia",
+      "anterior": "Alporquia aérea sem fonte específica para Hydrangea quercifolia. A RHS recomenda estacas tenras; a mergulhia de hortênsias trepadeiras não valida esta técnica.",
+      "nova": "A alporquia aérea da hortênsia-de-folha-de-carvalho tem sucesso incerto. Prefira estacas tenras; a mergulhia de hortênsias trepadeiras não prova que resulte aqui."
+    },
+    {
+      "id": "louro_cerejo",
+      "metodo": "alporquia",
+      "anterior": "Alporquia aérea sem fonte específica para Prunus laurocerasus. A RHS documenta estacas semilenhosas no fim do verão ou lenhosas no inverno.",
+      "nova": "A alporquia aérea do louro-cerejo tem sucesso incerto. Prefira estacas semilenhosas no fim do verão ou lenhosas no inverno."
+    },
+    {
+      "id": "pitosporo",
+      "metodo": "alporquia",
+      "anterior": "Alporquia aérea sem fonte específica para Pittosporum tobira. A RHS indica sementeira ou estacas semilenhosas; mergulhia simples do género não valida alporquia aérea.",
+      "nova": "A alporquia aérea do pitósporo tem sucesso incerto. Prefira sementeira ou estacas semilenhosas; mergulhia simples e alporquia aérea são diferentes."
+    },
+    {
+      "id": "roseira",
+      "metodo": "alporquia",
+      "anterior": "Alporquia aérea sem validação específica para a roseira indicada. Alternativa: estacas tenras ou lenhosas; uma planta de estaca não conserva os efeitos de eventual porta-enxerto.",
+      "nova": "A alporquia aérea da roseira tem sucesso incerto. Prefira estacas tenras ou lenhosas; uma planta de estaca não conserva os efeitos de eventual porta-enxerto."
+    }
+  ],
+  "meses_alterados": [],
+  "estados_alterados": [],
+  "output_sha256": "4862097e7c8db8bc92070d6b5986102b7380bebdbf09f6539c9708e5bf8dc839"
+}
