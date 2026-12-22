@@ -9,7 +9,9 @@ assert.equal(m.base,'f4a67df');assert.equal(sha(base),m.base_plant_sha256);
 const output=make(base);assert.equal(sha(output),m.output_plant_sha256);
 if(process.argv.includes('--aplicar')){assert.equal(got,m.base_plant_sha256);fs.writeFileSync('plantas.json',output);}
 if(process.argv.includes('--verificar'))assert.equal(got,m.output_plant_sha256);
-const cache=got===m.base_plant_sha256||got===m.output_plant_sha256?fs.readFileSync('sw.js','utf8'):(process.env.AGENDA_V148_SW?fs.readFileSync(process.env.AGENDA_V148_SW,'utf8'):show(cp.execFileSync('git',['log','--all','--format=%H','--','sw.js'],{encoding:'utf8',maxBuffer:10000000}).trim().split('\n').find(c=>/agenda-v148/.test(show(c,'sw.js'))),'sw.js'));
+const liveSW=fs.readFileSync('sw.js','utf8');
+const cache=/const C=["']agenda-v148["']/.test(liveSW)?liveSW:(process.env.AGENDA_V148_SW?fs.readFileSync(process.env.AGENDA_V148_SW,'utf8'):show('465d916','sw.js'));
+if(got!==m.base_plant_sha256&&got!==m.output_plant_sha256)assert.equal(sha(show('465d916','plantas.json')),m.output_plant_sha256,'OUTPUT v148 do commit 465d916 diverge');
 assert(/const C=["']agenda-v148["']/.test(cache));
 const prev=JSON.parse(base),next=JSON.parse(output),mold=new Map(prev.plantas.map(p=>[p.id,p]));
 const edited=new Set(m.alteracoes.map(a=>a.id));assert.equal(edited.size,52);
