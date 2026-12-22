@@ -9,6 +9,7 @@ assert.equal(sha(base),m.base_treat_sha256,'BASE da v143 incorreta');assert.equa
 const expected=make(base);assert.equal(sha(expected),m.output_treat_sha256);
 if(process.argv.includes('--aplicar')){assert.equal(got,m.base_treat_sha256,'A v143 já foi aplicada');fs.writeFileSync('tratamentos.json',expected);}
 if(process.argv.includes('--verificar'))assert.equal(got,m.output_treat_sha256,'O ficheiro atual não corresponde à v143');
+if(got!==m.base_treat_sha256&&got!==m.output_treat_sha256)assert.equal(sha(show('5989d30','tratamentos.json')),m.output_treat_sha256,'OUTPUT v143 publicado diferente');
 const before=JSON.parse(base),after=JSON.parse(expected);assert.equal(after.tratamentos.length,58);
 const count=db=>db.tratamentos.reduce((n,g)=>n+g.intervencoes.length,0);assert.equal(count(before),146);assert.equal(count(after),166);
 const p=m.correcao_pinheiro;
@@ -79,7 +80,7 @@ for(const g of after.tratamentos){
 }
 for(const g of Object.keys(aliases))assert(!remaining.some(x=>x.grupo===g),`Grupo abrangido com problema oculto: ${g} ${JSON.stringify(remaining.filter(x=>x.grupo===g))}`);
 assert.equal(sha(fs.readFileSync('plantas.json','utf8')),m.plant_sha256);
-const sw=got===m.base_treat_sha256||got===m.output_treat_sha256?fs.readFileSync('sw.js','utf8'):show(process.env.AGENDA_V143_PUBLISHED_COMMIT||'HEAD','sw.js');
+const sw=got===m.base_treat_sha256||got===m.output_treat_sha256?fs.readFileSync('sw.js','utf8'):show('5989d30','sw.js');
 assert(/const C=["']agenda-v143["']/.test(sw),'Cache v143 incorreta');
 console.log('Teste v143 OK — 20 novas intervenções; 11 grupos corrigidos; 146 anteriores preservadas salvo 1 texto do pinheiro.');
 console.log('Auditoria global de 58 grupos: '+remaining.length+' meses-grupo com possíveis lacunas (inclui candidatos lexicais):');
