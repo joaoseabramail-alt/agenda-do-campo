@@ -1007,7 +1007,7 @@
       6
      ],
      "tipo": "monitorizacao",
-     "texto": "Da floração ao verão, veja semanalmente flores e pontas secas (moniliose) e folhas com pequenas manchas que caem deixando furos (crivado). Reforce após chuva. Retire frutos mumificados e ramos afetados em tempo seco.",
+     "texto": "Da floração ao verão, procure flores e rebentos secos (moniliose) e manchas nas folhas que deixam furos (crivado), sobretudo após chuva. Retire frutos mumificados e ramos infetados em tempo seco.",
      "revisao": {
       "estado": "parcial",
       "data_revisao": "2026-12-22",
@@ -1022,9 +1022,9 @@
       },
       "fontes": [
        {
-        "titulo": "CCDR-Norte / INIAV — orientação fitossanitária",
-        "url": "https://agricultura.ccdr-n.pt/divulgacao/component-phocadownload-categories/73-avisos-agricolas/154-terra-quente/159-2026?download=877%3Acircular-3-26-eatq-1-pdf",
-        "seccao": "Circular 03/2026: moniliose e crivado da amendoeira",
+        "titulo": "CCDR-Norte — Estação de Avisos da Terra Quente, Circular 03/2026, 20 de abril",
+        "url": "https://agricultura.ccdr-n.pt/divulgacao/component-phocadownload-categories/73-avisos-agricolas/154-terra-quente/159-2026?download=877:circular-3-26-eatq-1-pdf",
+        "seccao": "pp. 4–5: moniliose, crivado e remoção de frutos mumificados e ramos infetados",
         "consultado": "2026-12-22",
         "sustenta": [
          "texto",
@@ -1036,7 +1036,7 @@
        "estado": "provisoria",
        "nota": "Meses herdados de vigiar; a intensidade de observação depende da cultura, meteorologia e condições de Sardoura."
       },
-      "nota": "Monitorização sem produtos; texto e sinais sustentados nas fontes. Meses selecionados exclusivamente dentro de vigiar, por não existir monitorização explícita nesses meses."
+      "nota": "Auditoria v139: Circular de Mirandela documenta moniliose, crivado e a higiene do pomar; não determina periodicidade semanal fixa. As épocas e a frequência dependem da fenologia e das condições locais; vigiar e meses da intervenção preservados."
      }
     }
    ],
@@ -2115,7 +2115,7 @@
       12
      ],
      "tipo": "monitorizacao",
-     "texto": "Mensalmente e após chuvas fortes, veja colo, tronco e ramos: feridas de cancro, exsudados, secura da copa e sinais de encharcamento. Na rebentação, procure galhas nos rebentos. Melhore a drenagem; não corte galhas por rotina.",
+     "texto": "Em qualquer estação, veja tronco, ramos e vigor da copa: feridas suspeitas de cancro e secura progressiva. Em solo húmido, vigie sinais de declínio ligados à tinta. Só na rebentação procure galhas nos gomos e rebentos; evite encharcamento.",
      "revisao": {
       "estado": "parcial",
       "data_revisao": "2026-12-22",
@@ -2130,22 +2130,13 @@
       },
       "fontes": [
        {
-        "titulo": "CCDR-Norte / INIAV — orientação fitossanitária",
-        "url": "https://projects.iniav.pt/NewCastRootstocks/images/Manual_INIAV_web.pdf",
-        "seccao": "pp. 13 ss.: tinta, cancro e vespa-das-galhas",
+        "titulo": "INIAV / COTR — Manual de Boas Práticas de Fruticultura, 6.º fascículo: castanheiro",
+        "url": "https://www.iniav.pt/images/Noticias/manual_de_fruticultura_castanheiro.pdf",
+        "seccao": "pp. 6–7 (PDF), «Principais pragas e doenças e medidas de proteção»: tinta, cancro, vespa-das-galhas",
         "consultado": "2026-12-22",
         "sustenta": [
          "texto",
          "tecnica"
-        ]
-       },
-       {
-        "titulo": "Fonte complementar de identificação e prevenção",
-        "url": "https://agricultura.ccdr-n.pt/avisos-agricolas/entre-douro-e-minho?start=36",
-        "seccao": "Sinais, fatores de risco e medidas culturais",
-        "consultado": "2026-12-22",
-        "sustenta": [
-         "texto"
         ]
        }
       ],
@@ -2153,7 +2144,7 @@
        "estado": "provisoria",
        "nota": "Meses herdados de vigiar; a intensidade de observação depende da cultura, meteorologia e condições de Sardoura."
       },
-      "nota": "Monitorização sem produtos; texto e sinais sustentados nas fontes. Meses selecionados exclusivamente dentro de vigiar, por não existir monitorização explícita nesses meses."
+      "nota": "Auditoria v139: Manual INIAV documenta as três ameaças; galhas só se procuraram como sintoma fenológico na rebentação. Sem recomendação de corte de galhas. As épocas e a frequência dependem da fenologia e das condições locais; vigiar e meses da intervenção preservados."
      }
     }
    ],
@@ -2534,7 +2525,7 @@
       9
      ],
      "tipo": "monitorizacao",
-     "texto": "Uma vez por semana na época de crescimento, observe ramos, axilas e face inferior das folhas: cochonilhas, melada e fumagina; verifique frutos moles e colo húmido. Pode remover manualmente pequenos focos e melhorar arejamento e drenagem.",
+     "texto": "Durante o crescimento, veja axilas, ramos e face inferior das folhas: cochonilhas, melada pegajosa e fumagina. Em focos pequenos, remova as cochonilhas manualmente e favoreça os auxiliares.",
      "revisao": {
       "estado": "parcial",
       "data_revisao": "2026-12-22",
@@ -2549,9 +2540,9 @@
       },
       "fontes": [
        {
-        "titulo": "RHS / University of Minnesota Extension — guia técnico",
+        "titulo": "RHS — Scale insects",
         "url": "https://www.rhs.org.uk/biodiversity/scale-insects",
-        "seccao": "Cochonilhas em ramos e folhas, melada e fumagina",
+        "seccao": "Symptoms; Management: cochonilhas, melada e fumagina",
         "consultado": "2026-12-22",
         "sustenta": [
          "texto",
@@ -2559,12 +2550,13 @@
         ]
        },
        {
-        "titulo": "Fonte complementar de identificação e prevenção",
+        "titulo": "RHS — Ficus carica (F), fig",
         "url": "https://www.rhs.org.uk/plants/7199/ficus-carica-f/details",
-        "seccao": "Sinais, fatores de risco e medidas culturais",
+        "seccao": "Pests; Diseases: suscetibilidade a cochonilhas",
         "consultado": "2026-12-22",
         "sustenta": [
-         "texto"
+         "texto",
+         "tecnica"
         ]
        }
       ],
@@ -2572,7 +2564,7 @@
        "estado": "provisoria",
        "nota": "Meses herdados de vigiar; a intensidade de observação depende da cultura, meteorologia e condições de Sardoura."
       },
-      "nota": "Monitorização sem produtos; texto e sinais sustentados nas fontes. Meses selecionados exclusivamente dentro de vigiar, por não existir monitorização explícita nesses meses."
+      "nota": "Auditoria v139: Retirados sinais de podridão de fruto e colo: as fontes citadas não os documentam para esta monitorização. As épocas e a frequência dependem da fenologia e das condições locais; vigiar e meses da intervenção preservados."
      }
     }
    ],
@@ -3081,7 +3073,7 @@
       10
      ],
      "tipo": "monitorizacao",
-     "texto": "Semanalmente na época de crescimento, observe folhas novas (clorose entre nervuras), colo, raízes e murchidão. Após chuva forte, verifique poças e drenagem. Meça o pH do solo e da água antes de corrigir; evite encharcamento.",
+     "texto": "Na época de crescimento, observe as folhas novas e o vigor: amarelecimento entre nervuras pede verificação do pH. Após chuva forte, veja se há água acumulada. Se murchar ou secar sem falta de água, inspecione então colo e raízes; melhore a drenagem.",
      "revisao": {
       "estado": "parcial",
       "data_revisao": "2026-12-22",
@@ -3096,9 +3088,9 @@
       },
       "fontes": [
        {
-        "titulo": "CCDR-Norte / INIAV — orientação fitossanitária",
-        "url": "https://agricultura.ccdr-n.pt/divulgacao/centro-de-documentacao/2-estacao-de-avisos-agricolas-do-entre-douro-e-minho/186-circular-n-2-2023",
-        "seccao": "Pequenos frutos: podridão do colo em mirtilo",
+        "titulo": "Oregon State University Extension — Growing blueberries in your home garden (EC 1304)",
+        "url": "https://extension.oregonstate.edu/catalog/ec-1304-growing-blueberries-your-home-garden",
+        "seccao": "Drainage; Root rot; soil pH: saturação do solo e raízes",
         "consultado": "2026-12-22",
         "sustenta": [
          "texto",
@@ -3106,12 +3098,13 @@
         ]
        },
        {
-        "titulo": "Fonte complementar de identificação e prevenção",
-        "url": "https://blog-fruit-vegetable-ipm.extension.umn.edu/2026/08/fruit-update-august-20-2026.html",
-        "seccao": "Sinais, fatores de risco e medidas culturais",
+        "titulo": "RHS — How to Grow Blueberries",
+        "url": "https://www.rhs.org.uk/fruit/blueberries/grow-your-own",
+        "seccao": "Getting Started; Plant Care: pH 4,5–5,5 e drenagem",
         "consultado": "2026-12-22",
         "sustenta": [
-         "texto"
+         "texto",
+         "tecnica"
         ]
        }
       ],
@@ -3119,7 +3112,7 @@
        "estado": "provisoria",
        "nota": "Meses herdados de vigiar; a intensidade de observação depende da cultura, meteorologia e condições de Sardoura."
       },
-      "nota": "Monitorização sem produtos; texto e sinais sustentados nas fontes. Meses selecionados exclusivamente dentro de vigiar, por não existir monitorização explícita nesses meses."
+      "nota": "Auditoria v139: Raízes só se examinam perante sintomas; a fonte OSU documenta clorose/pH e Phytophthora associada ao encharcamento. As épocas e a frequência dependem da fenologia e das condições locais; vigiar e meses da intervenção preservados."
      }
     }
    ],
@@ -3222,7 +3215,7 @@
       10
      ],
      "tipo": "monitorizacao",
-     "texto": "Durante floração e maturação, observe 2 vezes por semana flores, frutos e folhas: flores castanhas, bolor cinzento e manchas de oídio. Reforce após chuva. Retire frutos podres e folhas mortas; mantenha os frutos afastados do solo.",
+     "texto": "Na floração e maturação, redobre a vigilância após tempo húmido: flores castanhas e frutos com bolor cinzento podem indicar Botrytis. Retire frutos infetados, evite molhar as folhas e mantenha arejamento.",
      "revisao": {
       "estado": "parcial",
       "data_revisao": "2026-12-22",
@@ -3237,9 +3230,9 @@
       },
       "fontes": [
        {
-        "titulo": "RHS / University of Minnesota Extension — guia técnico",
+        "titulo": "University of Minnesota Extension — Growing strawberries in the home garden",
         "url": "https://extension.umn.edu/garden-and-home/yard-and-garden/gardening-in-minnesota/growing-strawberries-in-the-home-garden",
-        "seccao": "Botrytis em flor e fruto de morango; arejamento e remoção",
+        "seccao": "Gray mold, leaf blight, leaf scorch and leaf spot > Gray mold > Management; Harvest recommendations",
         "consultado": "2026-12-22",
         "sustenta": [
          "texto",
@@ -3251,7 +3244,7 @@
        "estado": "provisoria",
        "nota": "Meses herdados de vigiar; a intensidade de observação depende da cultura, meteorologia e condições de Sardoura."
       },
-      "nota": "Monitorização sem produtos; texto e sinais sustentados nas fontes. Meses selecionados exclusivamente dentro de vigiar, por não existir monitorização explícita nesses meses."
+      "nota": "Auditoria v139: Retirado o oídio sem fonte específica nesta intervenção; a fonte valida Botrytis e as medidas culturais. As épocas e a frequência dependem da fenologia e das condições locais; vigiar e meses da intervenção preservados."
      }
     }
    ],
@@ -3706,7 +3699,7 @@
       8
      ],
      "tipo": "monitorizacao",
-     "texto": "Desde a emergência, veja 2 vezes por semana as faces das folhas: manchas húmidas/escuras de míldio, ovos amarelos e larvas de escaravelho. Reforce após chuva e nevoeiro. Retire manualmente ovos e larvas em focos pequenos.",
+     "texto": "Desde a emergência, observe folhas após chuva ou nevoeiro: manchas compatíveis com míldio e ovos, larvas ou adultos de escaravelho. Inspecione focos e remova manualmente ovos e larvas quando forem poucos.",
      "revisao": {
       "estado": "parcial",
       "data_revisao": "2026-12-22",
@@ -3721,9 +3714,9 @@
       },
       "fontes": [
        {
-        "titulo": "CCDR-Norte / INIAV — orientação fitossanitária",
-        "url": "https://agricultura.ccdr-n.pt/component/phocadownload/category/73-avisos-agricolas?download=646%3Acircular-10-06junho2023",
-        "seccao": "p. 8: míldio e escaravelho-da-batateira",
+        "titulo": "CCDR-Norte / Estação de Avisos de Entre Douro e Minho — Circular n.º 10/2023, 5 de junho",
+        "url": "https://agricultura.ccdr-n.pt/component/phocadownload/category/73-avisos-agricolas?download=646:circular-10-06junho2023",
+        "seccao": "pp. 8–9: BATATEIRA — MÍLDIO e ESCARAVELHO-DA-BATATEIRA",
         "consultado": "2026-12-22",
         "sustenta": [
          "texto",
@@ -3735,7 +3728,7 @@
        "estado": "provisoria",
        "nota": "Meses herdados de vigiar; a intensidade de observação depende da cultura, meteorologia e condições de Sardoura."
       },
-      "nota": "Monitorização sem produtos; texto e sinais sustentados nas fontes. Meses selecionados exclusivamente dentro de vigiar, por não existir monitorização explícita nesses meses."
+      "nota": "Auditoria v139: O aviso local inclui ambos os problemas; não foi possível atribuir da fonte a frequência fixa de duas vezes por semana nem a cor dos ovos. As épocas e a frequência dependem da fenologia e das condições locais; vigiar e meses da intervenção preservados."
      }
     }
    ],
@@ -3976,7 +3969,7 @@
       10
      ],
      "tipo": "monitorizacao",
-     "texto": "Semanalmente, e mais vezes com calor e humidade, examine as duas faces das folhas velhas: pó branco de oídio e manchas angulares de míldio. Retire folhas muito afetadas sem ferir os caules e mantenha boa circulação de ar.",
+     "texto": "Durante o crescimento, observe as duas faces das folhas, sobretudo com humidade: pó branco de oídio ou manchas angulares de míldio. Preserve o arejamento e evite molhar a folhagem.",
      "revisao": {
       "estado": "parcial",
       "data_revisao": "2026-12-22",
@@ -3991,9 +3984,9 @@
       },
       "fontes": [
        {
-        "titulo": "RHS / University of Minnesota Extension — guia técnico",
+        "titulo": "University of Minnesota Extension — Powdery mildew of cucurbits",
         "url": "https://extension.umn.edu/agriculture/specialty-crops/vegetable-farming/disease-management/powdery-mildew-of-cucurbits",
-        "seccao": "Sintomas nas folhas de abóbora e curgete",
+        "seccao": "How to tell powdery mildew from other cucurbit issues; Managing powdery mildew in the home garden",
         "consultado": "2026-12-22",
         "sustenta": [
          "texto",
@@ -4001,12 +3994,13 @@
         ]
        },
        {
-        "titulo": "Fonte complementar de identificação e prevenção",
+        "titulo": "University of Minnesota Extension — Downy mildew of cucumber, melon and squash",
         "url": "https://extension.umn.edu/agriculture/specialty-crops/vegetable-farming/disease-management/downy-mildew-of-cucurbits",
-        "seccao": "Sinais, fatores de risco e medidas culturais",
+        "seccao": "How to tell downy mildew from other cucurbit issues; How to manage downy mildew in the home garden",
         "consultado": "2026-12-22",
         "sustenta": [
-         "texto"
+         "texto",
+         "tecnica"
         ]
        }
       ],
@@ -4014,7 +4008,7 @@
        "estado": "provisoria",
        "nota": "Meses herdados de vigiar; a intensidade de observação depende da cultura, meteorologia e condições de Sardoura."
       },
-      "nota": "Monitorização sem produtos; texto e sinais sustentados nas fontes. Meses selecionados exclusivamente dentro de vigiar, por não existir monitorização explícita nesses meses."
+      "nota": "Auditoria v139: Não se atribui a todos os meses a mesma pressão de doença; retirou-se a instrução de desfolha sem suporte direto suficiente. As épocas e a frequência dependem da fenologia e das condições locais; vigiar e meses da intervenção preservados."
      }
     }
    ],
@@ -4153,7 +4147,7 @@
       9
      ],
      "tipo": "monitorizacao",
-     "texto": "A cada semana, sobretudo após noites húmidas, veja a face inferior e superior das folhas e rebentos: manchas angulares de míldio, pó branco de oídio e pontilhado de ácaros. Melhore o arejamento e evite molhar a folhagem.",
+     "texto": "Depois de noites húmidas, examine as duas faces das folhas: manchas angulares de míldio e pó branco de oídio. Facilite a circulação de ar e evite rega sobre a folhagem.",
      "revisao": {
       "estado": "parcial",
       "data_revisao": "2026-12-22",
@@ -4168,9 +4162,9 @@
       },
       "fontes": [
        {
-        "titulo": "RHS / University of Minnesota Extension — guia técnico",
+        "titulo": "University of Minnesota Extension — Downy mildew of cucumber, melon and squash",
         "url": "https://extension.umn.edu/agriculture/specialty-crops/vegetable-farming/disease-management/downy-mildew-of-cucurbits",
-        "seccao": "Míldio em pepino e melão: folhas e condições de humidade",
+        "seccao": "How to tell downy mildew from other cucurbit issues; How to manage downy mildew in the home garden",
         "consultado": "2026-12-22",
         "sustenta": [
          "texto",
@@ -4178,12 +4172,13 @@
         ]
        },
        {
-        "titulo": "Fonte complementar de identificação e prevenção",
+        "titulo": "University of Minnesota Extension — Powdery mildew of cucurbits",
         "url": "https://extension.umn.edu/agriculture/specialty-crops/vegetable-farming/disease-management/powdery-mildew-of-cucurbits",
-        "seccao": "Sinais, fatores de risco e medidas culturais",
+        "seccao": "How to tell powdery mildew from other cucurbit issues; Managing powdery mildew in the home garden",
         "consultado": "2026-12-22",
         "sustenta": [
-         "texto"
+         "texto",
+         "tecnica"
         ]
        }
       ],
@@ -4191,7 +4186,7 @@
        "estado": "provisoria",
        "nota": "Meses herdados de vigiar; a intensidade de observação depende da cultura, meteorologia e condições de Sardoura."
       },
-      "nota": "Monitorização sem produtos; texto e sinais sustentados nas fontes. Meses selecionados exclusivamente dentro de vigiar, por não existir monitorização explícita nesses meses."
+      "nota": "Auditoria v139: Retirada referência a ácaros, não sustentada pelas duas fontes citadas; condições extrapoladas ao grupo apenas quanto a oídio e míldio. As épocas e a frequência dependem da fenologia e das condições locais; vigiar e meses da intervenção preservados."
      }
     }
    ],
@@ -4477,7 +4472,7 @@
       7
      ],
      "tipo": "monitorizacao",
-     "texto": "Após chuva, orvalho ou rega, observe semanalmente as folhas: pústulas alaranjadas de ferrugem e manchas pálidas/cinzento-violeta de míldio. Afaste folhagem apertada, evite molhar as folhas e retire restos afetados.",
+     "texto": "Depois de chuva, orvalho ou rega, observe folhas: pústulas alaranjadas de ferrugem ou amarelecimento com bolor branco a violeta de míldio. Evite molhar a folhagem e retire restos afetados.",
      "revisao": {
       "estado": "parcial",
       "data_revisao": "2026-12-22",
@@ -4492,9 +4487,9 @@
       },
       "fontes": [
        {
-        "titulo": "RHS / University of Minnesota Extension — guia técnico",
+        "titulo": "RHS — Onion downy mildew",
         "url": "https://www.rhs.org.uk/disease/onion-downy-mildew",
-        "seccao": "Míldio de cebola e alho: sintomas foliares e prevenção",
+        "seccao": "Symptoms; Control: amarelecimento, bolor branco a púrpura e gestão de humidade",
         "consultado": "2026-12-22",
         "sustenta": [
          "texto",
@@ -4502,12 +4497,13 @@
         ]
        },
        {
-        "titulo": "Fonte complementar de identificação e prevenção",
-        "url": "https://www.rhs.org.uk/disease/downy-mildews",
-        "seccao": "Sinais, fatores de risco e medidas culturais",
+        "titulo": "RHS — Leek rust",
+        "url": "https://www.rhs.org.uk/disease/leek-rust",
+        "seccao": "Symptoms; Control: pústulas alaranjadas em alho, alho-francês e cebola",
         "consultado": "2026-12-22",
         "sustenta": [
-         "texto"
+         "texto",
+         "tecnica"
         ]
        }
       ],
@@ -4515,7 +4511,7 @@
        "estado": "provisoria",
        "nota": "Meses herdados de vigiar; a intensidade de observação depende da cultura, meteorologia e condições de Sardoura."
       },
-      "nota": "Monitorização sem produtos; texto e sinais sustentados nas fontes. Meses selecionados exclusivamente dentro de vigiar, por não existir monitorização explícita nesses meses."
+      "nota": "Auditoria v139: Duas fontes específicas para míldio da cebola e ferrugem do alho-francês e alho. As épocas e a frequência dependem da fenologia e das condições locais; vigiar e meses da intervenção preservados."
      }
     }
    ],
@@ -4679,7 +4675,7 @@
       12
      ],
      "tipo": "monitorizacao",
-     "texto": "Com tempo húmido, observe 2 vezes por semana a base e o verso das folhas: lesmas, furos e manchas amarelas com bolor por baixo. Remova abrigos e folhas muito doentes; mantenha espaçamento e regue de manhã.",
+     "texto": "Em tempo húmido, observe a base e o verso das folhas: furos de lesmas; na alface, manchas amarelas com bolor branco por baixo podem indicar míldio. Reduza abrigos de lesmas e evite molhar as folhas ao regar.",
      "revisao": {
       "estado": "parcial",
       "data_revisao": "2026-12-22",
@@ -4694,9 +4690,9 @@
       },
       "fontes": [
        {
-        "titulo": "RHS / University of Minnesota Extension — guia técnico",
+        "titulo": "RHS — Lettuce downy mildew",
         "url": "https://www.rhs.org.uk/disease/lettuce-downy-mildew",
-        "seccao": "Míldio da alface: manchas e esporulação na página inferior",
+        "seccao": "Symptoms; Control: manchas amarelas e esporulação branca no verso da alface",
         "consultado": "2026-12-22",
         "sustenta": [
          "texto",
@@ -4704,12 +4700,13 @@
         ]
        },
        {
-        "titulo": "Fonte complementar de identificação e prevenção",
-        "url": "https://www.rhs.org.uk/vegetables/spinach/grow-your-own",
-        "seccao": "Sinais, fatores de risco e medidas culturais",
+        "titulo": "RHS — Slugs and snails",
+        "url": "https://www.rhs.org.uk/biodiversity/slugs-and-snails",
+        "seccao": "Why are slugs and snails a problem?; Frequently asked questions about managing slugs and snails",
         "consultado": "2026-12-22",
         "sustenta": [
-         "texto"
+         "texto",
+         "tecnica"
         ]
        }
       ],
@@ -4717,7 +4714,7 @@
        "estado": "provisoria",
        "nota": "Meses herdados de vigiar; a intensidade de observação depende da cultura, meteorologia e condições de Sardoura."
       },
-      "nota": "Monitorização sem produtos; texto e sinais sustentados nas fontes. Meses selecionados exclusivamente dentro de vigiar, por não existir monitorização explícita nesses meses."
+      "nota": "Auditoria v139: O míldio documentado pela RHS é da alface; não se extrapolam esses sintomas a acelga e espinafre. As épocas e a frequência dependem da fenologia e das condições locais; vigiar e meses da intervenção preservados."
      }
     }
    ],
@@ -4820,7 +4817,7 @@
       9
      ],
      "tipo": "monitorizacao",
-     "texto": "Uma a duas vezes por semana, observe pontas, botões e verso das folhas: afídeos agrupados e pústulas castanhas de ferrugem. Inspecione após tempo ameno. Esmague colónias pequenas e retire folhas muito afetadas; proteja auxiliares.",
+     "texto": "Na primavera e verão, observe rebentos e verso das folhas: colónias de afídeos, sobretudo em favas e feijões. Nos feijões, procure pústulas de ferrugem; remova folhas muito afetadas e favoreça os auxiliares.",
      "revisao": {
       "estado": "parcial",
       "data_revisao": "2026-12-22",
@@ -4835,9 +4832,9 @@
       },
       "fontes": [
        {
-        "titulo": "RHS / University of Minnesota Extension — guia técnico",
+        "titulo": "RHS — Blackfly (Black Bean Aphid)",
         "url": "https://www.rhs.org.uk/biodiversity/blackfly",
-        "seccao": "Afídeo-negro em favas e outras leguminosas: observação frequente",
+        "seccao": "Symptoms; Management: colónias nos rebentos de favas e feijoeiros",
         "consultado": "2026-12-22",
         "sustenta": [
          "texto",
@@ -4845,12 +4842,13 @@
         ]
        },
        {
-        "titulo": "Fonte complementar de identificação e prevenção",
+        "titulo": "RHS — Runner and French bean rust",
         "url": "https://www.rhs.org.uk/disease/runner-and-french-bean-rust",
-        "seccao": "Sinais, fatores de risco e medidas culturais",
+        "seccao": "Symptoms; Control: pústulas da ferrugem em Phaseolus (feijões)",
         "consultado": "2026-12-22",
         "sustenta": [
-         "texto"
+         "texto",
+         "tecnica"
         ]
        }
       ],
@@ -4858,7 +4856,7 @@
        "estado": "provisoria",
        "nota": "Meses herdados de vigiar; a intensidade de observação depende da cultura, meteorologia e condições de Sardoura."
       },
-      "nota": "Monitorização sem produtos; texto e sinais sustentados nas fontes. Meses selecionados exclusivamente dentro de vigiar, por não existir monitorização explícita nesses meses."
+      "nota": "Auditoria v139: A fonte de ferrugem refere Phaseolus, não fava ou ervilha; a de afídeos documenta sobretudo fava e feijão. As épocas e a frequência dependem da fenologia e das condições locais; vigiar e meses da intervenção preservados."
      }
     }
    ],
@@ -4965,7 +4963,7 @@
       10
      ],
      "tipo": "monitorizacao",
-     "texto": "Da emergência à colheita, observe semanalmente a folhagem e as raízes de amostras: amarelecimento, galerias e manchas ferrugíneas da mosca. Redobre a atenção na primavera e outono. Mantenha a rede anti-insetos bem fechada e faça rotação.",
+     "texto": "Na primavera e no outono, observe folhas e algumas raízes de amostra: galerias castanhas ou ferrugíneas podem denunciar mosca-da-cenoura. Mantenha uma rede anti-insetos bem fechada sobre a cultura.",
      "revisao": {
       "estado": "parcial",
       "data_revisao": "2026-12-22",
@@ -4980,9 +4978,9 @@
       },
       "fontes": [
        {
-        "titulo": "RHS / University of Minnesota Extension — guia técnico",
+        "titulo": "RHS — Carrot fly",
         "url": "https://www.rhs.org.uk/biodiversity/carrot-fly",
-        "seccao": "Mosca-da-cenoura: danos nas raízes e proteção da cultura",
+        "seccao": "Symptoms; Management: galerias ferrugíneas e rede de proteção",
         "consultado": "2026-12-22",
         "sustenta": [
          "texto",
@@ -4994,7 +4992,7 @@
        "estado": "provisoria",
        "nota": "Meses herdados de vigiar; a intensidade de observação depende da cultura, meteorologia e condições de Sardoura."
       },
-      "nota": "Monitorização sem produtos; texto e sinais sustentados nas fontes. Meses selecionados exclusivamente dentro de vigiar, por não existir monitorização explícita nesses meses."
+      "nota": "Auditoria v139: A inspeção por amostragem é orientativa; a fonte valida a identificação das galerias e a proteção por rede. As épocas e a frequência dependem da fenologia e das condições locais; vigiar e meses da intervenção preservados."
      }
     }
    ],

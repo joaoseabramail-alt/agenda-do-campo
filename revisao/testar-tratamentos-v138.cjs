@@ -7,6 +7,8 @@ const data=fs.readFileSync('tratamentos.json','utf8'),got=sha(data);
 const base=got===m.base_treat_sha256?data:(process.env.AGENDA_V138_BASE?fs.readFileSync(process.env.AGENDA_V138_BASE,'utf8'):show('4f921c8','tratamentos.json'));
 assert.equal(sha(base),m.base_treat_sha256);
 const output=make(base);assert.equal(sha(output),m.output_treat_sha256);
+const published=got===m.output_treat_sha256?output:show('094bc76','tratamentos.json');
+assert.equal(sha(published),m.output_treat_sha256,'OUTPUT v138 publicado incorreto');
 if(process.argv.includes('--aplicar')){assert.equal(got,m.base_treat_sha256,'Não aplicar segunda vez');fs.writeFileSync('tratamentos.json',output);}
 if(process.argv.includes('--verificar'))assert.equal(got,m.output_treat_sha256);
 const prev=JSON.parse(base),next=JSON.parse(output);
@@ -25,6 +27,6 @@ for(let i=0;i<prev.tratamentos.length;i++){
 }
 assert.equal(added,12);
 assert.equal(sha(fs.readFileSync('plantas.json','utf8')),m.plant_sha256);
-let cache;if(got===m.base_treat_sha256||got===m.output_treat_sha256)cache=fs.readFileSync('sw.js','utf8');else{const commits=cp.execFileSync('git',['log','--all','--format=%H','--','sw.js'],{encoding:'utf8',maxBuffer:10000000}).trim().split('\n');cache=commits.map(c=>show(c,'sw.js')).find(s=>/const C=["']agenda-v138["']/.test(s));}
+let cache;if(got===m.base_treat_sha256||got===m.output_treat_sha256)cache=fs.readFileSync('sw.js','utf8');else cache=show('094bc76','sw.js');
 assert(cache&&/const C=["']agenda-v138["']/.test(cache));
 console.log('Teste v138 OK — 12 monitorizações, vigiar e intervenções anteriores inalterados.');
