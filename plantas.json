@@ -27,7 +27,7 @@
       3,
       4
      ],
-     "nota": "Para obter pés de semente, por exemplo para porta-enxertos. No outono deixe o frio atuar naturalmente. Na primavera use sementes já estratificadas em meio húmido a 2–4 °C (referência de 90–120 dias, variável com o lote). Se a muda for destinada a porta-enxerto, confirmar a compatibilidade com a cultivar e a sanidade do material antes de enxertar.",
+     "nota": "Sementes úteis para obter porta-enxertos, não para reproduzir fielmente a variedade. No outono, deixe atuar o frio natural; na primavera, estratifique em meio húmido a 2–4 °C durante cerca de 90–120 dias (varia com o lote). Antes de enxertar, confirme a sanidade e a compatibilidade com a cultivar.",
      "fiel_variedade": false
     },
     "enxertia": {
@@ -46,7 +46,7 @@
       5,
       6
      ],
-     "nota": "A enxertia conserva o porta-enxerto selecionado; a alporquia aérea da copa não. Não assumir que os meses abril–junho ou a dificuldade indicada estão validados para ameixeira."
+     "nota": "A alporquia aérea da ameixeira tem resultado incerto. A muda fica nas próprias raízes e perde as vantagens do porta-enxerto. Para conservar a variedade, prefira enxertia compatível."
     }
    },
    "poda": [
@@ -536,7 +536,7 @@
       6,
       7
      ],
-     "nota": "Para conservar a variedade, preferir enxertia; a RHS indica enxertia no fim do inverno. Estacaria não é método de referência."
+     "nota": "Para conservar a variedade, prefira enxertia no fim do inverno. A estacaria pode ter resultados irregulares e não é o método habitual."
     },
     "sementeira": {
      "dificuldade": 1,
@@ -546,7 +546,7 @@
       3,
       4
      ],
-     "nota": "Para obter pés de semente, por exemplo para porta-enxertos. No outono deixe o frio atuar naturalmente. Na primavera use sementes já estratificadas em meio húmido a 2–4 °C (referência de 30 dias, variável com o lote). Se a muda for destinada a porta-enxerto, confirmar a compatibilidade com a cultivar e a sanidade do material antes de enxertar.",
+     "nota": "Sementes úteis para obter porta-enxertos, não para reproduzir fielmente a variedade. No outono, deixe atuar o frio natural; na primavera, estratifique em meio húmido a 2–4 °C durante cerca de 30 dias (varia com o lote). Antes de enxertar, confirme a sanidade e a compatibilidade com a cultivar.",
      "fiel_variedade": false
     },
     "enxertia": {
@@ -2177,7 +2177,7 @@
       8,
       9
      ],
-     "nota": "Para Judia/Longal, Marsol (CA07) tem compatibilidade documentada. Não usar Maruxa/90044 como porta-enxerto de variedades tradicionais sem ensaio. Confirmar o clone e a compatibilidade da combinação concreta."
+     "nota": "Judia/Longal: Marsol (CA07) tem boa compatibilidade relatada. Evite Maruxa/90044 como porta-enxerto sem ensaio. Identifique o clone e confirme o par variedade/porta-enxerto."
     },
     "alporquia": {
      "dificuldade": 3,
@@ -2228,7 +2228,7 @@
     "podas": {},
     "enx": {
      "3": "Fenda lateral com garfo ainda dormente.",
-     "4": "À inglesa, com garfo dormente e porta-enxerto de diâmetro semelhante, ou de fenda se o porta-enxerto for mais grosso. Para mudar a variedade de uma árvore adulta, pode usar coroa se a casca descolar.",
+     "4": "À inglesa com garfo dormente e diâmetros iguais; fenda se o porta-enxerto for mais grosso. Em árvore adulta, coroa só com casca a descolar.",
      "5": "Em árvores adultas, coroa se a casca descolar. Para flauta, escolha ramos de diâmetro semelhante.",
      "6": "Em Castanea sativa, borbulha em T de gomo ativo, se a casca descolar.",
      "8": "Borbulha em T de olho dormente, se a casca descolar facilmente. O gomo deverá rebentar na primavera seguinte.",
@@ -2779,7 +2779,7 @@
       3,
       4
      ],
-     "nota": "Para obter pés de semente, por exemplo para porta-enxertos. No outono deixe o frio atuar naturalmente. Na primavera use sementes já estratificadas em meio húmido a 2–4 °C (referência de 90–120 dias, variável com o lote). Se a muda for destinada a porta-enxerto, confirmar a compatibilidade com a cultivar e a sanidade do material antes de enxertar.",
+     "nota": "Sementes úteis para obter porta-enxertos, não para reproduzir fielmente a variedade. No outono, deixe atuar o frio natural; na primavera, estratifique em meio húmido a 2–4 °C durante cerca de 90–120 dias (varia com o lote). Antes de enxertar, confirme a sanidade e a compatibilidade com a cultivar.",
      "fiel_variedade": false
     },
     "enxertia": {
@@ -3869,7 +3869,7 @@
       5,
       6
      ],
-     "nota": "A alporquia aérea é documentada para citrinos pela Texas A&M, além da mergulhia referida pela RHS. A muda fica nas próprias raízes; confirmar o enraizamento."
+     "nota": "Pode tentar alporquia aérea, mantendo o substrato húmido até formar raízes. A planta ficará nas próprias raízes, sem os benefícios do porta-enxerto original."
     }
    },
    "poda": [
@@ -4429,7 +4429,7 @@
       5,
       6
      ],
-     "nota": "A alporquia aérea de citrinos é documentada pela Texas A&M. Não confundir com mergulhia simples e não assumir as características do porta-enxerto."
+     "nota": "A alporquia aérea é possível em citrinos. Mantenha o substrato húmido até surgirem raízes; a muda ficará nas próprias raízes, sem as propriedades do porta-enxerto."
     }
    },
    "poda": [
@@ -4937,7 +4937,7 @@
       3,
       4
      ],
-     "nota": "Para obter pés de semente, por exemplo para porta-enxertos. No outono deixe o frio atuar naturalmente. Na primavera use sementes já estratificadas em meio húmido a 2–4 °C (referência de 30 dias, variável com o lote). Se a muda for destinada a porta-enxerto, confirmar a compatibilidade com a cultivar e a sanidade do material antes de enxertar.",
+     "nota": "Sementes úteis para obter porta-enxertos, não para reproduzir fielmente a variedade. No outono, deixe atuar o frio natural; na primavera, estratifique em meio húmido a 2–4 °C durante cerca de 30 dias (varia com o lote). Antes de enxertar, confirme a sanidade e a compatibilidade com a cultivar.",
      "fiel_variedade": false
     },
     "enxertia": {
@@ -5953,7 +5953,7 @@
       5,
       6
      ],
-     "nota": "A UF/IFAS indica alporquia aérea como alternativa para feijoa. Manter o substrato húmido e só separar quando houver raízes suficientes."
+     "nota": "Pode tentar alporquia aérea em feijoa. Mantenha o substrato húmido e separe apenas depois de surgirem raízes suficientes; a pega e a época podem variar."
     }
    },
    "poda": [
@@ -6467,7 +6467,7 @@
       6,
       3
      ],
-     "nota": "Alporquia aérea: envolver o ramo ligado à figueira com substrato húmido e separar só após enraizar. A RHS inclui Ficus entre os géneros adequados; os meses dependem do crescimento e do clima."
+     "nota": "Envolva um ramo ligado à figueira com substrato húmido e separe só quando tiver raízes. Escolha um período de crescimento ativo e sem geadas fortes; a pega pode variar."
     }
    },
    "poda": [
@@ -6966,7 +6966,7 @@
       3,
       4
      ],
-     "nota": "Para obter pés de semente, por exemplo para porta-enxertos. No outono deixe o frio atuar naturalmente. Na primavera use sementes já estratificadas em meio húmido a 2–4 °C (referência de 60–90 dias, variável com o lote). Se a muda for destinada a porta-enxerto, confirmar a compatibilidade com a cultivar e a sanidade do material antes de enxertar.",
+     "nota": "Sementes úteis para obter porta-enxertos, não para reproduzir fielmente a variedade. No outono, deixe atuar o frio natural; na primavera, estratifique em meio húmido a 2–4 °C durante cerca de 60–90 dias (varia com o lote). Antes de enxertar, confirme a sanidade e a compatibilidade com a cultivar.",
      "fiel_variedade": false
     },
     "enxertia": {
@@ -6978,7 +6978,7 @@
       8,
       9
      ],
-     "nota": "Para manter a cultivar, enxertar garfo/gomo identificado em porta-enxerto de macieira compatível; escolher o porta-enxerto pelo vigor e adaptação ao solo. Não assumir compatibilidade com pereira."
+     "nota": "Para manter a cultivar, enxerte garfo/gomo identificado em porta-enxerto de macieira compatível, escolhido pelo vigor e adaptação ao solo. Não assuma compatibilidade com pereira."
     },
     "alporquia": {
      "dificuldade": 2,
@@ -8470,7 +8470,7 @@
       3,
       4
      ],
-     "nota": "Para obter pés de semente, por exemplo para porta-enxertos. No outono deixe o frio atuar naturalmente. Na primavera use sementes já estratificadas em meio húmido a 2–4 °C (referência de 90–120 dias, variável com o lote). Se a muda for destinada a porta-enxerto, confirmar a compatibilidade com a cultivar e a sanidade do material antes de enxertar.",
+     "nota": "Sementes úteis para obter porta-enxertos, não para reproduzir fielmente a variedade. No outono, deixe atuar o frio natural; na primavera, estratifique em meio húmido a 2–4 °C durante cerca de 90–120 dias (varia com o lote). Antes de enxertar, confirme a sanidade e a compatibilidade com a cultivar.",
      "fiel_variedade": false
     },
     "enxertia": {
@@ -9472,7 +9472,7 @@
       8,
       9
      ],
-     "nota": "Na nogueira-europeia (Juglans regia), confirmar espécie e sanidade do porta-enxerto. A UC Davis documenta J. hindsii e híbridos Paradox, mas ambos podem sofrer doença da linha negra na união da enxertia (associada ao vírus cherry leafroll); não generalizar estes porta-enxertos a Sardoura sem avaliação sanitária e edafoclimática."
+     "nota": "Confirme sanidade e compatibilidade do porta-enxerto. J. hindsii e híbridos Paradox podem sofrer doença da linha negra na união (vírus cherry leafroll); avalie o risco local."
     },
     "alporquia": {
      "dificuldade": 4,
@@ -10506,7 +10506,7 @@
       3,
       4
      ],
-     "nota": "Para obter pés de semente, por exemplo para porta-enxertos. No outono deixe o frio atuar naturalmente. Na primavera use sementes já estratificadas em meio húmido a 2–4 °C (referência de 60–90 dias, variável com o lote). Se a muda for destinada a porta-enxerto, confirmar a compatibilidade com a cultivar e a sanidade do material antes de enxertar.",
+     "nota": "Sementes úteis para obter porta-enxertos, não para reproduzir fielmente a variedade. No outono, deixe atuar o frio natural; na primavera, estratifique em meio húmido a 2–4 °C durante cerca de 60–90 dias (varia com o lote). Antes de enxertar, confirme a sanidade e a compatibilidade com a cultivar.",
      "fiel_variedade": false
     },
     "enxertia": {
@@ -11041,7 +11041,7 @@
       3,
       4
      ],
-     "nota": "Para obter pés de semente, por exemplo para porta-enxertos. No outono deixe o frio atuar naturalmente. Na primavera use sementes já estratificadas em meio húmido a 2–4 °C (referência de 90–120 dias, variável com o lote). Se a muda for destinada a porta-enxerto, confirmar a compatibilidade com a cultivar e a sanidade do material antes de enxertar.",
+     "nota": "Sementes úteis para obter porta-enxertos, não para reproduzir fielmente a variedade. No outono, deixe atuar o frio natural; na primavera, estratifique em meio húmido a 2–4 °C durante cerca de 90–120 dias (varia com o lote). Antes de enxertar, confirme a sanidade e a compatibilidade com a cultivar.",
      "fiel_variedade": false
     },
     "enxertia": {
@@ -14860,7 +14860,7 @@
       8,
       9
      ],
-     "nota": "Confirmar a casta, a sanidade e o porta-enxerto com o viveiro. A CVRVV distingue, por exemplo, 101-14 para terrenos frescos e 1103 P/110 R para locais mais secos; a escolha depende da textura, acidez, água e vigor desejado. A tabela regional não confirma automaticamente a afinidade de cada variedade de uva de mesa."
+     "nota": "Escolha material são e porta-enxerto compatível com a variedade, solo e água. 101-14 é opção para solos frescos; 1103 P/110 R para locais mais secos. Confirme a afinidade e a proteção contra filoxera."
     },
     "alporquia": {
      "dificuldade": 1,
@@ -15406,7 +15406,7 @@
       8,
       9
      ],
-     "nota": "Escolher porta-enxerto conforme análise do solo e casta, não só pela época. Na Região dos Vinhos Verdes, 101-14 é indicado para Loureiro em condições adequadas; 1103 Paulsen e 110 Richter são opções para locais mais secos, mas o vigor e a afinidade devem ser verificados. Há registos de menor afinidade de 1103 P com Tempranillo; não extrapolar a Vinhão."
+     "nota": "Escolha o porta-enxerto pela casta, solo, vigor e resistência à filoxera. 101-14 pode servir solos mais frescos; 1103 P/110 R, os mais secos. Confirme sanidade e afinidade: há incompatibilidades varietais."
     },
     "alporquia": {
      "dificuldade": 1,
@@ -18597,7 +18597,7 @@
       5,
       6
      ],
-     "nota": "Alporquia aérea sem fonte específica para Thymus spp. Para T. vulgaris, a RHS documenta divisão e estacas basais enraizadas; não generalizar a todo o género."
+     "nota": "A alporquia aérea de tomilhos tem resultado incerto. Em tomilho-comum (Thymus vulgaris), prefira divisão ou estacas basais; noutras espécies, confirme o método."
     }
    },
    "poda": [
@@ -36191,7 +36191,7 @@
       5,
       6
      ],
-     "nota": "Alporquia aérea sem fonte específica para Photinia × fraseri. Para cultivares, a RHS recomenda estacas tenras no início do verão ou semilenhosas mais tarde."
+     "nota": "A alporquia aérea da fotínia tem resultado incerto. Para manter a cultivar, prefira estacas tenras no início do verão ou semilenhosas quando os rebentos ficarem firmes."
     }
    },
    "poda": [
@@ -41065,7 +41065,7 @@
       5,
       6
      ],
-     "nota": "A RHS documenta alporquia aérea de primavera para Nerium oleander. Abril–junho e a dificuldade em Sardoura não foram validados mês a mês; manusear com luvas: planta tóxica."
+     "nota": "Pode fazer alporquia aérea na primavera; os resultados variam com o clima. Use luvas: toda a planta é tóxica. Confirme as raízes antes de separar."
     }
    },
    "poda": [
@@ -42658,7 +42658,7 @@
       8,
       9
      ],
-     "nota": "Estacas semilenhosas de rebentos do ano, com a base já firme. A RHS confirma o método para Pittosporum tobira; julho–setembro dependem da maturação."
+     "nota": "Use estacas semilenhosas de rebentos do ano, quando a base estiver firme. Entre julho e setembro, escolha o ramo pela maturação, não apenas pelo mês."
     },
     "sementeira": {
      "dificuldade": 2,
@@ -61593,7 +61593,7 @@
       10,
       11
      ],
-     "nota": "No outono, retire a polpa dos frutos maduros e semeie no exterior, protegido de animais, para estratificação natural. Em março–abril, use apenas sementes já pré-tratadas: como referência, 2–4 semanas de fase quente húmida seguidas de 16–30 semanas de frio húmido. A duração varia com o lote; pode exigir outro ciclo e germinar só num ano posterior.",
+     "nota": "Retire a polpa dos frutos maduros. No outono, semeie fora, protegido de animais, para receber frio natural. Em março–abril, use semente pré-tratada: 2–4 semanas quentes e húmidas, depois 16–30 semanas de frio húmido. Pode precisar de mais um ciclo.",
      "fiel_variedade": false
     },
     "estacas": {
@@ -62081,7 +62081,7 @@
       10,
       11
      ],
-     "nota": "No outono, retire a polpa dos frutos maduros e semeie no exterior, protegido de animais, para estratificação natural. Em março–abril, use apenas sementes já pré-tratadas: como referência, 2–4 semanas de fase quente húmida seguidas de 16–30 semanas de frio húmido. A duração varia com o lote; pode exigir outro ciclo e germinar só num ano posterior."
+     "nota": "Retire a polpa dos frutos maduros. No outono, semeie fora, protegido de animais, para receber frio natural. Em março–abril, use semente pré-tratada: 2–4 semanas quentes e húmidas, depois 16–30 semanas de frio húmido. Pode precisar de mais um ciclo."
     },
     "estacas": {
      "dificuldade": 3,
