@@ -1,0 +1,2052 @@
+{
+  "versao": "v165",
+  "base_commit": "9a876fc",
+  "base_sha256": "d5aa241683cb27a6015f4b7be60f9a22e765d516d321ea0bc362992d1431b83c",
+  "output_sha256": "635358314675e99b332b95bf942cd79c3b2f935cad81cba73feed5d0b4ba2573",
+  "alteracoes": [
+    {
+      "id": "figueira",
+      "campo": "notas.plantar.1",
+      "antes": "Procure terminar a plantação cerca de um mês antes da abertura dos gomos previsto na parcela.",
+      "depois": "Procure terminar a plantação cerca de um mês antes da abertura dos gomos prevista na parcela.",
+      "condicoes_conservadas": "Momento de plantação cerca de um mês antes da abertura dos gomos"
+    },
+    {
+      "id": "figueira",
+      "campo": "notas.plantar.11",
+      "antes": "Procure terminar a plantação cerca de um mês antes da abertura dos gomos previsto na parcela.",
+      "depois": "Procure terminar a plantação cerca de um mês antes da abertura dos gomos prevista na parcela.",
+      "condicoes_conservadas": "Momento de plantação cerca de um mês antes da abertura dos gomos"
+    },
+    {
+      "id": "figueira",
+      "campo": "notas.plantar.12",
+      "antes": "Procure terminar a plantação cerca de um mês antes da abertura dos gomos previsto na parcela.",
+      "depois": "Procure terminar a plantação cerca de um mês antes da abertura dos gomos prevista na parcela.",
+      "condicoes_conservadas": "Momento de plantação cerca de um mês antes da abertura dos gomos"
+    },
+    {
+      "id": "salgueiro_cinzento",
+      "campo": "poda.0.tipo",
+      "antes": "Em exemplares livres, retire apenas ramos danificados ou que se rocem. Preserve a forma natural e as gomos que darão flores; evite dias de geada",
+      "depois": "Em exemplares livres, retire apenas ramos danificados ou que se rocem. Preserve a forma natural e os gomos que darão flores; evite dias de geada",
+      "condicoes_conservadas": "Preservação dos gomos florais"
+    },
+    {
+      "id": "videira",
+      "campo": "notas.podas.3",
+      "antes": "Só termine se os gomos ainda não abriram; março pode ser tarde para algumas variedades (castas). Em repouso, evite chuva e geadas; ajuste os cortes à variedade e ao vigor. Deixe cepas doentes para o fim e desinfete ferramentas.",
+      "depois": "Só termine se os gomos ainda não abriram; março pode ser tarde para algumas variedades (castas). Em repouso, evite chuva e geadas; ajuste os cortes à variedade e ao vigor. Deixe videiras doentes para o fim e desinfete ferramentas.",
+      "condicoes_conservadas": "Podar videiras doentes no fim; ferramentas desinfetadas"
+    },
+    {
+      "id": "buxo",
+      "campo": "rega",
+      "antes": "Regue durante o estabelecimento. No solo e já bem enraizado, apenas em secas longas; vasos precisam de vigilância frequente, mesmo no inverno.",
+      "depois": "Regue nos primeiros tempos após a plantação. No solo e já bem enraizado, apenas em secas longas; vasos precisam de vigilância frequente, mesmo no inverno.",
+      "condicoes_conservadas": "Rega inicial, solos versus vasos e secas prolongadas"
+    },
+    {
+      "id": "acelga",
+      "campo": "resistencia_geada",
+      "antes": "Tolera geadas ligeiras depois de bem enraizada; proteja mudas de frio forte.",
+      "depois": "Depois de as plantas estarem bem enraizadas, toleram geadas ligeiras; proteja as mudas do frio forte.",
+      "condicoes_conservadas": "Tolerância a geadas ligeiras apenas após enraizamento; proteção das mudas"
+    },
+    {
+      "id": "alface",
+      "campo": "resistencia_geada",
+      "antes": "Tolera geadas ligeiras depois de bem enraizada; proteja mudas de frio forte.",
+      "depois": "Depois de as plantas estarem bem enraizadas, toleram geadas ligeiras; proteja as mudas do frio forte.",
+      "condicoes_conservadas": "Tolerância a geadas ligeiras apenas após enraizamento; proteção das mudas"
+    },
+    {
+      "id": "beterraba",
+      "campo": "resistencia_geada",
+      "antes": "Tolera geadas ligeiras depois de bem enraizada; proteja mudas de frio forte.",
+      "depois": "Depois de as plantas estarem bem enraizadas, toleram geadas ligeiras; proteja as mudas do frio forte.",
+      "condicoes_conservadas": "Tolerância a geadas ligeiras apenas após enraizamento; proteção das mudas"
+    },
+    {
+      "id": "brocolos",
+      "campo": "resistencia_geada",
+      "antes": "Tolera geadas ligeiras depois de bem enraizada; proteja mudas de frio forte.",
+      "depois": "Depois de as plantas estarem bem enraizadas, toleram geadas ligeiras; proteja as mudas do frio forte.",
+      "condicoes_conservadas": "Tolerância a geadas ligeiras apenas após enraizamento; proteção das mudas"
+    },
+    {
+      "id": "cenoura",
+      "campo": "resistencia_geada",
+      "antes": "Tolera geadas ligeiras depois de bem enraizada; proteja mudas de frio forte.",
+      "depois": "Depois de as plantas estarem bem enraizadas, toleram geadas ligeiras; proteja as mudas do frio forte.",
+      "condicoes_conservadas": "Tolerância a geadas ligeiras apenas após enraizamento; proteção das mudas"
+    },
+    {
+      "id": "couve_flor",
+      "campo": "resistencia_geada",
+      "antes": "Tolera geadas ligeiras depois de bem enraizada; proteja mudas de frio forte.",
+      "depois": "Depois de as plantas estarem bem enraizadas, toleram geadas ligeiras; proteja as mudas do frio forte.",
+      "condicoes_conservadas": "Tolerância a geadas ligeiras apenas após enraizamento; proteção das mudas"
+    },
+    {
+      "id": "espinafre",
+      "campo": "resistencia_geada",
+      "antes": "Tolera geadas ligeiras depois de bem enraizada; proteja mudas de frio forte.",
+      "depois": "Depois de as plantas estarem bem enraizadas, toleram geadas ligeiras; proteja as mudas do frio forte.",
+      "condicoes_conservadas": "Tolerância a geadas ligeiras apenas após enraizamento; proteção das mudas"
+    },
+    {
+      "id": "nabo",
+      "campo": "resistencia_geada",
+      "antes": "Tolera geadas ligeiras depois de bem enraizada; proteja mudas de frio forte.",
+      "depois": "Depois de as plantas estarem bem enraizadas, toleram geadas ligeiras; proteja as mudas do frio forte.",
+      "condicoes_conservadas": "Tolerância a geadas ligeiras apenas após enraizamento; proteção das mudas"
+    },
+    {
+      "id": "rabanete",
+      "campo": "resistencia_geada",
+      "antes": "Tolera geadas ligeiras depois de bem enraizada; proteja mudas de frio forte.",
+      "depois": "Depois de as plantas estarem bem enraizadas, toleram geadas ligeiras; proteja as mudas do frio forte.",
+      "condicoes_conservadas": "Tolerância a geadas ligeiras apenas após enraizamento; proteção das mudas"
+    },
+    {
+      "id": "nespereira",
+      "campo": "propagacao.sementeira.nota",
+      "antes": "Retirar as sementes de frutos maduros e semear de imediato; não deixar secar ou guardar durante meses.",
+      "depois": "Retire as sementes de frutos maduros e semeie de imediato; não as deixe secar nem as guarde durante meses.",
+      "condicoes_conservadas": "Imperativo direto, mesma operação e condições anteriores"
+    },
+    {
+      "id": "mirtilo",
+      "campo": "notas.estacas.6",
+      "antes": "Usar pontas jovens, ainda tenras, no fim da primavera/início do verão.",
+      "depois": "Use pontas jovens, ainda tenras, no fim da primavera/início do verão.",
+      "condicoes_conservadas": "Imperativo direto, mesma operação e condições anteriores"
+    },
+    {
+      "id": "mirtilo",
+      "campo": "notas.estacas.7",
+      "antes": "Usar rebentos saudáveis, já parcialmente firmes (estacas semilenhosas).",
+      "depois": "Use rebentos saudáveis, já parcialmente firmes (estacas semilenhosas).",
+      "condicoes_conservadas": "Imperativo direto, mesma operação e condições anteriores"
+    },
+    {
+      "id": "manjericao",
+      "campo": "poda.0.tipo",
+      "antes": "Despontar as pontas para ramificar e atrasar a flor",
+      "depois": "Corte as pontas para ramificar e atrasar a flor",
+      "condicoes_conservadas": "Imperativo direto, mesma operação e condições anteriores"
+    },
+    {
+      "id": "morangueiro",
+      "campo": "poda.0.tipo",
+      "antes": "Depois da colheita: cortar folhas velhas e rebentos rastejantes (estolhos) que não quer",
+      "depois": "Depois da colheita, corte folhas velhas e rebentos rastejantes (estolhos) que não quer",
+      "condicoes_conservadas": "Imperativo direto, mesma operação e condições anteriores"
+    },
+    {
+      "id": "cerejeira_japao",
+      "campo": "propagacao.estacas.nota",
+      "antes": "Usar estacas herbáceas no início do verão, com calor de fundo; o enraizamento não é garantido. O tempo de pega varia.",
+      "depois": "Use estacas tenras no início do verão, com calor de fundo; o enraizamento não é garantido. O tempo de pega varia.",
+      "condicoes_conservadas": "Imperativo direto, mesma operação e condições anteriores"
+    },
+    {
+      "id": "budleia",
+      "campo": "propagacao.estacas.nota",
+      "antes": "Usar estacas tenras na primavera/início do verão ou semilenhosas no verão; rebentos lenhosos no outono. Maio e setembro dependem do material disponível.",
+      "depois": "Use estacas tenras na primavera/início do verão ou semilenhosas no verão; rebentos lenhosos no outono. Maio e setembro dependem do material disponível.",
+      "condicoes_conservadas": "Imperativo direto, mesma operação e condições anteriores"
+    },
+    {
+      "id": "louro_cerejo",
+      "campo": "propagacao.sementeira.nota",
+      "antes": "Recolher frutos maduros, separar e limpar as sementes e semear no outono. Sementes e folhas são tóxicas por ingestão; manusear sem ingerir.",
+      "depois": "Recolha frutos maduros, separe e limpe as sementes e semeie no outono. Sementes e folhas são tóxicas por ingestão; manusear sem ingerir.",
+      "condicoes_conservadas": "Imperativo direto, mesma operação e condições anteriores"
+    },
+    {
+      "id": "batata_doce",
+      "campo": "notas.plantar.5",
+      "antes": "Plantar as ramas.",
+      "depois": "Plante as ramas.",
+      "condicoes_conservadas": "Imperativo direto, mesma operação e condições anteriores"
+    },
+    {
+      "id": "pimento_padron",
+      "campo": "notas.plantar.2",
+      "antes": "Semear em alfobre aquecido e com boa luz; uma parede abrigada não substitui o calor necessário à germinação.",
+      "depois": "Semeie num tabuleiro de sementeira aquecido e com boa luz; uma parede abrigada não substitui o calor necessário à germinação.",
+      "condicoes_conservadas": "Imperativo direto, mesma operação e condições anteriores"
+    },
+    {
+      "id": "pimento_padron",
+      "campo": "notas.plantar.3",
+      "antes": "Semear em alfobre quente e luminoso; ainda não transplantar para o frio.",
+      "depois": "Semeie num tabuleiro de sementeira quente e luminoso; ainda não transplantar para o frio.",
+      "condicoes_conservadas": "Imperativo direto, mesma operação e condições anteriores"
+    },
+    {
+      "id": "pimento_padron",
+      "campo": "notas.plantar.4",
+      "antes": "Manter protegido; endurecer gradualmente antes do transplante. Não decidir por uma data fixa do fim das geadas.",
+      "depois": "Mantenha protegido; habitue gradualmente ao exterior antes do transplante. Não decidir por uma data fixa do fim das geadas.",
+      "condicoes_conservadas": "Imperativo direto, mesma operação e condições anteriores"
+    },
+    {
+      "id": "poligala",
+      "campo": "propagacao.estacas.nota",
+      "antes": "No início do verão, estacas herbáceas; a meio e no fim, semi-lenhosas. Manter em abrigo luminoso, sem sol direto forte, com humidade controlada.",
+      "depois": "No início do verão, use estacas tenras; a meio e no fim, semilenhosas. Mantenha em abrigo luminoso, sem sol direto forte, com humidade controlada.",
+      "condicoes_conservadas": "Imperativo direto, mesma operação e condições anteriores"
+    },
+    {
+      "id": "tomate",
+      "campo": "notas.podas.8",
+      "antes": "No de crescimento contínuo (indeterminado) a uma haste, ponderar desponta para amadurecer frutos, conforme a época; no de crescimento limitado (determinado), evitar desponta de rotina.",
+      "depois": "No de crescimento contínuo (indeterminado) a uma haste, pondere cortar a ponta para amadurecer os frutos, conforme a época; no de crescimento limitado (determinado), evite cortar as pontas por rotina.",
+      "condicoes_conservadas": "Imperativo direto, mesma operação e condições anteriores; Imperativo direto, mesma operação e condições anteriores"
+    },
+    {
+      "id": "ameixeira",
+      "campo": "floracao",
+      "antes": "Floresce no início da primavera. A época depende da cultivar e do ano.",
+      "depois": "Floresce no início da primavera. A época depende da variedade e do ano.",
+      "condicoes_conservadas": "Referência à variedade e época mantida"
+    },
+    {
+      "id": "amendoeira",
+      "campo": "floracao",
+      "antes": "Floresce cedo, normalmente no fim do inverno. A época depende muito da cultivar.",
+      "depois": "Floresce cedo, normalmente no fim do inverno. A época depende muito da variedade.",
+      "condicoes_conservadas": "Referência à variedade e época mantida"
+    },
+    {
+      "id": "amoreira",
+      "campo": "floracao",
+      "antes": "Flores discretas na primavera. A expressão das flores masculinas e femininas varia com a espécie e a cultivar.",
+      "depois": "Flores discretas na primavera. A expressão das flores masculinas e femininas varia com a espécie e a variedade.",
+      "condicoes_conservadas": "Referência à variedade e época mantida"
+    },
+    {
+      "id": "aveleira",
+      "campo": "resistencia_geada",
+      "antes": "Resiste bem ao frio em repouso, mas a tolerância dos amentilhos e das flores femininas varia com a cultivar, a fase da floração e a intensidade da geada. Evite locais onde se acumula ar frio: danos nas flores podem reduzir a colheita.",
+      "depois": "Resiste bem ao frio em repouso, mas a tolerância dos amentilhos e das flores femininas varia com a variedade, a fase da floração e a intensidade da geada. Evite locais onde se acumula ar frio: danos nas flores podem reduzir a colheita.",
+      "condicoes_conservadas": "Referência à variedade e época mantida"
+    },
+    {
+      "id": "castanheiro",
+      "campo": "floracao",
+      "antes": "Em geral do fim da primavera ao início do verão. Combine cultivares compatíveis com sobreposição de floração.",
+      "depois": "Em geral do fim da primavera ao início do verão. Combine variedades compatíveis com sobreposição de floração.",
+      "condicoes_conservadas": "Referência à variedade e época mantida"
+    },
+    {
+      "id": "cerejeira",
+      "campo": "notas.colheita.5",
+      "antes": "Colha cerejas bem coloridas e saborosas, já maduras. Corte o pedúnculo com tesoura para não rasgar o fruto; manuseie com cuidado e conserve no frio.",
+      "depois": "Colha cerejas bem coloridas e saborosas, já maduras. Corte o pé do fruto com tesoura para não rasgar o fruto; manuseie com cuidado e conserve no frio.",
+      "condicoes_conservadas": "Maturação, manuseamento e riscos do fruto sem mudança"
+    },
+    {
+      "id": "cerejeira",
+      "campo": "notas.colheita.6",
+      "antes": "Colha cerejas bem coloridas e saborosas, já maduras. Corte o pedúnculo com tesoura para não rasgar o fruto; manuseie com cuidado e conserve no frio.",
+      "depois": "Colha cerejas bem coloridas e saborosas, já maduras. Corte o pé do fruto com tesoura para não rasgar o fruto; manuseie com cuidado e conserve no frio.",
+      "condicoes_conservadas": "Maturação, manuseamento e riscos do fruto sem mudança"
+    },
+    {
+      "id": "cerejeira",
+      "campo": "floracao",
+      "antes": "Floresce na primavera. Para cultivares autoincompatíveis, combine polinizadores compatíveis e de floração coincidente.",
+      "depois": "Floresce na primavera. Para variedades autoincompatíveis, combine polinizadores compatíveis e de floração coincidente.",
+      "condicoes_conservadas": "Referência à variedade e época mantida"
+    },
+    {
+      "id": "laranjeira",
+      "campo": "notas.colheita.1",
+      "antes": "Prove um fruto antes de colher: a cor da casca não basta. Corte com tesoura e um pouco de pedúnculo. A laranja não fica mais doce depois de colhida.",
+      "depois": "Prove um fruto antes de colher: a cor da casca não basta. Corte com tesoura, deixando um pouco do pé preso ao fruto. A laranja não fica mais doce depois de colhida.",
+      "condicoes_conservadas": "Maturação, manuseamento e riscos do fruto sem mudança"
+    },
+    {
+      "id": "laranjeira",
+      "campo": "notas.colheita.2",
+      "antes": "Prove um fruto antes de colher: a cor da casca não basta. Corte com tesoura e um pouco de pedúnculo. A laranja não fica mais doce depois de colhida.",
+      "depois": "Prove um fruto antes de colher: a cor da casca não basta. Corte com tesoura, deixando um pouco do pé preso ao fruto. A laranja não fica mais doce depois de colhida.",
+      "condicoes_conservadas": "Maturação, manuseamento e riscos do fruto sem mudança"
+    },
+    {
+      "id": "laranjeira",
+      "campo": "notas.colheita.3",
+      "antes": "Prove um fruto antes de colher: a cor da casca não basta. Corte com tesoura e um pouco de pedúnculo. A laranja não fica mais doce depois de colhida.",
+      "depois": "Prove um fruto antes de colher: a cor da casca não basta. Corte com tesoura, deixando um pouco do pé preso ao fruto. A laranja não fica mais doce depois de colhida.",
+      "condicoes_conservadas": "Maturação, manuseamento e riscos do fruto sem mudança"
+    },
+    {
+      "id": "laranjeira",
+      "campo": "notas.colheita.4",
+      "antes": "Prove um fruto antes de colher: a cor da casca não basta. Corte com tesoura e um pouco de pedúnculo. A laranja não fica mais doce depois de colhida.",
+      "depois": "Prove um fruto antes de colher: a cor da casca não basta. Corte com tesoura, deixando um pouco do pé preso ao fruto. A laranja não fica mais doce depois de colhida.",
+      "condicoes_conservadas": "Maturação, manuseamento e riscos do fruto sem mudança"
+    },
+    {
+      "id": "laranjeira",
+      "campo": "notas.colheita.12",
+      "antes": "Prove um fruto antes de colher: a cor da casca não basta. Corte com tesoura e um pouco de pedúnculo. A laranja não fica mais doce depois de colhida.",
+      "depois": "Prove um fruto antes de colher: a cor da casca não basta. Corte com tesoura, deixando um pouco do pé preso ao fruto. A laranja não fica mais doce depois de colhida.",
+      "condicoes_conservadas": "Maturação, manuseamento e riscos do fruto sem mudança"
+    },
+    {
+      "id": "limoeiro",
+      "campo": "notas.colheita.1",
+      "antes": "Escolha limões de tamanho desenvolvido e sumo adequado ao uso; prove se necessário, pois a cor não basta. Corte pelo pedúnculo. Não amadurecem depois de colhidos.",
+      "depois": "Escolha limões de tamanho desenvolvido e sumo adequado ao uso; prove se necessário, pois a cor não basta. Corte pelo pé do fruto. Não amadurecem depois de colhidos.",
+      "condicoes_conservadas": "Maturação, manuseamento e riscos do fruto sem mudança"
+    },
+    {
+      "id": "limoeiro",
+      "campo": "notas.colheita.2",
+      "antes": "Escolha limões de tamanho desenvolvido e sumo adequado ao uso; prove se necessário, pois a cor não basta. Corte pelo pedúnculo. Não amadurecem depois de colhidos.",
+      "depois": "Escolha limões de tamanho desenvolvido e sumo adequado ao uso; prove se necessário, pois a cor não basta. Corte pelo pé do fruto. Não amadurecem depois de colhidos.",
+      "condicoes_conservadas": "Maturação, manuseamento e riscos do fruto sem mudança"
+    },
+    {
+      "id": "limoeiro",
+      "campo": "notas.colheita.3",
+      "antes": "Escolha limões de tamanho desenvolvido e sumo adequado ao uso; prove se necessário, pois a cor não basta. Corte pelo pedúnculo. Não amadurecem depois de colhidos.",
+      "depois": "Escolha limões de tamanho desenvolvido e sumo adequado ao uso; prove se necessário, pois a cor não basta. Corte pelo pé do fruto. Não amadurecem depois de colhidos.",
+      "condicoes_conservadas": "Maturação, manuseamento e riscos do fruto sem mudança"
+    },
+    {
+      "id": "limoeiro",
+      "campo": "notas.colheita.4",
+      "antes": "Escolha limões de tamanho desenvolvido e sumo adequado ao uso; prove se necessário, pois a cor não basta. Corte pelo pedúnculo. Não amadurecem depois de colhidos.",
+      "depois": "Escolha limões de tamanho desenvolvido e sumo adequado ao uso; prove se necessário, pois a cor não basta. Corte pelo pé do fruto. Não amadurecem depois de colhidos.",
+      "condicoes_conservadas": "Maturação, manuseamento e riscos do fruto sem mudança"
+    },
+    {
+      "id": "limoeiro",
+      "campo": "notas.colheita.5",
+      "antes": "Escolha limões de tamanho desenvolvido e sumo adequado ao uso; prove se necessário, pois a cor não basta. Corte pelo pedúnculo. Não amadurecem depois de colhidos.",
+      "depois": "Escolha limões de tamanho desenvolvido e sumo adequado ao uso; prove se necessário, pois a cor não basta. Corte pelo pé do fruto. Não amadurecem depois de colhidos.",
+      "condicoes_conservadas": "Maturação, manuseamento e riscos do fruto sem mudança"
+    },
+    {
+      "id": "limoeiro",
+      "campo": "notas.colheita.6",
+      "antes": "Escolha limões de tamanho desenvolvido e sumo adequado ao uso; prove se necessário, pois a cor não basta. Corte pelo pedúnculo. Não amadurecem depois de colhidos.",
+      "depois": "Escolha limões de tamanho desenvolvido e sumo adequado ao uso; prove se necessário, pois a cor não basta. Corte pelo pé do fruto. Não amadurecem depois de colhidos.",
+      "condicoes_conservadas": "Maturação, manuseamento e riscos do fruto sem mudança"
+    },
+    {
+      "id": "limoeiro",
+      "campo": "notas.colheita.7",
+      "antes": "Escolha limões de tamanho desenvolvido e sumo adequado ao uso; prove se necessário, pois a cor não basta. Corte pelo pedúnculo. Não amadurecem depois de colhidos.",
+      "depois": "Escolha limões de tamanho desenvolvido e sumo adequado ao uso; prove se necessário, pois a cor não basta. Corte pelo pé do fruto. Não amadurecem depois de colhidos.",
+      "condicoes_conservadas": "Maturação, manuseamento e riscos do fruto sem mudança"
+    },
+    {
+      "id": "limoeiro",
+      "campo": "notas.colheita.8",
+      "antes": "Escolha limões de tamanho desenvolvido e sumo adequado ao uso; prove se necessário, pois a cor não basta. Corte pelo pedúnculo. Não amadurecem depois de colhidos.",
+      "depois": "Escolha limões de tamanho desenvolvido e sumo adequado ao uso; prove se necessário, pois a cor não basta. Corte pelo pé do fruto. Não amadurecem depois de colhidos.",
+      "condicoes_conservadas": "Maturação, manuseamento e riscos do fruto sem mudança"
+    },
+    {
+      "id": "limoeiro",
+      "campo": "notas.colheita.9",
+      "antes": "Escolha limões de tamanho desenvolvido e sumo adequado ao uso; prove se necessário, pois a cor não basta. Corte pelo pedúnculo. Não amadurecem depois de colhidos.",
+      "depois": "Escolha limões de tamanho desenvolvido e sumo adequado ao uso; prove se necessário, pois a cor não basta. Corte pelo pé do fruto. Não amadurecem depois de colhidos.",
+      "condicoes_conservadas": "Maturação, manuseamento e riscos do fruto sem mudança"
+    },
+    {
+      "id": "limoeiro",
+      "campo": "notas.colheita.10",
+      "antes": "Escolha limões de tamanho desenvolvido e sumo adequado ao uso; prove se necessário, pois a cor não basta. Corte pelo pedúnculo. Não amadurecem depois de colhidos.",
+      "depois": "Escolha limões de tamanho desenvolvido e sumo adequado ao uso; prove se necessário, pois a cor não basta. Corte pelo pé do fruto. Não amadurecem depois de colhidos.",
+      "condicoes_conservadas": "Maturação, manuseamento e riscos do fruto sem mudança"
+    },
+    {
+      "id": "limoeiro",
+      "campo": "notas.colheita.11",
+      "antes": "Escolha limões de tamanho desenvolvido e sumo adequado ao uso; prove se necessário, pois a cor não basta. Corte pelo pedúnculo. Não amadurecem depois de colhidos.",
+      "depois": "Escolha limões de tamanho desenvolvido e sumo adequado ao uso; prove se necessário, pois a cor não basta. Corte pelo pé do fruto. Não amadurecem depois de colhidos.",
+      "condicoes_conservadas": "Maturação, manuseamento e riscos do fruto sem mudança"
+    },
+    {
+      "id": "limoeiro",
+      "campo": "notas.colheita.12",
+      "antes": "Escolha limões de tamanho desenvolvido e sumo adequado ao uso; prove se necessário, pois a cor não basta. Corte pelo pedúnculo. Não amadurecem depois de colhidos.",
+      "depois": "Escolha limões de tamanho desenvolvido e sumo adequado ao uso; prove se necessário, pois a cor não basta. Corte pelo pé do fruto. Não amadurecem depois de colhidos.",
+      "condicoes_conservadas": "Maturação, manuseamento e riscos do fruto sem mudança"
+    },
+    {
+      "id": "limoeiro",
+      "campo": "resistencia_geada",
+      "antes": "Proteja os frutos, a rebentação e as árvores jovens. A cultivar Eureka é particularmente sensível à geada.",
+      "depois": "Proteja os frutos, a rebentação e as árvores jovens. A variedade Eureka é particularmente sensível à geada.",
+      "condicoes_conservadas": "Referência à variedade e época mantida"
+    },
+    {
+      "id": "tangerineira",
+      "campo": "notas.colheita.1",
+      "antes": "Prove um fruto antes de colher: a cor pode enganar. Corte o pedúnculo com tesoura para não rasgar a casca. A tangerina não amadurece depois da colheita.",
+      "depois": "Prove um fruto antes de colher: a cor pode enganar. Corte o pé do fruto com tesoura para não rasgar a casca. A tangerina não amadurece depois da colheita.",
+      "condicoes_conservadas": "Maturação, manuseamento e riscos do fruto sem mudança"
+    },
+    {
+      "id": "tangerineira",
+      "campo": "notas.colheita.2",
+      "antes": "Prove um fruto antes de colher: a cor pode enganar. Corte o pedúnculo com tesoura para não rasgar a casca. A tangerina não amadurece depois da colheita.",
+      "depois": "Prove um fruto antes de colher: a cor pode enganar. Corte o pé do fruto com tesoura para não rasgar a casca. A tangerina não amadurece depois da colheita.",
+      "condicoes_conservadas": "Maturação, manuseamento e riscos do fruto sem mudança"
+    },
+    {
+      "id": "tangerineira",
+      "campo": "notas.colheita.11",
+      "antes": "Prove um fruto antes de colher: a cor pode enganar. Corte o pedúnculo com tesoura para não rasgar a casca. A tangerina não amadurece depois da colheita.",
+      "depois": "Prove um fruto antes de colher: a cor pode enganar. Corte o pé do fruto com tesoura para não rasgar a casca. A tangerina não amadurece depois da colheita.",
+      "condicoes_conservadas": "Maturação, manuseamento e riscos do fruto sem mudança"
+    },
+    {
+      "id": "tangerineira",
+      "campo": "notas.colheita.12",
+      "antes": "Prove um fruto antes de colher: a cor pode enganar. Corte o pedúnculo com tesoura para não rasgar a casca. A tangerina não amadurece depois da colheita.",
+      "depois": "Prove um fruto antes de colher: a cor pode enganar. Corte o pé do fruto com tesoura para não rasgar a casca. A tangerina não amadurece depois da colheita.",
+      "condicoes_conservadas": "Maturação, manuseamento e riscos do fruto sem mudança"
+    },
+    {
+      "id": "diospireiro",
+      "campo": "notas.colheita.10",
+      "antes": "Colha com a cor própria da variedade, cortando o pedúnculo. O dióspiro adstringente só deve ser comido quando estiver muito mole e sem adstringência.",
+      "depois": "Colha com a cor própria da variedade, cortando o pé do fruto. O dióspiro que aperta a boca só deve ser comido quando estiver muito mole e já não deixar a boca seca.",
+      "condicoes_conservadas": "Maturação, manuseamento e riscos do fruto sem mudança"
+    },
+    {
+      "id": "diospireiro",
+      "campo": "notas.colheita.11",
+      "antes": "Colha com a cor própria da variedade, cortando o pedúnculo. O dióspiro adstringente só deve ser comido quando estiver muito mole e sem adstringência.",
+      "depois": "Colha com a cor própria da variedade, cortando o pé do fruto. O dióspiro que aperta a boca só deve ser comido quando estiver muito mole e já não deixar a boca seca.",
+      "condicoes_conservadas": "Maturação, manuseamento e riscos do fruto sem mudança"
+    },
+    {
+      "id": "diospireiro",
+      "campo": "floracao",
+      "antes": "Floresce nos rebentos do ano, várias semanas após a abertura dos gomos. A data depende da cultivar e da primavera.",
+      "depois": "Floresce nos rebentos do ano, várias semanas após a abertura dos gomos. A data depende da variedade e da primavera.",
+      "condicoes_conservadas": "Referência à variedade e época mantida"
+    },
+    {
+      "id": "feijoa",
+      "campo": "floracao",
+      "antes": "Floresce geralmente do fim da primavera ao início do verão. A necessidade de polinização cruzada varia com a cultivar.",
+      "depois": "Floresce geralmente do fim da primavera ao início do verão. A necessidade de polinização cruzada varia com a variedade.",
+      "condicoes_conservadas": "Referência à variedade e época mantida"
+    },
+    {
+      "id": "feijoa",
+      "campo": "resistencia_geada",
+      "antes": "A tolerância ao frio varia com a idade e a cultivar. Abrigue plantas jovens das geadas fortes.",
+      "depois": "A tolerância ao frio varia com a idade e a variedade. Abrigue plantas jovens das geadas fortes.",
+      "condicoes_conservadas": "Referência à variedade e época mantida"
+    },
+    {
+      "id": "figueira",
+      "campo": "floracao",
+      "antes": "As flores desenvolvem-se dentro dos figos jovens. A época e o número de produções dependem da cultivar.",
+      "depois": "As flores desenvolvem-se dentro dos figos jovens. A época e o número de produções dependem da variedade.",
+      "condicoes_conservadas": "Referência à variedade e época mantida"
+    },
+    {
+      "id": "macieira",
+      "campo": "floracao",
+      "antes": "Na primavera, com época variável conforme a cultivar. Escolha um polinizador compatível com floração coincidente.",
+      "depois": "Na primavera, com época variável conforme a variedade. Escolha um polinizador compatível com floração coincidente.",
+      "condicoes_conservadas": "Referência à variedade e época mantida"
+    },
+    {
+      "id": "nectarina",
+      "campo": "floracao",
+      "antes": "Floração precoce, no fim do inverno ou início da primavera, conforme a cultivar e o local.",
+      "depois": "Floração precoce, no fim do inverno ou início da primavera, conforme a variedade e o local.",
+      "condicoes_conservadas": "Referência à variedade e época mantida"
+    },
+    {
+      "id": "nogueira",
+      "campo": "resistencia_geada",
+      "antes": "As geadas tardias podem danificar rebentos e flores. A época de abertura dos gomos varia entre cultivares.",
+      "depois": "As geadas tardias podem danificar rebentos e flores. A época de abertura dos gomos varia entre variedades.",
+      "condicoes_conservadas": "Referência à variedade e época mantida"
+    },
+    {
+      "id": "oliveira",
+      "campo": "floracao",
+      "antes": "Em Portugal ocorre geralmente de abril a junho, consoante região, cultivar e ano.",
+      "depois": "Em Portugal ocorre geralmente de abril a junho, consoante região, variedade e ano.",
+      "condicoes_conservadas": "Referência à variedade e época mantida"
+    },
+    {
+      "id": "pessegueiro",
+      "campo": "floracao",
+      "antes": "Floração precoce, no fim do inverno ou início da primavera, conforme a cultivar e o local.",
+      "depois": "Floração precoce, no fim do inverno ou início da primavera, conforme a variedade e o local.",
+      "condicoes_conservadas": "Referência à variedade e época mantida"
+    },
+    {
+      "id": "romazeira",
+      "campo": "floracao",
+      "antes": "Floresce do fim da primavera ao verão, variando com a cultivar e as condições.",
+      "depois": "Floresce do fim da primavera ao verão, variando com a variedade e as condições.",
+      "condicoes_conservadas": "Referência à variedade e época mantida"
+    },
+    {
+      "id": "kiwi",
+      "campo": "notas.colheita.10",
+      "antes": "Colha frutos desenvolvidos, ainda firmes, antes das geadas fortes; não espere que amoleçam na planta. Corte pelo pedúnculo e deixe amadurecer depois de colher.",
+      "depois": "Colha frutos desenvolvidos, ainda firmes, antes das geadas fortes; não espere que amoleçam na planta. Corte pelo pé do fruto e deixe amadurecer depois de colher.",
+      "condicoes_conservadas": "Maturação, manuseamento e riscos do fruto sem mudança"
+    },
+    {
+      "id": "kiwi",
+      "campo": "notas.colheita.11",
+      "antes": "Colha frutos desenvolvidos, ainda firmes, antes das geadas fortes; não espere que amoleçam na planta. Corte pelo pedúnculo e deixe amadurecer depois de colher.",
+      "depois": "Colha frutos desenvolvidos, ainda firmes, antes das geadas fortes; não espere que amoleçam na planta. Corte pelo pé do fruto e deixe amadurecer depois de colher.",
+      "condicoes_conservadas": "Maturação, manuseamento e riscos do fruto sem mudança"
+    },
+    {
+      "id": "mirtilo",
+      "campo": "floracao",
+      "antes": "Floresce na primavera. A época varia com a variedade; cultivares de floração coincidente favorecem a polinização cruzada.",
+      "depois": "Floresce na primavera. A época varia com a variedade; variedades de floração coincidente favorecem a polinização cruzada.",
+      "condicoes_conservadas": "Referência à variedade e época mantida"
+    },
+    {
+      "id": "uva_mesa",
+      "campo": "notas.colheita.8",
+      "antes": "Prove vários bagos do cacho: devem estar doces e com cor própria. A uva não amadurece depois de cortada. Corte o cacho inteiro pelo pedúnculo, sem esmagar bagos.",
+      "depois": "Prove vários bagos do cacho: devem estar doces e com cor própria. A uva não amadurece depois de cortada. Corte o cacho inteiro pelo pé do cacho, sem esmagar bagos.",
+      "condicoes_conservadas": "Maturação, manuseamento e riscos do fruto sem mudança"
+    },
+    {
+      "id": "uva_mesa",
+      "campo": "notas.colheita.9",
+      "antes": "Prove vários bagos do cacho: devem estar doces e com cor própria. A uva não amadurece depois de cortada. Corte o cacho inteiro pelo pedúnculo, sem esmagar bagos.",
+      "depois": "Prove vários bagos do cacho: devem estar doces e com cor própria. A uva não amadurece depois de cortada. Corte o cacho inteiro pelo pé do cacho, sem esmagar bagos.",
+      "condicoes_conservadas": "Maturação, manuseamento e riscos do fruto sem mudança"
+    },
+    {
+      "id": "uva_mesa",
+      "campo": "notas.colheita.10",
+      "antes": "Prove vários bagos do cacho: devem estar doces e com cor própria. A uva não amadurece depois de cortada. Corte o cacho inteiro pelo pedúnculo, sem esmagar bagos.",
+      "depois": "Prove vários bagos do cacho: devem estar doces e com cor própria. A uva não amadurece depois de cortada. Corte o cacho inteiro pelo pé do cacho, sem esmagar bagos.",
+      "condicoes_conservadas": "Maturação, manuseamento e riscos do fruto sem mudança"
+    },
+    {
+      "id": "tomilho",
+      "campo": "resistencia_geada",
+      "antes": "A tolerância varia entre espécies e cultivares. Confirme a rusticidade da planta identificada.",
+      "depois": "A tolerância varia entre espécies e variedades. Confirme a rusticidade da planta identificada.",
+      "condicoes_conservadas": "Referência à variedade e época mantida"
+    },
+    {
+      "id": "cerejeira_japao",
+      "campo": "floracao",
+      "antes": "Flores na primavera; a data varia com a cultivar.",
+      "depois": "Flores na primavera; a data varia com a variedade.",
+      "condicoes_conservadas": "Referência à variedade e época mantida"
+    },
+    {
+      "id": "choupo",
+      "campo": "resistencia_geada",
+      "antes": "A tolerância varia entre espécies e cultivares. Confirme a rusticidade da planta identificada.",
+      "depois": "A tolerância varia entre espécies e variedades. Confirme a rusticidade da planta identificada.",
+      "condicoes_conservadas": "Referência à variedade e época mantida"
+    },
+    {
+      "id": "azalea",
+      "campo": "floracao",
+      "antes": "Normalmente na primavera. A época varia com espécie e cultivar.",
+      "depois": "Normalmente na primavera. A época varia com espécie e variedade.",
+      "condicoes_conservadas": "Referência à variedade e época mantida"
+    },
+    {
+      "id": "azalea",
+      "campo": "resistencia_geada",
+      "antes": "A geada pode danificar as flores. Confirme a rusticidade da cultivar.",
+      "depois": "A geada pode danificar as flores. Confirme a rusticidade da variedade.",
+      "condicoes_conservadas": "Referência à variedade e época mantida"
+    },
+    {
+      "id": "camelia",
+      "campo": "floracao",
+      "antes": "Do fim do inverno à primavera, conforme a cultivar.",
+      "depois": "Do fim do inverno à primavera, conforme a variedade.",
+      "condicoes_conservadas": "Referência à variedade e época mantida"
+    },
+    {
+      "id": "crisantemo",
+      "campo": "floracao",
+      "antes": "Habitualmente do fim do verão ao outono. A época depende da cultivar e do comprimento do dia.",
+      "depois": "Habitualmente do fim do verão ao outono. A época depende da variedade e do comprimento do dia.",
+      "condicoes_conservadas": "Referência à variedade e época mantida"
+    },
+    {
+      "id": "crisantemo",
+      "campo": "resistencia_geada",
+      "antes": "A tolerância varia entre espécies e cultivares. Confirme a rusticidade da planta identificada.",
+      "depois": "A tolerância varia entre espécies e variedades. Confirme a rusticidade da planta identificada.",
+      "condicoes_conservadas": "Referência à variedade e época mantida"
+    },
+    {
+      "id": "hamamelis",
+      "campo": "floracao",
+      "antes": "Em muitos cultivares, do fim do outono ao fim do inverno; confirme a espécie.",
+      "depois": "Em muitos variedades, do fim do outono ao fim do inverno; confirme a espécie.",
+      "condicoes_conservadas": "Referência à variedade e época mantida"
+    },
+    {
+      "id": "hamamelis",
+      "campo": "resistencia_geada",
+      "antes": "A tolerância varia entre espécies e cultivares. Confirme a rusticidade da planta identificada.",
+      "depois": "A tolerância varia entre espécies e variedades. Confirme a rusticidade da planta identificada.",
+      "condicoes_conservadas": "Referência à variedade e época mantida"
+    },
+    {
+      "id": "lantana",
+      "campo": "floracao",
+      "antes": "Flores do fim da primavera ao outono. Espécie invasora: não cultivar nem propagar.",
+      "depois": "Flores do fim da primavera ao outono. Espécie invasora: não variedade nem propagar.",
+      "condicoes_conservadas": "Referência à variedade e época mantida"
+    },
+    {
+      "id": "osmanto",
+      "campo": "resistencia_geada",
+      "antes": "A tolerância varia entre espécies e cultivares. Confirme a rusticidade da planta identificada.",
+      "depois": "A tolerância varia entre espécies e variedades. Confirme a rusticidade da planta identificada.",
+      "condicoes_conservadas": "Referência à variedade e época mantida"
+    },
+    {
+      "id": "roseira",
+      "campo": "resistencia_geada",
+      "antes": "A tolerância varia entre espécies e cultivares. Confirme a rusticidade da planta identificada.",
+      "depois": "A tolerância varia entre espécies e variedades. Confirme a rusticidade da planta identificada.",
+      "condicoes_conservadas": "Referência à variedade e época mantida"
+    },
+    {
+      "id": "tamargueira",
+      "campo": "resistencia_geada",
+      "antes": "A tolerância varia entre espécies e cultivares. Confirme a rusticidade da planta identificada.",
+      "depois": "A tolerância varia entre espécies e variedades. Confirme a rusticidade da planta identificada.",
+      "condicoes_conservadas": "Referência à variedade e época mantida"
+    },
+    {
+      "id": "alho",
+      "campo": "floracao",
+      "antes": "Cultivados para bolbo. Hastes florais podem aparecer consoante a cultivar e o frio.",
+      "depois": "Cultivados para bolbo. Hastes florais podem aparecer consoante a variedade e o frio.",
+      "condicoes_conservadas": "Referência à variedade e época mantida"
+    },
+    {
+      "id": "batata",
+      "campo": "floracao",
+      "antes": "As flores podem aparecer durante o crescimento, mas a presença de flores varia com a cultivar.",
+      "depois": "As flores podem aparecer durante o crescimento, mas a presença de flores varia com a variedade.",
+      "condicoes_conservadas": "Referência à variedade e época mantida"
+    },
+    {
+      "id": "cebola",
+      "campo": "floracao",
+      "antes": "Cultivados para bolbo. Hastes florais podem aparecer consoante a cultivar e o frio.",
+      "depois": "Cultivados para bolbo. Hastes florais podem aparecer consoante a variedade e o frio.",
+      "condicoes_conservadas": "Referência à variedade e época mantida"
+    },
+    {
+      "id": "cebola",
+      "campo": "resistencia_geada",
+      "antes": "Variedades de outono já bem enraizadas toleram algum frio. Proteja mudas e cultivares mais sensíveis de geadas fortes.",
+      "depois": "Variedades de outono já bem enraizadas toleram algum frio. Proteja mudas e variedades mais sensíveis de geadas fortes.",
+      "condicoes_conservadas": "Referência à variedade e época mantida"
+    },
+    {
+      "id": "endivia",
+      "campo": "resistencia_geada",
+      "antes": "A tolerância depende da cultivar. Use abrigo ligeiro para proteger folhas e mudas quando houver geada.",
+      "depois": "A tolerância depende da variedade. Use abrigo ligeiro para proteger folhas e mudas quando houver geada.",
+      "condicoes_conservadas": "Referência à variedade e época mantida"
+    },
+    {
+      "id": "pimento_padron",
+      "campo": "notas.colheita.6",
+      "antes": "Colha verde-claro, ainda tenro e imaturo, em regra com 3,5–5,5 cm. Corte pelo pedúnculo sem rasgar a planta; apanhe várias vezes ao longo da produção.",
+      "depois": "Colha verde-claro, ainda tenro e imaturo, em regra com 3,5–5,5 cm. Corte pelo pé do fruto sem rasgar a planta; apanhe várias vezes ao longo da produção.",
+      "condicoes_conservadas": "Maturação, manuseamento e riscos do fruto sem mudança"
+    },
+    {
+      "id": "pimento_padron",
+      "campo": "notas.colheita.7",
+      "antes": "Colha verde-claro, ainda tenro e imaturo, em regra com 3,5–5,5 cm. Corte pelo pedúnculo sem rasgar a planta; apanhe várias vezes ao longo da produção.",
+      "depois": "Colha verde-claro, ainda tenro e imaturo, em regra com 3,5–5,5 cm. Corte pelo pé do fruto sem rasgar a planta; apanhe várias vezes ao longo da produção.",
+      "condicoes_conservadas": "Maturação, manuseamento e riscos do fruto sem mudança"
+    },
+    {
+      "id": "pimento_padron",
+      "campo": "notas.colheita.8",
+      "antes": "Colha verde-claro, ainda tenro e imaturo, em regra com 3,5–5,5 cm. Corte pelo pedúnculo sem rasgar a planta; apanhe várias vezes ao longo da produção.",
+      "depois": "Colha verde-claro, ainda tenro e imaturo, em regra com 3,5–5,5 cm. Corte pelo pé do fruto sem rasgar a planta; apanhe várias vezes ao longo da produção.",
+      "condicoes_conservadas": "Maturação, manuseamento e riscos do fruto sem mudança"
+    },
+    {
+      "id": "pimento_padron",
+      "campo": "notas.colheita.9",
+      "antes": "Colha verde-claro, ainda tenro e imaturo, em regra com 3,5–5,5 cm. Corte pelo pedúnculo sem rasgar a planta; apanhe várias vezes ao longo da produção.",
+      "depois": "Colha verde-claro, ainda tenro e imaturo, em regra com 3,5–5,5 cm. Corte pelo pé do fruto sem rasgar a planta; apanhe várias vezes ao longo da produção.",
+      "condicoes_conservadas": "Maturação, manuseamento e riscos do fruto sem mudança"
+    },
+    {
+      "id": "pimento_padron",
+      "campo": "notas.colheita.10",
+      "antes": "Colha verde-claro, ainda tenro e imaturo, em regra com 3,5–5,5 cm. Corte pelo pedúnculo sem rasgar a planta; apanhe várias vezes ao longo da produção.",
+      "depois": "Colha verde-claro, ainda tenro e imaturo, em regra com 3,5–5,5 cm. Corte pelo pé do fruto sem rasgar a planta; apanhe várias vezes ao longo da produção.",
+      "condicoes_conservadas": "Maturação, manuseamento e riscos do fruto sem mudança"
+    },
+    {
+      "id": "narciso",
+      "campo": "floracao",
+      "antes": "Do fim do inverno à primavera, conforme a espécie e a cultivar.",
+      "depois": "Do fim do inverno à primavera, conforme a espécie e a variedade.",
+      "condicoes_conservadas": "Referência à variedade e época mantida"
+    },
+    {
+      "id": "narciso",
+      "campo": "resistencia_geada",
+      "antes": "A tolerância varia entre espécies e cultivares. Confirme a rusticidade da planta identificada.",
+      "depois": "A tolerância varia entre espécies e variedades. Confirme a rusticidade da planta identificada.",
+      "condicoes_conservadas": "Referência à variedade e época mantida"
+    },
+    {
+      "id": "tulipa",
+      "campo": "floracao",
+      "antes": "Na primavera, com cultivares precoces, médias e tardias.",
+      "depois": "Na primavera, com variedades precoces, médias e tardias.",
+      "condicoes_conservadas": "Referência à variedade e época mantida"
+    },
+    {
+      "id": "ameixeira_jardim",
+      "campo": "floracao",
+      "antes": "Floração precoce, no fim do inverno ou início da primavera, dependente da cultivar e do clima.",
+      "depois": "Floração precoce, no fim do inverno ou início da primavera, dependente da variedade e do clima.",
+      "condicoes_conservadas": "Referência à variedade e época mantida"
+    },
+    {
+      "id": "ameixeira",
+      "campo": "adubacao",
+      "antes": "Ajuste ao vigor e à análise do solo. Em plantas de jardim, use cobertura orgânica e reforce apenas se houver carência.",
+      "depois": "Ajuste o adubo à força do crescimento e à análise da terra. No jardim, ponha folhas, casca ou composto sobre o solo; adube mais só se faltar algum nutriente.",
+      "condicoes_conservadas": "Sem novas doses; mesma condição de análise de solo, vaso, crescimento ou fase da planta"
+    },
+    {
+      "id": "amendoeira",
+      "campo": "adubacao",
+      "antes": "Ajuste ao vigor e à análise do solo. Em plantas de jardim, use cobertura orgânica e reforce apenas se houver carência.",
+      "depois": "Ajuste o adubo à força do crescimento e à análise da terra. No jardim, ponha folhas, casca ou composto sobre o solo; adube mais só se faltar algum nutriente.",
+      "condicoes_conservadas": "Sem novas doses; mesma condição de análise de solo, vaso, crescimento ou fase da planta"
+    },
+    {
+      "id": "amoreira",
+      "campo": "adubacao",
+      "antes": "Em solo com cobertura orgânica regular não adube por rotina. Corrija carências confirmadas.",
+      "depois": "Se já cobre regularmente a terra com folhas, casca ou composto, não adube por rotina. Corrija apenas faltas de nutrientes confirmadas.",
+      "condicoes_conservadas": "Sem novas doses; mesma condição de análise de solo, vaso, crescimento ou fase da planta"
+    },
+    {
+      "id": "aveleira",
+      "campo": "adubacao",
+      "antes": "Ajuste ao vigor e à análise do solo. Em plantas de jardim, use cobertura orgânica e reforce apenas se houver carência.",
+      "depois": "Ajuste o adubo à força do crescimento e à análise da terra. No jardim, ponha folhas, casca ou composto sobre o solo; adube mais só se faltar algum nutriente.",
+      "condicoes_conservadas": "Sem novas doses; mesma condição de análise de solo, vaso, crescimento ou fase da planta"
+    },
+    {
+      "id": "castanheiro",
+      "campo": "adubacao",
+      "antes": "Baseie a adubação em análise de terra e, no souto produtivo, em análise foliar.",
+      "depois": "Adube conforme a análise da terra e, no souto produtivo, a análise de nutrientes feita às folhas.",
+      "condicoes_conservadas": "Sem novas doses; mesma condição de análise de solo, vaso, crescimento ou fase da planta"
+    },
+    {
+      "id": "cerejeira",
+      "campo": "adubacao",
+      "antes": "Ajuste ao vigor e à análise do solo. Em plantas de jardim, use cobertura orgânica e reforce apenas se houver carência.",
+      "depois": "Ajuste o adubo à força do crescimento e à análise da terra. No jardim, ponha folhas, casca ou composto sobre o solo; adube mais só se faltar algum nutriente.",
+      "condicoes_conservadas": "Sem novas doses; mesma condição de análise de solo, vaso, crescimento ou fase da planta"
+    },
+    {
+      "id": "laranjeira",
+      "campo": "adubacao",
+      "antes": "Ajuste a adubação ao vigor e às carências. Em vaso, use adubo para citrinos seguindo o rótulo.",
+      "depois": "Ajuste o adubo à força do crescimento e à falta de nutrientes confirmada. Em vaso, use adubo para citrinos conforme o rótulo.",
+      "condicoes_conservadas": "Sem novas doses; mesma condição de análise de solo, vaso, crescimento ou fase da planta"
+    },
+    {
+      "id": "limoeiro",
+      "campo": "adubacao",
+      "antes": "Ajuste a adubação ao vigor e às carências. Em vaso, use adubo para citrinos seguindo o rótulo.",
+      "depois": "Ajuste o adubo à força do crescimento e à falta de nutrientes confirmada. Em vaso, use adubo para citrinos conforme o rótulo.",
+      "condicoes_conservadas": "Sem novas doses; mesma condição de análise de solo, vaso, crescimento ou fase da planta"
+    },
+    {
+      "id": "tangerineira",
+      "campo": "adubacao",
+      "antes": "Ajuste a adubação ao vigor e às carências. Em vaso, use adubo para citrinos seguindo o rótulo.",
+      "depois": "Ajuste o adubo à força do crescimento e à falta de nutrientes confirmada. Em vaso, use adubo para citrinos conforme o rótulo.",
+      "condicoes_conservadas": "Sem novas doses; mesma condição de análise de solo, vaso, crescimento ou fase da planta"
+    },
+    {
+      "id": "damasqueiro",
+      "campo": "adubacao",
+      "antes": "Ajuste ao vigor e à análise do solo. Em plantas de jardim, use cobertura orgânica e reforce apenas se houver carência.",
+      "depois": "Ajuste o adubo à força do crescimento e à análise da terra. No jardim, ponha folhas, casca ou composto sobre o solo; adube mais só se faltar algum nutriente.",
+      "condicoes_conservadas": "Sem novas doses; mesma condição de análise de solo, vaso, crescimento ou fase da planta"
+    },
+    {
+      "id": "diospireiro",
+      "campo": "adubacao",
+      "antes": "Ajuste ao vigor e à análise do solo. Evite doses fortes de azoto de ação rápida, que podem agravar a queda de frutos.",
+      "depois": "Ajuste o adubo à força do crescimento e à análise da terra. Evite muito azoto de ação rápida, que pode aumentar a queda de frutos.",
+      "condicoes_conservadas": "Sem novas doses; mesma condição de análise de solo, vaso, crescimento ou fase da planta"
+    },
+    {
+      "id": "feijoa",
+      "campo": "adubacao",
+      "antes": "Ajuste ao vigor e à análise do solo. Em plantas de jardim, use cobertura orgânica e reforce apenas se houver carência.",
+      "depois": "Ajuste o adubo à força do crescimento e à análise da terra. No jardim, ponha folhas, casca ou composto sobre o solo; adube mais só se faltar algum nutriente.",
+      "condicoes_conservadas": "Sem novas doses; mesma condição de análise de solo, vaso, crescimento ou fase da planta"
+    },
+    {
+      "id": "figueira",
+      "campo": "adubacao",
+      "antes": "Evite excesso de azoto. Em vaso, use alimentação moderada na época de crescimento.",
+      "depois": "Evite excesso de azoto (nutriente que estimula folhas). Em vaso, adube moderadamente durante o crescimento.",
+      "condicoes_conservadas": "Sem novas doses; mesma condição de análise de solo, vaso, crescimento ou fase da planta"
+    },
+    {
+      "id": "macieira",
+      "campo": "adubacao",
+      "antes": "Use cobertura de composto ou estrume bem curtido. Em pomar, ajuste a fertilização à análise do solo e ao vigor.",
+      "depois": "Cubra o solo com composto ou estrume bem curtido. No pomar, ajuste o adubo à análise da terra e à força do crescimento.",
+      "condicoes_conservadas": "Sem novas doses; mesma condição de análise de solo, vaso, crescimento ou fase da planta"
+    },
+    {
+      "id": "marmeleiro",
+      "campo": "adubacao",
+      "antes": "Ajuste ao vigor e à análise do solo. Em plantas de jardim, use cobertura orgânica e reforce apenas se houver carência.",
+      "depois": "Ajuste o adubo à força do crescimento e à análise da terra. No jardim, ponha folhas, casca ou composto sobre o solo; adube mais só se faltar algum nutriente.",
+      "condicoes_conservadas": "Sem novas doses; mesma condição de análise de solo, vaso, crescimento ou fase da planta"
+    },
+    {
+      "id": "medronheiro",
+      "campo": "adubacao",
+      "antes": "Use cobertura orgânica e avalie o vigor antes de reforçar a adubação. Corrija carências demonstradas, sem aplicar doses fixas de rotina.",
+      "depois": "Cubra a terra com folhas, casca ou composto. Veja a força do crescimento antes de adubar mais; corrija só a falta de nutrientes confirmada, sem doses fixas de rotina.",
+      "condicoes_conservadas": "Sem novas doses; mesma condição de análise de solo, vaso, crescimento ou fase da planta"
+    },
+    {
+      "id": "nectarina",
+      "campo": "adubacao",
+      "antes": "Ajuste ao vigor e à análise do solo. Em plantas de jardim, use cobertura orgânica e reforce apenas se houver carência.",
+      "depois": "Ajuste o adubo à força do crescimento e à análise da terra. No jardim, ponha folhas, casca ou composto sobre o solo; adube mais só se faltar algum nutriente.",
+      "condicoes_conservadas": "Sem novas doses; mesma condição de análise de solo, vaso, crescimento ou fase da planta"
+    },
+    {
+      "id": "nespereira",
+      "campo": "adubacao",
+      "antes": "Ajuste ao vigor. Em plantas estabelecidas, evite excesso de azoto e use análise do solo para orientar reforços.",
+      "depois": "Adube segundo a força do crescimento. Em plantas já bem enraizadas, evite excesso de azoto e use a análise da terra para decidir reforços.",
+      "condicoes_conservadas": "Sem novas doses; mesma condição de análise de solo, vaso, crescimento ou fase da planta"
+    },
+    {
+      "id": "nogueira",
+      "campo": "adubacao",
+      "antes": "Ajuste ao vigor e à análise do solo. Em plantas de jardim, use cobertura orgânica e reforce apenas se houver carência.",
+      "depois": "Ajuste o adubo à força do crescimento e à análise da terra. No jardim, ponha folhas, casca ou composto sobre o solo; adube mais só se faltar algum nutriente.",
+      "condicoes_conservadas": "Sem novas doses; mesma condição de análise de solo, vaso, crescimento ou fase da planta"
+    },
+    {
+      "id": "oliveira",
+      "campo": "adubacao",
+      "antes": "Ajuste à análise e ao vigor. Em terra de jardim não adube por rotina se crescer bem.",
+      "depois": "Ajuste o adubo à análise da terra e à força do crescimento. No jardim, não adube por rotina se a planta crescer bem.",
+      "condicoes_conservadas": "Sem novas doses; mesma condição de análise de solo, vaso, crescimento ou fase da planta"
+    },
+    {
+      "id": "pereira",
+      "campo": "adubacao",
+      "antes": "Aplique cobertura orgânica na primavera. Ajuste o reforço ao vigor da árvore e ao tipo de cultivo.",
+      "depois": "Na primavera, cubra a terra com folhas, casca ou composto. Ajuste o adubo à força do crescimento e ao modo de cultivo.",
+      "condicoes_conservadas": "Sem novas doses; mesma condição de análise de solo, vaso, crescimento ou fase da planta"
+    },
+    {
+      "id": "pessegueiro",
+      "campo": "adubacao",
+      "antes": "Ajuste ao vigor e à análise do solo. Em plantas de jardim, use cobertura orgânica e reforce apenas se houver carência.",
+      "depois": "Ajuste o adubo à força do crescimento e à análise da terra. No jardim, ponha folhas, casca ou composto sobre o solo; adube mais só se faltar algum nutriente.",
+      "condicoes_conservadas": "Sem novas doses; mesma condição de análise de solo, vaso, crescimento ou fase da planta"
+    },
+    {
+      "id": "pistacheiro",
+      "campo": "adubacao",
+      "antes": "Ajuste ao vigor e à análise do solo. Em plantas de jardim, use cobertura orgânica e reforce apenas se houver carência.",
+      "depois": "Ajuste o adubo à força do crescimento e à análise da terra. No jardim, ponha folhas, casca ou composto sobre o solo; adube mais só se faltar algum nutriente.",
+      "condicoes_conservadas": "Sem novas doses; mesma condição de análise de solo, vaso, crescimento ou fase da planta"
+    },
+    {
+      "id": "romazeira",
+      "campo": "adubacao",
+      "antes": "Ajuste ao vigor e à análise do solo. Em plantas de jardim, use cobertura orgânica e reforce apenas se houver carência.",
+      "depois": "Ajuste o adubo à força do crescimento e à análise da terra. No jardim, ponha folhas, casca ou composto sobre o solo; adube mais só se faltar algum nutriente.",
+      "condicoes_conservadas": "Sem novas doses; mesma condição de análise de solo, vaso, crescimento ou fase da planta"
+    },
+    {
+      "id": "framboeseira",
+      "campo": "adubacao",
+      "antes": "Use cobertura orgânica. Ajuste a adubação ao crescimento e à fertilidade do solo.",
+      "depois": "Cubra a terra com folhas, casca ou composto. Ajuste o adubo ao crescimento e à fertilidade da terra.",
+      "condicoes_conservadas": "Sem novas doses; mesma condição de análise de solo, vaso, crescimento ou fase da planta"
+    },
+    {
+      "id": "groselheira",
+      "campo": "adubacao",
+      "antes": "Ajuste ao vigor e à análise do solo. Em plantas de jardim, use cobertura orgânica e reforce apenas se houver carência.",
+      "depois": "Ajuste o adubo à força do crescimento e à análise da terra. No jardim, ponha folhas, casca ou composto sobre o solo; adube mais só se faltar algum nutriente.",
+      "condicoes_conservadas": "Sem novas doses; mesma condição de análise de solo, vaso, crescimento ou fase da planta"
+    },
+    {
+      "id": "kiwi",
+      "campo": "adubacao",
+      "antes": "Ajuste a fertilização à idade e ao vigor. Evite concentrar adubo junto ao colo ou às raízes novas.",
+      "depois": "Ajuste o adubo à idade e à força do crescimento. Não o concentre junto à base do tronco nem às raízes novas.",
+      "condicoes_conservadas": "Sem novas doses; mesma condição de análise de solo, vaso, crescimento ou fase da planta"
+    },
+    {
+      "id": "mirtilo",
+      "campo": "adubacao",
+      "antes": "Em solo com cobertura orgânica regular, evite adubação de rotina. Em vaso ou perante uma carência confirmada, use adubo próprio para plantas acidófilas.",
+      "depois": "Se já cobre a terra com folhas, casca ou composto, não adube por rotina. Em vaso ou se confirmar falta de nutrientes, use adubo para plantas de solo ácido.",
+      "condicoes_conservadas": "Sem novas doses; mesma condição de análise de solo, vaso, crescimento ou fase da planta"
+    },
+    {
+      "id": "morangueiro",
+      "campo": "adubacao",
+      "antes": "No solo fértil com cobertura orgânica, dispense o reforço se produzir bem. Para vasos, ajuste a alimentação à cultura durante o crescimento.",
+      "depois": "Em solo fértil coberto com folhas, casca ou composto, não adube mais se produzir bem. Em vaso, ajuste o adubo à planta durante o crescimento.",
+      "condicoes_conservadas": "Sem novas doses; mesma condição de análise de solo, vaso, crescimento ou fase da planta"
+    },
+    {
+      "id": "uva_mesa",
+      "campo": "adubacao",
+      "antes": "Adube segundo a análise do solo e o vigor. Evite excesso de azoto, sobretudo em cepas vigorosas.",
+      "depois": "Adube conforme a análise da terra e a força do crescimento. Evite excesso de azoto (nutriente que estimula as folhas), sobretudo em videiras que crescem muito.",
+      "condicoes_conservadas": "Sem novas doses; mesma condição de análise de solo, vaso, crescimento ou fase da planta"
+    },
+    {
+      "id": "videira",
+      "campo": "adubacao",
+      "antes": "Adube segundo a análise do solo e o vigor. Evite excesso de azoto, sobretudo em cepas vigorosas.",
+      "depois": "Adube conforme a análise da terra e a força do crescimento. Evite excesso de azoto (nutriente que estimula as folhas), sobretudo em videiras que crescem muito.",
+      "condicoes_conservadas": "Sem novas doses; mesma condição de análise de solo, vaso, crescimento ou fase da planta"
+    },
+    {
+      "id": "alecrim",
+      "campo": "adubacao",
+      "antes": "Em solo de jardim, evite adubar de rotina. Em vaso ou perante carência confirmada, faça um reforço moderado.",
+      "depois": "No jardim, não adube por rotina. Em vaso ou se confirmar falta de nutrientes, dê uma quantidade moderada de adubo.",
+      "condicoes_conservadas": "Sem novas doses; mesma condição de análise de solo, vaso, crescimento ou fase da planta"
+    },
+    {
+      "id": "coentros",
+      "campo": "adubacao",
+      "antes": "Em vaso, reforce a alimentação durante o crescimento seguindo o rótulo. No solo, ajuste ao vigor e à fertilidade.",
+      "depois": "Em vaso, dê adubo durante o crescimento, seguindo o rótulo. Na terra, ajuste-o à força do crescimento e à fertilidade.",
+      "condicoes_conservadas": "Sem novas doses; mesma condição de análise de solo, vaso, crescimento ou fase da planta"
+    },
+    {
+      "id": "lavanda",
+      "campo": "adubacao",
+      "antes": "Em solo de jardim, evite adubar de rotina. Em vaso ou perante carência confirmada, faça um reforço moderado.",
+      "depois": "No jardim, não adube por rotina. Em vaso ou se confirmar falta de nutrientes, dê uma quantidade moderada de adubo.",
+      "condicoes_conservadas": "Sem novas doses; mesma condição de análise de solo, vaso, crescimento ou fase da planta"
+    },
+    {
+      "id": "loureiro",
+      "campo": "adubacao",
+      "antes": "Em vaso, reforce a alimentação durante o crescimento seguindo o rótulo. No solo, ajuste ao vigor e à fertilidade.",
+      "depois": "Em vaso, dê adubo durante o crescimento, seguindo o rótulo. Na terra, ajuste-o à força do crescimento e à fertilidade.",
+      "condicoes_conservadas": "Sem novas doses; mesma condição de análise de solo, vaso, crescimento ou fase da planta"
+    },
+    {
+      "id": "manjericao",
+      "campo": "adubacao",
+      "antes": "Em vaso, reforce a alimentação durante o crescimento seguindo o rótulo. No solo, ajuste ao vigor e à fertilidade.",
+      "depois": "Em vaso, dê adubo durante o crescimento, seguindo o rótulo. Na terra, ajuste-o à força do crescimento e à fertilidade.",
+      "condicoes_conservadas": "Sem novas doses; mesma condição de análise de solo, vaso, crescimento ou fase da planta"
+    },
+    {
+      "id": "salsa",
+      "campo": "adubacao",
+      "antes": "Em vaso, reforce a alimentação durante o crescimento seguindo o rótulo. No solo, ajuste ao vigor e à fertilidade.",
+      "depois": "Em vaso, dê adubo durante o crescimento, seguindo o rótulo. Na terra, ajuste-o à força do crescimento e à fertilidade.",
+      "condicoes_conservadas": "Sem novas doses; mesma condição de análise de solo, vaso, crescimento ou fase da planta"
+    },
+    {
+      "id": "salva",
+      "campo": "adubacao",
+      "antes": "Em solo de jardim, evite adubar de rotina. Em vaso ou perante carência confirmada, faça um reforço moderado.",
+      "depois": "No jardim, não adube por rotina. Em vaso ou se confirmar falta de nutrientes, dê uma quantidade moderada de adubo.",
+      "condicoes_conservadas": "Sem novas doses; mesma condição de análise de solo, vaso, crescimento ou fase da planta"
+    },
+    {
+      "id": "tomilho",
+      "campo": "adubacao",
+      "antes": "Em solo de jardim, evite adubar de rotina. Em vaso ou perante carência confirmada, faça um reforço moderado.",
+      "depois": "No jardim, não adube por rotina. Em vaso ou se confirmar falta de nutrientes, dê uma quantidade moderada de adubo.",
+      "condicoes_conservadas": "Sem novas doses; mesma condição de análise de solo, vaso, crescimento ou fase da planta"
+    },
+    {
+      "id": "amieiro",
+      "campo": "adubacao",
+      "antes": "Use cobertura orgânica afastada do tronco. Só reforce a adubação se o crescimento ou uma análise indicar necessidade.",
+      "depois": "Espalhe uma camada de folhas, casca ou composto sobre a terra, longe do tronco. Só adube mais se crescer pouco ou uma análise mostrar falta de nutrientes.",
+      "condicoes_conservadas": "Sem novas doses; mesma condição de análise de solo, vaso, crescimento ou fase da planta"
+    },
+    {
+      "id": "arvore_ferro",
+      "campo": "adubacao",
+      "antes": "Use cobertura orgânica afastada do tronco. Só reforce a adubação se o crescimento ou uma análise indicar necessidade.",
+      "depois": "Espalhe uma camada de folhas, casca ou composto sobre a terra, longe do tronco. Só adube mais se crescer pouco ou uma análise mostrar falta de nutrientes.",
+      "condicoes_conservadas": "Sem novas doses; mesma condição de análise de solo, vaso, crescimento ou fase da planta"
+    },
+    {
+      "id": "azereiro",
+      "campo": "adubacao",
+      "antes": "Use cobertura orgânica afastada do tronco. Só reforce a adubação se o crescimento ou uma análise indicar necessidade.",
+      "depois": "Espalhe uma camada de folhas, casca ou composto sobre a terra, longe do tronco. Só adube mais se crescer pouco ou uma análise mostrar falta de nutrientes.",
+      "condicoes_conservadas": "Sem novas doses; mesma condição de análise de solo, vaso, crescimento ou fase da planta"
+    },
+    {
+      "id": "azevinho",
+      "campo": "adubacao",
+      "antes": "Use cobertura orgânica afastada do tronco. Só reforce a adubação se o crescimento ou uma análise indicar necessidade.",
+      "depois": "Espalhe uma camada de folhas, casca ou composto sobre a terra, longe do tronco. Só adube mais se crescer pouco ou uma análise mostrar falta de nutrientes.",
+      "condicoes_conservadas": "Sem novas doses; mesma condição de análise de solo, vaso, crescimento ou fase da planta"
+    },
+    {
+      "id": "bordo_japones",
+      "campo": "adubacao",
+      "antes": "Use cobertura orgânica afastada do tronco. Só reforce a adubação se o crescimento ou uma análise indicar necessidade.",
+      "depois": "Espalhe uma camada de folhas, casca ou composto sobre a terra, longe do tronco. Só adube mais se crescer pouco ou uma análise mostrar falta de nutrientes.",
+      "condicoes_conservadas": "Sem novas doses; mesma condição de análise de solo, vaso, crescimento ou fase da planta"
+    },
+    {
+      "id": "carvalho_alvarinho",
+      "campo": "adubacao",
+      "antes": "Use cobertura orgânica afastada do tronco. Só reforce a adubação se o crescimento ou uma análise indicar necessidade.",
+      "depois": "Espalhe uma camada de folhas, casca ou composto sobre a terra, longe do tronco. Só adube mais se crescer pouco ou uma análise mostrar falta de nutrientes.",
+      "condicoes_conservadas": "Sem novas doses; mesma condição de análise de solo, vaso, crescimento ou fase da planta"
+    },
+    {
+      "id": "carvalho_pantanos",
+      "campo": "adubacao",
+      "antes": "Use cobertura orgânica afastada do tronco. Só reforce a adubação se o crescimento ou uma análise indicar necessidade.",
+      "depois": "Espalhe uma camada de folhas, casca ou composto sobre a terra, longe do tronco. Só adube mais se crescer pouco ou uma análise mostrar falta de nutrientes.",
+      "condicoes_conservadas": "Sem novas doses; mesma condição de análise de solo, vaso, crescimento ou fase da planta"
+    },
+    {
+      "id": "carvalho_negral",
+      "campo": "adubacao",
+      "antes": "Use cobertura orgânica afastada do tronco. Só reforce a adubação se o crescimento ou uma análise indicar necessidade.",
+      "depois": "Espalhe uma camada de folhas, casca ou composto sobre a terra, longe do tronco. Só adube mais se crescer pouco ou uma análise mostrar falta de nutrientes.",
+      "condicoes_conservadas": "Sem novas doses; mesma condição de análise de solo, vaso, crescimento ou fase da planta"
+    },
+    {
+      "id": "cerejeira_brava",
+      "campo": "adubacao",
+      "antes": "Use cobertura orgânica afastada do tronco. Só reforce a adubação se o crescimento ou uma análise indicar necessidade.",
+      "depois": "Espalhe uma camada de folhas, casca ou composto sobre a terra, longe do tronco. Só adube mais se crescer pouco ou uma análise mostrar falta de nutrientes.",
+      "condicoes_conservadas": "Sem novas doses; mesma condição de análise de solo, vaso, crescimento ou fase da planta"
+    },
+    {
+      "id": "cerejeira_japao",
+      "campo": "adubacao",
+      "antes": "Use cobertura orgânica afastada do tronco. Só reforce a adubação se o crescimento ou uma análise indicar necessidade.",
+      "depois": "Espalhe uma camada de folhas, casca ou composto sobre a terra, longe do tronco. Só adube mais se crescer pouco ou uma análise mostrar falta de nutrientes.",
+      "condicoes_conservadas": "Sem novas doses; mesma condição de análise de solo, vaso, crescimento ou fase da planta"
+    },
+    {
+      "id": "choupo",
+      "campo": "adubacao",
+      "antes": "Use cobertura orgânica afastada do tronco. Só reforce a adubação se o crescimento ou uma análise indicar necessidade.",
+      "depois": "Espalhe uma camada de folhas, casca ou composto sobre a terra, longe do tronco. Só adube mais se crescer pouco ou uma análise mostrar falta de nutrientes.",
+      "condicoes_conservadas": "Sem novas doses; mesma condição de análise de solo, vaso, crescimento ou fase da planta"
+    },
+    {
+      "id": "cornus_kousa",
+      "campo": "adubacao",
+      "antes": "Use cobertura orgânica afastada do tronco. Só reforce a adubação se o crescimento ou uma análise indicar necessidade.",
+      "depois": "Espalhe uma camada de folhas, casca ou composto sobre a terra, longe do tronco. Só adube mais se crescer pouco ou uma análise mostrar falta de nutrientes.",
+      "condicoes_conservadas": "Sem novas doses; mesma condição de análise de solo, vaso, crescimento ou fase da planta"
+    },
+    {
+      "id": "extremosa",
+      "campo": "adubacao",
+      "antes": "Use cobertura orgânica afastada do tronco. Só reforce a adubação se o crescimento ou uma análise indicar necessidade.",
+      "depois": "Espalhe uma camada de folhas, casca ou composto sobre a terra, longe do tronco. Só adube mais se crescer pouco ou uma análise mostrar falta de nutrientes.",
+      "condicoes_conservadas": "Sem novas doses; mesma condição de análise de solo, vaso, crescimento ou fase da planta"
+    },
+    {
+      "id": "freixo",
+      "campo": "adubacao",
+      "antes": "Use cobertura orgânica afastada do tronco. Só reforce a adubação se o crescimento ou uma análise indicar necessidade.",
+      "depois": "Espalhe uma camada de folhas, casca ou composto sobre a terra, longe do tronco. Só adube mais se crescer pouco ou uma análise mostrar falta de nutrientes.",
+      "condicoes_conservadas": "Sem novas doses; mesma condição de análise de solo, vaso, crescimento ou fase da planta"
+    },
+    {
+      "id": "ginkgo",
+      "campo": "adubacao",
+      "antes": "Use cobertura orgânica afastada do tronco. Só reforce a adubação se o crescimento ou uma análise indicar necessidade.",
+      "depois": "Espalhe uma camada de folhas, casca ou composto sobre a terra, longe do tronco. Só adube mais se crescer pouco ou uma análise mostrar falta de nutrientes.",
+      "condicoes_conservadas": "Sem novas doses; mesma condição de análise de solo, vaso, crescimento ou fase da planta"
+    },
+    {
+      "id": "liquidambar",
+      "campo": "adubacao",
+      "antes": "Use cobertura orgânica afastada do tronco. Só reforce a adubação se o crescimento ou uma análise indicar necessidade.",
+      "depois": "Espalhe uma camada de folhas, casca ou composto sobre a terra, longe do tronco. Só adube mais se crescer pouco ou uma análise mostrar falta de nutrientes.",
+      "condicoes_conservadas": "Sem novas doses; mesma condição de análise de solo, vaso, crescimento ou fase da planta"
+    },
+    {
+      "id": "magnolia_grandiflora",
+      "campo": "adubacao",
+      "antes": "Use cobertura orgânica afastada do tronco. Só reforce a adubação se o crescimento ou uma análise indicar necessidade.",
+      "depois": "Espalhe uma camada de folhas, casca ou composto sobre a terra, longe do tronco. Só adube mais se crescer pouco ou uma análise mostrar falta de nutrientes.",
+      "condicoes_conservadas": "Sem novas doses; mesma condição de análise de solo, vaso, crescimento ou fase da planta"
+    },
+    {
+      "id": "magnolia_stellata",
+      "campo": "adubacao",
+      "antes": "Use cobertura orgânica afastada do tronco. Só reforce a adubação se o crescimento ou uma análise indicar necessidade.",
+      "depois": "Espalhe uma camada de folhas, casca ou composto sobre a terra, longe do tronco. Só adube mais se crescer pouco ou uma análise mostrar falta de nutrientes.",
+      "condicoes_conservadas": "Sem novas doses; mesma condição de análise de solo, vaso, crescimento ou fase da planta"
+    },
+    {
+      "id": "olaia",
+      "campo": "adubacao",
+      "antes": "Use cobertura orgânica afastada do tronco. Só reforce a adubação se o crescimento ou uma análise indicar necessidade.",
+      "depois": "Espalhe uma camada de folhas, casca ou composto sobre a terra, longe do tronco. Só adube mais se crescer pouco ou uma análise mostrar falta de nutrientes.",
+      "condicoes_conservadas": "Sem novas doses; mesma condição de análise de solo, vaso, crescimento ou fase da planta"
+    },
+    {
+      "id": "pilriteiro",
+      "campo": "adubacao",
+      "antes": "Use cobertura orgânica afastada do tronco. Só reforce a adubação se o crescimento ou uma análise indicar necessidade.",
+      "depois": "Espalhe uma camada de folhas, casca ou composto sobre a terra, longe do tronco. Só adube mais se crescer pouco ou uma análise mostrar falta de nutrientes.",
+      "condicoes_conservadas": "Sem novas doses; mesma condição de análise de solo, vaso, crescimento ou fase da planta"
+    },
+    {
+      "id": "pinheiro_manso",
+      "campo": "adubacao",
+      "antes": "Use cobertura orgânica afastada do tronco. Só reforce a adubação se o crescimento ou uma análise indicar necessidade.",
+      "depois": "Espalhe uma camada de folhas, casca ou composto sobre a terra, longe do tronco. Só adube mais se crescer pouco ou uma análise mostrar falta de nutrientes.",
+      "condicoes_conservadas": "Sem novas doses; mesma condição de análise de solo, vaso, crescimento ou fase da planta"
+    },
+    {
+      "id": "platano",
+      "campo": "adubacao",
+      "antes": "Use cobertura orgânica afastada do tronco. Só reforce a adubação se o crescimento ou uma análise indicar necessidade.",
+      "depois": "Espalhe uma camada de folhas, casca ou composto sobre a terra, longe do tronco. Só adube mais se crescer pouco ou uma análise mostrar falta de nutrientes.",
+      "condicoes_conservadas": "Sem novas doses; mesma condição de análise de solo, vaso, crescimento ou fase da planta"
+    },
+    {
+      "id": "salgueiro_cinzento",
+      "campo": "adubacao",
+      "antes": "Use cobertura orgânica afastada do tronco. Só reforce a adubação se o crescimento ou uma análise indicar necessidade.",
+      "depois": "Espalhe uma camada de folhas, casca ou composto sobre a terra, longe do tronco. Só adube mais se crescer pouco ou uma análise mostrar falta de nutrientes.",
+      "condicoes_conservadas": "Sem novas doses; mesma condição de análise de solo, vaso, crescimento ou fase da planta"
+    },
+    {
+      "id": "sanguinho",
+      "campo": "adubacao",
+      "antes": "Use cobertura orgânica afastada do tronco. Só reforce a adubação se o crescimento ou uma análise indicar necessidade.",
+      "depois": "Espalhe uma camada de folhas, casca ou composto sobre a terra, longe do tronco. Só adube mais se crescer pouco ou uma análise mostrar falta de nutrientes.",
+      "condicoes_conservadas": "Sem novas doses; mesma condição de análise de solo, vaso, crescimento ou fase da planta"
+    },
+    {
+      "id": "sobreiro",
+      "campo": "adubacao",
+      "antes": "Use cobertura orgânica afastada do tronco. Só reforce a adubação se o crescimento ou uma análise indicar necessidade.",
+      "depois": "Espalhe uma camada de folhas, casca ou composto sobre a terra, longe do tronco. Só adube mais se crescer pouco ou uma análise mostrar falta de nutrientes.",
+      "condicoes_conservadas": "Sem novas doses; mesma condição de análise de solo, vaso, crescimento ou fase da planta"
+    },
+    {
+      "id": "stewartia",
+      "campo": "adubacao",
+      "antes": "Use cobertura orgânica afastada do tronco. Só reforce a adubação se o crescimento ou uma análise indicar necessidade.",
+      "depois": "Espalhe uma camada de folhas, casca ou composto sobre a terra, longe do tronco. Só adube mais se crescer pouco ou uma análise mostrar falta de nutrientes.",
+      "condicoes_conservadas": "Sem novas doses; mesma condição de análise de solo, vaso, crescimento ou fase da planta"
+    },
+    {
+      "id": "tilia",
+      "campo": "adubacao",
+      "antes": "Use cobertura orgânica afastada do tronco. Só reforce a adubação se o crescimento ou uma análise indicar necessidade.",
+      "depois": "Espalhe uma camada de folhas, casca ou composto sobre a terra, longe do tronco. Só adube mais se crescer pouco ou uma análise mostrar falta de nutrientes.",
+      "condicoes_conservadas": "Sem novas doses; mesma condição de análise de solo, vaso, crescimento ou fase da planta"
+    },
+    {
+      "id": "vidoeiro",
+      "campo": "adubacao",
+      "antes": "Use cobertura orgânica afastada do tronco. Só reforce a adubação se o crescimento ou uma análise indicar necessidade.",
+      "depois": "Espalhe uma camada de folhas, casca ou composto sobre a terra, longe do tronco. Só adube mais se crescer pouco ou uma análise mostrar falta de nutrientes.",
+      "condicoes_conservadas": "Sem novas doses; mesma condição de análise de solo, vaso, crescimento ou fase da planta"
+    },
+    {
+      "id": "castanheiro_india",
+      "campo": "adubacao",
+      "antes": "Use cobertura orgânica afastada do tronco. Só reforce a adubação se o crescimento ou uma análise indicar necessidade.",
+      "depois": "Espalhe uma camada de folhas, casca ou composto sobre a terra, longe do tronco. Só adube mais se crescer pouco ou uma análise mostrar falta de nutrientes.",
+      "condicoes_conservadas": "Sem novas doses; mesma condição de análise de solo, vaso, crescimento ou fase da planta"
+    },
+    {
+      "id": "aucuba",
+      "campo": "adubacao",
+      "antes": "Use cobertura orgânica afastada do tronco. Só reforce a adubação se o crescimento ou uma análise indicar necessidade.",
+      "depois": "Espalhe uma camada de folhas, casca ou composto sobre a terra, longe do tronco. Só adube mais se crescer pouco ou uma análise mostrar falta de nutrientes.",
+      "condicoes_conservadas": "Sem novas doses; mesma condição de análise de solo, vaso, crescimento ou fase da planta"
+    },
+    {
+      "id": "azalea",
+      "campo": "adubacao",
+      "antes": "Use cobertura orgânica adequada a acidófilas. Em vaso ou perante carência, use adubo para acidófilas conforme o rótulo.",
+      "depois": "Cubra a terra com folhas, casca ou composto adequado a plantas que gostam de solo ácido. Em vaso ou se faltar algum nutriente, use adubo próprio conforme o rótulo.",
+      "condicoes_conservadas": "Sem novas doses; mesma condição de análise de solo, vaso, crescimento ou fase da planta"
+    },
+    {
+      "id": "budleia",
+      "campo": "adubacao",
+      "antes": "Em solo fértil, normalmente dispensa adubo; uma cobertura de composto bem decomposto é suficiente. Em vaso, pode precisar de adubação regular, seguindo as instruções do fertilizante.",
+      "depois": "Em terra fértil, geralmente basta uma camada de composto bem curtido. Em vaso, pode precisar de adubo regular; siga o rótulo.",
+      "condicoes_conservadas": "Sem novas doses; mesma condição de análise de solo, vaso, crescimento ou fase da planta"
+    },
+    {
+      "id": "buganvilia",
+      "campo": "adubacao",
+      "antes": "Em vaso, reforce a alimentação durante o crescimento seguindo o rótulo. No solo, ajuste ao vigor e à fertilidade.",
+      "depois": "Em vaso, dê adubo durante o crescimento, seguindo o rótulo. Na terra, ajuste-o à força do crescimento e à fertilidade.",
+      "condicoes_conservadas": "Sem novas doses; mesma condição de análise de solo, vaso, crescimento ou fase da planta"
+    },
+    {
+      "id": "buxo",
+      "campo": "adubacao",
+      "antes": "Em vaso, reforce a alimentação durante o crescimento seguindo o rótulo. No solo, ajuste ao vigor e à fertilidade.",
+      "depois": "Em vaso, dê adubo durante o crescimento, seguindo o rótulo. Na terra, ajuste-o à força do crescimento e à fertilidade.",
+      "condicoes_conservadas": "Sem novas doses; mesma condição de análise de solo, vaso, crescimento ou fase da planta"
+    },
+    {
+      "id": "camelia",
+      "campo": "adubacao",
+      "antes": "Use cobertura orgânica adequada a acidófilas. Em vaso ou perante carência, use adubo para acidófilas conforme o rótulo.",
+      "depois": "Cubra a terra com folhas, casca ou composto adequado a plantas que gostam de solo ácido. Em vaso ou se faltar algum nutriente, use adubo próprio conforme o rótulo.",
+      "condicoes_conservadas": "Sem novas doses; mesma condição de análise de solo, vaso, crescimento ou fase da planta"
+    },
+    {
+      "id": "crisantemo",
+      "campo": "adubacao",
+      "antes": "Em vaso, reforce a alimentação durante o crescimento seguindo o rótulo. No solo, ajuste ao vigor e à fertilidade.",
+      "depois": "Em vaso, dê adubo durante o crescimento, seguindo o rótulo. Na terra, ajuste-o à força do crescimento e à fertilidade.",
+      "condicoes_conservadas": "Sem novas doses; mesma condição de análise de solo, vaso, crescimento ou fase da planta"
+    },
+    {
+      "id": "folhado",
+      "campo": "adubacao",
+      "antes": "Use cobertura orgânica afastada do tronco. Só reforce a adubação se o crescimento ou uma análise indicar necessidade.",
+      "depois": "Espalhe uma camada de folhas, casca ou composto sobre a terra, longe do tronco. Só adube mais se crescer pouco ou uma análise mostrar falta de nutrientes.",
+      "condicoes_conservadas": "Sem novas doses; mesma condição de análise de solo, vaso, crescimento ou fase da planta"
+    },
+    {
+      "id": "forsitia",
+      "campo": "adubacao",
+      "antes": "Use cobertura orgânica afastada do tronco. Só reforce a adubação se o crescimento ou uma análise indicar necessidade.",
+      "depois": "Espalhe uma camada de folhas, casca ou composto sobre a terra, longe do tronco. Só adube mais se crescer pouco ou uma análise mostrar falta de nutrientes.",
+      "condicoes_conservadas": "Sem novas doses; mesma condição de análise de solo, vaso, crescimento ou fase da planta"
+    },
+    {
+      "id": "fotinia",
+      "campo": "adubacao",
+      "antes": "Use cobertura orgânica afastada do tronco. Só reforce a adubação se o crescimento ou uma análise indicar necessidade.",
+      "depois": "Espalhe uma camada de folhas, casca ou composto sobre a terra, longe do tronco. Só adube mais se crescer pouco ou uma análise mostrar falta de nutrientes.",
+      "condicoes_conservadas": "Sem novas doses; mesma condição de análise de solo, vaso, crescimento ou fase da planta"
+    },
+    {
+      "id": "fucsia",
+      "campo": "adubacao",
+      "antes": "Em vaso, reforce a alimentação durante o crescimento seguindo o rótulo. No solo, ajuste ao vigor e à fertilidade.",
+      "depois": "Em vaso, dê adubo durante o crescimento, seguindo o rótulo. Na terra, ajuste-o à força do crescimento e à fertilidade.",
+      "condicoes_conservadas": "Sem novas doses; mesma condição de análise de solo, vaso, crescimento ou fase da planta"
+    },
+    {
+      "id": "glicinia",
+      "campo": "adubacao",
+      "antes": "Evite excesso de azoto. Reforce apenas se o solo ou o vigor justificar.",
+      "depois": "Evite excesso de azoto (nutriente que estimula folhas). Adube mais só se a terra ou a força do crescimento o justificar.",
+      "condicoes_conservadas": "Sem novas doses; mesma condição de análise de solo, vaso, crescimento ou fase da planta"
+    },
+    {
+      "id": "hamamelis",
+      "campo": "adubacao",
+      "antes": "Use cobertura orgânica afastada do tronco. Só reforce a adubação se o crescimento ou uma análise indicar necessidade.",
+      "depois": "Espalhe uma camada de folhas, casca ou composto sobre a terra, longe do tronco. Só adube mais se crescer pouco ou uma análise mostrar falta de nutrientes.",
+      "condicoes_conservadas": "Sem novas doses; mesma condição de análise de solo, vaso, crescimento ou fase da planta"
+    },
+    {
+      "id": "hibisco",
+      "campo": "adubacao",
+      "antes": "Use cobertura orgânica afastada do tronco. Só reforce a adubação se o crescimento ou uma análise indicar necessidade.",
+      "depois": "Espalhe uma camada de folhas, casca ou composto sobre a terra, longe do tronco. Só adube mais se crescer pouco ou uma análise mostrar falta de nutrientes.",
+      "condicoes_conservadas": "Sem novas doses; mesma condição de análise de solo, vaso, crescimento ou fase da planta"
+    },
+    {
+      "id": "hortensia",
+      "campo": "adubacao",
+      "antes": "Use cobertura orgânica afastada do tronco. Só reforce a adubação se o crescimento ou uma análise indicar necessidade.",
+      "depois": "Espalhe uma camada de folhas, casca ou composto sobre a terra, longe do tronco. Só adube mais se crescer pouco ou uma análise mostrar falta de nutrientes.",
+      "condicoes_conservadas": "Sem novas doses; mesma condição de análise de solo, vaso, crescimento ou fase da planta"
+    },
+    {
+      "id": "hortensia_carvalho",
+      "campo": "adubacao",
+      "antes": "Use cobertura orgânica afastada do tronco. Só reforce a adubação se o crescimento ou uma análise indicar necessidade.",
+      "depois": "Espalhe uma camada de folhas, casca ou composto sobre a terra, longe do tronco. Só adube mais se crescer pouco ou uma análise mostrar falta de nutrientes.",
+      "condicoes_conservadas": "Sem novas doses; mesma condição de análise de solo, vaso, crescimento ou fase da planta"
+    },
+    {
+      "id": "jasmim",
+      "campo": "adubacao",
+      "antes": "Em vaso, reforce a alimentação durante o crescimento seguindo o rótulo. No solo, ajuste ao vigor e à fertilidade.",
+      "depois": "Em vaso, dê adubo durante o crescimento, seguindo o rótulo. Na terra, ajuste-o à força do crescimento e à fertilidade.",
+      "condicoes_conservadas": "Sem novas doses; mesma condição de análise de solo, vaso, crescimento ou fase da planta"
+    },
+    {
+      "id": "lilas",
+      "campo": "adubacao",
+      "antes": "Use cobertura orgânica afastada do tronco. Só reforce a adubação se o crescimento ou uma análise indicar necessidade.",
+      "depois": "Espalhe uma camada de folhas, casca ou composto sobre a terra, longe do tronco. Só adube mais se crescer pouco ou uma análise mostrar falta de nutrientes.",
+      "condicoes_conservadas": "Sem novas doses; mesma condição de análise de solo, vaso, crescimento ou fase da planta"
+    },
+    {
+      "id": "limpa_garrafas",
+      "campo": "adubacao",
+      "antes": "Em vaso, reforce a alimentação durante o crescimento seguindo o rótulo. No solo, ajuste ao vigor e à fertilidade.",
+      "depois": "Em vaso, dê adubo durante o crescimento, seguindo o rótulo. Na terra, ajuste-o à força do crescimento e à fertilidade.",
+      "condicoes_conservadas": "Sem novas doses; mesma condição de análise de solo, vaso, crescimento ou fase da planta"
+    },
+    {
+      "id": "loendro",
+      "campo": "adubacao",
+      "antes": "Em vaso, reforce a alimentação durante o crescimento seguindo o rótulo. No solo, ajuste ao vigor e à fertilidade.",
+      "depois": "Em vaso, dê adubo durante o crescimento, seguindo o rótulo. Na terra, ajuste-o à força do crescimento e à fertilidade.",
+      "condicoes_conservadas": "Sem novas doses; mesma condição de análise de solo, vaso, crescimento ou fase da planta"
+    },
+    {
+      "id": "louro_cerejo",
+      "campo": "adubacao",
+      "antes": "Use cobertura orgânica afastada do tronco. Só reforce a adubação se o crescimento ou uma análise indicar necessidade.",
+      "depois": "Espalhe uma camada de folhas, casca ou composto sobre a terra, longe do tronco. Só adube mais se crescer pouco ou uma análise mostrar falta de nutrientes.",
+      "condicoes_conservadas": "Sem novas doses; mesma condição de análise de solo, vaso, crescimento ou fase da planta"
+    },
+    {
+      "id": "lucia_lima",
+      "campo": "adubacao",
+      "antes": "Em vaso, reforce a alimentação durante o crescimento seguindo o rótulo. No solo, ajuste ao vigor e à fertilidade.",
+      "depois": "Em vaso, dê adubo durante o crescimento, seguindo o rótulo. Na terra, ajuste-o à força do crescimento e à fertilidade.",
+      "condicoes_conservadas": "Sem novas doses; mesma condição de análise de solo, vaso, crescimento ou fase da planta"
+    },
+    {
+      "id": "osmanto",
+      "campo": "adubacao",
+      "antes": "Use cobertura orgânica afastada do tronco. Só reforce a adubação se o crescimento ou uma análise indicar necessidade.",
+      "depois": "Espalhe uma camada de folhas, casca ou composto sobre a terra, longe do tronco. Só adube mais se crescer pouco ou uma análise mostrar falta de nutrientes.",
+      "condicoes_conservadas": "Sem novas doses; mesma condição de análise de solo, vaso, crescimento ou fase da planta"
+    },
+    {
+      "id": "pitosporo",
+      "campo": "adubacao",
+      "antes": "Use cobertura orgânica afastada do tronco. Só reforce a adubação se o crescimento ou uma análise indicar necessidade.",
+      "depois": "Espalhe uma camada de folhas, casca ou composto sobre a terra, longe do tronco. Só adube mais se crescer pouco ou uma análise mostrar falta de nutrientes.",
+      "condicoes_conservadas": "Sem novas doses; mesma condição de análise de solo, vaso, crescimento ou fase da planta"
+    },
+    {
+      "id": "quaresmeira",
+      "campo": "adubacao",
+      "antes": "Em vaso, reforce a alimentação durante o crescimento seguindo o rótulo. No solo, ajuste ao vigor e à fertilidade.",
+      "depois": "Em vaso, dê adubo durante o crescimento, seguindo o rótulo. Na terra, ajuste-o à força do crescimento e à fertilidade.",
+      "condicoes_conservadas": "Sem novas doses; mesma condição de análise de solo, vaso, crescimento ou fase da planta"
+    },
+    {
+      "id": "roseira",
+      "campo": "adubacao",
+      "antes": "Use composto e ajuste a adubação ao vigor. Em vasos, siga a dose do adubo para roseiras durante o crescimento.",
+      "depois": "Use composto e ajuste o adubo à força do crescimento. Em vaso, siga a quantidade indicada no rótulo do adubo para roseiras.",
+      "condicoes_conservadas": "Sem novas doses; mesma condição de análise de solo, vaso, crescimento ou fase da planta"
+    },
+    {
+      "id": "sardinheira",
+      "campo": "adubacao",
+      "antes": "Em vaso, reforce a alimentação durante o crescimento seguindo o rótulo. No solo, ajuste ao vigor e à fertilidade.",
+      "depois": "Em vaso, dê adubo durante o crescimento, seguindo o rótulo. Na terra, ajuste-o à força do crescimento e à fertilidade.",
+      "condicoes_conservadas": "Sem novas doses; mesma condição de análise de solo, vaso, crescimento ou fase da planta"
+    },
+    {
+      "id": "tamargueira",
+      "campo": "adubacao",
+      "antes": "Em solo de jardim, evite adubar de rotina. Em vaso ou perante carência confirmada, faça um reforço moderado.",
+      "depois": "No jardim, não adube por rotina. Em vaso ou se confirmar falta de nutrientes, dê uma quantidade moderada de adubo.",
+      "condicoes_conservadas": "Sem novas doses; mesma condição de análise de solo, vaso, crescimento ou fase da planta"
+    },
+    {
+      "id": "abobora",
+      "campo": "adubacao",
+      "antes": "Use composto bem decomposto na preparação do solo. Ajuste o adubo à fertilidade e ao crescimento.",
+      "depois": "Misture composto bem curtido na preparação da terra. Ajuste o adubo à fertilidade do solo e à força do crescimento.",
+      "condicoes_conservadas": "Sem novas doses; mesma condição de análise de solo, vaso, crescimento ou fase da planta"
+    },
+    {
+      "id": "acelga",
+      "campo": "adubacao",
+      "antes": "Use composto bem decomposto na preparação do solo. Ajuste o adubo à fertilidade e ao crescimento.",
+      "depois": "Misture composto bem curtido na preparação da terra. Ajuste o adubo à fertilidade do solo e à força do crescimento.",
+      "condicoes_conservadas": "Sem novas doses; mesma condição de análise de solo, vaso, crescimento ou fase da planta"
+    },
+    {
+      "id": "alface",
+      "campo": "adubacao",
+      "antes": "Use composto bem decomposto na preparação do solo. Ajuste o adubo à fertilidade e ao crescimento.",
+      "depois": "Misture composto bem curtido na preparação da terra. Ajuste o adubo à fertilidade do solo e à força do crescimento.",
+      "condicoes_conservadas": "Sem novas doses; mesma condição de análise de solo, vaso, crescimento ou fase da planta"
+    },
+    {
+      "id": "alho",
+      "campo": "adubacao",
+      "antes": "Ajuste a adubação ao solo; evite excesso de azoto perto da maturação.",
+      "depois": "Ajuste o adubo à terra; evite excesso de azoto (nutriente que favorece folhas) perto da maturação.",
+      "condicoes_conservadas": "Sem novas doses; mesma condição de análise de solo, vaso, crescimento ou fase da planta"
+    },
+    {
+      "id": "alho_frances",
+      "campo": "adubacao",
+      "antes": "Use composto bem decomposto na preparação do solo. Ajuste o adubo à fertilidade e ao crescimento.",
+      "depois": "Misture composto bem curtido na preparação da terra. Ajuste o adubo à fertilidade do solo e à força do crescimento.",
+      "condicoes_conservadas": "Sem novas doses; mesma condição de análise de solo, vaso, crescimento ou fase da planta"
+    },
+    {
+      "id": "batata",
+      "campo": "adubacao",
+      "antes": "Use composto bem decomposto na preparação do solo. Ajuste o adubo à fertilidade e ao crescimento.",
+      "depois": "Misture composto bem curtido na preparação da terra. Ajuste o adubo à fertilidade do solo e à força do crescimento.",
+      "condicoes_conservadas": "Sem novas doses; mesma condição de análise de solo, vaso, crescimento ou fase da planta"
+    },
+    {
+      "id": "batata_doce",
+      "campo": "adubacao",
+      "antes": "Em solo previamente enriquecido com matéria orgânica, não adube por rotina. Em vaso, alimente no verão com adubo rico em potássio seguindo o rótulo.",
+      "depois": "Se a terra já tem matéria orgânica, não adube por rotina. Em vaso, use no verão adubo rico em potássio, seguindo o rótulo.",
+      "condicoes_conservadas": "Sem novas doses; mesma condição de análise de solo, vaso, crescimento ou fase da planta"
+    },
+    {
+      "id": "beringela",
+      "campo": "adubacao",
+      "antes": "Em vaso, reforce regularmente com adubo apropriado para hortícolas de fruto conforme o rótulo. No solo, ajuste à fertilidade.",
+      "depois": "Em vaso, dê regularmente adubo para hortícolas de fruto, seguindo o rótulo. Na terra, ajuste-o à fertilidade.",
+      "condicoes_conservadas": "Sem novas doses; mesma condição de análise de solo, vaso, crescimento ou fase da planta"
+    },
+    {
+      "id": "beterraba",
+      "campo": "adubacao",
+      "antes": "Use composto bem decomposto na preparação do solo. Ajuste o adubo à fertilidade e ao crescimento.",
+      "depois": "Misture composto bem curtido na preparação da terra. Ajuste o adubo à fertilidade do solo e à força do crescimento.",
+      "condicoes_conservadas": "Sem novas doses; mesma condição de análise de solo, vaso, crescimento ou fase da planta"
+    },
+    {
+      "id": "brocolos",
+      "campo": "adubacao",
+      "antes": "Use composto bem decomposto na preparação do solo. Ajuste o adubo à fertilidade e ao crescimento.",
+      "depois": "Misture composto bem curtido na preparação da terra. Ajuste o adubo à fertilidade do solo e à força do crescimento.",
+      "condicoes_conservadas": "Sem novas doses; mesma condição de análise de solo, vaso, crescimento ou fase da planta"
+    },
+    {
+      "id": "cebola",
+      "campo": "adubacao",
+      "antes": "Ajuste a adubação ao solo; evite excesso de azoto perto da maturação.",
+      "depois": "Ajuste o adubo à terra; evite excesso de azoto (nutriente que favorece folhas) perto da maturação.",
+      "condicoes_conservadas": "Sem novas doses; mesma condição de análise de solo, vaso, crescimento ou fase da planta"
+    },
+    {
+      "id": "cenoura",
+      "campo": "adubacao",
+      "antes": "Evite estrume fresco; ajuste a fertilização à fertilidade do terreno.",
+      "depois": "Evite estrume fresco; ajuste o adubo à fertilidade da terra.",
+      "condicoes_conservadas": "Sem novas doses; mesma condição de análise de solo, vaso, crescimento ou fase da planta"
+    },
+    {
+      "id": "chicoria",
+      "campo": "adubacao",
+      "antes": "Use composto bem decomposto na preparação do solo. Ajuste o adubo à fertilidade e ao crescimento.",
+      "depois": "Misture composto bem curtido na preparação da terra. Ajuste o adubo à fertilidade do solo e à força do crescimento.",
+      "condicoes_conservadas": "Sem novas doses; mesma condição de análise de solo, vaso, crescimento ou fase da planta"
+    },
+    {
+      "id": "couve_coracao",
+      "campo": "adubacao",
+      "antes": "Use composto bem decomposto na preparação do solo. Ajuste o adubo à fertilidade e ao crescimento.",
+      "depois": "Misture composto bem curtido na preparação da terra. Ajuste o adubo à fertilidade do solo e à força do crescimento.",
+      "condicoes_conservadas": "Sem novas doses; mesma condição de análise de solo, vaso, crescimento ou fase da planta"
+    },
+    {
+      "id": "couve_flor",
+      "campo": "adubacao",
+      "antes": "Use composto bem decomposto na preparação do solo. Ajuste o adubo à fertilidade e ao crescimento.",
+      "depois": "Misture composto bem curtido na preparação da terra. Ajuste o adubo à fertilidade do solo e à força do crescimento.",
+      "condicoes_conservadas": "Sem novas doses; mesma condição de análise de solo, vaso, crescimento ou fase da planta"
+    },
+    {
+      "id": "couve_galega",
+      "campo": "adubacao",
+      "antes": "Use composto bem decomposto na preparação do solo. Ajuste o adubo à fertilidade e ao crescimento.",
+      "depois": "Misture composto bem curtido na preparação da terra. Ajuste o adubo à fertilidade do solo e à força do crescimento.",
+      "condicoes_conservadas": "Sem novas doses; mesma condição de análise de solo, vaso, crescimento ou fase da planta"
+    },
+    {
+      "id": "couve_lombarda",
+      "campo": "adubacao",
+      "antes": "Use composto bem decomposto na preparação do solo. Ajuste o adubo à fertilidade e ao crescimento.",
+      "depois": "Misture composto bem curtido na preparação da terra. Ajuste o adubo à fertilidade do solo e à força do crescimento.",
+      "condicoes_conservadas": "Sem novas doses; mesma condição de análise de solo, vaso, crescimento ou fase da planta"
+    },
+    {
+      "id": "couve_tronchuda",
+      "campo": "adubacao",
+      "antes": "Use composto bem decomposto na preparação do solo. Ajuste o adubo à fertilidade e ao crescimento.",
+      "depois": "Misture composto bem curtido na preparação da terra. Ajuste o adubo à fertilidade do solo e à força do crescimento.",
+      "condicoes_conservadas": "Sem novas doses; mesma condição de análise de solo, vaso, crescimento ou fase da planta"
+    },
+    {
+      "id": "curgete",
+      "campo": "adubacao",
+      "antes": "Use composto bem decomposto na preparação do solo. Ajuste o adubo à fertilidade e ao crescimento.",
+      "depois": "Misture composto bem curtido na preparação da terra. Ajuste o adubo à fertilidade do solo e à força do crescimento.",
+      "condicoes_conservadas": "Sem novas doses; mesma condição de análise de solo, vaso, crescimento ou fase da planta"
+    },
+    {
+      "id": "endivia",
+      "campo": "adubacao",
+      "antes": "Use composto bem decomposto na preparação do solo. Ajuste o adubo à fertilidade e ao crescimento.",
+      "depois": "Misture composto bem curtido na preparação da terra. Ajuste o adubo à fertilidade do solo e à força do crescimento.",
+      "condicoes_conservadas": "Sem novas doses; mesma condição de análise de solo, vaso, crescimento ou fase da planta"
+    },
+    {
+      "id": "ervilha",
+      "campo": "adubacao",
+      "antes": "Ajuste a adubação à análise do solo. Evite doses elevadas de azoto, sobretudo quando há boa nodulação.",
+      "depois": "Adube conforme a análise da terra. Evite muito azoto (nutriente que favorece folhas), sobretudo se as raízes tiverem muitos nódulos que ajudam a obter azoto.",
+      "condicoes_conservadas": "Sem novas doses; mesma condição de análise de solo, vaso, crescimento ou fase da planta"
+    },
+    {
+      "id": "espargo",
+      "campo": "adubacao",
+      "antes": "Use composto bem decomposto na preparação do solo. Ajuste o adubo à fertilidade e ao crescimento.",
+      "depois": "Misture composto bem curtido na preparação da terra. Ajuste o adubo à fertilidade do solo e à força do crescimento.",
+      "condicoes_conservadas": "Sem novas doses; mesma condição de análise de solo, vaso, crescimento ou fase da planta"
+    },
+    {
+      "id": "espinafre",
+      "campo": "adubacao",
+      "antes": "Use composto bem decomposto na preparação do solo. Ajuste o adubo à fertilidade e ao crescimento.",
+      "depois": "Misture composto bem curtido na preparação da terra. Ajuste o adubo à fertilidade do solo e à força do crescimento.",
+      "condicoes_conservadas": "Sem novas doses; mesma condição de análise de solo, vaso, crescimento ou fase da planta"
+    },
+    {
+      "id": "fava",
+      "campo": "adubacao",
+      "antes": "Ajuste a adubação à análise do solo. Evite doses elevadas de azoto, sobretudo quando há boa nodulação.",
+      "depois": "Adube conforme a análise da terra. Evite muito azoto (nutriente que favorece folhas), sobretudo se as raízes tiverem muitos nódulos que ajudam a obter azoto.",
+      "condicoes_conservadas": "Sem novas doses; mesma condição de análise de solo, vaso, crescimento ou fase da planta"
+    },
+    {
+      "id": "feijao",
+      "campo": "adubacao",
+      "antes": "No solo preparado, não adube por rotina. Em vaso, use adubo líquido rico em potássio após o início da floração, seguindo o rótulo.",
+      "depois": "Na terra já preparada, não adube por rotina. Em vaso, depois de começar a floração, use adubo líquido rico em potássio conforme o rótulo.",
+      "condicoes_conservadas": "Sem novas doses; mesma condição de análise de solo, vaso, crescimento ou fase da planta"
+    },
+    {
+      "id": "melancia",
+      "campo": "adubacao",
+      "antes": "Use composto bem decomposto na preparação do solo. Ajuste o adubo à fertilidade e ao crescimento.",
+      "depois": "Misture composto bem curtido na preparação da terra. Ajuste o adubo à fertilidade do solo e à força do crescimento.",
+      "condicoes_conservadas": "Sem novas doses; mesma condição de análise de solo, vaso, crescimento ou fase da planta"
+    },
+    {
+      "id": "melao",
+      "campo": "adubacao",
+      "antes": "Use composto bem decomposto na preparação do solo. Ajuste o adubo à fertilidade e ao crescimento.",
+      "depois": "Misture composto bem curtido na preparação da terra. Ajuste o adubo à fertilidade do solo e à força do crescimento.",
+      "condicoes_conservadas": "Sem novas doses; mesma condição de análise de solo, vaso, crescimento ou fase da planta"
+    },
+    {
+      "id": "milho",
+      "campo": "adubacao",
+      "antes": "Use composto bem decomposto na preparação do solo. Ajuste o adubo à fertilidade e ao crescimento.",
+      "depois": "Misture composto bem curtido na preparação da terra. Ajuste o adubo à fertilidade do solo e à força do crescimento.",
+      "condicoes_conservadas": "Sem novas doses; mesma condição de análise de solo, vaso, crescimento ou fase da planta"
+    },
+    {
+      "id": "nabo",
+      "campo": "adubacao",
+      "antes": "Use composto bem decomposto na preparação do solo. Ajuste o adubo à fertilidade e ao crescimento.",
+      "depois": "Misture composto bem curtido na preparação da terra. Ajuste o adubo à fertilidade do solo e à força do crescimento.",
+      "condicoes_conservadas": "Sem novas doses; mesma condição de análise de solo, vaso, crescimento ou fase da planta"
+    },
+    {
+      "id": "pepino",
+      "campo": "adubacao",
+      "antes": "Use composto bem decomposto na preparação do solo. Ajuste o adubo à fertilidade e ao crescimento.",
+      "depois": "Misture composto bem curtido na preparação da terra. Ajuste o adubo à fertilidade do solo e à força do crescimento.",
+      "condicoes_conservadas": "Sem novas doses; mesma condição de análise de solo, vaso, crescimento ou fase da planta"
+    },
+    {
+      "id": "pimento",
+      "campo": "adubacao",
+      "antes": "Em vaso, reforce regularmente com adubo apropriado para hortícolas de fruto conforme o rótulo. No solo, ajuste à fertilidade.",
+      "depois": "Em vaso, dê regularmente adubo para hortícolas de fruto, seguindo o rótulo. Na terra, ajuste-o à fertilidade.",
+      "condicoes_conservadas": "Sem novas doses; mesma condição de análise de solo, vaso, crescimento ou fase da planta"
+    },
+    {
+      "id": "pimento_padron",
+      "campo": "adubacao",
+      "antes": "No solo, ajuste à fertilidade. Em vaso, reforce regularmente com adubo para hortícolas de fruto, conforme o rótulo.",
+      "depois": "Na terra, ajuste o adubo à fertilidade. Em vaso, use regularmente adubo para hortícolas de fruto conforme o rótulo.",
+      "condicoes_conservadas": "Sem novas doses; mesma condição de análise de solo, vaso, crescimento ou fase da planta"
+    },
+    {
+      "id": "rabanete",
+      "campo": "adubacao",
+      "antes": "Use composto bem decomposto na preparação do solo. Ajuste o adubo à fertilidade e ao crescimento.",
+      "depois": "Misture composto bem curtido na preparação da terra. Ajuste o adubo à fertilidade do solo e à força do crescimento.",
+      "condicoes_conservadas": "Sem novas doses; mesma condição de análise de solo, vaso, crescimento ou fase da planta"
+    },
+    {
+      "id": "tomate",
+      "campo": "adubacao",
+      "antes": "Em vaso, reforce regularmente com adubo apropriado para hortícolas de fruto conforme o rótulo. No solo, ajuste à fertilidade.",
+      "depois": "Em vaso, dê regularmente adubo para hortícolas de fruto, seguindo o rótulo. Na terra, ajuste-o à fertilidade.",
+      "condicoes_conservadas": "Sem novas doses; mesma condição de análise de solo, vaso, crescimento ou fase da planta"
+    },
+    {
+      "id": "jacinto",
+      "campo": "adubacao",
+      "antes": "Em vaso, use adubo para bolbos conforme o rótulo enquanto as folhas estão verdes. Em solo fértil, evite reforços desnecessários.",
+      "depois": "Em vaso, adube enquanto as folhas estão verdes, seguindo o rótulo do adubo para bolbos. Em terra fértil, dispense reforços desnecessários.",
+      "condicoes_conservadas": "Sem novas doses; mesma condição de análise de solo, vaso, crescimento ou fase da planta"
+    },
+    {
+      "id": "narciso",
+      "campo": "adubacao",
+      "antes": "Em vaso, use adubo para bolbos conforme o rótulo enquanto as folhas estão verdes. Em solo fértil, evite reforços desnecessários.",
+      "depois": "Em vaso, adube enquanto as folhas estão verdes, seguindo o rótulo do adubo para bolbos. Em terra fértil, dispense reforços desnecessários.",
+      "condicoes_conservadas": "Sem novas doses; mesma condição de análise de solo, vaso, crescimento ou fase da planta"
+    },
+    {
+      "id": "tulipa",
+      "campo": "adubacao",
+      "antes": "Em vaso, use adubo para bolbos conforme o rótulo enquanto as folhas estão verdes. Em solo fértil, evite reforços desnecessários.",
+      "depois": "Em vaso, adube enquanto as folhas estão verdes, seguindo o rótulo do adubo para bolbos. Em terra fértil, dispense reforços desnecessários.",
+      "condicoes_conservadas": "Sem novas doses; mesma condição de análise de solo, vaso, crescimento ou fase da planta"
+    },
+    {
+      "id": "jacaranda",
+      "campo": "adubacao",
+      "antes": "Use cobertura orgânica. Evite excesso de azoto, que favorece folhas em vez de flores.",
+      "depois": "Cubra a terra com folhas, casca ou composto. Evite excesso de azoto, que favorece folhas em vez de flores.",
+      "condicoes_conservadas": "Sem novas doses; mesma condição de análise de solo, vaso, crescimento ou fase da planta"
+    },
+    {
+      "id": "melia",
+      "campo": "adubacao",
+      "antes": "Dispensa adubação regular; use cobertura orgânica na instalação.",
+      "depois": "Dispensa adubação regular; quando plantar, cubra a terra com folhas, casca ou composto.",
+      "condicoes_conservadas": "Sem novas doses; mesma condição de análise de solo, vaso, crescimento ou fase da planta"
+    },
+    {
+      "id": "magnolia_acuminata",
+      "campo": "adubacao",
+      "antes": "Use cobertura orgânica. Reforce só se o crescimento for fraco.",
+      "depois": "Cubra a terra com folhas, casca ou composto. Adube mais só se o crescimento for fraco.",
+      "condicoes_conservadas": "Sem novas doses; mesma condição de análise de solo, vaso, crescimento ou fase da planta"
+    },
+    {
+      "id": "cipreste_macrocarpa",
+      "campo": "adubacao",
+      "antes": "Dispensa adubação regular; use cobertura orgânica na instalação.",
+      "depois": "Dispensa adubação regular; quando plantar, cubra a terra com folhas, casca ou composto.",
+      "condicoes_conservadas": "Sem novas doses; mesma condição de análise de solo, vaso, crescimento ou fase da planta"
+    },
+    {
+      "id": "cladrastis",
+      "campo": "adubacao",
+      "antes": "Aplique cobertura orgânica na instalação. Adube apenas se a análise do solo indicar necessidade.",
+      "depois": "Quando plantar, cubra a terra com folhas, casca ou composto. Adube apenas se a análise da terra indicar necessidade.",
+      "condicoes_conservadas": "Sem novas doses; mesma condição de análise de solo, vaso, crescimento ou fase da planta"
+    },
+    {
+      "id": "choupo_negro",
+      "campo": "adubacao",
+      "antes": "Use cobertura orgânica afastada do tronco. Só reforce a adubação se o crescimento ou uma análise indicar necessidade.",
+      "depois": "Espalhe uma camada de folhas, casca ou composto sobre a terra, longe do tronco. Só adube mais se crescer pouco ou uma análise mostrar falta de nutrientes.",
+      "condicoes_conservadas": "Sem novas doses; mesma condição de análise de solo, vaso, crescimento ou fase da planta"
+    },
+    {
+      "id": "choupo_branco",
+      "campo": "adubacao",
+      "antes": "Use cobertura orgânica afastada do tronco. Só reforce a adubação se o crescimento ou uma análise indicar necessidade.",
+      "depois": "Espalhe uma camada de folhas, casca ou composto sobre a terra, longe do tronco. Só adube mais se crescer pouco ou uma análise mostrar falta de nutrientes.",
+      "condicoes_conservadas": "Sem novas doses; mesma condição de análise de solo, vaso, crescimento ou fase da planta"
+    },
+    {
+      "id": "choupo_tremedor",
+      "campo": "adubacao",
+      "antes": "Use cobertura orgânica afastada do tronco. Só reforce a adubação se o crescimento ou uma análise indicar necessidade.",
+      "depois": "Espalhe uma camada de folhas, casca ou composto sobre a terra, longe do tronco. Só adube mais se crescer pouco ou uma análise mostrar falta de nutrientes.",
+      "condicoes_conservadas": "Sem novas doses; mesma condição de análise de solo, vaso, crescimento ou fase da planta"
+    },
+    {
+      "id": "carvalho_cerquinho",
+      "campo": "adubacao",
+      "antes": "Use cobertura orgânica afastada do tronco. Só reforce a adubação se o crescimento ou uma análise indicar necessidade.",
+      "depois": "Espalhe uma camada de folhas, casca ou composto sobre a terra, longe do tronco. Só adube mais se crescer pouco ou uma análise mostrar falta de nutrientes.",
+      "condicoes_conservadas": "Sem novas doses; mesma condição de análise de solo, vaso, crescimento ou fase da planta"
+    },
+    {
+      "id": "azinheira",
+      "campo": "adubacao",
+      "antes": "Dispensa adubação; use cobertura orgânica na instalação.",
+      "depois": "Dispensa adubo; quando plantar, cubra a terra com folhas, casca ou composto.",
+      "condicoes_conservadas": "Sem novas doses; mesma condição de análise de solo, vaso, crescimento ou fase da planta"
+    },
+    {
+      "id": "tramazeira",
+      "campo": "adubacao",
+      "antes": "Use cobertura orgânica afastada do tronco. Só reforce a adubação se o crescimento ou uma análise indicar necessidade.",
+      "depois": "Espalhe uma camada de folhas, casca ou composto sobre a terra, longe do tronco. Só adube mais se crescer pouco ou uma análise mostrar falta de nutrientes.",
+      "condicoes_conservadas": "Sem novas doses; mesma condição de análise de solo, vaso, crescimento ou fase da planta"
+    },
+    {
+      "id": "sorveira",
+      "campo": "adubacao",
+      "antes": "Use cobertura orgânica afastada do tronco. Só reforce a adubação se o crescimento ou uma análise indicar necessidade.",
+      "depois": "Espalhe uma camada de folhas, casca ou composto sobre a terra, longe do tronco. Só adube mais se crescer pouco ou uma análise mostrar falta de nutrientes.",
+      "condicoes_conservadas": "Sem novas doses; mesma condição de análise de solo, vaso, crescimento ou fase da planta"
+    },
+    {
+      "id": "teixo",
+      "campo": "adubacao",
+      "antes": "Use cobertura orgânica afastada do tronco. Só reforce a adubação se o crescimento ou uma análise indicar necessidade.",
+      "depois": "Espalhe uma camada de folhas, casca ou composto sobre a terra, longe do tronco. Só adube mais se crescer pouco ou uma análise mostrar falta de nutrientes.",
+      "condicoes_conservadas": "Sem novas doses; mesma condição de análise de solo, vaso, crescimento ou fase da planta"
+    },
+    {
+      "id": "ulmeiro",
+      "campo": "adubacao",
+      "antes": "Use cobertura orgânica afastada do tronco. Só reforce a adubação se o crescimento ou uma análise indicar necessidade.",
+      "depois": "Espalhe uma camada de folhas, casca ou composto sobre a terra, longe do tronco. Só adube mais se crescer pouco ou uma análise mostrar falta de nutrientes.",
+      "condicoes_conservadas": "Sem novas doses; mesma condição de análise de solo, vaso, crescimento ou fase da planta"
+    },
+    {
+      "id": "pereira_brava",
+      "campo": "adubacao",
+      "antes": "Use cobertura orgânica afastada do tronco. Só reforce a adubação se o crescimento ou uma análise indicar necessidade.",
+      "depois": "Espalhe uma camada de folhas, casca ou composto sobre a terra, longe do tronco. Só adube mais se crescer pouco ou uma análise mostrar falta de nutrientes.",
+      "condicoes_conservadas": "Sem novas doses; mesma condição de análise de solo, vaso, crescimento ou fase da planta"
+    },
+    {
+      "id": "pinheiro_bravo",
+      "campo": "adubacao",
+      "antes": "Dispensa adubação.",
+      "depois": "Dispensa adubo.",
+      "condicoes_conservadas": "Sem novas doses; mesma condição de análise de solo, vaso, crescimento ou fase da planta"
+    },
+    {
+      "id": "poligala",
+      "campo": "adubacao",
+      "antes": "Use cobertura orgânica afastada do tronco. Só reforce a adubação se o crescimento ou uma análise indicar necessidade.",
+      "depois": "Espalhe uma camada de folhas, casca ou composto sobre a terra, longe do tronco. Só adube mais se crescer pouco ou uma análise mostrar falta de nutrientes.",
+      "condicoes_conservadas": "Sem novas doses; mesma condição de análise de solo, vaso, crescimento ou fase da planta"
+    },
+    {
+      "id": "pitosporo_tenuifolium",
+      "campo": "adubacao",
+      "antes": "Use cobertura orgânica afastada do tronco. Só reforce a adubação se o crescimento ou uma análise indicar necessidade.",
+      "depois": "Espalhe uma camada de folhas, casca ou composto sobre a terra, longe do tronco. Só adube mais se crescer pouco ou uma análise mostrar falta de nutrientes.",
+      "condicoes_conservadas": "Sem novas doses; mesma condição de análise de solo, vaso, crescimento ou fase da planta"
+    },
+    {
+      "id": "lima_dedo",
+      "campo": "adubacao",
+      "antes": "Evite excessos: não copie automaticamente a adubação de outros citrinos. Ajuste pequenas aplicações ao crescimento, ao solo e ao rótulo do adubo.",
+      "depois": "Evite excessos: não use automaticamente o adubo dos outros citrinos. Faça pequenas aplicações conforme o crescimento, a terra e o rótulo.",
+      "condicoes_conservadas": "Sem novas doses; mesma condição de análise de solo, vaso, crescimento ou fase da planta"
+    },
+    {
+      "id": "tuia_gigante",
+      "campo": "adubacao",
+      "antes": "Use cobertura orgânica afastada do tronco. Só reforce a adubação se o crescimento ou uma análise indicar necessidade.",
+      "depois": "Espalhe uma camada de folhas, casca ou composto sobre a terra, longe do tronco. Só adube mais se crescer pouco ou uma análise mostrar falta de nutrientes.",
+      "condicoes_conservadas": "Sem novas doses; mesma condição de análise de solo, vaso, crescimento ou fase da planta"
+    },
+    {
+      "id": "cipreste_comum",
+      "campo": "adubacao",
+      "antes": "Use cobertura orgânica afastada do tronco. Só reforce a adubação se o crescimento ou uma análise indicar necessidade.",
+      "depois": "Espalhe uma camada de folhas, casca ou composto sobre a terra, longe do tronco. Só adube mais se crescer pouco ou uma análise mostrar falta de nutrientes.",
+      "condicoes_conservadas": "Sem novas doses; mesma condição de análise de solo, vaso, crescimento ou fase da planta"
+    },
+    {
+      "id": "ameixeira_jardim",
+      "campo": "adubacao",
+      "antes": "Use cobertura orgânica afastada do tronco. Só reforce a adubação se o crescimento ou uma análise indicar necessidade.",
+      "depois": "Espalhe uma camada de folhas, casca ou composto sobre a terra, longe do tronco. Só adube mais se crescer pouco ou uma análise mostrar falta de nutrientes.",
+      "condicoes_conservadas": "Sem novas doses; mesma condição de análise de solo, vaso, crescimento ou fase da planta"
+    },
+    {
+      "id": "leucadendron",
+      "campo": "adubacao",
+      "antes": "Não adube por rotina. Se houver necessidade, use formulação de baixo teor de fósforo adequada a proteáceas, conforme o rótulo; evite adubações fortes e estrume.",
+      "depois": "Não adube por rotina. Se necessário, use adubo com pouco fósforo próprio para proteáceas, segundo o rótulo; evite adubações fortes e estrume.",
+      "condicoes_conservadas": "Sem novas doses; mesma condição de análise de solo, vaso, crescimento ou fase da planta"
+    },
+    {
+      "id": "alfeneiro_japao",
+      "campo": "adubacao",
+      "antes": "Use cobertura orgânica afastada do tronco. Só reforce a adubação se o crescimento ou uma análise indicar necessidade.",
+      "depois": "Espalhe uma camada de folhas, casca ou composto sobre a terra, longe do tronco. Só adube mais se crescer pouco ou uma análise mostrar falta de nutrientes.",
+      "condicoes_conservadas": "Sem novas doses; mesma condição de análise de solo, vaso, crescimento ou fase da planta"
+    },
+    {
+      "id": "goji",
+      "campo": "adubacao",
+      "antes": "Use cobertura orgânica afastada do tronco. Só reforce a adubação se o crescimento ou uma análise indicar necessidade.",
+      "depois": "Espalhe uma camada de folhas, casca ou composto sobre a terra, longe do tronco. Só adube mais se crescer pouco ou uma análise mostrar falta de nutrientes.",
+      "condicoes_conservadas": "Sem novas doses; mesma condição de análise de solo, vaso, crescimento ou fase da planta"
+    },
+    {
+      "id": "marmeleiro_japao",
+      "campo": "adubacao",
+      "antes": "Use cobertura orgânica afastada da base. Só reforce a adubação se o crescimento ou uma análise indicar necessidade.",
+      "depois": "Cubra a terra com folhas, casca ou composto, afastados da base. Só adube mais se crescer pouco ou uma análise indicar falta de nutrientes.",
+      "condicoes_conservadas": "Sem novas doses; mesma condição de análise de solo, vaso, crescimento ou fase da planta"
+    },
+    {
+      "id": "laranjeira",
+      "campo": "solo",
+      "antes": "Solo bem drenado, com matéria orgânica. Em vaso, use substrato que escoe livremente.",
+      "depois": "Solo bem drenado, com matéria orgânica. Em vaso, use terra ou mistura para vaso que escoe livremente.",
+      "condicoes_conservadas": "Mesma drenagem, rega e cuidados no vaso; substrato explicado"
+    },
+    {
+      "id": "limoeiro",
+      "campo": "solo",
+      "antes": "Solo bem drenado, com matéria orgânica. Em vaso, use substrato que escoe livremente.",
+      "depois": "Solo bem drenado, com matéria orgânica. Em vaso, use terra ou mistura para vaso que escoe livremente.",
+      "condicoes_conservadas": "Mesma drenagem, rega e cuidados no vaso; substrato explicado"
+    },
+    {
+      "id": "tangerineira",
+      "campo": "solo",
+      "antes": "Solo bem drenado, com matéria orgânica. Em vaso, use substrato que escoe livremente.",
+      "depois": "Solo bem drenado, com matéria orgânica. Em vaso, use terra ou mistura para vaso que escoe livremente.",
+      "condicoes_conservadas": "Mesma drenagem, rega e cuidados no vaso; substrato explicado"
+    },
+    {
+      "id": "figueira",
+      "campo": "solo",
+      "antes": "Solo bem drenado. Em vaso, use substrato que não fique saturado.",
+      "depois": "Solo bem drenado. Em vaso, use terra ou mistura para vaso que não fique saturado.",
+      "condicoes_conservadas": "Mesma drenagem, rega e cuidados no vaso; substrato explicado"
+    },
+    {
+      "id": "mirtilo",
+      "campo": "rega",
+      "antes": "Mantenha o substrato regularmente húmido, sobretudo em vaso e durante o crescimento dos frutos. Prefira água da chuva quando a água da rede for calcária.",
+      "depois": "Mantenha o terra ou mistura para vaso regularmente húmido, sobretudo em vaso e durante o crescimento dos frutos. Prefira água da chuva quando a água da rede for calcária.",
+      "condicoes_conservadas": "Mesma drenagem, rega e cuidados no vaso; substrato explicado"
+    },
+    {
+      "id": "alecrim",
+      "campo": "rega",
+      "antes": "Regue enquanto enraíza. Depois regue em secas prolongadas; em vaso, deixe a superfície do substrato secar entre regas.",
+      "depois": "Regue enquanto enraíza. Depois regue em secas prolongadas; em vaso, deixe a superfície do terra ou mistura para vaso secar entre regas.",
+      "condicoes_conservadas": "Mesma drenagem, rega e cuidados no vaso; substrato explicado"
+    },
+    {
+      "id": "lavanda",
+      "campo": "rega",
+      "antes": "Regue enquanto enraíza. Depois regue em secas prolongadas; em vaso, deixe a superfície do substrato secar entre regas.",
+      "depois": "Regue enquanto enraíza. Depois regue em secas prolongadas; em vaso, deixe a superfície do terra ou mistura para vaso secar entre regas.",
+      "condicoes_conservadas": "Mesma drenagem, rega e cuidados no vaso; substrato explicado"
+    },
+    {
+      "id": "loureiro",
+      "campo": "rega",
+      "antes": "Mantenha humidade regular durante o crescimento, sem saturar o solo. Em vaso, verifique o substrato mais vezes.",
+      "depois": "Mantenha humidade regular durante o crescimento, sem saturar o solo. Em vaso, verifique o terra ou mistura para vaso mais vezes.",
+      "condicoes_conservadas": "Mesma drenagem, rega e cuidados no vaso; substrato explicado"
+    },
+    {
+      "id": "manjericao",
+      "campo": "rega",
+      "antes": "Mantenha humidade regular durante o crescimento, sem saturar o solo. Em vaso, verifique o substrato mais vezes.",
+      "depois": "Mantenha humidade regular durante o crescimento, sem saturar o solo. Em vaso, verifique o terra ou mistura para vaso mais vezes.",
+      "condicoes_conservadas": "Mesma drenagem, rega e cuidados no vaso; substrato explicado"
+    },
+    {
+      "id": "salsa",
+      "campo": "rega",
+      "antes": "Mantenha humidade regular durante o crescimento, sem saturar o solo. Em vaso, verifique o substrato mais vezes.",
+      "depois": "Mantenha humidade regular durante o crescimento, sem saturar o solo. Em vaso, verifique o terra ou mistura para vaso mais vezes.",
+      "condicoes_conservadas": "Mesma drenagem, rega e cuidados no vaso; substrato explicado"
+    },
+    {
+      "id": "salva",
+      "campo": "rega",
+      "antes": "Regue enquanto enraíza. Depois regue em secas prolongadas; em vaso, deixe a superfície do substrato secar entre regas.",
+      "depois": "Regue enquanto enraíza. Depois regue em secas prolongadas; em vaso, deixe a superfície do terra ou mistura para vaso secar entre regas.",
+      "condicoes_conservadas": "Mesma drenagem, rega e cuidados no vaso; substrato explicado"
+    },
+    {
+      "id": "tomilho",
+      "campo": "rega",
+      "antes": "Regue enquanto enraíza. Depois regue em secas prolongadas; em vaso, deixe a superfície do substrato secar entre regas.",
+      "depois": "Regue enquanto enraíza. Depois regue em secas prolongadas; em vaso, deixe a superfície do terra ou mistura para vaso secar entre regas.",
+      "condicoes_conservadas": "Mesma drenagem, rega e cuidados no vaso; substrato explicado"
+    },
+    {
+      "id": "bordo_japones",
+      "campo": "rega",
+      "antes": "No primeiro ano regue em estiagem e verifique a humidade junto às raízes. Em vaso, mantenha o substrato húmido mas não encharcado.",
+      "depois": "No primeiro ano regue em estiagem e verifique a humidade junto às raízes. Em vaso, mantenha o terra ou mistura para vaso húmido mas não encharcado.",
+      "condicoes_conservadas": "Mesma drenagem, rega e cuidados no vaso; substrato explicado"
+    },
+    {
+      "id": "pinheiro_manso",
+      "campo": "rega",
+      "antes": "Regue enquanto enraíza. Depois regue em secas prolongadas; em vaso, deixe a superfície do substrato secar entre regas.",
+      "depois": "Regue enquanto enraíza. Depois regue em secas prolongadas; em vaso, deixe a superfície do terra ou mistura para vaso secar entre regas.",
+      "condicoes_conservadas": "Mesma drenagem, rega e cuidados no vaso; substrato explicado"
+    },
+    {
+      "id": "sobreiro",
+      "campo": "rega",
+      "antes": "Regue enquanto enraíza. Depois regue em secas prolongadas; em vaso, deixe a superfície do substrato secar entre regas.",
+      "depois": "Regue enquanto enraíza. Depois regue em secas prolongadas; em vaso, deixe a superfície do terra ou mistura para vaso secar entre regas.",
+      "condicoes_conservadas": "Mesma drenagem, rega e cuidados no vaso; substrato explicado"
+    },
+    {
+      "id": "crisantemo",
+      "campo": "rega",
+      "antes": "Mantenha humidade regular durante o crescimento, sem saturar o solo. Em vaso, verifique o substrato mais vezes.",
+      "depois": "Mantenha humidade regular durante o crescimento, sem saturar o solo. Em vaso, verifique o terra ou mistura para vaso mais vezes.",
+      "condicoes_conservadas": "Mesma drenagem, rega e cuidados no vaso; substrato explicado"
+    },
+    {
+      "id": "fucsia",
+      "campo": "rega",
+      "antes": "Mantenha humidade regular durante o crescimento, sem saturar o solo. Em vaso, verifique o substrato mais vezes.",
+      "depois": "Mantenha humidade regular durante o crescimento, sem saturar o solo. Em vaso, verifique o terra ou mistura para vaso mais vezes.",
+      "condicoes_conservadas": "Mesma drenagem, rega e cuidados no vaso; substrato explicado"
+    },
+    {
+      "id": "limpa_garrafas",
+      "campo": "rega",
+      "antes": "Mantenha humidade regular durante o crescimento, sem saturar o solo. Em vaso, verifique o substrato mais vezes.",
+      "depois": "Mantenha humidade regular durante o crescimento, sem saturar o solo. Em vaso, verifique o terra ou mistura para vaso mais vezes.",
+      "condicoes_conservadas": "Mesma drenagem, rega e cuidados no vaso; substrato explicado"
+    },
+    {
+      "id": "lucia_lima",
+      "campo": "rega",
+      "antes": "Mantenha humidade regular durante o crescimento, sem saturar o solo. Em vaso, verifique o substrato mais vezes.",
+      "depois": "Mantenha humidade regular durante o crescimento, sem saturar o solo. Em vaso, verifique o terra ou mistura para vaso mais vezes.",
+      "condicoes_conservadas": "Mesma drenagem, rega e cuidados no vaso; substrato explicado"
+    },
+    {
+      "id": "pitosporo",
+      "campo": "rega",
+      "antes": "Regue enquanto enraíza. Depois regue em secas prolongadas; em vaso, deixe a superfície do substrato secar entre regas.",
+      "depois": "Regue enquanto enraíza. Depois regue em secas prolongadas; em vaso, deixe a superfície do terra ou mistura para vaso secar entre regas.",
+      "condicoes_conservadas": "Mesma drenagem, rega e cuidados no vaso; substrato explicado"
+    },
+    {
+      "id": "quaresmeira",
+      "campo": "rega",
+      "antes": "Mantenha humidade regular durante o crescimento, sem saturar o solo. Em vaso, verifique o substrato mais vezes.",
+      "depois": "Mantenha humidade regular durante o crescimento, sem saturar o solo. Em vaso, verifique o terra ou mistura para vaso mais vezes.",
+      "condicoes_conservadas": "Mesma drenagem, rega e cuidados no vaso; substrato explicado"
+    },
+    {
+      "id": "tamargueira",
+      "campo": "rega",
+      "antes": "Regue enquanto enraíza. Depois regue em secas prolongadas; em vaso, deixe a superfície do substrato secar entre regas.",
+      "depois": "Regue enquanto enraíza. Depois regue em secas prolongadas; em vaso, deixe a superfície do terra ou mistura para vaso secar entre regas.",
+      "condicoes_conservadas": "Mesma drenagem, rega e cuidados no vaso; substrato explicado"
+    },
+    {
+      "id": "suculentas",
+      "campo": "solo",
+      "antes": "Para muitas suculentas de vaso, use substrato muito drenante. Confirme primeiro a espécie e o seu estatuto.",
+      "depois": "Para muitas suculentas de vaso, use terra ou mistura para vaso muito drenante. Confirme primeiro a espécie e o seu estatuto.",
+      "condicoes_conservadas": "Mesma drenagem, rega e cuidados no vaso; substrato explicado"
+    },
+    {
+      "id": "suculentas",
+      "campo": "rega",
+      "antes": "O intervalo depende da espécie e da estação. Para muitas suculentas de vaso, deixe o substrato secar entre regas e evite água acumulada.",
+      "depois": "O intervalo depende da espécie e da estação. Para muitas suculentas de vaso, deixe o terra ou mistura para vaso secar entre regas e evite água acumulada.",
+      "condicoes_conservadas": "Mesma drenagem, rega e cuidados no vaso; substrato explicado"
+    },
+    {
+      "id": "jacaranda",
+      "campo": "rega",
+      "antes": "No solo, regue em tempo seco durante a instalação. Em vaso, deixe secar entre regas. No inverno só regue com o substrato seco.",
+      "depois": "No solo, regue em tempo seco durante a instalação. Em vaso, deixe secar entre regas. No inverno só regue com o terra ou mistura para vaso seco.",
+      "condicoes_conservadas": "Mesma drenagem, rega e cuidados no vaso; substrato explicado"
+    },
+    {
+      "id": "carvalho_cerquinho",
+      "campo": "solo",
+      "antes": "Indiferente ao tipo de substrato; escolha solo com drenagem e humidade suficientes para a instalação. Evite encharcamento.",
+      "depois": "Indiferente ao tipo de terra ou mistura para vaso; escolha solo com drenagem e humidade suficientes para a instalação. Evite encharcamento.",
+      "condicoes_conservadas": "Mesma drenagem, rega e cuidados no vaso; substrato explicado"
+    },
+    {
+      "id": "pereira_brava",
+      "campo": "solo",
+      "antes": "Indiferente ao substrato; ocorre em orlas e clareiras de bosques, matagais e sebes. Prefira solo bem drenado.",
+      "depois": "Indiferente ao terra ou mistura para vaso; ocorre em orlas e clareiras de bosques, matagais e sebes. Prefira solo bem drenado.",
+      "condicoes_conservadas": "Mesma drenagem, rega e cuidados no vaso; substrato explicado"
+    },
+    {
+      "id": "alfeneiro_japao",
+      "campo": "nota_variedade",
+      "antes": "Não confundir Ligustrum lucidum com L. japonicum pelo nome comum. Para conservar uma cultivar, use propagação vegetativa de material identificado.",
+      "depois": "Não confundir Ligustrum lucidum com L. japonicum pelo nome comum. Para conservar uma variedade, use propagação vegetativa de material identificado.",
+      "condicoes_conservadas": "Mesma identificação e fidelidade varietal, termo corrente"
+    }
+  ]
+}
