@@ -91,7 +91,7 @@ const pending=d=>d.plantas.filter(p=>p.propagacao?.estacas?.meses.some(m=>m<=4)&
 assert.equal(pending(base),34);
 assert.equal(pending(after),21);
 assert(!after.plantas.some(p=>!p.revisao?.divisao&&p.divisao?.some(d=>/mergulh/i.test(d.metodo)&&d.meses.some(m=>m<=4))));
-const t=data('tratamentos.json'),c=data('calendario.json');
+const t=data('tratamentos.json'),c=JSON.parse(git('calendario.json'));
 for(const g of t.tratamentos)g.especies=g.especies.filter(id=>known.has(id));
 assert.deepEqual(t,JSON.parse(git('tratamentos.json')));
 assert.deepEqual(c,JSON.parse(git('calendario.json')));

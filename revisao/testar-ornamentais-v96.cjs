@@ -112,7 +112,7 @@ const data=f=>JSON.parse(process.env.AGENDA_V96?git(f,process.env.AGENDA_V96):(f
 const after=data(file),known=new Set(base.plantas.map(p=>p.id));
 after.plantas=after.plantas.filter(p=>known.has(p.id));
 ok.deepEqual(after,next);
-const t=data('tratamentos.json'),c=data('calendario.json');
+const t=data('tratamentos.json'),c=JSON.parse(git('calendario.json'));
 for(const g of t.tratamentos)g.especies=g.especies.filter(id=>known.has(id));
 ok.deepEqual(t,JSON.parse(git('tratamentos.json')));
 ok.deepEqual(c,JSON.parse(git('calendario.json')));

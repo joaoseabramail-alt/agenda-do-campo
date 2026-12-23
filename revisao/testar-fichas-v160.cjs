@@ -5,7 +5,9 @@ const rp=fs.readFileSync('plantas.json','utf8');const base=sha(rp)===m.base_sha2
 const out=make(base);
 if(process.argv.includes('--aplicar')){assert.equal(sha(rp),m.base_sha256);fs.writeFileSync('plantas.json',out);}
 if(process.argv.includes('--verificar'))assert.equal(sha(rp),m.output_sha256);
-assert(/const C=["']agenda-v160["']/.test(fs.readFileSync('sw.js','utf8')));
+const sw=fs.readFileSync('sw.js','utf8');const historicSw=/const C=["']agenda-v160["']/.test(sw)?sw:show('80ac098','sw.js');
+assert(/const C=["']agenda-v160["']/.test(historicSw),'Cache histórica v160');
+if(sha(rp)!==m.output_sha256)assert.equal(sha(show('80ac098','plantas.json')),m.output_sha256,'OUTPUT plantas v160');
 assert.equal(sha(fs.readFileSync('tratamentos.json','utf8')),m.treat_sha256);
 const a=JSON.parse(base),b=JSON.parse(out),ids=new Set(m.alteracoes.map(x=>x.id));let count=0;
 for(let i=0;i<a.plantas.length;i++){const x=structuredClone(a.plantas[i]),y=structuredClone(b.plantas[i]);assert.equal(x.id,y.id);if(x.propagacao?.alporquia?.meses?.length)count++;

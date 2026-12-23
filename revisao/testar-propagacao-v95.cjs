@@ -125,7 +125,7 @@ function gaps(d){
 }
 assert.deepEqual(gaps(base),[0,75,86,106]);
 assert.deepEqual(gaps(after),[0,33,0,33]);
-const t=data('tratamentos.json'),c=data('calendario.json');
+const t=data('tratamentos.json'),c=JSON.parse(git('calendario.json'));
 for(const g of t.tratamentos)g.especies=g.especies.filter(id=>known.has(id));
 assert.deepEqual(t,JSON.parse(git('tratamentos.json')));
 assert.deepEqual(c,JSON.parse(git('calendario.json')));

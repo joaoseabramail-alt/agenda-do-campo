@@ -1,0 +1,395 @@
+{
+  "versao": "v161",
+  "base": "80ac098",
+  "cache": "agenda-v161",
+  "base_plant_sha256": "30528e59244ec986b5846c540891f226d1db60892885f95caa66cb6ad7fa76ce",
+  "output_plant_sha256": "8cb12c7039db14e08c8a97d509da41461c4de2e7da42aeb4f7218b8235fb47bc",
+  "base_calendar_sha256": "1e960a6b2b7b7c875ca4450b30d42a94e4fcbfc04aa06566fe3830521ccef54b",
+  "output_calendar_sha256": "d63886805448c0d804a872d436e5a532c505620a21338e5466c5adf78f77518e",
+  "treat_sha256": "585a81aeff7d9aa4a8a05c0ee204ef303ab2881b783616e5dbe5cb257478bfb0",
+  "alporquia": [
+    {
+      "id": "aveleira",
+      "antes": "Escolha ramo são de 1–2 anos; faça corte inclinado de cerca de 2,5 cm. Envolva com musgo húmido e plástico preto. Separe só com raízes fortes. Ajuste ao crescimento.",
+      "depois": "Escolha ramo são de 1–2 anos; faça corte inclinado de cerca de 2,5 cm. Envolva com musgo húmido e plástico preto. Pode levar até um ano; separe só com raízes fortes. Ajuste ao crescimento."
+    },
+    {
+      "id": "laranjeira",
+      "antes": "Escolha ramo são; retire um anel de casca, cubra com musgo húmido e plástico escuro. Separe só com raízes. A muda fica nas próprias raízes, sem o porta-enxerto.",
+      "depois": "Escolha ramo são; retire toda a casca de um anel de cerca de 3,8 cm à volta do ramo, cubra com musgo húmido e plástico escuro. Separe só com raízes. A muda fica nas próprias raízes, sem o porta-enxerto."
+    },
+    {
+      "id": "limoeiro",
+      "antes": "Escolha ramo são; retire um anel de casca, cubra com musgo húmido e plástico escuro. Separe só com raízes. A muda fica nas próprias raízes, sem o porta-enxerto.",
+      "depois": "Escolha ramo são; retire toda a casca de um anel de cerca de 3,8 cm à volta do ramo, cubra com musgo húmido e plástico escuro. Separe só com raízes. A muda fica nas próprias raízes, sem o porta-enxerto."
+    },
+    {
+      "id": "tangerineira",
+      "antes": "Escolha ramo são; retire um anel de casca, cubra com musgo húmido e plástico escuro. Separe só com raízes. A muda fica nas próprias raízes, sem o porta-enxerto.",
+      "depois": "Escolha ramo são; retire toda a casca de um anel de cerca de 3,8 cm à volta do ramo, cubra com musgo húmido e plástico escuro. Separe só com raízes. A muda fica nas próprias raízes, sem o porta-enxerto."
+    },
+    {
+      "id": "feijoa",
+      "antes": "Escolha ramo são; retire um anel de casca, cubra com musgo húmido e plástico escuro. Separe só com raízes. A pega pode variar.",
+      "depois": "Escolha ramo são; retire toda a casca de um anel de cerca de 3,8 cm à volta do ramo, cubra com musgo húmido e plástico escuro. Separe só com raízes. A pega pode variar."
+    },
+    {
+      "id": "figueira",
+      "antes": "Escolha ramo são de 1–2 anos; faça corte inclinado de cerca de 2,5 cm. Envolva com musgo húmido e plástico preto. Separe só com raízes fortes. Faça em crescimento ativo, sem geada forte; a pega varia.",
+      "depois": "Escolha ramo são de 1–2 anos; faça corte inclinado de cerca de 2,5 cm. Envolva com musgo húmido e plástico preto. Pode levar até um ano; separe só com raízes fortes. Faça em crescimento ativo, sem geada forte; a pega varia."
+    },
+    {
+      "id": "macieira",
+      "antes": "Escolha ramo são; retire um anel de casca, cubra com musgo húmido e plástico escuro. Separe só com raízes. A muda fica nas próprias raízes, sem o porta-enxerto.",
+      "depois": "Escolha ramo são; retire toda a casca de um anel de cerca de 3,8 cm à volta do ramo, cubra com musgo húmido e plástico escuro. Separe só com raízes. A muda fica nas próprias raízes, sem o porta-enxerto."
+    },
+    {
+      "id": "oliveira",
+      "antes": "Escolha ramo são; retire um anel de casca, cubra com musgo húmido e plástico escuro. Separe só com raízes. A pega varia com o clima.",
+      "depois": "Escolha ramo são; retire toda a casca de um anel de cerca de 3,8 cm à volta do ramo, cubra com musgo húmido e plástico escuro. Separe só com raízes. A pega varia com o clima."
+    },
+    {
+      "id": "pereira",
+      "antes": "Escolha ramo são; retire um anel de casca, cubra com musgo húmido e plástico escuro. Separe só com raízes. A muda fica nas próprias raízes, sem o porta-enxerto.",
+      "depois": "Escolha ramo são; retire toda a casca de um anel de cerca de 3,8 cm à volta do ramo, cubra com musgo húmido e plástico escuro. Separe só com raízes. A muda fica nas próprias raízes, sem o porta-enxerto."
+    },
+    {
+      "id": "romazeira",
+      "antes": "Escolha ramo são; retire um anel de casca, cubra com musgo húmido e plástico escuro. Separe só com raízes. Ajuste ao calor e crescimento.",
+      "depois": "Escolha ramo são; retire toda a casca de um anel de cerca de 3,8 cm à volta do ramo, cubra com musgo húmido e plástico escuro. Separe só com raízes. Ajuste ao calor e crescimento."
+    },
+    {
+      "id": "bordo_japones",
+      "antes": "Escolha ramo são de 1–2 anos; faça corte inclinado de cerca de 2,5 cm. Envolva com musgo húmido e plástico preto. Separe só com raízes fortes.",
+      "depois": "Escolha ramo são de 1–2 anos; faça corte inclinado de cerca de 2,5 cm. Envolva com musgo húmido e plástico preto. Pode levar até um ano; separe só com raízes fortes."
+    },
+    {
+      "id": "cornus_kousa",
+      "antes": "Escolha ramo são de 1–2 anos; faça corte inclinado de cerca de 2,5 cm. Envolva com musgo húmido e plástico preto. Separe só com raízes fortes.",
+      "depois": "Escolha ramo são de 1–2 anos; faça corte inclinado de cerca de 2,5 cm. Envolva com musgo húmido e plástico preto. Pode levar até um ano; separe só com raízes fortes."
+    },
+    {
+      "id": "magnolia_grandiflora",
+      "antes": "Escolha ramo são de 1–2 anos; faça corte inclinado de cerca de 2,5 cm. Envolva com musgo húmido e plástico preto. Separe só com raízes fortes.",
+      "depois": "Escolha ramo são de 1–2 anos; faça corte inclinado de cerca de 2,5 cm. Envolva com musgo húmido e plástico preto. Pode levar até um ano; separe só com raízes fortes."
+    },
+    {
+      "id": "magnolia_stellata",
+      "antes": "Escolha ramo são de 1–2 anos; faça corte inclinado de cerca de 2,5 cm. Envolva com musgo húmido e plástico preto. Separe só com raízes fortes.",
+      "depois": "Escolha ramo são de 1–2 anos; faça corte inclinado de cerca de 2,5 cm. Envolva com musgo húmido e plástico preto. Pode levar até um ano; separe só com raízes fortes."
+    },
+    {
+      "id": "azalea",
+      "antes": "Escolha ramo são de 1–2 anos; faça corte inclinado de cerca de 2,5 cm. Envolva com musgo húmido e plástico preto. Separe só com raízes fortes. O resultado varia entre azáleas.",
+      "depois": "Escolha ramo são de 1–2 anos; faça corte inclinado de cerca de 2,5 cm. Envolva com musgo húmido e plástico preto. Pode levar até um ano; separe só com raízes fortes. O resultado varia entre azáleas."
+    },
+    {
+      "id": "camelia",
+      "antes": "Escolha ramo são de 1–2 anos; faça corte inclinado de cerca de 2,5 cm. Envolva com musgo húmido e plástico preto. Separe só com raízes fortes.",
+      "depois": "Escolha ramo são de 1–2 anos; faça corte inclinado de cerca de 2,5 cm. Envolva com musgo húmido e plástico preto. Pode levar até um ano; separe só com raízes fortes."
+    },
+    {
+      "id": "folhado",
+      "antes": "Escolha ramo são de 1–2 anos; faça corte inclinado de cerca de 2,5 cm. Envolva com musgo húmido e plástico preto. Separe só com raízes fortes. Estacas semilenhosas no verão são outra opção.",
+      "depois": "Escolha ramo são de 1–2 anos; faça corte inclinado de cerca de 2,5 cm. Envolva com musgo húmido e plástico preto. Pode levar até um ano; separe só com raízes fortes. Estacas semilenhosas no verão são outra opção."
+    },
+    {
+      "id": "forsitia",
+      "antes": "Escolha ramo são de 1–2 anos; faça corte inclinado de cerca de 2,5 cm. Envolva com musgo húmido e plástico preto. Separe só com raízes fortes.",
+      "depois": "Escolha ramo são de 1–2 anos; faça corte inclinado de cerca de 2,5 cm. Envolva com musgo húmido e plástico preto. Pode levar até um ano; separe só com raízes fortes."
+    },
+    {
+      "id": "hamamelis",
+      "antes": "Escolha ramo são de 1–2 anos; faça corte inclinado de cerca de 2,5 cm. Envolva com musgo húmido e plástico preto. Separe só com raízes fortes. Confirme a espécie.",
+      "depois": "Escolha ramo são de 1–2 anos; faça corte inclinado de cerca de 2,5 cm. Envolva com musgo húmido e plástico preto. Pode levar até um ano; separe só com raízes fortes. Confirme a espécie."
+    },
+    {
+      "id": "jasmim",
+      "antes": "Escolha ramo são de 1–2 anos; faça corte inclinado de cerca de 2,5 cm. Envolva com musgo húmido e plástico preto. Separe só com raízes fortes.",
+      "depois": "Escolha ramo são de 1–2 anos; faça corte inclinado de cerca de 2,5 cm. Envolva com musgo húmido e plástico preto. Pode levar até um ano; separe só com raízes fortes."
+    },
+    {
+      "id": "lilas",
+      "antes": "Escolha ramo são de 1–2 anos; faça corte inclinado de cerca de 2,5 cm. Envolva com musgo húmido e plástico preto. Separe só com raízes fortes. A época depende do crescimento. Primavera ou outono são períodos possíveis, conforme o crescimento.",
+      "depois": "Escolha ramo são de 1–2 anos; faça corte inclinado de cerca de 2,5 cm. Envolva com musgo húmido e plástico preto. Pode levar até um ano; separe só com raízes fortes. Faça na primavera ou no outono, conforme o crescimento."
+    },
+    {
+      "id": "loendro",
+      "antes": "Use luvas: toda a planta é tóxica. Escolha ramo são de 1–2 anos; faça corte inclinado de cerca de 2,5 cm. Envolva com musgo húmido e plástico preto. Separe só com raízes fortes.",
+      "depois": "Use luvas: toda a planta é tóxica. Escolha ramo são de 1–2 anos; faça corte inclinado de cerca de 2,5 cm. Envolva com musgo húmido e plástico preto. Pode levar até um ano; separe só com raízes fortes."
+    }
+  ],
+  "tarefas": [
+    {
+      "indice": 0,
+      "nome_antes": "Colher garfos",
+      "nome_depois": "Colher ramos para enxertia",
+      "texto_antes": "Varas do ano, sãs, da grossura de um lápis. Guarde em pano húmido e plástico no frigorífico.",
+      "texto_depois": "Corte ramos do ano, sãos, da grossura de um lápis. Envolva-os em pano húmido e plástico; guarde-os no frigorífico até enxertar.",
+      "meses": [
+        12,
+        1
+      ],
+      "categoria": "enx"
+    },
+    {
+      "indice": 1,
+      "nome_antes": "Preparar material",
+      "nome_depois": "Preparar ferramentas de enxertia",
+      "texto_antes": "Canivete de enxertia afiado, fita, ráfia e mástique.",
+      "texto_depois": "Prepare canivete de enxertia afiado, fita, ráfia e mástique para proteger os cortes.",
+      "meses": [
+        12
+      ],
+      "categoria": "enx"
+    },
+    {
+      "indice": 2,
+      "nome_antes": "Verificar enxertos de primavera",
+      "nome_depois": "Verificar enxertos de primavera",
+      "texto_antes": "Desaperte atilhos que estrangulam e tire rebentos do porta-enxerto.",
+      "texto_depois": "Veja se a ligação pegou; alivie os atilhos que apertam e retire rebentos que nasçam abaixo do enxerto.",
+      "meses": [
+        6
+      ],
+      "categoria": "enx"
+    },
+    {
+      "indice": 3,
+      "nome_antes": "Verificar borbulhas do verão",
+      "nome_depois": "Verificar borbulhas do verão",
+      "texto_antes": "Se o pecíolo cai ao tocar, pegou. Alivie os atilhos.",
+      "texto_depois": "Toque de leve no pé da folha (pecíolo) junto ao gomo enxertado. Se cair facilmente, pode ter pegado. Alivie os atilhos que apertam.",
+      "meses": [
+        10,
+        11
+      ],
+      "categoria": "enx"
+    },
+    {
+      "indice": 4,
+      "nome_antes": "Plantar porta-enxertos",
+      "nome_depois": "Plantar porta-enxertos",
+      "texto_antes": "Cavalos para enxertar daqui a 1–2 anos.",
+      "texto_depois": "Plante agora árvores jovens que darão as raízes (porta-enxertos). Cuide delas para as poder enxertar daqui a 1–2 anos.",
+      "meses": [
+        11
+      ],
+      "categoria": "enx"
+    },
+    {
+      "indice": 5,
+      "nome_antes": "Preparar material",
+      "nome_depois": "Preparar material para alporquia",
+      "texto_antes": "Musgo esfagno, plástico, alumínio, atilhos e hormona de enraizamento.",
+      "texto_depois": "Prepare musgo esfagno, plástico, folha de alumínio, atilhos e hormona de enraizamento, se a usar.",
+      "meses": [
+        1,
+        2
+      ],
+      "categoria": "alp"
+    },
+    {
+      "indice": 6,
+      "nome_antes": "Vigiar os alporques",
+      "nome_depois": "Vigiar os alporques",
+      "texto_antes": "Se o musgo secar, regue com seringa. Tape o plástico com alumínio contra o calor.",
+      "texto_depois": "Verifique se o musgo continua húmido. Se secar, humedeça-o com cuidado, por exemplo com uma seringa. Proteja o plástico do sol forte com alumínio.",
+      "meses": [
+        6,
+        7
+      ],
+      "categoria": "alp"
+    },
+    {
+      "indice": 7,
+      "nome_antes": "Ver se há raízes",
+      "nome_depois": "Verificar raízes dos alporques",
+      "texto_antes": "Verifique o enraizamento. Se houver raízes em quantidade suficiente, corte abaixo da zona enraizada e plante em vaso abrigado. Se houver poucas raízes, deixe o ramo ligado à planta-mãe.",
+      "texto_depois": "Abra a proteção com cuidado. Se houver raízes fortes em quantidade suficiente, corte abaixo delas e plante em vaso abrigado. Com poucas raízes, deixe ligado à planta-mãe.",
+      "meses": [
+        8
+      ],
+      "categoria": "alp"
+    },
+    {
+      "indice": 8,
+      "nome_antes": "Verificar e separar alporques já enraizados",
+      "nome_depois": "Separar alporques enraizados",
+      "texto_antes": "Nos citrinos, na figueira, na oliveira e na romãzeira, verifique os alporques feitos antes. Separe só os que tiverem raízes suficientes: corte abaixo da zona enraizada e plante em vaso abrigado. Se houver poucas raízes, deixe o ramo ligado à planta-mãe.",
+      "texto_depois": "Nos citrinos, figueira, oliveira e romãzeira, verifique os alporques anteriores. Só com raízes suficientes corte abaixo delas e plante em vaso abrigado; senão, deixe ligado.",
+      "meses": [
+        9
+      ],
+      "categoria": "alp"
+    },
+    {
+      "indice": 9,
+      "nome_antes": "Sem raízes suficientes?",
+      "nome_depois": "Manter alporques sem raízes suficientes",
+      "texto_antes": "Deixe na árvore até à primavera.",
+      "texto_depois": "Se ainda não houver raízes suficientes, deixe o ramo ligado à árvore até à primavera e continue a verificar o musgo; se já houver raízes fortes, separe com cuidado.",
+      "meses": [
+        10
+      ],
+      "categoria": "alp"
+    },
+    {
+      "indice": 10,
+      "nome_antes": "Proteger os novos vasos",
+      "nome_depois": "Proteger as novas plantas em vaso",
+      "texto_antes": "Abrigue do frio e da chuva forte os alporques separados.",
+      "texto_depois": "Abrigue do frio e da chuva forte os alporques que já separou e plantou em vaso.",
+      "meses": [
+        11
+      ],
+      "categoria": "alp"
+    },
+    {
+      "indice": 11,
+      "nome_antes": "Ferramentas",
+      "nome_depois": "Desinfetar ferramentas",
+      "texto_antes": "Limpe e desinfete tesouras e serrotes.",
+      "texto_depois": "Limpe e desinfete tesouras e serrotes entre árvores, para não passar doenças de uma para outra.",
+      "meses": [
+        12
+      ],
+      "categoria": "trat"
+    },
+    {
+      "indice": 12,
+      "nome_antes": "Monda de frutos",
+      "nome_depois": "Vigiar e desbastar frutos",
+      "texto_antes": "Pessegueiro, ameixeira e macieira: tire frutos em excesso para ficarem maiores.",
+      "texto_depois": "Em maio, observe frutos novos; tire os deformados. Depois da queda natural em junho, desbaste: maçã 1 por cacho; ameixa 5–8 cm entre frutos; pêssego 10–25 cm conforme o tamanho.",
+      "meses": [
+        5
+      ],
+      "categoria": "podas"
+    },
+    {
+      "indice": 13,
+      "nome_antes": "Recolher sementes para o viveiro",
+      "nome_depois": "Recolher sementes para o viveiro",
+      "texto_antes": "Guarde-as em local fresco ou ponha-as logo a estratificar.",
+      "texto_depois": "Recolha sementes maduras. Conforme a espécie, guarde-as em local fresco ou mantenha-as em areia húmida e fria até à primavera, para vencerem o repouso antes da sementeira.",
+      "meses": [
+        10,
+        11
+      ],
+      "categoria": "sem"
+    },
+    {
+      "indice": 14,
+      "nome_antes": "Videira: enxertia de mesa",
+      "nome_depois": "Preparar enxertia de mesa da videira",
+      "texto_antes": "Enxerto à inglesa ou ómega em bacelo, para forçar em estufa e plantar em abril–maio.",
+      "texto_depois": "Prepare bacelos (ramos que darão as raízes) e garfos da variedade. Una-os por cortes à inglesa (inclinados) ou ómega (encaixe). Faça pegar em estufa e plante em abril–maio.",
+      "meses": [
+        12,
+        1,
+        2
+      ],
+      "categoria": "enx"
+    },
+    {
+      "indice": 15,
+      "nome_antes": "Escolher árvores-mãe",
+      "nome_depois": "Escolher árvores-mãe para enxertia",
+      "texto_antes": "Marque as árvores saudáveis e produtivas de onde vai tirar garfos no inverno.",
+      "texto_depois": "Marque árvores saudáveis e produtivas; delas cortará, no inverno, os ramos com gomos para enxertar.",
+      "meses": [
+        10
+      ],
+      "categoria": "enx"
+    },
+    {
+      "indice": 16,
+      "nome_antes": "Separar alporques do ano passado",
+      "nome_depois": "Separar alporques do ano anterior",
+      "texto_antes": "Os de folha caduca que já têm raízes: corte abaixo do musgo e plante em vaso.",
+      "texto_depois": "Nos alporques de árvores que perdem as folhas, verifique primeiro se já há raízes suficientes. Corte abaixo das raízes novas e plante em vaso abrigado.",
+      "meses": [
+        2
+      ],
+      "categoria": "alp"
+    },
+    {
+      "indice": 17,
+      "nome_antes": "Maçã muito precoce · Santiago",
+      "nome_depois": "Maçã muito precoce · Santiago",
+      "texto_antes": "O INIAV observou maturação no fim de julho, na coleção de Alcobaça. Use esta referência para confirmar a maturação no seu pomar.",
+      "texto_depois": "Na coleção do INIAV em Alcobaça, Santiago amadureceu no fim de julho. Alcobaça não é Castelo de Paiva: confirme cor, firmeza e facilidade de destacar no seu pomar.",
+      "meses": [
+        7
+      ],
+      "categoria": "col"
+    },
+    {
+      "indice": 18,
+      "nome_antes": "Maçã de meia estação · Camoesa de Coura",
+      "nome_depois": "Maçã de meia estação · Camoesa de Coura",
+      "texto_antes": "Na coleção do INIAV, a classe média amadureceu do fim de agosto ao início de setembro. A Camoesa de Coura amadureceu no início de setembro.",
+      "texto_depois": "O INIAV observou a classe média entre o fim de agosto e o início de setembro, e Camoesa de Coura no início de setembro, em Alcobaça. Confirme no seu pomar de Castelo de Paiva.",
+      "meses": [
+        8,
+        9
+      ],
+      "categoria": "col"
+    },
+    {
+      "indice": 19,
+      "nome_antes": "Maçã muito tardia · Porta da Loja",
+      "nome_depois": "Maçã muito tardia · Porta da Loja",
+      "texto_antes": "Maturação no fim de outubro na coleção do INIAV em Alcobaça. Confirme a maturação no seu pomar.",
+      "texto_depois": "O INIAV observou Porta da Loja madura no fim de outubro em Alcobaça. Em Castelo de Paiva, confirme a maturação dos frutos antes de colher.",
+      "meses": [
+        10
+      ],
+      "categoria": "col"
+    },
+    {
+      "indice": 20,
+      "nome_antes": "Batata-doce · preparar os rebentos",
+      "nome_depois": "Batata-doce · preparar rebentos",
+      "texto_antes": "Enraíze ou instale os rebentos em vasos, em abrigo quente. Passe para o terreno só depois de passar o risco de geada e quando o solo aquecer.",
+      "texto_depois": "Enraíze os rebentos em vasos, num abrigo quente. Passe-os para o terreno só depois de acabar o risco de geada e de o solo aquecer.",
+      "meses": [
+        4
+      ],
+      "categoria": "plantar"
+    }
+  ],
+  "fontes": [
+    {
+      "titulo": "Air layering of plants",
+      "url": "https://www.rhs.org.uk/propagation/air-layering-plants",
+      "seccao": "How to air layer plants",
+      "cita": "Leave the wrapping in place for up to a year."
+    },
+    {
+      "titulo": "Air Layering For Difficult-To-Root Plants",
+      "url": "https://aggie-horticulture.tamu.edu/earthkind/landscape/air-layering/",
+      "seccao": "Steps for making a successful air layer — Figure 1",
+      "cita": "two parallel cuts about 1 1/2 inches apart"
+    },
+    {
+      "titulo": "Air Layering",
+      "url": "https://propg.ifas.ufl.edu/08-layering/01-layering-air.html",
+      "seccao": "Steps for making an air layer",
+      "cita": "Reflective foil or black plastic may be used"
+    },
+    {
+      "titulo": "Fruit thinning",
+      "url": "https://www.rhs.org.uk/fruit/fruit-trees/thinning",
+      "seccao": "When to thin fruit; How to thin fruit",
+      "cita": "wait until after the June drop"
+    },
+    {
+      "titulo": "Propagating Grapevines",
+      "url": "https://mytexas.ag.tamu.edu/publications/propagating-grapevines/",
+      "seccao": "Grafting",
+      "cita": "Bench grafting utilizes dormant wood"
+    }
+  ]
+}

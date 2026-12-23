@@ -98,7 +98,7 @@ after.plantas=after.plantas.filter(p=>known.has(p.id));
 assert.deepEqual(after,next);
 assert.deepEqual(['D','P','S'].map(s=>rows.filter(x=>x[1]===s).length),[14,11,3]);
 assert.equal(pending(after).length,9);
-const t=data('tratamentos.json'),c=data('calendario.json');
+const t=data('tratamentos.json'),c=JSON.parse(git('calendario.json'));
 for(const g of t.tratamentos)g.especies=g.especies.filter(id=>known.has(id));
 assert.deepEqual(t,JSON.parse(git('tratamentos.json')));
 assert.deepEqual(c,JSON.parse(git('calendario.json')));

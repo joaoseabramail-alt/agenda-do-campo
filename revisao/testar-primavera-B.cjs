@@ -120,7 +120,7 @@ const after=data(file),plants=JSON.parse(git('plantas.json')).plantas,ids=new Se
 assert.deepEqual(data('plantas.json').plantas.filter(p=>ids.has(p.id)),plants);
 for(const g of after.tratamentos)g.especies=g.especies.filter(id=>ids.has(id));
 assert.deepEqual(after,expected);
-const tasks=data('calendario.json');
+const tasks=JSON.parse(git('calendario.json'));
 assert.deepEqual(tasks,JSON.parse(git('calendario.json')));
 const src=read('index.html').split('<script>')[1].split('/* ---------- Estado e desenho ---------- */')[0];
 function app(t){

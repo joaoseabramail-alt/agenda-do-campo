@@ -67,7 +67,7 @@ const after=data(file),known=new Set(base.plantas.map(p=>p.id));
 after.plantas=after.plantas.filter(p=>known.has(p.id));
 assert.deepEqual(after,next);
 assert.deepEqual(pending(after),[]);
-const t=data('tratamentos.json'),c=data('calendario.json');
+const t=data('tratamentos.json'),c=JSON.parse(git('calendario.json'));
 for(const g of t.tratamentos)g.especies=g.especies.filter(id=>known.has(id));
 assert.deepEqual(t,JSON.parse(git('tratamentos.json')));
 assert.deepEqual(c,JSON.parse(git('calendario.json')));

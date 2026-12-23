@@ -7,16 +7,16 @@
     12,
     1
    ],
-   "nome": "Colher garfos",
-   "texto": "Varas do ano, sãs, da grossura de um lápis. Guarde em pano húmido e plástico no frigorífico."
+   "nome": "Colher ramos para enxertia",
+   "texto": "Corte ramos do ano, sãos, da grossura de um lápis. Envolva-os em pano húmido e plástico; guarde-os no frigorífico até enxertar."
   },
   {
    "categoria": "enx",
    "meses": [
     12
    ],
-   "nome": "Preparar material",
-   "texto": "Canivete de enxertia afiado, fita, ráfia e mástique."
+   "nome": "Preparar ferramentas de enxertia",
+   "texto": "Prepare canivete de enxertia afiado, fita, ráfia e mástique para proteger os cortes."
   },
   {
    "categoria": "enx",
@@ -24,7 +24,7 @@
     6
    ],
    "nome": "Verificar enxertos de primavera",
-   "texto": "Desaperte atilhos que estrangulam e tire rebentos do porta-enxerto."
+   "texto": "Veja se a ligação pegou; alivie os atilhos que apertam e retire rebentos que nasçam abaixo do enxerto."
   },
   {
    "categoria": "enx",
@@ -33,7 +33,7 @@
     11
    ],
    "nome": "Verificar borbulhas do verão",
-   "texto": "Se o pecíolo cai ao tocar, pegou. Alivie os atilhos."
+   "texto": "Toque de leve no pé da folha (pecíolo) junto ao gomo enxertado. Se cair facilmente, pode ter pegado. Alivie os atilhos que apertam."
   },
   {
    "categoria": "enx",
@@ -41,7 +41,7 @@
     11
    ],
    "nome": "Plantar porta-enxertos",
-   "texto": "Cavalos para enxertar daqui a 1–2 anos."
+   "texto": "Plante agora árvores jovens que darão as raízes (porta-enxertos). Cuide delas para as poder enxertar daqui a 1–2 anos."
   },
   {
    "categoria": "alp",
@@ -49,8 +49,8 @@
     1,
     2
    ],
-   "nome": "Preparar material",
-   "texto": "Musgo esfagno, plástico, alumínio, atilhos e hormona de enraizamento."
+   "nome": "Preparar material para alporquia",
+   "texto": "Prepare musgo esfagno, plástico, folha de alumínio, atilhos e hormona de enraizamento, se a usar."
   },
   {
    "categoria": "alp",
@@ -59,55 +59,55 @@
     7
    ],
    "nome": "Vigiar os alporques",
-   "texto": "Se o musgo secar, regue com seringa. Tape o plástico com alumínio contra o calor."
+   "texto": "Verifique se o musgo continua húmido. Se secar, humedeça-o com cuidado, por exemplo com uma seringa. Proteja o plástico do sol forte com alumínio."
   },
   {
    "categoria": "alp",
    "meses": [
     8
    ],
-   "nome": "Ver se há raízes",
-   "texto": "Verifique o enraizamento. Se houver raízes em quantidade suficiente, corte abaixo da zona enraizada e plante em vaso abrigado. Se houver poucas raízes, deixe o ramo ligado à planta-mãe."
+   "nome": "Verificar raízes dos alporques",
+   "texto": "Abra a proteção com cuidado. Se houver raízes fortes em quantidade suficiente, corte abaixo delas e plante em vaso abrigado. Com poucas raízes, deixe ligado à planta-mãe."
   },
   {
    "categoria": "alp",
    "meses": [
     9
    ],
-   "nome": "Verificar e separar alporques já enraizados",
-   "texto": "Nos citrinos, na figueira, na oliveira e na romãzeira, verifique os alporques feitos antes. Separe só os que tiverem raízes suficientes: corte abaixo da zona enraizada e plante em vaso abrigado. Se houver poucas raízes, deixe o ramo ligado à planta-mãe."
+   "nome": "Separar alporques enraizados",
+   "texto": "Nos citrinos, figueira, oliveira e romãzeira, verifique os alporques anteriores. Só com raízes suficientes corte abaixo delas e plante em vaso abrigado; senão, deixe ligado."
   },
   {
    "categoria": "alp",
    "meses": [
     10
    ],
-   "nome": "Sem raízes suficientes?",
-   "texto": "Deixe na árvore até à primavera."
+   "nome": "Manter alporques sem raízes suficientes",
+   "texto": "Se ainda não houver raízes suficientes, deixe o ramo ligado à árvore até à primavera e continue a verificar o musgo; se já houver raízes fortes, separe com cuidado."
   },
   {
    "categoria": "alp",
    "meses": [
     11
    ],
-   "nome": "Proteger os novos vasos",
-   "texto": "Abrigue do frio e da chuva forte os alporques separados."
+   "nome": "Proteger as novas plantas em vaso",
+   "texto": "Abrigue do frio e da chuva forte os alporques que já separou e plantou em vaso."
   },
   {
    "categoria": "trat",
    "meses": [
     12
    ],
-   "nome": "Ferramentas",
-   "texto": "Limpe e desinfete tesouras e serrotes."
+   "nome": "Desinfetar ferramentas",
+   "texto": "Limpe e desinfete tesouras e serrotes entre árvores, para não passar doenças de uma para outra."
   },
   {
    "categoria": "podas",
    "meses": [
     5
    ],
-   "nome": "Monda de frutos",
-   "texto": "Pessegueiro, ameixeira e macieira: tire frutos em excesso para ficarem maiores."
+   "nome": "Vigiar e desbastar frutos",
+   "texto": "Em maio, observe frutos novos; tire os deformados. Depois da queda natural em junho, desbaste: maçã 1 por cacho; ameixa 5–8 cm entre frutos; pêssego 10–25 cm conforme o tamanho."
   },
   {
    "categoria": "sem",
@@ -116,7 +116,7 @@
     11
    ],
    "nome": "Recolher sementes para o viveiro",
-   "texto": "Guarde-as em local fresco ou ponha-as logo a estratificar."
+   "texto": "Recolha sementes maduras. Conforme a espécie, guarde-as em local fresco ou mantenha-as em areia húmida e fria até à primavera, para vencerem o repouso antes da sementeira."
   },
   {
    "categoria": "enx",
@@ -125,24 +125,24 @@
     1,
     2
    ],
-   "nome": "Videira: enxertia de mesa",
-   "texto": "Enxerto à inglesa ou ómega em bacelo, para forçar em estufa e plantar em abril–maio."
+   "nome": "Preparar enxertia de mesa da videira",
+   "texto": "Prepare bacelos (ramos que darão as raízes) e garfos da variedade. Una-os por cortes à inglesa (inclinados) ou ómega (encaixe). Faça pegar em estufa e plante em abril–maio."
   },
   {
    "categoria": "enx",
    "meses": [
     10
    ],
-   "nome": "Escolher árvores-mãe",
-   "texto": "Marque as árvores saudáveis e produtivas de onde vai tirar garfos no inverno."
+   "nome": "Escolher árvores-mãe para enxertia",
+   "texto": "Marque árvores saudáveis e produtivas; delas cortará, no inverno, os ramos com gomos para enxertar."
   },
   {
    "categoria": "alp",
    "meses": [
     2
    ],
-   "nome": "Separar alporques do ano passado",
-   "texto": "Os de folha caduca que já têm raízes: corte abaixo do musgo e plante em vaso."
+   "nome": "Separar alporques do ano anterior",
+   "texto": "Nos alporques de árvores que perdem as folhas, verifique primeiro se já há raízes suficientes. Corte abaixo das raízes novas e plante em vaso abrigado."
   },
   {
    "categoria": "col",
@@ -150,7 +150,7 @@
     7
    ],
    "nome": "Maçã muito precoce · Santiago",
-   "texto": "O INIAV observou maturação no fim de julho, na coleção de Alcobaça. Use esta referência para confirmar a maturação no seu pomar."
+   "texto": "Na coleção do INIAV em Alcobaça, Santiago amadureceu no fim de julho. Alcobaça não é Castelo de Paiva: confirme cor, firmeza e facilidade de destacar no seu pomar."
   },
   {
    "categoria": "col",
@@ -159,7 +159,7 @@
     9
    ],
    "nome": "Maçã de meia estação · Camoesa de Coura",
-   "texto": "Na coleção do INIAV, a classe média amadureceu do fim de agosto ao início de setembro. A Camoesa de Coura amadureceu no início de setembro."
+   "texto": "O INIAV observou a classe média entre o fim de agosto e o início de setembro, e Camoesa de Coura no início de setembro, em Alcobaça. Confirme no seu pomar de Castelo de Paiva."
   },
   {
    "categoria": "col",
@@ -167,15 +167,15 @@
     10
    ],
    "nome": "Maçã muito tardia · Porta da Loja",
-   "texto": "Maturação no fim de outubro na coleção do INIAV em Alcobaça. Confirme a maturação no seu pomar."
+   "texto": "O INIAV observou Porta da Loja madura no fim de outubro em Alcobaça. Em Castelo de Paiva, confirme a maturação dos frutos antes de colher."
   },
   {
    "categoria": "plantar",
    "meses": [
     4
    ],
-   "nome": "Batata-doce · preparar os rebentos",
-   "texto": "Enraíze ou instale os rebentos em vasos, em abrigo quente. Passe para o terreno só depois de passar o risco de geada e quando o solo aquecer."
+   "nome": "Batata-doce · preparar rebentos",
+   "texto": "Enraíze os rebentos em vasos, num abrigo quente. Passe-os para o terreno só depois de acabar o risco de geada e de o solo aquecer."
   },
   {
    "categoria": "plantar",
