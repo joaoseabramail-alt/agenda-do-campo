@@ -3470,7 +3470,7 @@
    "resistencia_geada": "Sensível a geada, sobretudo nas plantas jovens, rebentos e frutos. A tolerância depende da variedade e da duração do frio.",
    "exposicao": "Sol pleno, em local abrigado.",
    "autoctone": null,
-   "toxicidade": null,
+   "toxicidade": "Não dê folhas, cascas ou restos de laranja a cães e gatos; podem irritar o aparelho digestivo, sobretudo em grande quantidade.",
    "notas": {
     "podas": {},
     "enx": {
@@ -3853,16 +3853,28 @@
      }
     },
     "toxicidade": {
-     "estado": "provisorio",
-     "data_revisao": "2026-12-18",
+     "estado": "parcial",
+     "data_revisao": "2026-12-23",
      "alcance": {
-      "verificado": [],
-      "por_rever": [
+      "verificado": [
        "texto"
+      ],
+      "por_rever": [
+       "identificacao"
       ]
      },
-     "fontes": [],
-     "nota": "Campo sem avaliação documentada de toxicidade. Um valor nulo NÃO significa que a planta seja inofensiva. Verificar órgão vegetal, ingestão/contacto e risco para crianças e animais antes de qualquer uso.",
+     "fontes": [
+      {
+       "titulo": "ASPCA — People Foods to Avoid Feeding Your Pets",
+       "url": "https://www.aspca.org/pet-care/aspca-poison-control/people-foods-avoid-feeding-your-pets",
+       "seccao": "Citrus",
+       "consultado": "2026-12-23",
+       "sustenta": [
+        "texto"
+       ]
+      }
+     ],
+     "nota": "Fonte sustenta o aviso indicado; não demonstra ausência de outros riscos ou adequação a outras espécies.",
      "adaptacao_local": {
       "estado": "provisoria",
       "nota": "Sem validação documental e observação datada na parcela de Santa Maria de Sardoura."
@@ -4611,7 +4623,7 @@
    "resistencia_geada": "Em geral tolera melhor o frio que o limoeiro Eureka. Mesmo assim, proteja árvores jovens, rebentos e frutos da geada.",
    "exposicao": "Sol pleno, em local abrigado.",
    "autoctone": null,
-   "toxicidade": null,
+   "toxicidade": "Não dê folhas, cascas ou restos de tangerina a cães e gatos; podem irritar o aparelho digestivo, sobretudo em grande quantidade.",
    "notas": {
     "podas": {},
     "enx": {
@@ -4984,16 +4996,28 @@
      }
     },
     "toxicidade": {
-     "estado": "provisorio",
-     "data_revisao": "2026-12-18",
+     "estado": "parcial",
+     "data_revisao": "2026-12-23",
      "alcance": {
-      "verificado": [],
-      "por_rever": [
+      "verificado": [
        "texto"
+      ],
+      "por_rever": [
+       "identificacao"
       ]
      },
-     "fontes": [],
-     "nota": "Campo sem avaliação documentada de toxicidade. Um valor nulo NÃO significa que a planta seja inofensiva. Verificar órgão vegetal, ingestão/contacto e risco para crianças e animais antes de qualquer uso.",
+     "fontes": [
+      {
+       "titulo": "ASPCA — People Foods to Avoid Feeding Your Pets",
+       "url": "https://www.aspca.org/pet-care/aspca-poison-control/people-foods-avoid-feeding-your-pets",
+       "seccao": "Citrus",
+       "consultado": "2026-12-23",
+       "sustenta": [
+        "texto"
+       ]
+      }
+     ],
+     "nota": "Fonte sustenta o aviso indicado; não demonstra ausência de outros riscos ou adequação a outras espécies.",
      "adaptacao_local": {
       "estado": "provisoria",
       "nota": "Sem validação documental e observação datada na parcela de Santa Maria de Sardoura."
@@ -7839,7 +7863,7 @@
    "resistencia_geada": "Flores e frutos recém-formados são sensíveis às geadas tardias. Evite fundos onde se acumule ar frio.",
    "exposicao": "Sol pleno, em local abrigado.",
    "autoctone": false,
-   "toxicidade": null,
+   "toxicidade": "Retire as sementes do marmelo antes de cozinhar ou comer; contêm substâncias nocivas. Não as mastigue nem triture.",
    "notas": {
     "enx": {
      "4": "Faça fenda ou à inglesa junto à base, só se o estado de crescimento ainda permitir.",
@@ -8235,16 +8259,28 @@
      "nota": "Estatuto herdado mantido, mas ainda não demonstrado ao nível taxonómico indicado na ficha. Flora-On distingue espécies autóctones de naturalizadas; consultar a ficha taxonómica antes de usar este campo para decidir plantações ou enquadramento legal."
     },
     "toxicidade": {
-     "estado": "provisorio",
-     "data_revisao": "2026-12-18",
+     "estado": "parcial",
+     "data_revisao": "2026-12-23",
      "alcance": {
-      "verificado": [],
-      "por_rever": [
+      "verificado": [
        "texto"
+      ],
+      "por_rever": [
+       "identificacao"
       ]
      },
-     "fontes": [],
-     "nota": "Campo sem avaliação documentada de toxicidade. Um valor nulo NÃO significa que a planta seja inofensiva. Verificar órgão vegetal, ingestão/contacto e risco para crianças e animais antes de qualquer uso.",
+     "fontes": [
+      {
+       "titulo": "RHS — Cydonia oblonga (F), quince",
+       "url": "https://www.rhs.org.uk/plants/5160/cydonia-oblonga-f/details",
+       "seccao": "Potentially harmful",
+       "consultado": "2026-12-23",
+       "sustenta": [
+        "texto"
+       ]
+      }
+     ],
+     "nota": "Fonte sustenta o aviso indicado; não demonstra ausência de outros riscos ou adequação a outras espécies.",
      "adaptacao_local": {
       "estado": "provisoria",
       "nota": "Sem validação documental e observação datada na parcela de Santa Maria de Sardoura."
@@ -9342,7 +9378,7 @@
    "resistencia_geada": "Flores e frutos jovens podem ser destruídos pela geada, mesmo quando a árvore adulta sobrevive.",
    "exposicao": "Sol pleno em local abrigado para favorecer a produção.",
    "autoctone": false,
-   "toxicidade": null,
+   "toxicidade": "Retire as sementes da nêspera antes de comer ou preparar sumos; contêm substâncias nocivas. Não as mastigue nem triture.",
    "notas": {
     "plantar": {
      "3": "Escolha solo bem drenado e um local abrigado. Adie se houver risco de geada. Proteja a floração de inverno dos ventos frios.",
@@ -9694,16 +9730,28 @@
      }
     },
     "toxicidade": {
-     "estado": "provisorio",
-     "data_revisao": "2026-12-18",
+     "estado": "parcial",
+     "data_revisao": "2026-12-23",
      "alcance": {
-      "verificado": [],
-      "por_rever": [
+      "verificado": [
        "texto"
+      ],
+      "por_rever": [
+       "identificacao"
       ]
      },
-     "fontes": [],
-     "nota": "Campo sem avaliação documentada de toxicidade. Um valor nulo NÃO significa que a planta seja inofensiva. Verificar órgão vegetal, ingestão/contacto e risco para crianças e animais antes de qualquer uso.",
+     "fontes": [
+      {
+       "titulo": "RHS — Eriobotrya japonica (F), Japanese loquat",
+       "url": "https://www.rhs.org.uk/plants/6735/eriobotrya-japonica-f/details",
+       "seccao": "Potentially harmful",
+       "consultado": "2026-12-23",
+       "sustenta": [
+        "texto"
+       ]
+      }
+     ],
+     "nota": "Fonte sustenta o aviso indicado; não demonstra ausência de outros riscos ou adequação a outras espécies.",
      "adaptacao_local": {
       "estado": "provisoria",
       "nota": "Sem validação documental e observação datada na parcela de Santa Maria de Sardoura."
@@ -10405,7 +10453,7 @@
     "estacas",
     "enxertia"
    ],
-   "legal": "Em Portugal continental, o arranque ou corte raso de oliveiras está sujeito a autorização prévia, salvo o caso de oliveiras isoladas previsto no Decreto-Lei n.º 120/86. Confirme a aplicação do regime com a CCDR antes de intervir.",
+   "legal": "Peça autorização antes de arrancar ou cortar rente oliveiras em Portugal continental, salvo o caso de oliveiras isoladas previsto no Decreto-Lei n.º 120/86. Confirme o regime com a CCDR.",
    "legal_botoes": [
     "podas"
    ],
@@ -15506,7 +15554,7 @@
    "resistencia_geada": "A cepa em repouso tolera frio, mas os rebentos depois do abrolhamento são vulneráveis a geada.",
    "exposicao": "Sol pleno, em local abrigado.",
    "autoctone": null,
-   "toxicidade": null,
+   "toxicidade": "Uvas e passas podem provocar lesão renal grave em cães. Não lhes dê frutos; se os ingerirem, contacte rapidamente o veterinário.",
    "notas": {
     "podas": {
      "1": "Em repouso, depois da queda da folha e antes de abrir gomos, pode com tempo seco e sem geada forte. Ajuste poda curta ou longa à variedade, vigor e fertilidade dos gomos; não é sempre mais longa que na vinha de vinho. Evite cortes grandes; deixe cepas doentes para o fim e desinfete ferramentas.",
@@ -15930,16 +15978,28 @@
      }
     },
     "toxicidade": {
-     "estado": "provisorio",
-     "data_revisao": "2026-12-18",
+     "estado": "parcial",
+     "data_revisao": "2026-12-23",
      "alcance": {
-      "verificado": [],
-      "por_rever": [
+      "verificado": [
        "texto"
+      ],
+      "por_rever": [
+       "identificacao"
       ]
      },
-     "fontes": [],
-     "nota": "Campo sem avaliação documentada de toxicidade. Um valor nulo NÃO significa que a planta seja inofensiva. Verificar órgão vegetal, ingestão/contacto e risco para crianças e animais antes de qualquer uso.",
+     "fontes": [
+      {
+       "titulo": "ASPCA — People Foods to Avoid Feeding Your Pets",
+       "url": "https://www.aspca.org/pet-care/aspca-poison-control/people-foods-avoid-feeding-your-pets",
+       "seccao": "Grapes and Raisins",
+       "consultado": "2026-12-23",
+       "sustenta": [
+        "texto"
+       ]
+      }
+     ],
+     "nota": "Fonte sustenta o aviso indicado; não demonstra ausência de outros riscos ou adequação a outras espécies.",
      "adaptacao_local": {
       "estado": "provisoria",
       "nota": "Sem validação documental e observação datada na parcela de Santa Maria de Sardoura."
@@ -16069,7 +16129,7 @@
    "resistencia_geada": "A cepa em repouso tolera frio, mas os rebentos depois do abrolhamento são vulneráveis a geada.",
    "exposicao": "Sol pleno, em local abrigado.",
    "autoctone": null,
-   "toxicidade": null,
+   "toxicidade": "Uvas e passas podem provocar lesão renal grave em cães. Não lhes dê frutos nem restos de vindima; contacte o veterinário se os ingerirem.",
    "notas": {
     "podas": {
      "1": "Em repouso, depois da queda da folha e antes de abrir gomos, ajuste os cortes à casta, vigor e forma da vinha. Evite chuva, geada forte e feridas grandes; deixe cepas doentes para o fim e desinfete ferramentas.",
@@ -16505,16 +16565,28 @@
      }
     },
     "toxicidade": {
-     "estado": "provisorio",
-     "data_revisao": "2026-12-18",
+     "estado": "parcial",
+     "data_revisao": "2026-12-23",
      "alcance": {
-      "verificado": [],
-      "por_rever": [
+      "verificado": [
        "texto"
+      ],
+      "por_rever": [
+       "identificacao"
       ]
      },
-     "fontes": [],
-     "nota": "Campo sem avaliação documentada de toxicidade. Um valor nulo NÃO significa que a planta seja inofensiva. Verificar órgão vegetal, ingestão/contacto e risco para crianças e animais antes de qualquer uso.",
+     "fontes": [
+      {
+       "titulo": "ASPCA — People Foods to Avoid Feeding Your Pets",
+       "url": "https://www.aspca.org/pet-care/aspca-poison-control/people-foods-avoid-feeding-your-pets",
+       "seccao": "Grapes and Raisins",
+       "consultado": "2026-12-23",
+       "sustenta": [
+        "texto"
+       ]
+      }
+     ],
+     "nota": "Fonte sustenta o aviso indicado; não demonstra ausência de outros riscos ou adequação a outras espécies.",
      "adaptacao_local": {
       "estado": "provisoria",
       "nota": "Sem validação documental e observação datada na parcela de Santa Maria de Sardoura."
@@ -19276,7 +19348,7 @@
    "exposicao": "Sol pleno.",
    "autoctone": null,
    "toxicidade": null,
-   "legal": "Alguns tomilhos silvestres, como Thymus capitellatus, estão protegidos pelo Decreto-Lei n.º 140/99 (anexos B-II e B-IV, conforme o táxon). Use plantas de viveiro e não recolha plantas silvestres protegidas.",
+   "legal": "Não recolha tomilhos silvestres protegidos, como Thymus capitellatus. Use plantas de viveiro. Decreto-Lei n.º 140/99, anexos B-II e B-IV, conforme o táxon.",
    "legal_botoes": [
     "podas",
     "plantar",
@@ -21010,7 +21082,7 @@
    "autoctone": true,
    "exposicao": "Sol ou meia-sombra.",
    "toxicidade": "Não coma as bagas. A ingestão pode causar vómitos e diarreia.",
-   "legal": "Em Portugal continental, o azevinho espontâneo é protegido pelo Decreto-Lei n.º 423/89. Use material de viveiro ou de exemplares cultivados de origem legal.",
+   "legal": "Não arranque, corte, transporte nem venda azevinho espontâneo em Portugal continental, salvo exceções legais licenciadas. Use plantas de origem legal. Decreto-Lei n.º 423/89.",
    "propagacao": {
     "estacas": {
      "dificuldade": 2,
@@ -28638,7 +28710,7 @@
    "solo": "Tolera vários solos; evite extremos de seca ou saturação durante a instalação.",
    "resistencia_geada": "Em geral rústica no solo. Resguarde exemplares recém-plantados e vasos em períodos de geada forte.",
    "exposicao": "Sol ou meia-sombra.",
-   "toxicidade": null,
+   "toxicidade": "Retire as sementes dos frutos do pilriteiro antes de os usar em alimentos; contêm substâncias nocivas. Não as mastigue nem triture.",
    "revisao": {
     "poda": {
      "estado": "confirmado",
@@ -28928,16 +29000,28 @@
      "nota": "Estatuto ao nível da espécie na Flora-On; não prova identidade nem proveniência de exemplares cultivados."
     },
     "toxicidade": {
-     "estado": "provisorio",
-     "data_revisao": "2026-12-18",
+     "estado": "parcial",
+     "data_revisao": "2026-12-23",
      "alcance": {
-      "verificado": [],
-      "por_rever": [
+      "verificado": [
        "texto"
+      ],
+      "por_rever": [
+       "identificacao"
       ]
      },
-     "fontes": [],
-     "nota": "Campo sem avaliação documentada de toxicidade. Um valor nulo NÃO significa que a planta seja inofensiva. Verificar órgão vegetal, ingestão/contacto e risco para crianças e animais antes de qualquer uso.",
+     "fontes": [
+      {
+       "titulo": "RHS — Crataegus monogyna",
+       "url": "https://www.rhs.org.uk/plants/4775/crataegus-monogyna/details",
+       "seccao": "Potentially harmful",
+       "consultado": "2026-12-23",
+       "sustenta": [
+        "texto"
+       ]
+      }
+     ],
+     "nota": "Fonte sustenta o aviso indicado; não demonstra ausência de outros riscos ou adequação a outras espécies.",
      "adaptacao_local": {
       "estado": "provisoria",
       "nota": "Sem validação documental e observação datada na parcela de Santa Maria de Sardoura."
@@ -30784,7 +30868,7 @@
    "folha": "persistente",
    "tipo_lua": "a",
    "autoctone": true,
-   "legal": "Protegido pelo Decreto-Lei n.º 169/2001. O corte e o arranque estão sujeitos ao regime de autorização, com as exceções previstas na lei. A poda requer autorização do ICNF e só é permitida de 1 de novembro a 31 de março.",
+   "legal": "Peça autorização para cortar ou arrancar sobreiros, ressalvadas as exceções legais. A poda exige autorização do ICNF e só é permitida de 1 de novembro a 31 de março. Decreto-Lei n.º 169/2001.",
    "propagacao": {
     "estacas": {
      "dificuldade": 4,
@@ -33210,7 +33294,7 @@
    "tipo_lua": "a",
    "exposicao": "Sombra",
    "autoctone": false,
-   "toxicidade": "A ingestão das bagas pode causar náuseas e vómitos.",
+   "toxicidade": "Não coma as bagas da aucuba: podem causar náuseas e vómitos. Mantenha-as fora do alcance das crianças e dos animais.",
    "propagacao": {
     "estacas": {
      "dificuldade": 1,
@@ -34100,7 +34184,7 @@
    "categoria": "ornamental",
    "folha": "caduca",
    "tipo_lua": "a",
-   "legal": "Espécie exótica que pode escapar ao cultivo no Norte de Portugal. Evite plantar ou propagar junto a habitats naturais.",
+   "legal": "Evite plantar ou propagar budleia perto de habitats naturais: é exótica e pode escapar ao cultivo no Norte de Portugal.",
    "propagacao": {
     "estacas": {
      "dificuldade": 1,
@@ -40908,7 +40992,7 @@
    "folha": "persistente",
    "tipo_lua": "a",
    "geada": true,
-   "toxicidade": "Não ingira as bagas nem outras partes da planta. Mantenha crianças e animais afastados.",
+   "toxicidade": "Não coma bagas, folhas ou outras partes da lantana. Afaste crianças e animais; use luvas ao cortar e não deixe restos acessíveis.",
    "propagacao": {
     "estacas": {
      "dificuldade": 4,
@@ -40938,7 +41022,7 @@
    "resistencia_geada": null,
    "exposicao": null,
    "autoctone": false,
-   "legal": "Lantana camara consta da Lista Nacional de Espécies Invasoras (Decreto-Lei n.º 92/2019, anexo II). Não plante nem propague.",
+   "legal": "Não plante nem propague Lantana camara: integra a Lista Nacional de Espécies Invasoras. Decreto-Lei n.º 92/2019, anexo II.",
    "invasora": true,
    "legal_botoes": [
     "plantar",
@@ -43921,7 +44005,7 @@
    "categoria": "ornamental",
    "folha": "persistente",
    "tipo_lua": "a",
-   "legal": "Confirme a identificação antes de propagar. A árvore-do-incenso (Pittosporum undulatum) consta da Lista Nacional de Espécies Invasoras. Esta ficha é do pitósporo-japonês (Pittosporum tobira).",
+   "legal": "Confirme a espécie antes de propagar: Pittosporum undulatum (árvore-do-incenso) está na Lista Nacional de Espécies Invasoras; esta ficha é de Pittosporum tobira.",
    "propagacao": {
     "estacas": {
      "dificuldade": 2,
@@ -45379,7 +45463,7 @@
    "resistencia_geada": "Sensível a geadas. Proteja em local abrigado e mantenha os vasos sem geada no inverno.",
    "exposicao": "Sol pleno.",
    "autoctone": null,
-   "toxicidade": null,
+   "toxicidade": "Folhas e outras partes de Pelargonium podem causar vómitos ou irritação em cães e gatos. Impeça que os animais as mastiguem.",
    "foto": "Pelargonium",
    "revisao": {
     "poda": {
@@ -45651,16 +45735,28 @@
      }
     },
     "toxicidade": {
-     "estado": "provisorio",
-     "data_revisao": "2026-12-18",
+     "estado": "parcial",
+     "data_revisao": "2026-12-23",
      "alcance": {
-      "verificado": [],
-      "por_rever": [
+      "verificado": [
        "texto"
+      ],
+      "por_rever": [
+       "identificacao"
       ]
      },
-     "fontes": [],
-     "nota": "Campo sem avaliação documentada de toxicidade. Um valor nulo NÃO significa que a planta seja inofensiva. Verificar órgão vegetal, ingestão/contacto e risco para crianças e animais antes de qualquer uso.",
+     "fontes": [
+      {
+       "titulo": "ASPCA — Geranium",
+       "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/geranium",
+       "seccao": "Toxicity / Clinical Signs",
+       "consultado": "2026-12-23",
+       "sustenta": [
+        "texto"
+       ]
+      }
+     ],
+     "nota": "Fonte sustenta o aviso indicado; não demonstra ausência de outros riscos ou adequação a outras espécies.",
      "adaptacao_local": {
       "estado": "provisoria",
       "nota": "Sem validação documental e observação datada na parcela de Santa Maria de Sardoura."
@@ -47502,7 +47598,7 @@
    "resistencia_geada": "Cultivares de inverno toleram mais frio que as de verão.",
    "exposicao": "Sol pleno.",
    "autoctone": null,
-   "toxicidade": null,
+   "toxicidade": "Não dê alho-francês a cães ou gatos, cru ou cozinhado. Pode danificar os glóbulos vermelhos e provocar anemia.",
    "revisao": {
     "sementeira": {
      "estado": "parcial",
@@ -47752,16 +47848,28 @@
      }
     },
     "toxicidade": {
-     "estado": "provisorio",
-     "data_revisao": "2026-12-18",
+     "estado": "parcial",
+     "data_revisao": "2026-12-23",
      "alcance": {
-      "verificado": [],
-      "por_rever": [
+      "verificado": [
        "texto"
+      ],
+      "por_rever": [
+       "identificacao"
       ]
      },
-     "fontes": [],
-     "nota": "Campo sem avaliação documentada de toxicidade. Um valor nulo NÃO significa que a planta seja inofensiva. Verificar órgão vegetal, ingestão/contacto e risco para crianças e animais antes de qualquer uso.",
+     "fontes": [
+      {
+       "titulo": "ASPCA — Leek",
+       "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/leek",
+       "seccao": "Toxicity / Clinical Signs",
+       "consultado": "2026-12-23",
+       "sustenta": [
+        "texto"
+       ]
+      }
+     ],
+     "nota": "Fonte sustenta o aviso indicado; não demonstra ausência de outros riscos ou adequação a outras espécies.",
      "adaptacao_local": {
       "estado": "provisoria",
       "nota": "Sem validação documental e observação datada na parcela de Santa Maria de Sardoura."
@@ -53818,7 +53926,7 @@
    "resistencia_geada": "Variedades de outono toleram algum frio quando estabelecidas. Flores e mudas sujeitas a geada forte podem precisar de abrigo.",
    "exposicao": "Sol pleno.",
    "autoctone": false,
-   "toxicidade": null,
+   "toxicidade": "Se tem deficiência de G6PD (favismo), não coma favas: podem provocar destruição grave dos glóbulos vermelhos. Peça orientação médica.",
    "notas": {
     "plantar": {
      "1": "Escolha uma variedade adequada ao frio e não semeie em terra encharcada.",
@@ -54037,16 +54145,28 @@
      }
     },
     "toxicidade": {
-     "estado": "provisorio",
-     "data_revisao": "2026-12-18",
+     "estado": "parcial",
+     "data_revisao": "2026-12-23",
      "alcance": {
-      "verificado": [],
-      "por_rever": [
+      "verificado": [
        "texto"
+      ],
+      "por_rever": [
+       "identificacao"
       ]
      },
-     "fontes": [],
-     "nota": "Campo sem avaliação documentada de toxicidade. Um valor nulo NÃO significa que a planta seja inofensiva. Verificar órgão vegetal, ingestão/contacto e risco para crianças e animais antes de qualquer uso.",
+     "fontes": [
+      {
+       "titulo": "La Vieille et al. — Dietary restrictions for people with G6PD deficiency",
+       "url": "https://pubmed.ncbi.nlm.nih.gov/30380124/",
+       "seccao": "Abstract / findings",
+       "consultado": "2026-12-23",
+       "sustenta": [
+        "texto"
+       ]
+      }
+     ],
+     "nota": "Fonte sustenta o aviso indicado; não demonstra ausência de outros riscos ou adequação a outras espécies.",
      "adaptacao_local": {
       "estado": "provisoria",
       "nota": "Sem validação documental e observação datada na parcela de Santa Maria de Sardoura."
@@ -57791,7 +57911,7 @@
    "resistencia_geada": "A tolerância varia entre espécies e cultivares. Confirme a rusticidade da planta identificada.",
    "exposicao": "Sol ou meia-sombra.",
    "autoctone": null,
-   "legal": "Alguns narcisos silvestres, como Narcissus triandrus, são protegidos pelo Decreto-Lei n.º 140/99 (anexos B-II e B-IV, conforme o táxon). Use bolbos de viveiro e não recolha plantas silvestres protegidas.",
+   "legal": "Não recolha narcisos silvestres protegidos, incluindo Narcissus triandrus; use bolbos de viveiro. Decreto-Lei n.º 140/99, anexos B-II e B-IV, conforme o táxon.",
    "legal_botoes": [
     "plantar",
     "sem",
@@ -58411,7 +58531,7 @@
    "resistencia_geada": "A tolerância varia muito. Identifique a espécie antes de a deixar no exterior durante geadas.",
    "exposicao": null,
    "autoctone": null,
-   "toxicidade": null,
+   "toxicidade": "Identifique a espécie: algumas suculentas são perigosas para animais. Na Euphorbia, a seiva branca irrita a pele e os olhos; use luvas.",
    "legal": "Identifique a espécie antes de plantar ou propagar. Não plante nem propague os chorões Carpobrotus edulis e C. acinaciformis nem outras suculentas da Lista Nacional de Espécies Invasoras, como Opuntia elata e O. subulata. Opuntia ficus-indica tem regime próprio (Decreto-Lei n.º 92/2019, anexo III).",
    "notas": {
     "estacas": {},
@@ -58612,16 +58732,28 @@
      }
     },
     "toxicidade": {
-     "estado": "provisorio",
-     "data_revisao": "2026-12-18",
+     "estado": "parcial",
+     "data_revisao": "2026-12-23",
      "alcance": {
-      "verificado": [],
-      "por_rever": [
+      "verificado": [
        "texto"
+      ],
+      "por_rever": [
+       "identificacao"
       ]
      },
-     "fontes": [],
-     "nota": "Campo sem avaliação documentada de toxicidade. Um valor nulo NÃO significa que a planta seja inofensiva. Verificar órgão vegetal, ingestão/contacto e risco para crianças e animais antes de qualquer uso.",
+     "fontes": [
+      {
+       "titulo": "ASPCA — Are Succulents Safe to Have Around Pets?",
+       "url": "https://www.aspca.org/news/are-succulents-safe-have-around-pets",
+       "seccao": "Pencil cactus / Euphorbia tirucalli",
+       "consultado": "2026-12-23",
+       "sustenta": [
+        "texto"
+       ]
+      }
+     ],
+     "nota": "Fonte sustenta o aviso indicado; não demonstra ausência de outros riscos ou adequação a outras espécies.",
      "adaptacao_local": {
       "estado": "provisoria",
       "nota": "Sem validação documental e observação datada na parcela de Santa Maria de Sardoura."
@@ -63980,7 +64112,7 @@
   {
    "tipo_lua": "a",
    "autoctone": true,
-   "toxicidade": "Folhas, ramos e sementes são muito tóxicos por ingestão, mesmo secos. A parte carnuda vermelha (arilo) é a exceção, mas envolve uma semente tóxica: não consuma. Use luvas e mantenha plantas e restos de poda longe de crianças, animais e pastagens.",
+   "toxicidade": "Folhas, ramos e sementes são muito tóxicos por ingestão, mesmo secos. A polpa vermelha envolve uma semente tóxica: não coma. Use luvas e afaste os restos de crianças, animais e pastagens.",
    "categoria": "florestal",
    "id": "teixo",
    "nome": "Teixo",
@@ -65773,7 +65905,7 @@
      "10": "Plante apenas sem risco de geada, em solo drenado e local abrigado; em sítios frios, prefira vaso recolhido no inverno."
     }
    },
-   "legal": "Xylella: hospedeira de risco. Use plantas de origem rastreável; antes de trazer ou trocar plantas e estacas de zonas demarcadas, confirme com a DGAV as restrições e a documentação aplicáveis.",
+   "legal": "Antes de transportar ou trocar polígala e estacas de zonas demarcadas por Xylella, confirme na DGAV as restrições e documentos. Use material de origem rastreável.",
    "legal_botoes": [
     "plantar",
     "estacas"
@@ -66170,7 +66302,7 @@
    "exposicao": "Sol ou meia-sombra, abrigado de ventos frios.",
    "autoctone": false,
    "toxicidade": null,
-   "legal": "Confirme a espécie: Pittosporum tenuifolium não consta do anexo II do DL 92/2019; Pittosporum undulatum consta e está sujeito às proibições legais.",
+   "legal": "Confirme a espécie. Pittosporum undulatum consta do anexo II do DL 92/2019 e está sujeito a proibições; Pittosporum tenuifolium não consta dessa lista.",
    "legal_botoes": [
     "plantar",
     "sem",
@@ -68595,8 +68727,8 @@
    "resistencia_geada": "Rústico no solo.",
    "exposicao": "Sol ou meia-sombra.",
    "autoctone": false,
-   "toxicidade": "Os frutos e as folhas são tóxicos se ingeridos; mantenha-os fora do alcance de crianças e animais.",
-   "legal": "Ligustrum lucidum não consta do anexo II do DL 92/2019 consultado. Isso não autoriza a introdução na natureza: contenha a frutificação e a regeneração espontânea.",
+   "toxicidade": "Não coma frutos nem folhas do alfeneiro-japonês: são tóxicos. Mantenha-os fora do alcance de crianças e animais.",
+   "legal": "Evite a dispersão de frutos e sementes; Ligustrum lucidum não consta do anexo II do DL 92/2019 consultado, mas isso não autoriza a introdução na natureza.",
    "legal_botoes": [
     "plantar",
     "sem",

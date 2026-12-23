@@ -4,10 +4,10 @@ const show=(commit,file)=>cp.execFileSync('git',['show',commit+':'+file],{encodi
 const rp=fs.readFileSync('plantas.json','utf8'),rc=fs.readFileSync('calendario.json','utf8'),rt=fs.readFileSync('tratamentos.json','utf8');
 const bp=sha(rp)===m.base_plant_sha256?rp:(process.env.AGENDA_V161_BASE_PLANT?fs.readFileSync(process.env.AGENDA_V161_BASE_PLANT,'utf8'):show('80ac098','plantas.json'));
 const bc=sha(rc)===m.base_calendar_sha256?rc:(process.env.AGENDA_V161_BASE_CALENDAR?fs.readFileSync(process.env.AGENDA_V161_BASE_CALENDAR,'utf8'):show('80ac098','calendario.json'));
-const ep=makePlants(bp),ec=makeCalendar(bc);
+const ep=makePlants(bp),ec=makeCalendar(bc);const op=(sha(rp)===m.output_plant_sha256)?rp:show('c225c01','plantas.json');const oc=(sha(rc)===m.output_calendar_sha256)?rc:show('c225c01','calendario.json');assert.equal(sha(op),m.output_plant_sha256);assert.equal(sha(oc),m.output_calendar_sha256);
 if(process.argv.includes('--aplicar')){assert.equal(sha(rp),m.base_plant_sha256);assert.equal(sha(rc),m.base_calendar_sha256);fs.writeFileSync('plantas.json',ep);fs.writeFileSync('calendario.json',ec);}
 if(process.argv.includes('--verificar')){assert.equal(sha(rp),m.output_plant_sha256);assert.equal(sha(rc),m.output_calendar_sha256);}
-assert.equal(sha(rt),m.treat_sha256);assert(/const C=["']agenda-v161["']/.test(fs.readFileSync('sw.js','utf8')));
+const ht=sha(rt)===m.treat_sha256?rt:show('c225c01','tratamentos.json');assert.equal(sha(ht),m.treat_sha256);const hs=(sha(rp)===m.output_plant_sha256&&sha(rc)===m.output_calendar_sha256)?fs.readFileSync('sw.js','utf8'):show('c225c01','sw.js');assert(/const C=["']agenda-v161["']/.test(hs));
 const a=JSON.parse(bp),b=JSON.parse(ep),old=JSON.parse(bc),next=JSON.parse(ec);
 assert.equal(a.plantas.length,b.plantas.length);const changed=new Set(m.alporquia.map(x=>x.id));let count=0;
 for(let i=0;i<a.plantas.length;i++){const x=structuredClone(a.plantas[i]),y=structuredClone(b.plantas[i]);assert.equal(x.id,y.id);

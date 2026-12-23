@@ -1,0 +1,736 @@
+{
+  "versao": "v162",
+  "base_commit": "c225c01",
+  "base_sha256": "8cb12c7039db14e08c8a97d509da41461c4de2e7da42aeb4f7218b8235fb47bc",
+  "output_sha256": "87439f55b803fbea74f9f2fa8498477f7d90fd740e4f2208095fec42d594df95",
+  "tratamentos_sha256": "585a81aeff7d9aa4a8a05c0ee204ef303ab2881b783616e5dbe5cb257478bfb0",
+  "calendario_sha256": "d63886805448c0d804a872d436e5a532c505620a21338e5466c5adf78f77518e",
+  "alteracoes": [
+    {
+      "id": "marmeleiro",
+      "campo": "toxicidade",
+      "antes": null,
+      "depois": "Retire as sementes do marmelo antes de cozinhar ou comer; contêm substâncias nocivas. Não as mastigue nem triture.",
+      "revisao_antes": {
+        "estado": "provisorio",
+        "data_revisao": "2026-12-18",
+        "alcance": {
+          "verificado": [],
+          "por_rever": [
+            "texto"
+          ]
+        },
+        "fontes": [],
+        "nota": "Campo sem avaliação documentada de toxicidade. Um valor nulo NÃO significa que a planta seja inofensiva. Verificar órgão vegetal, ingestão/contacto e risco para crianças e animais antes de qualquer uso.",
+        "adaptacao_local": {
+          "estado": "provisoria",
+          "nota": "Sem validação documental e observação datada na parcela de Santa Maria de Sardoura."
+        }
+      },
+      "revisao_depois": {
+        "estado": "parcial",
+        "data_revisao": "2026-12-23",
+        "alcance": {
+          "verificado": [
+            "texto"
+          ],
+          "por_rever": [
+            "identificacao"
+          ]
+        },
+        "fontes": [
+          {
+            "titulo": "RHS — Cydonia oblonga (F), quince",
+            "url": "https://www.rhs.org.uk/plants/5160/cydonia-oblonga-f/details",
+            "seccao": "Potentially harmful",
+            "consultado": "2026-12-23",
+            "sustenta": [
+              "texto"
+            ]
+          }
+        ],
+        "nota": "Fonte sustenta o aviso indicado; não demonstra ausência de outros riscos ou adequação a outras espécies.",
+        "adaptacao_local": {
+          "estado": "provisoria",
+          "nota": "Sem validação documental e observação datada na parcela de Santa Maria de Sardoura."
+        }
+      },
+      "fonte": [
+        "RHS — Cydonia oblonga (F), quince",
+        "Potentially harmful",
+        "https://www.rhs.org.uk/plants/5160/cydonia-oblonga-f/details",
+        "Seeds contain toxins"
+      ]
+    },
+    {
+      "id": "nespereira",
+      "campo": "toxicidade",
+      "antes": null,
+      "depois": "Retire as sementes da nêspera antes de comer ou preparar sumos; contêm substâncias nocivas. Não as mastigue nem triture.",
+      "revisao_antes": {
+        "estado": "provisorio",
+        "data_revisao": "2026-12-18",
+        "alcance": {
+          "verificado": [],
+          "por_rever": [
+            "texto"
+          ]
+        },
+        "fontes": [],
+        "nota": "Campo sem avaliação documentada de toxicidade. Um valor nulo NÃO significa que a planta seja inofensiva. Verificar órgão vegetal, ingestão/contacto e risco para crianças e animais antes de qualquer uso.",
+        "adaptacao_local": {
+          "estado": "provisoria",
+          "nota": "Sem validação documental e observação datada na parcela de Santa Maria de Sardoura."
+        }
+      },
+      "revisao_depois": {
+        "estado": "parcial",
+        "data_revisao": "2026-12-23",
+        "alcance": {
+          "verificado": [
+            "texto"
+          ],
+          "por_rever": [
+            "identificacao"
+          ]
+        },
+        "fontes": [
+          {
+            "titulo": "RHS — Eriobotrya japonica (F), Japanese loquat",
+            "url": "https://www.rhs.org.uk/plants/6735/eriobotrya-japonica-f/details",
+            "seccao": "Potentially harmful",
+            "consultado": "2026-12-23",
+            "sustenta": [
+              "texto"
+            ]
+          }
+        ],
+        "nota": "Fonte sustenta o aviso indicado; não demonstra ausência de outros riscos ou adequação a outras espécies.",
+        "adaptacao_local": {
+          "estado": "provisoria",
+          "nota": "Sem validação documental e observação datada na parcela de Santa Maria de Sardoura."
+        }
+      },
+      "fonte": [
+        "RHS — Eriobotrya japonica (F), Japanese loquat",
+        "Potentially harmful",
+        "https://www.rhs.org.uk/plants/6735/eriobotrya-japonica-f/details",
+        "Seeds contain toxins"
+      ]
+    },
+    {
+      "id": "fava",
+      "campo": "toxicidade",
+      "antes": null,
+      "depois": "Se tem deficiência de G6PD (favismo), não coma favas: podem provocar destruição grave dos glóbulos vermelhos. Peça orientação médica.",
+      "revisao_antes": {
+        "estado": "provisorio",
+        "data_revisao": "2026-12-18",
+        "alcance": {
+          "verificado": [],
+          "por_rever": [
+            "texto"
+          ]
+        },
+        "fontes": [],
+        "nota": "Campo sem avaliação documentada de toxicidade. Um valor nulo NÃO significa que a planta seja inofensiva. Verificar órgão vegetal, ingestão/contacto e risco para crianças e animais antes de qualquer uso.",
+        "adaptacao_local": {
+          "estado": "provisoria",
+          "nota": "Sem validação documental e observação datada na parcela de Santa Maria de Sardoura."
+        }
+      },
+      "revisao_depois": {
+        "estado": "parcial",
+        "data_revisao": "2026-12-23",
+        "alcance": {
+          "verificado": [
+            "texto"
+          ],
+          "por_rever": [
+            "identificacao"
+          ]
+        },
+        "fontes": [
+          {
+            "titulo": "La Vieille et al. — Dietary restrictions for people with G6PD deficiency",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/30380124/",
+            "seccao": "Abstract / findings",
+            "consultado": "2026-12-23",
+            "sustenta": [
+              "texto"
+            ]
+          }
+        ],
+        "nota": "Fonte sustenta o aviso indicado; não demonstra ausência de outros riscos ou adequação a outras espécies.",
+        "adaptacao_local": {
+          "estado": "provisoria",
+          "nota": "Sem validação documental e observação datada na parcela de Santa Maria de Sardoura."
+        }
+      },
+      "fonte": [
+        "La Vieille et al. — Dietary restrictions for people with G6PD deficiency",
+        "Abstract / findings",
+        "https://pubmed.ncbi.nlm.nih.gov/30380124/",
+        "fava beans can provoke severe oxidative hemolysis"
+      ]
+    },
+    {
+      "id": "alho_frances",
+      "campo": "toxicidade",
+      "antes": null,
+      "depois": "Não dê alho-francês a cães ou gatos, cru ou cozinhado. Pode danificar os glóbulos vermelhos e provocar anemia.",
+      "revisao_antes": {
+        "estado": "provisorio",
+        "data_revisao": "2026-12-18",
+        "alcance": {
+          "verificado": [],
+          "por_rever": [
+            "texto"
+          ]
+        },
+        "fontes": [],
+        "nota": "Campo sem avaliação documentada de toxicidade. Um valor nulo NÃO significa que a planta seja inofensiva. Verificar órgão vegetal, ingestão/contacto e risco para crianças e animais antes de qualquer uso.",
+        "adaptacao_local": {
+          "estado": "provisoria",
+          "nota": "Sem validação documental e observação datada na parcela de Santa Maria de Sardoura."
+        }
+      },
+      "revisao_depois": {
+        "estado": "parcial",
+        "data_revisao": "2026-12-23",
+        "alcance": {
+          "verificado": [
+            "texto"
+          ],
+          "por_rever": [
+            "identificacao"
+          ]
+        },
+        "fontes": [
+          {
+            "titulo": "ASPCA — Leek",
+            "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/leek",
+            "seccao": "Toxicity / Clinical Signs",
+            "consultado": "2026-12-23",
+            "sustenta": [
+              "texto"
+            ]
+          }
+        ],
+        "nota": "Fonte sustenta o aviso indicado; não demonstra ausência de outros riscos ou adequação a outras espécies.",
+        "adaptacao_local": {
+          "estado": "provisoria",
+          "nota": "Sem validação documental e observação datada na parcela de Santa Maria de Sardoura."
+        }
+      },
+      "fonte": [
+        "ASPCA — Leek",
+        "Toxicity / Clinical Signs",
+        "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/leek",
+        "Toxic to Dogs, Toxic to Cats"
+      ]
+    },
+    {
+      "id": "sardinheira",
+      "campo": "toxicidade",
+      "antes": null,
+      "depois": "Folhas e outras partes de Pelargonium podem causar vómitos ou irritação em cães e gatos. Impeça que os animais as mastiguem.",
+      "revisao_antes": {
+        "estado": "provisorio",
+        "data_revisao": "2026-12-18",
+        "alcance": {
+          "verificado": [],
+          "por_rever": [
+            "texto"
+          ]
+        },
+        "fontes": [],
+        "nota": "Campo sem avaliação documentada de toxicidade. Um valor nulo NÃO significa que a planta seja inofensiva. Verificar órgão vegetal, ingestão/contacto e risco para crianças e animais antes de qualquer uso.",
+        "adaptacao_local": {
+          "estado": "provisoria",
+          "nota": "Sem validação documental e observação datada na parcela de Santa Maria de Sardoura."
+        }
+      },
+      "revisao_depois": {
+        "estado": "parcial",
+        "data_revisao": "2026-12-23",
+        "alcance": {
+          "verificado": [
+            "texto"
+          ],
+          "por_rever": [
+            "identificacao"
+          ]
+        },
+        "fontes": [
+          {
+            "titulo": "ASPCA — Geranium",
+            "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/geranium",
+            "seccao": "Toxicity / Clinical Signs",
+            "consultado": "2026-12-23",
+            "sustenta": [
+              "texto"
+            ]
+          }
+        ],
+        "nota": "Fonte sustenta o aviso indicado; não demonstra ausência de outros riscos ou adequação a outras espécies.",
+        "adaptacao_local": {
+          "estado": "provisoria",
+          "nota": "Sem validação documental e observação datada na parcela de Santa Maria de Sardoura."
+        }
+      },
+      "fonte": [
+        "ASPCA — Geranium",
+        "Toxicity / Clinical Signs",
+        "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/geranium",
+        "Toxic to Dogs, Toxic to Cats"
+      ]
+    },
+    {
+      "id": "videira",
+      "campo": "toxicidade",
+      "antes": null,
+      "depois": "Uvas e passas podem provocar lesão renal grave em cães. Não lhes dê frutos nem restos de vindima; contacte o veterinário se os ingerirem.",
+      "revisao_antes": {
+        "estado": "provisorio",
+        "data_revisao": "2026-12-18",
+        "alcance": {
+          "verificado": [],
+          "por_rever": [
+            "texto"
+          ]
+        },
+        "fontes": [],
+        "nota": "Campo sem avaliação documentada de toxicidade. Um valor nulo NÃO significa que a planta seja inofensiva. Verificar órgão vegetal, ingestão/contacto e risco para crianças e animais antes de qualquer uso.",
+        "adaptacao_local": {
+          "estado": "provisoria",
+          "nota": "Sem validação documental e observação datada na parcela de Santa Maria de Sardoura."
+        }
+      },
+      "revisao_depois": {
+        "estado": "parcial",
+        "data_revisao": "2026-12-23",
+        "alcance": {
+          "verificado": [
+            "texto"
+          ],
+          "por_rever": [
+            "identificacao"
+          ]
+        },
+        "fontes": [
+          {
+            "titulo": "ASPCA — People Foods to Avoid Feeding Your Pets",
+            "url": "https://www.aspca.org/pet-care/aspca-poison-control/people-foods-avoid-feeding-your-pets",
+            "seccao": "Grapes and Raisins",
+            "consultado": "2026-12-23",
+            "sustenta": [
+              "texto"
+            ]
+          }
+        ],
+        "nota": "Fonte sustenta o aviso indicado; não demonstra ausência de outros riscos ou adequação a outras espécies.",
+        "adaptacao_local": {
+          "estado": "provisoria",
+          "nota": "Sem validação documental e observação datada na parcela de Santa Maria de Sardoura."
+        }
+      },
+      "fonte": [
+        "ASPCA — People Foods to Avoid Feeding Your Pets",
+        "Grapes and Raisins",
+        "https://www.aspca.org/pet-care/aspca-poison-control/people-foods-avoid-feeding-your-pets",
+        "kidney damage"
+      ]
+    },
+    {
+      "id": "uva_mesa",
+      "campo": "toxicidade",
+      "antes": null,
+      "depois": "Uvas e passas podem provocar lesão renal grave em cães. Não lhes dê frutos; se os ingerirem, contacte rapidamente o veterinário.",
+      "revisao_antes": {
+        "estado": "provisorio",
+        "data_revisao": "2026-12-18",
+        "alcance": {
+          "verificado": [],
+          "por_rever": [
+            "texto"
+          ]
+        },
+        "fontes": [],
+        "nota": "Campo sem avaliação documentada de toxicidade. Um valor nulo NÃO significa que a planta seja inofensiva. Verificar órgão vegetal, ingestão/contacto e risco para crianças e animais antes de qualquer uso.",
+        "adaptacao_local": {
+          "estado": "provisoria",
+          "nota": "Sem validação documental e observação datada na parcela de Santa Maria de Sardoura."
+        }
+      },
+      "revisao_depois": {
+        "estado": "parcial",
+        "data_revisao": "2026-12-23",
+        "alcance": {
+          "verificado": [
+            "texto"
+          ],
+          "por_rever": [
+            "identificacao"
+          ]
+        },
+        "fontes": [
+          {
+            "titulo": "ASPCA — People Foods to Avoid Feeding Your Pets",
+            "url": "https://www.aspca.org/pet-care/aspca-poison-control/people-foods-avoid-feeding-your-pets",
+            "seccao": "Grapes and Raisins",
+            "consultado": "2026-12-23",
+            "sustenta": [
+              "texto"
+            ]
+          }
+        ],
+        "nota": "Fonte sustenta o aviso indicado; não demonstra ausência de outros riscos ou adequação a outras espécies.",
+        "adaptacao_local": {
+          "estado": "provisoria",
+          "nota": "Sem validação documental e observação datada na parcela de Santa Maria de Sardoura."
+        }
+      },
+      "fonte": [
+        "ASPCA — People Foods to Avoid Feeding Your Pets",
+        "Grapes and Raisins",
+        "https://www.aspca.org/pet-care/aspca-poison-control/people-foods-avoid-feeding-your-pets",
+        "kidney damage"
+      ]
+    },
+    {
+      "id": "suculentas",
+      "campo": "toxicidade",
+      "antes": null,
+      "depois": "Identifique a espécie: algumas suculentas são perigosas para animais. Na Euphorbia, a seiva branca irrita a pele e os olhos; use luvas.",
+      "revisao_antes": {
+        "estado": "provisorio",
+        "data_revisao": "2026-12-18",
+        "alcance": {
+          "verificado": [],
+          "por_rever": [
+            "texto"
+          ]
+        },
+        "fontes": [],
+        "nota": "Campo sem avaliação documentada de toxicidade. Um valor nulo NÃO significa que a planta seja inofensiva. Verificar órgão vegetal, ingestão/contacto e risco para crianças e animais antes de qualquer uso.",
+        "adaptacao_local": {
+          "estado": "provisoria",
+          "nota": "Sem validação documental e observação datada na parcela de Santa Maria de Sardoura."
+        }
+      },
+      "revisao_depois": {
+        "estado": "parcial",
+        "data_revisao": "2026-12-23",
+        "alcance": {
+          "verificado": [
+            "texto"
+          ],
+          "por_rever": [
+            "identificacao"
+          ]
+        },
+        "fontes": [
+          {
+            "titulo": "ASPCA — Are Succulents Safe to Have Around Pets?",
+            "url": "https://www.aspca.org/news/are-succulents-safe-have-around-pets",
+            "seccao": "Pencil cactus / Euphorbia tirucalli",
+            "consultado": "2026-12-23",
+            "sustenta": [
+              "texto"
+            ]
+          }
+        ],
+        "nota": "Fonte sustenta o aviso indicado; não demonstra ausência de outros riscos ou adequação a outras espécies.",
+        "adaptacao_local": {
+          "estado": "provisoria",
+          "nota": "Sem validação documental e observação datada na parcela de Santa Maria de Sardoura."
+        }
+      },
+      "fonte": [
+        "ASPCA — Are Succulents Safe to Have Around Pets?",
+        "Pencil cactus / Euphorbia tirucalli",
+        "https://www.aspca.org/news/are-succulents-safe-have-around-pets",
+        "white sap or latex"
+      ]
+    },
+    {
+      "id": "pilriteiro",
+      "campo": "toxicidade",
+      "antes": null,
+      "depois": "Retire as sementes dos frutos do pilriteiro antes de os usar em alimentos; contêm substâncias nocivas. Não as mastigue nem triture.",
+      "revisao_antes": {
+        "estado": "provisorio",
+        "data_revisao": "2026-12-18",
+        "alcance": {
+          "verificado": [],
+          "por_rever": [
+            "texto"
+          ]
+        },
+        "fontes": [],
+        "nota": "Campo sem avaliação documentada de toxicidade. Um valor nulo NÃO significa que a planta seja inofensiva. Verificar órgão vegetal, ingestão/contacto e risco para crianças e animais antes de qualquer uso.",
+        "adaptacao_local": {
+          "estado": "provisoria",
+          "nota": "Sem validação documental e observação datada na parcela de Santa Maria de Sardoura."
+        }
+      },
+      "revisao_depois": {
+        "estado": "parcial",
+        "data_revisao": "2026-12-23",
+        "alcance": {
+          "verificado": [
+            "texto"
+          ],
+          "por_rever": [
+            "identificacao"
+          ]
+        },
+        "fontes": [
+          {
+            "titulo": "RHS — Crataegus monogyna",
+            "url": "https://www.rhs.org.uk/plants/4775/crataegus-monogyna/details",
+            "seccao": "Potentially harmful",
+            "consultado": "2026-12-23",
+            "sustenta": [
+              "texto"
+            ]
+          }
+        ],
+        "nota": "Fonte sustenta o aviso indicado; não demonstra ausência de outros riscos ou adequação a outras espécies.",
+        "adaptacao_local": {
+          "estado": "provisoria",
+          "nota": "Sem validação documental e observação datada na parcela de Santa Maria de Sardoura."
+        }
+      },
+      "fonte": [
+        "RHS — Crataegus monogyna",
+        "Potentially harmful",
+        "https://www.rhs.org.uk/plants/4775/crataegus-monogyna/details",
+        "Seeds contain toxins"
+      ]
+    },
+    {
+      "id": "laranjeira",
+      "campo": "toxicidade",
+      "antes": null,
+      "depois": "Não dê folhas, cascas ou restos de laranja a cães e gatos; podem irritar o aparelho digestivo, sobretudo em grande quantidade.",
+      "revisao_antes": {
+        "estado": "provisorio",
+        "data_revisao": "2026-12-18",
+        "alcance": {
+          "verificado": [],
+          "por_rever": [
+            "texto"
+          ]
+        },
+        "fontes": [],
+        "nota": "Campo sem avaliação documentada de toxicidade. Um valor nulo NÃO significa que a planta seja inofensiva. Verificar órgão vegetal, ingestão/contacto e risco para crianças e animais antes de qualquer uso.",
+        "adaptacao_local": {
+          "estado": "provisoria",
+          "nota": "Sem validação documental e observação datada na parcela de Santa Maria de Sardoura."
+        }
+      },
+      "revisao_depois": {
+        "estado": "parcial",
+        "data_revisao": "2026-12-23",
+        "alcance": {
+          "verificado": [
+            "texto"
+          ],
+          "por_rever": [
+            "identificacao"
+          ]
+        },
+        "fontes": [
+          {
+            "titulo": "ASPCA — People Foods to Avoid Feeding Your Pets",
+            "url": "https://www.aspca.org/pet-care/aspca-poison-control/people-foods-avoid-feeding-your-pets",
+            "seccao": "Citrus",
+            "consultado": "2026-12-23",
+            "sustenta": [
+              "texto"
+            ]
+          }
+        ],
+        "nota": "Fonte sustenta o aviso indicado; não demonstra ausência de outros riscos ou adequação a outras espécies.",
+        "adaptacao_local": {
+          "estado": "provisoria",
+          "nota": "Sem validação documental e observação datada na parcela de Santa Maria de Sardoura."
+        }
+      },
+      "fonte": [
+        "ASPCA — People Foods to Avoid Feeding Your Pets",
+        "Citrus",
+        "https://www.aspca.org/pet-care/aspca-poison-control/people-foods-avoid-feeding-your-pets",
+        "leaves, peels, fruit and seeds of citrus"
+      ]
+    },
+    {
+      "id": "tangerineira",
+      "campo": "toxicidade",
+      "antes": null,
+      "depois": "Não dê folhas, cascas ou restos de tangerina a cães e gatos; podem irritar o aparelho digestivo, sobretudo em grande quantidade.",
+      "revisao_antes": {
+        "estado": "provisorio",
+        "data_revisao": "2026-12-18",
+        "alcance": {
+          "verificado": [],
+          "por_rever": [
+            "texto"
+          ]
+        },
+        "fontes": [],
+        "nota": "Campo sem avaliação documentada de toxicidade. Um valor nulo NÃO significa que a planta seja inofensiva. Verificar órgão vegetal, ingestão/contacto e risco para crianças e animais antes de qualquer uso.",
+        "adaptacao_local": {
+          "estado": "provisoria",
+          "nota": "Sem validação documental e observação datada na parcela de Santa Maria de Sardoura."
+        }
+      },
+      "revisao_depois": {
+        "estado": "parcial",
+        "data_revisao": "2026-12-23",
+        "alcance": {
+          "verificado": [
+            "texto"
+          ],
+          "por_rever": [
+            "identificacao"
+          ]
+        },
+        "fontes": [
+          {
+            "titulo": "ASPCA — People Foods to Avoid Feeding Your Pets",
+            "url": "https://www.aspca.org/pet-care/aspca-poison-control/people-foods-avoid-feeding-your-pets",
+            "seccao": "Citrus",
+            "consultado": "2026-12-23",
+            "sustenta": [
+              "texto"
+            ]
+          }
+        ],
+        "nota": "Fonte sustenta o aviso indicado; não demonstra ausência de outros riscos ou adequação a outras espécies.",
+        "adaptacao_local": {
+          "estado": "provisoria",
+          "nota": "Sem validação documental e observação datada na parcela de Santa Maria de Sardoura."
+        }
+      },
+      "fonte": [
+        "ASPCA — People Foods to Avoid Feeding Your Pets",
+        "Citrus",
+        "https://www.aspca.org/pet-care/aspca-poison-control/people-foods-avoid-feeding-your-pets",
+        "leaves, peels, fruit and seeds of citrus"
+      ]
+    },
+    {
+      "id": "aucuba",
+      "campo": "toxicidade",
+      "antes": "A ingestão das bagas pode causar náuseas e vómitos.",
+      "depois": "Não coma as bagas da aucuba: podem causar náuseas e vómitos. Mantenha-as fora do alcance das crianças e dos animais.",
+      "fonte": "Fonte anterior mantida"
+    },
+    {
+      "id": "lantana",
+      "campo": "toxicidade",
+      "antes": "Não ingira as bagas nem outras partes da planta. Mantenha crianças e animais afastados.",
+      "depois": "Não coma bagas, folhas ou outras partes da lantana. Afaste crianças e animais; use luvas ao cortar e não deixe restos acessíveis.",
+      "fonte": "Fonte anterior mantida"
+    },
+    {
+      "id": "alfeneiro_japao",
+      "campo": "toxicidade",
+      "antes": "Os frutos e as folhas são tóxicos se ingeridos; mantenha-os fora do alcance de crianças e animais.",
+      "depois": "Não coma frutos nem folhas do alfeneiro-japonês: são tóxicos. Mantenha-os fora do alcance de crianças e animais.",
+      "fonte": "Fonte anterior mantida"
+    },
+    {
+      "id": "teixo",
+      "campo": "toxicidade",
+      "antes": "Folhas, ramos e sementes são muito tóxicos por ingestão, mesmo secos. A parte carnuda vermelha (arilo) é a exceção, mas envolve uma semente tóxica: não consuma. Use luvas e mantenha plantas e restos de poda longe de crianças, animais e pastagens.",
+      "depois": "Folhas, ramos e sementes são muito tóxicos por ingestão, mesmo secos. A polpa vermelha envolve uma semente tóxica: não coma. Use luvas e afaste os restos de crianças, animais e pastagens.",
+      "fonte": [
+        "RHS — Yew (Taxus)",
+        "Did you know?",
+        "https://www.rhs.org.uk/plants/yew",
+        "seeds inside them are highly poisonous"
+      ]
+    },
+    {
+      "id": "oliveira",
+      "campo": "legal",
+      "antes": "Em Portugal continental, o arranque ou corte raso de oliveiras está sujeito a autorização prévia, salvo o caso de oliveiras isoladas previsto no Decreto-Lei n.º 120/86. Confirme a aplicação do regime com a CCDR antes de intervir.",
+      "depois": "Peça autorização antes de arrancar ou cortar rente oliveiras em Portugal continental, salvo o caso de oliveiras isoladas previsto no Decreto-Lei n.º 120/86. Confirme o regime com a CCDR.",
+      "fonte": "Diploma verificado no Diário da República ou fonte anterior da ficha; ver relatório"
+    },
+    {
+      "id": "azevinho",
+      "campo": "legal",
+      "antes": "Em Portugal continental, o azevinho espontâneo é protegido pelo Decreto-Lei n.º 423/89. Use material de viveiro ou de exemplares cultivados de origem legal.",
+      "depois": "Não arranque, corte, transporte nem venda azevinho espontâneo em Portugal continental, salvo exceções legais licenciadas. Use plantas de origem legal. Decreto-Lei n.º 423/89.",
+      "fonte": "Diploma verificado no Diário da República ou fonte anterior da ficha; ver relatório"
+    },
+    {
+      "id": "sobreiro",
+      "campo": "legal",
+      "antes": "Protegido pelo Decreto-Lei n.º 169/2001. O corte e o arranque estão sujeitos ao regime de autorização, com as exceções previstas na lei. A poda requer autorização do ICNF e só é permitida de 1 de novembro a 31 de março.",
+      "depois": "Peça autorização para cortar ou arrancar sobreiros, ressalvadas as exceções legais. A poda exige autorização do ICNF e só é permitida de 1 de novembro a 31 de março. Decreto-Lei n.º 169/2001.",
+      "fonte": "Diploma verificado no Diário da República ou fonte anterior da ficha; ver relatório"
+    },
+    {
+      "id": "tomilho",
+      "campo": "legal",
+      "antes": "Alguns tomilhos silvestres, como Thymus capitellatus, estão protegidos pelo Decreto-Lei n.º 140/99 (anexos B-II e B-IV, conforme o táxon). Use plantas de viveiro e não recolha plantas silvestres protegidas.",
+      "depois": "Não recolha tomilhos silvestres protegidos, como Thymus capitellatus. Use plantas de viveiro. Decreto-Lei n.º 140/99, anexos B-II e B-IV, conforme o táxon.",
+      "fonte": "Diploma verificado no Diário da República ou fonte anterior da ficha; ver relatório"
+    },
+    {
+      "id": "narciso",
+      "campo": "legal",
+      "antes": "Alguns narcisos silvestres, como Narcissus triandrus, são protegidos pelo Decreto-Lei n.º 140/99 (anexos B-II e B-IV, conforme o táxon). Use bolbos de viveiro e não recolha plantas silvestres protegidas.",
+      "depois": "Não recolha narcisos silvestres protegidos, incluindo Narcissus triandrus; use bolbos de viveiro. Decreto-Lei n.º 140/99, anexos B-II e B-IV, conforme o táxon.",
+      "fonte": "Diploma verificado no Diário da República ou fonte anterior da ficha; ver relatório"
+    },
+    {
+      "id": "lantana",
+      "campo": "legal",
+      "antes": "Lantana camara consta da Lista Nacional de Espécies Invasoras (Decreto-Lei n.º 92/2019, anexo II). Não plante nem propague.",
+      "depois": "Não plante nem propague Lantana camara: integra a Lista Nacional de Espécies Invasoras. Decreto-Lei n.º 92/2019, anexo II.",
+      "fonte": "Diploma verificado no Diário da República ou fonte anterior da ficha; ver relatório"
+    },
+    {
+      "id": "budleia",
+      "campo": "legal",
+      "antes": "Espécie exótica que pode escapar ao cultivo no Norte de Portugal. Evite plantar ou propagar junto a habitats naturais.",
+      "depois": "Evite plantar ou propagar budleia perto de habitats naturais: é exótica e pode escapar ao cultivo no Norte de Portugal.",
+      "fonte": "Diploma verificado no Diário da República ou fonte anterior da ficha; ver relatório"
+    },
+    {
+      "id": "pitosporo",
+      "campo": "legal",
+      "antes": "Confirme a identificação antes de propagar. A árvore-do-incenso (Pittosporum undulatum) consta da Lista Nacional de Espécies Invasoras. Esta ficha é do pitósporo-japonês (Pittosporum tobira).",
+      "depois": "Confirme a espécie antes de propagar: Pittosporum undulatum (árvore-do-incenso) está na Lista Nacional de Espécies Invasoras; esta ficha é de Pittosporum tobira.",
+      "fonte": "Diploma verificado no Diário da República ou fonte anterior da ficha; ver relatório"
+    },
+    {
+      "id": "pitosporo_tenuifolium",
+      "campo": "legal",
+      "antes": "Confirme a espécie: Pittosporum tenuifolium não consta do anexo II do DL 92/2019; Pittosporum undulatum consta e está sujeito às proibições legais.",
+      "depois": "Confirme a espécie. Pittosporum undulatum consta do anexo II do DL 92/2019 e está sujeito a proibições; Pittosporum tenuifolium não consta dessa lista.",
+      "fonte": "Diploma verificado no Diário da República ou fonte anterior da ficha; ver relatório"
+    },
+    {
+      "id": "poligala",
+      "campo": "legal",
+      "antes": "Xylella: hospedeira de risco. Use plantas de origem rastreável; antes de trazer ou trocar plantas e estacas de zonas demarcadas, confirme com a DGAV as restrições e a documentação aplicáveis.",
+      "depois": "Antes de transportar ou trocar polígala e estacas de zonas demarcadas por Xylella, confirme na DGAV as restrições e documentos. Use material de origem rastreável.",
+      "fonte": "Diploma verificado no Diário da República ou fonte anterior da ficha; ver relatório"
+    },
+    {
+      "id": "alfeneiro_japao",
+      "campo": "legal",
+      "antes": "Ligustrum lucidum não consta do anexo II do DL 92/2019 consultado. Isso não autoriza a introdução na natureza: contenha a frutificação e a regeneração espontânea.",
+      "depois": "Evite a dispersão de frutos e sementes; Ligustrum lucidum não consta do anexo II do DL 92/2019 consultado, mas isso não autoriza a introdução na natureza.",
+      "fonte": "Diploma verificado no Diário da República ou fonte anterior da ficha; ver relatório"
+    }
+  ]
+}
