@@ -9929,7 +9929,7 @@
    "resistencia_geada": "As geadas tardias podem danificar rebentos e flores. A época de abertura dos gomos varia entre variedades.",
    "exposicao": "Sol pleno.",
    "autoctone": false,
-   "toxicidade": null,
+   "toxicidade": "Não deixe cães comer nozes ou cascas com bolor: podem provocar tremores e convulsões. Retire os frutos bolorentos do chão e contacte o veterinário se houver ingestão.",
    "notas": {
     "plantar": {
      "1": "Escolha terreno profundo e bem drenado. Reserve espaço para a copa adulta.",
@@ -10317,19 +10317,40 @@
      }
     },
     "toxicidade": {
-     "estado": "provisorio",
-     "data_revisao": "2026-12-18",
+     "estado": "parcial",
+     "data_revisao": "2026-12-23",
      "alcance": {
-      "verificado": [],
-      "por_rever": [
+      "verificado": [
        "texto"
+      ],
+      "por_rever": [
+       "identificacao"
       ]
      },
-     "fontes": [],
-     "nota": "Campo sem avaliação documentada de toxicidade. Um valor nulo NÃO significa que a planta seja inofensiva. Verificar órgão vegetal, ingestão/contacto e risco para crianças e animais antes de qualquer uso.",
+     "fontes": [
+      {
+       "titulo": "Tremorgenic Neuromycotoxicosis in Dogs — Merck Veterinary Manual",
+       "url": "https://www.merckvetmanual.com/toxicology/mycotoxicoses/tremorgenic-neuromycotoxicosis-in-dogs",
+       "seccao": "Etiology; moldy foods including walnuts",
+       "consultado": "2026-12-23",
+       "sustenta": [
+        "texto"
+       ]
+      },
+      {
+       "titulo": "Molly’s Moldy Mishap — ASPCA",
+       "url": "https://www.aspca.org/news/mollys-moldy-mishap",
+       "seccao": "Exposure to moldy walnut shells/husks",
+       "consultado": "2026-12-23",
+       "sustenta": [
+        "texto"
+       ]
+      }
+     ],
+     "nota": "Toxicidade documentada das micotoxinas de bolor em nozes e cascas, não da madeira nem da casca verde fresca de Juglans regia. Não transferir a toxicidade das aparas de J. nigra.",
      "adaptacao_local": {
       "estado": "provisoria",
-      "nota": "Sem validação documental e observação datada na parcela de Santa Maria de Sardoura."
+      "nota": "Retirar nozes bolorentas acessíveis a cães; risco dependente do bolor e da ingestão."
      }
     },
     "propagacao.estacas": {
@@ -15432,19 +15453,31 @@
      }
     },
     "toxicidade": {
-     "estado": "provisorio",
-     "data_revisao": "2026-12-18",
+     "estado": "parcial",
+     "data_revisao": "2026-12-23",
      "alcance": {
-      "verificado": [],
-      "por_rever": [
+      "verificado": [
        "texto"
+      ],
+      "por_rever": [
+       "identificacao"
       ]
      },
-     "fontes": [],
-     "nota": "Campo sem avaliação documentada de toxicidade. Um valor nulo NÃO significa que a planta seja inofensiva. Verificar órgão vegetal, ingestão/contacto e risco para crianças e animais antes de qualquer uso.",
+     "fontes": [
+      {
+       "titulo": "Strawberry — ASPCA Toxic and Non-Toxic Plants",
+       "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/strawberry",
+       "seccao": "Non-Toxicity; Scientific Name",
+       "consultado": "2026-12-23",
+       "sustenta": [
+        "texto"
+       ]
+      }
+     ],
+     "nota": "ASPCA classifica Fragaria spp. como não tóxica para cães, gatos e cavalos; alcance exclusivamente veterinário para os animais indicados. Não equivale a segurança universal para pessoas, gado ou todas as condições de ingestão. Fonte ao nível de Fragaria spp., abrangendo o género da ficha híbrida.",
      "adaptacao_local": {
       "estado": "provisoria",
-      "nota": "Sem validação documental e observação datada na parcela de Santa Maria de Sardoura."
+      "nota": "Avaliação limitada aos animais especificados pela ASPCA. Não extrapolar para cabras, ovelhas, pessoas ou riscos não avaliados."
      }
     },
     "autoctone": {
@@ -17368,19 +17401,31 @@
      }
     },
     "toxicidade": {
-     "estado": "provisorio",
-     "data_revisao": "2026-12-18",
+     "estado": "parcial",
+     "data_revisao": "2026-12-23",
      "alcance": {
-      "verificado": [],
-      "por_rever": [
+      "verificado": [
        "texto"
+      ],
+      "por_rever": [
+       "identificacao"
       ]
      },
-     "fontes": [],
-     "nota": "Campo sem avaliação documentada de toxicidade. Um valor nulo NÃO significa que a planta seja inofensiva. Verificar órgão vegetal, ingestão/contacto e risco para crianças e animais antes de qualquer uso.",
+     "fontes": [
+      {
+       "titulo": "Cilantro — ASPCA Toxic and Non-Toxic Plants",
+       "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/cilantro",
+       "seccao": "Non-Toxicity; Scientific Name",
+       "consultado": "2026-12-23",
+       "sustenta": [
+        "texto"
+       ]
+      }
+     ],
+     "nota": "ASPCA classifica Coriandrum sativum como não tóxica para cães, gatos e cavalos; alcance exclusivamente veterinário para os animais indicados. Não equivale a segurança universal para pessoas, gado ou todas as condições de ingestão.",
      "adaptacao_local": {
       "estado": "provisoria",
-      "nota": "Sem validação documental e observação datada na parcela de Santa Maria de Sardoura."
+      "nota": "Avaliação limitada aos animais especificados pela ASPCA. Não extrapolar para cabras, ovelhas, pessoas ou riscos não avaliados."
      }
     }
    }
@@ -18565,19 +18610,31 @@
      }
     },
     "toxicidade": {
-     "estado": "provisorio",
-     "data_revisao": "2026-12-18",
+     "estado": "parcial",
+     "data_revisao": "2026-12-23",
      "alcance": {
-      "verificado": [],
-      "por_rever": [
+      "verificado": [
        "texto"
+      ],
+      "por_rever": [
+       "identificacao"
       ]
      },
-     "fontes": [],
-     "nota": "Campo sem avaliação documentada de toxicidade. Um valor nulo NÃO significa que a planta seja inofensiva. Verificar órgão vegetal, ingestão/contacto e risco para crianças e animais antes de qualquer uso.",
+     "fontes": [
+      {
+       "titulo": "Basil — ASPCA Toxic and Non-Toxic Plants",
+       "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/basil",
+       "seccao": "Non-Toxicity; Scientific Name",
+       "consultado": "2026-12-23",
+       "sustenta": [
+        "texto"
+       ]
+      }
+     ],
+     "nota": "ASPCA classifica Ocimum basilicum como não tóxica para cães e gatos; alcance exclusivamente veterinário para os animais indicados. Não equivale a segurança universal para pessoas, gado ou todas as condições de ingestão.",
      "adaptacao_local": {
       "estado": "provisoria",
-      "nota": "Sem validação documental e observação datada na parcela de Santa Maria de Sardoura."
+      "nota": "Avaliação limitada aos animais especificados pela ASPCA. Não extrapolar para cabras, ovelhas, pessoas ou riscos não avaliados."
      }
     },
     "autoctone": {
@@ -19284,19 +19341,31 @@
      }
     },
     "toxicidade": {
-     "estado": "provisorio",
-     "data_revisao": "2026-12-18",
+     "estado": "parcial",
+     "data_revisao": "2026-12-23",
      "alcance": {
-      "verificado": [],
-      "por_rever": [
+      "verificado": [
        "texto"
+      ],
+      "por_rever": [
+       "identificacao"
       ]
      },
-     "fontes": [],
-     "nota": "Campo sem avaliação documentada de toxicidade. Um valor nulo NÃO significa que a planta seja inofensiva. Verificar órgão vegetal, ingestão/contacto e risco para crianças e animais antes de qualquer uso.",
+     "fontes": [
+      {
+       "titulo": "Sage — ASPCA Toxic and Non-Toxic Plants",
+       "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/sage",
+       "seccao": "Non-Toxicity; Scientific Name",
+       "consultado": "2026-12-23",
+       "sustenta": [
+        "texto"
+       ]
+      }
+     ],
+     "nota": "ASPCA classifica Salvia officinalis como não tóxica para cães, gatos e cavalos; alcance exclusivamente veterinário para os animais indicados. Não equivale a segurança universal para pessoas, gado ou todas as condições de ingestão.",
      "adaptacao_local": {
       "estado": "provisoria",
-      "nota": "Sem validação documental e observação datada na parcela de Santa Maria de Sardoura."
+      "nota": "Avaliação limitada aos animais especificados pela ASPCA. Não extrapolar para cabras, ovelhas, pessoas ou riscos não avaliados."
      }
     },
     "propagacao.alporquia": {
@@ -22199,7 +22268,7 @@
    "solo": "Solo profundo, fresco e bem drenado. Tolera diferentes texturas.",
    "resistencia_geada": "Em geral rústica no solo. Resguarde exemplares recém-plantados e vasos em períodos de geada forte.",
    "exposicao": "Sol ou meia-sombra.",
-   "toxicidade": "Não deixe bovinos ou cavalos consumir grandes quantidades de bolotas ou folhas jovens: os taninos dos carvalhos podem causar intoxicação. Mantenha forragem suficiente.",
+   "toxicidade": "Não deixe bovinos ou ovelhas consumir muitas bolotas ou folhas jovens: podem intoxicar-se. Também há casos em cavalos e cães; cabras são relativamente resistentes. Evite falta de pasto.",
    "recolha_sementes": [
     10,
     11
@@ -22534,14 +22603,14 @@
       {
        "titulo": "Oak Toxicosis in Animals — Merck Veterinary Manual",
        "url": "https://www.merckvetmanual.com/toxicology/oak-toxicosis/oak-toxicosis-in-animals?autoredirectid=47098&mredirectid=928&ruleredirectid=477",
-       "seccao": "Etiology and Pathogenesis; exposição a Quercus spp. — folhas jovens e bolotas",
+       "seccao": "Etiology and Pathogenesis — susceptibility of cattle, sheep, horses and goats; oak leaves and acorns",
        "consultado": "2026-12-23",
        "sustenta": [
         "texto"
        ]
       }
      ],
-     "nota": "O risco indicado está documentado para a espécie ou para Quercus spp., mas a espécie, a dose e a exposição local continuam por confirmar.",
+     "nota": "Para Carvalho-alvarinho (Quercus robur), a Merck descreve intoxicação por Quercus spp. associada ao consumo elevado de folhas jovens e bolotas. Bovinos e ovelhas são os mais afetados; cabras relativamente resistentes, mas não imunes. Falta evidência local da dose e da exposição.",
      "adaptacao_local": {
       "estado": "provisoria",
       "nota": "Evitar acesso de animais; confirmar espécie, quantidade ingerida e situação em Sardoura."
@@ -22671,7 +22740,7 @@
    "floracao": "Flores discretas na primavera, com cachos pendentes de flores masculinas (amentilhos).",
    "solo": "Solo ácido a neutro, fresco mas drenado. Evite terreno calcário, que favorece a clorose.",
    "resistencia_geada": "Em geral rústica no solo. Resguarde exemplares recém-plantados e vasos em períodos de geada forte.",
-   "toxicidade": "Não deixe bovinos ou cavalos consumir grandes quantidades de bolotas ou folhas jovens: os taninos dos carvalhos podem causar intoxicação. Mantenha forragem suficiente.",
+   "toxicidade": "Não deixe bovinos ou ovelhas consumir muitas bolotas ou folhas jovens: podem intoxicar-se. Também há casos em cavalos e cães; cabras são relativamente resistentes. Evite falta de pasto.",
    "recolha_sementes": [
     10,
     11
@@ -23027,14 +23096,14 @@
       {
        "titulo": "Oak Toxicosis in Animals — Merck Veterinary Manual",
        "url": "https://www.merckvetmanual.com/toxicology/oak-toxicosis/oak-toxicosis-in-animals?autoredirectid=47098&mredirectid=928&ruleredirectid=477",
-       "seccao": "Etiology and Pathogenesis; exposição a Quercus spp. — folhas jovens e bolotas",
+       "seccao": "Etiology and Pathogenesis — susceptibility of cattle, sheep, horses and goats; oak leaves and acorns",
        "consultado": "2026-12-23",
        "sustenta": [
         "texto"
        ]
       }
      ],
-     "nota": "O risco indicado está documentado para a espécie ou para Quercus spp., mas a espécie, a dose e a exposição local continuam por confirmar.",
+     "nota": "Para Carvalho-dos-pântanos (Quercus palustris), a Merck descreve intoxicação por Quercus spp. associada ao consumo elevado de folhas jovens e bolotas. Bovinos e ovelhas são os mais afetados; cabras relativamente resistentes, mas não imunes. Falta evidência local da dose e da exposição.",
      "adaptacao_local": {
       "estado": "provisoria",
       "nota": "Evitar acesso de animais; confirmar espécie, quantidade ingerida e situação em Sardoura."
@@ -23148,7 +23217,7 @@
    "solo": "Prefere solos ácidos e drenados.",
    "resistencia_geada": "Em geral rústica no solo. Resguarde exemplares recém-plantados e vasos em períodos de geada forte.",
    "exposicao": "Sol ou meia-sombra.",
-   "toxicidade": "Não deixe bovinos ou cavalos consumir grandes quantidades de bolotas ou folhas jovens: os taninos dos carvalhos podem causar intoxicação. Mantenha forragem suficiente.",
+   "toxicidade": "Não deixe bovinos ou ovelhas consumir muitas bolotas ou folhas jovens: podem intoxicar-se. Também há casos em cavalos e cães; cabras são relativamente resistentes. Evite falta de pasto.",
    "recolha_sementes": [
     10,
     11
@@ -23484,14 +23553,14 @@
       {
        "titulo": "Oak Toxicosis in Animals — Merck Veterinary Manual",
        "url": "https://www.merckvetmanual.com/toxicology/oak-toxicosis/oak-toxicosis-in-animals?autoredirectid=47098&mredirectid=928&ruleredirectid=477",
-       "seccao": "Etiology and Pathogenesis; exposição a Quercus spp. — folhas jovens e bolotas",
+       "seccao": "Etiology and Pathogenesis — susceptibility of cattle, sheep, horses and goats; oak leaves and acorns",
        "consultado": "2026-12-23",
        "sustenta": [
         "texto"
        ]
       }
      ],
-     "nota": "O risco indicado está documentado para a espécie ou para Quercus spp., mas a espécie, a dose e a exposição local continuam por confirmar.",
+     "nota": "Para Carvalho-negral (Quercus pyrenaica), a Merck descreve intoxicação por Quercus spp. associada ao consumo elevado de folhas jovens e bolotas. Bovinos e ovelhas são os mais afetados; cabras relativamente resistentes, mas não imunes. Falta evidência local da dose e da exposição.",
      "adaptacao_local": {
       "estado": "provisoria",
       "nota": "Evitar acesso de animais; confirmar espécie, quantidade ingerida e situação em Sardoura."
@@ -24106,7 +24175,7 @@
    "floracao": "Flores na primavera; a data varia com a variedade.",
    "solo": "Solo fértil, fresco e bem drenado.",
    "resistencia_geada": "Tolera o frio em repouso. Geadas tardias podem danificar rebentos ou flores.",
-   "toxicidade": "Não deixe cães, gatos ou cavalos comer folhas, ramos ou sementes da cerejeira-do-Japão: podem ser tóxicos, sobretudo quando a folhagem murcha.",
+   "toxicidade": "Não deixe cães, gatos ou cavalos comer folhas, ramos ou sementes da cerejeira-do-Japão: podem ser tóxicos.",
    "notas": {
     "plantar": {
      "1": "Plante em repouso. Adie se o solo estiver gelado ou encharcado.",
@@ -24486,7 +24555,7 @@
        ]
       }
      ],
-     "nota": "O risco indicado está documentado para a espécie ou para Quercus spp., mas a espécie, a dose e a exposição local continuam por confirmar.",
+     "nota": "NC State descreve risco de partes vegetativas e sementes de Prunus serrulata; a condição adicional de murchidão foi retirada por não constar da fonte desta ficha.",
      "adaptacao_local": {
       "estado": "provisoria",
       "nota": "Evitar acesso de animais; confirmar espécie, quantidade ingerida e situação em Sardoura."
@@ -25857,19 +25926,31 @@
      }
     },
     "toxicidade": {
-     "estado": "provisorio",
-     "data_revisao": "2026-12-18",
+     "estado": "parcial",
+     "data_revisao": "2026-12-23",
      "alcance": {
-      "verificado": [],
-      "por_rever": [
+      "verificado": [
        "texto"
+      ],
+      "por_rever": [
+       "identificacao"
       ]
      },
-     "fontes": [],
-     "nota": "Campo sem avaliação documentada de toxicidade. Um valor nulo NÃO significa que a planta seja inofensiva. Verificar órgão vegetal, ingestão/contacto e risco para crianças e animais antes de qualquer uso.",
+     "fontes": [
+      {
+       "titulo": "Lagerstroemia Indica — ASPCA Toxic and Non-Toxic Plants",
+       "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/lagerstroemia-indica",
+       "seccao": "Non-Toxicity; Scientific Name",
+       "consultado": "2026-12-23",
+       "sustenta": [
+        "texto"
+       ]
+      }
+     ],
+     "nota": "ASPCA classifica Lagerstroemia indica como não tóxica para cães, gatos e cavalos; alcance exclusivamente veterinário para os animais indicados. Não equivale a segurança universal para pessoas, gado ou todas as condições de ingestão.",
      "adaptacao_local": {
       "estado": "provisoria",
-      "nota": "Sem validação documental e observação datada na parcela de Santa Maria de Sardoura."
+      "nota": "Avaliação limitada aos animais especificados pela ASPCA. Não extrapolar para cabras, ovelhas, pessoas ou riscos não avaliados."
      }
     },
     "autoctone": {
@@ -28152,19 +28233,31 @@
      }
     },
     "toxicidade": {
-     "estado": "provisorio",
-     "data_revisao": "2026-12-18",
+     "estado": "parcial",
+     "data_revisao": "2026-12-23",
      "alcance": {
-      "verificado": [],
-      "por_rever": [
+      "verificado": [
        "texto"
+      ],
+      "por_rever": [
+       "identificacao"
       ]
      },
-     "fontes": [],
-     "nota": "Campo sem avaliação documentada de toxicidade. Um valor nulo NÃO significa que a planta seja inofensiva. Verificar órgão vegetal, ingestão/contacto e risco para crianças e animais antes de qualquer uso.",
+     "fontes": [
+      {
+       "titulo": "Magnolia Bush — ASPCA Toxic and Non-Toxic Plants",
+       "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/magnolia-bush",
+       "seccao": "Non-Toxicity; Scientific Name",
+       "consultado": "2026-12-23",
+       "sustenta": [
+        "texto"
+       ]
+      }
+     ],
+     "nota": "ASPCA classifica Magnolia stellata como não tóxica para cães, gatos e cavalos; alcance exclusivamente veterinário para os animais indicados. Não equivale a segurança universal para pessoas, gado ou todas as condições de ingestão.",
      "adaptacao_local": {
       "estado": "provisoria",
-      "nota": "Sem validação documental e observação datada na parcela de Santa Maria de Sardoura."
+      "nota": "Avaliação limitada aos animais especificados pela ASPCA. Não extrapolar para cabras, ovelhas, pessoas ou riscos não avaliados."
      }
     },
     "autoctone": {
@@ -31000,7 +31093,7 @@
    "solo": "Solo drenado, em geral ácido ou pouco calcário. Evite saturação prolongada.",
    "resistencia_geada": "Prefere invernos moderados; plantas jovens são mais vulneráveis a geadas fortes.",
    "exposicao": "Sol pleno.",
-   "toxicidade": "Não deixe bovinos ou cavalos consumir grandes quantidades de bolotas ou folhas jovens: os taninos dos carvalhos podem causar intoxicação. Mantenha forragem suficiente.",
+   "toxicidade": "Não deixe bovinos ou ovelhas consumir muitas bolotas ou folhas jovens: podem intoxicar-se. Também há casos em cavalos e cães; cabras são relativamente resistentes. Evite falta de pasto.",
    "recolha_sementes": [
     10,
     11,
@@ -31359,14 +31452,14 @@
       {
        "titulo": "Oak Toxicosis in Animals — Merck Veterinary Manual",
        "url": "https://www.merckvetmanual.com/toxicology/oak-toxicosis/oak-toxicosis-in-animals?autoredirectid=47098&mredirectid=928&ruleredirectid=477",
-       "seccao": "Etiology and Pathogenesis; exposição a Quercus spp. — folhas jovens e bolotas",
+       "seccao": "Etiology and Pathogenesis — susceptibility of cattle, sheep, horses and goats; oak leaves and acorns",
        "consultado": "2026-12-23",
        "sustenta": [
         "texto"
        ]
       }
      ],
-     "nota": "O risco indicado está documentado para a espécie ou para Quercus spp., mas a espécie, a dose e a exposição local continuam por confirmar.",
+     "nota": "Para Sobreiro (Quercus suber), a Merck descreve intoxicação por Quercus spp. associada ao consumo elevado de folhas jovens e bolotas. Bovinos e ovelhas são os mais afetados; cabras relativamente resistentes, mas não imunes. Falta evidência local da dose e da exposição.",
      "adaptacao_local": {
       "estado": "provisoria",
       "nota": "Evitar acesso de animais; confirmar espécie, quantidade ingerida e situação em Sardoura."
@@ -35983,19 +36076,31 @@
      }
     },
     "toxicidade": {
-     "estado": "provisorio",
-     "data_revisao": "2026-12-18",
+     "estado": "parcial",
+     "data_revisao": "2026-12-23",
      "alcance": {
-      "verificado": [],
-      "por_rever": [
+      "verificado": [
        "texto"
+      ],
+      "por_rever": [
+       "identificacao"
       ]
      },
-     "fontes": [],
-     "nota": "Campo sem avaliação documentada de toxicidade. Um valor nulo NÃO significa que a planta seja inofensiva. Verificar órgão vegetal, ingestão/contacto e risco para crianças e animais antes de qualquer uso.",
+     "fontes": [
+      {
+       "titulo": "Camellia — ASPCA Toxic and Non-Toxic Plants",
+       "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/camellia",
+       "seccao": "Non-Toxicity; Scientific Name",
+       "consultado": "2026-12-23",
+       "sustenta": [
+        "texto"
+       ]
+      }
+     ],
+     "nota": "ASPCA classifica Camellia japonica como não tóxica para cães, gatos e cavalos; alcance exclusivamente veterinário para os animais indicados. Não equivale a segurança universal para pessoas, gado ou todas as condições de ingestão.",
      "adaptacao_local": {
       "estado": "provisoria",
-      "nota": "Sem validação documental e observação datada na parcela de Santa Maria de Sardoura."
+      "nota": "Avaliação limitada aos animais especificados pela ASPCA. Não extrapolar para cabras, ovelhas, pessoas ou riscos não avaliados."
      }
     },
     "autoctone": {
@@ -39617,19 +39722,31 @@
      }
     },
     "toxicidade": {
-     "estado": "provisorio",
-     "data_revisao": "2026-12-18",
+     "estado": "parcial",
+     "data_revisao": "2026-12-23",
      "alcance": {
-      "verificado": [],
-      "por_rever": [
+      "verificado": [
        "texto"
+      ],
+      "por_rever": [
+       "identificacao"
       ]
      },
-     "fontes": [],
-     "nota": "Campo sem avaliação documentada de toxicidade. Um valor nulo NÃO significa que a planta seja inofensiva. Verificar órgão vegetal, ingestão/contacto e risco para crianças e animais antes de qualquer uso.",
+     "fontes": [
+      {
+       "titulo": "Rose of Sharon — ASPCA Toxic and Non-Toxic Plants",
+       "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/rose-sharon",
+       "seccao": "Non-Toxicity; Scientific Name",
+       "consultado": "2026-12-23",
+       "sustenta": [
+        "texto"
+       ]
+      }
+     ],
+     "nota": "ASPCA classifica Hibiscus syriacus como não tóxica para cães, gatos e cavalos; alcance exclusivamente veterinário para os animais indicados. Não equivale a segurança universal para pessoas, gado ou todas as condições de ingestão.",
      "adaptacao_local": {
       "estado": "provisoria",
-      "nota": "Sem validação documental e observação datada na parcela de Santa Maria de Sardoura."
+      "nota": "Avaliação limitada aos animais especificados pela ASPCA. Não extrapolar para cabras, ovelhas, pessoas ou riscos não avaliados."
      }
     },
     "autoctone": {
@@ -42335,19 +42452,31 @@
      }
     },
     "toxicidade": {
-     "estado": "provisorio",
-     "data_revisao": "2026-12-18",
+     "estado": "parcial",
+     "data_revisao": "2026-12-23",
      "alcance": {
-      "verificado": [],
-      "por_rever": [
+      "verificado": [
        "texto"
+      ],
+      "por_rever": [
+       "identificacao"
       ]
      },
-     "fontes": [],
-     "nota": "Campo sem avaliação documentada de toxicidade. Um valor nulo NÃO significa que a planta seja inofensiva. Verificar órgão vegetal, ingestão/contacto e risco para crianças e animais antes de qualquer uso.",
+     "fontes": [
+      {
+       "titulo": "Bottlebrush — ASPCA Toxic and Non-Toxic Plants",
+       "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/bottlebrush",
+       "seccao": "Non-Toxicity; Scientific Name",
+       "consultado": "2026-12-23",
+       "sustenta": [
+        "texto"
+       ]
+      }
+     ],
+     "nota": "ASPCA classifica Callistemon species como não tóxica para cães, gatos e cavalos; alcance exclusivamente veterinário para os animais indicados. Não equivale a segurança universal para pessoas, gado ou todas as condições de ingestão.",
      "adaptacao_local": {
       "estado": "provisoria",
-      "nota": "Sem validação documental e observação datada na parcela de Santa Maria de Sardoura."
+      "nota": "Avaliação limitada aos animais especificados pela ASPCA. Não extrapolar para cabras, ovelhas, pessoas ou riscos não avaliados."
      }
     },
     "autoctone": {
@@ -44479,19 +44608,31 @@
      }
     },
     "toxicidade": {
-     "estado": "provisorio",
-     "data_revisao": "2026-12-18",
+     "estado": "parcial",
+     "data_revisao": "2026-12-23",
      "alcance": {
-      "verificado": [],
-      "por_rever": [
+      "verificado": [
        "texto"
+      ],
+      "por_rever": [
+       "identificacao"
       ]
      },
-     "fontes": [],
-     "nota": "Campo sem avaliação documentada de toxicidade. Um valor nulo NÃO significa que a planta seja inofensiva. Verificar órgão vegetal, ingestão/contacto e risco para crianças e animais antes de qualquer uso.",
+     "fontes": [
+      {
+       "titulo": "Japanese Pittosporum — ASPCA Toxic and Non-Toxic Plants",
+       "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/japanese-pittosporum",
+       "seccao": "Non-Toxicity; Scientific Name",
+       "consultado": "2026-12-23",
+       "sustenta": [
+        "texto"
+       ]
+      }
+     ],
+     "nota": "ASPCA classifica Pittosporum tobira como não tóxica para cães, gatos e cavalos; alcance exclusivamente veterinário para os animais indicados. Não equivale a segurança universal para pessoas, gado ou todas as condições de ingestão.",
      "adaptacao_local": {
       "estado": "provisoria",
-      "nota": "Sem validação documental e observação datada na parcela de Santa Maria de Sardoura."
+      "nota": "Avaliação limitada aos animais especificados pela ASPCA. Não extrapolar para cabras, ovelhas, pessoas ou riscos não avaliados."
      }
     },
     "autoctone": {
@@ -47015,19 +47156,31 @@
      }
     },
     "toxicidade": {
-     "estado": "provisorio",
-     "data_revisao": "2026-12-18",
+     "estado": "parcial",
+     "data_revisao": "2026-12-23",
      "alcance": {
-      "verificado": [],
-      "por_rever": [
+      "verificado": [
        "texto"
+      ],
+      "por_rever": [
+       "identificacao"
       ]
      },
-     "fontes": [],
-     "nota": "Campo sem avaliação documentada de toxicidade. Um valor nulo NÃO significa que a planta seja inofensiva. Verificar órgão vegetal, ingestão/contacto e risco para crianças e animais antes de qualquer uso.",
+     "fontes": [
+      {
+       "titulo": "Beets — ASPCA Toxic and Non-Toxic Plants",
+       "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/beets",
+       "seccao": "Non-Toxicity; Clinical Signs; Scientific Name",
+       "consultado": "2026-12-23",
+       "sustenta": [
+        "texto"
+       ]
+      }
+     ],
+     "nota": "ASPCA classifica Beta vulgaris como não tóxica para cães, gatos e cavalos; alcance exclusivamente veterinário para os animais indicados. Não equivale a segurança universal para pessoas, gado ou todas as condições de ingestão. A ASPCA refere ácido oxálico nas folhas maduras.",
      "adaptacao_local": {
       "estado": "provisoria",
-      "nota": "Sem validação documental e observação datada na parcela de Santa Maria de Sardoura."
+      "nota": "Avaliação limitada aos animais especificados pela ASPCA. Não extrapolar para cabras, ovelhas, pessoas ou riscos não avaliados."
      }
     },
     "autoctone": {
@@ -48543,19 +48696,31 @@
      }
     },
     "toxicidade": {
-     "estado": "provisorio",
-     "data_revisao": "2026-12-18",
+     "estado": "parcial",
+     "data_revisao": "2026-12-23",
      "alcance": {
-      "verificado": [],
-      "por_rever": [
+      "verificado": [
        "texto"
+      ],
+      "por_rever": [
+       "identificacao"
       ]
      },
-     "fontes": [],
-     "nota": "Campo sem avaliação documentada de toxicidade. Um valor nulo NÃO significa que a planta seja inofensiva. Verificar órgão vegetal, ingestão/contacto e risco para crianças e animais antes de qualquer uso.",
+     "fontes": [
+      {
+       "titulo": "Sweet Potato Vine — ASPCA Toxic and Non-Toxic Plants",
+       "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/sweet-potato-vine",
+       "seccao": "Non-Toxicity; Scientific Name",
+       "consultado": "2026-12-23",
+       "sustenta": [
+        "texto"
+       ]
+      }
+     ],
+     "nota": "ASPCA classifica Ipomoea batatas como não tóxica para cães, gatos e cavalos; alcance exclusivamente veterinário para os animais indicados. Não equivale a segurança universal para pessoas, gado ou todas as condições de ingestão.",
      "adaptacao_local": {
       "estado": "provisoria",
-      "nota": "Sem validação documental e observação datada na parcela de Santa Maria de Sardoura."
+      "nota": "Avaliação limitada aos animais especificados pela ASPCA. Não extrapolar para cabras, ovelhas, pessoas ou riscos não avaliados."
      }
     },
     "autoctone": {
@@ -49251,19 +49416,31 @@
      }
     },
     "toxicidade": {
-     "estado": "provisorio",
-     "data_revisao": "2026-12-18",
+     "estado": "parcial",
+     "data_revisao": "2026-12-23",
      "alcance": {
-      "verificado": [],
-      "por_rever": [
+      "verificado": [
        "texto"
+      ],
+      "por_rever": [
+       "identificacao"
       ]
      },
-     "fontes": [],
-     "nota": "Campo sem avaliação documentada de toxicidade. Um valor nulo NÃO significa que a planta seja inofensiva. Verificar órgão vegetal, ingestão/contacto e risco para crianças e animais antes de qualquer uso.",
+     "fontes": [
+      {
+       "titulo": "Beets — ASPCA Toxic and Non-Toxic Plants",
+       "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/beets",
+       "seccao": "Non-Toxicity; Clinical Signs; Scientific Name",
+       "consultado": "2026-12-23",
+       "sustenta": [
+        "texto"
+       ]
+      }
+     ],
+     "nota": "ASPCA classifica Beta vulgaris como não tóxica para cães, gatos e cavalos; alcance exclusivamente veterinário para os animais indicados. Não equivale a segurança universal para pessoas, gado ou todas as condições de ingestão. A ASPCA refere ácido oxálico nas folhas maduras.",
      "adaptacao_local": {
       "estado": "provisoria",
-      "nota": "Sem validação documental e observação datada na parcela de Santa Maria de Sardoura."
+      "nota": "Avaliação limitada aos animais especificados pela ASPCA. Não extrapolar para cabras, ovelhas, pessoas ou riscos não avaliados."
      }
     },
     "autoctone": {
@@ -50235,19 +50412,31 @@
      }
     },
     "toxicidade": {
-     "estado": "provisorio",
-     "data_revisao": "2026-12-18",
+     "estado": "parcial",
+     "data_revisao": "2026-12-23",
      "alcance": {
-      "verificado": [],
-      "por_rever": [
+      "verificado": [
        "texto"
+      ],
+      "por_rever": [
+       "identificacao"
       ]
      },
-     "fontes": [],
-     "nota": "Campo sem avaliação documentada de toxicidade. Um valor nulo NÃO significa que a planta seja inofensiva. Verificar órgão vegetal, ingestão/contacto e risco para crianças e animais antes de qualquer uso.",
+     "fontes": [
+      {
+       "titulo": "Carrot Flower — ASPCA Toxic and Non-Toxic Plants",
+       "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/carrot-flower",
+       "seccao": "Non-Toxicity; Clinical Signs; Scientific Name",
+       "consultado": "2026-12-23",
+       "sustenta": [
+        "texto"
+       ]
+      }
+     ],
+     "nota": "ASPCA classifica Daucus carota var. sativa como não tóxica para cães, gatos e cavalos; alcance exclusivamente veterinário para os animais indicados. Não equivale a segurança universal para pessoas, gado ou todas as condições de ingestão. A ASPCA adverte que psoralenos podem irritar a pele por contacto.",
      "adaptacao_local": {
       "estado": "provisoria",
-      "nota": "Sem validação documental e observação datada na parcela de Santa Maria de Sardoura."
+      "nota": "Avaliação limitada aos animais especificados pela ASPCA. Não extrapolar para cabras, ovelhas, pessoas ou riscos não avaliados."
      }
     },
     "autoctone": {
@@ -55289,19 +55478,31 @@
      }
     },
     "toxicidade": {
-     "estado": "provisorio",
-     "data_revisao": "2026-12-18",
+     "estado": "parcial",
+     "data_revisao": "2026-12-23",
      "alcance": {
-      "verificado": [],
-      "por_rever": [
+      "verificado": [
        "texto"
+      ],
+      "por_rever": [
+       "identificacao"
       ]
      },
-     "fontes": [],
-     "nota": "Campo sem avaliação documentada de toxicidade. Um valor nulo NÃO significa que a planta seja inofensiva. Verificar órgão vegetal, ingestão/contacto e risco para crianças e animais antes de qualquer uso.",
+     "fontes": [
+      {
+       "titulo": "Honeydew Melon — ASPCA Toxic and Non-Toxic Plants",
+       "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/honeydew-melon",
+       "seccao": "Non-Toxicity; Scientific Name",
+       "consultado": "2026-12-23",
+       "sustenta": [
+        "texto"
+       ]
+      }
+     ],
+     "nota": "ASPCA classifica Cucumis melo como não tóxica para cães, gatos e cavalos; alcance exclusivamente veterinário para os animais indicados. Não equivale a segurança universal para pessoas, gado ou todas as condições de ingestão.",
      "adaptacao_local": {
       "estado": "provisoria",
-      "nota": "Sem validação documental e observação datada na parcela de Santa Maria de Sardoura."
+      "nota": "Avaliação limitada aos animais especificados pela ASPCA. Não extrapolar para cabras, ovelhas, pessoas ou riscos não avaliados."
      }
     },
     "autoctone": {
@@ -56166,19 +56367,31 @@
      }
     },
     "toxicidade": {
-     "estado": "provisorio",
-     "data_revisao": "2026-12-18",
+     "estado": "parcial",
+     "data_revisao": "2026-12-23",
      "alcance": {
-      "verificado": [],
-      "por_rever": [
+      "verificado": [
        "texto"
+      ],
+      "por_rever": [
+       "identificacao"
       ]
      },
-     "fontes": [],
-     "nota": "Campo sem avaliação documentada de toxicidade. Um valor nulo NÃO significa que a planta seja inofensiva. Verificar órgão vegetal, ingestão/contacto e risco para crianças e animais antes de qualquer uso.",
+     "fontes": [
+      {
+       "titulo": "Cucumber — ASPCA Toxic and Non-Toxic Plants",
+       "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/cucumber",
+       "seccao": "Non-Toxicity; Scientific Name",
+       "consultado": "2026-12-23",
+       "sustenta": [
+        "texto"
+       ]
+      }
+     ],
+     "nota": "ASPCA classifica Cucumis sativus como não tóxica para cães, gatos e cavalos; alcance exclusivamente veterinário para os animais indicados. Não equivale a segurança universal para pessoas, gado ou todas as condições de ingestão.",
      "adaptacao_local": {
       "estado": "provisoria",
-      "nota": "Sem validação documental e observação datada na parcela de Santa Maria de Sardoura."
+      "nota": "Avaliação limitada aos animais especificados pela ASPCA. Não extrapolar para cabras, ovelhas, pessoas ou riscos não avaliados."
      }
     },
     "autoctone": {
@@ -62429,7 +62642,7 @@
   {
    "tipo_lua": "a",
    "autoctone": true,
-   "toxicidade": "Não deixe bovinos ou cavalos consumir grandes quantidades de bolotas ou folhas jovens: os taninos dos carvalhos podem causar intoxicação. Mantenha forragem suficiente.",
+   "toxicidade": "Não deixe bovinos ou ovelhas consumir muitas bolotas ou folhas jovens: podem intoxicar-se. Também há casos em cavalos e cães; cabras são relativamente resistentes. Evite falta de pasto.",
    "categoria": "florestal",
    "id": "carvalho_cerquinho",
    "nome": "Carvalho-cerquinho",
@@ -62773,14 +62986,14 @@
       {
        "titulo": "Oak Toxicosis in Animals — Merck Veterinary Manual",
        "url": "https://www.merckvetmanual.com/toxicology/oak-toxicosis/oak-toxicosis-in-animals?autoredirectid=47098&mredirectid=928&ruleredirectid=477",
-       "seccao": "Etiology and Pathogenesis; exposição a Quercus spp. — folhas jovens e bolotas",
+       "seccao": "Etiology and Pathogenesis — susceptibility of cattle, sheep, horses and goats; oak leaves and acorns",
        "consultado": "2026-12-23",
        "sustenta": [
         "texto"
        ]
       }
      ],
-     "nota": "O risco indicado está documentado para a espécie ou para Quercus spp., mas a espécie, a dose e a exposição local continuam por confirmar.",
+     "nota": "Para Carvalho-cerquinho (Quercus faginea), a Merck descreve intoxicação por Quercus spp. associada ao consumo elevado de folhas jovens e bolotas. Bovinos e ovelhas são os mais afetados; cabras relativamente resistentes, mas não imunes. Falta evidência local da dose e da exposição.",
      "adaptacao_local": {
       "estado": "provisoria",
       "nota": "Evitar acesso de animais; confirmar espécie, quantidade ingerida e situação em Sardoura."
@@ -62852,7 +63065,7 @@
   {
    "tipo_lua": "a",
    "autoctone": true,
-   "toxicidade": "Não deixe bovinos ou cavalos consumir grandes quantidades de bolotas ou folhas jovens: os taninos dos carvalhos podem causar intoxicação. Mantenha forragem suficiente.",
+   "toxicidade": "Não deixe bovinos ou ovelhas consumir muitas bolotas ou folhas jovens: podem intoxicar-se. Também há casos em cavalos e cães; cabras são relativamente resistentes. Evite falta de pasto.",
    "categoria": "florestal",
    "id": "azinheira",
    "nome": "Azinheira",
@@ -63213,14 +63426,14 @@
       {
        "titulo": "Oak Toxicosis in Animals — Merck Veterinary Manual",
        "url": "https://www.merckvetmanual.com/toxicology/oak-toxicosis/oak-toxicosis-in-animals?autoredirectid=47098&mredirectid=928&ruleredirectid=477",
-       "seccao": "Etiology and Pathogenesis; exposição a Quercus spp. — folhas jovens e bolotas",
+       "seccao": "Etiology and Pathogenesis — susceptibility of cattle, sheep, horses and goats; oak leaves and acorns",
        "consultado": "2026-12-23",
        "sustenta": [
         "texto"
        ]
       }
      ],
-     "nota": "O risco indicado está documentado para a espécie ou para Quercus spp., mas a espécie, a dose e a exposição local continuam por confirmar.",
+     "nota": "Para Azinheira (Quercus rotundifolia), a Merck descreve intoxicação por Quercus spp. associada ao consumo elevado de folhas jovens e bolotas. Bovinos e ovelhas são os mais afetados; cabras relativamente resistentes, mas não imunes. Falta evidência local da dose e da exposição.",
      "adaptacao_local": {
       "estado": "provisoria",
       "nota": "Evitar acesso de animais; confirmar espécie, quantidade ingerida e situação em Sardoura."
