@@ -56,7 +56,7 @@
       7,
       8
      ],
-     "tipo": "Em árvores estabelecidas, pode em tempo seco durante o verão, preferencialmente após a colheita"
+     "tipo": "Em árvores estabelecidas, faça a poda em tempo seco durante o verão, preferencialmente após a colheita"
     }
    ],
    "colheita": [
@@ -590,7 +590,7 @@
       2,
       12
      ],
-     "tipo": "Em repouso e com tempo seco, retire ramos doentes ou dispensáveis à forma da árvore; desinfete ferramentas. Se houver doença do chumbo, prefira o verão. Em fevereiro confirme que ainda está em repouso"
+     "tipo": "Em repouso e com tempo seco, retire ramos doentes ou dispensáveis segundo a idade e a forma da árvore; desinfete ferramentas. Se houver doença do chumbo, prefira o verão. Em fevereiro confirme que ainda está em repouso"
     }
    ],
    "colheita": [
@@ -1163,7 +1163,7 @@
       12,
       1
      ],
-     "tipo": "Pode apenas se necessário, depois da queda das folhas e ainda em repouso, de preferência no fim do outono ou início do inverno. Retire ramos cruzados ou danificados, sem grandes cortes; evite a subida da seiva"
+     "tipo": "Faça a poda apenas se necessário, depois da queda das folhas e ainda em repouso, de preferência no fim do outono ou início do inverno. Retire ramos cruzados ou danificados, sem grandes cortes; evite a subida da seiva"
     }
    ],
    "colheita": [
@@ -2902,7 +2902,7 @@
       7,
       8
      ],
-     "tipo": "Poda em verde depois da colheita (menos risco de cancro)"
+     "tipo": "Depois da colheita, faça poda com folhas, no verão (menos risco de cancro)"
     }
    ],
    "colheita": [
@@ -5167,7 +5167,7 @@
       7,
       8
      ],
-     "tipo": "Poda em verde depois da colheita"
+     "tipo": "Depois da colheita, faça poda com folhas, no verão"
     }
    ],
    "colheita": [
@@ -5202,9 +5202,9 @@
      "7": "Colha damascos com cor desenvolvida e ligeiramente macios; rode-os com cuidado. Não parta nem coma o miolo do caroço."
     },
     "podas": {
-     "6": "Depois de colher, num período seco, retire ramos doentes ou cruzados até madeira sã e abra ligeiramente a copa. Não pode no inverno: aumenta o risco de cancro.",
-     "7": "Depois de colher, num período seco, retire ramos doentes ou cruzados até madeira sã e abra ligeiramente a copa. Não pode no inverno: aumenta o risco de cancro.",
-     "8": "Depois de colher, num período seco, retire ramos doentes ou cruzados até madeira sã e abra ligeiramente a copa. Não pode no inverno: aumenta o risco de cancro."
+     "6": "Depois de colher, num período seco, retire ramos doentes ou cruzados até madeira sã e abra ligeiramente a copa. Não faça a poda no inverno: aumenta o risco de cancro.",
+     "7": "Depois de colher, num período seco, retire ramos doentes ou cruzados até madeira sã e abra ligeiramente a copa. Não faça a poda no inverno: aumenta o risco de cancro.",
+     "8": "Depois de colher, num período seco, retire ramos doentes ou cruzados até madeira sã e abra ligeiramente a copa. Não faça a poda no inverno: aumenta o risco de cancro."
     }
    },
    "metodo_recomendado": [
@@ -5723,9 +5723,9 @@
    },
    "adubacao": "Ajuste ao vigor e à análise do solo. Evite doses fortes de azoto de ação rápida, que podem agravar a queda de frutos.",
    "rega": "Regue regularmente em períodos secos, de preferência junto ao solo. Evite encharcamento e molhar frequentemente a copa.",
-   "floracao": "Floresce nos rebentos do ano, várias semanas após o abrolhamento. A data depende da cultivar e da primavera.",
+   "floracao": "Floresce nos rebentos do ano, várias semanas após a abertura dos gomos. A data depende da cultivar e da primavera.",
    "solo": "Prefere solo profundo, fértil e bem drenado.",
-   "resistencia_geada": "A floração tardia, após o abrolhamento, reduz a exposição das flores a geadas de início da primavera, mas não elimina o risco: rebentos jovens e árvores recém-plantadas podem sofrer com geadas tardias. Plante em local abrigado dos ventos frios.",
+   "resistencia_geada": "A floração tardia, após a abertura dos gomos, reduz a exposição das flores a geadas de início da primavera, mas não elimina o risco: rebentos jovens e árvores recém-plantadas podem sofrer com geadas tardias. Plante em local abrigado dos ventos frios.",
    "exposicao": "Sol pleno; evite baixadas onde se acumule ar frio.",
    "autoctone": null,
    "toxicidade": null,
@@ -5738,7 +5738,7 @@
     "plantar": {
      "1": "Evite desfazer o torrão e não plante com o solo encharcado.",
      "2": "Evite desfazer o torrão ao plantar.",
-     "3": "Plante antes do abrolhamento e evite desfazer o torrão.",
+     "3": "Plante antes da abertura dos gomos e evite desfazer o torrão.",
      "12": "Evite desfazer o torrão e escolha solo bem drenado."
     },
     "alp": {},
@@ -6206,7 +6206,7 @@
       4,
       5
      ],
-     "tipo": "Não pode por rotina. Se necessário, retire alguns ramos para manter a forma; depois do inverno espere pela primavera para limpar danos do frio. Evite aparar como sebe se quer frutos"
+     "tipo": "Não faça a poda por rotina. Se necessário, retire alguns ramos para manter a forma; depois do inverno espere pela primavera para limpar danos do frio. Evite aparar como sebe se quer frutos"
     }
    ],
    "colheita": [
@@ -6735,7 +6735,7 @@
       3,
       4
      ],
-     "tipo": "Depois das geadas fortes, retire ramos mortos ou mal colocados; renove aos poucos. Se dá figos lampos, preserve pontas do ano anterior. Ajuste aos figos lampos ou vindimos pretendidos"
+     "tipo": "Depois das geadas fortes, retire ramos mortos ou mal colocados; renove aos poucos. Se dá figos lampos (da primeira colheita), preserve pontas do ano anterior. Ajuste aos figos da primeira ou segunda colheita pretendidos"
     }
    ],
    "colheita": [
@@ -6763,9 +6763,9 @@
      "3": "Pode iniciar a alporquia quando a planta retomar o crescimento e passar o risco de geadas fortes."
     },
     "plantar": {
-     "1": "Procure terminar a plantação cerca de um mês antes do abrolhamento previsto na parcela.",
-     "11": "Procure terminar a plantação cerca de um mês antes do abrolhamento previsto na parcela.",
-     "12": "Procure terminar a plantação cerca de um mês antes do abrolhamento previsto na parcela."
+     "1": "Procure terminar a plantação cerca de um mês antes da abertura dos gomos previsto na parcela.",
+     "11": "Procure terminar a plantação cerca de um mês antes da abertura dos gomos previsto na parcela.",
+     "12": "Procure terminar a plantação cerca de um mês antes da abertura dos gomos previsto na parcela."
     },
     "colheita": {
      "8": "Colha quando o figo estiver muito macio, pendente e se soltar facilmente. Manuseie com cuidado e consuma ou refrigere depressa: estraga-se rapidamente.",
@@ -7270,7 +7270,7 @@
       1,
       2
      ],
-     "tipo": "Na árvore adulta de copa livre, pode em repouso, após cair a folha e antes de abrir gomos. Retire ramos mortos ou cruzados; preserve madeira e pontas produtivas. Evite encurtar tudo ou podar forte"
+     "tipo": "Na árvore adulta de copa livre, faça a poda em repouso, após cair a folha e antes de abrir gomos. Retire ramos mortos ou cruzados, abra a copa; preserve madeira e pontas produtivas. Evite encurtar tudo ou podar forte"
     },
     {
      "meses": [
@@ -7304,10 +7304,10 @@
    "toxicidade": "Não mastigue nem triture sementes de maçã. Retire o caroço central ao preparar alimentos para crianças.",
    "notas": {
     "podas": {
-     "1": "Na árvore adulta de copa livre, pode em repouso, após cair a folha e antes de abrir gomos. Retire ramos mortos ou cruzados; preserve madeira e pontas produtivas. Evite encurtar tudo ou podar forte.",
-     "2": "Na árvore adulta de copa livre, pode em repouso, após cair a folha e antes de abrir gomos. Retire ramos mortos ou cruzados; preserve madeira e pontas produtivas. Evite encurtar tudo ou podar forte.",
+     "1": "Na árvore adulta de copa livre, faça a poda em repouso, após cair a folha e antes de abrir gomos. Retire ramos mortos ou cruzados, abra a copa; preserve madeira e pontas produtivas. Evite encurtar tudo ou podar forte.",
+     "2": "Na árvore adulta de copa livre, faça a poda em repouso, após cair a folha e antes de abrir gomos. Retire ramos mortos ou cruzados, abra a copa; preserve madeira e pontas produtivas. Evite encurtar tudo ou podar forte.",
      "11": "Só depois da queda das folhas e ainda em repouso, retire ramos mortos ou cruzados; não corte antes de a árvore parar de crescer.",
-     "12": "Na árvore adulta de copa livre, pode em repouso, após cair a folha e antes de abrir gomos. Retire ramos mortos ou cruzados; preserve madeira e pontas produtivas. Evite encurtar tudo ou podar forte."
+     "12": "Na árvore adulta de copa livre, faça a poda em repouso, após cair a folha e antes de abrir gomos. Retire ramos mortos ou cruzados, abra a copa; preserve madeira e pontas produtivas. Evite encurtar tudo ou podar forte."
     },
     "enx": {
      "2": "Una à inglesa ramo e porta-enxerto jovens, ambos ainda em repouso.",
@@ -9926,7 +9926,7 @@
    "rega": "Regue sobretudo durante a instalação e em secas prolongadas, sem deixar o solo saturado.",
    "floracao": "Flores masculinas em amentilhos e femininas na primavera. A libertação de pólen e a recetividade nem sempre coincidem.",
    "solo": "Solo profundo, fértil e bem drenado, com reserva de humidade.",
-   "resistencia_geada": "As geadas tardias podem danificar rebentos e flores. A época de abrolhamento varia entre cultivares.",
+   "resistencia_geada": "As geadas tardias podem danificar rebentos e flores. A época de abertura dos gomos varia entre cultivares.",
    "exposicao": "Sol pleno.",
    "autoctone": false,
    "toxicidade": null,
@@ -10993,7 +10993,7 @@
       1,
       2
      ],
-     "tipo": "Na árvore adulta de copa livre, pode em repouso, após cair a folha e antes de abrir gomos. Retire ramos mortos ou cruzados; preserve madeira e pontas produtivas. Evite encurtar tudo ou podar forte"
+     "tipo": "Na árvore adulta de copa livre, faça a poda em repouso, após cair a folha e antes de abrir gomos. Retire ramos mortos ou cruzados, abra a copa; preserve madeira e pontas produtivas. Evite encurtar tudo ou podar forte"
     },
     {
      "meses": [
@@ -11027,10 +11027,10 @@
    "toxicidade": "Não mastigue nem triture sementes de pera. Retire o caroço central ao preparar alimentos para crianças.",
    "notas": {
     "podas": {
-     "1": "Na árvore adulta de copa livre, pode em repouso, após cair a folha e antes de abrir gomos. Retire ramos mortos ou cruzados; preserve madeira e pontas produtivas. Evite encurtar tudo ou podar forte.",
-     "2": "Na árvore adulta de copa livre, pode em repouso, após cair a folha e antes de abrir gomos. Retire ramos mortos ou cruzados; preserve madeira e pontas produtivas. Evite encurtar tudo ou podar forte.",
+     "1": "Na árvore adulta de copa livre, faça a poda em repouso, após cair a folha e antes de abrir gomos. Retire ramos mortos ou cruzados, abra a copa; preserve madeira e pontas produtivas. Evite encurtar tudo ou podar forte.",
+     "2": "Na árvore adulta de copa livre, faça a poda em repouso, após cair a folha e antes de abrir gomos. Retire ramos mortos ou cruzados, abra a copa; preserve madeira e pontas produtivas. Evite encurtar tudo ou podar forte.",
      "11": "Só depois da queda das folhas e ainda em repouso, retire ramos mortos ou cruzados; não corte antes de a árvore parar de crescer.",
-     "12": "Na árvore adulta de copa livre, pode em repouso, após cair a folha e antes de abrir gomos. Retire ramos mortos ou cruzados; preserve madeira e pontas produtivas. Evite encurtar tudo ou podar forte."
+     "12": "Na árvore adulta de copa livre, faça a poda em repouso, após cair a folha e antes de abrir gomos. Retire ramos mortos ou cruzados, abra a copa; preserve madeira e pontas produtivas. Evite encurtar tudo ou podar forte."
     },
     "enx": {
      "2": "Faça enxertia de fenda quando os gomos do porta-enxerto começarem a inchar.",
@@ -12068,7 +12068,7 @@
       1,
       2
      ],
-     "tipo": "Na árvore jovem em repouso, escolha ramos principais espaçados. Na adulta, retire ramos partidos ou sobrepostos. Preserve ramos produtivos e, nas pontas, gomos de folha acima dos de flor"
+     "tipo": "Na árvore jovem em repouso, escolha ramos principais espaçados. Na adulta, retire ramos partidos ou sobrepostos para entrar luz. Preserve ramos produtivos e, nas pontas, gomos de folha acima dos de flor"
     }
    ],
    "colheita": [
@@ -12592,7 +12592,7 @@
    "rega": "Mantenha a humidade regular durante o crescimento dos frutos. A irregularidade da rega pode favorecer o rachamento perto da colheita.",
    "floracao": "Floresce do fim da primavera ao verão, variando com a cultivar e as condições.",
    "solo": "Solo profundo e bem drenado.",
-   "resistencia_geada": "O repouso aumenta a tolerância ao frio. Os rebentos e flores são mais vulneráveis às geadas após o abrolhamento.",
+   "resistencia_geada": "O repouso aumenta a tolerância ao frio. Os rebentos e flores são mais vulneráveis às geadas após a abertura dos gomos.",
    "exposicao": "Sol pleno, em local abrigado.",
    "autoctone": false,
    "toxicidade": null,
@@ -14057,7 +14057,7 @@
       1,
       2
      ],
-     "tipo": "Na fêmea em repouso, antes de subir a seiva, substitua ramos que deram fruto por ramos sãos de um ano. No macho, pode após a floração. Em tempo seco, deixe plantas com PSA para o fim; retire lenha doente e desinfete ferramentas"
+     "tipo": "Na fêmea em repouso, antes de subir a seiva, troque ramos que deram fruto por ramos sãos de um ano bem distribuídos. No macho, corte após florir. Em tempo seco, deixe plantas com PSA (doença bacteriana) para o fim; retire ramos doentes e desinfete ferramentas"
     },
     {
      "meses": [
@@ -15068,7 +15068,7 @@
       7,
       8
      ],
-     "tipo": "Depois da colheita: cortar folhas velhas e estolhos que não quer"
+     "tipo": "Depois da colheita: cortar folhas velhas e rebentos rastejantes (estolhos) que não quer"
     }
    ],
    "colheita": [
@@ -15101,7 +15101,7 @@
    "rega": "Regue regularmente no crescimento dos frutos, junto ao solo, evitando molhar a coroa e os frutos.",
    "floracao": "Floração principal na primavera nas variedades de uma colheita. As remontantes podem voltar a florir durante a estação.",
    "solo": "Solo fértil e drenado. Se drenar mal, use camalhões ou recipientes.",
-   "resistencia_geada": "A planta estabelecida tolera frio, mas as flores abertas e os frutos pequenos devem ser protegidos da geada.",
+   "resistencia_geada": "A planta bem enraizada tolera frio, mas as flores abertas e os frutos pequenos devem ser protegidos da geada.",
    "exposicao": "Sol pleno.",
    "autoctone": null,
    "toxicidade": null,
@@ -15536,7 +15536,7 @@
       1,
       2
      ],
-     "tipo": "Em repouso, após cair a folha e antes de abrir gomos, pode sem geada forte e em tempo seco. Ajuste cortes curtos ou longos à variedade, vigor e gomos férteis; não são sempre mais longos que na vinha. Evite cortes grandes; deixe videiras doentes para o fim e desinfete"
+     "tipo": "Em repouso, após cair a folha e antes de abrir gomos, faça a poda sem geada forte e em tempo seco. Ajuste cortes curtos ou longos à variedade, vigor e gomos férteis; não são sempre mais longos que na vinha. Evite cortes grandes; deixe videiras doentes para o fim e desinfete as ferramentas"
     },
     {
      "meses": [
@@ -15563,14 +15563,14 @@
    "rega": "Regue videiras jovens na instalação e durante secas. Em produção, ajuste a rega ao solo e ao objetivo, evitando encharcamento.",
    "floracao": "Normalmente no fim da primavera ou início do verão, de acordo com a casta, a exposição e o ano.",
    "solo": "Solo bem drenado. Evite zonas onde a água permaneça à superfície.",
-   "resistencia_geada": "A cepa em repouso tolera frio, mas os rebentos depois do abrolhamento são vulneráveis a geada.",
+   "resistencia_geada": "A cepa em repouso tolera frio, mas os rebentos depois da abertura dos gomos são vulneráveis a geada.",
    "exposicao": "Sol pleno, em local abrigado.",
    "autoctone": null,
    "toxicidade": "Uvas e passas podem provocar lesão renal grave em cães. Não lhes dê frutos; se os ingerirem, contacte rapidamente o veterinário.",
    "notas": {
     "podas": {
-     "1": "Em repouso, após cair a folha e antes de abrir gomos, pode sem geada forte e em tempo seco. Ajuste cortes curtos ou longos à variedade, vigor e gomos férteis; não são sempre mais longos que na vinha. Evite cortes grandes; deixe videiras doentes para o fim e desinfete.",
-     "2": "Em repouso, após cair a folha e antes de abrir gomos, pode sem geada forte e em tempo seco. Ajuste cortes curtos ou longos à variedade, vigor e gomos férteis; não são sempre mais longos que na vinha. Evite cortes grandes; deixe videiras doentes para o fim e desinfete.",
+     "1": "Em repouso, após cair a folha e antes de abrir gomos, faça a poda sem geada forte e em tempo seco. Ajuste cortes curtos ou longos à variedade, vigor e gomos férteis; não são sempre mais longos que na vinha. Evite cortes grandes; deixe videiras doentes para o fim e desinfete as ferramentas.",
+     "2": "Em repouso, após cair a folha e antes de abrir gomos, faça a poda sem geada forte e em tempo seco. Ajuste cortes curtos ou longos à variedade, vigor e gomos férteis; não são sempre mais longos que na vinha. Evite cortes grandes; deixe videiras doentes para o fim e desinfete as ferramentas.",
      "5": "Se houver frutos a mais, retire alguns cachos conforme vigor e idade; só desbaste bagos dos cachos muito apertados depois de os frutos pegarem. Não imponha o mesmo número a todas as plantas.",
      "6": "Se houver frutos a mais, retire alguns cachos conforme vigor e idade; só desbaste bagos dos cachos muito apertados depois de os frutos pegarem. Não imponha o mesmo número a todas as plantas."
     },
@@ -16110,7 +16110,7 @@
       2,
       3
      ],
-     "tipo": "Em repouso, depois da queda da folha e antes de abrir gomos, ajuste os cortes à casta, vigor e forma da vinha. Evite chuva, geada forte e feridas grandes; deixe cepas doentes para o fim e desinfete ferramentas"
+     "tipo": "Em repouso, depois da queda da folha e antes de abrir gomos, ajuste os cortes à variedade (casta), vigor e forma da vinha. Evite chuva, geada forte e feridas grandes; deixe videiras doentes para o fim e desinfete ferramentas"
     },
     {
      "meses": [
@@ -16138,20 +16138,20 @@
    "rega": "Regue videiras jovens na instalação e durante secas. Em produção, ajuste a rega ao solo e ao objetivo, evitando encharcamento.",
    "floracao": "Normalmente no fim da primavera ou início do verão, de acordo com a casta, a exposição e o ano.",
    "solo": "Solo bem drenado. Evite zonas onde a água permaneça à superfície.",
-   "resistencia_geada": "A cepa em repouso tolera frio, mas os rebentos depois do abrolhamento são vulneráveis a geada.",
+   "resistencia_geada": "A cepa em repouso tolera frio, mas os rebentos depois da abertura dos gomos são vulneráveis a geada.",
    "exposicao": "Sol pleno, em local abrigado.",
    "autoctone": null,
    "toxicidade": "Uvas e passas podem provocar lesão renal grave em cães. Não lhes dê frutos nem restos de vindima; contacte o veterinário se os ingerirem.",
    "notas": {
     "podas": {
-     "1": "Em repouso, depois da queda da folha e antes de abrir gomos, ajuste os cortes à casta, vigor e forma da vinha. Evite chuva, geada forte e feridas grandes; deixe cepas doentes para o fim e desinfete ferramentas.",
-     "2": "Em repouso, depois da queda da folha e antes de abrir gomos, ajuste os cortes à casta, vigor e forma da vinha. Evite chuva, geada forte e feridas grandes; deixe cepas doentes para o fim e desinfete ferramentas.",
-     "3": "Só termine se os gomos ainda não abriram; março pode ser tarde para algumas castas. Em repouso, evite chuva e geadas; ajuste os cortes à casta e ao vigor. Deixe cepas doentes para o fim e desinfete ferramentas.",
+     "1": "Em repouso, depois da queda da folha e antes de abrir gomos, ajuste os cortes à variedade (casta), vigor e forma da vinha. Evite chuva, geada forte e feridas grandes; deixe videiras doentes para o fim e desinfete ferramentas.",
+     "2": "Em repouso, depois da queda da folha e antes de abrir gomos, ajuste os cortes à variedade (casta), vigor e forma da vinha. Evite chuva, geada forte e feridas grandes; deixe videiras doentes para o fim e desinfete ferramentas.",
+     "3": "Só termine se os gomos ainda não abriram; março pode ser tarde para algumas variedades (castas). Em repouso, evite chuva e geadas; ajuste os cortes à variedade e ao vigor. Deixe cepas doentes para o fim e desinfete ferramentas.",
      "4": "Retire do tronco os rebentos novos que não vão servir para renovar a estrutura.",
-     "5": "Retire rebentos inúteis do tronco. Só após começar a floração, corte pontas muito vigorosas; preserve folhas junto dos cachos e ajuste à casta.",
-     "6": "Retire rebentos inúteis do tronco. Só após começar a floração, corte pontas muito vigorosas; preserve folhas junto dos cachos e ajuste à casta.",
-     "7": "Retire rebentos inúteis do tronco. Só após começar a floração, corte pontas muito vigorosas; preserve folhas junto dos cachos e ajuste à casta.",
-     "12": "Em repouso, depois da queda da folha e antes de abrir gomos, ajuste os cortes à casta, vigor e forma da vinha. Evite chuva, geada forte e feridas grandes; deixe cepas doentes para o fim e desinfete ferramentas."
+     "5": "Retire rebentos inúteis do tronco. Só após começar a floração, corte pontas muito vigorosas; preserve folhas junto dos cachos e ajuste à variedade.",
+     "6": "Retire rebentos inúteis do tronco. Só após começar a floração, corte pontas muito vigorosas; preserve folhas junto dos cachos e ajuste à variedade.",
+     "7": "Retire rebentos inúteis do tronco. Só após começar a floração, corte pontas muito vigorosas; preserve folhas junto dos cachos e ajuste à variedade.",
+     "12": "Em repouso, depois da queda da folha e antes de abrir gomos, ajuste os cortes à variedade (casta), vigor e forma da vinha. Evite chuva, geada forte e feridas grandes; deixe videiras doentes para o fim e desinfete ferramentas."
     },
     "enx": {
      "3": "Enxerte um ramo em repouso (garfo) quando os gomos do porta-enxerto estiverem inchados, antes de abrirem.",
@@ -20650,7 +20650,7 @@
    "rega": "Regue em períodos secos durante a instalação, com água suficiente para humedecer a zona das raízes. Depois, ajuste à chuva e à humidade do solo.",
    "floracao": "Cachos brancos no fim da primavera ou início do verão.",
    "solo": "Solo fértil, fresco e bem drenado.",
-   "resistencia_geada": "Tolera frio quando estabelecido; evite exposição a ventos frios intensos.",
+   "resistencia_geada": "Tolera frio depois de bem enraizado; evite exposição a ventos frios intensos.",
    "exposicao": "Sol ou meia-sombra.",
    "legal": "Confirme o táxon e use material de viveiro. O azereiro-dos-Açores (Prunus lusitanica subsp. azorica) está abrangido pelo regime de proteção do Decreto-Lei n.º 140/99. A proteção do habitat pode também condicionar intervenções em populações naturais.",
    "legal_botoes": [
@@ -21138,7 +21138,7 @@
       3,
       4
      ],
-     "tipo": "Em exemplares cultivados de origem legal, pode ligeiramente só se necessário, preservando a forma natural. Evite podar com geada prevista"
+     "tipo": "Em exemplares cultivados de origem legal, faça poda ligeira só se necessário, preservando a forma natural. Evite podar com geada prevista"
     }
    ],
    "plantacao": {
@@ -21644,7 +21644,7 @@
       7,
       8
      ],
-     "tipo": "Em julho e agosto, faça só cortes ligeiros em ramos mortos ou cruzados junto à origem. Evite cortes grandes. Não pode no fim do inverno ou na primavera: a seiva pode sair pelos cortes"
+     "tipo": "Em julho e agosto, faça só cortes ligeiros em ramos mortos ou cruzados junto à origem. Evite cortes grandes. Não faça a poda no fim do inverno ou na primavera: a seiva pode sair pelos cortes"
     }
    ],
    "plantacao": {
@@ -21669,8 +21669,8 @@
    "notas": {
     "alp": {},
     "podas": {
-     "7": "Em julho e agosto, faça só cortes ligeiros em ramos mortos ou cruzados junto à origem. Evite cortes grandes. Não pode no fim do inverno ou na primavera: a seiva pode sair pelos cortes.",
-     "8": "Em julho e agosto, faça só cortes ligeiros em ramos mortos ou cruzados junto à origem. Evite cortes grandes. Não pode no fim do inverno ou na primavera: a seiva pode sair pelos cortes."
+     "7": "Em julho e agosto, faça só cortes ligeiros em ramos mortos ou cruzados junto à origem. Evite cortes grandes. Não faça a poda no fim do inverno ou na primavera: a seiva pode sair pelos cortes.",
+     "8": "Em julho e agosto, faça só cortes ligeiros em ramos mortos ou cruzados junto à origem. Evite cortes grandes. Não faça a poda no fim do inverno ou na primavera: a seiva pode sair pelos cortes."
     }
    },
    "metodo_recomendado": [
@@ -29170,7 +29170,7 @@
       1,
       2
      ],
-     "tipo": "Só se necessário, retire ramos baixos sem ferir o anel inchado da base. Obtenha antes o Manifesto de Abate, Desramação e Circulação de Madeira de Coníferas (ICNF); cumpra as regras do nemátodo e dos restos"
+     "tipo": "Só se necessário, retire ramos baixos sem ferir o anel inchado na base de cada ramo. Obtenha antes o Manifesto de Abate, Desramação e Circulação de Madeira de Coníferas (ICNF); cumpra as regras do nemátodo e dos restos"
     }
    ],
    "plantacao": {
@@ -30097,7 +30097,7 @@
       2,
       3
      ],
-     "tipo": "Em exemplares livres, retire apenas ramos danificados ou que se rocem. Preserve a forma natural e as gemas florais; evite dias de geada"
+     "tipo": "Em exemplares livres, retire apenas ramos danificados ou que se rocem. Preserve a forma natural e as gomos que darão flores; evite dias de geada"
     }
    ],
    "plantacao": {
@@ -35169,7 +35169,7 @@
     "o_que": "em torrão"
    },
    "adubacao": "Em vaso, reforce a alimentação durante o crescimento seguindo o rótulo. No solo, ajuste ao vigor e à fertilidade.",
-   "rega": "Regue durante o estabelecimento. No solo e já estabelecido, apenas em secas longas; vasos precisam de vigilância frequente, mesmo no inverno.",
+   "rega": "Regue durante o estabelecimento. No solo e já bem enraizado, apenas em secas longas; vasos precisam de vigilância frequente, mesmo no inverno.",
    "floracao": "Pequenas flores claras na primavera.",
    "solo": "Solo bem drenado. Evite zonas encharcadas.",
    "resistencia_geada": "Em geral rústica no solo. Resguarde exemplares recém-plantados e vasos em períodos de geada forte.",
@@ -37402,7 +37402,7 @@
       7,
       8
      ],
-     "tipo": "Apare Photinia × fraseri só se necessário, na primavera ou verão, para dar forma. Na sebe, corte pontas jovens com tesoura sem cortar folhas a meio. Evite cortes tardios antes das geadas de outono"
+     "tipo": "Apare Photinia × fraseri só se necessário, na primavera ou verão, para dar forma. Na sebe, corte pontas jovens com tesoura sem cortar folhas a meio. Evite cortes tardios: os rebentos novos sofrem com geadas de outono"
     }
    ],
    "plantacao": {
@@ -37430,7 +37430,7 @@
      "11": "Mantenha o torrão intacto. Evite plantar em terra gelada ou encharcada."
     },
     "podas": {
-     "4": "Apare Photinia × fraseri só se necessário, na primavera ou verão, para dar forma. Na sebe, corte pontas jovens com tesoura sem cortar folhas a meio. Evite cortes tardios antes das geadas de outono."
+     "4": "Apare Photinia × fraseri só se necessário, na primavera ou verão, para dar forma. Na sebe, corte pontas jovens com tesoura sem cortar folhas a meio. Evite cortes tardios: os rebentos novos sofrem com geadas de outono."
     },
     "estacas": {
      "7": "Estacas semi-lenhosas de 10–15 cm, com hormona.",
@@ -39209,7 +39209,7 @@
    "rega": "Regue em períodos secos durante a instalação, com água suficiente para humedecer a zona das raízes. Depois, ajuste à chuva e à humidade do solo.",
    "floracao": "Flores no verão e início do outono.",
    "solo": "Solo fértil, fresco e bem drenado.",
-   "resistencia_geada": "O hibisco-da-Síria é rústico no solo quando estabelecido.",
+   "resistencia_geada": "O hibisco-da-Síria é rústico no solo depois de bem enraizado.",
    "exposicao": "Sol pleno, em local abrigado.",
    "autoctone": null,
    "toxicidade": null,
@@ -40627,7 +40627,7 @@
    "rega": "Regue em períodos secos durante a instalação, com água suficiente para humedecer a zona das raízes. Depois, ajuste à chuva e à humidade do solo.",
    "floracao": "Flores perfumadas no verão, podendo prolongar-se no início do outono.",
    "solo": "Solo fértil, fresco e bem drenado.",
-   "resistencia_geada": "A planta estabelecida tolera algum frio; dê abrigo a plantas jovens e de vaso.",
+   "resistencia_geada": "A planta bem enraizada tolera algum frio; dê abrigo a plantas jovens e de vaso.",
    "exposicao": "Sol pleno, em local abrigado.",
    "autoctone": false,
    "toxicidade": null,
@@ -42388,7 +42388,7 @@
     "o_que": "em torrão"
    },
    "adubacao": "Em vaso, reforce a alimentação durante o crescimento seguindo o rótulo. No solo, ajuste ao vigor e à fertilidade.",
-   "rega": "Regue em tempo seco durante a instalação. Depois de instalado, tolera seca e beneficia de regas profundas ocasionais.",
+   "rega": "Regue em tempo seco durante a instalação. Depois de bem enraizado, tolera seca e beneficia de regas profundas ocasionais.",
    "floracao": "Flores do verão ao início do outono, com calor suficiente.",
    "solo": "Solo fresco e bem drenado.",
    "resistencia_geada": "Escolha um local sem geadas. Proteja os vasos no inverno.",
@@ -42823,7 +42823,7 @@
      "meses": [
       4
      ],
-     "tipo": "Se a floração já terminou, pode aparar a sebe. Adie se houver ninhos ativos"
+     "tipo": "Se a floração já terminou, apare a sebe. Adie se houver ninhos ativos"
     }
    ],
    "plantacao": {
@@ -45836,7 +45836,7 @@
       3,
       4
      ],
-     "tipo": "Só nas tamargueiras de floração de verão, pode na primavera antes do crescimento forte, encurtando ramos do ano anterior sobre uma estrutura sã. Se floresce na primavera ou não sabe qual tem, não faça esta poda"
+     "tipo": "Só nas tamargueiras de floração de verão, faça a poda na primavera antes do crescimento forte, encurtando ramos do ano anterior sobre uma estrutura sã. Se floresce na primavera ou não sabe qual tem, não faça esta poda"
     },
     {
      "meses": [
@@ -46656,7 +46656,7 @@
    "rega": "Regue para manter humidade regular durante a instalação e crescimento das folhas.",
    "floracao": "Em cultivo de folha, colhe-se antes da subida à flor.",
    "solo": "Solo fértil e bem drenado.",
-   "resistencia_geada": "Tolera geadas ligeiras quando estabelecida; proteja mudas de frio forte.",
+   "resistencia_geada": "Tolera geadas ligeiras depois de bem enraizada; proteja mudas de frio forte.",
    "exposicao": "Sol ou meia-sombra leve.",
    "autoctone": null,
    "toxicidade": null,
@@ -46994,7 +46994,7 @@
    "rega": "Regue para manter humidade regular durante a instalação e crescimento das folhas.",
    "floracao": "Colhe-se antes da floração. Deixe florescer apenas se o objetivo for produzir semente.",
    "solo": "Solo fértil e bem drenado.",
-   "resistencia_geada": "Tolera geadas ligeiras quando estabelecida; proteja mudas de frio forte.",
+   "resistencia_geada": "Tolera geadas ligeiras depois de bem enraizada; proteja mudas de frio forte.",
    "exposicao": "Sol em tempo fresco; tolera ligeiro abrigo do sol da tarde no calor.",
    "autoctone": null,
    "toxicidade": null,
@@ -48882,7 +48882,7 @@
    "rega": "Mantenha humidade regular na emergência e durante o crescimento da raiz. Evite alternar seca com regas abundantes.",
    "floracao": "Colhe-se antes da floração. Deixe florescer apenas se o objetivo for produzir semente.",
    "solo": "Solo solto e drenado, com humidade regular.",
-   "resistencia_geada": "Tolera geadas ligeiras quando estabelecida; proteja mudas de frio forte.",
+   "resistencia_geada": "Tolera geadas ligeiras depois de bem enraizada; proteja mudas de frio forte.",
    "exposicao": "Sol pleno.",
    "autoctone": false,
    "toxicidade": null,
@@ -49214,7 +49214,7 @@
    "rega": "Mantenha a humidade até as plantas pegarem. Depois, no solo, regue em seca prolongada.",
    "floracao": "Colha as inflorescências antes de abrirem as flores.",
    "solo": "Solo fértil, firme e bem drenado, que retenha humidade.",
-   "resistencia_geada": "Tolera geadas ligeiras quando estabelecida; proteja mudas de frio forte.",
+   "resistencia_geada": "Tolera geadas ligeiras depois de bem enraizada; proteja mudas de frio forte.",
    "exposicao": "Sol pleno.",
    "autoctone": null,
    "toxicidade": null,
@@ -49541,7 +49541,7 @@
    "rega": "Regue em tempo seco durante o crescimento. Pare quando os bolbos estiverem bem formados. Evite molhar as folhas.",
    "floracao": "Cultivados para bolbo. Hastes florais podem aparecer consoante a cultivar e o frio.",
    "solo": "Solo bem drenado, sem excesso de matéria orgânica fresca.",
-   "resistencia_geada": "Variedades de outono estabelecidas toleram algum frio. Proteja mudas e cultivares mais sensíveis de geadas fortes.",
+   "resistencia_geada": "Variedades de outono já bem enraizadas toleram algum frio. Proteja mudas e cultivares mais sensíveis de geadas fortes.",
    "exposicao": "Sol pleno.",
    "autoctone": null,
    "toxicidade": "A cebola é tóxica para cães e gatos por ingestão. Não lhes dê restos de cebola crua ou cozinhada.",
@@ -49889,10 +49889,10 @@
     12
    ],
    "adubacao": "Evite estrume fresco; ajuste a fertilização à fertilidade do terreno.",
-   "rega": "Mantenha a superfície húmida até germinar. Depois de instalada, regue em profundidade nas secas prolongadas.",
+   "rega": "Mantenha a superfície húmida até germinar. Depois de bem enraizada, regue em profundidade nas secas prolongadas.",
    "floracao": "Colhe-se antes da floração. Deixe florescer apenas se o objetivo for produzir semente.",
    "solo": "Solo profundo, solto e sem pedras ou estrume fresco.",
-   "resistencia_geada": "Tolera geadas ligeiras quando estabelecida; proteja mudas de frio forte.",
+   "resistencia_geada": "Tolera geadas ligeiras depois de bem enraizada; proteja mudas de frio forte.",
    "exposicao": "Sol pleno.",
    "autoctone": null,
    "toxicidade": null,
@@ -50514,7 +50514,7 @@
    "rega": "Regue para manter humidade regular durante a instalação e crescimento das folhas.",
    "floracao": "Colhe-se antes da floração. Deixe florescer apenas se o objetivo for produzir semente.",
    "solo": "Solo fértil, firme e bem drenado, que mantenha humidade.",
-   "resistencia_geada": "A tolerância ao frio varia com a cultivar; as couves de inverno estabelecidas suportam mais que as mudas.",
+   "resistencia_geada": "A tolerância ao frio varia com a variedade; as couves de inverno já bem enraizadas suportam mais que as mudas.",
    "exposicao": "Sol pleno.",
    "autoctone": null,
    "toxicidade": null,
@@ -50866,7 +50866,7 @@
    "rega": "Regue na instalação e regularmente durante a formação das inflorescências.",
    "floracao": "Colha as inflorescências antes de abrirem as flores.",
    "solo": "Solo fértil, firme e bem drenado, que retenha humidade.",
-   "resistencia_geada": "Tolera geadas ligeiras quando estabelecida; proteja mudas de frio forte.",
+   "resistencia_geada": "Tolera geadas ligeiras depois de bem enraizada; proteja mudas de frio forte.",
    "exposicao": "Sol pleno.",
    "autoctone": null,
    "toxicidade": null,
@@ -51226,7 +51226,7 @@
    "rega": "Mantenha a humidade até as plantas pegarem. Depois, no solo, regue em seca prolongada.",
    "floracao": "Colhe-se antes da floração. Deixe florescer apenas se o objetivo for produzir semente.",
    "solo": "Solo fértil, firme e bem drenado, que mantenha humidade.",
-   "resistencia_geada": "A tolerância ao frio varia com a cultivar; as couves de inverno estabelecidas suportam mais que as mudas.",
+   "resistencia_geada": "A tolerância ao frio varia com a variedade; as couves de inverno já bem enraizadas suportam mais que as mudas.",
    "exposicao": "Sol pleno.",
    "autoctone": null,
    "toxicidade": null,
@@ -51592,7 +51592,7 @@
    "rega": "Regue para manter humidade regular durante a instalação e crescimento das folhas.",
    "floracao": "Colhe-se antes da floração. Deixe florescer apenas se o objetivo for produzir semente.",
    "solo": "Solo fértil, firme e bem drenado, que mantenha humidade.",
-   "resistencia_geada": "A tolerância ao frio varia com a cultivar; as couves de inverno estabelecidas suportam mais que as mudas.",
+   "resistencia_geada": "A tolerância ao frio varia com a variedade; as couves de inverno já bem enraizadas suportam mais que as mudas.",
    "exposicao": "Sol pleno.",
    "autoctone": null,
    "toxicidade": null,
@@ -51947,7 +51947,7 @@
    "rega": "Regue para manter humidade regular durante a instalação e crescimento das folhas.",
    "floracao": "Colhe-se antes da floração. Deixe florescer apenas se o objetivo for produzir semente.",
    "solo": "Solo fértil, firme e bem drenado, que mantenha humidade.",
-   "resistencia_geada": "A tolerância ao frio varia com a cultivar; as couves de inverno estabelecidas suportam mais que as mudas.",
+   "resistencia_geada": "A tolerância ao frio varia com a variedade; as couves de inverno já bem enraizadas suportam mais que as mudas.",
    "exposicao": "Sol pleno.",
    "autoctone": null,
    "toxicidade": null,
@@ -53640,7 +53640,7 @@
    "rega": "Regue para manter humidade regular durante a instalação e crescimento das folhas.",
    "floracao": "Colha antes de subir à flor; calor e falta de água favorecem a subida.",
    "solo": "Solo fértil, fresco e bem drenado.",
-   "resistencia_geada": "Tolera geadas ligeiras quando estabelecida; proteja mudas de frio forte.",
+   "resistencia_geada": "Tolera geadas ligeiras depois de bem enraizada; proteja mudas de frio forte.",
    "exposicao": "Sol no tempo fresco ou meia-sombra no calor.",
    "autoctone": false,
    "toxicidade": null,
@@ -53935,7 +53935,7 @@
    "rega": "Regue em estiagem na floração e formação das vagens. Evite encharcar.",
    "floracao": "Floresce durante o crescimento, antes da formação das vagens. A época varia com a sementeira.",
    "solo": "Solo fértil e bem drenado.",
-   "resistencia_geada": "Variedades de outono toleram algum frio quando estabelecidas. Flores e mudas sujeitas a geada forte podem precisar de abrigo.",
+   "resistencia_geada": "Variedades de outono toleram algum frio depois de bem enraizadas. Flores e mudas sujeitas a geada forte podem precisar de abrigo.",
    "exposicao": "Sol pleno.",
    "autoctone": false,
    "toxicidade": "Se tem deficiência de G6PD (favismo), não coma favas: podem provocar destruição grave dos glóbulos vermelhos. Peça orientação médica.",
@@ -55519,7 +55519,7 @@
    "rega": "Mantenha humidade regular na emergência e durante o crescimento da raiz. Evite alternar seca com regas abundantes.",
    "floracao": "Colhe-se antes da floração. Deixe florescer apenas se o objetivo for produzir semente.",
    "solo": "Solo solto, fresco e bem drenado.",
-   "resistencia_geada": "Tolera geadas ligeiras quando estabelecida; proteja mudas de frio forte.",
+   "resistencia_geada": "Tolera geadas ligeiras depois de bem enraizada; proteja mudas de frio forte.",
    "exposicao": "Sol pleno.",
    "autoctone": null,
    "toxicidade": null,
@@ -56865,7 +56865,7 @@
    "rega": "Mantenha humidade regular na emergência e durante o crescimento da raiz. Evite alternar seca com regas abundantes.",
    "floracao": "Colhe-se antes da floração. Deixe florescer apenas se o objetivo for produzir semente.",
    "solo": "Solo solto, fresco e bem drenado.",
-   "resistencia_geada": "Tolera geadas ligeiras quando estabelecida; proteja mudas de frio forte.",
+   "resistencia_geada": "Tolera geadas ligeiras depois de bem enraizada; proteja mudas de frio forte.",
    "exposicao": "Sol pleno.",
    "autoctone": false,
    "toxicidade": null,
@@ -57188,7 +57188,7 @@
       7,
       8
      ],
-     "tipo": "No tomate de crescimento indeterminado conduzido a uma haste, retire rebentos entre folha e caule. Nos determinados/arbustivos não os tire por rotina; remova folhas inferiores só se necessário para arejar e evitar doenças"
+     "tipo": "No tomate de crescimento contínuo (indeterminado) conduzido a uma haste, retire rebentos entre folha e caule. Nos de crescimento limitado (determinados/arbustivos) não os tire por rotina; remova folhas inferiores só se necessário para arejar e evitar doenças"
     }
    ],
    "adubacao": "Em vaso, reforce regularmente com adubo apropriado para hortícolas de fruto conforme o rótulo. No solo, ajuste à fertilidade.",
@@ -57208,10 +57208,10 @@
      "6": "Habitue as mudas ao exterior aos poucos. Transplante só depois de passar o risco de geada, com o solo quente. Escolha mudas com cerca de quatro folhas verdadeiras."
     },
     "podas": {
-     "5": "Só no tomate indeterminado conduzido a uma haste, retire rebentos entre folha e caule. No determinado/arbustivo, conserve-os; tire folhas baixas apenas por sanidade.",
-     "6": "Só no tomate indeterminado conduzido a uma haste, retire rebentos entre folha e caule. No determinado/arbustivo, conserve-os; tire folhas baixas apenas por sanidade.",
-     "7": "Só no tomate indeterminado conduzido a uma haste, retire rebentos entre folha e caule. No determinado/arbustivo, conserve-os; tire folhas baixas apenas por sanidade.",
-     "8": "No indeterminado a uma haste, ponderar desponta para amadurecer frutos, conforme a época; no determinado, evitar desponta de rotina."
+     "5": "Só no tomate de crescimento contínuo (indeterminado) conduzido a uma haste, retire rebentos entre folha e caule. No de crescimento limitado (determinado/arbustivo), conserve-os; tire folhas baixas apenas por sanidade.",
+     "6": "Só no tomate de crescimento contínuo (indeterminado) conduzido a uma haste, retire rebentos entre folha e caule. No de crescimento limitado (determinado/arbustivo), conserve-os; tire folhas baixas apenas por sanidade.",
+     "7": "Só no tomate de crescimento contínuo (indeterminado) conduzido a uma haste, retire rebentos entre folha e caule. No de crescimento limitado (determinado/arbustivo), conserve-os; tire folhas baixas apenas por sanidade.",
+     "8": "No de crescimento contínuo (indeterminado) a uma haste, ponderar desponta para amadurecer frutos, conforme a época; no de crescimento limitado (determinado), evitar desponta de rotina."
     },
     "colheita": {
      "6": "Colha frutos com a cor e maturação da variedade; retire os danificados ou com podridão.",
@@ -59766,7 +59766,7 @@
    "rega": "Mantenha humidade regular nos primeiros anos e em verões secos.",
    "floracao": "Flores verde-amareladas, discretas, no fim da primavera, depois das folhas.",
    "solo": "Solo profundo, fértil e fresco, de ácido a neutro, bem drenado.",
-   "resistencia_geada": "Árvore rústica quando estabelecida. Geadas tardias podem danificar os botões florais.",
+   "resistencia_geada": "Árvore rústica depois de bem enraizada. Geadas tardias podem danificar os botões florais.",
    "exposicao": "Sol ou meia-sombra; árvore grande, precisa de espaço.",
    "revisoes_anteriores": [
     {
@@ -62753,7 +62753,7 @@
       2,
       3
      ],
-     "tipo": "Pode a azinheira apenas com autorização prévia do ICNF, para o objetivo produtivo autorizado. Não faça poda anual por rotina"
+     "tipo": "Só faça a poda da azinheira com autorização prévia do ICNF, para o objetivo produtivo autorizado. Não faça poda anual por rotina"
     }
    ],
    "plantacao": {
@@ -62773,7 +62773,7 @@
    "rega": "Regue só na instalação e nos primeiros verões secos; depois aguenta bem a seca.",
    "floracao": "Amentilhos na primavera.",
    "solo": "Solo bem drenado, mesmo pobre ou pedregoso; não tolera encharcamento.",
-   "resistencia_geada": "Rústica quando estabelecida.",
+   "resistencia_geada": "Rústica depois de bem enraizada.",
    "exposicao": "Sol pleno.",
    "revisoes_anteriores": [
     {
@@ -64171,7 +64171,7 @@
       8,
       9
      ],
-     "tipo": "Em ornamentais, pode apenas se necessário. É tóxico: use luvas e afaste os restos de pessoas e animais. Em exemplares silvestres, confirme primeiro o regime de proteção"
+     "tipo": "Em ornamentais, faça a poda apenas se necessário. É tóxico: use luvas e afaste os restos de pessoas e animais. Em exemplares silvestres, confirme primeiro o regime de proteção"
     }
    ],
    "plantacao": {
@@ -65434,7 +65434,7 @@
       1,
       2
      ],
-     "tipo": "Só se necessário, retire ramos baixos sem ferir o anel inchado da base. Obtenha antes o Manifesto de Abate, Desramação e Circulação de Madeira de Coníferas (ICNF); cumpra as regras do nemátodo e dos restos"
+     "tipo": "Só se necessário, retire ramos baixos sem ferir o anel inchado na base de cada ramo. Obtenha antes o Manifesto de Abate, Desramação e Circulação de Madeira de Coníferas (ICNF); cumpra as regras do nemátodo e dos restos"
     }
    ],
    "plantacao": {
@@ -67528,7 +67528,7 @@
     "o_que": "torrão; adiar se solo encharcado ou gelado; evitar plantação em calor ou seca intensos"
    },
    "adubacao": "Use cobertura orgânica afastada do tronco. Só reforce a adubação se o crescimento ou uma análise indicar necessidade.",
-   "rega": "Regue durante a instalação; depois de estabelecido tolera bem a secura.",
+   "rega": "Regue durante a instalação; depois de bem enraizado tolera bem a secura.",
    "floracao": "Conífera, sem flores vistosas.",
    "solo": "Solo bem drenado; tolera solos pobres e secos.",
    "resistencia_geada": "Rústico no solo.",
@@ -68396,7 +68396,7 @@
     "o_que": "torrão"
    },
    "adubacao": "Não adube por rotina. Se houver necessidade, use formulação de baixo teor de fósforo adequada a proteáceas, conforme o rótulo; evite adubações fortes e estrume.",
-   "rega": "Regue na instalação. Depois de estabelecido tolera secura; o encharcamento mata a planta.",
+   "rega": "Regue na instalação. Depois de bem enraizado tolera secura; o encharcamento mata a planta.",
    "floracao": "Brácteas coloridas do outono à primavera; floração sobretudo no inverno e primavera, variável com o local.",
    "solo": "Solo muito bem drenado. Esta cultivar pode tolerar alguma alcalinidade; não a plante em solo que permaneça encharcado.",
    "resistencia_geada": "Tolera geadas ligeiras; proteja as plantas jovens e as de vaso nas geadas fortes.",
@@ -69199,7 +69199,7 @@
     10
    ],
    "adubacao": "Use cobertura orgânica afastada do tronco. Só reforce a adubação se o crescimento ou uma análise indicar necessidade.",
-   "rega": "Regue em períodos secos durante a instalação e o crescimento dos frutos; tolera alguma secura depois de estabelecido.",
+   "rega": "Regue em períodos secos durante a instalação e o crescimento dos frutos; tolera alguma secura depois de bem enraizado.",
    "floracao": "Pequenas flores violeta do fim da primavera ao verão.",
    "solo": "Pouco exigente; prefere solo bem drenado.",
    "resistencia_geada": "Rústico no solo.",
@@ -69732,13 +69732,13 @@
       5,
       6
      ],
-     "tipo": "Após a floração, pode ligeiramente só se necessário: retire ramos velhos, cruzados ou mal colocados. Evite o inverno, que retira botões de flor; preserve ramos com frutos se quiser colhê-los"
+     "tipo": "Após a floração, faça poda ligeira só se necessário: retire ramos velhos, cruzados ou mal colocados. Evite o inverno, que retira botões de flor; preserve ramos com frutos se quiser colhê-los"
     },
     {
      "meses": [
       7
      ],
-     "tipo": "Só nas plantas em muro ou espaldeira, apare no verão ramos laterais novos demasiado longos, mantendo a estrutura. Julho é orientativo; se pretende frutos, não corte os ramos que os têm"
+     "tipo": "Só nas plantas em muro ou espaldeira (ramos guiados num suporte), apare no verão ramos laterais novos demasiado longos, mantendo a estrutura. Julho é orientativo; se pretende frutos, não corte os ramos que os têm"
     }
    ],
    "plantacao": {
