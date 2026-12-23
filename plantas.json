@@ -490,7 +490,7 @@
        ]
       }
      ],
-     "nota": "Risco verificado em Prunus domestica ou no género identificado: Prunus spp. incluem espécies de pomar e ornamentais; murchidão, esmagamento e geada elevam o potencial de libertar cianeto. A indicação de evitar restos de poda destina-se a impedir ingestão por animais; não implica dose segura estabelecida.",
+     "nota": "Evidência ao nível do género Prunus spp.; verificar alcance específico de Prunus domestica. Prunus spp. incluem espécies de pomar e ornamentais; murchidão, esmagamento e geada elevam o potencial de libertar cianeto. A indicação de evitar restos de poda destina-se a impedir ingestão por animais; não implica dose segura estabelecida.",
      "adaptacao_local": {
       "estado": "provisoria",
       "nota": "Confirmar a identificação da planta e a exposição real em Sardoura."
@@ -620,7 +620,11 @@
    "resistencia_geada": "Flores e frutos recém-formados são sensíveis às geadas tardias. Evite fundos onde se acumule ar frio.",
    "exposicao": "Sol pleno.",
    "autoctone": false,
-   "toxicidade": "Não coma amêndoas amargas: podem libertar cianeto. Afaste de cabras, ovelhas, bovinos e cavalos ramos cortados e folhas murchas.",
+   "toxicidade": [
+    "Não coma amêndoas amargas nem as use cruas: podem libertar cianeto. Afaste de cabras, ovelhas, bovinos e cavalos ramos cortados e folhas murchas.",
+    "Reposta prudência quanto às amêndoas amargas cruas; não afirmada segurança de preparação doméstica.",
+    "merck"
+   ],
    "notas": {
     "podas": {},
     "plantar": {
@@ -1056,9 +1060,18 @@
        "sustenta": [
         "texto"
        ]
+      },
+      {
+       "titulo": "Cyanide Poisoning in Animals — Merck Veterinary Manual",
+       "url": "https://www.merckvetmanual.com/toxicology/cyanide-poisoning/cyanide-poisoning-in-animals",
+       "seccao": "Plants in Etiology of Cyanide Poisoning — table; Plant cyanogenesis in response to environmental stressors",
+       "consultado": "2026-12-23",
+       "sustenta": [
+        "texto"
+       ]
       }
      ],
-     "nota": "Risco verificado em Prunus dulcis ou no género identificado: Prunus spp. incluem espécies de pomar e ornamentais; murchidão, esmagamento e geada elevam o potencial de libertar cianeto. A indicação de evitar restos de poda destina-se a impedir ingestão por animais; não implica dose segura estabelecida.",
+     "nota": "Confirmação ao nível de género Prunus spp.. Reposta prudência quanto às amêndoas amargas cruas; não afirmada segurança de preparação doméstica. Limites: não se determinou uma dose segura nem se extrapolou a outras espécies.",
      "adaptacao_local": {
       "estado": "provisoria",
       "nota": "Sem validação documental e observação datada na parcela de Santa Maria de Sardoura."
@@ -3372,7 +3385,7 @@
        ]
       }
      ],
-     "nota": "Risco verificado em Prunus avium ou no género identificado: Prunus spp. incluem espécies de pomar e ornamentais; murchidão, esmagamento e geada elevam o potencial de libertar cianeto. A indicação de evitar restos de poda destina-se a impedir ingestão por animais; não implica dose segura estabelecida.",
+     "nota": "Evidência ao nível do género Prunus spp.; verificar alcance específico de Prunus avium. Prunus spp. incluem espécies de pomar e ornamentais; murchidão, esmagamento e geada elevam o potencial de libertar cianeto. A indicação de evitar restos de poda destina-se a impedir ingestão por animais; não implica dose segura estabelecida.",
      "adaptacao_local": {
       "estado": "provisoria",
       "nota": "Confirmar a identificação da planta e a exposição real em Sardoura."
@@ -4506,7 +4519,7 @@
        ]
       }
      ],
-     "nota": "Risco verificado em Citrus × limon ou no género identificado: ASPCA: Citrus limon, folhas/cascas tóxicas para cães, gatos e cavalos; aviso fotocutâneo da fonte original conservado. A indicação de evitar restos de poda destina-se a impedir ingestão por animais; não implica dose segura estabelecida.",
+     "nota": "Evidência documental aplicada a Citrus × limon; não estender a espécies diferentes. ASPCA: Citrus limon, folhas/cascas tóxicas para cães, gatos e cavalos; aviso fotocutâneo da fonte original conservado. A indicação de evitar restos de poda destina-se a impedir ingestão por animais; não implica dose segura estabelecida.",
      "adaptacao_local": {
       "estado": "provisoria",
       "nota": "O aviso refere um risco toxicológico geral, não um calendário fenológico de Sardoura."
@@ -5226,7 +5239,11 @@
    "resistencia_geada": "Flores e frutos recém-formados são sensíveis às geadas tardias. Evite fundos onde se acumule ar frio.",
    "exposicao": "Sol pleno, em local abrigado.",
    "autoctone": null,
-   "toxicidade": "Não coma o interior do caroço do damasco; a polpa madura é comestível. Não dê ramos cortados ou folhas murchas a cabras, ovelhas, bovinos ou cavalos.",
+   "toxicidade": [
+    "Não coma o interior do caroço do damasco: pode libertar cianeto; a polpa madura é comestível. Afaste ramos cortados e folhas murchas de cabras, ovelhas, bovinos e cavalos.",
+    "Reposto motivo cianeto; mantida diferença polpa/caroço e animais.",
+    "merck"
+   ],
    "notas": {
     "enx": {
      "2": "Em viveiro protegido, faça à inglesa com lingueta (cortes oblíquos encaixados) num porta-enxerto jovem ainda em repouso.",
@@ -5630,9 +5647,18 @@
        "sustenta": [
         "texto"
        ]
+      },
+      {
+       "titulo": "Cyanide Poisoning in Animals — Merck Veterinary Manual",
+       "url": "https://www.merckvetmanual.com/toxicology/cyanide-poisoning/cyanide-poisoning-in-animals",
+       "seccao": "Plants in Etiology of Cyanide Poisoning — table; Plant cyanogenesis in response to environmental stressors",
+       "consultado": "2026-12-23",
+       "sustenta": [
+        "texto"
+       ]
       }
      ],
-     "nota": "Risco verificado em Prunus armeniaca ou no género identificado: Prunus spp. incluem espécies de pomar e ornamentais; murchidão, esmagamento e geada elevam o potencial de libertar cianeto. A indicação de evitar restos de poda destina-se a impedir ingestão por animais; não implica dose segura estabelecida.",
+     "nota": "Confirmação ao nível de género Prunus spp.. Reposto motivo cianeto; mantida diferença polpa/caroço e animais. Limites: não se determinou uma dose segura nem se extrapolou a outras espécies.",
      "adaptacao_local": {
       "estado": "provisoria",
       "nota": "O aviso refere um risco toxicológico geral, não um calendário fenológico de Sardoura."
@@ -8924,7 +8950,11 @@
    "resistencia_geada": "Flores e frutos recém-formados são sensíveis às geadas tardias. Evite fundos onde se acumule ar frio.",
    "exposicao": "Sol pleno, em local abrigado.",
    "autoctone": null,
-   "toxicidade": "Não coma o interior do caroço; retire-o antes de triturar o fruto. Afaste ramos cortados e folhas murchas de cabras, ovelhas, bovinos e cavalos.",
+   "toxicidade": [
+    "Não coma o interior do caroço: pode libertar cianeto. Retire o caroço antes de triturar o fruto. Afaste ramos cortados e folhas murchas de cabras, ovelhas, bovinos e cavalos.",
+    "Reposto cianeto; mantida remoção antes de triturar.",
+    "merck"
+   ],
    "metodo_recomendado": [
     "enxertia"
    ],
@@ -9296,9 +9326,18 @@
        "sustenta": [
         "texto"
        ]
+      },
+      {
+       "titulo": "Cyanide Poisoning in Animals — Merck Veterinary Manual",
+       "url": "https://www.merckvetmanual.com/toxicology/cyanide-poisoning/cyanide-poisoning-in-animals",
+       "seccao": "Plants in Etiology of Cyanide Poisoning — table; Plant cyanogenesis in response to environmental stressors",
+       "consultado": "2026-12-23",
+       "sustenta": [
+        "texto"
+       ]
       }
      ],
-     "nota": "Risco verificado em Prunus persica var. nucipersica ou no género identificado: Prunus spp. incluem espécies de pomar e ornamentais; murchidão, esmagamento e geada elevam o potencial de libertar cianeto. A indicação de evitar restos de poda destina-se a impedir ingestão por animais; não implica dose segura estabelecida.",
+     "nota": "Confirmação ao nível de género Prunus spp.. Reposto cianeto; mantida remoção antes de triturar. Limites: não se determinou uma dose segura nem se extrapolou a outras espécies.",
      "adaptacao_local": {
       "estado": "provisoria",
       "nota": "Confirmar a identificação da planta e a exposição real em Sardoura."
@@ -11652,7 +11691,11 @@
    "resistencia_geada": "Flores e frutos recém-formados são sensíveis às geadas tardias. Evite fundos onde se acumule ar frio.",
    "exposicao": "Sol pleno, em local abrigado.",
    "autoctone": null,
-   "toxicidade": "Não coma o interior do caroço; retire-o antes de triturar o fruto. Afaste ramos cortados e folhas murchas de cabras, ovelhas, bovinos e cavalos.",
+   "toxicidade": [
+    "Não coma o interior do caroço: pode libertar cianeto. Retire o caroço antes de triturar o fruto. Afaste ramos cortados e folhas murchas de cabras, ovelhas, bovinos e cavalos.",
+    "Reposto cianeto; mantida remoção antes de triturar.",
+    "merck"
+   ],
    "notas": {
     "podas": {},
     "enx": {
@@ -12034,9 +12077,18 @@
        "sustenta": [
         "texto"
        ]
+      },
+      {
+       "titulo": "Cyanide Poisoning in Animals — Merck Veterinary Manual",
+       "url": "https://www.merckvetmanual.com/toxicology/cyanide-poisoning/cyanide-poisoning-in-animals",
+       "seccao": "Plants in Etiology of Cyanide Poisoning — table; Plant cyanogenesis in response to environmental stressors",
+       "consultado": "2026-12-23",
+       "sustenta": [
+        "texto"
+       ]
       }
      ],
-     "nota": "Risco verificado em Prunus persica ou no género identificado: Prunus spp. incluem espécies de pomar e ornamentais; murchidão, esmagamento e geada elevam o potencial de libertar cianeto. A indicação de evitar restos de poda destina-se a impedir ingestão por animais; não implica dose segura estabelecida.",
+     "nota": "Confirmação ao nível de género Prunus spp.. Reposto cianeto; mantida remoção antes de triturar. Limites: não se determinou uma dose segura nem se extrapolou a outras espécies.",
      "adaptacao_local": {
       "estado": "provisoria",
       "nota": "Confirmar a identificação da planta e a exposição real em Sardoura."
@@ -20750,7 +20802,11 @@
    "folha": "persistente",
    "tipo_lua": "a",
    "autoctone": true,
-   "toxicidade": "Não coma folhas nem sementes, nem use as folhas na cozinha. Retire os ramos podados do alcance de cabras, ovelhas, bovinos e cavalos, sobretudo se murcharem.",
+   "toxicidade": [
+    "Não coma folhas nem sementes, nem use as folhas na cozinha: podem libertar cianeto. Afaste ramos podados e folhas murchas de cabras, ovelhas, bovinos e cavalos.",
+    "Reposto cianeto; mantida proibição culinária e proteção do gado.",
+    "merck"
+   ],
    "propagacao": {
     "estacas": {
      "dificuldade": 2,
@@ -20925,9 +20981,18 @@
        "sustenta": [
         "texto"
        ]
+      },
+      {
+       "titulo": "Cyanide Poisoning in Animals — Merck Veterinary Manual",
+       "url": "https://www.merckvetmanual.com/toxicology/cyanide-poisoning/cyanide-poisoning-in-animals",
+       "seccao": "Plants in Etiology of Cyanide Poisoning — table; Plant cyanogenesis in response to environmental stressors",
+       "consultado": "2026-12-23",
+       "sustenta": [
+        "texto"
+       ]
       }
      ],
-     "nota": "Risco verificado em Prunus lusitanica ou no género identificado: Prunus spp. incluem espécies de pomar e ornamentais; murchidão, esmagamento e geada elevam o potencial de libertar cianeto. A indicação de evitar restos de poda destina-se a impedir ingestão por animais; não implica dose segura estabelecida."
+     "nota": "Confirmação ao nível de género Prunus spp.. Reposto cianeto; mantida proibição culinária e proteção do gado. Limites: não se determinou uma dose segura nem se extrapolou a outras espécies."
     },
     "resistencia_geada": {
      "estado": "confirmado",
@@ -24098,7 +24163,7 @@
        ]
       }
      ],
-     "nota": "Risco verificado em Prunus avium (silvestre) ou no género identificado: Prunus spp. incluem espécies de pomar e ornamentais; murchidão, esmagamento e geada elevam o potencial de libertar cianeto. A indicação de evitar restos de poda destina-se a impedir ingestão por animais; não implica dose segura estabelecida.",
+     "nota": "Evidência ao nível do género Prunus spp.; verificar alcance específico de Prunus avium (silvestre). Prunus spp. incluem espécies de pomar e ornamentais; murchidão, esmagamento e geada elevam o potencial de libertar cianeto. A indicação de evitar restos de poda destina-se a impedir ingestão por animais; não implica dose segura estabelecida.",
      "adaptacao_local": {
       "estado": "provisoria",
       "nota": "Confirmar a identificação da planta e a exposição real em Sardoura."
@@ -24646,7 +24711,7 @@
        ]
       }
      ],
-     "nota": "Risco verificado em Prunus serrulata ou no género identificado: Prunus spp. incluem espécies de pomar e ornamentais; murchidão, esmagamento e geada elevam o potencial de libertar cianeto. A indicação de evitar restos de poda destina-se a impedir ingestão por animais; não implica dose segura estabelecida.",
+     "nota": "Evidência ao nível do género Prunus spp.; verificar alcance específico de Prunus serrulata. Prunus spp. incluem espécies de pomar e ornamentais; murchidão, esmagamento e geada elevam o potencial de libertar cianeto. A indicação de evitar restos de poda destina-se a impedir ingestão por animais; não implica dose segura estabelecida.",
      "adaptacao_local": {
       "estado": "provisoria",
       "nota": "Evitar acesso de animais; confirmar espécie, quantidade ingerida e situação em Sardoura."
@@ -34194,7 +34259,7 @@
        ]
       }
      ],
-     "nota": "Risco verificado em Rhododendron spp. ou no género identificado: Rhododendron spp. contêm grayanotoxinas; risco confirmado em animais de pastoreio e companhia. A indicação de evitar restos de poda destina-se a impedir ingestão por animais; não implica dose segura estabelecida."
+     "nota": "Evidência documental aplicada a Rhododendron spp.; não estender a espécies diferentes. Rhododendron spp. contêm grayanotoxinas; risco confirmado em animais de pastoreio e companhia. A indicação de evitar restos de poda destina-se a impedir ingestão por animais; não implica dose segura estabelecida."
     },
     "exposicao": {
      "estado": "confirmado",
@@ -35395,7 +35460,11 @@
    "categoria": "ornamental",
    "folha": "persistente",
    "tipo_lua": "a",
-   "toxicidade": "Não ingira a planta; a seiva pode irritar a pele. Use luvas e afaste os restos de poda dos animais: o buxo pode intoxicar o gado.",
+   "toxicidade": [
+    "Não ingira a planta: é tóxica para cães, gatos e cavalos; a seiva pode irritar a pele. Use luvas e afaste os restos de poda dos animais de pastoreio.",
+    "Fonte específica NC State substitui referência genérica CSU para sustentar toxicidade; preservadas luvas e seiva.",
+    "box"
+   ],
    "propagacao": {
     "estacas": {
      "dificuldade": 1,
@@ -35529,9 +35598,18 @@
        "sustenta": [
         "texto"
        ]
+      },
+      {
+       "titulo": "Buxus sempervirens — NC State Extension Plant Toolbox",
+       "url": "https://plants.ces.ncsu.edu/plants/buxus-sempervirens/",
+       "seccao": "Poison / Toxicity; Problem for Dogs, Cats and Horses",
+       "consultado": "2026-12-23",
+       "sustenta": [
+        "texto"
+       ]
       }
      ],
-     "nota": "Risco verificado em Buxus sempervirens ou no género identificado: Buxus sempervirens listado como risco em paisagismo pecuário e alerta sobre restos de poda. A indicação de evitar restos de poda destina-se a impedir ingestão por animais; não implica dose segura estabelecida."
+     "nota": "Confirmação ao nível da espécie Buxus sempervirens. Fonte específica NC State substitui referência genérica CSU para sustentar toxicidade; preservadas luvas e seiva. Limites: não se determinou uma dose segura nem se extrapolou a outras espécies."
     },
     "resistencia_geada": {
      "estado": "confirmado",
@@ -39926,7 +40004,11 @@
    "categoria": "ornamental",
    "folha": "caduca",
    "tipo_lua": "a",
-   "toxicidade": "Não ingira folhas nem flores. Use luvas se a planta irritar a pele. Afaste os restos de poda dos animais; a ingestão pode ser nociva.",
+   "toxicidade": [
+    "Não ingira folhas nem flores: são tóxicas para cães, gatos e cavalos. A planta pode causar alergia na pele; use luvas. Afaste os restos de poda de animais.",
+    "Repostos cães, gatos, alergia cutânea e proteção dos restos; fonte veterinária ao nível do género/específica de outra hortênsia.",
+    "hydmac"
+   ],
    "propagacao": {
     "estacas": {
      "dificuldade": 1,
@@ -40217,9 +40299,18 @@
        "sustenta": [
         "texto"
        ]
+      },
+      {
+       "titulo": "Hydrangea macrophylla — RHS",
+       "url": "https://www.rhs.org.uk/plants/40792/hydrangea-macrophylla-h/details",
+       "seccao": "Toxicity / Potentially harmful",
+       "consultado": "2026-12-23",
+       "sustenta": [
+        "texto"
+       ]
       }
      ],
-     "nota": "Risco verificado em Hydrangea macrophylla ou no género identificado: Hydrangea spp. inclui compostos cianogénicos; consumo não deve ser incentivado. A indicação de evitar restos de poda destina-se a impedir ingestão por animais; não implica dose segura estabelecida."
+     "nota": "Confirmação ao nível de género Hydrangea spp.. Repostos cães, gatos, alergia cutânea e proteção dos restos; fonte veterinária ao nível do género/específica de outra hortênsia. Limites: não se determinou uma dose segura nem se extrapolou a outras espécies."
     },
     "exposicao": {
      "estado": "confirmado",
@@ -40440,7 +40531,11 @@
    "categoria": "ornamental",
    "folha": "caduca",
    "tipo_lua": "a",
-   "toxicidade": "Não ingira folhas nem flores. Use luvas se a planta irritar a pele. Afaste os restos de poda dos animais; a ingestão pode ser nociva.",
+   "toxicidade": [
+    "Não ingira folhas nem flores: são tóxicas para cães, gatos e cavalos. A planta pode causar alergia na pele; use luvas. Afaste os restos de poda de animais.",
+    "Repostos cães, gatos e risco cutâneo pré-existente; NC State confirma risco por ingestão para a espécie.",
+    "hydqu"
+   ],
    "propagacao": {
     "estacas": {
      "dificuldade": 1,
@@ -40648,9 +40743,18 @@
        "sustenta": [
         "texto"
        ]
+      },
+      {
+       "titulo": "Hydrangea quercifolia — NC State Extension Plant Toolbox",
+       "url": "https://plants.ces.ncsu.edu/plants/hydrangea-quercifolia/",
+       "seccao": "Poison / Problem for Cats, Dogs and Horses",
+       "consultado": "2026-12-23",
+       "sustenta": [
+        "texto"
+       ]
       }
      ],
-     "nota": "Risco verificado em Hydrangea quercifolia ou no género identificado: Hydrangea spp. inclui compostos cianogénicos; consumo não deve ser incentivado. A indicação de evitar restos de poda destina-se a impedir ingestão por animais; não implica dose segura estabelecida."
+     "nota": "Confirmação ao nível da espécie Hydrangea quercifolia. Repostos cães, gatos e risco cutâneo pré-existente; NC State confirma risco por ingestão para a espécie. Limites: não se determinou uma dose segura nem se extrapolou a outras espécies."
     },
     "exposicao": {
      "estado": "confirmado",
@@ -42679,7 +42783,11 @@
    "tipo_lua": "a",
    "exposicao": "Sol pleno, ao abrigo.",
    "autoctone": true,
-   "toxicidade": "Toda a planta é muito tóxica, mesmo seca. Use luvas, não queime os ramos e não deixe folhas ou restos de poda ao alcance de animais.",
+   "toxicidade": [
+    "Toda a planta é muito tóxica por ingestão, mesmo seca. Use luvas, não queime os ramos e não deixe folhas ou restos de poda ao alcance dos animais.",
+    "Reposto por ingestão; preservados luvas, não queime, animais e material seco.",
+    null
+   ],
    "propagacao": {
     "estacas": {
      "dificuldade": 1,
@@ -42892,7 +43000,7 @@
        ]
       }
      ],
-     "nota": "Risco verificado em Nerium oleander ou no género identificado: Nerium oleander é tóxico para animais e mantém toxicidade na planta seca. A indicação de evitar restos de poda destina-se a impedir ingestão por animais; não implica dose segura estabelecida."
+     "nota": "Confirmação ao nível de género Nerium spp.. Reposto por ingestão; preservados luvas, não queime, animais e material seco. Limites: não se determinou uma dose segura nem se extrapolou a outras espécies."
     },
     "exposicao": {
      "estado": "confirmado",
@@ -43129,7 +43237,11 @@
    "categoria": "ornamental",
    "folha": "persistente",
    "tipo_lua": "a",
-   "toxicidade": "Não coma folhas nem sementes, nem as use na cozinha. Afaste ramos podados e folhas murchas de cabras, ovelhas, bovinos e cavalos.",
+   "toxicidade": [
+    "Não coma folhas nem sementes nem as use na cozinha: podem libertar cianeto. Afaste ramos cortados e folhas murchas de cabras, ovelhas, bovinos e cavalos.",
+    "Reposto cianeto; mantida proibição culinária e restos de poda.",
+    "merck"
+   ],
    "propagacao": {
     "estacas": {
      "dificuldade": 1,
@@ -43269,9 +43381,18 @@
        "sustenta": [
         "texto"
        ]
+      },
+      {
+       "titulo": "Cyanide Poisoning in Animals — Merck Veterinary Manual",
+       "url": "https://www.merckvetmanual.com/toxicology/cyanide-poisoning/cyanide-poisoning-in-animals",
+       "seccao": "Plants in Etiology of Cyanide Poisoning — table; Plant cyanogenesis in response to environmental stressors",
+       "consultado": "2026-12-23",
+       "sustenta": [
+        "texto"
+       ]
       }
      ],
-     "nota": "Risco verificado em Prunus laurocerasus ou no género identificado: Prunus spp. incluem espécies de pomar e ornamentais; murchidão, esmagamento e geada elevam o potencial de libertar cianeto. A indicação de evitar restos de poda destina-se a impedir ingestão por animais; não implica dose segura estabelecida."
+     "nota": "Confirmação ao nível de género Prunus spp.. Reposto cianeto; mantida proibição culinária e restos de poda. Limites: não se determinou uma dose segura nem se extrapolou a outras espécies."
     },
     "resistencia_geada": {
      "estado": "confirmado",
@@ -47718,7 +47839,11 @@
    "resistencia_geada": "Variedades de outono podem passar o inverno no solo drenado. Proteja rebentos de geadas fortes.",
    "exposicao": "Sol pleno.",
    "autoctone": null,
-   "toxicidade": "O alho pode irritar a pele. Não o dê a cães ou gatos; grandes quantidades também podem provocar anemia em animais de criação, sobretudo bovinos.",
+   "toxicidade": [
+    "O alho pode irritar a pele e é tóxico para cães e gatos. Grandes quantidades podem provocar anemia em animais de criação, sobretudo bovinos e porcos; evite dá-lo ao gado.",
+    "Reposto tóxico para cães/gatos; privilegiada suscetibilidade bovina e suína, sem chamar seguras a outras espécies.",
+    "allium"
+   ],
    "notas": {
     "plantar": {
      "1": "Use dentes sãos em solo bem drenado. No fim do inverno escolha alho de plantação de primavera.",
@@ -47954,9 +48079,18 @@
        "sustenta": [
         "texto"
        ]
+      },
+      {
+       "titulo": "Plants Poisonous to Animals — Merck Veterinary Manual",
+       "url": "https://www.merckvetmanual.com/special-pet-topics/poisoning/plants-poisonous-to-animals?media=full",
+       "seccao": "Allium susceptibility: cattle, pigs, horses, dogs, sheep and goats",
+       "consultado": "2026-12-23",
+       "sustenta": [
+        "texto"
+       ]
       }
      ],
-     "nota": "Risco verificado em Allium sativum ou no género identificado: Allium inclui cebola, alho e alho-francês; a anemia hemolítica também foi descrita em animais de produção. A indicação de evitar restos de poda destina-se a impedir ingestão por animais; não implica dose segura estabelecida.",
+     "nota": "Confirmação ao nível de género Allium spp.. Reposto tóxico para cães/gatos; privilegiada suscetibilidade bovina e suína, sem chamar seguras a outras espécies. Limites: não se determinou uma dose segura nem se extrapolou a outras espécies.",
      "adaptacao_local": {
       "estado": "provisoria",
       "nota": "O aviso refere um risco toxicológico geral, não um calendário fenológico de Sardoura."
@@ -48024,7 +48158,11 @@
    "resistencia_geada": "As variedades de inverno toleram mais frio do que as de verão.",
    "exposicao": "Sol pleno.",
    "autoctone": null,
-   "toxicidade": "Não dê alho-francês a cães ou gatos, cru ou cozinhado. Evite fornecê-lo em grandes quantidades a animais de criação: pode provocar anemia.",
+   "toxicidade": [
+    "Não dê alho-francês a cães ou gatos, cru ou cozinhado. Evite fornecê-lo em grandes quantidades ao gado, sobretudo bovinos e porcos: pode causar anemia.",
+    "Mantidos cães/gatos, ingestão crua/cozinhada, anemia e consumo excessivo.",
+    "allium"
+   ],
    "revisao": {
     "sementeira": {
      "estado": "parcial",
@@ -48302,9 +48440,18 @@
        "sustenta": [
         "texto"
        ]
+      },
+      {
+       "titulo": "Plants Poisonous to Animals — Merck Veterinary Manual",
+       "url": "https://www.merckvetmanual.com/special-pet-topics/poisoning/plants-poisonous-to-animals?media=full",
+       "seccao": "Allium susceptibility: cattle, pigs, horses, dogs, sheep and goats",
+       "consultado": "2026-12-23",
+       "sustenta": [
+        "texto"
+       ]
       }
      ],
-     "nota": "Risco verificado em Allium ampeloprasum var. porrum ou no género identificado: Allium inclui cebola, alho e alho-francês; a anemia hemolítica também foi descrita em animais de produção. A indicação de evitar restos de poda destina-se a impedir ingestão por animais; não implica dose segura estabelecida.",
+     "nota": "Confirmação ao nível de género Allium spp.. Mantidos cães/gatos, ingestão crua/cozinhada, anemia e consumo excessivo. Limites: não se determinou uma dose segura nem se extrapolou a outras espécies.",
      "adaptacao_local": {
       "estado": "provisoria",
       "nota": "Sem validação documental e observação datada na parcela de Santa Maria de Sardoura."
@@ -49676,7 +49823,7 @@
    "resistencia_geada": "Depois de as plantas estarem bem enraizadas, toleram geadas ligeiras; proteja as mudas do frio forte.",
    "exposicao": "Sol pleno.",
    "autoctone": null,
-   "toxicidade": "Não alimente bovinos ou ovelhas quase só com folhas e restos desta cultura: grandes quantidades de crucíferas podem provocar problemas de saúde. Dê alimentação variada.",
+   "toxicidade": "Não alimente bovinos ou ovelhas quase só com couves: grandes quantidades durante muito tempo podem provocar anemia. Dê alimentação variada.",
    "notas": {
     "plantar": {
      "2": "Proteja as primeiras sementeiras do frio. Semeie por etapas.",
@@ -49949,9 +50096,27 @@
        "sustenta": [
         "texto"
        ]
+      },
+      {
+       "titulo": "Feeding lambs on Rape and Kale — NADIS",
+       "url": "https://www.nadis.org.uk/disease-a-z/sheep/feeding-lambs-on-rape-and-kale/",
+       "seccao": "Feeding lambs on Rape and Kale — plant toxins and excess feed",
+       "consultado": "2026-12-23",
+       "sustenta": [
+        "texto"
+       ]
+      },
+      {
+       "titulo": "Haemopoietic system — University of Pretoria Anipedia",
+       "url": "https://anipedia.up.ac.za/resources/haemopoietic-system/1264.html",
+       "seccao": "Brassica spp.; cabbage poisoning in cattle and sheep",
+       "consultado": "2026-12-23",
+       "sustenta": [
+        "texto"
+       ]
       }
      ],
-     "nota": "Risco verificado em Brassica oleracea var. italica ou no género identificado: Consumo excessivo de Brassica associado a perturbações em bovinos; ressalva ao nível do grupo de crucíferas. A indicação de evitar restos de poda destina-se a impedir ingestão por animais; não implica dose segura estabelecida.",
+     "nota": "Confirmação ao nível de género Brassica spp.. Especificado risco de anemia por consumo excessivo e prolongado; bovinos e ovelhas sustentados por estudos de Brassica e orientação veterinária. Limites: não se determinou uma dose segura nem se extrapolou a outras espécies.",
      "adaptacao_local": {
       "estado": "provisoria",
       "nota": "Confirmar a exposição real dos animais na parcela; não extrapolar a outras espécies."
@@ -50015,7 +50180,11 @@
    "resistencia_geada": "Variedades de outono já bem enraizadas toleram algum frio. Proteja mudas e variedades mais sensíveis de geadas fortes.",
    "exposicao": "Sol pleno.",
    "autoctone": null,
-   "toxicidade": "Não dê cebola crua nem cozinhada a cães ou gatos. Não forneça grandes quantidades a bovinos ou outros animais de criação: pode provocar anemia.",
+   "toxicidade": [
+    "Não dê cebola crua nem cozinhada a cães ou gatos. Grandes quantidades podem provocar anemia no gado, sobretudo bovinos e porcos; evite fornecê-la.",
+    "Mantidas cebola crua/cozinhada e anemia; explicitada maior suscetibilidade dos bovinos e porcos.",
+    "allium"
+   ],
    "notas": {
     "plantar": {
      "1": "Para passar o inverno, escolha uma variedade de outono.",
@@ -50311,9 +50480,18 @@
        "sustenta": [
         "texto"
        ]
+      },
+      {
+       "titulo": "Plants Poisonous to Animals — Merck Veterinary Manual",
+       "url": "https://www.merckvetmanual.com/special-pet-topics/poisoning/plants-poisonous-to-animals?media=full",
+       "seccao": "Allium susceptibility: cattle, pigs, horses, dogs, sheep and goats",
+       "consultado": "2026-12-23",
+       "sustenta": [
+        "texto"
+       ]
       }
      ],
-     "nota": "Risco verificado em Allium cepa ou no género identificado: Allium inclui cebola, alho e alho-francês; a anemia hemolítica também foi descrita em animais de produção. A indicação de evitar restos de poda destina-se a impedir ingestão por animais; não implica dose segura estabelecida.",
+     "nota": "Confirmação ao nível de género Allium spp.. Mantidas cebola crua/cozinhada e anemia; explicitada maior suscetibilidade dos bovinos e porcos. Limites: não se determinou uma dose segura nem se extrapolou a outras espécies.",
      "adaptacao_local": {
       "estado": "provisoria",
       "nota": "O aviso refere um risco toxicológico geral, não um calendário fenológico de Sardoura."
@@ -51009,7 +51187,7 @@
    "resistencia_geada": "A tolerância ao frio varia com a variedade; as couves de inverno já bem enraizadas suportam mais que as mudas.",
    "exposicao": "Sol pleno.",
    "autoctone": null,
-   "toxicidade": "Não alimente bovinos ou ovelhas quase só com folhas e restos desta cultura: grandes quantidades de crucíferas podem provocar problemas de saúde. Dê alimentação variada.",
+   "toxicidade": "Não alimente bovinos ou ovelhas quase só com couves: grandes quantidades durante muito tempo podem provocar anemia. Dê alimentação variada.",
    "notas": {
     "plantar": {
      "3": "Escolha uma variedade própria da época. Semeie um pouco de cada vez, em várias datas.",
@@ -51302,9 +51480,27 @@
        "sustenta": [
         "texto"
        ]
+      },
+      {
+       "titulo": "Feeding lambs on Rape and Kale — NADIS",
+       "url": "https://www.nadis.org.uk/disease-a-z/sheep/feeding-lambs-on-rape-and-kale/",
+       "seccao": "Feeding lambs on Rape and Kale — plant toxins and excess feed",
+       "consultado": "2026-12-23",
+       "sustenta": [
+        "texto"
+       ]
+      },
+      {
+       "titulo": "Haemopoietic system — University of Pretoria Anipedia",
+       "url": "https://anipedia.up.ac.za/resources/haemopoietic-system/1264.html",
+       "seccao": "Brassica spp.; cabbage poisoning in cattle and sheep",
+       "consultado": "2026-12-23",
+       "sustenta": [
+        "texto"
+       ]
       }
      ],
-     "nota": "Risco verificado em Brassica oleracea var. capitata ou no género identificado: Consumo excessivo de Brassica associado a perturbações em bovinos; ressalva ao nível do grupo de crucíferas. A indicação de evitar restos de poda destina-se a impedir ingestão por animais; não implica dose segura estabelecida.",
+     "nota": "Confirmação ao nível de género Brassica spp.. Especificado risco de anemia por consumo excessivo e prolongado; bovinos e ovelhas sustentados por estudos de Brassica e orientação veterinária. Limites: não se determinou uma dose segura nem se extrapolou a outras espécies.",
      "adaptacao_local": {
       "estado": "provisoria",
       "nota": "Confirmar a exposição real dos animais na parcela; não extrapolar a outras espécies."
@@ -51373,7 +51569,7 @@
    "resistencia_geada": "Depois de as plantas estarem bem enraizadas, toleram geadas ligeiras; proteja as mudas do frio forte.",
    "exposicao": "Sol pleno.",
    "autoctone": null,
-   "toxicidade": "Não alimente bovinos ou ovelhas quase só com folhas e restos desta cultura: grandes quantidades de crucíferas podem provocar problemas de saúde. Dê alimentação variada.",
+   "toxicidade": "Não alimente bovinos ou ovelhas quase só com couves: grandes quantidades durante muito tempo podem provocar anemia. Dê alimentação variada.",
    "revisao": {
     "sementeira": {
      "estado": "parcial",
@@ -51642,9 +51838,27 @@
        "sustenta": [
         "texto"
        ]
+      },
+      {
+       "titulo": "Feeding lambs on Rape and Kale — NADIS",
+       "url": "https://www.nadis.org.uk/disease-a-z/sheep/feeding-lambs-on-rape-and-kale/",
+       "seccao": "Feeding lambs on Rape and Kale — plant toxins and excess feed",
+       "consultado": "2026-12-23",
+       "sustenta": [
+        "texto"
+       ]
+      },
+      {
+       "titulo": "Haemopoietic system — University of Pretoria Anipedia",
+       "url": "https://anipedia.up.ac.za/resources/haemopoietic-system/1264.html",
+       "seccao": "Brassica spp.; cabbage poisoning in cattle and sheep",
+       "consultado": "2026-12-23",
+       "sustenta": [
+        "texto"
+       ]
       }
      ],
-     "nota": "Risco verificado em Brassica oleracea var. botrytis ou no género identificado: Consumo excessivo de Brassica associado a perturbações em bovinos; ressalva ao nível do grupo de crucíferas. A indicação de evitar restos de poda destina-se a impedir ingestão por animais; não implica dose segura estabelecida.",
+     "nota": "Confirmação ao nível de género Brassica spp.. Especificado risco de anemia por consumo excessivo e prolongado; bovinos e ovelhas sustentados por estudos de Brassica e orientação veterinária. Limites: não se determinou uma dose segura nem se extrapolou a outras espécies.",
      "adaptacao_local": {
       "estado": "provisoria",
       "nota": "Confirmar a exposição real dos animais na parcela; não extrapolar a outras espécies."
@@ -51745,7 +51959,7 @@
    "resistencia_geada": "A tolerância ao frio varia com a variedade; as couves de inverno já bem enraizadas suportam mais que as mudas.",
    "exposicao": "Sol pleno.",
    "autoctone": null,
-   "toxicidade": "Não alimente bovinos ou ovelhas quase só com folhas e restos desta cultura: grandes quantidades de crucíferas podem provocar problemas de saúde. Dê alimentação variada.",
+   "toxicidade": "Não alimente bovinos ou ovelhas quase só com couves: grandes quantidades durante muito tempo podem provocar anemia. Dê alimentação variada.",
    "notas": {
     "plantar": {
      "2": "Proteja as primeiras sementeiras do frio.",
@@ -52051,9 +52265,27 @@
        "sustenta": [
         "texto"
        ]
+      },
+      {
+       "titulo": "Feeding lambs on Rape and Kale — NADIS",
+       "url": "https://www.nadis.org.uk/disease-a-z/sheep/feeding-lambs-on-rape-and-kale/",
+       "seccao": "Feeding lambs on Rape and Kale — plant toxins and excess feed",
+       "consultado": "2026-12-23",
+       "sustenta": [
+        "texto"
+       ]
+      },
+      {
+       "titulo": "Haemopoietic system — University of Pretoria Anipedia",
+       "url": "https://anipedia.up.ac.za/resources/haemopoietic-system/1264.html",
+       "seccao": "Brassica spp.; cabbage poisoning in cattle and sheep",
+       "consultado": "2026-12-23",
+       "sustenta": [
+        "texto"
+       ]
       }
      ],
-     "nota": "Risco verificado em Brassica oleracea var. acephala ou no género identificado: Consumo excessivo de Brassica associado a perturbações em bovinos; ressalva ao nível do grupo de crucíferas. A indicação de evitar restos de poda destina-se a impedir ingestão por animais; não implica dose segura estabelecida.",
+     "nota": "Confirmação ao nível de género Brassica spp.. Especificado risco de anemia por consumo excessivo e prolongado; bovinos e ovelhas sustentados por estudos de Brassica e orientação veterinária. Limites: não se determinou uma dose segura nem se extrapolou a outras espécies.",
      "adaptacao_local": {
       "estado": "provisoria",
       "nota": "Confirmar a exposição real dos animais na parcela; não extrapolar a outras espécies."
@@ -52123,7 +52355,7 @@
    "resistencia_geada": "A tolerância ao frio varia com a variedade; as couves de inverno já bem enraizadas suportam mais que as mudas.",
    "exposicao": "Sol pleno.",
    "autoctone": null,
-   "toxicidade": "Não alimente bovinos ou ovelhas quase só com folhas e restos desta cultura: grandes quantidades de crucíferas podem provocar problemas de saúde. Dê alimentação variada.",
+   "toxicidade": "Não alimente bovinos ou ovelhas quase só com couves: grandes quantidades durante muito tempo podem provocar anemia. Dê alimentação variada.",
    "notas": {
     "plantar": {
      "3": "Escolha uma variedade própria da época. Semeie um pouco de cada vez, em várias datas.",
@@ -52414,9 +52646,27 @@
        "sustenta": [
         "texto"
        ]
+      },
+      {
+       "titulo": "Feeding lambs on Rape and Kale — NADIS",
+       "url": "https://www.nadis.org.uk/disease-a-z/sheep/feeding-lambs-on-rape-and-kale/",
+       "seccao": "Feeding lambs on Rape and Kale — plant toxins and excess feed",
+       "consultado": "2026-12-23",
+       "sustenta": [
+        "texto"
+       ]
+      },
+      {
+       "titulo": "Haemopoietic system — University of Pretoria Anipedia",
+       "url": "https://anipedia.up.ac.za/resources/haemopoietic-system/1264.html",
+       "seccao": "Brassica spp.; cabbage poisoning in cattle and sheep",
+       "consultado": "2026-12-23",
+       "sustenta": [
+        "texto"
+       ]
       }
      ],
-     "nota": "Risco verificado em Brassica oleracea var. sabauda ou no género identificado: Consumo excessivo de Brassica associado a perturbações em bovinos; ressalva ao nível do grupo de crucíferas. A indicação de evitar restos de poda destina-se a impedir ingestão por animais; não implica dose segura estabelecida.",
+     "nota": "Confirmação ao nível de género Brassica spp.. Especificado risco de anemia por consumo excessivo e prolongado; bovinos e ovelhas sustentados por estudos de Brassica e orientação veterinária. Limites: não se determinou uma dose segura nem se extrapolou a outras espécies.",
      "adaptacao_local": {
       "estado": "provisoria",
       "nota": "Confirmar a exposição real dos animais na parcela; não extrapolar a outras espécies."
@@ -52490,7 +52740,7 @@
    "resistencia_geada": "A tolerância ao frio varia com a variedade; as couves de inverno já bem enraizadas suportam mais que as mudas.",
    "exposicao": "Sol pleno.",
    "autoctone": null,
-   "toxicidade": "Não alimente bovinos ou ovelhas quase só com folhas e restos desta cultura: grandes quantidades de crucíferas podem provocar problemas de saúde. Dê alimentação variada.",
+   "toxicidade": "Não alimente bovinos ou ovelhas quase só com couves: grandes quantidades durante muito tempo podem provocar anemia. Dê alimentação variada.",
    "notas": {
     "plantar": {
      "2": "Proteja as primeiras sementeiras do frio.",
@@ -52792,9 +53042,27 @@
        "sustenta": [
         "texto"
        ]
+      },
+      {
+       "titulo": "Feeding lambs on Rape and Kale — NADIS",
+       "url": "https://www.nadis.org.uk/disease-a-z/sheep/feeding-lambs-on-rape-and-kale/",
+       "seccao": "Feeding lambs on Rape and Kale — plant toxins and excess feed",
+       "consultado": "2026-12-23",
+       "sustenta": [
+        "texto"
+       ]
+      },
+      {
+       "titulo": "Haemopoietic system — University of Pretoria Anipedia",
+       "url": "https://anipedia.up.ac.za/resources/haemopoietic-system/1264.html",
+       "seccao": "Brassica spp.; cabbage poisoning in cattle and sheep",
+       "consultado": "2026-12-23",
+       "sustenta": [
+        "texto"
+       ]
       }
      ],
-     "nota": "Risco verificado em Brassica oleracea var. costata ou no género identificado: Consumo excessivo de Brassica associado a perturbações em bovinos; ressalva ao nível do grupo de crucíferas. A indicação de evitar restos de poda destina-se a impedir ingestão por animais; não implica dose segura estabelecida.",
+     "nota": "Confirmação ao nível de género Brassica spp.. Especificado risco de anemia por consumo excessivo e prolongado; bovinos e ovelhas sustentados por estudos de Brassica e orientação veterinária. Limites: não se determinou uma dose segura nem se extrapolou a outras espécies.",
      "adaptacao_local": {
       "estado": "provisoria",
       "nota": "Confirmar a exposição real dos animais na parcela; não extrapolar a outras espécies."
@@ -56042,7 +56310,7 @@
        ]
       }
      ],
-     "nota": "Risco verificado em Zea mays ou no género identificado: Fumonisinas de milho com bolor, particularmente relevantes para cavalos e suínos. A indicação de evitar restos de poda destina-se a impedir ingestão por animais; não implica dose segura estabelecida.",
+     "nota": "Evidência documental aplicada a Zea mays; não estender a espécies diferentes. Fumonisinas de milho com bolor, particularmente relevantes para cavalos e suínos. A indicação de evitar restos de poda destina-se a impedir ingestão por animais; não implica dose segura estabelecida.",
      "adaptacao_local": {
       "estado": "provisoria",
       "nota": "Confirmar a exposição real dos animais na parcela; não extrapolar a outras espécies."
@@ -56098,7 +56366,7 @@
    "resistencia_geada": "Depois de as plantas estarem bem enraizadas, toleram geadas ligeiras; proteja as mudas do frio forte.",
    "exposicao": "Sol pleno.",
    "autoctone": null,
-   "toxicidade": "Não alimente bovinos ou ovelhas quase só com folhas e restos desta cultura: grandes quantidades de crucíferas podem provocar problemas de saúde. Dê alimentação variada.",
+   "toxicidade": "Não alimente bovinos ou ovelhas quase só com nabo: grandes quantidades durante muito tempo podem provocar anemia. Dê alimentação variada.",
    "notas": {
     "plantar": {
      "7": "Para colheita de outono, semeie variedades de época se conseguir manter o solo fresco e húmido.",
@@ -56304,9 +56572,27 @@
        "sustenta": [
         "texto"
        ]
+      },
+      {
+       "titulo": "Feeding lambs on Rape and Kale — NADIS",
+       "url": "https://www.nadis.org.uk/disease-a-z/sheep/feeding-lambs-on-rape-and-kale/",
+       "seccao": "Feeding lambs on Rape and Kale — plant toxins and excess feed",
+       "consultado": "2026-12-23",
+       "sustenta": [
+        "texto"
+       ]
+      },
+      {
+       "titulo": "Haemopoietic system — University of Pretoria Anipedia",
+       "url": "https://anipedia.up.ac.za/resources/haemopoietic-system/1264.html",
+       "seccao": "Brassica spp.; cabbage poisoning in cattle and sheep",
+       "consultado": "2026-12-23",
+       "sustenta": [
+        "texto"
+       ]
       }
      ],
-     "nota": "Risco verificado em Brassica rapa ou no género identificado: Consumo excessivo de Brassica associado a perturbações em bovinos; ressalva ao nível do grupo de crucíferas. A indicação de evitar restos de poda destina-se a impedir ingestão por animais; não implica dose segura estabelecida.",
+     "nota": "Confirmação ao nível de género Brassica spp.. Especificado risco de anemia por consumo excessivo e prolongado; bovinos e ovelhas sustentados por estudos de Brassica e orientação veterinária. Limites: não se determinou uma dose segura nem se extrapolou a outras espécies.",
      "adaptacao_local": {
       "estado": "provisoria",
       "nota": "Confirmar a exposição real dos animais na parcela; não extrapolar a outras espécies."
@@ -57468,7 +57754,7 @@
    "resistencia_geada": "Depois de as plantas estarem bem enraizadas, toleram geadas ligeiras; proteja as mudas do frio forte.",
    "exposicao": "Sol pleno.",
    "autoctone": false,
-   "toxicidade": "Não alimente bovinos ou ovelhas quase só com folhas e restos desta cultura: grandes quantidades de crucíferas podem provocar problemas de saúde. Dê alimentação variada.",
+   "toxicidade": null,
    "notas": {
     "plantar": {
      "2": "Use variedades de todo o ano. Semeie pequenas quantidades de cada vez e proteja as primeiras do frio.",
@@ -57705,31 +57991,20 @@
      }
     },
     "toxicidade": {
-     "estado": "parcial",
+     "estado": "provisorio",
      "data_revisao": "2026-12-23",
      "alcance": {
-      "verificado": [
-       "texto"
-      ],
+      "verificado": [],
       "por_rever": [
+       "texto",
        "identificacao"
       ]
      },
-     "fontes": [
-      {
-       "titulo": "Postparturient Hemoglobinuria in Dairy Cows — Merck Veterinary Manual",
-       "url": "https://www.merckvetmanual.com/metabolic-disorders/disorders-of-phosphorus-metabolism/postparturient-hemoglobinuria-in-dairy-cows",
-       "seccao": "Etiology and Pathogenesis; large intake of Brassica and turnips as possible factor",
-       "consultado": "2026-12-23",
-       "sustenta": [
-        "texto"
-       ]
-      }
-     ],
-     "nota": "Risco verificado em Raphanus sativus ou no género identificado: Consumo excessivo de Brassica associado a perturbações em bovinos; ressalva ao nível do grupo de crucíferas. A indicação de evitar restos de poda destina-se a impedir ingestão por animais; não implica dose segura estabelecida.",
+     "fontes": [],
+     "nota": "Confirmação ao nível de género Raphanus spp.. Fonte anterior documentava Brassica e nabo, não Raphanus sativus. Reposto estado provisorio; não implica inocuidade. Limites: não se determinou uma dose segura nem se extrapolou a outras espécies.",
      "adaptacao_local": {
       "estado": "provisoria",
-      "nota": "Confirmar a exposição real dos animais na parcela; não extrapolar a outras espécies."
+      "nota": "Sem validação da toxicidade para a espécie e condições locais."
      }
     },
     "autoctone": {
@@ -64784,7 +65059,11 @@
   {
    "tipo_lua": "a",
    "autoctone": true,
-   "toxicidade": "Folhas, ramos e sementes são muito tóxicos, mesmo secos. Não coma a semente dentro da polpa vermelha. Afaste planta e restos de poda de crianças, animais e pastagens.",
+   "toxicidade": [
+    "Use luvas. Folhas, ramos e sementes são muito tóxicos por ingestão, mesmo secos. Não coma a semente dentro da polpa vermelha. Afaste a planta e os restos de crianças, animais e pastagens.",
+    "Repostos luvas e risco por ingestão; permanecem partes, animais, crianças, pastagens e frutos.",
+    "merck"
+   ],
    "categoria": "florestal",
    "id": "teixo",
    "nome": "Teixo",
@@ -64950,9 +65229,18 @@
        "sustenta": [
         "texto"
        ]
+      },
+      {
+       "titulo": "Cyanide Poisoning in Animals — Merck Veterinary Manual",
+       "url": "https://www.merckvetmanual.com/toxicology/cyanide-poisoning/cyanide-poisoning-in-animals",
+       "seccao": "Plants in Etiology of Cyanide Poisoning — table; Plant cyanogenesis in response to environmental stressors",
+       "consultado": "2026-12-23",
+       "sustenta": [
+        "texto"
+       ]
       }
      ],
-     "nota": "Risco verificado em Taxus baccata ou no género identificado: Taxus spp.: folhas, casca e sementes; intoxicações animais após ingestão de aparas. A indicação de evitar restos de poda destina-se a impedir ingestão por animais; não implica dose segura estabelecida."
+     "nota": "Confirmação ao nível de género Taxus spp.. Repostos luvas e risco por ingestão; permanecem partes, animais, crianças, pastagens e frutos. Limites: não se determinou uma dose segura nem se extrapolou a outras espécies."
     },
     "resistencia_geada": {
      "estado": "confirmado",
@@ -68596,7 +68884,11 @@
    "resistencia_geada": "Rústica no solo; as flores precoces podem queimar com geadas tardias.",
    "exposicao": "Sol pleno.",
    "autoctone": false,
-   "toxicidade": "A polpa madura é comestível. Não mastigue os caroços nem coma folhas ou ramos; afaste restos de poda e folhas murchas de cabras, ovelhas, bovinos e cavalos.",
+   "toxicidade": [
+    "Confirme a espécie. A polpa madura é comestível; retire os caroços antes de fazer sumo. Não mastigue as sementes: podem libertar cianeto. Afaste ramos cortados e folhas murchas de cabras, ovelhas, bovinos e cavalos.",
+    "Repostas identificação, sementes e remoção dos caroços antes do sumo.",
+    "merck"
+   ],
    "notas": {
     "estacas": {
      "1": "",
@@ -68780,9 +69072,18 @@
        "sustenta": [
         "texto"
        ]
+      },
+      {
+       "titulo": "Cyanide Poisoning in Animals — Merck Veterinary Manual",
+       "url": "https://www.merckvetmanual.com/toxicology/cyanide-poisoning/cyanide-poisoning-in-animals",
+       "seccao": "Plants in Etiology of Cyanide Poisoning — table; Plant cyanogenesis in response to environmental stressors",
+       "consultado": "2026-12-23",
+       "sustenta": [
+        "texto"
+       ]
       }
      ],
-     "nota": "Risco verificado em Prunus cerasifera ou no género identificado: Prunus spp. incluem espécies de pomar e ornamentais; murchidão, esmagamento e geada elevam o potencial de libertar cianeto. A indicação de evitar restos de poda destina-se a impedir ingestão por animais; não implica dose segura estabelecida."
+     "nota": "Confirmação ao nível de género Prunus spp.. Repostas identificação, sementes e remoção dos caroços antes do sumo. Limites: não se determinou uma dose segura nem se extrapolou a outras espécies."
     },
     "colheita": {
      "estado": "parcial",
@@ -69419,7 +69720,11 @@
    "resistencia_geada": "Rústico no solo.",
    "exposicao": "Sol ou meia-sombra.",
    "autoctone": false,
-   "toxicidade": "Não coma folhas nem frutos de alfeneiro. Mantenha-os longe de crianças e afaste os restos de poda de animais de pastoreio.",
+   "toxicidade": [
+    "Folhas e frutos são tóxicos por ingestão. Afaste-os de crianças e animais, incluindo cavalos. Não deixe restos de poda em pastagens.",
+    "Reposta expressão tóxicos, crianças, animais em geral e cavalos confirmados em Ligustrum spp.",
+    "lig"
+   ],
    "legal": "Evite a dispersão de frutos e sementes; Ligustrum lucidum não consta do anexo II do DL 92/2019 consultado, mas isso não autoriza a introdução na natureza.",
    "legal_botoes": [
     "plantar",
@@ -69551,9 +69856,18 @@
        "sustenta": [
         "texto"
        ]
+      },
+      {
+       "titulo": "Range Plants of Temperate North America — Merck Veterinary Manual",
+       "url": "https://www.merckvetmanual.com/toxicology/poisonous-plants/range-plants-of-temperate-north-america?media=full",
+       "seccao": "Ligustrum spp. — all production animals",
+       "consultado": "2026-12-23",
+       "sustenta": [
+        "texto"
+       ]
       }
      ],
-     "nota": "Risco verificado em Ligustrum lucidum ou no género identificado: Ligustrum spp. na tabela de plantas tóxicas para animais. A indicação de evitar restos de poda destina-se a impedir ingestão por animais; não implica dose segura estabelecida."
+     "nota": "Confirmação ao nível de género Ligustrum spp.. Reposta expressão tóxicos, crianças, animais em geral e cavalos confirmados em Ligustrum spp. Limites: não se determinou uma dose segura nem se extrapolou a outras espécies."
     },
     "legal": {
      "estado": "confirmado",
@@ -70440,7 +70754,11 @@
    "resistencia_geada": "Rústico no solo; as flores precoces podem queimar com geadas tardias.",
    "exposicao": "Sol ou meia-sombra; floresce mais ao sol.",
    "autoctone": false,
-   "toxicidade": "Use frutos maduros de planta identificada, cozinhados em geleia ou compota; crus são duros, muito ácidos e adstringentes. Retire as sementes antes de preparar e não as coma: contêm toxinas. Os ramos geralmente têm espinhos; use luvas.",
+   "toxicidade": [
+    "Use frutos maduros de planta identificada, cozinhados; crus são duros, ácidos e adstringentes. Retire as sementes: podem libertar cianeto. Use luvas nos ramos com espinhos e afaste os restos do gado.",
+    "Reposto Chaenomeles spp. na tabela de cianeto, sem retirar identificação, cozedura, sementes ou espinhos.",
+    "merck"
+   ],
    "invasora": false,
    "revisao": {
     "propagacao.estacas": {
@@ -70655,7 +70973,7 @@
     },
     "toxicidade": {
      "estado": "parcial",
-     "data_revisao": "2026-12-16",
+     "data_revisao": "2026-12-23",
      "alcance": {
       "verificado": [
        "texto"
@@ -70682,12 +71000,22 @@
        "sustenta": [
         "texto"
        ]
+      },
+      {
+       "titulo": "Cyanide Poisoning in Animals — Merck Veterinary Manual",
+       "url": "https://www.merckvetmanual.com/toxicology/cyanide-poisoning/cyanide-poisoning-in-animals",
+       "seccao": "Plants in Etiology of Cyanide Poisoning — table; Plant cyanogenesis in response to environmental stressors",
+       "consultado": "2026-12-23",
+       "sustenta": [
+        "texto"
+       ]
       }
      ],
      "adaptacao_local": {
       "estado": "provisoria",
       "nota": "Exemplar por identificar."
-     }
+     },
+     "nota": "Confirmação ao nível de género Chaenomeles spp.. Reposto Chaenomeles spp. na tabela de cianeto, sem retirar identificação, cozedura, sementes ou espinhos. Limites: não se determinou uma dose segura nem se extrapolou a outras espécies."
     },
     "invasora": {
      "estado": "confirmado",
