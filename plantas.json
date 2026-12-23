@@ -17,7 +17,7 @@
      "meses": [
       12
      ],
-     "nota": "Apenas para experimentar com estacas lenhosas em repouso. A pega é incerta. Prefira a enxertia."
+     "nota": "Experimente ramos maduros e duros (estacas lenhosas) em repouso. A pega é incerta; prefira a enxertia."
     },
     "sementeira": {
      "dificuldade": 2,
@@ -37,7 +37,7 @@
       3,
       8
      ],
-     "nota": "Use garfo (ramo com gomos) ou borbulha da variedade em planta que dá as raízes (porta-enxerto) compatível; nem todos os Prunus são compatíveis."
+     "nota": "Enxerte um ramo com gomos (garfo) ou um gomo com casca (borbulha) da variedade num porta-enxerto compatível (planta que dá as raízes). Nem todos os Prunus são compatíveis."
     },
     "alporquia": {
      "dificuldade": 2,
@@ -73,7 +73,7 @@
     "o_que": "raiz nua ou torrão"
    },
    "adubacao": "Ajuste o adubo à força do crescimento e à análise da terra. No jardim, ponha folhas, casca ou composto sobre o solo; adube mais só se faltar algum nutriente.",
-   "rega": "Mantenha humidade regular na instalação e durante o crescimento dos frutos. Regue em estiagem, sem encharcar.",
+   "rega": "Mantenha humidade regular enquanto cria raízes e durante o crescimento dos frutos. Regue em tempo seco, sem encharcar.",
    "floracao": "Floresce no início da primavera. A época depende da variedade e do ano.",
    "solo": "Solo fértil e bem drenado.",
    "resistencia_geada": "Flores e frutos recém-formados são sensíveis às geadas tardias. Evite fundos onde se acumule ar frio.",
@@ -83,7 +83,7 @@
    "notas": {
     "enx": {
      "2": "Faça à inglesa (cortes oblíquos unidos), com ramo e porta-enxerto jovens ainda em repouso.",
-     "3": "Só no início do mês, antes de rebentar: faça à inglesa com ramo e porta-enxerto ainda em repouso.",
+     "3": "Só no início do mês, antes de a planta rebentar, una à inglesa (cortes oblíquos) ramo e porta-enxerto, ambos em repouso.",
      "8": "No fim do mês, insira um gomo com casca em T, se a casca se soltar; só rebenta na primavera seguinte."
     },
     "colheita": {
@@ -550,7 +550,7 @@
       6,
       7
      ],
-     "nota": "Para conservar a variedade, prefira enxertia no fim do inverno. A estacaria pode ter resultados irregulares e não é o método habitual."
+     "nota": "Para conservar a variedade, prefira enxertia no fim do inverno. As estacas podem enraizar mal e não são o método habitual."
     },
     "sementeira": {
      "dificuldade": 1,
@@ -605,7 +605,7 @@
     "o_que": "raiz nua ou torrão"
    },
    "adubacao": "Ajuste o adubo à força do crescimento e à análise da terra. No jardim, ponha folhas, casca ou composto sobre o solo; adube mais só se faltar algum nutriente.",
-   "rega": "Regue durante a instalação e avalie a humidade do solo na estação seca. Evite molhar continuamente o colo.",
+   "rega": "Regue enquanto cria raízes e avalie a humidade do solo na estação seca. Evite molhar continuamente o colo.",
    "floracao": "Floresce cedo, normalmente no fim do inverno. A época depende muito da variedade.",
    "solo": "Solo fértil e bem drenado. Evite depressões onde se acumula ar frio.",
    "resistencia_geada": "Flores e frutos recém-formados são sensíveis às geadas tardias. Evite fundos onde se acumule ar frio.",
@@ -619,8 +619,8 @@
      "3": "Com risco de geadas de inverno, prefira o fim do inverno. Plante de raiz nua apenas antes da rebentação, sem geada nem encharcamento."
     },
     "enx": {
-     "2": "Em viveiro protegido, una à inglesa com lingueta um ramo com gomos a porta-enxerto jovem ainda em repouso.",
-     "3": "Em viveiro protegido, una à inglesa com lingueta um ramo com gomos a porta-enxerto jovem ainda em repouso.",
+     "2": "Em viveiro protegido, una à inglesa com lingueta (cortes oblíquos encaixados) um ramo com gomos a um porta-enxerto jovem ainda em repouso.",
+     "3": "Em viveiro protegido, una à inglesa com lingueta (cortes oblíquos encaixados) um ramo com gomos a um porta-enxerto jovem ainda em repouso.",
      "7": "Insira em T um gomo bem formado, só se a casca se soltar.",
      "8": "Insira em T um gomo bem formado, só se a casca se soltar."
     },
@@ -1144,7 +1144,7 @@
       3,
       4
      ],
-     "nota": "Para amoreira-negra sobre amoreira-branca de semente, enxerte à inglesa (cortes oblíquos unidos) de meados de março a abril, de preferência em abril."
+     "nota": "Enxerte amoreira-negra sobre amoreira-branca de semente, de meados de março a abril, de preferência em abril. À inglesa: una cortes oblíquos do ramo com gomos e do porta-enxerto."
     },
     "alporquia": {
      "dificuldade": 1,
@@ -1180,7 +1180,7 @@
     "o_que": "raiz nua ou torrão"
    },
    "adubacao": "Se já cobre regularmente a terra com folhas, casca ou composto, não adube por rotina. Corrija apenas faltas de nutrientes confirmadas.",
-   "rega": "Regue durante a instalação e em períodos secos, especialmente em vaso.",
+   "rega": "Regue enquanto a planta cria raízes e em períodos secos, especialmente em vaso.",
    "floracao": "Flores discretas na primavera. A expressão das flores masculinas e femininas varia com a espécie e a variedade.",
    "solo": "Solo fértil e bem drenado.",
    "resistencia_geada": "Os rebentos jovens podem sofrer com geadas tardias; escolha um local abrigado.",
@@ -1654,7 +1654,7 @@
       4,
       5
      ],
-     "nota": "Em campo, enxerte com garfos em repouso só quando o porta-enxerto já tiver folhas e os dias estiverem perto ou acima de 21 °C. A pega é irregular."
+     "nota": "Em campo, una ramos com gomos ainda em repouso a um porta-enxerto (planta que dá as raízes) já com folhas, com dias perto ou acima de 21 °C. A pega é irregular."
     },
     "alporquia": {
      "dificuldade": 2,
@@ -1713,8 +1713,8 @@
     }
    ],
    "adubacao": "Ajuste o adubo à força do crescimento e à análise da terra. No jardim, ponha folhas, casca ou composto sobre o solo; adube mais só se faltar algum nutriente.",
-   "rega": "Evite seca prolongada durante a instalação e o enchimento das avelãs.",
-   "floracao": "Amentilhos masculinos e pequenas flores femininas no inverno ou início da primavera. Escolha polinizadores compatíveis com calendários coincidentes.",
+   "rega": "Evite seca prolongada enquanto cria raízes e enquanto as avelãs enchem.",
+   "floracao": "Os cachos pendentes de flores masculinas (amentilhos) e as flores femininas surgem no inverno/início da primavera. Escolha polinizadores compatíveis que floresçam ao mesmo tempo.",
    "solo": "Solo bem drenado, com reserva de humidade.",
    "resistencia_geada": "Resiste bem ao frio em repouso, mas a tolerância dos amentilhos e das flores femininas varia com a variedade, a fase da floração e a intensidade da geada. Evite locais onde se acumula ar frio: danos nas flores podem reduzir a colheita.",
    "exposicao": "Sol ou meia-sombra leve, em local abrigado.",
@@ -1728,7 +1728,7 @@
     },
     "enx": {
      "4": "Em anos quentes, estas condições podem ocorrer a partir de meados de abril.",
-     "5": "Em anos tardios, podem surgir só em meados de maio. Evite calor intenso que desidrate o garfo."
+     "5": "Em anos tardios, os gomos podem surgir só em meados de maio; evite calor intenso que faça secar o ramo a enxertar (garfo)."
     },
     "colheita": {
      "9": "Recolha as avelãs quando ficarem castanhas e se soltarem dos invólucros. Separe as danificadas e ponha as restantes a secar logo."
@@ -2257,7 +2257,7 @@
       8,
       9
      ],
-     "nota": "Marsol (CA07): compatível com Judia/Longal segundo documentação. Não use Maruxa/90044 em variedades tradicionais sem ensaio. Identifique o clone."
+     "nota": "Use Marsol (CA07), com compatibilidade documentada para Judia/Longal. Não use Maruxa/90044 em variedades tradicionais sem ensaio. Identifique o clone do porta-enxerto."
     },
     "alporquia": {
      "dificuldade": 3,
@@ -2307,9 +2307,9 @@
    "notas": {
     "podas": {},
     "enx": {
-     "3": "Faça fenda lateral com ramo que ainda não rebentou.",
-     "4": "Faça à inglesa com garfo em repouso e igual grossura; fenda se o porta-enxerto for mais grosso. Em árvore adulta, coroa só se a casca soltar.",
-     "5": "Em árvore adulta, faça coroa só se a casca se soltar; para flauta (anel de casca com gomo), iguale a grossura dos ramos.",
+     "3": "Faça fenda lateral (racha no porta-enxerto) com ramo com gomos ainda em repouso.",
+     "4": "Faça à inglesa (cortes oblíquos) com ramo com gomos em repouso e igual grossura; fenda se o porta-enxerto for mais grosso. Em árvore adulta, coroa (sob a casca) só quando a casca soltar.",
+     "5": "Na árvore adulta, faça coroa (ramo entre casca e madeira) só se a casca se soltar; na flauta (anel de casca com gomo), iguale a grossura dos ramos.",
      "6": "Em Castanea sativa, insira em T um gomo ativo só se a casca se soltar.",
      "8": "Insira em T um gomo dormente só se a casca se soltar; rebenta na primavera seguinte.",
      "9": "Insira em T um gomo dormente só se a casca se soltar; rebenta na primavera seguinte."
@@ -2883,7 +2883,7 @@
       4,
       8
      ],
-     "nota": "Use porta-enxerto de cerejeira comprovadamente compatível; não presuma compatibilidade com outras fruteiras de caroço."
+     "nota": "Enxerte num porta-enxerto de cerejeira comprovadamente compatível (planta que dá as raízes); não suponha que outras fruteiras de caroço são compatíveis."
     },
     "alporquia": {
      "dificuldade": 2,
@@ -2919,8 +2919,8 @@
     "o_que": "raiz nua ou torrão"
    },
    "adubacao": "Ajuste o adubo à força do crescimento e à análise da terra. No jardim, ponha folhas, casca ou composto sobre o solo; adube mais só se faltar algum nutriente.",
-   "rega": "Mantenha humidade regular na instalação e durante o crescimento dos frutos. Regue em estiagem, sem encharcar.",
-   "floracao": "Floresce na primavera. Para variedades autoincompatíveis, combine polinizadores compatíveis e de floração coincidente.",
+   "rega": "Mantenha humidade regular enquanto a planta cria raízes e os frutos crescem. Regue em tempo seco, sem encharcar.",
+   "floracao": "Floresce na primavera. Nas variedades que não dão fruto com o próprio pólen, plante polinizadores compatíveis que floresçam ao mesmo tempo.",
    "solo": "Solo fértil e bem drenado.",
    "resistencia_geada": "Flores e frutos recém-formados são sensíveis às geadas tardias. Evite fundos onde se acumule ar frio.",
    "exposicao": "Sol pleno, em local abrigado.",
@@ -2929,7 +2929,7 @@
    "notas": {
     "enx": {
      "3": "Só no fim do mês, com porta-enxerto ativo: use ramo do ano anterior, cortado em repouso e guardado no frio.",
-     "4": "Use à inglesa com garfo em repouso e porta-enxerto de igual grossura; fenda se o porta-enxerto for mais grosso.",
+     "4": "Una à inglesa (cortes oblíquos) um ramo com gomos em repouso a porta-enxerto de igual grossura; faça fenda (racha) se este for mais grosso.",
      "8": "Insira em T um gomo dormente só com casca a soltar-se; rebenta na primavera seguinte."
     },
     "podas": {
@@ -3418,7 +3418,7 @@
       7,
       8
      ],
-     "nota": "Preferir estacas semilenhosas de material saudável; o enraizamento não é garantido. Em planta enxertada, a estaca cresce nas próprias raízes, sem o porta-enxerto."
+     "nota": "Prefira estacas semilenhosas (base firme, ponta flexível) de planta sã; a pega é incerta. Numa planta enxertada, a estaca cresce nas próprias raízes, sem porta-enxerto."
     },
     "sementeira": {
      "dificuldade": 1,
@@ -3439,7 +3439,7 @@
       8,
       9
      ],
-     "nota": "Faça borbulhia em T apenas quando a casca da planta que dá as raízes se soltar facilmente."
+     "nota": "Faça borbulhia em T (introduza um gomo com casca) apenas quando a casca do porta-enxerto, a planta que dá as raízes, se soltar facilmente."
     },
     "alporquia": {
      "dificuldade": 1,
@@ -3988,7 +3988,7 @@
       7,
       8
      ],
-     "nota": "Preferir estacas semilenhosas de material saudável; o enraizamento não é garantido. Em planta enxertada, a estaca cresce nas próprias raízes, sem o porta-enxerto."
+     "nota": "Prefira estacas semilenhosas (base firme, ponta flexível) de planta sã; a pega é incerta. Numa planta enxertada, a estaca cresce nas próprias raízes, sem porta-enxerto."
     },
     "sementeira": {
      "dificuldade": 1,
@@ -4009,7 +4009,7 @@
       8,
       9
      ],
-     "nota": "Faça borbulhia em T apenas quando a casca da planta que dá as raízes se soltar facilmente."
+     "nota": "Faça borbulhia em T (introduza um gomo com casca) apenas quando a casca do porta-enxerto, a planta que dá as raízes, se soltar facilmente."
     },
     "alporquia": {
      "dificuldade": 1,
@@ -4572,7 +4572,7 @@
       7,
       8
      ],
-     "nota": "Preferir estacas semilenhosas de material saudável; o enraizamento não é garantido. Em planta enxertada, a estaca cresce nas próprias raízes, sem o porta-enxerto."
+     "nota": "Prefira estacas semilenhosas (base firme, ponta flexível) de planta sã; a pega é incerta. Numa planta enxertada, a estaca cresce nas próprias raízes, sem porta-enxerto."
     },
     "sementeira": {
      "dificuldade": 1,
@@ -4593,7 +4593,7 @@
       8,
       9
      ],
-     "nota": "Faça borbulhia em T apenas quando a casca da planta que dá as raízes se soltar facilmente."
+     "nota": "Faça borbulhia em T (introduza um gomo com casca) apenas quando a casca do porta-enxerto, a planta que dá as raízes, se soltar facilmente."
     },
     "alporquia": {
      "dificuldade": 1,
@@ -5128,7 +5128,7 @@
       6,
       7
      ],
-     "nota": "A multiplicação de variedades faz-se em regra por borbulhia/enxertia; estacas podem falhar e não conservam as vantagens do porta-enxerto."
+     "nota": "Para conservar a variedade, prefira enxertia ou borbulhia. As estacas podem falhar e perdem as vantagens do porta-enxerto."
     },
     "sementeira": {
      "dificuldade": 2,
@@ -5184,7 +5184,7 @@
     "o_que": "raiz nua ou torrão"
    },
    "adubacao": "Ajuste o adubo à força do crescimento e à análise da terra. No jardim, ponha folhas, casca ou composto sobre o solo; adube mais só se faltar algum nutriente.",
-   "rega": "Mantenha humidade regular na instalação e durante o crescimento dos frutos. Regue em estiagem, sem encharcar.",
+   "rega": "Mantenha humidade regular enquanto a planta cria raízes e os frutos crescem. Regue em tempo seco, sem encharcar.",
    "floracao": "Floresce muito cedo, no fim do inverno ou início da primavera. Em sítios frios, procure abrigo para as flores.",
    "solo": "Solo profundo e bem drenado. Evite terreno pesado que fique saturado.",
    "resistencia_geada": "Flores e frutos recém-formados são sensíveis às geadas tardias. Evite fundos onde se acumule ar frio.",
@@ -5193,8 +5193,8 @@
    "toxicidade": "Não coma a amêndoa que está dentro do caroço do damasco: pode ser prejudicial. A polpa madura é comestível.",
    "notas": {
     "enx": {
-     "2": "Em viveiro protegido, faça à inglesa com lingueta num porta-enxerto jovem ainda em repouso.",
-     "3": "Em viveiro protegido, faça à inglesa com lingueta num porta-enxerto jovem ainda em repouso.",
+     "2": "Em viveiro protegido, faça à inglesa com lingueta (cortes oblíquos encaixados) num porta-enxerto jovem ainda em repouso.",
+     "3": "Em viveiro protegido, faça à inglesa com lingueta (cortes oblíquos encaixados) num porta-enxerto jovem ainda em repouso.",
      "8": "Insira em T um gomo já bem formado, só se a casca se soltar."
     },
     "colheita": {
@@ -5732,7 +5732,7 @@
    "notas": {
     "podas": {},
     "enx": {
-     "3": "No início do mês, use borbulha em lasca se a planta que dá as raízes começar a crescer.",
+     "3": "No início do mês, insira um gomo com casca e madeira (borbulha em lasca) se o porta-enxerto começar a crescer.",
      "4": "Faça enxertia lateral com ramo (veneer); em ensaio, Fuyu sobre Diospyros kaki deu melhor resultado."
     },
     "plantar": {
@@ -6188,7 +6188,7 @@
      "meses": [
       3
      ],
-     "nota": "Para enxertar, experimente fenda sobre muda de feijoa no início de março, em viveiro; a madeira racha facilmente e a pega é incerta."
+     "nota": "Em viveiro, experimente a enxertia de fenda (racha no porta-enxerto) sobre muda de feijoa no início de março. A madeira racha facilmente e a pega é incerta."
     },
     "alporquia": {
      "dificuldade": 2,
@@ -6224,7 +6224,7 @@
     "o_que": "em torrão"
    },
    "adubacao": "Ajuste o adubo à força do crescimento e à análise da terra. No jardim, ponha folhas, casca ou composto sobre o solo; adube mais só se faltar algum nutriente.",
-   "rega": "Regue na instalação. A seca prolongada pode provocar queda das folhas e dos frutos.",
+   "rega": "Regue enquanto a planta cria raízes. Seca prolongada pode fazer cair folhas e frutos.",
    "floracao": "Floresce geralmente do fim da primavera ao início do verão. A necessidade de polinização cruzada varia com a variedade.",
    "solo": "Solo fértil e bem drenado.",
    "resistencia_geada": "A tolerância ao frio varia com a idade e a variedade. Abrigue plantas jovens das geadas fortes.",
@@ -6240,8 +6240,8 @@
     },
     "alp": {},
     "estacas": {
-     "7": "Estacas semi-lenhosas com hormona de enraizamento; enraízam devagar.",
-     "8": "Estacas semi-lenhosas com hormona, em abrigo húmido."
+     "7": "Use ramos com base firme e ponta flexível (estacas semilenhosas), com hormona; enraízam devagar.",
+     "8": "Use ramos com base firme e ponta flexível (semilenhosos), com hormona, em abrigo húmido."
     },
     "colheita": {
      "10": "Colha os frutos que caírem sãos ou se soltarem com um toque leve. A casca pode continuar verde; consuma-os ou refrigere cedo.",
@@ -6716,7 +6716,7 @@
      "meses": [
       4
      ],
-     "nota": "Prefira estacas. Para mudar a variedade num tronco grosso, faça enxertia de coroa na primavera só quando a casca soltar e o látex parar de escorrer."
+     "nota": "Prefira estacas. Para mudar a variedade num tronco grosso, na primavera introduza o ramo com gomos entre casca e madeira (coroa), só quando a casca soltar e o látex parar."
     },
     "alporquia": {
      "dificuldade": 1,
@@ -6751,7 +6751,7 @@
     "o_que": "raiz nua ou torrão"
    },
    "adubacao": "Evite excesso de azoto (nutriente que estimula folhas). Em vaso, adube moderadamente durante o crescimento.",
-   "rega": "Regue na instalação e quando o solo secar durante o crescimento. Vigie mais de perto os vasos.",
+   "rega": "Regue enquanto a planta cria raízes e quando o solo secar durante o crescimento. Vigie mais de perto os vasos.",
    "floracao": "As flores desenvolvem-se dentro dos figos jovens. A época e o número de produções dependem da variedade.",
    "solo": "Solo bem drenado. Em vaso, use mistura para vaso que não fique encharcada.",
    "resistencia_geada": "Os rebentos e figos jovens sofrem com geada. Proteja plantas jovens ou em vaso do frio intenso.",
@@ -7229,7 +7229,7 @@
       6,
       7
      ],
-     "nota": "Para conservar a variedade e controlar o vigor, preferir enxertia em porta-enxerto adequado; estacas de macieira são difíceis de enraizar."
+     "nota": "Para conservar a variedade e controlar o vigor, prefira enxertia em porta-enxerto adequado; os ramos de macieira enraízam com dificuldade."
     },
     "sementeira": {
      "dificuldade": 1,
@@ -7251,7 +7251,7 @@
       8,
       9
      ],
-     "nota": "Use garfo ou gomo identificado em porta-enxerto de macieira compatível com o solo e o vigor desejado; não presuma compatibilidade com pereira."
+     "nota": "Use um ramo com gomos (garfo) ou um gomo identificado num porta-enxerto de macieira compatível com solo e vigor desejado. Não suponha compatibilidade com pereira."
     },
     "alporquia": {
      "dificuldade": 2,
@@ -7310,9 +7310,9 @@
      "12": "Na árvore adulta de copa livre, faça a poda em repouso, após cair a folha e antes de abrir gomos. Retire ramos mortos ou cruzados, abra a copa; preserve madeira e pontas produtivas. Evite encurtar tudo ou podar forte."
     },
     "enx": {
-     "2": "Una à inglesa ramo e porta-enxerto jovens, ambos ainda em repouso.",
-     "3": "Use à inglesa com grossuras iguais e garfo dormente; fenda se o porta-enxerto for mais grosso.",
-     "4": "Se o porta-enxerto estiver ativo e a casca se soltar, faça coroa com garfo ainda dormente.",
+     "2": "Una à inglesa (cortes oblíquos) o ramo com gomos e o porta-enxerto jovens, ambos em repouso.",
+     "3": "Una à inglesa (cortes oblíquos) ramos de igual grossura, com o garfo (ramo com gomos) em repouso; faça fenda se o porta-enxerto for mais grosso.",
+     "4": "Quando o porta-enxerto estiver ativo e a casca soltar, faça coroa (insira o ramo sob a casca), com o ramo a enxertar ainda em repouso.",
      "8": "No fim do mês, insira em T um gomo dormente se a casca se soltar; rebenta na primavera seguinte.",
      "9": "No início do mês, insira em T um gomo dormente se a casca se soltar; rebenta na primavera seguinte."
     },
@@ -7869,7 +7869,7 @@
     "o_que": "raiz nua ou torrão"
    },
    "adubacao": "Ajuste o adubo à força do crescimento e à análise da terra. No jardim, ponha folhas, casca ou composto sobre o solo; adube mais só se faltar algum nutriente.",
-   "rega": "Mantenha humidade regular na instalação e durante o crescimento dos frutos. Regue em estiagem, sem encharcar.",
+   "rega": "Mantenha humidade regular enquanto a planta cria raízes e os frutos crescem. Regue em tempo seco, sem encharcar.",
    "floracao": "Floresce na primavera, nas pontas de rebentos curtos.",
    "solo": "Solo fértil, profundo, que conserve humidade sem encharcar.",
    "resistencia_geada": "Flores e frutos recém-formados são sensíveis às geadas tardias. Evite fundos onde se acumule ar frio.",
@@ -7878,7 +7878,7 @@
    "toxicidade": "Retire as sementes do marmelo antes de cozinhar ou comer; contêm substâncias nocivas. Não as mastigue nem triture.",
    "notas": {
     "enx": {
-     "4": "Faça fenda ou à inglesa junto à base, só se o estado de crescimento ainda permitir.",
+     "4": "Faça fenda (racha no porta-enxerto) ou à inglesa (cortes oblíquos) junto à base, só se o crescimento ainda o permitir.",
      "8": "Em planta jovem, insira gomo com casca (escudo) só se a casca do porta-enxerto se soltar."
     },
     "colheita": {
@@ -8381,7 +8381,7 @@
     "o_que": "em torrão"
    },
    "adubacao": "Cubra a terra com folhas, casca ou composto. Veja a força do crescimento antes de adubar mais; corrija só a falta de nutrientes confirmada, sem doses fixas de rotina.",
-   "rega": "Regue durante a instalação e em estiagem prolongada, sobretudo as plantas jovens. Use cobertura orgânica para conservar humidade.",
+   "rega": "Regue enquanto cria raízes e em períodos secos prolongados, sobretudo as plantas jovens. Use uma camada de folhas ou composto para conservar humidade.",
    "floracao": "No outono, por vezes enquanto amadurecem os frutos da floração anterior.",
    "solo": "Solo fértil, rico em matéria orgânica e bem drenado.",
    "resistencia_geada": "Exemplares jovens são mais vulneráveis ao gelo e podem beneficiar de proteção no inverno.",
@@ -8817,7 +8817,7 @@
       6,
       7
      ],
-     "nota": "Para manter a variedade, usar borbulhia ou enxertia em porta-enxerto compatível; não assumir pega fácil por estaca."
+     "nota": "Para conservar a variedade, prefira borbulhia ou enxertia num porta-enxerto compatível. Não conte com estacas de pega fácil."
     },
     "sementeira": {
      "dificuldade": 2,
@@ -8873,7 +8873,7 @@
     "o_que": "raiz nua ou torrão"
    },
    "adubacao": "Ajuste o adubo à força do crescimento e à análise da terra. No jardim, ponha folhas, casca ou composto sobre o solo; adube mais só se faltar algum nutriente.",
-   "rega": "Mantenha humidade regular na instalação e durante o crescimento dos frutos. Regue em estiagem, sem encharcar.",
+   "rega": "Mantenha humidade regular enquanto a planta cria raízes e os frutos crescem. Regue em tempo seco, sem encharcar.",
    "floracao": "Floração precoce, no fim do inverno ou início da primavera, conforme a variedade e o local.",
    "solo": "Solo profundo, fértil e bem drenado. Evite encharcamento.",
    "resistencia_geada": "Flores e frutos recém-formados são sensíveis às geadas tardias. Evite fundos onde se acumule ar frio.",
@@ -8885,8 +8885,8 @@
    ],
    "notas": {
     "enx": {
-     "2": "Faça à inglesa com ramo e porta-enxerto ainda em repouso.",
-     "3": "Só no início do mês, antes de rebentar: faça à inglesa com ramo e porta-enxerto em repouso.",
+     "2": "Una à inglesa (cortes oblíquos) ramo e porta-enxerto ainda em repouso.",
+     "3": "Só no início do mês, antes de rebentar, una à inglesa (cortes oblíquos) ramo e porta-enxerto em repouso.",
      "8": "No fim do mês, insira em T um gomo dormente só se a casca se soltar; rebenta na primavera seguinte."
     },
     "colheita": {
@@ -9331,7 +9331,7 @@
       7,
       8
      ],
-     "nota": "No verão, corte ramos do ano com a base já firme (semilenhosos); proteja-os da perda de água. Prefira enxertia para variedades de fruto."
+     "nota": "No verão, corte rebentos do ano com base firme e ponta flexível (semilenhosos); proteja-os da perda de água. Para variedades de fruto, prefira enxertia."
     },
     "sementeira": {
      "dificuldade": 1,
@@ -9349,7 +9349,7 @@
       4,
       5
      ],
-     "nota": "Use borbulha em escudo (gomo com casca) ou em placa num porta-enxerto compatível, só com a casca a soltar-se."
+     "nota": "Insira um gomo com casca (borbulha em escudo ou placa) num porta-enxerto compatível (planta que dá as raízes), só quando a casca se soltar."
     },
     "alporquia": {
      "dificuldade": 2,
@@ -9384,7 +9384,7 @@
     "o_que": "em torrão"
    },
    "adubacao": "Adube segundo a força do crescimento. Em plantas já bem enraizadas, evite excesso de azoto e use a análise da terra para decidir reforços.",
-   "rega": "Regue na instalação e durante períodos secos, especialmente em solo que seque depressa.",
+   "rega": "Regue enquanto a planta cria raízes e durante períodos secos, sobretudo em solo que seque depressa.",
    "floracao": "Floresce no outono e início do inverno.",
    "solo": "Prefere solo bem drenado.",
    "resistencia_geada": "Flores e frutos jovens podem ser destruídos pela geada, mesmo quando a árvore adulta sobrevive.",
@@ -9891,7 +9891,7 @@
       8,
       9
      ],
-     "nota": "Confirme sanidade e compatibilidade. J. hindsii e híbridos Paradox podem sofrer doença da linha negra na união (vírus cherry leafroll)."
+     "nota": "Confirme sanidade e compatibilidade da planta que dá as raízes. J. hindsii e híbridos Paradox podem sofrer doença da linha negra na união (vírus cherry leafroll)."
     },
     "alporquia": {
      "dificuldade": 4,
@@ -9923,8 +9923,8 @@
     "o_que": "raiz nua ou torrão"
    },
    "adubacao": "Ajuste o adubo à força do crescimento e à análise da terra. No jardim, ponha folhas, casca ou composto sobre o solo; adube mais só se faltar algum nutriente.",
-   "rega": "Regue sobretudo durante a instalação e em secas prolongadas, sem deixar o solo saturado.",
-   "floracao": "Flores masculinas em amentilhos e femininas na primavera. A libertação de pólen e a recetividade nem sempre coincidem.",
+   "rega": "Regue sobretudo enquanto a árvore cria raízes e em secas prolongadas, sem encharcar o solo.",
+   "floracao": "Na primavera surgem flores masculinas em cachos pendentes (amentilhos) e flores femininas. A libertação de pólen e a receção pelas flores nem sempre coincidem.",
    "solo": "Solo profundo, fértil e bem drenado, com reserva de humidade.",
    "resistencia_geada": "As geadas tardias podem danificar rebentos e flores. A época de abertura dos gomos varia entre variedades.",
    "exposicao": "Sol pleno.",
@@ -9938,8 +9938,8 @@
      "12": "Escolha terreno profundo e bem drenado. Reserve espaço para a copa adulta."
     },
     "enx": {
-     "4": "Una à inglesa só depois de o porta-enxerto ter folhas; adie com seiva excessiva ou chuva forte prevista.",
-     "5": "Una à inglesa só depois de o porta-enxerto ter folhas; adie com seiva excessiva ou chuva forte prevista.",
+     "4": "Una à inglesa (cortes oblíquos) só depois de o porta-enxerto ter folhas; adie se houver seiva a mais ou previsão de chuva forte.",
+     "5": "Una à inglesa (cortes oblíquos) só depois de o porta-enxerto ter folhas; adie se houver seiva a mais ou previsão de chuva forte.",
      "6": "Em viveiro vigoroso, insira gomo do ano já formado; requer cuidados intensivos.",
      "8": "No fim do mês, insira gomo com casca em placa ou T, se a casca se soltar.",
      "9": "Até meados do mês, insira gomo com casca em placa ou T, se a casca se soltar."
@@ -10380,7 +10380,7 @@
       7,
       8
      ],
-     "nota": "Use estacas semilenhosas com folhas, com a base já firme. Mantenha elevada a humidade do ar em ambiente protegido."
+     "nota": "Corte ramos do ano com base firme e ponta flexível (estacas semilenhosas), com folhas. Mantenha o ar húmido em abrigo."
     },
     "sementeira": {
      "dificuldade": 3,
@@ -10397,7 +10397,7 @@
       3,
       4
      ],
-     "nota": "Faça coroa só com seiva a circular e casca a soltar-se. Use ramo são de variedade conhecida e porta-enxerto compatível; não fixe março/abril como regra."
+     "nota": "Faça enxertia de coroa (ramo entre casca e madeira) só com seiva a circular e casca a soltar-se. Use variedade conhecida e porta-enxerto compatível; março/abril não são regra."
     },
     "alporquia": {
      "dificuldade": 1,
@@ -10433,7 +10433,7 @@
     "o_que": "em torrão"
    },
    "adubacao": "Ajuste o adubo à análise da terra e à força do crescimento. No jardim, não adube por rotina se a planta crescer bem.",
-   "rega": "Regue durante a instalação e acompanhe a humidade em tempo seco, sobretudo em vaso. Evite encharcar.",
+   "rega": "Regue enquanto cria raízes e acompanhe a humidade em tempo seco, sobretudo em vaso. Evite encharcar.",
    "floracao": "Em Portugal ocorre geralmente de abril a junho, consoante região, variedade e ano.",
    "solo": "Solo bem drenado. Evite solos pesados que permaneçam encharcados.",
    "resistencia_geada": "Geadas fortes podem danificar folhas e ramos. Plantas jovens e em vaso precisam de mais proteção.",
@@ -10953,7 +10953,7 @@
       6,
       7
      ],
-     "nota": "As estacas deixam a pereira nas próprias raízes, podendo alterar o vigor. Para conservar a variedade com porta-enxerto adequado, prefira enxertia."
+     "nota": "As estacas crescem nas próprias raízes, o que pode alterar o vigor. Para conservar a variedade num porta-enxerto adequado, prefira enxertia."
     },
     "sementeira": {
      "dificuldade": 1,
@@ -10974,7 +10974,7 @@
       8,
       9
      ],
-     "nota": "Enxerte em pereira ou marmeleiro comprovadamente compatível com a variedade; alguns pares exigem ramo intermédio. Escolha também pelo vigor e solo."
+     "nota": "Enxerte em pereira ou marmeleiro comprovadamente compatível com a variedade. Alguns pares precisam de ramo intermédio. Escolha também conforme vigor e solo."
     },
     "alporquia": {
      "dificuldade": 2,
@@ -11033,8 +11033,8 @@
      "12": "Na árvore adulta de copa livre, faça a poda em repouso, após cair a folha e antes de abrir gomos. Retire ramos mortos ou cruzados, abra a copa; preserve madeira e pontas produtivas. Evite encurtar tudo ou podar forte."
     },
     "enx": {
-     "2": "Faça enxertia de fenda quando os gomos do porta-enxerto começarem a inchar.",
-     "3": "Faça enxertia de fenda quando os gomos do porta-enxerto começarem a inchar.",
+     "2": "Faça fenda (racha no porta-enxerto) quando os gomos do porta-enxerto começarem a inchar.",
+     "3": "Faça fenda (racha no porta-enxerto) quando os gomos do porta-enxerto começarem a inchar.",
      "8": "Insira gomo com casca (escudo) só com casca a soltar-se; o gomo rebenta na primavera seguinte.",
      "9": "Insira gomo com casca (escudo) só com casca a soltar-se; o gomo rebenta na primavera seguinte."
     },
@@ -11513,7 +11513,7 @@
       6,
       7
      ],
-     "nota": "A propagação varietal faz-se habitualmente por borbulhia em porta-enxerto compatível; estacas de pessegueiro não garantem enraizamento."
+     "nota": "Para conservar a variedade, prefira borbulhia num porta-enxerto compatível. As estacas podem não criar raízes."
     },
     "sementeira": {
      "dificuldade": 2,
@@ -11571,7 +11571,7 @@
     "o_que": "raiz nua ou torrão"
    },
    "adubacao": "Ajuste o adubo à força do crescimento e à análise da terra. No jardim, ponha folhas, casca ou composto sobre o solo; adube mais só se faltar algum nutriente.",
-   "rega": "Mantenha humidade regular na instalação e durante o crescimento dos frutos. Regue em estiagem, sem encharcar.",
+   "rega": "Mantenha humidade regular enquanto a planta cria raízes e os frutos crescem. Regue em tempo seco, sem encharcar.",
    "floracao": "Floração precoce, no fim do inverno ou início da primavera, conforme a variedade e o local.",
    "solo": "Solo profundo, fértil e bem drenado. Evite encharcamento.",
    "resistencia_geada": "Flores e frutos recém-formados são sensíveis às geadas tardias. Evite fundos onde se acumule ar frio.",
@@ -11581,8 +11581,8 @@
    "notas": {
     "podas": {},
     "enx": {
-     "2": "Faça à inglesa com ramo e porta-enxerto jovens ainda em repouso.",
-     "3": "Só no início do mês, antes de rebentar: faça à inglesa com ramo e porta-enxerto em repouso.",
+     "2": "Una à inglesa (cortes oblíquos) um ramo com gomos e um porta-enxerto jovens, ainda em repouso.",
+     "3": "Só no início do mês, antes de rebentar, una à inglesa (cortes oblíquos) ramo e porta-enxerto em repouso.",
      "8": "No fim do mês, insira em T um gomo dormente se a casca se soltar; rebenta na primavera seguinte."
     },
     "colheita": {
@@ -12054,7 +12054,7 @@
       7,
       8
      ],
-     "nota": "Enxerte um gomo em T no início do verão, enquanto a casca da planta que dá as raízes se soltar facilmente."
+     "nota": "Introduza um gomo com casca (borbulha em T) no início do verão, quando a casca do porta-enxerto, planta que dá as raízes, se soltar facilmente."
     },
     "alporquia": {
      "dificuldade": 4,
@@ -12082,7 +12082,7 @@
     "o_que": "de raiz nua"
    },
    "adubacao": "Ajuste o adubo à força do crescimento e à análise da terra. No jardim, ponha folhas, casca ou composto sobre o solo; adube mais só se faltar algum nutriente.",
-   "rega": "Ajuste a rega à chuva e ao solo, especialmente na instalação e no enchimento dos frutos.",
+   "rega": "Ajuste a rega à chuva e ao solo, sobretudo enquanto cria raízes e os frutos enchem.",
    "floracao": "Floração na primavera. As árvores masculinas e femininas devem ter floração coincidente.",
    "solo": "Solo profundo, bem drenado. Evite encharcamento prolongado.",
    "resistencia_geada": "Evite fundos de vale: geadas na floração e no crescimento inicial podem comprometer a produção.",
@@ -12555,7 +12555,7 @@
       3,
       4
      ],
-     "nota": "Prefira estacas lenhosas; para mudar de variedade, enxerte de fenda apenas antes de a planta começar a rebentar."
+     "nota": "Prefira estacas de ramo maduro. Para mudar a variedade, faça enxertia de fenda (racha no porta-enxerto) apenas antes de a planta rebentar."
     },
     "alporquia": {
      "dificuldade": 1,
@@ -12599,7 +12599,7 @@
    "notas": {
     "enx": {
      "3": "Em porta-enxerto grosso, espere pelo início da circulação da seiva.",
-     "4": "Só antes de rebentar; faça fenda junto à base, segundo a técnica tradicional."
+     "4": "Só antes de rebentar, faça fenda (racha no porta-enxerto) junto à base, segundo a técnica tradicional."
     },
     "plantar": {
      "2": "Prefira o fim do repouso, antes da rebentação, sem geada nem solo encharcado.",
@@ -13141,7 +13141,7 @@
     }
    ],
    "adubacao": "Cubra a terra com folhas, casca ou composto. Ajuste o adubo ao crescimento e à fertilidade da terra.",
-   "rega": "Regue na instalação. Em seca prolongada, vigie sobretudo a humidade durante o crescimento dos frutos.",
+   "rega": "Regue enquanto a planta cria raízes. Em seca prolongada, vigie a humidade durante o crescimento dos frutos.",
    "floracao": "As variedades de verão florescem nas varas do ano anterior. As remontantes também florescem nas varas do próprio ano.",
    "solo": "Solo rico em matéria orgânica, fresco e bem drenado.",
    "resistencia_geada": "As varas em repouso toleram frio. A geada durante o crescimento pode danificar rebentos e flores.",
@@ -13619,7 +13619,7 @@
     "o_que": "raiz nua ou torrão"
    },
    "adubacao": "Ajuste o adubo à força do crescimento e à análise da terra. No jardim, ponha folhas, casca ou composto sobre o solo; adube mais só se faltar algum nutriente.",
-   "rega": "Regue em estiagem, particularmente nas plantas novas e durante o crescimento dos frutos.",
+   "rega": "Regue em tempo seco, sobretudo as plantas novas e durante o crescimento dos frutos.",
    "floracao": "Floração primaveril em cachos, em ramos curtos e madeira produtiva.",
    "solo": "Solo fértil e drenado, que conserve alguma humidade.",
    "resistencia_geada": "A planta em repouso é rústica, mas as flores podem sofrer com geada tardia.",
@@ -15506,7 +15506,7 @@
       1,
       2
      ],
-     "nota": "Escolha sarmentos sãos durante o repouso. As estacas lenhosas conservam a casta, mas crescem em pé-franco, sem a proteção de um porta-enxerto resistente à filoxera. Para plantar, prefira material certificado enxertado."
+     "nota": "No repouso, escolha ramos da vinha (sarmentos) sãos e maduros. As estacas mantêm a casta, mas crescem nas próprias raízes, sem proteção contra a filoxera. Para plantar, prefira enxertadas certificadas."
     },
     "enxertia": {
      "dificuldade": 1,
@@ -15517,7 +15517,7 @@
       8,
       9
      ],
-     "nota": "101-14 para solo fresco; 1103 P/110 R para solo seco. Use material são; confirme afinidade com a variedade e água disponível."
+     "nota": "Use 101-14 em solo fresco ou 1103 P/110 R em solo seco, conforme a água disponível. Confirme a união com a variedade e a sanidade do material para a enxertia."
     },
     "alporquia": {
      "dificuldade": 1,
@@ -15560,7 +15560,7 @@
     "o_que": "bacelo enxertado"
    },
    "adubacao": "Adube conforme a análise da terra e a força do crescimento. Evite excesso de azoto (nutriente que estimula as folhas), sobretudo em videiras que crescem muito.",
-   "rega": "Regue videiras jovens na instalação e durante secas. Em produção, ajuste a rega ao solo e ao objetivo, evitando encharcamento.",
+   "rega": "Regue as videiras jovens enquanto criam raízes e nas secas. Na produção, ajuste a rega ao solo e ao objetivo, sem encharcar.",
    "floracao": "Normalmente no fim da primavera ou início do verão, de acordo com a casta, a exposição e o ano.",
    "solo": "Solo bem drenado. Evite zonas onde a água permaneça à superfície.",
    "resistencia_geada": "A cepa em repouso tolera frio, mas os rebentos depois da abertura dos gomos são vulneráveis a geada.",
@@ -15584,7 +15584,7 @@
      "4": "Faça fenda ou à inglesa com ramo a enxertar (garfo) de 2–3 gomos ainda em repouso, antes do crescimento ativo.",
      "5": "Faça fenda ou à inglesa com garfo de 2–3 gomos; seiva a mais do porta-enxerto pode deslocá-lo.",
      "8": "Insira gomo em lasca e ate com fita; rebenta na primavera seguinte.",
-     "9": "Insira gomo em lasca ou garfo lateral no porta-enxerto; o gomo rebenta na primavera seguinte."
+     "9": "Insira um gomo com casca e madeira (borbulha em lasca), ou um ramo com gomos lateralmente no porta-enxerto; o gomo rebenta na primavera seguinte."
     },
     "colheita": {
      "8": "Prove vários bagos do cacho: devem estar doces e com cor própria. A uva não amadurece depois de cortada. Corte o cacho inteiro pelo pé, sem esmagar bagos.",
@@ -16079,7 +16079,7 @@
       1,
       2
      ],
-     "nota": "Escolha sarmentos sãos durante o repouso. As estacas lenhosas conservam a casta, mas crescem em pé-franco, sem a proteção de um porta-enxerto resistente à filoxera. Para plantar, prefira material certificado enxertado."
+     "nota": "No repouso, escolha ramos da vinha (sarmentos) sãos e maduros. As estacas mantêm a casta, mas crescem nas próprias raízes, sem proteção contra a filoxera. Para plantar, prefira enxertadas certificadas."
     },
     "enxertia": {
      "dificuldade": 1,
@@ -16090,7 +16090,7 @@
       8,
       9
      ],
-     "nota": "Loureiro: 101-14 se o solo permitir; 1103 P/110 R em solos secos. Use material são e confirme a afinidade com a casta."
+     "nota": "Para Loureiro, use 101-14 se o solo permitir; em solos secos, 1103 P/110 R. Confirme a união com a casta (variedade) e use material são."
     },
     "alporquia": {
      "dificuldade": 1,
@@ -16135,7 +16135,7 @@
     "o_que": "bacelo enxertado"
    },
    "adubacao": "Adube conforme a análise da terra e a força do crescimento. Evite excesso de azoto (nutriente que estimula as folhas), sobretudo em videiras que crescem muito.",
-   "rega": "Regue videiras jovens na instalação e durante secas. Em produção, ajuste a rega ao solo e ao objetivo, evitando encharcamento.",
+   "rega": "Regue as videiras jovens enquanto criam raízes e nas secas. Na produção, ajuste a rega ao solo e ao objetivo, sem encharcar.",
    "floracao": "Normalmente no fim da primavera ou início do verão, de acordo com a casta, a exposição e o ano.",
    "solo": "Solo bem drenado. Evite zonas onde a água permaneça à superfície.",
    "resistencia_geada": "A cepa em repouso tolera frio, mas os rebentos depois da abertura dos gomos são vulneráveis a geada.",
@@ -16158,7 +16158,7 @@
      "4": "Faça fenda ou à inglesa com ramo a enxertar (garfo) de 2–3 gomos ainda em repouso, antes do crescimento ativo.",
      "5": "Faça fenda ou à inglesa com garfo de 2–3 gomos; seiva a mais do porta-enxerto pode deslocá-lo.",
      "8": "Insira gomo em lasca e ate com fita; rebenta na primavera seguinte.",
-     "9": "Insira gomo em lasca ou garfo lateral no porta-enxerto; o gomo rebenta na primavera seguinte."
+     "9": "Insira um gomo com casca e madeira (borbulha em lasca), ou um ramo com gomos lateralmente no porta-enxerto; o gomo rebenta na primavera seguinte."
     },
     "plantar": {
      "1": "Mantenha as raízes húmidas e espalhe-as na cova.",
@@ -17399,7 +17399,7 @@
       6,
       7
      ],
-     "nota": "Escolha rebentos jovens sem flor. Use a ponta herbácea ou a parte já semilenhosa."
+     "nota": "Escolha rebentos novos sem flor: use a ponta tenra (herbácea) ou a parte com base firme e ponta flexível (semilenhosa)."
     },
     "sementeira": {
      "dificuldade": 2,
@@ -17438,7 +17438,7 @@
      "meses": [
       7
      ],
-     "tipo": "Se a floração da espécie ou cultivar já terminou, retire hastes florais e um pouco de folhagem, sem atingir madeira velha"
+     "tipo": "Se a floração da espécie ou variedade já terminou, retire as hastes florais e um pouco de folhagem, sem cortar madeira velha"
     }
    ],
    "plantacao": {
@@ -17868,7 +17868,7 @@
    "toxicidade": null,
    "notas": {
     "estacas": {
-     "9": "Estacas semi-lenhosas."
+     "9": "Use ramos do ano com base firme e ponta flexível (estacas semilenhosas)."
     },
     "plantar": {
      "4": "Escolha solo bem drenado e um local abrigado. Adie se houver risco de geada.",
@@ -18239,7 +18239,7 @@
       8,
       9
      ],
-     "nota": "Enraíze em água ou substrato um ramo são de 10 a 15 cm sem flor. No exterior, espere pelo calor e pelo fim das geadas."
+     "nota": "Enraíze em água ou numa mistura para vaso um ramo são de 10 a 15 cm sem flor. No exterior, espere pelo calor e fim das geadas."
     },
     "sementeira": {
      "dificuldade": 1,
@@ -18932,7 +18932,7 @@
       6,
       7
      ],
-     "nota": "No início do verão, use estacas herbáceas ou rebentos laterais com talão."
+     "nota": "No início do verão, corte rebentos tenros ou laterais com talão (lasca de madeira mais velha na base)."
     },
     "sementeira": {
      "dificuldade": 1,
@@ -19315,7 +19315,7 @@
       7,
       8
      ],
-     "nota": "No tomilho-comum, use estacas herbáceas de 5 a 7 cm. Confirme a espécie."
+     "nota": "No tomilho-comum, corte rebentos tenros (estacas herbáceas) de 5 a 7 cm. Confirme a espécie."
     },
     "sementeira": {
      "dificuldade": 1,
@@ -19356,7 +19356,7 @@
    "rega": "Regue enquanto a planta cria raízes. Depois regue em secas prolongadas; em vaso, deixe secar a superfície da mistura entre regas.",
    "floracao": "Em geral da primavera ao verão; confirme a espécie.",
    "solo": "Solo leve ou pedregoso, muito bem drenado.",
-   "resistencia_geada": "A tolerância varia entre espécies e variedades. Confirme a rusticidade da planta identificada.",
+   "resistencia_geada": "A tolerância varia entre espécies e variedades. Confirme a resistência ao frio da planta identificada.",
    "exposicao": "Sol pleno.",
    "autoctone": null,
    "toxicidade": null,
@@ -19794,8 +19794,8 @@
     "o_que": "raiz nua ou torrão, em repouso e sem encharcamento"
    },
    "adubacao": "Espalhe uma camada de folhas, casca ou composto sobre a terra, longe do tronco. Só adube mais se crescer pouco ou uma análise mostrar falta de nutrientes.",
-   "rega": "Evite que a zona das raízes seque durante a instalação e em estiagem.",
-   "floracao": "Amentilhos no fim do inverno ou início da primavera.",
+   "rega": "Evite que a zona das raízes seque enquanto a planta enraíza e em tempo seco.",
+   "floracao": "Cachos pendentes de flores (amentilhos) no fim do inverno ou início da primavera.",
    "solo": "Solo húmido a molhado, adequado a margens e terrenos frescos.",
    "resistencia_geada": "Em geral rústica no solo. Resguarde exemplares recém-plantados e vasos em períodos de geada forte.",
    "exposicao": "Sol pleno.",
@@ -20172,7 +20172,7 @@
       7,
       8
      ],
-     "nota": "No início do verão, corte pontas tenras; mais tarde, ramos do ano com a base já firme. Coloque-os em terra que escoe a água e evite que murchem."
+     "nota": "No início do verão, corte pontas tenras; mais tarde, rebentos com base firme e ponta flexível. Ponha em mistura para vaso que escoe bem e evite que murchem."
     },
     "sementeira": {
      "dificuldade": 3,
@@ -20187,7 +20187,7 @@
      "meses": [
       2
      ],
-     "nota": "Só em viveiro especializado, fenda sobre hamamélis. Para o jardim, prefira mergulhia ou separação de rebentos."
+     "nota": "Só em viveiro especializado, enxerte um ramo com gomos em fenda (racha no porta-enxerto) sobre hamamélis. Para o jardim, prefira mergulhia ou rebentos enraizados."
     },
     "alporquia": {
      "dificuldade": 2,
@@ -20219,7 +20219,7 @@
     "o_que": "raiz nua ou torrão, em repouso e sem encharcamento"
    },
    "adubacao": "Espalhe uma camada de folhas, casca ou composto sobre a terra, longe do tronco. Só adube mais se crescer pouco ou uma análise mostrar falta de nutrientes.",
-   "rega": "Regue em períodos secos durante a instalação, com água suficiente para humedecer a zona das raízes. Depois, ajuste à chuva e à humidade do solo.",
+   "rega": "Enquanto a planta cria raízes, regue em tempo seco, humedecendo a zona das raízes. Depois, ajuste à chuva e à humidade do solo.",
    "floracao": "Flores vermelhas discretas no fim do inverno ou início da primavera.",
    "solo": "Solo fresco e bem drenado, rico em matéria orgânica.",
    "resistencia_geada": "Em geral rústica no solo. Resguarde exemplares recém-plantados e vasos em períodos de geada forte.",
@@ -20603,7 +20603,7 @@
       7,
       8
      ],
-     "nota": "Use estacas tenras no início do verão ou semilenhosas com talão em julho/agosto. Evite contar com setembro ou outubro sem condições de enraizamento controladas."
+     "nota": "Use rebentos tenros no início do verão ou com base firme (semilenhosos) e talão (lasca de madeira velha) em julho/agosto. Setembro/outubro exigem condições controladas."
     },
     "sementeira": {
      "dificuldade": 2,
@@ -20616,7 +20616,7 @@
     "enxertia": {
      "dificuldade": 2,
      "meses": [],
-     "nota": "Prefira a estaquia com material de viveiro."
+     "nota": "Prefira multiplicar por estacas de material identificado de viveiro."
     },
     "alporquia": {
      "dificuldade": 2,
@@ -20647,7 +20647,7 @@
     "o_que": "em torrão"
    },
    "adubacao": "Espalhe uma camada de folhas, casca ou composto sobre a terra, longe do tronco. Só adube mais se crescer pouco ou uma análise mostrar falta de nutrientes.",
-   "rega": "Regue em períodos secos durante a instalação, com água suficiente para humedecer a zona das raízes. Depois, ajuste à chuva e à humidade do solo.",
+   "rega": "Enquanto a planta cria raízes, regue em tempo seco, humedecendo a zona das raízes. Depois, ajuste à chuva e à humidade do solo.",
    "floracao": "Cachos brancos no fim da primavera ou início do verão.",
    "solo": "Solo fértil, fresco e bem drenado.",
    "resistencia_geada": "Tolera frio depois de bem enraizado; evite exposição a ventos frios intensos.",
@@ -21120,7 +21120,7 @@
       3,
       4
      ],
-     "nota": "Para conservar uma cultivar, garfo à inglesa sob vidro sobre azevinho de semente. Use material de viveiro."
+     "nota": "Para conservar uma variedade, em viveiro protegido una à inglesa (cortes oblíquos) um ramo com gomos a um azevinho de semente que servirá de porta-enxerto."
     },
     "alporquia": {
      "dificuldade": 2,
@@ -21150,7 +21150,7 @@
     "o_que": "em torrão"
    },
    "adubacao": "Espalhe uma camada de folhas, casca ou composto sobre a terra, longe do tronco. Só adube mais se crescer pouco ou uma análise mostrar falta de nutrientes.",
-   "rega": "Regue em períodos secos durante a instalação, com água suficiente para humedecer a zona das raízes. Depois, ajuste à chuva e à humidade do solo.",
+   "rega": "Enquanto a planta cria raízes, regue em tempo seco, humedecendo a zona das raízes. Depois, ajuste à chuva e à humidade do solo.",
    "floracao": "Pequenas flores claras na primavera. Normalmente há plantas masculinas e femininas distintas.",
    "solo": "Solo fresco e bem drenado; tolera diversas texturas.",
    "resistencia_geada": "Em geral rústica no solo. Resguarde exemplares recém-plantados e vasos em períodos de geada forte.",
@@ -21609,7 +21609,7 @@
       6,
       7
      ],
-     "nota": "Corte pontas jovens e tenras no início do verão; mantenha humidade sem sol forte. Hormona de enraizamento; pode levar 6–12 semanas."
+     "nota": "Corte pontas jovens e tenras no início do verão; mantenha a humidade sem sol forte. Com hormona, o enraizamento pode levar 6–12 semanas."
     },
     "sementeira": {
      "dificuldade": 1,
@@ -21626,7 +21626,7 @@
       2,
       3
      ],
-     "nota": "Garfo lateral sobre bordo-japonês de semente com gomos a inchar. Em março, apenas no início."
+     "nota": "Em viveiro, una lateralmente um ramo com gomos (garfo) a um bordo-japonês de semente, com gomos do porta-enxerto a inchar. Em março, só no início."
     },
     "alporquia": {
      "dificuldade": 1,
@@ -22143,7 +22143,7 @@
      "meses": [
       3
      ],
-     "nota": "Prefira bolotas. Março refere-se apenas à enxertia de Fastigiata sobre segmentos de raiz de carvalho-alvarinho em bancada protegida."
+     "nota": "Prefira bolotas. Em março, só em bancada protegida, enxerte a variedade Fastigiata sobre segmentos de raiz de carvalho-alvarinho."
     },
     "alporquia": {
      "dificuldade": 4,
@@ -22170,8 +22170,8 @@
     "o_que": "raiz nua ou torrão, em repouso e sem encharcamento"
    },
    "adubacao": "Espalhe uma camada de folhas, casca ou composto sobre a terra, longe do tronco. Só adube mais se crescer pouco ou uma análise mostrar falta de nutrientes.",
-   "rega": "Regue em períodos secos durante a instalação, com água suficiente para humedecer a zona das raízes. Depois, ajuste à chuva e à humidade do solo.",
-   "floracao": "Amentilhos na primavera.",
+   "rega": "Enquanto a planta cria raízes, regue em tempo seco, humedecendo a zona das raízes. Depois, ajuste à chuva e à humidade do solo.",
+   "floracao": "Cachos pendentes de flores (amentilhos) na primavera.",
    "solo": "Solo profundo, fresco e bem drenado. Tolera diferentes texturas.",
    "resistencia_geada": "Em geral rústica no solo. Resguarde exemplares recém-plantados e vasos em períodos de geada forte.",
    "exposicao": "Sol ou meia-sombra.",
@@ -22603,7 +22603,7 @@
     "enxertia": {
      "dificuldade": 3,
      "meses": [],
-     "nota": "Prefira bolotas. Para conservar uma seleção por enxertia, consulte um viveiro."
+     "nota": "Prefira bolotas. Para conservar uma seleção por enxertia, peça orientação a um viveiro."
     },
     "alporquia": {
      "dificuldade": 4,
@@ -22631,8 +22631,8 @@
     "o_que": "raiz nua ou torrão, em repouso e sem encharcamento"
    },
    "adubacao": "Espalhe uma camada de folhas, casca ou composto sobre a terra, longe do tronco. Só adube mais se crescer pouco ou uma análise mostrar falta de nutrientes.",
-   "rega": "Mantenha humidade na instalação, sem encharcar permanentemente.",
-   "floracao": "Flores discretas na primavera, com amentilhos masculinos.",
+   "rega": "Mantenha a humidade enquanto a planta cria raízes, sem deixar o terreno permanentemente encharcado.",
+   "floracao": "Flores discretas na primavera, com cachos pendentes de flores (amentilhos) masculinos.",
    "solo": "Solo ácido a neutro, fresco mas drenado. Evite terreno calcário, que favorece a clorose.",
    "resistencia_geada": "Em geral rústica no solo. Resguarde exemplares recém-plantados e vasos em períodos de geada forte.",
    "toxicidade": null,
@@ -23067,7 +23067,7 @@
     "enxertia": {
      "dificuldade": 3,
      "meses": [],
-     "nota": "Prefira bolotas. Há registo de enxertia em estufa com êxito moderado."
+     "nota": "Prefira bolotas. Para conservar uma seleção, só em viveiro: há registo de enxertia em estufa com êxito moderado."
     },
     "alporquia": {
      "dificuldade": 4,
@@ -23095,7 +23095,7 @@
     "o_que": "raiz nua ou torrão, em repouso e sem encharcamento"
    },
    "adubacao": "Espalhe uma camada de folhas, casca ou composto sobre a terra, longe do tronco. Só adube mais se crescer pouco ou uma análise mostrar falta de nutrientes.",
-   "rega": "Regue em períodos secos durante a instalação, com água suficiente para humedecer a zona das raízes. Depois, ajuste à chuva e à humidade do solo.",
+   "rega": "Enquanto a planta cria raízes, regue em tempo seco, humedecendo a zona das raízes. Depois, ajuste à chuva e à humidade do solo.",
    "floracao": "Flores discretas na primavera.",
    "solo": "Prefere solos ácidos e drenados.",
    "resistencia_geada": "Em geral rústica no solo. Resguarde exemplares recém-plantados e vasos em períodos de geada forte.",
@@ -23515,7 +23515,7 @@
       6,
       7
      ],
-     "nota": "Experimente estacas tenras no início do verão, com calor de fundo. É um método difícil; julho pode resultar pior se os rebentos já estiverem demasiado firmes."
+     "nota": "No início do verão, experimente pontas tenras em vaso aquecido por baixo (calor de fundo). A pega é difícil; em julho os rebentos podem estar demasiado firmes."
     },
     "sementeira": {
      "dificuldade": 2,
@@ -23532,7 +23532,7 @@
       4,
       8
      ],
-     "nota": "Para conservar uma seleção em viveiro, escolha material compatível."
+     "nota": "Para conservar uma seleção, faça enxertia em viveiro com material e porta-enxerto compatíveis."
     },
     "alporquia": {
      "dificuldade": 2,
@@ -23564,7 +23564,7 @@
     "o_que": "raiz nua ou torrão"
    },
    "adubacao": "Espalhe uma camada de folhas, casca ou composto sobre a terra, longe do tronco. Só adube mais se crescer pouco ou uma análise mostrar falta de nutrientes.",
-   "rega": "Regue em períodos secos durante a instalação, com água suficiente para humedecer a zona das raízes. Depois, ajuste à chuva e à humidade do solo.",
+   "rega": "Enquanto a planta cria raízes, regue em tempo seco, humedecendo a zona das raízes. Depois, ajuste à chuva e à humidade do solo.",
    "floracao": "Flores brancas na primavera, habitualmente antes ou junto das folhas.",
    "solo": "Solo profundo, fértil e drenado.",
    "resistencia_geada": "Tolera o frio em repouso. Geadas tardias podem danificar rebentos ou flores.",
@@ -23583,9 +23583,9 @@
      "12": "Plante em repouso. Adie se o solo estiver gelado ou encharcado."
     },
     "enx": {
-     "3": "À inglesa com lingueta, em abrigo, com garfo dormente.",
-     "4": "Só no início do mês, à inglesa com lingueta em abrigo.",
-     "8": "Borbulha em lasca."
+     "3": "Em abrigo, una à inglesa com lingueta (cortes oblíquos encaixados) um ramo com gomos ainda em repouso.",
+     "4": "Só no início do mês, em abrigo, una à inglesa com lingueta (cortes oblíquos encaixados).",
+     "8": "Insira um gomo com um pedaço de casca e madeira (borbulha em lasca)."
     }
    },
    "revisao": {
@@ -24009,7 +24009,7 @@
       7,
       8
      ],
-     "nota": "Cultivares como Kanzan. Meses indicativos."
+     "nota": "Para conservar variedades como Kanzan, recorra a enxertia em viveiro. Os meses são indicativos."
     },
     "alporquia": {
      "dificuldade": 2,
@@ -24042,7 +24042,7 @@
     "o_que": "raiz nua ou torrão"
    },
    "adubacao": "Espalhe uma camada de folhas, casca ou composto sobre a terra, longe do tronco. Só adube mais se crescer pouco ou uma análise mostrar falta de nutrientes.",
-   "rega": "Regue em períodos secos durante a instalação, com água suficiente para humedecer a zona das raízes. Depois, ajuste à chuva e à humidade do solo.",
+   "rega": "Enquanto a planta cria raízes, regue em tempo seco, humedecendo a zona das raízes. Depois, ajuste à chuva e à humidade do solo.",
    "floracao": "Flores na primavera; a data varia com a variedade.",
    "solo": "Solo fértil, fresco e bem drenado.",
    "resistencia_geada": "Tolera o frio em repouso. Geadas tardias podem danificar rebentos ou flores.",
@@ -24057,9 +24057,9 @@
     },
     "alp": {},
     "enx": {
-     "3": "Garfo antes da rebentação.",
-     "7": "Borbulha em lasca a partir de meados do verão.",
-     "8": "Borbulha em lasca."
+     "3": "Use um ramo com gomos (garfo) antes de começarem a abrir.",
+     "7": "A partir de meados do verão, insira um gomo com casca e madeira (borbulha em lasca).",
+     "8": "Insira um gomo com casca e madeira (borbulha em lasca)."
     },
     "podas": {
      "6": "Com tempo seco no verão, retire só ramos secos, cruzados ou mal orientados até um ramo lateral. Evite podas fortes e cortes de inverno: maior risco de cancro.",
@@ -24538,10 +24538,10 @@
     "o_que": "raiz nua ou torrão, em repouso e sem encharcamento"
    },
    "adubacao": "Espalhe uma camada de folhas, casca ou composto sobre a terra, longe do tronco. Só adube mais se crescer pouco ou uma análise mostrar falta de nutrientes.",
-   "rega": "Regue em períodos secos durante a instalação, com água suficiente para humedecer a zona das raízes. Depois, ajuste à chuva e à humidade do solo.",
-   "floracao": "Amentilhos no fim do inverno ou primavera, conforme a espécie.",
+   "rega": "Enquanto a planta cria raízes, regue em tempo seco, humedecendo a zona das raízes. Depois, ajuste à chuva e à humidade do solo.",
+   "floracao": "Cachos pendentes de flores (amentilhos) no fim do inverno ou primavera, conforme a espécie.",
    "solo": "Em geral solo profundo e fresco; a tolerância a encharcamento varia por espécie.",
-   "resistencia_geada": "A tolerância varia entre espécies e variedades. Confirme a rusticidade da planta identificada.",
+   "resistencia_geada": "A tolerância varia entre espécies e variedades. Confirme a resistência ao frio da planta identificada.",
    "exposicao": "Sol pleno.",
    "autoctone": null,
    "toxicidade": null,
@@ -25004,7 +25004,7 @@
       7,
       8
      ],
-     "nota": "Para cultivares e híbridos, borbulha em escudo, de preferência sobre Cornus kousa. Trabalho de viveiro."
+     "nota": "Em viveiro, introduza um gomo com casca (borbulha em escudo), de preferência sobre Cornus kousa, para conservar variedades e híbridos."
     },
     "alporquia": {
      "dificuldade": 2,
@@ -25035,7 +25035,7 @@
     "o_que": "raiz nua ou torrão, em repouso e sem encharcamento"
    },
    "adubacao": "Espalhe uma camada de folhas, casca ou composto sobre a terra, longe do tronco. Só adube mais se crescer pouco ou uma análise mostrar falta de nutrientes.",
-   "rega": "Regue em períodos secos durante a instalação, com água suficiente para humedecer a zona das raízes. Depois, ajuste à chuva e à humidade do solo.",
+   "rega": "Enquanto a planta cria raízes, regue em tempo seco, humedecendo a zona das raízes. Depois, ajuste à chuva e à humidade do solo.",
    "floracao": "Brácteas vistosas do fim da primavera ao início do verão.",
    "solo": "Solo fértil e fresco, de ácido a neutro, bem drenado.",
    "resistencia_geada": "Em geral rústica no solo. Resguarde exemplares recém-plantados e vasos em períodos de geada forte.",
@@ -25519,7 +25519,7 @@
     "o_que": "raiz nua ou torrão, em repouso e sem encharcamento"
    },
    "adubacao": "Espalhe uma camada de folhas, casca ou composto sobre a terra, longe do tronco. Só adube mais se crescer pouco ou uma análise mostrar falta de nutrientes.",
-   "rega": "Regue em períodos secos durante a instalação, com água suficiente para humedecer a zona das raízes. Depois, ajuste à chuva e à humidade do solo.",
+   "rega": "Enquanto a planta cria raízes, regue em tempo seco, humedecendo a zona das raízes. Depois, ajuste à chuva e à humidade do solo.",
    "floracao": "Flores no verão e, com calor suficiente, até ao outono.",
    "solo": "Solo bem drenado. Evite zonas encharcadas.",
    "resistencia_geada": "Escolha um local quente e abrigado. Evite baixas sujeitas a geadas e proteja os vasos no inverno.",
@@ -25888,7 +25888,7 @@
       2,
       3
      ],
-     "nota": "Só para conservar uma seleção. Garfo lateral em viveiro no fim do inverno ou início da primavera. Meses indicativos."
+     "nota": "Só em viveiro e para conservar uma seleção: una lateralmente um ramo com gomos no fim do inverno ou início da primavera. Meses indicativos."
     },
     "alporquia": {
      "dificuldade": 3,
@@ -25920,7 +25920,7 @@
     "o_que": "raiz nua ou torrão, em repouso e sem encharcamento"
    },
    "adubacao": "Espalhe uma camada de folhas, casca ou composto sobre a terra, longe do tronco. Só adube mais se crescer pouco ou uma análise mostrar falta de nutrientes.",
-   "rega": "Regue em períodos secos durante a instalação, com água suficiente para humedecer a zona das raízes. Depois, ajuste à chuva e à humidade do solo.",
+   "rega": "Enquanto a planta cria raízes, regue em tempo seco, humedecendo a zona das raízes. Depois, ajuste à chuva e à humidade do solo.",
    "floracao": "Flores discretas antes ou perto da abertura das folhas.",
    "solo": "Solo fresco que retenha humidade, com boa drenagem.",
    "resistencia_geada": "Em geral rústica no solo. Resguarde exemplares recém-plantados e vasos em períodos de geada forte.",
@@ -26336,7 +26336,7 @@
       7,
       8
      ],
-     "nota": "Use estacas semilenhosas de rebentos do ano, quando a base estiver firme. Entre junho e agosto, escolha pelo estado do ramo, não apenas pelo mês."
+     "nota": "Corte rebentos do ano com base firme e ponta flexível (semilenhosos). De junho a agosto, escolha pelo estado do ramo."
     },
     "sementeira": {
      "dificuldade": 2,
@@ -26354,7 +26354,7 @@
       7,
       8
      ],
-     "nota": "Para cultivares: garfo de 1 ano sobre ginkgo de 2 anos em vaso, câmbios coincidentes; em estufa fria."
+     "nota": "Para conservar uma variedade, una ramo de 1 ano sobre ginkgo de 2 anos em vaso, alinhando a camada verde sob a casca (câmbio), em estufa fria."
     },
     "alporquia": {
      "dificuldade": 2,
@@ -26386,7 +26386,7 @@
     "o_que": "raiz nua ou torrão"
    },
    "adubacao": "Espalhe uma camada de folhas, casca ou composto sobre a terra, longe do tronco. Só adube mais se crescer pouco ou uma análise mostrar falta de nutrientes.",
-   "rega": "Regue em períodos secos durante a instalação, com água suficiente para humedecer a zona das raízes. Depois, ajuste à chuva e à humidade do solo.",
+   "rega": "Enquanto a planta cria raízes, regue em tempo seco, humedecendo a zona das raízes. Depois, ajuste à chuva e à humidade do solo.",
    "floracao": "Estruturas reprodutivas discretas na primavera; a espécie é gimnospérmica e não produz flores verdadeiras.",
    "solo": "Solo bem drenado. Evite zonas encharcadas.",
    "resistencia_geada": "Em geral rústica no solo. Resguarde exemplares recém-plantados e vasos em períodos de geada forte.",
@@ -26755,8 +26755,8 @@
    },
    "notas": {
     "enx": {
-     "7": "Borbulha em lasca sobre ginkgo de 2 a 3 anos.",
-     "8": "Borbulha em lasca sobre ginkgo de 2 a 3 anos."
+     "7": "Insira um gomo com casca e madeira (borbulha em lasca) em ginkgo de 2 a 3 anos.",
+     "8": "Insira um gomo com casca e madeira (borbulha em lasca) em ginkgo de 2 a 3 anos."
     },
     "plantar": {
      "1": "Plante em repouso. Adie se o solo estiver gelado ou encharcado.",
@@ -26783,7 +26783,7 @@
       6,
       7
      ],
-     "nota": "Use rebentos do ano já com a base firme (semilenhosos); ponha em terra leve e húmida. Com hormona, conte 6–12 semanas de enraizamento."
+     "nota": "Corte rebentos do ano com base firme e ponta flexível (semilenhosos). Ponha em mistura leve e húmida; com hormona, conte 6–12 semanas."
     },
     "sementeira": {
      "dificuldade": 1,
@@ -26796,7 +26796,7 @@
     "enxertia": {
      "dificuldade": 2,
      "meses": [],
-     "nota": "Para conservar um clone, a enxertia sobre plantas de semente é uma opção de viveiro."
+     "nota": "Para conservar uma seleção identificada, um viveiro pode enxertá-la sobre plantas obtidas de semente."
     },
     "alporquia": {
      "dificuldade": 3,
@@ -26829,7 +26829,7 @@
     "o_que": "raiz nua ou torrão"
    },
    "adubacao": "Espalhe uma camada de folhas, casca ou composto sobre a terra, longe do tronco. Só adube mais se crescer pouco ou uma análise mostrar falta de nutrientes.",
-   "rega": "Regue em períodos secos durante a instalação, com água suficiente para humedecer a zona das raízes. Depois, ajuste à chuva e à humidade do solo.",
+   "rega": "Enquanto a planta cria raízes, regue em tempo seco, humedecendo a zona das raízes. Depois, ajuste à chuva e à humidade do solo.",
    "floracao": "Flores discretas na primavera.",
    "solo": "Solo profundo, fresco e bem drenado, preferencialmente ácido ou neutro.",
    "resistencia_geada": "Em geral rústica no solo. Resguarde exemplares recém-plantados e vasos em períodos de geada forte.",
@@ -27256,7 +27256,7 @@
       8,
       9
      ],
-     "nota": "Estacas semilenhosas no fim do verão/início do outono, quando a base do rebento esteja firme; abrigo húmido mas ventilado, sem garantia de pega."
+     "nota": "No fim do verão/início do outono, corte rebentos do ano com base firme e ponta flexível (semilenhosos). Abrigue com humidade e ventilação; a pega é incerta."
     },
     "sementeira": {
      "dificuldade": 2,
@@ -27271,7 +27271,7 @@
      "meses": [
       3
      ],
-     "nota": "Garfo lateral em viveiro sobre magnólia da mesma espécie criada de semente."
+     "nota": "Em viveiro, una lateralmente um ramo com gomos a outra magnólia da mesma espécie, obtida de semente."
     },
     "alporquia": {
      "dificuldade": 1,
@@ -27303,7 +27303,7 @@
     "o_que": "em torrão, em solo drenado e sem geada"
    },
    "adubacao": "Espalhe uma camada de folhas, casca ou composto sobre a terra, longe do tronco. Só adube mais se crescer pouco ou uma análise mostrar falta de nutrientes.",
-   "rega": "Regue em períodos secos durante a instalação, com água suficiente para humedecer a zona das raízes. Depois, ajuste à chuva e à humidade do solo.",
+   "rega": "Enquanto a planta cria raízes, regue em tempo seco, humedecendo a zona das raízes. Depois, ajuste à chuva e à humidade do solo.",
    "floracao": "Flores brancas durante o verão, podendo prolongar-se para o outono.",
    "solo": "Solo rico em matéria orgânica, fresco e bem drenado.",
    "resistencia_geada": "Escolha local abrigado; geada forte e vento frio podem danificar a folhagem.",
@@ -27758,7 +27758,7 @@
      "meses": [
       8
      ],
-     "nota": "Para conservar cultivares, garfo lateral de verão em viveiro. Agosto é indicativo."
+     "nota": "Para conservar uma variedade, no verão um viveiro pode unir lateralmente um ramo com gomos a um porta-enxerto. Agosto é indicativo."
     },
     "alporquia": {
      "dificuldade": 2,
@@ -27789,7 +27789,7 @@
     "o_que": "em torrão, em solo drenado e sem geada"
    },
    "adubacao": "Espalhe uma camada de folhas, casca ou composto sobre a terra, longe do tronco. Só adube mais se crescer pouco ou uma análise mostrar falta de nutrientes.",
-   "rega": "Regue em períodos secos durante a instalação, com água suficiente para humedecer a zona das raízes. Depois, ajuste à chuva e à humidade do solo.",
+   "rega": "Enquanto a planta cria raízes, regue em tempo seco, humedecendo a zona das raízes. Depois, ajuste à chuva e à humidade do solo.",
    "floracao": "Flores antes das folhas, no fim do inverno ou início da primavera.",
    "solo": "Solo rico em matéria orgânica, fresco e drenado, de ácido a neutro.",
    "resistencia_geada": "Tolera o frio em repouso. Geadas tardias podem danificar rebentos ou flores.",
@@ -28217,7 +28217,7 @@
       8,
       9
      ],
-     "nota": "No verão, escolha ramos do ano com a base firme e a ponta flexível. Faça estacas semilenhosas em vaso protegido da desidratação."
+     "nota": "No verão, escolha ramos do ano com base firme e ponta flexível (semilenhosos). Mantenha as estacas em vaso protegidas da perda de água."
     },
     "sementeira": {
      "dificuldade": 2,
@@ -28232,7 +28232,7 @@
      "meses": [
       8
      ],
-     "nota": "Para conservar uma cultivar, borbulha em escudo sobre olaia de semente. Para a espécie, prefira semente."
+     "nota": "Para conservar uma variedade, introduza um gomo com casca (borbulha em escudo) numa olaia de semente. Para a espécie, prefira sementeira."
     },
     "alporquia": {
      "dificuldade": 3,
@@ -28263,7 +28263,7 @@
     "o_que": "raiz nua ou torrão, em repouso e sem encharcamento"
    },
    "adubacao": "Espalhe uma camada de folhas, casca ou composto sobre a terra, longe do tronco. Só adube mais se crescer pouco ou uma análise mostrar falta de nutrientes.",
-   "rega": "Regue em períodos secos durante a instalação, com água suficiente para humedecer a zona das raízes. Depois, ajuste à chuva e à humidade do solo.",
+   "rega": "Enquanto a planta cria raízes, regue em tempo seco, humedecendo a zona das raízes. Depois, ajuste à chuva e à humidade do solo.",
    "floracao": "Flores rosadas na primavera, em ramos antigos e por vezes no tronco.",
    "solo": "Solo bem drenado. Evite zonas encharcadas.",
    "resistencia_geada": "Tolera o frio em repouso. Geadas tardias podem danificar rebentos ou flores.",
@@ -28686,7 +28686,7 @@
      "meses": [
       3
      ],
-     "nota": "Prefira semente. Para seleções, fenda ou inglesa ainda em repouso. Março é indicativo."
+     "nota": "Prefira sementes. Para conservar uma seleção, em repouso, faça fenda (racha no porta-enxerto) ou à inglesa (cortes oblíquos). Março é indicativo."
     },
     "alporquia": {
      "dificuldade": 3,
@@ -28717,7 +28717,7 @@
     "o_que": "raiz nua ou torrão, em repouso e sem encharcamento"
    },
    "adubacao": "Espalhe uma camada de folhas, casca ou composto sobre a terra, longe do tronco. Só adube mais se crescer pouco ou uma análise mostrar falta de nutrientes.",
-   "rega": "Regue em períodos secos durante a instalação, com água suficiente para humedecer a zona das raízes. Depois, ajuste à chuva e à humidade do solo.",
+   "rega": "Enquanto a planta cria raízes, regue em tempo seco, humedecendo a zona das raízes. Depois, ajuste à chuva e à humidade do solo.",
    "floracao": "Flores geralmente brancas na primavera.",
    "solo": "Tolera vários solos; evite extremos de seca ou saturação durante a instalação.",
    "resistencia_geada": "Em geral rústica no solo. Resguarde exemplares recém-plantados e vasos em períodos de geada forte.",
@@ -29155,7 +29155,7 @@
       4,
       5
      ],
-     "nota": "Fenda cheia terminal no lançamento do ano de um pinheiro com 2–3 anos de plantação, vigoroso e são."
+     "nota": "Num pinheiro são e vigoroso, plantado há 2–3 anos, faça uma fenda na ponta do rebento do ano e insira o ramo com gomos (garfo)."
     },
     "alporquia": {
      "dificuldade": 4,
@@ -29199,8 +29199,8 @@
      "12": "Espere pelas primeiras chuvas e plante com o solo drenado."
     },
     "enx": {
-     "4": "Enxerte na segunda quinzena, quando as agulhas do garfo começam a despontar sob as escamas.",
-     "5": "Até meados do mês. Garfo em bisel até 6 cm, fita PVC e, por cima, saco de papel com plástico furado."
+     "4": "Na segunda quinzena, enxerte quando as agulhas do ramo a enxertar (garfo) começarem a aparecer sob as escamas.",
+     "5": "Até meados do mês, insira um ramo a enxertar (garfo) cortado em bisel até 6 cm. Prenda com fita PVC e proteja com saco de papel sob plástico furado."
     }
    },
    "legal": "Nemátodo da madeira do pinheiro: Decreto-Lei n.º 95/2011, na redação atual (alterado pelo DL n.º 123/2015, retificado pela Declaração n.º 38/2015 e alterado pelo DL n.º 9/2021), arts. 6.º–11.º e anexos. Na zona de restrição, abate e desramação exigem comunicação prévia pelo manifesto de abate, desramação e circulação (MADC); o transporte exige MADC, salvo exceções legais. As árvores com sintomas de declínio devem ser abatidas e os sobrantes eliminados segundo as regras aplicáveis, mesmo sem notificação. Os requisitos e prazos de remoção, tratamento e transporte dependem da zona, do material e da época (1 de novembro–1 de abril / 2 de abril–31 de outubro). Confirme o enquadramento da parcela com o ICNF; não guarde nem transporte material suspeito como lenha.",
@@ -29626,7 +29626,7 @@
       3,
       4
      ],
-     "nota": "Prefira estacas lenhosas. Para clones difíceis, consulte um viveiro sobre enxertia de incrustação. Meses indicativos."
+     "nota": "Prefira estacas de ramos maduros. Para clones difíceis, consulte um viveiro sobre enxertia de incrustação (encaixar um ramo num corte do porta-enxerto). Meses indicativos."
     },
     "alporquia": {
      "dificuldade": 2,
@@ -29658,7 +29658,7 @@
     "o_que": "raiz nua ou torrão, em repouso e sem encharcamento"
    },
    "adubacao": "Espalhe uma camada de folhas, casca ou composto sobre a terra, longe do tronco. Só adube mais se crescer pouco ou uma análise mostrar falta de nutrientes.",
-   "rega": "Regue em períodos secos durante a instalação, com água suficiente para humedecer a zona das raízes. Depois, ajuste à chuva e à humidade do solo.",
+   "rega": "Enquanto a planta cria raízes, regue em tempo seco, humedecendo a zona das raízes. Depois, ajuste à chuva e à humidade do solo.",
    "floracao": "Inflorescências globosas discretas na primavera.",
    "solo": "Solo profundo e fresco, bem drenado; tolera diversas texturas.",
    "resistencia_geada": "Em geral rústica no solo. Resguarde exemplares recém-plantados e vasos em períodos de geada forte.",
@@ -30111,7 +30111,7 @@
    },
    "adubacao": "Espalhe uma camada de folhas, casca ou composto sobre a terra, longe do tronco. Só adube mais se crescer pouco ou uma análise mostrar falta de nutrientes.",
    "rega": "Evite secura prolongada na zona das raízes quando jovem.",
-   "floracao": "Amentilhos no fim do inverno ou início da primavera.",
+   "floracao": "Cachos pendentes de flores (amentilhos) no fim do inverno ou início da primavera.",
    "solo": "Solo húmido, apropriado a margens e outros locais frescos.",
    "resistencia_geada": "Em geral rústica no solo. Resguarde exemplares recém-plantados e vasos em períodos de geada forte.",
    "toxicidade": null,
@@ -30516,7 +30516,7 @@
     "o_que": "raiz nua ou torrão"
    },
    "adubacao": "Espalhe uma camada de folhas, casca ou composto sobre a terra, longe do tronco. Só adube mais se crescer pouco ou uma análise mostrar falta de nutrientes.",
-   "rega": "Regue em períodos secos durante a instalação, com água suficiente para humedecer a zona das raízes. Depois, ajuste à chuva e à humidade do solo.",
+   "rega": "Enquanto a planta cria raízes, regue em tempo seco, humedecendo a zona das raízes. Depois, ajuste à chuva e à humidade do solo.",
    "floracao": "Flores pequenas do fim da primavera ao verão.",
    "solo": "Solo fresco, húmido mas drenado.",
    "resistencia_geada": "Em geral rústica no solo. Resguarde exemplares recém-plantados e vasos em períodos de geada forte.",
@@ -30900,7 +30900,7 @@
      "meses": [
       4
      ],
-     "nota": "Prefira bolotas. Abril refere-se apenas a um ensaio em viveiro com porta-enxertos de três anos e garfos colhidos no próprio dia. Não se aplica a árvores adultas."
+     "nota": "Prefira bolotas. Em abril, só num ensaio de viveiro, uniram ramos com gomos colhidos no próprio dia a porta-enxertos de três anos. Não aplique a árvores adultas."
     },
     "alporquia": {
      "dificuldade": 4,
@@ -30924,7 +30924,7 @@
    },
    "adubacao": "Espalhe uma camada de folhas, casca ou composto sobre a terra, longe do tronco. Só adube mais se crescer pouco ou uma análise mostrar falta de nutrientes.",
    "rega": "Regue enquanto a planta cria raízes. Depois regue em secas prolongadas; em vaso, deixe secar a superfície da mistura entre regas.",
-   "floracao": "Flores discretas na primavera, incluindo amentilhos masculinos.",
+   "floracao": "Flores discretas na primavera, incluindo cachos pendentes de flores (amentilhos) masculinos.",
    "solo": "Solo drenado, em geral ácido ou pouco calcário. Evite saturação prolongada.",
    "resistencia_geada": "Prefere invernos moderados; plantas jovens são mais vulneráveis a geadas fortes.",
    "exposicao": "Sol pleno.",
@@ -31401,7 +31401,7 @@
       7,
       8
      ],
-     "nota": "Corte pontas tenras no início do verão ou rebentos com base firme mais tarde; mantenha humidade, sem encharcar."
+     "nota": "Corte pontas tenras no início do verão ou ramos com base firme mais tarde. Mantenha a humidade sem encharcar."
     },
     "sementeira": {
      "dificuldade": 3,
@@ -31414,7 +31414,7 @@
     "enxertia": {
      "dificuldade": 3,
      "meses": [],
-     "nota": "Considere estacas de verão."
+     "nota": "Prefira estacas no verão."
     },
     "alporquia": {
      "dificuldade": 3,
@@ -31445,7 +31445,7 @@
     "o_que": "raiz nua ou torrão, em repouso e sem encharcamento"
    },
    "adubacao": "Espalhe uma camada de folhas, casca ou composto sobre a terra, longe do tronco. Só adube mais se crescer pouco ou uma análise mostrar falta de nutrientes.",
-   "rega": "Regue em períodos secos durante a instalação, com água suficiente para humedecer a zona das raízes. Depois, ajuste à chuva e à humidade do solo.",
+   "rega": "Enquanto a planta cria raízes, regue em tempo seco, humedecendo a zona das raízes. Depois, ajuste à chuva e à humidade do solo.",
    "floracao": "Flores brancas no verão.",
    "solo": "Solo fresco, bem drenado e de ácido a neutro.",
    "resistencia_geada": "Tolera frio em repouso; escolha local abrigado de ventos frios e secos.",
@@ -31853,7 +31853,7 @@
       4,
       8
      ],
-     "nota": "Em viveiro, borbulha em escudo. Meses indicativos para tílias."
+     "nota": "Em viveiro, introduza um gomo com casca (borbulha em escudo) no porta-enxerto. Meses indicativos para tílias."
     },
     "alporquia": {
      "dificuldade": 2,
@@ -31892,7 +31892,7 @@
     "o_que": "raiz nua ou torrão"
    },
    "adubacao": "Espalhe uma camada de folhas, casca ou composto sobre a terra, longe do tronco. Só adube mais se crescer pouco ou uma análise mostrar falta de nutrientes.",
-   "rega": "Regue em períodos secos durante a instalação, com água suficiente para humedecer a zona das raízes. Depois, ajuste à chuva e à humidade do solo.",
+   "rega": "Enquanto a planta cria raízes, regue em tempo seco, humedecendo a zona das raízes. Depois, ajuste à chuva e à humidade do solo.",
    "floracao": "Flores geralmente no verão, com variação entre espécies.",
    "solo": "Solo profundo, fresco e drenado; confirme as preferências da espécie.",
    "resistencia_geada": "A tília-de-folha-grande é rústica no solo. Proteja as raízes dos exemplares em vaso durante geadas fortes.",
@@ -31907,8 +31907,8 @@
      "12": "Plante em repouso. Adie se o solo estiver gelado ou encharcado. Reserve espaço para a árvore adulta."
     },
     "enx": {
-     "4": "Olho ativo se a casca descolar.",
-     "8": "Olho dormente se a casca descolar."
+     "4": "Insira um gomo com casca (borbulha ativa) se a casca do porta-enxerto se soltar facilmente.",
+     "8": "Insira um gomo com casca (borbulha dormente) se a casca do porta-enxerto se soltar; o gomo só rebenta na primavera seguinte."
     }
    },
    "foto": "Tilia",
@@ -32343,7 +32343,7 @@
       1,
       2
      ],
-     "nota": "A maioria dos viveiros não enxerta; quando o faz, usa garfo lateral ou inglês, de novembro a fevereiro."
+     "nota": "Em geral, os viveiros não enxertam. Quando necessário, de novembro a fevereiro unem um ramo com gomos lateralmente ou à inglesa (cortes oblíquos)."
     },
     "alporquia": {
      "dificuldade": 3,
@@ -32374,8 +32374,8 @@
     "o_que": "raiz nua ou torrão, em repouso e sem encharcamento"
    },
    "adubacao": "Espalhe uma camada de folhas, casca ou composto sobre a terra, longe do tronco. Só adube mais se crescer pouco ou uma análise mostrar falta de nutrientes.",
-   "rega": "Regue em períodos secos durante a instalação, com água suficiente para humedecer a zona das raízes. Depois, ajuste à chuva e à humidade do solo.",
-   "floracao": "Amentilhos que libertam pólen na primavera.",
+   "rega": "Enquanto a planta cria raízes, regue em tempo seco, humedecendo a zona das raízes. Depois, ajuste à chuva e à humidade do solo.",
+   "floracao": "Cachos pendentes de flores (amentilhos) que libertam pólen na primavera.",
    "solo": "Aceita solos ácidos e frescos a húmidos.",
    "resistencia_geada": "Em geral rústica no solo. Resguarde exemplares recém-plantados e vasos em períodos de geada forte.",
    "exposicao": "Sol pleno.",
@@ -32821,7 +32821,7 @@
       7,
       8
      ],
-     "nota": "Só para conservar cultivares em viveiro."
+     "nota": "Só para conservar variedades, peça enxertia a um viveiro."
     }
    },
    "metodo_recomendado": [
@@ -32865,9 +32865,9 @@
      "11": "Árvore de grande porte: reserve espaço para a copa e as raízes adultas; avalie a proximidade de edifícios e infraestruturas."
     },
     "enx": {
-     "3": "Garfo de fenda.",
-     "7": "Borbulha em escudo.",
-     "8": "Borbulha em T."
+     "3": "Insira um ramo com gomos (garfo) na racha do porta-enxerto (fenda).",
+     "7": "Introduza um gomo com casca (borbulha em escudo).",
+     "8": "Introduza um gomo com casca sob uma abertura em T (borbulha em T)."
     }
    },
    "foto": "Castanheiro-da-índia",
@@ -33315,7 +33315,7 @@
       9,
       10
      ],
-     "nota": "Estacas semilenhosas, preferencialmente no fim do verão; usar rebentos com base firme. A pega e a duração do enraizamento variam."
+     "nota": "No fim do verão, prefira estacas semilenhosas (base firme, ponta flexível). A pega e o tempo de enraizamento variam."
     },
     "sementeira": {
      "dificuldade": 3,
@@ -33353,7 +33353,7 @@
     "o_que": "em torrão"
    },
    "adubacao": "Espalhe uma camada de folhas, casca ou composto sobre a terra, longe do tronco. Só adube mais se crescer pouco ou uma análise mostrar falta de nutrientes.",
-   "rega": "Regue em períodos secos durante a instalação, com água suficiente para humedecer a zona das raízes. Depois, ajuste à chuva e à humidade do solo.",
+   "rega": "Enquanto a planta cria raízes, regue em tempo seco, humedecendo a zona das raízes. Depois, ajuste à chuva e à humidade do solo.",
    "floracao": "Flores pequenas na primavera. Os frutos surgem nas plantas femininas polinizadas.",
    "solo": "Solo bem drenado, de preferência com matéria orgânica.",
    "resistencia_geada": "Em geral rústica no solo. Resguarde exemplares recém-plantados e vasos em períodos de geada forte.",
@@ -33715,7 +33715,7 @@
       7,
       8
      ],
-     "nota": "Corte rebentos do ano com a base já firme (estacas semilenhosas), sem flores; enterre a base em terra ácida e húmida, evitando o encharcamento."
+     "nota": "Corte rebentos do ano sem flor, com base firme e ponta flexível (semilenhosos); ponha em mistura ácida e húmida, sem encharcar."
     },
     "sementeira": {
      "dificuldade": 3,
@@ -33733,7 +33733,7 @@
       1,
       2
      ],
-     "nota": "Nas azáleas, prefira estacas: as enxertadas deitam muitos rebentos do porta-enxerto."
+     "nota": "Prefira estacas de azálea: as plantas enxertadas produzem muitos rebentos do porta-enxerto (planta que dá as raízes)."
     },
     "alporquia": {
      "dificuldade": 1,
@@ -33768,7 +33768,7 @@
    "rega": "Prefira água da chuva, sobretudo se a água da torneira for calcária. Não deixe secar.",
    "floracao": "Normalmente na primavera. A época varia com espécie e variedade.",
    "solo": "Solo ácido, fresco e bem drenado.",
-   "resistencia_geada": "A geada pode danificar as flores. Confirme a rusticidade da variedade.",
+   "resistencia_geada": "A geada pode danificar as flores. Confirme a resistência ao frio da variedade.",
    "exposicao": "Luz filtrada, em local abrigado.",
    "autoctone": null,
    "notas": {
@@ -33776,8 +33776,8 @@
      "3": "Pode iniciar a alporquia no começo da primavera, em ramo são do ano anterior, depois do risco de geadas fortes."
     },
     "enx": {
-     "1": "Garfo lateral sobre rododendro novo da grossura de um lápis, logo acima do colo; em estufa aquecida.",
-     "2": "Garfo lateral sobre rododendro novo da grossura de um lápis, logo acima do colo; em estufa aquecida."
+     "1": "Em estufa aquecida, una lateralmente um ramo com gomos a um rododendro novo da grossura de um lápis, logo acima da base.",
+     "2": "Em estufa aquecida, una lateralmente um ramo com gomos a um rododendro novo da grossura de um lápis, logo acima da base."
     },
     "plantar": {
      "3": "Mantenha o torrão intacto. Evite plantar em terra gelada ou encharcada.",
@@ -34207,7 +34207,7 @@
       8,
       9
      ],
-     "nota": "Use estacas tenras na primavera/início do verão ou semilenhosas no verão; rebentos lenhosos no outono. Maio e setembro dependem do material disponível."
+     "nota": "Use rebentos tenros na primavera/início do verão; semilenhosos no verão; maduros e duros no outono. Em maio e setembro, confirme o estado do ramo."
     },
     "sementeira": {
      "dificuldade": 1,
@@ -34246,10 +34246,10 @@
     "o_que": "em torrão"
    },
    "adubacao": "Em terra fértil, geralmente basta uma camada de composto bem curtido. Em vaso, pode precisar de adubo regular; siga o rótulo.",
-   "rega": "Durante a instalação, que pode durar mais do que um verão, mantenha o solo húmido sem encharcar. Depois de bem enraizada no solo, tolera períodos secos; regue se a secura se prolongar.",
+   "rega": "Enquanto cria raízes, o que pode demorar mais de um verão, mantenha o solo húmido sem encharcar. Bem enraizada, tolera seca; regue se esta se prolongar.",
    "floracao": "Flores geralmente no verão e até ao início do outono. Evite a dispersão de sementes.",
    "solo": "Adapta-se a vários tipos de solo, incluindo calcários, desde que bem drenados. Evite encharcamento, sobretudo no inverno.",
-   "resistencia_geada": "Buddleja davidii é resistente ao frio, mas as geadas tardias podem danificar as folhas novas. O encharcamento no inverno pode causar perda da planta; a rusticidade não garante ausência de danos.",
+   "resistencia_geada": "Buddleja davidii é resistente ao frio, mas as geadas tardias podem danificar as folhas novas. O encharcamento no inverno pode causar perda da planta; a resistência ao frio não garante ausência de danos.",
    "exposicao": "Prefere sol pleno, onde floresce melhor; tolera meia-sombra.",
    "autoctone": false,
    "toxicidade": null,
@@ -34688,7 +34688,7 @@
       7,
       8
      ],
-     "nota": "No verão, colher estacas semilenhosas com talão de rebentos firmes na base, e proteger do frio durante o enraizamento."
+     "nota": "No verão, corte ramos com base firme (semilenhosos) e talão (lasca de madeira mais velha). Proteja do frio enquanto enraízam."
     },
     "sementeira": {
      "dificuldade": 3,
@@ -34702,7 +34702,7 @@
       4,
       5
      ],
-     "nota": "Em variedades difíceis de enraizar, um viveiro pode usar aproximação, mantendo as duas plantas enraizadas até à união. Meses por confirmar."
+     "nota": "Para variedades difíceis de enraizar, em viveiro una por aproximação as duas plantas ainda com raízes até os tecidos se ligarem. Meses por confirmar."
     },
     "alporquia": {
      "dificuldade": 1,
@@ -35128,7 +35128,7 @@
       9,
       10
      ],
-     "nota": "Corte rebentos sãos do ano com a base já firme (semilenhosos), sobretudo no verão e início do outono."
+     "nota": "No verão/início do outono, corte rebentos sãos do ano com base firme e ponta flexível (semilenhosos)."
     },
     "sementeira": {
      "dificuldade": 3,
@@ -35575,7 +35575,7 @@
       2,
       3
      ],
-     "nota": "Fenda em camélia de vaso com espessura de um lápis. Mantenha a união húmida e à sombra. Em março, só no início."
+     "nota": "Faça enxertia de fenda (racha no porta-enxerto) em camélia de vaso da grossura de um lápis. Mantenha a união húmida e à sombra. Em março, só no início."
     },
     "alporquia": {
      "dificuldade": 1,
@@ -35619,7 +35619,7 @@
      "3": "Pode iniciar a alporquia no começo da primavera, em ramo são do ano anterior, depois do risco de geadas fortes."
     },
     "estacas": {
-     "7": "Estacas semi-lenhosas."
+     "7": "Use ramos do ano com base firme e ponta flexível (estacas semilenhosas)."
     },
     "podas": {
      "4": "Depois de florir, retire ramos secos ou cruzados pela base; encurte só os que saem da forma, acima de uma folha. Evite cortes fortes.",
@@ -36075,7 +36075,7 @@
    "rega": "Mantenha a terra húmida durante o crescimento, sem encharcar. Em vaso, verifique a humidade da mistura com mais frequência.",
    "floracao": "Habitualmente do fim do verão ao outono. A época depende da variedade e do comprimento do dia.",
    "solo": "Solo fértil, fresco e bem drenado.",
-   "resistencia_geada": "A tolerância varia entre espécies e variedades. Confirme a rusticidade da planta identificada.",
+   "resistencia_geada": "A tolerância varia entre espécies e variedades. Confirme a resistência ao frio da planta identificada.",
    "exposicao": "Sol pleno.",
    "autoctone": null,
    "toxicidade": "O contacto com crisantemos pode provocar alergia na pele. Use luvas se notar irritação.",
@@ -36456,7 +36456,7 @@
       8,
       9
      ],
-     "nota": "Faça estacas semilenhosas no verão, com rebentos parcialmente firmes. A pega em setembro pode variar; não conte com outubro como época segura."
+     "nota": "No verão, faça estacas de ramos com base firme e ponta flexível (semilenhosos). Setembro pode variar; não conte com outubro como época segura."
     },
     "sementeira": {
      "dificuldade": 3,
@@ -36494,7 +36494,7 @@
     "o_que": "em torrão, em solo drenado e sem geada"
    },
    "adubacao": "Espalhe uma camada de folhas, casca ou composto sobre a terra, longe do tronco. Só adube mais se crescer pouco ou uma análise mostrar falta de nutrientes.",
-   "rega": "Regue em períodos secos durante a instalação, com água suficiente para humedecer a zona das raízes. Depois, ajuste à chuva e à humidade do solo.",
+   "rega": "Enquanto a planta cria raízes, regue em tempo seco, humedecendo a zona das raízes. Depois, ajuste à chuva e à humidade do solo.",
    "floracao": "Flores do inverno à primavera.",
    "solo": "Solo bem drenado. Evite zonas encharcadas.",
    "resistencia_geada": "Em geral tolera frio moderado; flores e pontas podem sofrer com geadas fortes.",
@@ -36888,7 +36888,7 @@
     "sementeira": {
      "dificuldade": 2,
      "meses": [],
-     "nota": "Sem época confirmada para este híbrido. Para conservar a cultivar, use estacas.",
+     "nota": "Para este híbrido, a época de sementeira não está confirmada. Para conservar a variedade, prefira estacas.",
      "fiel_variedade": false
     },
     "alporquia": {
@@ -36919,7 +36919,7 @@
     "o_que": "em torrão, em solo drenado e sem geada"
    },
    "adubacao": "Espalhe uma camada de folhas, casca ou composto sobre a terra, longe do tronco. Só adube mais se crescer pouco ou uma análise mostrar falta de nutrientes.",
-   "rega": "Regue em períodos secos durante a instalação, com água suficiente para humedecer a zona das raízes. Depois, ajuste à chuva e à humidade do solo.",
+   "rega": "Enquanto a planta cria raízes, regue em tempo seco, humedecendo a zona das raízes. Depois, ajuste à chuva e à humidade do solo.",
    "floracao": "Flores amarelas no início da primavera, antes das folhas.",
    "solo": "Solo fértil, fresco e bem drenado.",
    "resistencia_geada": "Em geral rústica no solo. Resguarde exemplares recém-plantados e vasos em períodos de geada forte.",
@@ -37415,7 +37415,7 @@
     "o_que": "em torrão"
    },
    "adubacao": "Espalhe uma camada de folhas, casca ou composto sobre a terra, longe do tronco. Só adube mais se crescer pouco ou uma análise mostrar falta de nutrientes.",
-   "rega": "Regue em períodos secos durante a instalação, com água suficiente para humedecer a zona das raízes. Depois, ajuste à chuva e à humidade do solo.",
+   "rega": "Enquanto a planta cria raízes, regue em tempo seco, humedecendo a zona das raízes. Depois, ajuste à chuva e à humidade do solo.",
    "floracao": "Cachos brancos na primavera se o aparo não retirar os botões.",
    "solo": "Solo fértil, fresco e bem drenado.",
    "resistencia_geada": "Os rebentos jovens podem sofrer geadas tardias; escolha lugar abrigado.",
@@ -37433,9 +37433,9 @@
      "4": "Apare Photinia × fraseri só se necessário, na primavera ou verão, para dar forma. Na sebe, corte pontas jovens com tesoura sem cortar folhas a meio. Evite cortes tardios: os rebentos novos sofrem com geadas de outono."
     },
     "estacas": {
-     "7": "Estacas semi-lenhosas de 10–15 cm, com hormona.",
-     "8": "Estacas semi-lenhosas de 10–15 cm, com hormona.",
-     "9": "Estacas semi-lenhosas de 10–15 cm, com hormona."
+     "7": "Use ramos com base firme e ponta flexível (semilenhosos) de 10–15 cm, com hormona.",
+     "8": "Use ramos com base firme e ponta flexível (semilenhosos) de 10–15 cm, com hormona.",
+     "9": "Use ramos com base firme e ponta flexível (semilenhosos) de 10–15 cm, com hormona."
     }
    },
    "revisao": {
@@ -37791,7 +37791,7 @@
       8,
       9
      ],
-     "nota": "Use estacas herbáceas enquanto houver rebentos tenros. Proteja do frio as variedades sensíveis."
+     "nota": "Use pontas tenras (estacas herbáceas) enquanto houver rebentos jovens. Proteja do frio as variedades sensíveis."
     },
     "sementeira": {
      "dificuldade": 2,
@@ -38243,7 +38243,7 @@
       4,
       5
      ],
-     "nota": "Para cultivares de glicínia-da-china, enxertia de fenda sobre raiz em viveiro. Em casa, prefira mergulhia."
+     "nota": "Para variedades de glicínia-da-china, em viveiro una um ramo com gomos a um segmento de raiz por enxertia de fenda (racha). Em casa, prefira mergulhia."
     }
    },
    "poda": [
@@ -38271,7 +38271,7 @@
     "o_que": "em torrão"
    },
    "adubacao": "Evite excesso de azoto (nutriente que estimula folhas). Adube mais só se a terra ou a força do crescimento o justificar.",
-   "rega": "Regue durante a instalação e em períodos secos, sobretudo em solos arenosos.",
+   "rega": "Regue enquanto cria raízes e em períodos secos, sobretudo em solos arenosos.",
    "floracao": "Cachos na primavera, em geral antes ou juntamente com as folhas.",
    "solo": "Solo fértil e bem drenado.",
    "resistencia_geada": "A geada de primavera pode danificar as flores e provocar a queda dos botões.",
@@ -38733,7 +38733,7 @@
       2,
       3
      ],
-     "nota": "Para cultivares, garfo lateral sobre Hamamelis virginiana. Elimine rebentos do porta-enxerto. Meses indicativos."
+     "nota": "Para conservar variedades, em viveiro una lateralmente um ramo com gomos sobre Hamamelis virginiana. Retire rebentos do porta-enxerto. Meses indicativos."
     },
     "alporquia": {
      "dificuldade": 2,
@@ -38763,10 +38763,10 @@
     "o_que": "em torrão, em repouso e sem encharcamento"
    },
    "adubacao": "Espalhe uma camada de folhas, casca ou composto sobre a terra, longe do tronco. Só adube mais se crescer pouco ou uma análise mostrar falta de nutrientes.",
-   "rega": "Regue em períodos secos durante a instalação, com água suficiente para humedecer a zona das raízes. Depois, ajuste à chuva e à humidade do solo.",
+   "rega": "Enquanto a planta cria raízes, regue em tempo seco, humedecendo a zona das raízes. Depois, ajuste à chuva e à humidade do solo.",
    "floracao": "Em muitas variedades, do fim do outono ao fim do inverno; confirme a espécie.",
    "solo": "Solo rico em matéria orgânica, fresco e drenado, preferencialmente ácido a neutro.",
-   "resistencia_geada": "A tolerância varia entre espécies e variedades. Confirme a rusticidade da planta identificada.",
+   "resistencia_geada": "A tolerância varia entre espécies e variedades. Confirme a resistência ao frio da planta identificada.",
    "exposicao": "Sol ou meia-sombra.",
    "autoctone": null,
    "toxicidade": null,
@@ -39137,8 +39137,8 @@
    },
    "notas": {
     "enx": {
-     "1": "Em bancada de viveiro.",
-     "2": "Em bancada de viveiro.",
+     "1": "Faça a enxertia em bancada de viveiro.",
+     "2": "Faça a enxertia em bancada de viveiro.",
      "3": "No início da primavera em porta-enxerto já estabelecido."
     }
    }
@@ -39175,7 +39175,7 @@
       1,
       2
      ],
-     "nota": "Para cultivares de Hibiscus syriacus em repouso, enxertia de viveiro sobre plantas de semente com um ano. À inglesa se os diâmetros forem semelhantes."
+     "nota": "Para variedades de Hibiscus syriacus em repouso, em viveiro una um ramo com gomos a planta de semente de um ano. À inglesa se os diâmetros forem semelhantes."
     },
     "alporquia": {
      "dificuldade": 1,
@@ -39206,7 +39206,7 @@
     "o_que": "raiz nua ou torrão, em repouso e sem encharcamento"
    },
    "adubacao": "Espalhe uma camada de folhas, casca ou composto sobre a terra, longe do tronco. Só adube mais se crescer pouco ou uma análise mostrar falta de nutrientes.",
-   "rega": "Regue em períodos secos durante a instalação, com água suficiente para humedecer a zona das raízes. Depois, ajuste à chuva e à humidade do solo.",
+   "rega": "Enquanto a planta cria raízes, regue em tempo seco, humedecendo a zona das raízes. Depois, ajuste à chuva e à humidade do solo.",
    "floracao": "Flores no verão e início do outono.",
    "solo": "Solo fértil, fresco e bem drenado.",
    "resistencia_geada": "O hibisco-da-Síria é rústico no solo depois de bem enraizado.",
@@ -39676,7 +39676,7 @@
    "adubacao": "Espalhe uma camada de folhas, casca ou composto sobre a terra, longe do tronco. Só adube mais se crescer pouco ou uma análise mostrar falta de nutrientes.",
    "rega": "Mantenha a humidade no primeiro ano. Regue também as plantas adultas em tempo quente e seco.",
    "floracao": "Em geral do verão ao início do outono.",
-   "solo": "Solo fresco e drenado. O pH pode afetar a cor em certas cultivares.",
+   "solo": "Use solo fresco e bem drenado. O pH pode afetar a cor em certas variedades.",
    "resistencia_geada": "Evite baixas onde se acumula ar frio. A geada tardia pode queimar os novos rebentos.",
    "exposicao": "Meia-sombra. Aceita sol se a terra não secar.",
    "autoctone": false,
@@ -40129,7 +40129,7 @@
       6,
       7
      ],
-     "nota": "Corte pontas jovens e tenras (estacas herbáceas) no início do verão, abaixo de um nó; retire as folhas inferiores e mantenha em terra húmida, sem sol direto."
+     "nota": "No início do verão, corte pontas tenras (estacas herbáceas) abaixo de um nó. Tire as folhas inferiores e mantenha em mistura húmida, sem sol direto."
     },
     "sementeira": {
      "dificuldade": 2,
@@ -40589,7 +40589,7 @@
       8,
       9
      ],
-     "nota": "Use ramos maduros no repouso ou, no verão, rebentos do ano já com a base firme (semilenhosos). Ponha em terra leve e húmida."
+     "nota": "Use ramos maduros e duros no repouso ou, no verão, rebentos com base firme e ponta flexível (semilenhosos). Ponha em mistura leve e húmida."
     },
     "sementeira": {
      "dificuldade": 2,
@@ -40624,7 +40624,7 @@
     "o_que": "em torrão, em solo drenado e sem geada"
    },
    "adubacao": "Em vaso, dê adubo durante o crescimento, seguindo o rótulo. Na terra, ajuste-o à força do crescimento e à fertilidade.",
-   "rega": "Regue em períodos secos durante a instalação, com água suficiente para humedecer a zona das raízes. Depois, ajuste à chuva e à humidade do solo.",
+   "rega": "Enquanto a planta cria raízes, regue em tempo seco, humedecendo a zona das raízes. Depois, ajuste à chuva e à humidade do solo.",
    "floracao": "Flores perfumadas no verão, podendo prolongar-se no início do outono.",
    "solo": "Solo fértil, fresco e bem drenado.",
    "resistencia_geada": "A planta bem enraizada tolera algum frio; dê abrigo a plantas jovens e de vaso.",
@@ -41410,7 +41410,7 @@
      "meses": [
       2
      ],
-     "nota": "Em viveiro, faça enxertia de mesa à inglesa simples com garfo vegetativo e porta-enxerto compatível, ambos em repouso. Proteja a união durante a cicatrização."
+     "nota": "Em viveiro, com ambos em repouso, una à inglesa (cortes oblíquos) um ramo com gomos a um porta-enxerto compatível. Proteja a união até cicatrizar."
     },
     "alporquia": {
      "dificuldade": 1,
@@ -41444,7 +41444,7 @@
     "o_que": "raiz nua ou torrão, em repouso e sem encharcamento"
    },
    "adubacao": "Espalhe uma camada de folhas, casca ou composto sobre a terra, longe do tronco. Só adube mais se crescer pouco ou uma análise mostrar falta de nutrientes.",
-   "rega": "Regue em períodos secos durante a instalação, com água suficiente para humedecer a zona das raízes. Depois, ajuste à chuva e à humidade do solo.",
+   "rega": "Enquanto a planta cria raízes, regue em tempo seco, humedecendo a zona das raízes. Depois, ajuste à chuva e à humidade do solo.",
    "floracao": "Inflorescências perfumadas na primavera.",
    "solo": "Solo fértil e bem drenado, em geral neutro a alcalino.",
    "resistencia_geada": "Em geral rústica no solo. Resguarde exemplares recém-plantados e vasos em períodos de geada forte.",
@@ -41896,7 +41896,7 @@
       8,
       9
      ],
-     "nota": "Corte rebentos do ano com a base já firme (semilenhosos); use terra drenante e mantenha humidade. Com hormona, conte 4–8 semanas."
+     "nota": "Corte rebentos do ano com base firme e ponta flexível (semilenhosos). Use mistura que escoe bem; com hormona, conte 4–8 semanas."
     },
     "sementeira": {
      "dificuldade": 1,
@@ -42388,7 +42388,7 @@
     "o_que": "em torrão"
    },
    "adubacao": "Em vaso, dê adubo durante o crescimento, seguindo o rótulo. Na terra, ajuste-o à força do crescimento e à fertilidade.",
-   "rega": "Regue em tempo seco durante a instalação. Depois de bem enraizado, tolera seca e beneficia de regas profundas ocasionais.",
+   "rega": "Regue em tempo seco enquanto cria raízes. Depois de bem enraizado, tolera seca e beneficia de regas profundas ocasionais.",
    "floracao": "Flores do verão ao início do outono, com calor suficiente.",
    "solo": "Solo fresco e bem drenado.",
    "resistencia_geada": "Escolha um local sem geadas. Proteja os vasos no inverno.",
@@ -42789,7 +42789,7 @@
       9,
       10
      ],
-     "nota": "Faça estacas semilenhosas no fim do verão e outono, ou lenhosas do fim do outono ao inverno. Julho pode ser cedo para material semilenhoso."
+     "nota": "Faça estacas semilenhosas (base firme) no fim do verão/outono; no fim do outono e inverno, use ramos maduros e duros. Julho pode ser cedo."
     },
     "sementeira": {
      "dificuldade": 2,
@@ -42836,7 +42836,7 @@
     "o_que": "em torrão"
    },
    "adubacao": "Espalhe uma camada de folhas, casca ou composto sobre a terra, longe do tronco. Só adube mais se crescer pouco ou uma análise mostrar falta de nutrientes.",
-   "rega": "Regue em períodos secos durante a instalação, com água suficiente para humedecer a zona das raízes. Depois, ajuste à chuva e à humidade do solo.",
+   "rega": "Enquanto a planta cria raízes, regue em tempo seco, humedecendo a zona das raízes. Depois, ajuste à chuva e à humidade do solo.",
    "floracao": "Cachos brancos na primavera, se não tiverem sido retirados no aparo.",
    "solo": "Solo fértil, fresco e bem drenado.",
    "resistencia_geada": "Em geral rústica no solo. Resguarde exemplares recém-plantados e vasos em períodos de geada forte.",
@@ -42857,8 +42857,8 @@
     },
     "alp": {},
     "estacas": {
-     "7": "Estacas semi-lenhosas de 15 cm, cortando as folhas ao meio.",
-     "8": "Estacas semi-lenhosas de 15 cm, cortando as folhas ao meio."
+     "7": "Use ramos com base firme e ponta flexível (semilenhosos) de 15 cm; corte as folhas ao meio.",
+     "8": "Use ramos com base firme e ponta flexível (semilenhosos) de 15 cm; corte as folhas ao meio."
     }
    },
    "revisao": {
@@ -43189,7 +43189,7 @@
       7,
       8
      ],
-     "nota": "Na primavera ou início do verão, corte rebentos novos ainda tenros, sem flor; ponha logo em substrato drenante e mantenha humidade sem encharcar."
+     "nota": "Na primavera/início do verão, corte rebentos tenros sem flor. Ponha logo em mistura para vaso que escoe bem e mantenha húmida, sem encharcar."
     },
     "sementeira": {
      "dificuldade": 3,
@@ -43610,7 +43610,7 @@
      "meses": [
       3
      ],
-     "nota": "Em Osmanthus fragrans prefira estacas. Fenda ou inglesa no início da primavera, com março apenas indicativo."
+     "nota": "Para Osmanthus fragrans, prefira estacas. Em março, só como indicação, faça fenda (racha) ou à inglesa (cortes oblíquos) no início da primavera."
     },
     "alporquia": {
      "dificuldade": 1,
@@ -43639,10 +43639,10 @@
     "o_que": "em torrão, em solo drenado e sem geada"
    },
    "adubacao": "Espalhe uma camada de folhas, casca ou composto sobre a terra, longe do tronco. Só adube mais se crescer pouco ou uma análise mostrar falta de nutrientes.",
-   "rega": "Regue em períodos secos durante a instalação, com água suficiente para humedecer a zona das raízes. Depois, ajuste à chuva e à humidade do solo.",
+   "rega": "Enquanto a planta cria raízes, regue em tempo seco, humedecendo a zona das raízes. Depois, ajuste à chuva e à humidade do solo.",
    "floracao": "Há espécies de floração primaveril e outras de floração outonal; identifique a planta.",
    "solo": "Solo fértil e bem drenado, com matéria orgânica.",
-   "resistencia_geada": "A tolerância varia entre espécies e variedades. Confirme a rusticidade da planta identificada.",
+   "resistencia_geada": "A tolerância varia entre espécies e variedades. Confirme a resistência ao frio da planta identificada.",
    "exposicao": "Sol ou meia-sombra.",
    "autoctone": null,
    "toxicidade": null,
@@ -44026,7 +44026,7 @@
       8,
       9
      ],
-     "nota": "Use estacas semilenhosas de rebentos do ano, quando a base estiver firme. Entre julho e setembro, escolha o ramo pela maturação, não apenas pelo mês."
+     "nota": "Corte ramos do ano com base firme e ponta flexível (semilenhosos) de julho a setembro, conforme a maturação, não só o mês."
     },
     "sementeira": {
      "dificuldade": 2,
@@ -44073,7 +44073,7 @@
    "toxicidade": null,
    "notas": {
     "estacas": {
-     "8": "Estacas semi-lenhosas."
+     "8": "Use ramos do ano com base firme e ponta flexível (estacas semilenhosas)."
     },
     "plantar": {
      "5": "Aclimate ao exterior e espere que passe o risco de geada. Em locais frios prefira vaso com abrigo no inverno.",
@@ -44489,7 +44489,7 @@
       8,
       9
      ],
-     "nota": "No fim da primavera use pontas tenras; no verão, ramos do ano com a base firme (semilenhosos). Enraíze em vaso aquecido por baixo, 4–8 semanas; abrigue no primeiro inverno."
+     "nota": "No fim da primavera, use pontas tenras; no verão, ramos com base firme (semilenhosos). Enraíze em vaso aquecido por baixo (calor de fundo), 4–8 semanas; abrigue no primeiro inverno."
     },
     "sementeira": {
      "dificuldade": 2,
@@ -44529,7 +44529,7 @@
    "adubacao": "Em vaso, dê adubo durante o crescimento, seguindo o rótulo. Na terra, ajuste-o à força do crescimento e à fertilidade.",
    "rega": "Mantenha a terra húmida durante o crescimento, sem encharcar. Em vaso, verifique a humidade da mistura com mais frequência.",
    "floracao": "Flores roxas habitualmente do fim do verão ao outono.",
-   "solo": "Substrato fértil, húmido mas bem drenado.",
+   "solo": "Use mistura fértil para vaso que escoe bem; mantenha-a húmida, mas não encharcada.",
    "resistencia_geada": "Sensível a geadas. Proteja em local abrigado e mantenha os vasos sem geada no inverno.",
    "toxicidade": null,
    "notas": {
@@ -44936,7 +44936,7 @@
       8,
       9
      ],
-     "nota": "Se estiver seco, regue o porta-enxerto nas duas semanas antes; na primavera, corte acima da borbulha."
+     "nota": "Se o solo estiver seco, regue a planta que dá as raízes nas duas semanas anteriores. Na primavera, corte acima do gomo enxertado (borbulha)."
     },
     "alporquia": {
      "dificuldade": 1,
@@ -44987,10 +44987,10 @@
     "o_que": "raiz nua ou torrão, em repouso e sem encharcamento"
    },
    "adubacao": "Use composto e ajuste o adubo à força do crescimento. Em vaso, durante o crescimento, siga a quantidade indicada no rótulo do adubo para roseiras.",
-   "rega": "Regue em estiagem e durante a instalação, de preferência na base. Em vaso, controle a humidade com frequência.",
+   "rega": "Regue em tempo seco e enquanto cria raízes, de preferência na base. Em vaso, controle a humidade com frequência.",
    "floracao": "Da primavera ao outono, em função de a variedade ser remontante ou de floração única.",
    "solo": "Solo fértil, profundo, fresco e drenado.",
-   "resistencia_geada": "A tolerância varia entre espécies e variedades. Confirme a rusticidade da planta identificada.",
+   "resistencia_geada": "A tolerância varia entre espécies e variedades. Confirme a resistência ao frio da planta identificada.",
    "exposicao": "Sol pleno.",
    "autoctone": null,
    "toxicidade": null,
@@ -45001,9 +45001,9 @@
     },
     "alp": {},
     "enx": {
-     "7": "Borbulha em T em roseira-brava, com tempo fresco.",
+     "7": "Com tempo fresco, introduza um gomo com casca sob uma abertura em T (borbulha em T) na roseira-brava.",
      "8": "Use um ramo que já deu flor, sem folhas; ate com fita de borracha ou ráfia húmida.",
-     "9": "Borbulha em T no fim do verão, com tempo fresco."
+     "9": "No fim do verão, com tempo fresco, introduza um gomo com casca sob uma abertura em T na roseira-brava."
     },
     "estacas": {
      "1": "Desde meados do outono, use estacas lenhosas quando o ramo estiver em repouso.",
@@ -45471,7 +45471,7 @@
    "adubacao": "Em vaso, dê adubo durante o crescimento, seguindo o rótulo. Na terra, ajuste-o à força do crescimento e à fertilidade.",
    "rega": "Regue no crescimento sem saturar; no inverno reduza bastante.",
    "floracao": "Da primavera ao outono, conforme variedade e temperatura.",
-   "solo": "Substrato fértil e bem drenado. Deixe o recipiente escoar livremente.",
+   "solo": "Use mistura fértil para vaso que escoe bem. Deixe a água sair livremente do recipiente.",
    "resistencia_geada": "Sensível a geadas. Proteja em local abrigado e mantenha os vasos sem geada no inverno.",
    "exposicao": "Sol pleno.",
    "autoctone": null,
@@ -45859,7 +45859,7 @@
    "rega": "Regue enquanto a planta cria raízes. Depois regue em secas prolongadas; em vaso, deixe secar a superfície da mistura entre regas.",
    "floracao": "Pode florir na primavera ou no verão, conforme a espécie.",
    "solo": "Solo drenado. Várias espécies toleram salinidade e solos pobres.",
-   "resistencia_geada": "A tolerância varia entre espécies e variedades. Confirme a rusticidade da planta identificada.",
+   "resistencia_geada": "A tolerância varia entre espécies e variedades. Confirme a resistência ao frio da planta identificada.",
    "exposicao": "Sol pleno.",
    "autoctone": null,
    "toxicidade": null,
@@ -46310,7 +46310,7 @@
     10
    ],
    "adubacao": "Misture composto bem curtido na preparação da terra. Ajuste o adubo à fertilidade do solo e à força do crescimento.",
-   "rega": "Mantenha humidade regular na instalação e durante o crescimento dos frutos. Regue em estiagem, sem encharcar.",
+   "rega": "Mantenha humidade regular enquanto cria raízes e durante o crescimento dos frutos. Regue em tempo seco, sem encharcar.",
    "floracao": "Flores masculinas e femininas na mesma planta durante o crescimento de verão.",
    "solo": "Solo fértil e bem drenado.",
    "resistencia_geada": "Sensível à geada. Instale no exterior quando tiver passado o risco.",
@@ -46653,7 +46653,7 @@
     12
    ],
    "adubacao": "Misture composto bem curtido na preparação da terra. Ajuste o adubo à fertilidade do solo e à força do crescimento.",
-   "rega": "Regue para manter humidade regular durante a instalação e crescimento das folhas.",
+   "rega": "Regue regularmente enquanto as plantas criam raízes e as folhas crescem.",
    "floracao": "Em cultivo de folha, colhe-se antes da subida à flor.",
    "solo": "Solo fértil e bem drenado.",
    "resistencia_geada": "Depois de as plantas estarem bem enraizadas, toleram geadas ligeiras; proteja as mudas do frio forte.",
@@ -46991,7 +46991,7 @@
     12
    ],
    "adubacao": "Misture composto bem curtido na preparação da terra. Ajuste o adubo à fertilidade do solo e à força do crescimento.",
-   "rega": "Regue para manter humidade regular durante a instalação e crescimento das folhas.",
+   "rega": "Regue regularmente enquanto as plantas criam raízes e as folhas crescem.",
    "floracao": "Colhe-se antes da floração. Deixe florescer apenas se o objetivo for produzir semente.",
    "solo": "Solo fértil e bem drenado.",
    "resistencia_geada": "Depois de as plantas estarem bem enraizadas, toleram geadas ligeiras; proteja as mudas do frio forte.",
@@ -47604,10 +47604,10 @@
     3
    ],
    "adubacao": "Misture composto bem curtido na preparação da terra. Ajuste o adubo à fertilidade do solo e à força do crescimento.",
-   "rega": "Regue para manter humidade regular durante a instalação e crescimento das folhas.",
+   "rega": "Regue regularmente enquanto as plantas criam raízes e as folhas crescem.",
    "floracao": "Colhe-se antes da floração. Deixe florescer apenas se o objetivo for produzir semente.",
    "solo": "Solo fértil, profundo, com humidade regular e boa drenagem.",
-   "resistencia_geada": "Cultivares de inverno toleram mais frio que as de verão.",
+   "resistencia_geada": "As variedades de inverno toleram mais frio do que as de verão.",
    "exposicao": "Sol pleno.",
    "autoctone": null,
    "toxicidade": "Não dê alho-francês a cães ou gatos, cru ou cozinhado. Pode danificar os glóbulos vermelhos e provocar anemia.",
@@ -48250,7 +48250,7 @@
     11
    ],
    "adubacao": "Se a terra já tem matéria orgânica, não adube por rotina. Em vaso, use no verão adubo rico em potássio, seguindo o rótulo.",
-   "rega": "Regue na instalação e em seca sem deixar o terreno encharcado.",
+   "rega": "Regue enquanto a planta cria raízes e em períodos secos, sem encharcar o terreno.",
    "floracao": null,
    "solo": "Solo quente, solto e bem drenado.",
    "resistencia_geada": "Sensível à geada. Instale no exterior quando tiver passado o risco.",
@@ -48529,7 +48529,7 @@
     10
    ],
    "adubacao": "Em vaso, dê regularmente adubo para hortícolas de fruto, seguindo o rótulo. Na terra, ajuste-o à fertilidade.",
-   "rega": "Mantenha humidade regular na instalação e durante o crescimento dos frutos. Regue em estiagem, sem encharcar.",
+   "rega": "Mantenha humidade regular enquanto cria raízes e durante o crescimento dos frutos. Regue em tempo seco, sem encharcar.",
    "floracao": "As flores aparecem durante o crescimento, antes da formação dos frutos.",
    "solo": "Solo fértil e bem drenado.",
    "resistencia_geada": "Sensível à geada. Instale no exterior quando tiver passado o risco.",
@@ -50182,7 +50182,7 @@
     11
    ],
    "adubacao": "Misture composto bem curtido na preparação da terra. Ajuste o adubo à fertilidade do solo e à força do crescimento.",
-   "rega": "Regue para manter humidade regular durante a instalação e crescimento das folhas.",
+   "rega": "Regue regularmente enquanto as plantas criam raízes e as folhas crescem.",
    "floracao": "Colha antes de subir à flor; o calor ou o stresse hídrico podem antecipar a floração.",
    "solo": "Solo fértil e bem drenado.",
    "resistencia_geada": "A tolerância depende do tipo. Proteja folhas destinadas à colheita e mudas de geadas fortes.",
@@ -50511,7 +50511,7 @@
     2
    ],
    "adubacao": "Misture composto bem curtido na preparação da terra. Ajuste o adubo à fertilidade do solo e à força do crescimento.",
-   "rega": "Regue para manter humidade regular durante a instalação e crescimento das folhas.",
+   "rega": "Regue regularmente enquanto as plantas criam raízes e as folhas crescem.",
    "floracao": "Colhe-se antes da floração. Deixe florescer apenas se o objetivo for produzir semente.",
    "solo": "Solo fértil, firme e bem drenado, que mantenha humidade.",
    "resistencia_geada": "A tolerância ao frio varia com a variedade; as couves de inverno já bem enraizadas suportam mais que as mudas.",
@@ -50863,7 +50863,7 @@
     3
    ],
    "adubacao": "Misture composto bem curtido na preparação da terra. Ajuste o adubo à fertilidade do solo e à força do crescimento.",
-   "rega": "Regue na instalação e regularmente durante a formação das inflorescências.",
+   "rega": "Regue enquanto cria raízes e regularmente enquanto se formam as cabeças de flores.",
    "floracao": "Colha as inflorescências antes de abrirem as flores.",
    "solo": "Solo fértil, firme e bem drenado, que retenha humidade.",
    "resistencia_geada": "Depois de as plantas estarem bem enraizadas, toleram geadas ligeiras; proteja as mudas do frio forte.",
@@ -51589,7 +51589,7 @@
     3
    ],
    "adubacao": "Misture composto bem curtido na preparação da terra. Ajuste o adubo à fertilidade do solo e à força do crescimento.",
-   "rega": "Regue para manter humidade regular durante a instalação e crescimento das folhas.",
+   "rega": "Regue regularmente enquanto as plantas criam raízes e as folhas crescem.",
    "floracao": "Colhe-se antes da floração. Deixe florescer apenas se o objetivo for produzir semente.",
    "solo": "Solo fértil, firme e bem drenado, que mantenha humidade.",
    "resistencia_geada": "A tolerância ao frio varia com a variedade; as couves de inverno já bem enraizadas suportam mais que as mudas.",
@@ -51944,7 +51944,7 @@
     2
    ],
    "adubacao": "Misture composto bem curtido na preparação da terra. Ajuste o adubo à fertilidade do solo e à força do crescimento.",
-   "rega": "Regue para manter humidade regular durante a instalação e crescimento das folhas.",
+   "rega": "Regue regularmente enquanto as plantas criam raízes e as folhas crescem.",
    "floracao": "Colhe-se antes da floração. Deixe florescer apenas se o objetivo for produzir semente.",
    "solo": "Solo fértil, firme e bem drenado, que mantenha humidade.",
    "resistencia_geada": "A tolerância ao frio varia com a variedade; as couves de inverno já bem enraizadas suportam mais que as mudas.",
@@ -52298,7 +52298,7 @@
     10
    ],
    "adubacao": "Misture composto bem curtido na preparação da terra. Ajuste o adubo à fertilidade do solo e à força do crescimento.",
-   "rega": "Mantenha humidade regular na instalação e durante o crescimento dos frutos. Regue em estiagem, sem encharcar.",
+   "rega": "Mantenha humidade regular enquanto cria raízes e durante o crescimento dos frutos. Regue em tempo seco, sem encharcar.",
    "floracao": "Flores masculinas e femininas na mesma planta durante o crescimento de verão.",
    "solo": "Solo fértil e bem drenado.",
    "resistencia_geada": "Sensível à geada. Instale no exterior quando tiver passado o risco.",
@@ -52671,7 +52671,7 @@
     11
    ],
    "adubacao": "Misture composto bem curtido na preparação da terra. Ajuste o adubo à fertilidade do solo e à força do crescimento.",
-   "rega": "Regue para manter humidade regular durante a instalação e crescimento das folhas.",
+   "rega": "Regue regularmente enquanto as plantas criam raízes e as folhas crescem.",
    "floracao": "Colha antes de subir à flor; o calor ou o stresse hídrico podem antecipar a floração.",
    "solo": "Solo fértil e bem drenado.",
    "resistencia_geada": "A tolerância depende da variedade. Use abrigo ligeiro para proteger folhas e mudas quando houver geada.",
@@ -52983,7 +52983,7 @@
     6
    ],
    "adubacao": "Adube conforme a análise da terra. Evite muito azoto (nutriente que favorece folhas), sobretudo se as raízes tiverem muitos nódulos que ajudam a obter azoto.",
-   "rega": "Regue em estiagem na floração e formação das vagens. Evite encharcar.",
+   "rega": "Regue em tempo seco durante a floração e formação das vagens. Evite encharcar.",
    "floracao": "Floresce durante o crescimento, antes da formação das vagens. A época varia com a sementeira.",
    "solo": "Solo fértil e bem drenado.",
    "resistencia_geada": "Plantas jovens toleram frio ligeiro. Proteja flores e vagens da geada.",
@@ -53278,7 +53278,7 @@
     }
    ],
    "adubacao": "Misture composto bem curtido na preparação da terra. Ajuste o adubo à fertilidade do solo e à força do crescimento.",
-   "rega": "Regue na instalação e em seca prolongada. Após a colheita, deixe desenvolver a rama.",
+   "rega": "Regue enquanto cria raízes e em seca prolongada. Após a colheita, deixe desenvolver a rama.",
    "floracao": "Floresce na rama que cresce após a fase de colheita dos turões.",
    "solo": "Solo profundo e drenado; evite encharcamento no inverno.",
    "resistencia_geada": "As coroas em repouso toleram frio, mas os turões novos podem sofrer com a geada.",
@@ -53637,7 +53637,7 @@
     5
    ],
    "adubacao": "Misture composto bem curtido na preparação da terra. Ajuste o adubo à fertilidade do solo e à força do crescimento.",
-   "rega": "Regue para manter humidade regular durante a instalação e crescimento das folhas.",
+   "rega": "Regue regularmente enquanto as plantas criam raízes e as folhas crescem.",
    "floracao": "Colha antes de subir à flor; calor e falta de água favorecem a subida.",
    "solo": "Solo fértil, fresco e bem drenado.",
    "resistencia_geada": "Depois de as plantas estarem bem enraizadas, toleram geadas ligeiras; proteja as mudas do frio forte.",
@@ -53932,7 +53932,7 @@
     6
    ],
    "adubacao": "Adube conforme a análise da terra. Evite muito azoto (nutriente que favorece folhas), sobretudo se as raízes tiverem muitos nódulos que ajudam a obter azoto.",
-   "rega": "Regue em estiagem na floração e formação das vagens. Evite encharcar.",
+   "rega": "Regue em tempo seco durante a floração e formação das vagens. Evite encharcar.",
    "floracao": "Floresce durante o crescimento, antes da formação das vagens. A época varia com a sementeira.",
    "solo": "Solo fértil e bem drenado.",
    "resistencia_geada": "Variedades de outono toleram algum frio depois de bem enraizadas. Flores e mudas sujeitas a geada forte podem precisar de abrigo.",
@@ -55789,7 +55789,7 @@
     10
    ],
    "adubacao": "Misture composto bem curtido na preparação da terra. Ajuste o adubo à fertilidade do solo e à força do crescimento.",
-   "rega": "Mantenha humidade regular na instalação e durante o crescimento dos frutos. Regue em estiagem, sem encharcar.",
+   "rega": "Mantenha humidade regular enquanto cria raízes e durante o crescimento dos frutos. Regue em tempo seco, sem encharcar.",
    "floracao": "Floresce durante o crescimento. A necessidade de polinização depende da cultura e da variedade.",
    "solo": "Solo quente, rico em matéria orgânica e drenado.",
    "resistencia_geada": "Sensível à geada. Instale no exterior quando tiver passado o risco.",
@@ -57929,10 +57929,10 @@
     }
    ],
    "adubacao": "Em vaso, adube enquanto as folhas estão verdes, seguindo o rótulo do adubo para bolbos. Em terra fértil, dispense reforços desnecessários.",
-   "rega": "Regue na instalação e em seca durante o crescimento. Deixe a folhagem secar naturalmente.",
+   "rega": "Regue enquanto cria raízes e em períodos secos durante o crescimento. Deixe a folhagem secar naturalmente.",
    "floracao": "Do fim do inverno à primavera, conforme a espécie e a variedade.",
    "solo": "Solo bem drenado. Evite zonas encharcadas.",
-   "resistencia_geada": "A tolerância varia entre espécies e variedades. Confirme a rusticidade da planta identificada.",
+   "resistencia_geada": "A tolerância varia entre espécies e variedades. Confirme a resistência ao frio da planta identificada.",
    "exposicao": "Sol ou meia-sombra.",
    "autoctone": null,
    "legal": "Não recolha narcisos silvestres protegidos, incluindo Narcissus triandrus; use bolbos de viveiro. Decreto-Lei n.º 140/99, anexos B-II e B-IV, conforme o táxon.",
@@ -58560,8 +58560,8 @@
    "notas": {
     "estacas": {},
     "plantar": {
-     "5": "Confirme a rusticidade da espécie. Aclimate ao exterior e espere que passe o risco de geada. Em locais frios prefira vaso com abrigo no inverno.",
-     "6": "Confirme a rusticidade da espécie. Aclimate ao exterior e espere que passe o risco de geada. Em locais frios prefira vaso com abrigo no inverno."
+     "5": "Confirme a resistência ao frio da espécie. Habitue-a aos poucos ao exterior e espere que passe o risco de geada. Em locais frios, prefira vaso abrigado.",
+     "6": "Confirme a resistência ao frio da espécie. Habitue-a aos poucos ao exterior e espere que passe o risco de geada. Em locais frios, prefira vaso abrigado."
     }
    },
    "legal_botoes": [
@@ -58897,7 +58897,7 @@
       6,
       7
      ],
-     "nota": "No início do verão, corte rebentos jovens com a base já firme e coloque-os em terra própria para enraizar estacas."
+     "nota": "No início do verão, corte rebentos jovens com base firme e ponha em mistura própria para enraizar estacas."
     }
    },
    "poda": [
@@ -59310,7 +59310,7 @@
       7,
       8
      ],
-     "nota": "Estacas herbáceas no verão, em abrigo com calor de fundo."
+     "nota": "No verão, faça estacas de pontas tenras (herbáceas), em abrigo com vaso aquecido por baixo (calor de fundo)."
     }
    },
    "poda": [
@@ -59330,7 +59330,7 @@
     "o_que": "em torrão"
    },
    "adubacao": "Dispensa adubação regular; quando plantar, cubra a terra com folhas, casca ou composto.",
-   "rega": "Regue na instalação. Depois tolera bem a seca.",
+   "rega": "Regue enquanto cria raízes. Depois tolera bem a seca.",
    "floracao": "Cachos lilás perfumados na primavera.",
    "solo": "Tolera solos pobres; prefere solo bem drenado.",
    "resistencia_geada": "Escolha uma posição abrigada. Proteja do gelo, sobretudo enquanto jovem.",
@@ -59730,14 +59730,14 @@
       8,
       9
      ],
-     "nota": "Enraizamento difícil. Use estacas herbáceas no fim da primavera ou no início do verão, ou semilenhosas no fim do verão e início do outono."
+     "nota": "A pega é difícil. Corte rebentos tenros (herbáceos) no fim da primavera/início do verão, ou com base firme (semilenhosos) no fim do verão/início do outono."
     },
     "enxertia": {
      "dificuldade": 2,
      "meses": [
       8
      ],
-     "nota": "Para conservar cultivares, garfo lateral de verão em viveiro. Agosto é indicativo."
+     "nota": "Para conservar uma variedade, no verão um viveiro pode unir lateralmente um ramo com gomos a um porta-enxerto. Agosto é indicativo."
     }
    },
    "poda": [
@@ -60193,7 +60193,7 @@
       8,
       9
      ],
-     "nota": "Para cultivares como «Goldcrest», use estacas semilenhosas ou lenhosas de rebentos vigorosos no fim do verão."
+     "nota": "Para variedades como «Goldcrest», use rebentos vigorosos com base firme (semilenhosos) ou maduros e duros (lenhosos), no fim do verão."
     }
    },
    "poda": [
@@ -60217,7 +60217,7 @@
     "o_que": "em torrão"
    },
    "adubacao": "Dispensa adubação regular; quando plantar, cubra a terra com folhas, casca ou composto.",
-   "rega": "Regue na instalação e nos primeiros verões. Depois tolera alguma seca.",
+   "rega": "Regue enquanto cria raízes e nos primeiros verões. Depois tolera alguma seca.",
    "floracao": "Não tem flores verdadeiras; forma pinhas que amadurecem no segundo ano.",
    "solo": "Solo bem drenado. Abrigue de ventos frios e secos.",
    "resistencia_geada": "Tolera geadas moderadas; geadas fortes e vento frio podem queimar a folhagem.",
@@ -60601,7 +60601,7 @@
     10
    ],
    "adubacao": "Quando plantar, cubra a terra com folhas, casca ou composto. Adube apenas se a análise da terra indicar necessidade.",
-   "rega": "Regue na instalação e em verões secos nos primeiros anos.",
+   "rega": "Regue enquanto cria raízes e em verões secos nos primeiros anos.",
    "floracao": "Cachos brancos perfumados no fim da primavera; floresce melhor em anos alternados.",
    "solo": "Solo fértil e bem drenado; tolera solo ácido ou calcário.",
    "resistencia_geada": "Muito rústica.",
@@ -60970,7 +60970,7 @@
      "meses": [
       2
      ],
-     "nota": "Corte ramos maduros e duros com 20 a 30 cm durante o repouso; use material corretamente identificado."
+     "nota": "No repouso, corte ramos maduros e duros (lenhosos), com 20 a 30 cm, de material corretamente identificado."
     },
     "sementeira": {
      "dificuldade": 2,
@@ -61003,8 +61003,8 @@
     "o_que": "raiz nua ou torrão"
    },
    "adubacao": "Espalhe uma camada de folhas, casca ou composto sobre a terra, longe do tronco. Só adube mais se crescer pouco ou uma análise mostrar falta de nutrientes.",
-   "rega": "Gosta de solo húmido; regue bem na instalação e em verões secos.",
-   "floracao": "Amentilhos no fim do inverno ou início da primavera, antes das folhas; há árvores masculinas e femininas.",
+   "rega": "Prefere solo húmido; regue bem enquanto cria raízes e em verões secos.",
+   "floracao": "Cachos pendentes de flores (amentilhos) no fim do inverno ou início da primavera, antes das folhas; há árvores masculinas e femininas.",
    "solo": "Solo fresco a húmido, profundo; adequado a margens de rios e terrenos baixos.",
    "resistencia_geada": "Muito rústico.",
    "exposicao": "Sol pleno.",
@@ -61385,7 +61385,7 @@
       2,
       3
      ],
-     "nota": "Use estacas lenhosas da base do ramo com 10 a 15 cm. A pega varia com o clone. No início da primavera também pode usar segmentos de raiz de 5 a 10 cm."
+     "nota": "Use ramos maduros e duros (lenhosos) da base, com 10 a 15 cm. A pega varia com o clone. No início da primavera, também pode usar raízes de 5 a 10 cm."
     },
     "sementeira": {
      "dificuldade": 2,
@@ -61428,8 +61428,8 @@
     "o_que": "raiz nua ou torrão"
    },
    "adubacao": "Espalhe uma camada de folhas, casca ou composto sobre a terra, longe do tronco. Só adube mais se crescer pouco ou uma análise mostrar falta de nutrientes.",
-   "rega": "Regue bem na instalação e em verões secos.",
-   "floracao": "Amentilhos no fim do inverno ou início da primavera, antes das folhas.",
+   "rega": "Regue bem enquanto cria raízes e em verões secos.",
+   "floracao": "Cachos pendentes de flores (amentilhos) no fim do inverno ou início da primavera, antes das folhas.",
    "solo": "Solo fresco a húmido; tolera solos arenosos e alguma salinidade.",
    "resistencia_geada": "Muito rústico.",
    "exposicao": "Sol pleno.",
@@ -61845,7 +61845,7 @@
       2,
       3
      ],
-     "nota": "No fim do inverno ou início da primavera, use estacas de raiz. Plante logo após a recolha. Evite retirar raízes da mesma árvore todos os anos."
+     "nota": "No fim do inverno/início da primavera, use segmentos de raiz; plante logo e evite repetir a recolha na mesma árvore todos os anos."
     },
     "sementeira": {
      "dificuldade": 2,
@@ -61888,8 +61888,8 @@
     "o_que": "raiz nua ou torrão"
    },
    "adubacao": "Espalhe uma camada de folhas, casca ou composto sobre a terra, longe do tronco. Só adube mais se crescer pouco ou uma análise mostrar falta de nutrientes.",
-   "rega": "Regue em períodos secos durante a instalação, com água suficiente para humedecer a zona das raízes. Depois, ajuste à chuva e à humidade do solo.",
-   "floracao": "Amentilhos no fim do inverno, antes das folhas.",
+   "rega": "Enquanto a planta cria raízes, regue em tempo seco, humedecendo a zona das raízes. Depois, ajuste à chuva e à humidade do solo.",
+   "floracao": "Cachos pendentes de flores (amentilhos) no fim do inverno, antes das folhas.",
    "solo": "Solo fresco e bem drenado; prefere locais frescos.",
    "resistencia_geada": "Muito rústico.",
    "exposicao": "Sol pleno.",
@@ -62350,10 +62350,10 @@
     11
    ],
    "adubacao": "Espalhe uma camada de folhas, casca ou composto sobre a terra, longe do tronco. Só adube mais se crescer pouco ou uma análise mostrar falta de nutrientes.",
-   "rega": "Regue em períodos secos durante a instalação, com água suficiente para humedecer a zona das raízes. Depois, ajuste à chuva e à humidade do solo.",
-   "floracao": "Amentilhos na primavera, com a saída das folhas.",
+   "rega": "Enquanto a planta cria raízes, regue em tempo seco, humedecendo a zona das raízes. Depois, ajuste à chuva e à humidade do solo.",
+   "floracao": "Cachos pendentes de flores (amentilhos) na primavera, com a saída das folhas.",
    "solo": "Indiferente ao tipo de solo; escolha um local com drenagem e humidade suficientes para a planta criar raízes. Evite encharcamento.",
-   "resistencia_geada": "Proteja as plantas jovens de geadas fortes até se estabelecerem.",
+   "resistencia_geada": "Proteja as plantas jovens de geadas fortes até criarem boas raízes.",
    "exposicao": "Local luminoso. Em viveiro, resguarde as plântulas do sol forte no verão.",
    "revisoes_anteriores": [
     {
@@ -62770,8 +62770,8 @@
     12
    ],
    "adubacao": "Dispensa adubo; quando plantar, cubra a terra com folhas, casca ou composto.",
-   "rega": "Regue só na instalação e nos primeiros verões secos; depois aguenta bem a seca.",
-   "floracao": "Amentilhos na primavera.",
+   "rega": "Regue só enquanto cria raízes e nos primeiros verões secos; depois tolera bem a seca.",
+   "floracao": "Cachos pendentes de flores (amentilhos) na primavera.",
    "solo": "Solo bem drenado, mesmo pobre ou pedregoso; não tolera encharcamento.",
    "resistencia_geada": "Rústica depois de bem enraizada.",
    "exposicao": "Sol pleno.",
@@ -63226,7 +63226,7 @@
       2,
       3
      ],
-     "nota": "Para conservar uma cultivar, enxerte em repouso sobre tramazeira de semente. Em março, apenas se ainda não rebentou."
+     "nota": "Para conservar uma variedade, enxerte em repouso sobre tramazeira de semente. Em março, só se ainda não tiver rebentado."
     }
    },
    "poda": [
@@ -63252,7 +63252,7 @@
     10
    ],
    "adubacao": "Espalhe uma camada de folhas, casca ou composto sobre a terra, longe do tronco. Só adube mais se crescer pouco ou uma análise mostrar falta de nutrientes.",
-   "rega": "Regue em períodos secos durante a instalação, com água suficiente para humedecer a zona das raízes. Depois, ajuste à chuva e à humidade do solo.",
+   "rega": "Enquanto a planta cria raízes, regue em tempo seco, humedecendo a zona das raízes. Depois, ajuste à chuva e à humidade do solo.",
    "floracao": "Corimbos de flores brancas no fim da primavera; frutos vermelhos no fim do verão, muito procurados pelas aves.",
    "solo": "Solo fresco, de preferência ácido, bem drenado.",
    "resistencia_geada": "Muito rústica.",
@@ -63743,7 +63743,7 @@
     10
    ],
    "adubacao": "Espalhe uma camada de folhas, casca ou composto sobre a terra, longe do tronco. Só adube mais se crescer pouco ou uma análise mostrar falta de nutrientes.",
-   "rega": "Regue em períodos secos durante a instalação, com água suficiente para humedecer a zona das raízes. Depois, ajuste à chuva e à humidade do solo.",
+   "rega": "Enquanto a planta cria raízes, regue em tempo seco, humedecendo a zona das raízes. Depois, ajuste à chuva e à humidade do solo.",
    "floracao": "Flores brancas no fim da primavera; frutos castanhos comestíveis depois de amolecerem.",
    "solo": "Solo bem drenado; tolera solos argilosos e calcários.",
    "resistencia_geada": "Rústica.",
@@ -64153,7 +64153,7 @@
       10,
       11
      ],
-     "nota": "Estacas semi-lenhosas ou lenhosas com hormona, em abrigo húmido; enraízam devagar (vários meses)."
+     "nota": "Use ramos com base firme e ponta flexível (estacas semilenhosas), ou maduros e duros (lenhosas), com hormona em abrigo húmido. Enraízam devagar, ao longo de vários meses."
     },
     "sementeira": {
      "dificuldade": 3,
@@ -64183,7 +64183,7 @@
     "o_que": "em torrão"
    },
    "adubacao": "Espalhe uma camada de folhas, casca ou composto sobre a terra, longe do tronco. Só adube mais se crescer pouco ou uma análise mostrar falta de nutrientes.",
-   "rega": "Regue em períodos secos durante a instalação, com água suficiente para humedecer a zona das raízes. Depois, ajuste à chuva e à humidade do solo.",
+   "rega": "Enquanto a planta cria raízes, regue em tempo seco, humedecendo a zona das raízes. Depois, ajuste à chuva e à humidade do solo.",
    "floracao": "Flores discretas no fim do inverno; há plantas masculinas e femininas.",
    "solo": "Solo bem drenado, de ácido a calcário; não tolera encharcamento.",
    "resistencia_geada": "Muito rústico.",
@@ -64615,7 +64615,7 @@
     "o_que": "raiz nua ou torrão, em repouso e sem encharcamento"
    },
    "adubacao": "Espalhe uma camada de folhas, casca ou composto sobre a terra, longe do tronco. Só adube mais se crescer pouco ou uma análise mostrar falta de nutrientes.",
-   "rega": "Regue em períodos secos durante a instalação, com água suficiente para humedecer a zona das raízes. Depois, ajuste à chuva e à humidade do solo.",
+   "rega": "Enquanto a planta cria raízes, regue em tempo seco, humedecendo a zona das raízes. Depois, ajuste à chuva e à humidade do solo.",
    "floracao": "Flores discretas no fim do inverno, antes das folhas.",
    "solo": "Tolera diferentes tipos de solo, desde que bem drenado.",
    "resistencia_geada": "Muito rústico.",
@@ -65024,7 +65024,7 @@
     10
    ],
    "adubacao": "Espalhe uma camada de folhas, casca ou composto sobre a terra, longe do tronco. Só adube mais se crescer pouco ou uma análise mostrar falta de nutrientes.",
-   "rega": "Regue em períodos secos durante a instalação, com água suficiente para humedecer a zona das raízes. Depois, ajuste à chuva e à humidade do solo.",
+   "rega": "Enquanto a planta cria raízes, regue em tempo seco, humedecendo a zona das raízes. Depois, ajuste à chuva e à humidade do solo.",
    "floracao": "Flores brancas na primavera; pequenos frutos procurados pela fauna.",
    "solo": "Indiferente ao tipo de solo; ocorre em orlas e clareiras de bosques, matagais e sebes. Prefira solo bem drenado.",
    "resistencia_geada": "Rústica.",
@@ -65454,7 +65454,7 @@
     3
    ],
    "adubacao": "Dispensa adubo.",
-   "rega": "Regue só na instalação, se o tempo estiver seco.",
+   "rega": "Regue só enquanto cria raízes, se o tempo estiver seco.",
    "floracao": "Pinhas masculinas na primavera; não tem flores verdadeiras.",
    "solo": "Solo arenoso ou pobre, ácido e bem drenado.",
    "resistencia_geada": "Rústico.",
@@ -65883,7 +65883,7 @@
       8,
       9
      ],
-     "nota": "No início do verão, use estacas tenras; a meio e no fim, semilenhosas. Mantenha em abrigo luminoso, sem sol direto forte, com humidade controlada."
+     "nota": "No início do verão, use pontas tenras; a meio/fim do verão, ramos com base firme (semilenhosos). Abrigue da luz solar forte e controle a humidade."
     },
     "sementeira": {
      "dificuldade": 2,
@@ -66278,7 +66278,7 @@
       8,
       9
      ],
-     "nota": "No verão, corte rebentos do ano com base firme (semilenhosos), de planta-mãe identificada. Mantenha humidade e ventilação, sem encharcar."
+     "nota": "No verão, corte rebentos do ano com base firme e ponta flexível (semilenhosos), de planta-mãe identificada. Mantenha humidade e ventilação, sem encharcar."
     },
     "sementeira": {
      "dificuldade": 3,
@@ -66319,7 +66319,7 @@
     "o_que": "torrão; adiar se solo encharcado ou gelado; evitar plantação em calor ou seca intensos"
    },
    "adubacao": "Espalhe uma camada de folhas, casca ou composto sobre a terra, longe do tronco. Só adube mais se crescer pouco ou uma análise mostrar falta de nutrientes.",
-   "rega": "Regue em períodos secos durante a instalação. Depois, só em secas prolongadas.",
+   "rega": "Regue em períodos secos enquanto cria raízes. Depois, só em secas prolongadas.",
    "floracao": "Flores pequenas, escuras e perfumadas na primavera.",
    "solo": "Solo bem drenado.",
    "resistencia_geada": "Resiste a geadas moderadas; ventos frios podem queimar a folhagem variegada.",
@@ -66661,7 +66661,7 @@
       4,
       5
      ],
-     "nota": "Abril e maio são uma referência geral. Confirme a época e o porta-enxerto em viveiro e use material de origem sanitária conhecida."
+     "nota": "Em viveiro, confirme se abril ou maio são adequados e escolha o porta-enxerto (planta que dá as raízes). Use material com origem sanitária conhecida."
     },
     "estacas": {
      "dificuldade": 3,
@@ -66670,7 +66670,7 @@
       7,
       8
      ],
-     "nota": "Estacas semi-lenhosas com hormona, em abrigo quente e húmido."
+     "nota": "Use estacas semilenhosas (base firme, ponta flexível) com hormona, em abrigo quente e húmido."
     },
     "sementeira": {
      "dificuldade": 2,
@@ -67505,7 +67505,7 @@
       8,
       9
      ],
-     "nota": "Estacas semi-lenhosas no fim do verão ou início do outono, em abrigo com humidade controlada; não confundir com estacas lenhosas de inverno."
+     "nota": "No fim do verão/início do outono, use ramos com base firme (semilenhosos), em abrigo húmido. Não confunda com ramos maduros e duros de inverno."
     }
    },
    "poda": [
@@ -67528,7 +67528,7 @@
     "o_que": "torrão; adiar se solo encharcado ou gelado; evitar plantação em calor ou seca intensos"
    },
    "adubacao": "Espalhe uma camada de folhas, casca ou composto sobre a terra, longe do tronco. Só adube mais se crescer pouco ou uma análise mostrar falta de nutrientes.",
-   "rega": "Regue durante a instalação; depois de bem enraizado tolera bem a secura.",
+   "rega": "Regue enquanto cria raízes; depois de bem enraizado tolera bem a secura.",
    "floracao": "Conífera, sem flores vistosas.",
    "solo": "Solo bem drenado; tolera solos pobres e secos.",
    "resistencia_geada": "Rústico no solo.",
@@ -67892,7 +67892,7 @@
       6,
       7
      ],
-     "nota": "Use ramos maduros e duros no repouso; no início do verão, corte rebentos tenros e enraíze em vaso aquecido por baixo, com humidade controlada. O sucesso varia com a variedade."
+     "nota": "No repouso, use ramos maduros e duros; no início do verão, pontas tenras em vaso aquecido por baixo (calor de fundo), com humidade controlada. A pega varia com a variedade."
     },
     "enxertia": {
      "dificuldade": 2,
@@ -67900,7 +67900,7 @@
       7,
       8
      ],
-     "nota": "Use borbulha em lasca de uma planta-mãe da variedade desejada sobre porta-enxerto compatível; não recolha rebentos debaixo da enxertia."
+     "nota": "Introduza um gomo com casca e madeira (borbulha em lasca) da variedade desejada num porta-enxerto compatível. Não recolha rebentos debaixo da enxertia."
     }
    },
    "metodo_recomendado": [
@@ -67932,7 +67932,7 @@
     8
    ],
    "adubacao": "Espalhe uma camada de folhas, casca ou composto sobre a terra, longe do tronco. Só adube mais se crescer pouco ou uma análise mostrar falta de nutrientes.",
-   "rega": "Regue em períodos secos durante a instalação. Depois, só em secas prolongadas.",
+   "rega": "Regue em períodos secos enquanto cria raízes. Depois, só em secas prolongadas.",
    "floracao": "Floração precoce, no fim do inverno ou início da primavera, dependente da variedade e do clima.",
    "solo": "Pouco exigente; prefere solo bem drenado.",
    "resistencia_geada": "Rústica no solo; as flores precoces podem queimar com geadas tardias.",
@@ -68396,9 +68396,9 @@
     "o_que": "torrão"
    },
    "adubacao": "Não adube por rotina. Se necessário, use adubo com pouco fósforo próprio para proteáceas, segundo o rótulo; evite adubações fortes e estrume.",
-   "rega": "Regue na instalação. Depois de bem enraizado tolera secura; o encharcamento mata a planta.",
+   "rega": "Regue enquanto cria raízes. Depois de bem enraizado tolera secura; o encharcamento mata a planta.",
    "floracao": "Brácteas coloridas do outono à primavera; floração sobretudo no inverno e primavera, variável com o local.",
-   "solo": "Solo muito bem drenado. Esta cultivar pode tolerar alguma alcalinidade; não a plante em solo que permaneça encharcado.",
+   "solo": "Use solo muito bem drenado. Esta variedade pode tolerar alguma alcalinidade; não a plante onde a terra fique encharcada.",
    "resistencia_geada": "Tolera geadas ligeiras; proteja as plantas jovens e as de vaso nas geadas fortes.",
    "exposicao": "Sol pleno, em local arejado.",
    "autoctone": false,
@@ -68706,7 +68706,7 @@
       1,
       2
      ],
-     "nota": "Semi-lenhosas no verão ou lenhosas no inverno, de planta-mãe identificada; não são a mesma técnica nem têm sucesso garantido."
+     "nota": "No verão, use rebentos com base firme (semilenhosos); no inverno, ramos maduros e duros (lenhosos), de planta-mãe identificada. A pega varia."
     },
     "sementeira": {
      "dificuldade": null,
@@ -68745,7 +68745,7 @@
     "o_que": "torrão; adiar se solo encharcado ou gelado; evitar plantação em calor ou seca intensos"
    },
    "adubacao": "Espalhe uma camada de folhas, casca ou composto sobre a terra, longe do tronco. Só adube mais se crescer pouco ou uma análise mostrar falta de nutrientes.",
-   "rega": "Regue em períodos secos durante a instalação. Depois, só em secas prolongadas.",
+   "rega": "Regue em períodos secos enquanto cria raízes. Depois, só em secas prolongadas.",
    "floracao": "Cachos de flores brancas e perfumadas no início do verão; frutos negros no outono e inverno.",
    "solo": "Prefira solo bem drenado.",
    "resistencia_geada": "Rústico no solo.",
@@ -68764,9 +68764,9 @@
     "estacas": {
      "1": "Estacas lenhosas no inverno.",
      "2": "Estacas lenhosas no inverno.",
-     "7": "Estacas semi-lenhosas no verão, conforme a maturação dos ramos.",
-     "8": "Estacas semi-lenhosas no verão, conforme a maturação dos ramos.",
-     "9": "Estacas semi-lenhosas no verão, conforme a maturação dos ramos.",
+     "7": "Use ramos com base firme e ponta flexível (semilenhosos) no verão, conforme a maturação.",
+     "8": "Use ramos com base firme e ponta flexível (semilenhosos) no verão, conforme a maturação.",
+     "9": "Use ramos com base firme e ponta flexível (semilenhosos) no verão, conforme a maturação.",
      "12": "Estacas lenhosas no inverno."
     }
    },
@@ -69199,7 +69199,7 @@
     10
    ],
    "adubacao": "Espalhe uma camada de folhas, casca ou composto sobre a terra, longe do tronco. Só adube mais se crescer pouco ou uma análise mostrar falta de nutrientes.",
-   "rega": "Regue em períodos secos durante a instalação e o crescimento dos frutos; tolera alguma secura depois de bem enraizado.",
+   "rega": "Regue em períodos secos enquanto cria raízes e os frutos crescem; depois de bem enraizado tolera alguma secura.",
    "floracao": "Pequenas flores violeta do fim da primavera ao verão.",
    "solo": "Pouco exigente; prefere solo bem drenado.",
    "resistencia_geada": "Rústico no solo.",
@@ -69691,7 +69691,7 @@
       7,
       8
      ],
-     "nota": "Corte ramos do ano, com a base já firme (semilenhosos), de uma variedade identificada. Ponha em terra leve e drenante, húmida sem encharcar; evite sol forte."
+     "nota": "Corte rebentos do ano com base firme e ponta flexível (semilenhosos), de variedade identificada. Ponha em mistura leve que escoe bem, húmida sem encharcar; evite sol forte."
     },
     "sementeira": {
      "dificuldade": 2,
@@ -69756,7 +69756,7 @@
     10
    ],
    "adubacao": "Cubra a terra com folhas, casca ou composto, afastados da base. Só adube mais se crescer pouco ou uma análise indicar falta de nutrientes.",
-   "rega": "Regue em períodos secos durante a instalação. Depois, só em secas prolongadas.",
+   "rega": "Regue em períodos secos enquanto cria raízes. Depois, só em secas prolongadas.",
    "floracao": "Flores vermelhas, cor-de-rosa ou brancas do fim do inverno à primavera. Alguns híbridos florescem até ao início do verão.",
    "solo": "Solo bem drenado.",
    "resistencia_geada": "Rústico no solo; as flores precoces podem queimar com geadas tardias.",

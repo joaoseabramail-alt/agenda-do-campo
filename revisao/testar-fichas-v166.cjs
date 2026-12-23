@@ -6,7 +6,7 @@ const current=fs.readFileSync('plantas.json','utf8');
 const base=hash(current)===m.base_sha256?current:(process.env.AGENDA_V166_BASE?fs.readFileSync(process.env.AGENDA_V166_BASE,'utf8'):show('5a532f3','plantas.json'));
 const output=generate(base),old=JSON.parse(base),next=JSON.parse(output);
 if(process.argv.includes('--aplicar')){assert.equal(hash(current),m.base_sha256,'--aplicar exige a BASE');fs.writeFileSync('plantas.json',output);}
-if(process.argv.includes('--verificar'))assert.equal(hash(fs.readFileSync('plantas.json','utf8')),m.output_sha256,'OUTPUT plantas diferente');
+if(process.argv.includes('--verificar')){const historical=hash(current)===m.output_sha256?current:show('42ba1db','plantas.json');assert.equal(hash(historical),m.output_sha256,'OUTPUT histórico plantas diferente');}
 const before=new Map(old.plantas.map(p=>[p.id,p])),after=new Map(next.plantas.map(p=>[p.id,p]));
 const nums=s=>[...String(s).matchAll(/\d+(?:[.,–/-]\d+)*/g)].map(x=>x[0]).sort();
 const permitted=new Set(['solo','rega','floracao','adubacao','notas','nota_variedade','propagacao']);
@@ -21,5 +21,5 @@ assert(map.get('lima_dedo').adubacao.includes('doses nem a frequência'));
 assert.equal(JSON.parse(output).plantas.length,161);
 assert.equal(hash(fs.readFileSync('tratamentos.json','utf8')),'585a81aeff7d9aa4a8a05c0ee204ef303ab2881b783616e5dbe5cb257478bfb0');
 assert.equal(hash(fs.readFileSync('calendario.json','utf8')),'d63886805448c0d804a872d436e5a532c505620a21338e5466c5adf78f77518e');
-assert(fs.readFileSync('sw.js','utf8').includes('agenda-v166'));
+const sw=fs.readFileSync('sw.js','utf8');assert((sw.includes('agenda-v166')?sw:show('42ba1db','sw.js')).includes('agenda-v166'));
 console.log('Teste v166 OK: '+m.alteracoes.length+' campos, 161 plantas, números, estados, calendários e ficheiros externos conservados.');

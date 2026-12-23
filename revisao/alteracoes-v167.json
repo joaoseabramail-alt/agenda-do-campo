@@ -1,0 +1,2143 @@
+{
+  "versao": "v167",
+  "base_commit": "42ba1db",
+  "base_sha256": "fc7e1bb7ff58b45f7ec4066fe0a91caf46c02e43a1e70881ba314769fda5d18a",
+  "output_sha256": "5b33ce27a113e02e8ec6f7d5beb14a004345848449fec4d2f1f974cbe95f090e",
+  "alteracoes": [
+    {
+      "id": "ameixeira",
+      "campo": "propagacao.estacas.nota",
+      "antes": "Apenas para experimentar com estacas lenhosas em repouso. A pega é incerta. Prefira a enxertia.",
+      "depois": "Experimente ramos maduros e duros (estacas lenhosas) em repouso. A pega é incerta; prefira a enxertia.",
+      "condicoes_conservadas": "Números, épocas, técnicas, restrições e grau de certeza conservados; apenas linguagem revista."
+    },
+    {
+      "id": "ameixeira",
+      "campo": "propagacao.enxertia.nota",
+      "antes": "Use garfo (ramo com gomos) ou borbulha da variedade em planta que dá as raízes (porta-enxerto) compatível; nem todos os Prunus são compatíveis.",
+      "depois": "Enxerte um ramo com gomos (garfo) ou um gomo com casca (borbulha) da variedade num porta-enxerto compatível (planta que dá as raízes). Nem todos os Prunus são compatíveis.",
+      "condicoes_conservadas": "Números, épocas, técnicas, restrições e grau de certeza conservados; apenas linguagem revista."
+    },
+    {
+      "id": "ameixeira",
+      "campo": "rega",
+      "antes": "Mantenha humidade regular na instalação e durante o crescimento dos frutos. Regue em estiagem, sem encharcar.",
+      "depois": "Mantenha humidade regular enquanto cria raízes e durante o crescimento dos frutos. Regue em tempo seco, sem encharcar.",
+      "condicoes_conservadas": "Números, épocas, técnicas, restrições e grau de certeza conservados; apenas linguagem revista."
+    },
+    {
+      "id": "ameixeira",
+      "campo": "notas.enx.3",
+      "antes": "Só no início do mês, antes de rebentar: faça à inglesa com ramo e porta-enxerto ainda em repouso.",
+      "depois": "Só no início do mês, antes de a planta rebentar, una à inglesa (cortes oblíquos) ramo e porta-enxerto, ambos em repouso.",
+      "condicoes_conservadas": "Números, épocas, técnicas, restrições e grau de certeza conservados; apenas linguagem revista."
+    },
+    {
+      "id": "amendoeira",
+      "campo": "propagacao.estacas.nota",
+      "antes": "Para conservar a variedade, prefira enxertia no fim do inverno. A estacaria pode ter resultados irregulares e não é o método habitual.",
+      "depois": "Para conservar a variedade, prefira enxertia no fim do inverno. As estacas podem enraizar mal e não são o método habitual.",
+      "condicoes_conservadas": "Números, épocas, técnicas, restrições e grau de certeza conservados; apenas linguagem revista."
+    },
+    {
+      "id": "amendoeira",
+      "campo": "rega",
+      "antes": "Regue durante a instalação e avalie a humidade do solo na estação seca. Evite molhar continuamente o colo.",
+      "depois": "Regue enquanto cria raízes e avalie a humidade do solo na estação seca. Evite molhar continuamente o colo.",
+      "condicoes_conservadas": "Números, épocas, técnicas, restrições e grau de certeza conservados; apenas linguagem revista."
+    },
+    {
+      "id": "amendoeira",
+      "campo": "notas.enx.2",
+      "antes": "Em viveiro protegido, una à inglesa com lingueta um ramo com gomos a porta-enxerto jovem ainda em repouso.",
+      "depois": "Em viveiro protegido, una à inglesa com lingueta (cortes oblíquos encaixados) um ramo com gomos a um porta-enxerto jovem ainda em repouso.",
+      "condicoes_conservadas": "Números, épocas, técnicas, restrições e grau de certeza conservados; apenas linguagem revista."
+    },
+    {
+      "id": "amendoeira",
+      "campo": "notas.enx.3",
+      "antes": "Em viveiro protegido, una à inglesa com lingueta um ramo com gomos a porta-enxerto jovem ainda em repouso.",
+      "depois": "Em viveiro protegido, una à inglesa com lingueta (cortes oblíquos encaixados) um ramo com gomos a um porta-enxerto jovem ainda em repouso.",
+      "condicoes_conservadas": "Números, épocas, técnicas, restrições e grau de certeza conservados; apenas linguagem revista."
+    },
+    {
+      "id": "amoreira",
+      "campo": "propagacao.enxertia.nota",
+      "antes": "Para amoreira-negra sobre amoreira-branca de semente, enxerte à inglesa (cortes oblíquos unidos) de meados de março a abril, de preferência em abril.",
+      "depois": "Enxerte amoreira-negra sobre amoreira-branca de semente, de meados de março a abril, de preferência em abril. À inglesa: una cortes oblíquos do ramo com gomos e do porta-enxerto.",
+      "condicoes_conservadas": "Números, épocas, técnicas, restrições e grau de certeza conservados; apenas linguagem revista."
+    },
+    {
+      "id": "amoreira",
+      "campo": "rega",
+      "antes": "Regue durante a instalação e em períodos secos, especialmente em vaso.",
+      "depois": "Regue enquanto a planta cria raízes e em períodos secos, especialmente em vaso.",
+      "condicoes_conservadas": "Números, épocas, técnicas, restrições e grau de certeza conservados; apenas linguagem revista."
+    },
+    {
+      "id": "aveleira",
+      "campo": "propagacao.enxertia.nota",
+      "antes": "Em campo, enxerte com garfos em repouso só quando o porta-enxerto já tiver folhas e os dias estiverem perto ou acima de 21 °C. A pega é irregular.",
+      "depois": "Em campo, una ramos com gomos ainda em repouso a um porta-enxerto (planta que dá as raízes) já com folhas, com dias perto ou acima de 21 °C. A pega é irregular.",
+      "condicoes_conservadas": "Números, épocas, técnicas, restrições e grau de certeza conservados; apenas linguagem revista."
+    },
+    {
+      "id": "aveleira",
+      "campo": "rega",
+      "antes": "Evite seca prolongada durante a instalação e o enchimento das avelãs.",
+      "depois": "Evite seca prolongada enquanto cria raízes e enquanto as avelãs enchem.",
+      "condicoes_conservadas": "Números, épocas, técnicas, restrições e grau de certeza conservados; apenas linguagem revista."
+    },
+    {
+      "id": "aveleira",
+      "campo": "floracao",
+      "antes": "Amentilhos masculinos e pequenas flores femininas no inverno ou início da primavera. Escolha polinizadores compatíveis com calendários coincidentes.",
+      "depois": "Os cachos pendentes de flores masculinas (amentilhos) e as flores femininas surgem no inverno/início da primavera. Escolha polinizadores compatíveis que floresçam ao mesmo tempo.",
+      "condicoes_conservadas": "Números, épocas, técnicas, restrições e grau de certeza conservados; apenas linguagem revista."
+    },
+    {
+      "id": "aveleira",
+      "campo": "notas.enx.5",
+      "antes": "Em anos tardios, podem surgir só em meados de maio. Evite calor intenso que desidrate o garfo.",
+      "depois": "Em anos tardios, os gomos podem surgir só em meados de maio; evite calor intenso que faça secar o ramo a enxertar (garfo).",
+      "condicoes_conservadas": "Números, épocas, técnicas, restrições e grau de certeza conservados; apenas linguagem revista."
+    },
+    {
+      "id": "castanheiro",
+      "campo": "propagacao.enxertia.nota",
+      "antes": "Marsol (CA07): compatível com Judia/Longal segundo documentação. Não use Maruxa/90044 em variedades tradicionais sem ensaio. Identifique o clone.",
+      "depois": "Use Marsol (CA07), com compatibilidade documentada para Judia/Longal. Não use Maruxa/90044 em variedades tradicionais sem ensaio. Identifique o clone do porta-enxerto.",
+      "condicoes_conservadas": "Números, épocas, técnicas, restrições e grau de certeza conservados; apenas linguagem revista."
+    },
+    {
+      "id": "castanheiro",
+      "campo": "notas.enx.3",
+      "antes": "Faça fenda lateral com ramo que ainda não rebentou.",
+      "depois": "Faça fenda lateral (racha no porta-enxerto) com ramo com gomos ainda em repouso.",
+      "condicoes_conservadas": "Números, épocas, técnicas, restrições e grau de certeza conservados; apenas linguagem revista."
+    },
+    {
+      "id": "castanheiro",
+      "campo": "notas.enx.4",
+      "antes": "Faça à inglesa com garfo em repouso e igual grossura; fenda se o porta-enxerto for mais grosso. Em árvore adulta, coroa só se a casca soltar.",
+      "depois": "Faça à inglesa (cortes oblíquos) com ramo com gomos em repouso e igual grossura; fenda se o porta-enxerto for mais grosso. Em árvore adulta, coroa (sob a casca) só quando a casca soltar.",
+      "condicoes_conservadas": "Números, épocas, técnicas, restrições e grau de certeza conservados; apenas linguagem revista."
+    },
+    {
+      "id": "castanheiro",
+      "campo": "notas.enx.5",
+      "antes": "Em árvore adulta, faça coroa só se a casca se soltar; para flauta (anel de casca com gomo), iguale a grossura dos ramos.",
+      "depois": "Na árvore adulta, faça coroa (ramo entre casca e madeira) só se a casca se soltar; na flauta (anel de casca com gomo), iguale a grossura dos ramos.",
+      "condicoes_conservadas": "Números, épocas, técnicas, restrições e grau de certeza conservados; apenas linguagem revista."
+    },
+    {
+      "id": "cerejeira",
+      "campo": "propagacao.enxertia.nota",
+      "antes": "Use porta-enxerto de cerejeira comprovadamente compatível; não presuma compatibilidade com outras fruteiras de caroço.",
+      "depois": "Enxerte num porta-enxerto de cerejeira comprovadamente compatível (planta que dá as raízes); não suponha que outras fruteiras de caroço são compatíveis.",
+      "condicoes_conservadas": "Números, épocas, técnicas, restrições e grau de certeza conservados; apenas linguagem revista."
+    },
+    {
+      "id": "cerejeira",
+      "campo": "rega",
+      "antes": "Mantenha humidade regular na instalação e durante o crescimento dos frutos. Regue em estiagem, sem encharcar.",
+      "depois": "Mantenha humidade regular enquanto a planta cria raízes e os frutos crescem. Regue em tempo seco, sem encharcar.",
+      "condicoes_conservadas": "Números, épocas, técnicas, restrições e grau de certeza conservados; apenas linguagem revista."
+    },
+    {
+      "id": "cerejeira",
+      "campo": "floracao",
+      "antes": "Floresce na primavera. Para variedades autoincompatíveis, combine polinizadores compatíveis e de floração coincidente.",
+      "depois": "Floresce na primavera. Nas variedades que não dão fruto com o próprio pólen, plante polinizadores compatíveis que floresçam ao mesmo tempo.",
+      "condicoes_conservadas": "Números, épocas, técnicas, restrições e grau de certeza conservados; apenas linguagem revista."
+    },
+    {
+      "id": "cerejeira",
+      "campo": "notas.enx.4",
+      "antes": "Use à inglesa com garfo em repouso e porta-enxerto de igual grossura; fenda se o porta-enxerto for mais grosso.",
+      "depois": "Una à inglesa (cortes oblíquos) um ramo com gomos em repouso a porta-enxerto de igual grossura; faça fenda (racha) se este for mais grosso.",
+      "condicoes_conservadas": "Números, épocas, técnicas, restrições e grau de certeza conservados; apenas linguagem revista."
+    },
+    {
+      "id": "laranjeira",
+      "campo": "propagacao.estacas.nota",
+      "antes": "Preferir estacas semilenhosas de material saudável; o enraizamento não é garantido. Em planta enxertada, a estaca cresce nas próprias raízes, sem o porta-enxerto.",
+      "depois": "Prefira estacas semilenhosas (base firme, ponta flexível) de planta sã; a pega é incerta. Numa planta enxertada, a estaca cresce nas próprias raízes, sem porta-enxerto.",
+      "condicoes_conservadas": "Números, épocas, técnicas, restrições e grau de certeza conservados; apenas linguagem revista."
+    },
+    {
+      "id": "laranjeira",
+      "campo": "propagacao.enxertia.nota",
+      "antes": "Faça borbulhia em T apenas quando a casca da planta que dá as raízes se soltar facilmente.",
+      "depois": "Faça borbulhia em T (introduza um gomo com casca) apenas quando a casca do porta-enxerto, a planta que dá as raízes, se soltar facilmente.",
+      "condicoes_conservadas": "Números, épocas, técnicas, restrições e grau de certeza conservados; apenas linguagem revista."
+    },
+    {
+      "id": "limoeiro",
+      "campo": "propagacao.estacas.nota",
+      "antes": "Preferir estacas semilenhosas de material saudável; o enraizamento não é garantido. Em planta enxertada, a estaca cresce nas próprias raízes, sem o porta-enxerto.",
+      "depois": "Prefira estacas semilenhosas (base firme, ponta flexível) de planta sã; a pega é incerta. Numa planta enxertada, a estaca cresce nas próprias raízes, sem porta-enxerto.",
+      "condicoes_conservadas": "Números, épocas, técnicas, restrições e grau de certeza conservados; apenas linguagem revista."
+    },
+    {
+      "id": "limoeiro",
+      "campo": "propagacao.enxertia.nota",
+      "antes": "Faça borbulhia em T apenas quando a casca da planta que dá as raízes se soltar facilmente.",
+      "depois": "Faça borbulhia em T (introduza um gomo com casca) apenas quando a casca do porta-enxerto, a planta que dá as raízes, se soltar facilmente.",
+      "condicoes_conservadas": "Números, épocas, técnicas, restrições e grau de certeza conservados; apenas linguagem revista."
+    },
+    {
+      "id": "tangerineira",
+      "campo": "propagacao.estacas.nota",
+      "antes": "Preferir estacas semilenhosas de material saudável; o enraizamento não é garantido. Em planta enxertada, a estaca cresce nas próprias raízes, sem o porta-enxerto.",
+      "depois": "Prefira estacas semilenhosas (base firme, ponta flexível) de planta sã; a pega é incerta. Numa planta enxertada, a estaca cresce nas próprias raízes, sem porta-enxerto.",
+      "condicoes_conservadas": "Números, épocas, técnicas, restrições e grau de certeza conservados; apenas linguagem revista."
+    },
+    {
+      "id": "tangerineira",
+      "campo": "propagacao.enxertia.nota",
+      "antes": "Faça borbulhia em T apenas quando a casca da planta que dá as raízes se soltar facilmente.",
+      "depois": "Faça borbulhia em T (introduza um gomo com casca) apenas quando a casca do porta-enxerto, a planta que dá as raízes, se soltar facilmente.",
+      "condicoes_conservadas": "Números, épocas, técnicas, restrições e grau de certeza conservados; apenas linguagem revista."
+    },
+    {
+      "id": "damasqueiro",
+      "campo": "propagacao.estacas.nota",
+      "antes": "A multiplicação de variedades faz-se em regra por borbulhia/enxertia; estacas podem falhar e não conservam as vantagens do porta-enxerto.",
+      "depois": "Para conservar a variedade, prefira enxertia ou borbulhia. As estacas podem falhar e perdem as vantagens do porta-enxerto.",
+      "condicoes_conservadas": "Números, épocas, técnicas, restrições e grau de certeza conservados; apenas linguagem revista."
+    },
+    {
+      "id": "damasqueiro",
+      "campo": "rega",
+      "antes": "Mantenha humidade regular na instalação e durante o crescimento dos frutos. Regue em estiagem, sem encharcar.",
+      "depois": "Mantenha humidade regular enquanto a planta cria raízes e os frutos crescem. Regue em tempo seco, sem encharcar.",
+      "condicoes_conservadas": "Números, épocas, técnicas, restrições e grau de certeza conservados; apenas linguagem revista."
+    },
+    {
+      "id": "damasqueiro",
+      "campo": "notas.enx.2",
+      "antes": "Em viveiro protegido, faça à inglesa com lingueta num porta-enxerto jovem ainda em repouso.",
+      "depois": "Em viveiro protegido, faça à inglesa com lingueta (cortes oblíquos encaixados) num porta-enxerto jovem ainda em repouso.",
+      "condicoes_conservadas": "Números, épocas, técnicas, restrições e grau de certeza conservados; apenas linguagem revista."
+    },
+    {
+      "id": "damasqueiro",
+      "campo": "notas.enx.3",
+      "antes": "Em viveiro protegido, faça à inglesa com lingueta num porta-enxerto jovem ainda em repouso.",
+      "depois": "Em viveiro protegido, faça à inglesa com lingueta (cortes oblíquos encaixados) num porta-enxerto jovem ainda em repouso.",
+      "condicoes_conservadas": "Números, épocas, técnicas, restrições e grau de certeza conservados; apenas linguagem revista."
+    },
+    {
+      "id": "diospireiro",
+      "campo": "notas.enx.3",
+      "antes": "No início do mês, use borbulha em lasca se a planta que dá as raízes começar a crescer.",
+      "depois": "No início do mês, insira um gomo com casca e madeira (borbulha em lasca) se o porta-enxerto começar a crescer.",
+      "condicoes_conservadas": "Números, épocas, técnicas, restrições e grau de certeza conservados; apenas linguagem revista."
+    },
+    {
+      "id": "feijoa",
+      "campo": "propagacao.enxertia.nota",
+      "antes": "Para enxertar, experimente fenda sobre muda de feijoa no início de março, em viveiro; a madeira racha facilmente e a pega é incerta.",
+      "depois": "Em viveiro, experimente a enxertia de fenda (racha no porta-enxerto) sobre muda de feijoa no início de março. A madeira racha facilmente e a pega é incerta.",
+      "condicoes_conservadas": "Números, épocas, técnicas, restrições e grau de certeza conservados; apenas linguagem revista."
+    },
+    {
+      "id": "feijoa",
+      "campo": "rega",
+      "antes": "Regue na instalação. A seca prolongada pode provocar queda das folhas e dos frutos.",
+      "depois": "Regue enquanto a planta cria raízes. Seca prolongada pode fazer cair folhas e frutos.",
+      "condicoes_conservadas": "Números, épocas, técnicas, restrições e grau de certeza conservados; apenas linguagem revista."
+    },
+    {
+      "id": "feijoa",
+      "campo": "notas.estacas.7",
+      "antes": "Estacas semi-lenhosas com hormona de enraizamento; enraízam devagar.",
+      "depois": "Use ramos com base firme e ponta flexível (estacas semilenhosas), com hormona; enraízam devagar.",
+      "condicoes_conservadas": "Números, épocas, técnicas, restrições e grau de certeza conservados; apenas linguagem revista."
+    },
+    {
+      "id": "feijoa",
+      "campo": "notas.estacas.8",
+      "antes": "Estacas semi-lenhosas com hormona, em abrigo húmido.",
+      "depois": "Use ramos com base firme e ponta flexível (semilenhosos), com hormona, em abrigo húmido.",
+      "condicoes_conservadas": "Números, épocas, técnicas, restrições e grau de certeza conservados; apenas linguagem revista."
+    },
+    {
+      "id": "figueira",
+      "campo": "propagacao.enxertia.nota",
+      "antes": "Prefira estacas. Para mudar a variedade num tronco grosso, faça enxertia de coroa na primavera só quando a casca soltar e o látex parar de escorrer.",
+      "depois": "Prefira estacas. Para mudar a variedade num tronco grosso, na primavera introduza o ramo com gomos entre casca e madeira (coroa), só quando a casca soltar e o látex parar.",
+      "condicoes_conservadas": "Números, épocas, técnicas, restrições e grau de certeza conservados; apenas linguagem revista."
+    },
+    {
+      "id": "figueira",
+      "campo": "rega",
+      "antes": "Regue na instalação e quando o solo secar durante o crescimento. Vigie mais de perto os vasos.",
+      "depois": "Regue enquanto a planta cria raízes e quando o solo secar durante o crescimento. Vigie mais de perto os vasos.",
+      "condicoes_conservadas": "Números, épocas, técnicas, restrições e grau de certeza conservados; apenas linguagem revista."
+    },
+    {
+      "id": "macieira",
+      "campo": "propagacao.estacas.nota",
+      "antes": "Para conservar a variedade e controlar o vigor, preferir enxertia em porta-enxerto adequado; estacas de macieira são difíceis de enraizar.",
+      "depois": "Para conservar a variedade e controlar o vigor, prefira enxertia em porta-enxerto adequado; os ramos de macieira enraízam com dificuldade.",
+      "condicoes_conservadas": "Números, épocas, técnicas, restrições e grau de certeza conservados; apenas linguagem revista."
+    },
+    {
+      "id": "macieira",
+      "campo": "propagacao.enxertia.nota",
+      "antes": "Use garfo ou gomo identificado em porta-enxerto de macieira compatível com o solo e o vigor desejado; não presuma compatibilidade com pereira.",
+      "depois": "Use um ramo com gomos (garfo) ou um gomo identificado num porta-enxerto de macieira compatível com solo e vigor desejado. Não suponha compatibilidade com pereira.",
+      "condicoes_conservadas": "Números, épocas, técnicas, restrições e grau de certeza conservados; apenas linguagem revista."
+    },
+    {
+      "id": "macieira",
+      "campo": "notas.enx.2",
+      "antes": "Una à inglesa ramo e porta-enxerto jovens, ambos ainda em repouso.",
+      "depois": "Una à inglesa (cortes oblíquos) o ramo com gomos e o porta-enxerto jovens, ambos em repouso.",
+      "condicoes_conservadas": "Números, épocas, técnicas, restrições e grau de certeza conservados; apenas linguagem revista."
+    },
+    {
+      "id": "macieira",
+      "campo": "notas.enx.3",
+      "antes": "Use à inglesa com grossuras iguais e garfo dormente; fenda se o porta-enxerto for mais grosso.",
+      "depois": "Una à inglesa (cortes oblíquos) ramos de igual grossura, com o garfo (ramo com gomos) em repouso; faça fenda se o porta-enxerto for mais grosso.",
+      "condicoes_conservadas": "Números, épocas, técnicas, restrições e grau de certeza conservados; apenas linguagem revista."
+    },
+    {
+      "id": "macieira",
+      "campo": "notas.enx.4",
+      "antes": "Se o porta-enxerto estiver ativo e a casca se soltar, faça coroa com garfo ainda dormente.",
+      "depois": "Quando o porta-enxerto estiver ativo e a casca soltar, faça coroa (insira o ramo sob a casca), com o ramo a enxertar ainda em repouso.",
+      "condicoes_conservadas": "Números, épocas, técnicas, restrições e grau de certeza conservados; apenas linguagem revista."
+    },
+    {
+      "id": "marmeleiro",
+      "campo": "rega",
+      "antes": "Mantenha humidade regular na instalação e durante o crescimento dos frutos. Regue em estiagem, sem encharcar.",
+      "depois": "Mantenha humidade regular enquanto a planta cria raízes e os frutos crescem. Regue em tempo seco, sem encharcar.",
+      "condicoes_conservadas": "Números, épocas, técnicas, restrições e grau de certeza conservados; apenas linguagem revista."
+    },
+    {
+      "id": "marmeleiro",
+      "campo": "notas.enx.4",
+      "antes": "Faça fenda ou à inglesa junto à base, só se o estado de crescimento ainda permitir.",
+      "depois": "Faça fenda (racha no porta-enxerto) ou à inglesa (cortes oblíquos) junto à base, só se o crescimento ainda o permitir.",
+      "condicoes_conservadas": "Números, épocas, técnicas, restrições e grau de certeza conservados; apenas linguagem revista."
+    },
+    {
+      "id": "medronheiro",
+      "campo": "rega",
+      "antes": "Regue durante a instalação e em estiagem prolongada, sobretudo as plantas jovens. Use cobertura orgânica para conservar humidade.",
+      "depois": "Regue enquanto cria raízes e em períodos secos prolongados, sobretudo as plantas jovens. Use uma camada de folhas ou composto para conservar humidade.",
+      "condicoes_conservadas": "Números, épocas, técnicas, restrições e grau de certeza conservados; apenas linguagem revista."
+    },
+    {
+      "id": "nectarina",
+      "campo": "propagacao.estacas.nota",
+      "antes": "Para manter a variedade, usar borbulhia ou enxertia em porta-enxerto compatível; não assumir pega fácil por estaca.",
+      "depois": "Para conservar a variedade, prefira borbulhia ou enxertia num porta-enxerto compatível. Não conte com estacas de pega fácil.",
+      "condicoes_conservadas": "Números, épocas, técnicas, restrições e grau de certeza conservados; apenas linguagem revista."
+    },
+    {
+      "id": "nectarina",
+      "campo": "rega",
+      "antes": "Mantenha humidade regular na instalação e durante o crescimento dos frutos. Regue em estiagem, sem encharcar.",
+      "depois": "Mantenha humidade regular enquanto a planta cria raízes e os frutos crescem. Regue em tempo seco, sem encharcar.",
+      "condicoes_conservadas": "Números, épocas, técnicas, restrições e grau de certeza conservados; apenas linguagem revista."
+    },
+    {
+      "id": "nectarina",
+      "campo": "notas.enx.2",
+      "antes": "Faça à inglesa com ramo e porta-enxerto ainda em repouso.",
+      "depois": "Una à inglesa (cortes oblíquos) ramo e porta-enxerto ainda em repouso.",
+      "condicoes_conservadas": "Números, épocas, técnicas, restrições e grau de certeza conservados; apenas linguagem revista."
+    },
+    {
+      "id": "nectarina",
+      "campo": "notas.enx.3",
+      "antes": "Só no início do mês, antes de rebentar: faça à inglesa com ramo e porta-enxerto em repouso.",
+      "depois": "Só no início do mês, antes de rebentar, una à inglesa (cortes oblíquos) ramo e porta-enxerto em repouso.",
+      "condicoes_conservadas": "Números, épocas, técnicas, restrições e grau de certeza conservados; apenas linguagem revista."
+    },
+    {
+      "id": "nespereira",
+      "campo": "propagacao.estacas.nota",
+      "antes": "No verão, corte ramos do ano com a base já firme (semilenhosos); proteja-os da perda de água. Prefira enxertia para variedades de fruto.",
+      "depois": "No verão, corte rebentos do ano com base firme e ponta flexível (semilenhosos); proteja-os da perda de água. Para variedades de fruto, prefira enxertia.",
+      "condicoes_conservadas": "Números, épocas, técnicas, restrições e grau de certeza conservados; apenas linguagem revista."
+    },
+    {
+      "id": "nespereira",
+      "campo": "propagacao.enxertia.nota",
+      "antes": "Use borbulha em escudo (gomo com casca) ou em placa num porta-enxerto compatível, só com a casca a soltar-se.",
+      "depois": "Insira um gomo com casca (borbulha em escudo ou placa) num porta-enxerto compatível (planta que dá as raízes), só quando a casca se soltar.",
+      "condicoes_conservadas": "Números, épocas, técnicas, restrições e grau de certeza conservados; apenas linguagem revista."
+    },
+    {
+      "id": "nespereira",
+      "campo": "rega",
+      "antes": "Regue na instalação e durante períodos secos, especialmente em solo que seque depressa.",
+      "depois": "Regue enquanto a planta cria raízes e durante períodos secos, sobretudo em solo que seque depressa.",
+      "condicoes_conservadas": "Números, épocas, técnicas, restrições e grau de certeza conservados; apenas linguagem revista."
+    },
+    {
+      "id": "nogueira",
+      "campo": "propagacao.enxertia.nota",
+      "antes": "Confirme sanidade e compatibilidade. J. hindsii e híbridos Paradox podem sofrer doença da linha negra na união (vírus cherry leafroll).",
+      "depois": "Confirme sanidade e compatibilidade da planta que dá as raízes. J. hindsii e híbridos Paradox podem sofrer doença da linha negra na união (vírus cherry leafroll).",
+      "condicoes_conservadas": "Números, épocas, técnicas, restrições e grau de certeza conservados; apenas linguagem revista."
+    },
+    {
+      "id": "nogueira",
+      "campo": "rega",
+      "antes": "Regue sobretudo durante a instalação e em secas prolongadas, sem deixar o solo saturado.",
+      "depois": "Regue sobretudo enquanto a árvore cria raízes e em secas prolongadas, sem encharcar o solo.",
+      "condicoes_conservadas": "Números, épocas, técnicas, restrições e grau de certeza conservados; apenas linguagem revista."
+    },
+    {
+      "id": "nogueira",
+      "campo": "floracao",
+      "antes": "Flores masculinas em amentilhos e femininas na primavera. A libertação de pólen e a recetividade nem sempre coincidem.",
+      "depois": "Na primavera surgem flores masculinas em cachos pendentes (amentilhos) e flores femininas. A libertação de pólen e a receção pelas flores nem sempre coincidem.",
+      "condicoes_conservadas": "Números, épocas, técnicas, restrições e grau de certeza conservados; apenas linguagem revista."
+    },
+    {
+      "id": "nogueira",
+      "campo": "notas.enx.4",
+      "antes": "Una à inglesa só depois de o porta-enxerto ter folhas; adie com seiva excessiva ou chuva forte prevista.",
+      "depois": "Una à inglesa (cortes oblíquos) só depois de o porta-enxerto ter folhas; adie se houver seiva a mais ou previsão de chuva forte.",
+      "condicoes_conservadas": "Números, épocas, técnicas, restrições e grau de certeza conservados; apenas linguagem revista."
+    },
+    {
+      "id": "nogueira",
+      "campo": "notas.enx.5",
+      "antes": "Una à inglesa só depois de o porta-enxerto ter folhas; adie com seiva excessiva ou chuva forte prevista.",
+      "depois": "Una à inglesa (cortes oblíquos) só depois de o porta-enxerto ter folhas; adie se houver seiva a mais ou previsão de chuva forte.",
+      "condicoes_conservadas": "Números, épocas, técnicas, restrições e grau de certeza conservados; apenas linguagem revista."
+    },
+    {
+      "id": "oliveira",
+      "campo": "propagacao.estacas.nota",
+      "antes": "Use estacas semilenhosas com folhas, com a base já firme. Mantenha elevada a humidade do ar em ambiente protegido.",
+      "depois": "Corte ramos do ano com base firme e ponta flexível (estacas semilenhosas), com folhas. Mantenha o ar húmido em abrigo.",
+      "condicoes_conservadas": "Números, épocas, técnicas, restrições e grau de certeza conservados; apenas linguagem revista."
+    },
+    {
+      "id": "oliveira",
+      "campo": "propagacao.enxertia.nota",
+      "antes": "Faça coroa só com seiva a circular e casca a soltar-se. Use ramo são de variedade conhecida e porta-enxerto compatível; não fixe março/abril como regra.",
+      "depois": "Faça enxertia de coroa (ramo entre casca e madeira) só com seiva a circular e casca a soltar-se. Use variedade conhecida e porta-enxerto compatível; março/abril não são regra.",
+      "condicoes_conservadas": "Números, épocas, técnicas, restrições e grau de certeza conservados; apenas linguagem revista."
+    },
+    {
+      "id": "oliveira",
+      "campo": "rega",
+      "antes": "Regue durante a instalação e acompanhe a humidade em tempo seco, sobretudo em vaso. Evite encharcar.",
+      "depois": "Regue enquanto cria raízes e acompanhe a humidade em tempo seco, sobretudo em vaso. Evite encharcar.",
+      "condicoes_conservadas": "Números, épocas, técnicas, restrições e grau de certeza conservados; apenas linguagem revista."
+    },
+    {
+      "id": "pereira",
+      "campo": "propagacao.estacas.nota",
+      "antes": "As estacas deixam a pereira nas próprias raízes, podendo alterar o vigor. Para conservar a variedade com porta-enxerto adequado, prefira enxertia.",
+      "depois": "As estacas crescem nas próprias raízes, o que pode alterar o vigor. Para conservar a variedade num porta-enxerto adequado, prefira enxertia.",
+      "condicoes_conservadas": "Números, épocas, técnicas, restrições e grau de certeza conservados; apenas linguagem revista."
+    },
+    {
+      "id": "pereira",
+      "campo": "propagacao.enxertia.nota",
+      "antes": "Enxerte em pereira ou marmeleiro comprovadamente compatível com a variedade; alguns pares exigem ramo intermédio. Escolha também pelo vigor e solo.",
+      "depois": "Enxerte em pereira ou marmeleiro comprovadamente compatível com a variedade. Alguns pares precisam de ramo intermédio. Escolha também conforme vigor e solo.",
+      "condicoes_conservadas": "Números, épocas, técnicas, restrições e grau de certeza conservados; apenas linguagem revista."
+    },
+    {
+      "id": "pereira",
+      "campo": "notas.enx.2",
+      "antes": "Faça enxertia de fenda quando os gomos do porta-enxerto começarem a inchar.",
+      "depois": "Faça fenda (racha no porta-enxerto) quando os gomos do porta-enxerto começarem a inchar.",
+      "condicoes_conservadas": "Números, épocas, técnicas, restrições e grau de certeza conservados; apenas linguagem revista."
+    },
+    {
+      "id": "pereira",
+      "campo": "notas.enx.3",
+      "antes": "Faça enxertia de fenda quando os gomos do porta-enxerto começarem a inchar.",
+      "depois": "Faça fenda (racha no porta-enxerto) quando os gomos do porta-enxerto começarem a inchar.",
+      "condicoes_conservadas": "Números, épocas, técnicas, restrições e grau de certeza conservados; apenas linguagem revista."
+    },
+    {
+      "id": "pessegueiro",
+      "campo": "propagacao.estacas.nota",
+      "antes": "A propagação varietal faz-se habitualmente por borbulhia em porta-enxerto compatível; estacas de pessegueiro não garantem enraizamento.",
+      "depois": "Para conservar a variedade, prefira borbulhia num porta-enxerto compatível. As estacas podem não criar raízes.",
+      "condicoes_conservadas": "Números, épocas, técnicas, restrições e grau de certeza conservados; apenas linguagem revista."
+    },
+    {
+      "id": "pessegueiro",
+      "campo": "rega",
+      "antes": "Mantenha humidade regular na instalação e durante o crescimento dos frutos. Regue em estiagem, sem encharcar.",
+      "depois": "Mantenha humidade regular enquanto a planta cria raízes e os frutos crescem. Regue em tempo seco, sem encharcar.",
+      "condicoes_conservadas": "Números, épocas, técnicas, restrições e grau de certeza conservados; apenas linguagem revista."
+    },
+    {
+      "id": "pessegueiro",
+      "campo": "notas.enx.2",
+      "antes": "Faça à inglesa com ramo e porta-enxerto jovens ainda em repouso.",
+      "depois": "Una à inglesa (cortes oblíquos) um ramo com gomos e um porta-enxerto jovens, ainda em repouso.",
+      "condicoes_conservadas": "Números, épocas, técnicas, restrições e grau de certeza conservados; apenas linguagem revista."
+    },
+    {
+      "id": "pessegueiro",
+      "campo": "notas.enx.3",
+      "antes": "Só no início do mês, antes de rebentar: faça à inglesa com ramo e porta-enxerto em repouso.",
+      "depois": "Só no início do mês, antes de rebentar, una à inglesa (cortes oblíquos) ramo e porta-enxerto em repouso.",
+      "condicoes_conservadas": "Números, épocas, técnicas, restrições e grau de certeza conservados; apenas linguagem revista."
+    },
+    {
+      "id": "pistacheiro",
+      "campo": "propagacao.enxertia.nota",
+      "antes": "Enxerte um gomo em T no início do verão, enquanto a casca da planta que dá as raízes se soltar facilmente.",
+      "depois": "Introduza um gomo com casca (borbulha em T) no início do verão, quando a casca do porta-enxerto, planta que dá as raízes, se soltar facilmente.",
+      "condicoes_conservadas": "Números, épocas, técnicas, restrições e grau de certeza conservados; apenas linguagem revista."
+    },
+    {
+      "id": "pistacheiro",
+      "campo": "rega",
+      "antes": "Ajuste a rega à chuva e ao solo, especialmente na instalação e no enchimento dos frutos.",
+      "depois": "Ajuste a rega à chuva e ao solo, sobretudo enquanto cria raízes e os frutos enchem.",
+      "condicoes_conservadas": "Números, épocas, técnicas, restrições e grau de certeza conservados; apenas linguagem revista."
+    },
+    {
+      "id": "romazeira",
+      "campo": "propagacao.enxertia.nota",
+      "antes": "Prefira estacas lenhosas; para mudar de variedade, enxerte de fenda apenas antes de a planta começar a rebentar.",
+      "depois": "Prefira estacas de ramo maduro. Para mudar a variedade, faça enxertia de fenda (racha no porta-enxerto) apenas antes de a planta rebentar.",
+      "condicoes_conservadas": "Números, épocas, técnicas, restrições e grau de certeza conservados; apenas linguagem revista."
+    },
+    {
+      "id": "romazeira",
+      "campo": "notas.enx.4",
+      "antes": "Só antes de rebentar; faça fenda junto à base, segundo a técnica tradicional.",
+      "depois": "Só antes de rebentar, faça fenda (racha no porta-enxerto) junto à base, segundo a técnica tradicional.",
+      "condicoes_conservadas": "Números, épocas, técnicas, restrições e grau de certeza conservados; apenas linguagem revista."
+    },
+    {
+      "id": "framboeseira",
+      "campo": "rega",
+      "antes": "Regue na instalação. Em seca prolongada, vigie sobretudo a humidade durante o crescimento dos frutos.",
+      "depois": "Regue enquanto a planta cria raízes. Em seca prolongada, vigie a humidade durante o crescimento dos frutos.",
+      "condicoes_conservadas": "Números, épocas, técnicas, restrições e grau de certeza conservados; apenas linguagem revista."
+    },
+    {
+      "id": "groselheira",
+      "campo": "rega",
+      "antes": "Regue em estiagem, particularmente nas plantas novas e durante o crescimento dos frutos.",
+      "depois": "Regue em tempo seco, sobretudo as plantas novas e durante o crescimento dos frutos.",
+      "condicoes_conservadas": "Números, épocas, técnicas, restrições e grau de certeza conservados; apenas linguagem revista."
+    },
+    {
+      "id": "uva_mesa",
+      "campo": "propagacao.estacas.nota",
+      "antes": "Escolha sarmentos sãos durante o repouso. As estacas lenhosas conservam a casta, mas crescem em pé-franco, sem a proteção de um porta-enxerto resistente à filoxera. Para plantar, prefira material certificado enxertado.",
+      "depois": "No repouso, escolha ramos da vinha (sarmentos) sãos e maduros. As estacas mantêm a casta, mas crescem nas próprias raízes, sem proteção contra a filoxera. Para plantar, prefira enxertadas certificadas.",
+      "condicoes_conservadas": "Números, épocas, técnicas, restrições e grau de certeza conservados; apenas linguagem revista."
+    },
+    {
+      "id": "uva_mesa",
+      "campo": "propagacao.enxertia.nota",
+      "antes": "101-14 para solo fresco; 1103 P/110 R para solo seco. Use material são; confirme afinidade com a variedade e água disponível.",
+      "depois": "Use 101-14 em solo fresco ou 1103 P/110 R em solo seco, conforme a água disponível. Confirme a união com a variedade e a sanidade do material para a enxertia.",
+      "condicoes_conservadas": "Números, épocas, técnicas, restrições e grau de certeza conservados; apenas linguagem revista."
+    },
+    {
+      "id": "uva_mesa",
+      "campo": "rega",
+      "antes": "Regue videiras jovens na instalação e durante secas. Em produção, ajuste a rega ao solo e ao objetivo, evitando encharcamento.",
+      "depois": "Regue as videiras jovens enquanto criam raízes e nas secas. Na produção, ajuste a rega ao solo e ao objetivo, sem encharcar.",
+      "condicoes_conservadas": "Números, épocas, técnicas, restrições e grau de certeza conservados; apenas linguagem revista."
+    },
+    {
+      "id": "uva_mesa",
+      "campo": "notas.enx.9",
+      "antes": "Insira gomo em lasca ou garfo lateral no porta-enxerto; o gomo rebenta na primavera seguinte.",
+      "depois": "Insira um gomo com casca e madeira (borbulha em lasca), ou um ramo com gomos lateralmente no porta-enxerto; o gomo rebenta na primavera seguinte.",
+      "condicoes_conservadas": "Números, épocas, técnicas, restrições e grau de certeza conservados; apenas linguagem revista."
+    },
+    {
+      "id": "videira",
+      "campo": "propagacao.estacas.nota",
+      "antes": "Escolha sarmentos sãos durante o repouso. As estacas lenhosas conservam a casta, mas crescem em pé-franco, sem a proteção de um porta-enxerto resistente à filoxera. Para plantar, prefira material certificado enxertado.",
+      "depois": "No repouso, escolha ramos da vinha (sarmentos) sãos e maduros. As estacas mantêm a casta, mas crescem nas próprias raízes, sem proteção contra a filoxera. Para plantar, prefira enxertadas certificadas.",
+      "condicoes_conservadas": "Números, épocas, técnicas, restrições e grau de certeza conservados; apenas linguagem revista."
+    },
+    {
+      "id": "videira",
+      "campo": "propagacao.enxertia.nota",
+      "antes": "Loureiro: 101-14 se o solo permitir; 1103 P/110 R em solos secos. Use material são e confirme a afinidade com a casta.",
+      "depois": "Para Loureiro, use 101-14 se o solo permitir; em solos secos, 1103 P/110 R. Confirme a união com a casta (variedade) e use material são.",
+      "condicoes_conservadas": "Números, épocas, técnicas, restrições e grau de certeza conservados; apenas linguagem revista."
+    },
+    {
+      "id": "videira",
+      "campo": "rega",
+      "antes": "Regue videiras jovens na instalação e durante secas. Em produção, ajuste a rega ao solo e ao objetivo, evitando encharcamento.",
+      "depois": "Regue as videiras jovens enquanto criam raízes e nas secas. Na produção, ajuste a rega ao solo e ao objetivo, sem encharcar.",
+      "condicoes_conservadas": "Números, épocas, técnicas, restrições e grau de certeza conservados; apenas linguagem revista."
+    },
+    {
+      "id": "videira",
+      "campo": "notas.enx.9",
+      "antes": "Insira gomo em lasca ou garfo lateral no porta-enxerto; o gomo rebenta na primavera seguinte.",
+      "depois": "Insira um gomo com casca e madeira (borbulha em lasca), ou um ramo com gomos lateralmente no porta-enxerto; o gomo rebenta na primavera seguinte.",
+      "condicoes_conservadas": "Números, épocas, técnicas, restrições e grau de certeza conservados; apenas linguagem revista."
+    },
+    {
+      "id": "lavanda",
+      "campo": "propagacao.estacas.nota",
+      "antes": "Escolha rebentos jovens sem flor. Use a ponta herbácea ou a parte já semilenhosa.",
+      "depois": "Escolha rebentos novos sem flor: use a ponta tenra (herbácea) ou a parte com base firme e ponta flexível (semilenhosa).",
+      "condicoes_conservadas": "Números, épocas, técnicas, restrições e grau de certeza conservados; apenas linguagem revista."
+    },
+    {
+      "id": "lavanda",
+      "campo": "poda.2.tipo",
+      "antes": "Se a floração da espécie ou cultivar já terminou, retire hastes florais e um pouco de folhagem, sem atingir madeira velha",
+      "depois": "Se a floração da espécie ou variedade já terminou, retire as hastes florais e um pouco de folhagem, sem cortar madeira velha",
+      "condicoes_conservadas": "Números, épocas, técnicas, restrições e grau de certeza conservados; apenas linguagem revista."
+    },
+    {
+      "id": "loureiro",
+      "campo": "notas.estacas.9",
+      "antes": "Estacas semi-lenhosas.",
+      "depois": "Use ramos do ano com base firme e ponta flexível (estacas semilenhosas).",
+      "condicoes_conservadas": "Números, épocas, técnicas, restrições e grau de certeza conservados; apenas linguagem revista."
+    },
+    {
+      "id": "manjericao",
+      "campo": "propagacao.estacas.nota",
+      "antes": "Enraíze em água ou substrato um ramo são de 10 a 15 cm sem flor. No exterior, espere pelo calor e pelo fim das geadas.",
+      "depois": "Enraíze em água ou numa mistura para vaso um ramo são de 10 a 15 cm sem flor. No exterior, espere pelo calor e fim das geadas.",
+      "condicoes_conservadas": "Números, épocas, técnicas, restrições e grau de certeza conservados; apenas linguagem revista."
+    },
+    {
+      "id": "salva",
+      "campo": "propagacao.estacas.nota",
+      "antes": "No início do verão, use estacas herbáceas ou rebentos laterais com talão.",
+      "depois": "No início do verão, corte rebentos tenros ou laterais com talão (lasca de madeira mais velha na base).",
+      "condicoes_conservadas": "Números, épocas, técnicas, restrições e grau de certeza conservados; apenas linguagem revista."
+    },
+    {
+      "id": "tomilho",
+      "campo": "propagacao.estacas.nota",
+      "antes": "No tomilho-comum, use estacas herbáceas de 5 a 7 cm. Confirme a espécie.",
+      "depois": "No tomilho-comum, corte rebentos tenros (estacas herbáceas) de 5 a 7 cm. Confirme a espécie.",
+      "condicoes_conservadas": "Números, épocas, técnicas, restrições e grau de certeza conservados; apenas linguagem revista."
+    },
+    {
+      "id": "tomilho",
+      "campo": "resistencia_geada",
+      "antes": "A tolerância varia entre espécies e variedades. Confirme a rusticidade da planta identificada.",
+      "depois": "A tolerância varia entre espécies e variedades. Confirme a resistência ao frio da planta identificada.",
+      "condicoes_conservadas": "Números, épocas, técnicas, restrições e grau de certeza conservados; apenas linguagem revista."
+    },
+    {
+      "id": "amieiro",
+      "campo": "rega",
+      "antes": "Evite que a zona das raízes seque durante a instalação e em estiagem.",
+      "depois": "Evite que a zona das raízes seque enquanto a planta enraíza e em tempo seco.",
+      "condicoes_conservadas": "Números, épocas, técnicas, restrições e grau de certeza conservados; apenas linguagem revista."
+    },
+    {
+      "id": "amieiro",
+      "campo": "floracao",
+      "antes": "Amentilhos no fim do inverno ou início da primavera.",
+      "depois": "Cachos pendentes de flores (amentilhos) no fim do inverno ou início da primavera.",
+      "condicoes_conservadas": "Números, épocas, técnicas, restrições e grau de certeza conservados; apenas linguagem revista."
+    },
+    {
+      "id": "arvore_ferro",
+      "campo": "propagacao.estacas.nota",
+      "antes": "No início do verão, corte pontas tenras; mais tarde, ramos do ano com a base já firme. Coloque-os em terra que escoe a água e evite que murchem.",
+      "depois": "No início do verão, corte pontas tenras; mais tarde, rebentos com base firme e ponta flexível. Ponha em mistura para vaso que escoe bem e evite que murchem.",
+      "condicoes_conservadas": "Números, épocas, técnicas, restrições e grau de certeza conservados; apenas linguagem revista."
+    },
+    {
+      "id": "arvore_ferro",
+      "campo": "propagacao.enxertia.nota",
+      "antes": "Só em viveiro especializado, fenda sobre hamamélis. Para o jardim, prefira mergulhia ou separação de rebentos.",
+      "depois": "Só em viveiro especializado, enxerte um ramo com gomos em fenda (racha no porta-enxerto) sobre hamamélis. Para o jardim, prefira mergulhia ou rebentos enraizados.",
+      "condicoes_conservadas": "Números, épocas, técnicas, restrições e grau de certeza conservados; apenas linguagem revista."
+    },
+    {
+      "id": "arvore_ferro",
+      "campo": "rega",
+      "antes": "Regue em períodos secos durante a instalação, com água suficiente para humedecer a zona das raízes. Depois, ajuste à chuva e à humidade do solo.",
+      "depois": "Enquanto a planta cria raízes, regue em tempo seco, humedecendo a zona das raízes. Depois, ajuste à chuva e à humidade do solo.",
+      "condicoes_conservadas": "Números, épocas, técnicas, restrições e grau de certeza conservados; apenas linguagem revista."
+    },
+    {
+      "id": "azereiro",
+      "campo": "propagacao.estacas.nota",
+      "antes": "Use estacas tenras no início do verão ou semilenhosas com talão em julho/agosto. Evite contar com setembro ou outubro sem condições de enraizamento controladas.",
+      "depois": "Use rebentos tenros no início do verão ou com base firme (semilenhosos) e talão (lasca de madeira velha) em julho/agosto. Setembro/outubro exigem condições controladas.",
+      "condicoes_conservadas": "Números, épocas, técnicas, restrições e grau de certeza conservados; apenas linguagem revista."
+    },
+    {
+      "id": "azereiro",
+      "campo": "propagacao.enxertia.nota",
+      "antes": "Prefira a estaquia com material de viveiro.",
+      "depois": "Prefira multiplicar por estacas de material identificado de viveiro.",
+      "condicoes_conservadas": "Números, épocas, técnicas, restrições e grau de certeza conservados; apenas linguagem revista."
+    },
+    {
+      "id": "azereiro",
+      "campo": "rega",
+      "antes": "Regue em períodos secos durante a instalação, com água suficiente para humedecer a zona das raízes. Depois, ajuste à chuva e à humidade do solo.",
+      "depois": "Enquanto a planta cria raízes, regue em tempo seco, humedecendo a zona das raízes. Depois, ajuste à chuva e à humidade do solo.",
+      "condicoes_conservadas": "Números, épocas, técnicas, restrições e grau de certeza conservados; apenas linguagem revista."
+    },
+    {
+      "id": "azevinho",
+      "campo": "propagacao.enxertia.nota",
+      "antes": "Para conservar uma cultivar, garfo à inglesa sob vidro sobre azevinho de semente. Use material de viveiro.",
+      "depois": "Para conservar uma variedade, em viveiro protegido una à inglesa (cortes oblíquos) um ramo com gomos a um azevinho de semente que servirá de porta-enxerto.",
+      "condicoes_conservadas": "Números, épocas, técnicas, restrições e grau de certeza conservados; apenas linguagem revista."
+    },
+    {
+      "id": "azevinho",
+      "campo": "rega",
+      "antes": "Regue em períodos secos durante a instalação, com água suficiente para humedecer a zona das raízes. Depois, ajuste à chuva e à humidade do solo.",
+      "depois": "Enquanto a planta cria raízes, regue em tempo seco, humedecendo a zona das raízes. Depois, ajuste à chuva e à humidade do solo.",
+      "condicoes_conservadas": "Números, épocas, técnicas, restrições e grau de certeza conservados; apenas linguagem revista."
+    },
+    {
+      "id": "bordo_japones",
+      "campo": "propagacao.estacas.nota",
+      "antes": "Corte pontas jovens e tenras no início do verão; mantenha humidade sem sol forte. Hormona de enraizamento; pode levar 6–12 semanas.",
+      "depois": "Corte pontas jovens e tenras no início do verão; mantenha a humidade sem sol forte. Com hormona, o enraizamento pode levar 6–12 semanas.",
+      "condicoes_conservadas": "Números, épocas, técnicas, restrições e grau de certeza conservados; apenas linguagem revista."
+    },
+    {
+      "id": "bordo_japones",
+      "campo": "propagacao.enxertia.nota",
+      "antes": "Garfo lateral sobre bordo-japonês de semente com gomos a inchar. Em março, apenas no início.",
+      "depois": "Em viveiro, una lateralmente um ramo com gomos (garfo) a um bordo-japonês de semente, com gomos do porta-enxerto a inchar. Em março, só no início.",
+      "condicoes_conservadas": "Números, épocas, técnicas, restrições e grau de certeza conservados; apenas linguagem revista."
+    },
+    {
+      "id": "carvalho_alvarinho",
+      "campo": "propagacao.enxertia.nota",
+      "antes": "Prefira bolotas. Março refere-se apenas à enxertia de Fastigiata sobre segmentos de raiz de carvalho-alvarinho em bancada protegida.",
+      "depois": "Prefira bolotas. Em março, só em bancada protegida, enxerte a variedade Fastigiata sobre segmentos de raiz de carvalho-alvarinho.",
+      "condicoes_conservadas": "Números, épocas, técnicas, restrições e grau de certeza conservados; apenas linguagem revista."
+    },
+    {
+      "id": "carvalho_alvarinho",
+      "campo": "rega",
+      "antes": "Regue em períodos secos durante a instalação, com água suficiente para humedecer a zona das raízes. Depois, ajuste à chuva e à humidade do solo.",
+      "depois": "Enquanto a planta cria raízes, regue em tempo seco, humedecendo a zona das raízes. Depois, ajuste à chuva e à humidade do solo.",
+      "condicoes_conservadas": "Números, épocas, técnicas, restrições e grau de certeza conservados; apenas linguagem revista."
+    },
+    {
+      "id": "carvalho_alvarinho",
+      "campo": "floracao",
+      "antes": "Amentilhos na primavera.",
+      "depois": "Cachos pendentes de flores (amentilhos) na primavera.",
+      "condicoes_conservadas": "Números, épocas, técnicas, restrições e grau de certeza conservados; apenas linguagem revista."
+    },
+    {
+      "id": "carvalho_pantanos",
+      "campo": "propagacao.enxertia.nota",
+      "antes": "Prefira bolotas. Para conservar uma seleção por enxertia, consulte um viveiro.",
+      "depois": "Prefira bolotas. Para conservar uma seleção por enxertia, peça orientação a um viveiro.",
+      "condicoes_conservadas": "Números, épocas, técnicas, restrições e grau de certeza conservados; apenas linguagem revista."
+    },
+    {
+      "id": "carvalho_pantanos",
+      "campo": "rega",
+      "antes": "Mantenha humidade na instalação, sem encharcar permanentemente.",
+      "depois": "Mantenha a humidade enquanto a planta cria raízes, sem deixar o terreno permanentemente encharcado.",
+      "condicoes_conservadas": "Números, épocas, técnicas, restrições e grau de certeza conservados; apenas linguagem revista."
+    },
+    {
+      "id": "carvalho_pantanos",
+      "campo": "floracao",
+      "antes": "Flores discretas na primavera, com amentilhos masculinos.",
+      "depois": "Flores discretas na primavera, com cachos pendentes de flores (amentilhos) masculinos.",
+      "condicoes_conservadas": "Números, épocas, técnicas, restrições e grau de certeza conservados; apenas linguagem revista."
+    },
+    {
+      "id": "carvalho_negral",
+      "campo": "propagacao.enxertia.nota",
+      "antes": "Prefira bolotas. Há registo de enxertia em estufa com êxito moderado.",
+      "depois": "Prefira bolotas. Para conservar uma seleção, só em viveiro: há registo de enxertia em estufa com êxito moderado.",
+      "condicoes_conservadas": "Números, épocas, técnicas, restrições e grau de certeza conservados; apenas linguagem revista."
+    },
+    {
+      "id": "carvalho_negral",
+      "campo": "rega",
+      "antes": "Regue em períodos secos durante a instalação, com água suficiente para humedecer a zona das raízes. Depois, ajuste à chuva e à humidade do solo.",
+      "depois": "Enquanto a planta cria raízes, regue em tempo seco, humedecendo a zona das raízes. Depois, ajuste à chuva e à humidade do solo.",
+      "condicoes_conservadas": "Números, épocas, técnicas, restrições e grau de certeza conservados; apenas linguagem revista."
+    },
+    {
+      "id": "cerejeira_brava",
+      "campo": "propagacao.estacas.nota",
+      "antes": "Experimente estacas tenras no início do verão, com calor de fundo. É um método difícil; julho pode resultar pior se os rebentos já estiverem demasiado firmes.",
+      "depois": "No início do verão, experimente pontas tenras em vaso aquecido por baixo (calor de fundo). A pega é difícil; em julho os rebentos podem estar demasiado firmes.",
+      "condicoes_conservadas": "Números, épocas, técnicas, restrições e grau de certeza conservados; apenas linguagem revista."
+    },
+    {
+      "id": "cerejeira_brava",
+      "campo": "propagacao.enxertia.nota",
+      "antes": "Para conservar uma seleção em viveiro, escolha material compatível.",
+      "depois": "Para conservar uma seleção, faça enxertia em viveiro com material e porta-enxerto compatíveis.",
+      "condicoes_conservadas": "Números, épocas, técnicas, restrições e grau de certeza conservados; apenas linguagem revista."
+    },
+    {
+      "id": "cerejeira_brava",
+      "campo": "rega",
+      "antes": "Regue em períodos secos durante a instalação, com água suficiente para humedecer a zona das raízes. Depois, ajuste à chuva e à humidade do solo.",
+      "depois": "Enquanto a planta cria raízes, regue em tempo seco, humedecendo a zona das raízes. Depois, ajuste à chuva e à humidade do solo.",
+      "condicoes_conservadas": "Números, épocas, técnicas, restrições e grau de certeza conservados; apenas linguagem revista."
+    },
+    {
+      "id": "cerejeira_brava",
+      "campo": "notas.enx.3",
+      "antes": "À inglesa com lingueta, em abrigo, com garfo dormente.",
+      "depois": "Em abrigo, una à inglesa com lingueta (cortes oblíquos encaixados) um ramo com gomos ainda em repouso.",
+      "condicoes_conservadas": "Números, épocas, técnicas, restrições e grau de certeza conservados; apenas linguagem revista."
+    },
+    {
+      "id": "cerejeira_brava",
+      "campo": "notas.enx.4",
+      "antes": "Só no início do mês, à inglesa com lingueta em abrigo.",
+      "depois": "Só no início do mês, em abrigo, una à inglesa com lingueta (cortes oblíquos encaixados).",
+      "condicoes_conservadas": "Números, épocas, técnicas, restrições e grau de certeza conservados; apenas linguagem revista."
+    },
+    {
+      "id": "cerejeira_brava",
+      "campo": "notas.enx.8",
+      "antes": "Borbulha em lasca.",
+      "depois": "Insira um gomo com um pedaço de casca e madeira (borbulha em lasca).",
+      "condicoes_conservadas": "Números, épocas, técnicas, restrições e grau de certeza conservados; apenas linguagem revista."
+    },
+    {
+      "id": "cerejeira_japao",
+      "campo": "propagacao.enxertia.nota",
+      "antes": "Cultivares como Kanzan. Meses indicativos.",
+      "depois": "Para conservar variedades como Kanzan, recorra a enxertia em viveiro. Os meses são indicativos.",
+      "condicoes_conservadas": "Números, épocas, técnicas, restrições e grau de certeza conservados; apenas linguagem revista."
+    },
+    {
+      "id": "cerejeira_japao",
+      "campo": "rega",
+      "antes": "Regue em períodos secos durante a instalação, com água suficiente para humedecer a zona das raízes. Depois, ajuste à chuva e à humidade do solo.",
+      "depois": "Enquanto a planta cria raízes, regue em tempo seco, humedecendo a zona das raízes. Depois, ajuste à chuva e à humidade do solo.",
+      "condicoes_conservadas": "Números, épocas, técnicas, restrições e grau de certeza conservados; apenas linguagem revista."
+    },
+    {
+      "id": "cerejeira_japao",
+      "campo": "notas.enx.3",
+      "antes": "Garfo antes da rebentação.",
+      "depois": "Use um ramo com gomos (garfo) antes de começarem a abrir.",
+      "condicoes_conservadas": "Números, épocas, técnicas, restrições e grau de certeza conservados; apenas linguagem revista."
+    },
+    {
+      "id": "cerejeira_japao",
+      "campo": "notas.enx.7",
+      "antes": "Borbulha em lasca a partir de meados do verão.",
+      "depois": "A partir de meados do verão, insira um gomo com casca e madeira (borbulha em lasca).",
+      "condicoes_conservadas": "Números, épocas, técnicas, restrições e grau de certeza conservados; apenas linguagem revista."
+    },
+    {
+      "id": "cerejeira_japao",
+      "campo": "notas.enx.8",
+      "antes": "Borbulha em lasca.",
+      "depois": "Insira um gomo com casca e madeira (borbulha em lasca).",
+      "condicoes_conservadas": "Números, épocas, técnicas, restrições e grau de certeza conservados; apenas linguagem revista."
+    },
+    {
+      "id": "choupo",
+      "campo": "rega",
+      "antes": "Regue em períodos secos durante a instalação, com água suficiente para humedecer a zona das raízes. Depois, ajuste à chuva e à humidade do solo.",
+      "depois": "Enquanto a planta cria raízes, regue em tempo seco, humedecendo a zona das raízes. Depois, ajuste à chuva e à humidade do solo.",
+      "condicoes_conservadas": "Números, épocas, técnicas, restrições e grau de certeza conservados; apenas linguagem revista."
+    },
+    {
+      "id": "choupo",
+      "campo": "floracao",
+      "antes": "Amentilhos no fim do inverno ou primavera, conforme a espécie.",
+      "depois": "Cachos pendentes de flores (amentilhos) no fim do inverno ou primavera, conforme a espécie.",
+      "condicoes_conservadas": "Números, épocas, técnicas, restrições e grau de certeza conservados; apenas linguagem revista."
+    },
+    {
+      "id": "choupo",
+      "campo": "resistencia_geada",
+      "antes": "A tolerância varia entre espécies e variedades. Confirme a rusticidade da planta identificada.",
+      "depois": "A tolerância varia entre espécies e variedades. Confirme a resistência ao frio da planta identificada.",
+      "condicoes_conservadas": "Números, épocas, técnicas, restrições e grau de certeza conservados; apenas linguagem revista."
+    },
+    {
+      "id": "cornus_kousa",
+      "campo": "propagacao.enxertia.nota",
+      "antes": "Para cultivares e híbridos, borbulha em escudo, de preferência sobre Cornus kousa. Trabalho de viveiro.",
+      "depois": "Em viveiro, introduza um gomo com casca (borbulha em escudo), de preferência sobre Cornus kousa, para conservar variedades e híbridos.",
+      "condicoes_conservadas": "Números, épocas, técnicas, restrições e grau de certeza conservados; apenas linguagem revista."
+    },
+    {
+      "id": "cornus_kousa",
+      "campo": "rega",
+      "antes": "Regue em períodos secos durante a instalação, com água suficiente para humedecer a zona das raízes. Depois, ajuste à chuva e à humidade do solo.",
+      "depois": "Enquanto a planta cria raízes, regue em tempo seco, humedecendo a zona das raízes. Depois, ajuste à chuva e à humidade do solo.",
+      "condicoes_conservadas": "Números, épocas, técnicas, restrições e grau de certeza conservados; apenas linguagem revista."
+    },
+    {
+      "id": "extremosa",
+      "campo": "rega",
+      "antes": "Regue em períodos secos durante a instalação, com água suficiente para humedecer a zona das raízes. Depois, ajuste à chuva e à humidade do solo.",
+      "depois": "Enquanto a planta cria raízes, regue em tempo seco, humedecendo a zona das raízes. Depois, ajuste à chuva e à humidade do solo.",
+      "condicoes_conservadas": "Números, épocas, técnicas, restrições e grau de certeza conservados; apenas linguagem revista."
+    },
+    {
+      "id": "freixo",
+      "campo": "propagacao.enxertia.nota",
+      "antes": "Só para conservar uma seleção. Garfo lateral em viveiro no fim do inverno ou início da primavera. Meses indicativos.",
+      "depois": "Só em viveiro e para conservar uma seleção: una lateralmente um ramo com gomos no fim do inverno ou início da primavera. Meses indicativos.",
+      "condicoes_conservadas": "Números, épocas, técnicas, restrições e grau de certeza conservados; apenas linguagem revista."
+    },
+    {
+      "id": "freixo",
+      "campo": "rega",
+      "antes": "Regue em períodos secos durante a instalação, com água suficiente para humedecer a zona das raízes. Depois, ajuste à chuva e à humidade do solo.",
+      "depois": "Enquanto a planta cria raízes, regue em tempo seco, humedecendo a zona das raízes. Depois, ajuste à chuva e à humidade do solo.",
+      "condicoes_conservadas": "Números, épocas, técnicas, restrições e grau de certeza conservados; apenas linguagem revista."
+    },
+    {
+      "id": "ginkgo",
+      "campo": "propagacao.estacas.nota",
+      "antes": "Use estacas semilenhosas de rebentos do ano, quando a base estiver firme. Entre junho e agosto, escolha pelo estado do ramo, não apenas pelo mês.",
+      "depois": "Corte rebentos do ano com base firme e ponta flexível (semilenhosos). De junho a agosto, escolha pelo estado do ramo.",
+      "condicoes_conservadas": "Números, épocas, técnicas, restrições e grau de certeza conservados; apenas linguagem revista."
+    },
+    {
+      "id": "ginkgo",
+      "campo": "propagacao.enxertia.nota",
+      "antes": "Para cultivares: garfo de 1 ano sobre ginkgo de 2 anos em vaso, câmbios coincidentes; em estufa fria.",
+      "depois": "Para conservar uma variedade, una ramo de 1 ano sobre ginkgo de 2 anos em vaso, alinhando a camada verde sob a casca (câmbio), em estufa fria.",
+      "condicoes_conservadas": "Números, épocas, técnicas, restrições e grau de certeza conservados; apenas linguagem revista."
+    },
+    {
+      "id": "ginkgo",
+      "campo": "rega",
+      "antes": "Regue em períodos secos durante a instalação, com água suficiente para humedecer a zona das raízes. Depois, ajuste à chuva e à humidade do solo.",
+      "depois": "Enquanto a planta cria raízes, regue em tempo seco, humedecendo a zona das raízes. Depois, ajuste à chuva e à humidade do solo.",
+      "condicoes_conservadas": "Números, épocas, técnicas, restrições e grau de certeza conservados; apenas linguagem revista."
+    },
+    {
+      "id": "ginkgo",
+      "campo": "notas.enx.7",
+      "antes": "Borbulha em lasca sobre ginkgo de 2 a 3 anos.",
+      "depois": "Insira um gomo com casca e madeira (borbulha em lasca) em ginkgo de 2 a 3 anos.",
+      "condicoes_conservadas": "Números, épocas, técnicas, restrições e grau de certeza conservados; apenas linguagem revista."
+    },
+    {
+      "id": "ginkgo",
+      "campo": "notas.enx.8",
+      "antes": "Borbulha em lasca sobre ginkgo de 2 a 3 anos.",
+      "depois": "Insira um gomo com casca e madeira (borbulha em lasca) em ginkgo de 2 a 3 anos.",
+      "condicoes_conservadas": "Números, épocas, técnicas, restrições e grau de certeza conservados; apenas linguagem revista."
+    },
+    {
+      "id": "liquidambar",
+      "campo": "propagacao.estacas.nota",
+      "antes": "Use rebentos do ano já com a base firme (semilenhosos); ponha em terra leve e húmida. Com hormona, conte 6–12 semanas de enraizamento.",
+      "depois": "Corte rebentos do ano com base firme e ponta flexível (semilenhosos). Ponha em mistura leve e húmida; com hormona, conte 6–12 semanas.",
+      "condicoes_conservadas": "Números, épocas, técnicas, restrições e grau de certeza conservados; apenas linguagem revista."
+    },
+    {
+      "id": "liquidambar",
+      "campo": "propagacao.enxertia.nota",
+      "antes": "Para conservar um clone, a enxertia sobre plantas de semente é uma opção de viveiro.",
+      "depois": "Para conservar uma seleção identificada, um viveiro pode enxertá-la sobre plantas obtidas de semente.",
+      "condicoes_conservadas": "Números, épocas, técnicas, restrições e grau de certeza conservados; apenas linguagem revista."
+    },
+    {
+      "id": "liquidambar",
+      "campo": "rega",
+      "antes": "Regue em períodos secos durante a instalação, com água suficiente para humedecer a zona das raízes. Depois, ajuste à chuva e à humidade do solo.",
+      "depois": "Enquanto a planta cria raízes, regue em tempo seco, humedecendo a zona das raízes. Depois, ajuste à chuva e à humidade do solo.",
+      "condicoes_conservadas": "Números, épocas, técnicas, restrições e grau de certeza conservados; apenas linguagem revista."
+    },
+    {
+      "id": "magnolia_grandiflora",
+      "campo": "propagacao.estacas.nota",
+      "antes": "Estacas semilenhosas no fim do verão/início do outono, quando a base do rebento esteja firme; abrigo húmido mas ventilado, sem garantia de pega.",
+      "depois": "No fim do verão/início do outono, corte rebentos do ano com base firme e ponta flexível (semilenhosos). Abrigue com humidade e ventilação; a pega é incerta.",
+      "condicoes_conservadas": "Números, épocas, técnicas, restrições e grau de certeza conservados; apenas linguagem revista."
+    },
+    {
+      "id": "magnolia_grandiflora",
+      "campo": "propagacao.enxertia.nota",
+      "antes": "Garfo lateral em viveiro sobre magnólia da mesma espécie criada de semente.",
+      "depois": "Em viveiro, una lateralmente um ramo com gomos a outra magnólia da mesma espécie, obtida de semente.",
+      "condicoes_conservadas": "Números, épocas, técnicas, restrições e grau de certeza conservados; apenas linguagem revista."
+    },
+    {
+      "id": "magnolia_grandiflora",
+      "campo": "rega",
+      "antes": "Regue em períodos secos durante a instalação, com água suficiente para humedecer a zona das raízes. Depois, ajuste à chuva e à humidade do solo.",
+      "depois": "Enquanto a planta cria raízes, regue em tempo seco, humedecendo a zona das raízes. Depois, ajuste à chuva e à humidade do solo.",
+      "condicoes_conservadas": "Números, épocas, técnicas, restrições e grau de certeza conservados; apenas linguagem revista."
+    },
+    {
+      "id": "magnolia_stellata",
+      "campo": "propagacao.enxertia.nota",
+      "antes": "Para conservar cultivares, garfo lateral de verão em viveiro. Agosto é indicativo.",
+      "depois": "Para conservar uma variedade, no verão um viveiro pode unir lateralmente um ramo com gomos a um porta-enxerto. Agosto é indicativo.",
+      "condicoes_conservadas": "Números, épocas, técnicas, restrições e grau de certeza conservados; apenas linguagem revista."
+    },
+    {
+      "id": "magnolia_stellata",
+      "campo": "rega",
+      "antes": "Regue em períodos secos durante a instalação, com água suficiente para humedecer a zona das raízes. Depois, ajuste à chuva e à humidade do solo.",
+      "depois": "Enquanto a planta cria raízes, regue em tempo seco, humedecendo a zona das raízes. Depois, ajuste à chuva e à humidade do solo.",
+      "condicoes_conservadas": "Números, épocas, técnicas, restrições e grau de certeza conservados; apenas linguagem revista."
+    },
+    {
+      "id": "olaia",
+      "campo": "propagacao.estacas.nota",
+      "antes": "No verão, escolha ramos do ano com a base firme e a ponta flexível. Faça estacas semilenhosas em vaso protegido da desidratação.",
+      "depois": "No verão, escolha ramos do ano com base firme e ponta flexível (semilenhosos). Mantenha as estacas em vaso protegidas da perda de água.",
+      "condicoes_conservadas": "Números, épocas, técnicas, restrições e grau de certeza conservados; apenas linguagem revista."
+    },
+    {
+      "id": "olaia",
+      "campo": "propagacao.enxertia.nota",
+      "antes": "Para conservar uma cultivar, borbulha em escudo sobre olaia de semente. Para a espécie, prefira semente.",
+      "depois": "Para conservar uma variedade, introduza um gomo com casca (borbulha em escudo) numa olaia de semente. Para a espécie, prefira sementeira.",
+      "condicoes_conservadas": "Números, épocas, técnicas, restrições e grau de certeza conservados; apenas linguagem revista."
+    },
+    {
+      "id": "olaia",
+      "campo": "rega",
+      "antes": "Regue em períodos secos durante a instalação, com água suficiente para humedecer a zona das raízes. Depois, ajuste à chuva e à humidade do solo.",
+      "depois": "Enquanto a planta cria raízes, regue em tempo seco, humedecendo a zona das raízes. Depois, ajuste à chuva e à humidade do solo.",
+      "condicoes_conservadas": "Números, épocas, técnicas, restrições e grau de certeza conservados; apenas linguagem revista."
+    },
+    {
+      "id": "pilriteiro",
+      "campo": "propagacao.enxertia.nota",
+      "antes": "Prefira semente. Para seleções, fenda ou inglesa ainda em repouso. Março é indicativo.",
+      "depois": "Prefira sementes. Para conservar uma seleção, em repouso, faça fenda (racha no porta-enxerto) ou à inglesa (cortes oblíquos). Março é indicativo.",
+      "condicoes_conservadas": "Números, épocas, técnicas, restrições e grau de certeza conservados; apenas linguagem revista."
+    },
+    {
+      "id": "pilriteiro",
+      "campo": "rega",
+      "antes": "Regue em períodos secos durante a instalação, com água suficiente para humedecer a zona das raízes. Depois, ajuste à chuva e à humidade do solo.",
+      "depois": "Enquanto a planta cria raízes, regue em tempo seco, humedecendo a zona das raízes. Depois, ajuste à chuva e à humidade do solo.",
+      "condicoes_conservadas": "Números, épocas, técnicas, restrições e grau de certeza conservados; apenas linguagem revista."
+    },
+    {
+      "id": "pinheiro_manso",
+      "campo": "propagacao.enxertia.nota",
+      "antes": "Fenda cheia terminal no lançamento do ano de um pinheiro com 2–3 anos de plantação, vigoroso e são.",
+      "depois": "Num pinheiro são e vigoroso, plantado há 2–3 anos, faça uma fenda na ponta do rebento do ano e insira o ramo com gomos (garfo).",
+      "condicoes_conservadas": "Números, épocas, técnicas, restrições e grau de certeza conservados; apenas linguagem revista."
+    },
+    {
+      "id": "pinheiro_manso",
+      "campo": "notas.enx.4",
+      "antes": "Enxerte na segunda quinzena, quando as agulhas do garfo começam a despontar sob as escamas.",
+      "depois": "Na segunda quinzena, enxerte quando as agulhas do ramo a enxertar (garfo) começarem a aparecer sob as escamas.",
+      "condicoes_conservadas": "Números, épocas, técnicas, restrições e grau de certeza conservados; apenas linguagem revista."
+    },
+    {
+      "id": "pinheiro_manso",
+      "campo": "notas.enx.5",
+      "antes": "Até meados do mês. Garfo em bisel até 6 cm, fita PVC e, por cima, saco de papel com plástico furado.",
+      "depois": "Até meados do mês, insira um ramo a enxertar (garfo) cortado em bisel até 6 cm. Prenda com fita PVC e proteja com saco de papel sob plástico furado.",
+      "condicoes_conservadas": "Números, épocas, técnicas, restrições e grau de certeza conservados; apenas linguagem revista."
+    },
+    {
+      "id": "platano",
+      "campo": "propagacao.enxertia.nota",
+      "antes": "Prefira estacas lenhosas. Para clones difíceis, consulte um viveiro sobre enxertia de incrustação. Meses indicativos.",
+      "depois": "Prefira estacas de ramos maduros. Para clones difíceis, consulte um viveiro sobre enxertia de incrustação (encaixar um ramo num corte do porta-enxerto). Meses indicativos.",
+      "condicoes_conservadas": "Números, épocas, técnicas, restrições e grau de certeza conservados; apenas linguagem revista."
+    },
+    {
+      "id": "platano",
+      "campo": "rega",
+      "antes": "Regue em períodos secos durante a instalação, com água suficiente para humedecer a zona das raízes. Depois, ajuste à chuva e à humidade do solo.",
+      "depois": "Enquanto a planta cria raízes, regue em tempo seco, humedecendo a zona das raízes. Depois, ajuste à chuva e à humidade do solo.",
+      "condicoes_conservadas": "Números, épocas, técnicas, restrições e grau de certeza conservados; apenas linguagem revista."
+    },
+    {
+      "id": "salgueiro_cinzento",
+      "campo": "floracao",
+      "antes": "Amentilhos no fim do inverno ou início da primavera.",
+      "depois": "Cachos pendentes de flores (amentilhos) no fim do inverno ou início da primavera.",
+      "condicoes_conservadas": "Números, épocas, técnicas, restrições e grau de certeza conservados; apenas linguagem revista."
+    },
+    {
+      "id": "sanguinho",
+      "campo": "rega",
+      "antes": "Regue em períodos secos durante a instalação, com água suficiente para humedecer a zona das raízes. Depois, ajuste à chuva e à humidade do solo.",
+      "depois": "Enquanto a planta cria raízes, regue em tempo seco, humedecendo a zona das raízes. Depois, ajuste à chuva e à humidade do solo.",
+      "condicoes_conservadas": "Números, épocas, técnicas, restrições e grau de certeza conservados; apenas linguagem revista."
+    },
+    {
+      "id": "sobreiro",
+      "campo": "propagacao.enxertia.nota",
+      "antes": "Prefira bolotas. Abril refere-se apenas a um ensaio em viveiro com porta-enxertos de três anos e garfos colhidos no próprio dia. Não se aplica a árvores adultas.",
+      "depois": "Prefira bolotas. Em abril, só num ensaio de viveiro, uniram ramos com gomos colhidos no próprio dia a porta-enxertos de três anos. Não aplique a árvores adultas.",
+      "condicoes_conservadas": "Números, épocas, técnicas, restrições e grau de certeza conservados; apenas linguagem revista."
+    },
+    {
+      "id": "sobreiro",
+      "campo": "floracao",
+      "antes": "Flores discretas na primavera, incluindo amentilhos masculinos.",
+      "depois": "Flores discretas na primavera, incluindo cachos pendentes de flores (amentilhos) masculinos.",
+      "condicoes_conservadas": "Números, épocas, técnicas, restrições e grau de certeza conservados; apenas linguagem revista."
+    },
+    {
+      "id": "stewartia",
+      "campo": "propagacao.estacas.nota",
+      "antes": "Corte pontas tenras no início do verão ou rebentos com base firme mais tarde; mantenha humidade, sem encharcar.",
+      "depois": "Corte pontas tenras no início do verão ou ramos com base firme mais tarde. Mantenha a humidade sem encharcar.",
+      "condicoes_conservadas": "Números, épocas, técnicas, restrições e grau de certeza conservados; apenas linguagem revista."
+    },
+    {
+      "id": "stewartia",
+      "campo": "propagacao.enxertia.nota",
+      "antes": "Considere estacas de verão.",
+      "depois": "Prefira estacas no verão.",
+      "condicoes_conservadas": "Números, épocas, técnicas, restrições e grau de certeza conservados; apenas linguagem revista."
+    },
+    {
+      "id": "stewartia",
+      "campo": "rega",
+      "antes": "Regue em períodos secos durante a instalação, com água suficiente para humedecer a zona das raízes. Depois, ajuste à chuva e à humidade do solo.",
+      "depois": "Enquanto a planta cria raízes, regue em tempo seco, humedecendo a zona das raízes. Depois, ajuste à chuva e à humidade do solo.",
+      "condicoes_conservadas": "Números, épocas, técnicas, restrições e grau de certeza conservados; apenas linguagem revista."
+    },
+    {
+      "id": "tilia",
+      "campo": "propagacao.enxertia.nota",
+      "antes": "Em viveiro, borbulha em escudo. Meses indicativos para tílias.",
+      "depois": "Em viveiro, introduza um gomo com casca (borbulha em escudo) no porta-enxerto. Meses indicativos para tílias.",
+      "condicoes_conservadas": "Números, épocas, técnicas, restrições e grau de certeza conservados; apenas linguagem revista."
+    },
+    {
+      "id": "tilia",
+      "campo": "rega",
+      "antes": "Regue em períodos secos durante a instalação, com água suficiente para humedecer a zona das raízes. Depois, ajuste à chuva e à humidade do solo.",
+      "depois": "Enquanto a planta cria raízes, regue em tempo seco, humedecendo a zona das raízes. Depois, ajuste à chuva e à humidade do solo.",
+      "condicoes_conservadas": "Números, épocas, técnicas, restrições e grau de certeza conservados; apenas linguagem revista."
+    },
+    {
+      "id": "tilia",
+      "campo": "notas.enx.4",
+      "antes": "Olho ativo se a casca descolar.",
+      "depois": "Insira um gomo com casca (borbulha ativa) se a casca do porta-enxerto se soltar facilmente.",
+      "condicoes_conservadas": "Números, épocas, técnicas, restrições e grau de certeza conservados; apenas linguagem revista."
+    },
+    {
+      "id": "tilia",
+      "campo": "notas.enx.8",
+      "antes": "Olho dormente se a casca descolar.",
+      "depois": "Insira um gomo com casca (borbulha dormente) se a casca do porta-enxerto se soltar; o gomo só rebenta na primavera seguinte.",
+      "condicoes_conservadas": "Números, épocas, técnicas, restrições e grau de certeza conservados; apenas linguagem revista."
+    },
+    {
+      "id": "vidoeiro",
+      "campo": "propagacao.enxertia.nota",
+      "antes": "A maioria dos viveiros não enxerta; quando o faz, usa garfo lateral ou inglês, de novembro a fevereiro.",
+      "depois": "Em geral, os viveiros não enxertam. Quando necessário, de novembro a fevereiro unem um ramo com gomos lateralmente ou à inglesa (cortes oblíquos).",
+      "condicoes_conservadas": "Números, épocas, técnicas, restrições e grau de certeza conservados; apenas linguagem revista."
+    },
+    {
+      "id": "vidoeiro",
+      "campo": "rega",
+      "antes": "Regue em períodos secos durante a instalação, com água suficiente para humedecer a zona das raízes. Depois, ajuste à chuva e à humidade do solo.",
+      "depois": "Enquanto a planta cria raízes, regue em tempo seco, humedecendo a zona das raízes. Depois, ajuste à chuva e à humidade do solo.",
+      "condicoes_conservadas": "Números, épocas, técnicas, restrições e grau de certeza conservados; apenas linguagem revista."
+    },
+    {
+      "id": "vidoeiro",
+      "campo": "floracao",
+      "antes": "Amentilhos que libertam pólen na primavera.",
+      "depois": "Cachos pendentes de flores (amentilhos) que libertam pólen na primavera.",
+      "condicoes_conservadas": "Números, épocas, técnicas, restrições e grau de certeza conservados; apenas linguagem revista."
+    },
+    {
+      "id": "castanheiro_india",
+      "campo": "propagacao.enxertia.nota",
+      "antes": "Só para conservar cultivares em viveiro.",
+      "depois": "Só para conservar variedades, peça enxertia a um viveiro.",
+      "condicoes_conservadas": "Números, épocas, técnicas, restrições e grau de certeza conservados; apenas linguagem revista."
+    },
+    {
+      "id": "castanheiro_india",
+      "campo": "notas.enx.3",
+      "antes": "Garfo de fenda.",
+      "depois": "Insira um ramo com gomos (garfo) na racha do porta-enxerto (fenda).",
+      "condicoes_conservadas": "Números, épocas, técnicas, restrições e grau de certeza conservados; apenas linguagem revista."
+    },
+    {
+      "id": "castanheiro_india",
+      "campo": "notas.enx.7",
+      "antes": "Borbulha em escudo.",
+      "depois": "Introduza um gomo com casca (borbulha em escudo).",
+      "condicoes_conservadas": "Números, épocas, técnicas, restrições e grau de certeza conservados; apenas linguagem revista."
+    },
+    {
+      "id": "castanheiro_india",
+      "campo": "notas.enx.8",
+      "antes": "Borbulha em T.",
+      "depois": "Introduza um gomo com casca sob uma abertura em T (borbulha em T).",
+      "condicoes_conservadas": "Números, épocas, técnicas, restrições e grau de certeza conservados; apenas linguagem revista."
+    },
+    {
+      "id": "aucuba",
+      "campo": "propagacao.estacas.nota",
+      "antes": "Estacas semilenhosas, preferencialmente no fim do verão; usar rebentos com base firme. A pega e a duração do enraizamento variam.",
+      "depois": "No fim do verão, prefira estacas semilenhosas (base firme, ponta flexível). A pega e o tempo de enraizamento variam.",
+      "condicoes_conservadas": "Números, épocas, técnicas, restrições e grau de certeza conservados; apenas linguagem revista."
+    },
+    {
+      "id": "aucuba",
+      "campo": "rega",
+      "antes": "Regue em períodos secos durante a instalação, com água suficiente para humedecer a zona das raízes. Depois, ajuste à chuva e à humidade do solo.",
+      "depois": "Enquanto a planta cria raízes, regue em tempo seco, humedecendo a zona das raízes. Depois, ajuste à chuva e à humidade do solo.",
+      "condicoes_conservadas": "Números, épocas, técnicas, restrições e grau de certeza conservados; apenas linguagem revista."
+    },
+    {
+      "id": "azalea",
+      "campo": "propagacao.estacas.nota",
+      "antes": "Corte rebentos do ano com a base já firme (estacas semilenhosas), sem flores; enterre a base em terra ácida e húmida, evitando o encharcamento.",
+      "depois": "Corte rebentos do ano sem flor, com base firme e ponta flexível (semilenhosos); ponha em mistura ácida e húmida, sem encharcar.",
+      "condicoes_conservadas": "Números, épocas, técnicas, restrições e grau de certeza conservados; apenas linguagem revista."
+    },
+    {
+      "id": "azalea",
+      "campo": "propagacao.enxertia.nota",
+      "antes": "Nas azáleas, prefira estacas: as enxertadas deitam muitos rebentos do porta-enxerto.",
+      "depois": "Prefira estacas de azálea: as plantas enxertadas produzem muitos rebentos do porta-enxerto (planta que dá as raízes).",
+      "condicoes_conservadas": "Números, épocas, técnicas, restrições e grau de certeza conservados; apenas linguagem revista."
+    },
+    {
+      "id": "azalea",
+      "campo": "resistencia_geada",
+      "antes": "A geada pode danificar as flores. Confirme a rusticidade da variedade.",
+      "depois": "A geada pode danificar as flores. Confirme a resistência ao frio da variedade.",
+      "condicoes_conservadas": "Números, épocas, técnicas, restrições e grau de certeza conservados; apenas linguagem revista."
+    },
+    {
+      "id": "azalea",
+      "campo": "notas.enx.1",
+      "antes": "Garfo lateral sobre rododendro novo da grossura de um lápis, logo acima do colo; em estufa aquecida.",
+      "depois": "Em estufa aquecida, una lateralmente um ramo com gomos a um rododendro novo da grossura de um lápis, logo acima da base.",
+      "condicoes_conservadas": "Números, épocas, técnicas, restrições e grau de certeza conservados; apenas linguagem revista."
+    },
+    {
+      "id": "azalea",
+      "campo": "notas.enx.2",
+      "antes": "Garfo lateral sobre rododendro novo da grossura de um lápis, logo acima do colo; em estufa aquecida.",
+      "depois": "Em estufa aquecida, una lateralmente um ramo com gomos a um rododendro novo da grossura de um lápis, logo acima da base.",
+      "condicoes_conservadas": "Números, épocas, técnicas, restrições e grau de certeza conservados; apenas linguagem revista."
+    },
+    {
+      "id": "budleia",
+      "campo": "propagacao.estacas.nota",
+      "antes": "Use estacas tenras na primavera/início do verão ou semilenhosas no verão; rebentos lenhosos no outono. Maio e setembro dependem do material disponível.",
+      "depois": "Use rebentos tenros na primavera/início do verão; semilenhosos no verão; maduros e duros no outono. Em maio e setembro, confirme o estado do ramo.",
+      "condicoes_conservadas": "Números, épocas, técnicas, restrições e grau de certeza conservados; apenas linguagem revista."
+    },
+    {
+      "id": "budleia",
+      "campo": "rega",
+      "antes": "Durante a instalação, que pode durar mais do que um verão, mantenha o solo húmido sem encharcar. Depois de bem enraizada no solo, tolera períodos secos; regue se a secura se prolongar.",
+      "depois": "Enquanto cria raízes, o que pode demorar mais de um verão, mantenha o solo húmido sem encharcar. Bem enraizada, tolera seca; regue se esta se prolongar.",
+      "condicoes_conservadas": "Números, épocas, técnicas, restrições e grau de certeza conservados; apenas linguagem revista."
+    },
+    {
+      "id": "budleia",
+      "campo": "resistencia_geada",
+      "antes": "Buddleja davidii é resistente ao frio, mas as geadas tardias podem danificar as folhas novas. O encharcamento no inverno pode causar perda da planta; a rusticidade não garante ausência de danos.",
+      "depois": "Buddleja davidii é resistente ao frio, mas as geadas tardias podem danificar as folhas novas. O encharcamento no inverno pode causar perda da planta; a resistência ao frio não garante ausência de danos.",
+      "condicoes_conservadas": "Números, épocas, técnicas, restrições e grau de certeza conservados; apenas linguagem revista."
+    },
+    {
+      "id": "buganvilia",
+      "campo": "propagacao.estacas.nota",
+      "antes": "No verão, colher estacas semilenhosas com talão de rebentos firmes na base, e proteger do frio durante o enraizamento.",
+      "depois": "No verão, corte ramos com base firme (semilenhosos) e talão (lasca de madeira mais velha). Proteja do frio enquanto enraízam.",
+      "condicoes_conservadas": "Números, épocas, técnicas, restrições e grau de certeza conservados; apenas linguagem revista."
+    },
+    {
+      "id": "buganvilia",
+      "campo": "propagacao.enxertia.nota",
+      "antes": "Em variedades difíceis de enraizar, um viveiro pode usar aproximação, mantendo as duas plantas enraizadas até à união. Meses por confirmar.",
+      "depois": "Para variedades difíceis de enraizar, em viveiro una por aproximação as duas plantas ainda com raízes até os tecidos se ligarem. Meses por confirmar.",
+      "condicoes_conservadas": "Números, épocas, técnicas, restrições e grau de certeza conservados; apenas linguagem revista."
+    },
+    {
+      "id": "buxo",
+      "campo": "propagacao.estacas.nota",
+      "antes": "Corte rebentos sãos do ano com a base já firme (semilenhosos), sobretudo no verão e início do outono.",
+      "depois": "No verão/início do outono, corte rebentos sãos do ano com base firme e ponta flexível (semilenhosos).",
+      "condicoes_conservadas": "Números, épocas, técnicas, restrições e grau de certeza conservados; apenas linguagem revista."
+    },
+    {
+      "id": "camelia",
+      "campo": "propagacao.enxertia.nota",
+      "antes": "Fenda em camélia de vaso com espessura de um lápis. Mantenha a união húmida e à sombra. Em março, só no início.",
+      "depois": "Faça enxertia de fenda (racha no porta-enxerto) em camélia de vaso da grossura de um lápis. Mantenha a união húmida e à sombra. Em março, só no início.",
+      "condicoes_conservadas": "Números, épocas, técnicas, restrições e grau de certeza conservados; apenas linguagem revista."
+    },
+    {
+      "id": "camelia",
+      "campo": "notas.estacas.7",
+      "antes": "Estacas semi-lenhosas.",
+      "depois": "Use ramos do ano com base firme e ponta flexível (estacas semilenhosas).",
+      "condicoes_conservadas": "Números, épocas, técnicas, restrições e grau de certeza conservados; apenas linguagem revista."
+    },
+    {
+      "id": "crisantemo",
+      "campo": "resistencia_geada",
+      "antes": "A tolerância varia entre espécies e variedades. Confirme a rusticidade da planta identificada.",
+      "depois": "A tolerância varia entre espécies e variedades. Confirme a resistência ao frio da planta identificada.",
+      "condicoes_conservadas": "Números, épocas, técnicas, restrições e grau de certeza conservados; apenas linguagem revista."
+    },
+    {
+      "id": "folhado",
+      "campo": "propagacao.estacas.nota",
+      "antes": "Faça estacas semilenhosas no verão, com rebentos parcialmente firmes. A pega em setembro pode variar; não conte com outubro como época segura.",
+      "depois": "No verão, faça estacas de ramos com base firme e ponta flexível (semilenhosos). Setembro pode variar; não conte com outubro como época segura.",
+      "condicoes_conservadas": "Números, épocas, técnicas, restrições e grau de certeza conservados; apenas linguagem revista."
+    },
+    {
+      "id": "folhado",
+      "campo": "rega",
+      "antes": "Regue em períodos secos durante a instalação, com água suficiente para humedecer a zona das raízes. Depois, ajuste à chuva e à humidade do solo.",
+      "depois": "Enquanto a planta cria raízes, regue em tempo seco, humedecendo a zona das raízes. Depois, ajuste à chuva e à humidade do solo.",
+      "condicoes_conservadas": "Números, épocas, técnicas, restrições e grau de certeza conservados; apenas linguagem revista."
+    },
+    {
+      "id": "forsitia",
+      "campo": "propagacao.sementeira.nota",
+      "antes": "Sem época confirmada para este híbrido. Para conservar a cultivar, use estacas.",
+      "depois": "Para este híbrido, a época de sementeira não está confirmada. Para conservar a variedade, prefira estacas.",
+      "condicoes_conservadas": "Números, épocas, técnicas, restrições e grau de certeza conservados; apenas linguagem revista."
+    },
+    {
+      "id": "forsitia",
+      "campo": "rega",
+      "antes": "Regue em períodos secos durante a instalação, com água suficiente para humedecer a zona das raízes. Depois, ajuste à chuva e à humidade do solo.",
+      "depois": "Enquanto a planta cria raízes, regue em tempo seco, humedecendo a zona das raízes. Depois, ajuste à chuva e à humidade do solo.",
+      "condicoes_conservadas": "Números, épocas, técnicas, restrições e grau de certeza conservados; apenas linguagem revista."
+    },
+    {
+      "id": "fotinia",
+      "campo": "rega",
+      "antes": "Regue em períodos secos durante a instalação, com água suficiente para humedecer a zona das raízes. Depois, ajuste à chuva e à humidade do solo.",
+      "depois": "Enquanto a planta cria raízes, regue em tempo seco, humedecendo a zona das raízes. Depois, ajuste à chuva e à humidade do solo.",
+      "condicoes_conservadas": "Números, épocas, técnicas, restrições e grau de certeza conservados; apenas linguagem revista."
+    },
+    {
+      "id": "fotinia",
+      "campo": "notas.estacas.7",
+      "antes": "Estacas semi-lenhosas de 10–15 cm, com hormona.",
+      "depois": "Use ramos com base firme e ponta flexível (semilenhosos) de 10–15 cm, com hormona.",
+      "condicoes_conservadas": "Números, épocas, técnicas, restrições e grau de certeza conservados; apenas linguagem revista."
+    },
+    {
+      "id": "fotinia",
+      "campo": "notas.estacas.8",
+      "antes": "Estacas semi-lenhosas de 10–15 cm, com hormona.",
+      "depois": "Use ramos com base firme e ponta flexível (semilenhosos) de 10–15 cm, com hormona.",
+      "condicoes_conservadas": "Números, épocas, técnicas, restrições e grau de certeza conservados; apenas linguagem revista."
+    },
+    {
+      "id": "fotinia",
+      "campo": "notas.estacas.9",
+      "antes": "Estacas semi-lenhosas de 10–15 cm, com hormona.",
+      "depois": "Use ramos com base firme e ponta flexível (semilenhosos) de 10–15 cm, com hormona.",
+      "condicoes_conservadas": "Números, épocas, técnicas, restrições e grau de certeza conservados; apenas linguagem revista."
+    },
+    {
+      "id": "fucsia",
+      "campo": "propagacao.estacas.nota",
+      "antes": "Use estacas herbáceas enquanto houver rebentos tenros. Proteja do frio as variedades sensíveis.",
+      "depois": "Use pontas tenras (estacas herbáceas) enquanto houver rebentos jovens. Proteja do frio as variedades sensíveis.",
+      "condicoes_conservadas": "Números, épocas, técnicas, restrições e grau de certeza conservados; apenas linguagem revista."
+    },
+    {
+      "id": "glicinia",
+      "campo": "propagacao.enxertia.nota",
+      "antes": "Para cultivares de glicínia-da-china, enxertia de fenda sobre raiz em viveiro. Em casa, prefira mergulhia.",
+      "depois": "Para variedades de glicínia-da-china, em viveiro una um ramo com gomos a um segmento de raiz por enxertia de fenda (racha). Em casa, prefira mergulhia.",
+      "condicoes_conservadas": "Números, épocas, técnicas, restrições e grau de certeza conservados; apenas linguagem revista."
+    },
+    {
+      "id": "glicinia",
+      "campo": "rega",
+      "antes": "Regue durante a instalação e em períodos secos, sobretudo em solos arenosos.",
+      "depois": "Regue enquanto cria raízes e em períodos secos, sobretudo em solos arenosos.",
+      "condicoes_conservadas": "Números, épocas, técnicas, restrições e grau de certeza conservados; apenas linguagem revista."
+    },
+    {
+      "id": "hamamelis",
+      "campo": "propagacao.enxertia.nota",
+      "antes": "Para cultivares, garfo lateral sobre Hamamelis virginiana. Elimine rebentos do porta-enxerto. Meses indicativos.",
+      "depois": "Para conservar variedades, em viveiro una lateralmente um ramo com gomos sobre Hamamelis virginiana. Retire rebentos do porta-enxerto. Meses indicativos.",
+      "condicoes_conservadas": "Números, épocas, técnicas, restrições e grau de certeza conservados; apenas linguagem revista."
+    },
+    {
+      "id": "hamamelis",
+      "campo": "rega",
+      "antes": "Regue em períodos secos durante a instalação, com água suficiente para humedecer a zona das raízes. Depois, ajuste à chuva e à humidade do solo.",
+      "depois": "Enquanto a planta cria raízes, regue em tempo seco, humedecendo a zona das raízes. Depois, ajuste à chuva e à humidade do solo.",
+      "condicoes_conservadas": "Números, épocas, técnicas, restrições e grau de certeza conservados; apenas linguagem revista."
+    },
+    {
+      "id": "hamamelis",
+      "campo": "resistencia_geada",
+      "antes": "A tolerância varia entre espécies e variedades. Confirme a rusticidade da planta identificada.",
+      "depois": "A tolerância varia entre espécies e variedades. Confirme a resistência ao frio da planta identificada.",
+      "condicoes_conservadas": "Números, épocas, técnicas, restrições e grau de certeza conservados; apenas linguagem revista."
+    },
+    {
+      "id": "hamamelis",
+      "campo": "notas.enx.1",
+      "antes": "Em bancada de viveiro.",
+      "depois": "Faça a enxertia em bancada de viveiro.",
+      "condicoes_conservadas": "Números, épocas, técnicas, restrições e grau de certeza conservados; apenas linguagem revista."
+    },
+    {
+      "id": "hamamelis",
+      "campo": "notas.enx.2",
+      "antes": "Em bancada de viveiro.",
+      "depois": "Faça a enxertia em bancada de viveiro.",
+      "condicoes_conservadas": "Números, épocas, técnicas, restrições e grau de certeza conservados; apenas linguagem revista."
+    },
+    {
+      "id": "hibisco",
+      "campo": "propagacao.enxertia.nota",
+      "antes": "Para cultivares de Hibiscus syriacus em repouso, enxertia de viveiro sobre plantas de semente com um ano. À inglesa se os diâmetros forem semelhantes.",
+      "depois": "Para variedades de Hibiscus syriacus em repouso, em viveiro una um ramo com gomos a planta de semente de um ano. À inglesa se os diâmetros forem semelhantes.",
+      "condicoes_conservadas": "Números, épocas, técnicas, restrições e grau de certeza conservados; apenas linguagem revista."
+    },
+    {
+      "id": "hibisco",
+      "campo": "rega",
+      "antes": "Regue em períodos secos durante a instalação, com água suficiente para humedecer a zona das raízes. Depois, ajuste à chuva e à humidade do solo.",
+      "depois": "Enquanto a planta cria raízes, regue em tempo seco, humedecendo a zona das raízes. Depois, ajuste à chuva e à humidade do solo.",
+      "condicoes_conservadas": "Números, épocas, técnicas, restrições e grau de certeza conservados; apenas linguagem revista."
+    },
+    {
+      "id": "hortensia",
+      "campo": "solo",
+      "antes": "Solo fresco e drenado. O pH pode afetar a cor em certas cultivares.",
+      "depois": "Use solo fresco e bem drenado. O pH pode afetar a cor em certas variedades.",
+      "condicoes_conservadas": "Números, épocas, técnicas, restrições e grau de certeza conservados; apenas linguagem revista."
+    },
+    {
+      "id": "hortensia_carvalho",
+      "campo": "propagacao.estacas.nota",
+      "antes": "Corte pontas jovens e tenras (estacas herbáceas) no início do verão, abaixo de um nó; retire as folhas inferiores e mantenha em terra húmida, sem sol direto.",
+      "depois": "No início do verão, corte pontas tenras (estacas herbáceas) abaixo de um nó. Tire as folhas inferiores e mantenha em mistura húmida, sem sol direto.",
+      "condicoes_conservadas": "Números, épocas, técnicas, restrições e grau de certeza conservados; apenas linguagem revista."
+    },
+    {
+      "id": "jasmim",
+      "campo": "propagacao.estacas.nota",
+      "antes": "Use ramos maduros no repouso ou, no verão, rebentos do ano já com a base firme (semilenhosos). Ponha em terra leve e húmida.",
+      "depois": "Use ramos maduros e duros no repouso ou, no verão, rebentos com base firme e ponta flexível (semilenhosos). Ponha em mistura leve e húmida.",
+      "condicoes_conservadas": "Números, épocas, técnicas, restrições e grau de certeza conservados; apenas linguagem revista."
+    },
+    {
+      "id": "jasmim",
+      "campo": "rega",
+      "antes": "Regue em períodos secos durante a instalação, com água suficiente para humedecer a zona das raízes. Depois, ajuste à chuva e à humidade do solo.",
+      "depois": "Enquanto a planta cria raízes, regue em tempo seco, humedecendo a zona das raízes. Depois, ajuste à chuva e à humidade do solo.",
+      "condicoes_conservadas": "Números, épocas, técnicas, restrições e grau de certeza conservados; apenas linguagem revista."
+    },
+    {
+      "id": "lilas",
+      "campo": "propagacao.enxertia.nota",
+      "antes": "Em viveiro, faça enxertia de mesa à inglesa simples com garfo vegetativo e porta-enxerto compatível, ambos em repouso. Proteja a união durante a cicatrização.",
+      "depois": "Em viveiro, com ambos em repouso, una à inglesa (cortes oblíquos) um ramo com gomos a um porta-enxerto compatível. Proteja a união até cicatrizar.",
+      "condicoes_conservadas": "Números, épocas, técnicas, restrições e grau de certeza conservados; apenas linguagem revista."
+    },
+    {
+      "id": "lilas",
+      "campo": "rega",
+      "antes": "Regue em períodos secos durante a instalação, com água suficiente para humedecer a zona das raízes. Depois, ajuste à chuva e à humidade do solo.",
+      "depois": "Enquanto a planta cria raízes, regue em tempo seco, humedecendo a zona das raízes. Depois, ajuste à chuva e à humidade do solo.",
+      "condicoes_conservadas": "Números, épocas, técnicas, restrições e grau de certeza conservados; apenas linguagem revista."
+    },
+    {
+      "id": "limpa_garrafas",
+      "campo": "propagacao.estacas.nota",
+      "antes": "Corte rebentos do ano com a base já firme (semilenhosos); use terra drenante e mantenha humidade. Com hormona, conte 4–8 semanas.",
+      "depois": "Corte rebentos do ano com base firme e ponta flexível (semilenhosos). Use mistura que escoe bem; com hormona, conte 4–8 semanas.",
+      "condicoes_conservadas": "Números, épocas, técnicas, restrições e grau de certeza conservados; apenas linguagem revista."
+    },
+    {
+      "id": "loendro",
+      "campo": "rega",
+      "antes": "Regue em tempo seco durante a instalação. Depois de bem enraizado, tolera seca e beneficia de regas profundas ocasionais.",
+      "depois": "Regue em tempo seco enquanto cria raízes. Depois de bem enraizado, tolera seca e beneficia de regas profundas ocasionais.",
+      "condicoes_conservadas": "Números, épocas, técnicas, restrições e grau de certeza conservados; apenas linguagem revista."
+    },
+    {
+      "id": "louro_cerejo",
+      "campo": "propagacao.estacas.nota",
+      "antes": "Faça estacas semilenhosas no fim do verão e outono, ou lenhosas do fim do outono ao inverno. Julho pode ser cedo para material semilenhoso.",
+      "depois": "Faça estacas semilenhosas (base firme) no fim do verão/outono; no fim do outono e inverno, use ramos maduros e duros. Julho pode ser cedo.",
+      "condicoes_conservadas": "Números, épocas, técnicas, restrições e grau de certeza conservados; apenas linguagem revista."
+    },
+    {
+      "id": "louro_cerejo",
+      "campo": "rega",
+      "antes": "Regue em períodos secos durante a instalação, com água suficiente para humedecer a zona das raízes. Depois, ajuste à chuva e à humidade do solo.",
+      "depois": "Enquanto a planta cria raízes, regue em tempo seco, humedecendo a zona das raízes. Depois, ajuste à chuva e à humidade do solo.",
+      "condicoes_conservadas": "Números, épocas, técnicas, restrições e grau de certeza conservados; apenas linguagem revista."
+    },
+    {
+      "id": "louro_cerejo",
+      "campo": "notas.estacas.7",
+      "antes": "Estacas semi-lenhosas de 15 cm, cortando as folhas ao meio.",
+      "depois": "Use ramos com base firme e ponta flexível (semilenhosos) de 15 cm; corte as folhas ao meio.",
+      "condicoes_conservadas": "Números, épocas, técnicas, restrições e grau de certeza conservados; apenas linguagem revista."
+    },
+    {
+      "id": "louro_cerejo",
+      "campo": "notas.estacas.8",
+      "antes": "Estacas semi-lenhosas de 15 cm, cortando as folhas ao meio.",
+      "depois": "Use ramos com base firme e ponta flexível (semilenhosos) de 15 cm; corte as folhas ao meio.",
+      "condicoes_conservadas": "Números, épocas, técnicas, restrições e grau de certeza conservados; apenas linguagem revista."
+    },
+    {
+      "id": "lucia_lima",
+      "campo": "propagacao.estacas.nota",
+      "antes": "Na primavera ou início do verão, corte rebentos novos ainda tenros, sem flor; ponha logo em substrato drenante e mantenha humidade sem encharcar.",
+      "depois": "Na primavera/início do verão, corte rebentos tenros sem flor. Ponha logo em mistura para vaso que escoe bem e mantenha húmida, sem encharcar.",
+      "condicoes_conservadas": "Números, épocas, técnicas, restrições e grau de certeza conservados; apenas linguagem revista."
+    },
+    {
+      "id": "osmanto",
+      "campo": "propagacao.enxertia.nota",
+      "antes": "Em Osmanthus fragrans prefira estacas. Fenda ou inglesa no início da primavera, com março apenas indicativo.",
+      "depois": "Para Osmanthus fragrans, prefira estacas. Em março, só como indicação, faça fenda (racha) ou à inglesa (cortes oblíquos) no início da primavera.",
+      "condicoes_conservadas": "Números, épocas, técnicas, restrições e grau de certeza conservados; apenas linguagem revista."
+    },
+    {
+      "id": "osmanto",
+      "campo": "rega",
+      "antes": "Regue em períodos secos durante a instalação, com água suficiente para humedecer a zona das raízes. Depois, ajuste à chuva e à humidade do solo.",
+      "depois": "Enquanto a planta cria raízes, regue em tempo seco, humedecendo a zona das raízes. Depois, ajuste à chuva e à humidade do solo.",
+      "condicoes_conservadas": "Números, épocas, técnicas, restrições e grau de certeza conservados; apenas linguagem revista."
+    },
+    {
+      "id": "osmanto",
+      "campo": "resistencia_geada",
+      "antes": "A tolerância varia entre espécies e variedades. Confirme a rusticidade da planta identificada.",
+      "depois": "A tolerância varia entre espécies e variedades. Confirme a resistência ao frio da planta identificada.",
+      "condicoes_conservadas": "Números, épocas, técnicas, restrições e grau de certeza conservados; apenas linguagem revista."
+    },
+    {
+      "id": "pitosporo",
+      "campo": "propagacao.estacas.nota",
+      "antes": "Use estacas semilenhosas de rebentos do ano, quando a base estiver firme. Entre julho e setembro, escolha o ramo pela maturação, não apenas pelo mês.",
+      "depois": "Corte ramos do ano com base firme e ponta flexível (semilenhosos) de julho a setembro, conforme a maturação, não só o mês.",
+      "condicoes_conservadas": "Números, épocas, técnicas, restrições e grau de certeza conservados; apenas linguagem revista."
+    },
+    {
+      "id": "pitosporo",
+      "campo": "notas.estacas.8",
+      "antes": "Estacas semi-lenhosas.",
+      "depois": "Use ramos do ano com base firme e ponta flexível (estacas semilenhosas).",
+      "condicoes_conservadas": "Números, épocas, técnicas, restrições e grau de certeza conservados; apenas linguagem revista."
+    },
+    {
+      "id": "quaresmeira",
+      "campo": "propagacao.estacas.nota",
+      "antes": "No fim da primavera use pontas tenras; no verão, ramos do ano com a base firme (semilenhosos). Enraíze em vaso aquecido por baixo, 4–8 semanas; abrigue no primeiro inverno.",
+      "depois": "No fim da primavera, use pontas tenras; no verão, ramos com base firme (semilenhosos). Enraíze em vaso aquecido por baixo (calor de fundo), 4–8 semanas; abrigue no primeiro inverno.",
+      "condicoes_conservadas": "Números, épocas, técnicas, restrições e grau de certeza conservados; apenas linguagem revista."
+    },
+    {
+      "id": "quaresmeira",
+      "campo": "solo",
+      "antes": "Substrato fértil, húmido mas bem drenado.",
+      "depois": "Use mistura fértil para vaso que escoe bem; mantenha-a húmida, mas não encharcada.",
+      "condicoes_conservadas": "Números, épocas, técnicas, restrições e grau de certeza conservados; apenas linguagem revista."
+    },
+    {
+      "id": "roseira",
+      "campo": "propagacao.enxertia.nota",
+      "antes": "Se estiver seco, regue o porta-enxerto nas duas semanas antes; na primavera, corte acima da borbulha.",
+      "depois": "Se o solo estiver seco, regue a planta que dá as raízes nas duas semanas anteriores. Na primavera, corte acima do gomo enxertado (borbulha).",
+      "condicoes_conservadas": "Números, épocas, técnicas, restrições e grau de certeza conservados; apenas linguagem revista."
+    },
+    {
+      "id": "roseira",
+      "campo": "rega",
+      "antes": "Regue em estiagem e durante a instalação, de preferência na base. Em vaso, controle a humidade com frequência.",
+      "depois": "Regue em tempo seco e enquanto cria raízes, de preferência na base. Em vaso, controle a humidade com frequência.",
+      "condicoes_conservadas": "Números, épocas, técnicas, restrições e grau de certeza conservados; apenas linguagem revista."
+    },
+    {
+      "id": "roseira",
+      "campo": "resistencia_geada",
+      "antes": "A tolerância varia entre espécies e variedades. Confirme a rusticidade da planta identificada.",
+      "depois": "A tolerância varia entre espécies e variedades. Confirme a resistência ao frio da planta identificada.",
+      "condicoes_conservadas": "Números, épocas, técnicas, restrições e grau de certeza conservados; apenas linguagem revista."
+    },
+    {
+      "id": "roseira",
+      "campo": "notas.enx.7",
+      "antes": "Borbulha em T em roseira-brava, com tempo fresco.",
+      "depois": "Com tempo fresco, introduza um gomo com casca sob uma abertura em T (borbulha em T) na roseira-brava.",
+      "condicoes_conservadas": "Números, épocas, técnicas, restrições e grau de certeza conservados; apenas linguagem revista."
+    },
+    {
+      "id": "roseira",
+      "campo": "notas.enx.9",
+      "antes": "Borbulha em T no fim do verão, com tempo fresco.",
+      "depois": "No fim do verão, com tempo fresco, introduza um gomo com casca sob uma abertura em T na roseira-brava.",
+      "condicoes_conservadas": "Números, épocas, técnicas, restrições e grau de certeza conservados; apenas linguagem revista."
+    },
+    {
+      "id": "sardinheira",
+      "campo": "solo",
+      "antes": "Substrato fértil e bem drenado. Deixe o recipiente escoar livremente.",
+      "depois": "Use mistura fértil para vaso que escoe bem. Deixe a água sair livremente do recipiente.",
+      "condicoes_conservadas": "Números, épocas, técnicas, restrições e grau de certeza conservados; apenas linguagem revista."
+    },
+    {
+      "id": "tamargueira",
+      "campo": "resistencia_geada",
+      "antes": "A tolerância varia entre espécies e variedades. Confirme a rusticidade da planta identificada.",
+      "depois": "A tolerância varia entre espécies e variedades. Confirme a resistência ao frio da planta identificada.",
+      "condicoes_conservadas": "Números, épocas, técnicas, restrições e grau de certeza conservados; apenas linguagem revista."
+    },
+    {
+      "id": "abobora",
+      "campo": "rega",
+      "antes": "Mantenha humidade regular na instalação e durante o crescimento dos frutos. Regue em estiagem, sem encharcar.",
+      "depois": "Mantenha humidade regular enquanto cria raízes e durante o crescimento dos frutos. Regue em tempo seco, sem encharcar.",
+      "condicoes_conservadas": "Números, épocas, técnicas, restrições e grau de certeza conservados; apenas linguagem revista."
+    },
+    {
+      "id": "acelga",
+      "campo": "rega",
+      "antes": "Regue para manter humidade regular durante a instalação e crescimento das folhas.",
+      "depois": "Regue regularmente enquanto as plantas criam raízes e as folhas crescem.",
+      "condicoes_conservadas": "Números, épocas, técnicas, restrições e grau de certeza conservados; apenas linguagem revista."
+    },
+    {
+      "id": "alface",
+      "campo": "rega",
+      "antes": "Regue para manter humidade regular durante a instalação e crescimento das folhas.",
+      "depois": "Regue regularmente enquanto as plantas criam raízes e as folhas crescem.",
+      "condicoes_conservadas": "Números, épocas, técnicas, restrições e grau de certeza conservados; apenas linguagem revista."
+    },
+    {
+      "id": "alho_frances",
+      "campo": "rega",
+      "antes": "Regue para manter humidade regular durante a instalação e crescimento das folhas.",
+      "depois": "Regue regularmente enquanto as plantas criam raízes e as folhas crescem.",
+      "condicoes_conservadas": "Números, épocas, técnicas, restrições e grau de certeza conservados; apenas linguagem revista."
+    },
+    {
+      "id": "alho_frances",
+      "campo": "resistencia_geada",
+      "antes": "Cultivares de inverno toleram mais frio que as de verão.",
+      "depois": "As variedades de inverno toleram mais frio do que as de verão.",
+      "condicoes_conservadas": "Números, épocas, técnicas, restrições e grau de certeza conservados; apenas linguagem revista."
+    },
+    {
+      "id": "batata_doce",
+      "campo": "rega",
+      "antes": "Regue na instalação e em seca sem deixar o terreno encharcado.",
+      "depois": "Regue enquanto a planta cria raízes e em períodos secos, sem encharcar o terreno.",
+      "condicoes_conservadas": "Números, épocas, técnicas, restrições e grau de certeza conservados; apenas linguagem revista."
+    },
+    {
+      "id": "beringela",
+      "campo": "rega",
+      "antes": "Mantenha humidade regular na instalação e durante o crescimento dos frutos. Regue em estiagem, sem encharcar.",
+      "depois": "Mantenha humidade regular enquanto cria raízes e durante o crescimento dos frutos. Regue em tempo seco, sem encharcar.",
+      "condicoes_conservadas": "Números, épocas, técnicas, restrições e grau de certeza conservados; apenas linguagem revista."
+    },
+    {
+      "id": "chicoria",
+      "campo": "rega",
+      "antes": "Regue para manter humidade regular durante a instalação e crescimento das folhas.",
+      "depois": "Regue regularmente enquanto as plantas criam raízes e as folhas crescem.",
+      "condicoes_conservadas": "Números, épocas, técnicas, restrições e grau de certeza conservados; apenas linguagem revista."
+    },
+    {
+      "id": "couve_coracao",
+      "campo": "rega",
+      "antes": "Regue para manter humidade regular durante a instalação e crescimento das folhas.",
+      "depois": "Regue regularmente enquanto as plantas criam raízes e as folhas crescem.",
+      "condicoes_conservadas": "Números, épocas, técnicas, restrições e grau de certeza conservados; apenas linguagem revista."
+    },
+    {
+      "id": "couve_flor",
+      "campo": "rega",
+      "antes": "Regue na instalação e regularmente durante a formação das inflorescências.",
+      "depois": "Regue enquanto cria raízes e regularmente enquanto se formam as cabeças de flores.",
+      "condicoes_conservadas": "Números, épocas, técnicas, restrições e grau de certeza conservados; apenas linguagem revista."
+    },
+    {
+      "id": "couve_lombarda",
+      "campo": "rega",
+      "antes": "Regue para manter humidade regular durante a instalação e crescimento das folhas.",
+      "depois": "Regue regularmente enquanto as plantas criam raízes e as folhas crescem.",
+      "condicoes_conservadas": "Números, épocas, técnicas, restrições e grau de certeza conservados; apenas linguagem revista."
+    },
+    {
+      "id": "couve_tronchuda",
+      "campo": "rega",
+      "antes": "Regue para manter humidade regular durante a instalação e crescimento das folhas.",
+      "depois": "Regue regularmente enquanto as plantas criam raízes e as folhas crescem.",
+      "condicoes_conservadas": "Números, épocas, técnicas, restrições e grau de certeza conservados; apenas linguagem revista."
+    },
+    {
+      "id": "curgete",
+      "campo": "rega",
+      "antes": "Mantenha humidade regular na instalação e durante o crescimento dos frutos. Regue em estiagem, sem encharcar.",
+      "depois": "Mantenha humidade regular enquanto cria raízes e durante o crescimento dos frutos. Regue em tempo seco, sem encharcar.",
+      "condicoes_conservadas": "Números, épocas, técnicas, restrições e grau de certeza conservados; apenas linguagem revista."
+    },
+    {
+      "id": "endivia",
+      "campo": "rega",
+      "antes": "Regue para manter humidade regular durante a instalação e crescimento das folhas.",
+      "depois": "Regue regularmente enquanto as plantas criam raízes e as folhas crescem.",
+      "condicoes_conservadas": "Números, épocas, técnicas, restrições e grau de certeza conservados; apenas linguagem revista."
+    },
+    {
+      "id": "ervilha",
+      "campo": "rega",
+      "antes": "Regue em estiagem na floração e formação das vagens. Evite encharcar.",
+      "depois": "Regue em tempo seco durante a floração e formação das vagens. Evite encharcar.",
+      "condicoes_conservadas": "Números, épocas, técnicas, restrições e grau de certeza conservados; apenas linguagem revista."
+    },
+    {
+      "id": "espargo",
+      "campo": "rega",
+      "antes": "Regue na instalação e em seca prolongada. Após a colheita, deixe desenvolver a rama.",
+      "depois": "Regue enquanto cria raízes e em seca prolongada. Após a colheita, deixe desenvolver a rama.",
+      "condicoes_conservadas": "Números, épocas, técnicas, restrições e grau de certeza conservados; apenas linguagem revista."
+    },
+    {
+      "id": "espinafre",
+      "campo": "rega",
+      "antes": "Regue para manter humidade regular durante a instalação e crescimento das folhas.",
+      "depois": "Regue regularmente enquanto as plantas criam raízes e as folhas crescem.",
+      "condicoes_conservadas": "Números, épocas, técnicas, restrições e grau de certeza conservados; apenas linguagem revista."
+    },
+    {
+      "id": "fava",
+      "campo": "rega",
+      "antes": "Regue em estiagem na floração e formação das vagens. Evite encharcar.",
+      "depois": "Regue em tempo seco durante a floração e formação das vagens. Evite encharcar.",
+      "condicoes_conservadas": "Números, épocas, técnicas, restrições e grau de certeza conservados; apenas linguagem revista."
+    },
+    {
+      "id": "pepino",
+      "campo": "rega",
+      "antes": "Mantenha humidade regular na instalação e durante o crescimento dos frutos. Regue em estiagem, sem encharcar.",
+      "depois": "Mantenha humidade regular enquanto cria raízes e durante o crescimento dos frutos. Regue em tempo seco, sem encharcar.",
+      "condicoes_conservadas": "Números, épocas, técnicas, restrições e grau de certeza conservados; apenas linguagem revista."
+    },
+    {
+      "id": "narciso",
+      "campo": "rega",
+      "antes": "Regue na instalação e em seca durante o crescimento. Deixe a folhagem secar naturalmente.",
+      "depois": "Regue enquanto cria raízes e em períodos secos durante o crescimento. Deixe a folhagem secar naturalmente.",
+      "condicoes_conservadas": "Números, épocas, técnicas, restrições e grau de certeza conservados; apenas linguagem revista."
+    },
+    {
+      "id": "narciso",
+      "campo": "resistencia_geada",
+      "antes": "A tolerância varia entre espécies e variedades. Confirme a rusticidade da planta identificada.",
+      "depois": "A tolerância varia entre espécies e variedades. Confirme a resistência ao frio da planta identificada.",
+      "condicoes_conservadas": "Números, épocas, técnicas, restrições e grau de certeza conservados; apenas linguagem revista."
+    },
+    {
+      "id": "suculentas",
+      "campo": "notas.plantar.5",
+      "antes": "Confirme a rusticidade da espécie. Aclimate ao exterior e espere que passe o risco de geada. Em locais frios prefira vaso com abrigo no inverno.",
+      "depois": "Confirme a resistência ao frio da espécie. Habitue-a aos poucos ao exterior e espere que passe o risco de geada. Em locais frios, prefira vaso abrigado.",
+      "condicoes_conservadas": "Números, épocas, técnicas, restrições e grau de certeza conservados; apenas linguagem revista."
+    },
+    {
+      "id": "suculentas",
+      "campo": "notas.plantar.6",
+      "antes": "Confirme a rusticidade da espécie. Aclimate ao exterior e espere que passe o risco de geada. Em locais frios prefira vaso com abrigo no inverno.",
+      "depois": "Confirme a resistência ao frio da espécie. Habitue-a aos poucos ao exterior e espere que passe o risco de geada. Em locais frios, prefira vaso abrigado.",
+      "condicoes_conservadas": "Números, épocas, técnicas, restrições e grau de certeza conservados; apenas linguagem revista."
+    },
+    {
+      "id": "jacaranda",
+      "campo": "propagacao.estacas.nota",
+      "antes": "No início do verão, corte rebentos jovens com a base já firme e coloque-os em terra própria para enraizar estacas.",
+      "depois": "No início do verão, corte rebentos jovens com base firme e ponha em mistura própria para enraizar estacas.",
+      "condicoes_conservadas": "Números, épocas, técnicas, restrições e grau de certeza conservados; apenas linguagem revista."
+    },
+    {
+      "id": "melia",
+      "campo": "propagacao.estacas.nota",
+      "antes": "Estacas herbáceas no verão, em abrigo com calor de fundo.",
+      "depois": "No verão, faça estacas de pontas tenras (herbáceas), em abrigo com vaso aquecido por baixo (calor de fundo).",
+      "condicoes_conservadas": "Números, épocas, técnicas, restrições e grau de certeza conservados; apenas linguagem revista."
+    },
+    {
+      "id": "melia",
+      "campo": "rega",
+      "antes": "Regue na instalação. Depois tolera bem a seca.",
+      "depois": "Regue enquanto cria raízes. Depois tolera bem a seca.",
+      "condicoes_conservadas": "Números, épocas, técnicas, restrições e grau de certeza conservados; apenas linguagem revista."
+    },
+    {
+      "id": "magnolia_acuminata",
+      "campo": "propagacao.estacas.nota",
+      "antes": "Enraizamento difícil. Use estacas herbáceas no fim da primavera ou no início do verão, ou semilenhosas no fim do verão e início do outono.",
+      "depois": "A pega é difícil. Corte rebentos tenros (herbáceos) no fim da primavera/início do verão, ou com base firme (semilenhosos) no fim do verão/início do outono.",
+      "condicoes_conservadas": "Números, épocas, técnicas, restrições e grau de certeza conservados; apenas linguagem revista."
+    },
+    {
+      "id": "magnolia_acuminata",
+      "campo": "propagacao.enxertia.nota",
+      "antes": "Para conservar cultivares, garfo lateral de verão em viveiro. Agosto é indicativo.",
+      "depois": "Para conservar uma variedade, no verão um viveiro pode unir lateralmente um ramo com gomos a um porta-enxerto. Agosto é indicativo.",
+      "condicoes_conservadas": "Números, épocas, técnicas, restrições e grau de certeza conservados; apenas linguagem revista."
+    },
+    {
+      "id": "cipreste_macrocarpa",
+      "campo": "propagacao.estacas.nota",
+      "antes": "Para cultivares como «Goldcrest», use estacas semilenhosas ou lenhosas de rebentos vigorosos no fim do verão.",
+      "depois": "Para variedades como «Goldcrest», use rebentos vigorosos com base firme (semilenhosos) ou maduros e duros (lenhosos), no fim do verão.",
+      "condicoes_conservadas": "Números, épocas, técnicas, restrições e grau de certeza conservados; apenas linguagem revista."
+    },
+    {
+      "id": "cipreste_macrocarpa",
+      "campo": "rega",
+      "antes": "Regue na instalação e nos primeiros verões. Depois tolera alguma seca.",
+      "depois": "Regue enquanto cria raízes e nos primeiros verões. Depois tolera alguma seca.",
+      "condicoes_conservadas": "Números, épocas, técnicas, restrições e grau de certeza conservados; apenas linguagem revista."
+    },
+    {
+      "id": "cladrastis",
+      "campo": "rega",
+      "antes": "Regue na instalação e em verões secos nos primeiros anos.",
+      "depois": "Regue enquanto cria raízes e em verões secos nos primeiros anos.",
+      "condicoes_conservadas": "Números, épocas, técnicas, restrições e grau de certeza conservados; apenas linguagem revista."
+    },
+    {
+      "id": "choupo_negro",
+      "campo": "propagacao.estacas.nota",
+      "antes": "Corte ramos maduros e duros com 20 a 30 cm durante o repouso; use material corretamente identificado.",
+      "depois": "No repouso, corte ramos maduros e duros (lenhosos), com 20 a 30 cm, de material corretamente identificado.",
+      "condicoes_conservadas": "Números, épocas, técnicas, restrições e grau de certeza conservados; apenas linguagem revista."
+    },
+    {
+      "id": "choupo_negro",
+      "campo": "rega",
+      "antes": "Gosta de solo húmido; regue bem na instalação e em verões secos.",
+      "depois": "Prefere solo húmido; regue bem enquanto cria raízes e em verões secos.",
+      "condicoes_conservadas": "Números, épocas, técnicas, restrições e grau de certeza conservados; apenas linguagem revista."
+    },
+    {
+      "id": "choupo_negro",
+      "campo": "floracao",
+      "antes": "Amentilhos no fim do inverno ou início da primavera, antes das folhas; há árvores masculinas e femininas.",
+      "depois": "Cachos pendentes de flores (amentilhos) no fim do inverno ou início da primavera, antes das folhas; há árvores masculinas e femininas.",
+      "condicoes_conservadas": "Números, épocas, técnicas, restrições e grau de certeza conservados; apenas linguagem revista."
+    },
+    {
+      "id": "choupo_branco",
+      "campo": "propagacao.estacas.nota",
+      "antes": "Use estacas lenhosas da base do ramo com 10 a 15 cm. A pega varia com o clone. No início da primavera também pode usar segmentos de raiz de 5 a 10 cm.",
+      "depois": "Use ramos maduros e duros (lenhosos) da base, com 10 a 15 cm. A pega varia com o clone. No início da primavera, também pode usar raízes de 5 a 10 cm.",
+      "condicoes_conservadas": "Números, épocas, técnicas, restrições e grau de certeza conservados; apenas linguagem revista."
+    },
+    {
+      "id": "choupo_branco",
+      "campo": "rega",
+      "antes": "Regue bem na instalação e em verões secos.",
+      "depois": "Regue bem enquanto cria raízes e em verões secos.",
+      "condicoes_conservadas": "Números, épocas, técnicas, restrições e grau de certeza conservados; apenas linguagem revista."
+    },
+    {
+      "id": "choupo_branco",
+      "campo": "floracao",
+      "antes": "Amentilhos no fim do inverno ou início da primavera, antes das folhas.",
+      "depois": "Cachos pendentes de flores (amentilhos) no fim do inverno ou início da primavera, antes das folhas.",
+      "condicoes_conservadas": "Números, épocas, técnicas, restrições e grau de certeza conservados; apenas linguagem revista."
+    },
+    {
+      "id": "choupo_tremedor",
+      "campo": "propagacao.estacas.nota",
+      "antes": "No fim do inverno ou início da primavera, use estacas de raiz. Plante logo após a recolha. Evite retirar raízes da mesma árvore todos os anos.",
+      "depois": "No fim do inverno/início da primavera, use segmentos de raiz; plante logo e evite repetir a recolha na mesma árvore todos os anos.",
+      "condicoes_conservadas": "Números, épocas, técnicas, restrições e grau de certeza conservados; apenas linguagem revista."
+    },
+    {
+      "id": "choupo_tremedor",
+      "campo": "rega",
+      "antes": "Regue em períodos secos durante a instalação, com água suficiente para humedecer a zona das raízes. Depois, ajuste à chuva e à humidade do solo.",
+      "depois": "Enquanto a planta cria raízes, regue em tempo seco, humedecendo a zona das raízes. Depois, ajuste à chuva e à humidade do solo.",
+      "condicoes_conservadas": "Números, épocas, técnicas, restrições e grau de certeza conservados; apenas linguagem revista."
+    },
+    {
+      "id": "choupo_tremedor",
+      "campo": "floracao",
+      "antes": "Amentilhos no fim do inverno, antes das folhas.",
+      "depois": "Cachos pendentes de flores (amentilhos) no fim do inverno, antes das folhas.",
+      "condicoes_conservadas": "Números, épocas, técnicas, restrições e grau de certeza conservados; apenas linguagem revista."
+    },
+    {
+      "id": "carvalho_cerquinho",
+      "campo": "rega",
+      "antes": "Regue em períodos secos durante a instalação, com água suficiente para humedecer a zona das raízes. Depois, ajuste à chuva e à humidade do solo.",
+      "depois": "Enquanto a planta cria raízes, regue em tempo seco, humedecendo a zona das raízes. Depois, ajuste à chuva e à humidade do solo.",
+      "condicoes_conservadas": "Números, épocas, técnicas, restrições e grau de certeza conservados; apenas linguagem revista."
+    },
+    {
+      "id": "carvalho_cerquinho",
+      "campo": "floracao",
+      "antes": "Amentilhos na primavera, com a saída das folhas.",
+      "depois": "Cachos pendentes de flores (amentilhos) na primavera, com a saída das folhas.",
+      "condicoes_conservadas": "Números, épocas, técnicas, restrições e grau de certeza conservados; apenas linguagem revista."
+    },
+    {
+      "id": "carvalho_cerquinho",
+      "campo": "resistencia_geada",
+      "antes": "Proteja as plantas jovens de geadas fortes até se estabelecerem.",
+      "depois": "Proteja as plantas jovens de geadas fortes até criarem boas raízes.",
+      "condicoes_conservadas": "Números, épocas, técnicas, restrições e grau de certeza conservados; apenas linguagem revista."
+    },
+    {
+      "id": "azinheira",
+      "campo": "rega",
+      "antes": "Regue só na instalação e nos primeiros verões secos; depois aguenta bem a seca.",
+      "depois": "Regue só enquanto cria raízes e nos primeiros verões secos; depois tolera bem a seca.",
+      "condicoes_conservadas": "Números, épocas, técnicas, restrições e grau de certeza conservados; apenas linguagem revista."
+    },
+    {
+      "id": "azinheira",
+      "campo": "floracao",
+      "antes": "Amentilhos na primavera.",
+      "depois": "Cachos pendentes de flores (amentilhos) na primavera.",
+      "condicoes_conservadas": "Números, épocas, técnicas, restrições e grau de certeza conservados; apenas linguagem revista."
+    },
+    {
+      "id": "tramazeira",
+      "campo": "propagacao.enxertia.nota",
+      "antes": "Para conservar uma cultivar, enxerte em repouso sobre tramazeira de semente. Em março, apenas se ainda não rebentou.",
+      "depois": "Para conservar uma variedade, enxerte em repouso sobre tramazeira de semente. Em março, só se ainda não tiver rebentado.",
+      "condicoes_conservadas": "Números, épocas, técnicas, restrições e grau de certeza conservados; apenas linguagem revista."
+    },
+    {
+      "id": "tramazeira",
+      "campo": "rega",
+      "antes": "Regue em períodos secos durante a instalação, com água suficiente para humedecer a zona das raízes. Depois, ajuste à chuva e à humidade do solo.",
+      "depois": "Enquanto a planta cria raízes, regue em tempo seco, humedecendo a zona das raízes. Depois, ajuste à chuva e à humidade do solo.",
+      "condicoes_conservadas": "Números, épocas, técnicas, restrições e grau de certeza conservados; apenas linguagem revista."
+    },
+    {
+      "id": "sorveira",
+      "campo": "rega",
+      "antes": "Regue em períodos secos durante a instalação, com água suficiente para humedecer a zona das raízes. Depois, ajuste à chuva e à humidade do solo.",
+      "depois": "Enquanto a planta cria raízes, regue em tempo seco, humedecendo a zona das raízes. Depois, ajuste à chuva e à humidade do solo.",
+      "condicoes_conservadas": "Números, épocas, técnicas, restrições e grau de certeza conservados; apenas linguagem revista."
+    },
+    {
+      "id": "teixo",
+      "campo": "propagacao.estacas.nota",
+      "antes": "Estacas semi-lenhosas ou lenhosas com hormona, em abrigo húmido; enraízam devagar (vários meses).",
+      "depois": "Use ramos com base firme e ponta flexível (estacas semilenhosas), ou maduros e duros (lenhosas), com hormona em abrigo húmido. Enraízam devagar, ao longo de vários meses.",
+      "condicoes_conservadas": "Números, épocas, técnicas, restrições e grau de certeza conservados; apenas linguagem revista."
+    },
+    {
+      "id": "teixo",
+      "campo": "rega",
+      "antes": "Regue em períodos secos durante a instalação, com água suficiente para humedecer a zona das raízes. Depois, ajuste à chuva e à humidade do solo.",
+      "depois": "Enquanto a planta cria raízes, regue em tempo seco, humedecendo a zona das raízes. Depois, ajuste à chuva e à humidade do solo.",
+      "condicoes_conservadas": "Números, épocas, técnicas, restrições e grau de certeza conservados; apenas linguagem revista."
+    },
+    {
+      "id": "ulmeiro",
+      "campo": "rega",
+      "antes": "Regue em períodos secos durante a instalação, com água suficiente para humedecer a zona das raízes. Depois, ajuste à chuva e à humidade do solo.",
+      "depois": "Enquanto a planta cria raízes, regue em tempo seco, humedecendo a zona das raízes. Depois, ajuste à chuva e à humidade do solo.",
+      "condicoes_conservadas": "Números, épocas, técnicas, restrições e grau de certeza conservados; apenas linguagem revista."
+    },
+    {
+      "id": "pereira_brava",
+      "campo": "rega",
+      "antes": "Regue em períodos secos durante a instalação, com água suficiente para humedecer a zona das raízes. Depois, ajuste à chuva e à humidade do solo.",
+      "depois": "Enquanto a planta cria raízes, regue em tempo seco, humedecendo a zona das raízes. Depois, ajuste à chuva e à humidade do solo.",
+      "condicoes_conservadas": "Números, épocas, técnicas, restrições e grau de certeza conservados; apenas linguagem revista."
+    },
+    {
+      "id": "pinheiro_bravo",
+      "campo": "rega",
+      "antes": "Regue só na instalação, se o tempo estiver seco.",
+      "depois": "Regue só enquanto cria raízes, se o tempo estiver seco.",
+      "condicoes_conservadas": "Números, épocas, técnicas, restrições e grau de certeza conservados; apenas linguagem revista."
+    },
+    {
+      "id": "poligala",
+      "campo": "propagacao.estacas.nota",
+      "antes": "No início do verão, use estacas tenras; a meio e no fim, semilenhosas. Mantenha em abrigo luminoso, sem sol direto forte, com humidade controlada.",
+      "depois": "No início do verão, use pontas tenras; a meio/fim do verão, ramos com base firme (semilenhosos). Abrigue da luz solar forte e controle a humidade.",
+      "condicoes_conservadas": "Números, épocas, técnicas, restrições e grau de certeza conservados; apenas linguagem revista."
+    },
+    {
+      "id": "pitosporo_tenuifolium",
+      "campo": "propagacao.estacas.nota",
+      "antes": "No verão, corte rebentos do ano com base firme (semilenhosos), de planta-mãe identificada. Mantenha humidade e ventilação, sem encharcar.",
+      "depois": "No verão, corte rebentos do ano com base firme e ponta flexível (semilenhosos), de planta-mãe identificada. Mantenha humidade e ventilação, sem encharcar.",
+      "condicoes_conservadas": "Números, épocas, técnicas, restrições e grau de certeza conservados; apenas linguagem revista."
+    },
+    {
+      "id": "pitosporo_tenuifolium",
+      "campo": "rega",
+      "antes": "Regue em períodos secos durante a instalação. Depois, só em secas prolongadas.",
+      "depois": "Regue em períodos secos enquanto cria raízes. Depois, só em secas prolongadas.",
+      "condicoes_conservadas": "Números, épocas, técnicas, restrições e grau de certeza conservados; apenas linguagem revista."
+    },
+    {
+      "id": "lima_dedo",
+      "campo": "propagacao.enxertia.nota",
+      "antes": "Abril e maio são uma referência geral. Confirme a época e o porta-enxerto em viveiro e use material de origem sanitária conhecida.",
+      "depois": "Em viveiro, confirme se abril ou maio são adequados e escolha o porta-enxerto (planta que dá as raízes). Use material com origem sanitária conhecida.",
+      "condicoes_conservadas": "Números, épocas, técnicas, restrições e grau de certeza conservados; apenas linguagem revista."
+    },
+    {
+      "id": "lima_dedo",
+      "campo": "propagacao.estacas.nota",
+      "antes": "Estacas semi-lenhosas com hormona, em abrigo quente e húmido.",
+      "depois": "Use estacas semilenhosas (base firme, ponta flexível) com hormona, em abrigo quente e húmido.",
+      "condicoes_conservadas": "Números, épocas, técnicas, restrições e grau de certeza conservados; apenas linguagem revista."
+    },
+    {
+      "id": "cipreste_comum",
+      "campo": "propagacao.estacas.nota",
+      "antes": "Estacas semi-lenhosas no fim do verão ou início do outono, em abrigo com humidade controlada; não confundir com estacas lenhosas de inverno.",
+      "depois": "No fim do verão/início do outono, use ramos com base firme (semilenhosos), em abrigo húmido. Não confunda com ramos maduros e duros de inverno.",
+      "condicoes_conservadas": "Números, épocas, técnicas, restrições e grau de certeza conservados; apenas linguagem revista."
+    },
+    {
+      "id": "cipreste_comum",
+      "campo": "rega",
+      "antes": "Regue durante a instalação; depois de bem enraizado tolera bem a secura.",
+      "depois": "Regue enquanto cria raízes; depois de bem enraizado tolera bem a secura.",
+      "condicoes_conservadas": "Números, épocas, técnicas, restrições e grau de certeza conservados; apenas linguagem revista."
+    },
+    {
+      "id": "ameixeira_jardim",
+      "campo": "propagacao.estacas.nota",
+      "antes": "Use ramos maduros e duros no repouso; no início do verão, corte rebentos tenros e enraíze em vaso aquecido por baixo, com humidade controlada. O sucesso varia com a variedade.",
+      "depois": "No repouso, use ramos maduros e duros; no início do verão, pontas tenras em vaso aquecido por baixo (calor de fundo), com humidade controlada. A pega varia com a variedade.",
+      "condicoes_conservadas": "Números, épocas, técnicas, restrições e grau de certeza conservados; apenas linguagem revista."
+    },
+    {
+      "id": "ameixeira_jardim",
+      "campo": "propagacao.enxertia.nota",
+      "antes": "Use borbulha em lasca de uma planta-mãe da variedade desejada sobre porta-enxerto compatível; não recolha rebentos debaixo da enxertia.",
+      "depois": "Introduza um gomo com casca e madeira (borbulha em lasca) da variedade desejada num porta-enxerto compatível. Não recolha rebentos debaixo da enxertia.",
+      "condicoes_conservadas": "Números, épocas, técnicas, restrições e grau de certeza conservados; apenas linguagem revista."
+    },
+    {
+      "id": "ameixeira_jardim",
+      "campo": "rega",
+      "antes": "Regue em períodos secos durante a instalação. Depois, só em secas prolongadas.",
+      "depois": "Regue em períodos secos enquanto cria raízes. Depois, só em secas prolongadas.",
+      "condicoes_conservadas": "Números, épocas, técnicas, restrições e grau de certeza conservados; apenas linguagem revista."
+    },
+    {
+      "id": "leucadendron",
+      "campo": "rega",
+      "antes": "Regue na instalação. Depois de bem enraizado tolera secura; o encharcamento mata a planta.",
+      "depois": "Regue enquanto cria raízes. Depois de bem enraizado tolera secura; o encharcamento mata a planta.",
+      "condicoes_conservadas": "Números, épocas, técnicas, restrições e grau de certeza conservados; apenas linguagem revista."
+    },
+    {
+      "id": "leucadendron",
+      "campo": "solo",
+      "antes": "Solo muito bem drenado. Esta cultivar pode tolerar alguma alcalinidade; não a plante em solo que permaneça encharcado.",
+      "depois": "Use solo muito bem drenado. Esta variedade pode tolerar alguma alcalinidade; não a plante onde a terra fique encharcada.",
+      "condicoes_conservadas": "Números, épocas, técnicas, restrições e grau de certeza conservados; apenas linguagem revista."
+    },
+    {
+      "id": "alfeneiro_japao",
+      "campo": "propagacao.estacas.nota",
+      "antes": "Semi-lenhosas no verão ou lenhosas no inverno, de planta-mãe identificada; não são a mesma técnica nem têm sucesso garantido.",
+      "depois": "No verão, use rebentos com base firme (semilenhosos); no inverno, ramos maduros e duros (lenhosos), de planta-mãe identificada. A pega varia.",
+      "condicoes_conservadas": "Números, épocas, técnicas, restrições e grau de certeza conservados; apenas linguagem revista."
+    },
+    {
+      "id": "alfeneiro_japao",
+      "campo": "rega",
+      "antes": "Regue em períodos secos durante a instalação. Depois, só em secas prolongadas.",
+      "depois": "Regue em períodos secos enquanto cria raízes. Depois, só em secas prolongadas.",
+      "condicoes_conservadas": "Números, épocas, técnicas, restrições e grau de certeza conservados; apenas linguagem revista."
+    },
+    {
+      "id": "alfeneiro_japao",
+      "campo": "notas.estacas.7",
+      "antes": "Estacas semi-lenhosas no verão, conforme a maturação dos ramos.",
+      "depois": "Use ramos com base firme e ponta flexível (semilenhosos) no verão, conforme a maturação.",
+      "condicoes_conservadas": "Números, épocas, técnicas, restrições e grau de certeza conservados; apenas linguagem revista."
+    },
+    {
+      "id": "alfeneiro_japao",
+      "campo": "notas.estacas.8",
+      "antes": "Estacas semi-lenhosas no verão, conforme a maturação dos ramos.",
+      "depois": "Use ramos com base firme e ponta flexível (semilenhosos) no verão, conforme a maturação.",
+      "condicoes_conservadas": "Números, épocas, técnicas, restrições e grau de certeza conservados; apenas linguagem revista."
+    },
+    {
+      "id": "alfeneiro_japao",
+      "campo": "notas.estacas.9",
+      "antes": "Estacas semi-lenhosas no verão, conforme a maturação dos ramos.",
+      "depois": "Use ramos com base firme e ponta flexível (semilenhosos) no verão, conforme a maturação.",
+      "condicoes_conservadas": "Números, épocas, técnicas, restrições e grau de certeza conservados; apenas linguagem revista."
+    },
+    {
+      "id": "goji",
+      "campo": "rega",
+      "antes": "Regue em períodos secos durante a instalação e o crescimento dos frutos; tolera alguma secura depois de bem enraizado.",
+      "depois": "Regue em períodos secos enquanto cria raízes e os frutos crescem; depois de bem enraizado tolera alguma secura.",
+      "condicoes_conservadas": "Números, épocas, técnicas, restrições e grau de certeza conservados; apenas linguagem revista."
+    },
+    {
+      "id": "marmeleiro_japao",
+      "campo": "propagacao.estacas.nota",
+      "antes": "Corte ramos do ano, com a base já firme (semilenhosos), de uma variedade identificada. Ponha em terra leve e drenante, húmida sem encharcar; evite sol forte.",
+      "depois": "Corte rebentos do ano com base firme e ponta flexível (semilenhosos), de variedade identificada. Ponha em mistura leve que escoe bem, húmida sem encharcar; evite sol forte.",
+      "condicoes_conservadas": "Números, épocas, técnicas, restrições e grau de certeza conservados; apenas linguagem revista."
+    },
+    {
+      "id": "marmeleiro_japao",
+      "campo": "rega",
+      "antes": "Regue em períodos secos durante a instalação. Depois, só em secas prolongadas.",
+      "depois": "Regue em períodos secos enquanto cria raízes. Depois, só em secas prolongadas.",
+      "condicoes_conservadas": "Números, épocas, técnicas, restrições e grau de certeza conservados; apenas linguagem revista."
+    }
+  ]
+}
