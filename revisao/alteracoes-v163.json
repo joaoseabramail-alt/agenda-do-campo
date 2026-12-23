@@ -1,0 +1,343 @@
+{
+  "versao": "v163",
+  "base_commit": "70e7eae",
+  "base_sha256": "87439f55b803fbea74f9f2fa8498477f7d90fd740e4f2208095fec42d594df95",
+  "output_sha256": "f3f5de678aa68cc506a2acea61576249d4e751dabc6070bf9b39e54e695b30ba",
+  "tratamentos_sha256": "585a81aeff7d9aa4a8a05c0ee204ef303ab2881b783616e5dbe5cb257478bfb0",
+  "calendario_sha256": "d63886805448c0d804a872d436e5a532c505620a21338e5466c5adf78f77518e",
+  "alteracoes": [
+    {
+      "id": "tomate",
+      "campo": "toxicidade",
+      "antes": null,
+      "depois": "Não deixe cães, gatos ou cavalos comerem folhas, caules ou frutos verdes do tomateiro: contêm solanina. O fruto maduro não apresenta este risco.",
+      "condicoes_conservadas": "Partes verdes e solanina, distinção do fruto maduro; ASPCA, Tomato Plant, Toxicity/Clinical Signs",
+      "revisao_antes": {
+        "estado": "provisorio",
+        "data_revisao": "2026-12-18",
+        "alcance": {
+          "verificado": [],
+          "por_rever": [
+            "texto"
+          ]
+        },
+        "fontes": [],
+        "nota": "Campo sem avaliação documentada de toxicidade. Um valor nulo NÃO significa que a planta seja inofensiva. Verificar órgão vegetal, ingestão/contacto e risco para crianças e animais antes de qualquer uso.",
+        "adaptacao_local": {
+          "estado": "provisoria",
+          "nota": "Sem validação documental e observação datada na parcela de Santa Maria de Sardoura."
+        }
+      },
+      "revisao_depois": {
+        "estado": "parcial",
+        "data_revisao": "2026-12-23",
+        "alcance": {
+          "verificado": [
+            "texto"
+          ],
+          "por_rever": [
+            "identificacao"
+          ]
+        },
+        "fontes": [
+          {
+            "titulo": "ASPCA Animal Poison Control — Tomato Plant",
+            "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/tomato-plant",
+            "seccao": "Toxicity; Toxic Principles; Clinical Signs",
+            "consultado": "2026-12-23",
+            "sustenta": [
+              "texto"
+            ]
+          }
+        ],
+        "nota": "Fonte sustenta o risco indicado; não comprova outros riscos ou todos os materiais da espécie.",
+        "adaptacao_local": {
+          "estado": "provisoria",
+          "nota": "Sem validação documental e observação datada na parcela de Santa Maria de Sardoura."
+        }
+      }
+    },
+    {
+      "id": "amendoeira",
+      "campo": "toxicidade",
+      "antes": null,
+      "depois": "Não coma amêndoas amargas nem as use cruas: podem libertar cianeto ao serem mastigadas. Use apenas amêndoas doces de origem alimentar identificada.",
+      "condicoes_conservadas": "Risco específico das amêndoas amargas; EFSA, cyanogenic glycosides / acute toxicity",
+      "revisao_antes": {
+        "estado": "provisorio",
+        "data_revisao": "2026-12-18",
+        "alcance": {
+          "verificado": [],
+          "por_rever": [
+            "texto"
+          ]
+        },
+        "fontes": [],
+        "nota": "Campo sem avaliação documentada de toxicidade. Um valor nulo NÃO significa que a planta seja inofensiva. Verificar órgão vegetal, ingestão/contacto e risco para crianças e animais antes de qualquer uso.",
+        "adaptacao_local": {
+          "estado": "provisoria",
+          "nota": "Sem validação documental e observação datada na parcela de Santa Maria de Sardoura."
+        }
+      },
+      "revisao_depois": {
+        "estado": "parcial",
+        "data_revisao": "2026-12-23",
+        "alcance": {
+          "verificado": [
+            "texto"
+          ],
+          "por_rever": [
+            "identificacao"
+          ]
+        },
+        "fontes": [
+          {
+            "titulo": "EFSA CONTAM Panel — Evaluation of health risks related to cyanogenic glycosides in food",
+            "url": "https://www.efsa.europa.eu/sites/default/files/consultation/consultation/181127-ag.pdf",
+            "seccao": "Occurrence / Acute toxicity: bitter almonds",
+            "consultado": "2026-12-23",
+            "sustenta": [
+              "texto"
+            ]
+          }
+        ],
+        "nota": "Fonte sustenta o risco indicado; não comprova outros riscos ou todos os materiais da espécie.",
+        "adaptacao_local": {
+          "estado": "provisoria",
+          "nota": "Sem validação documental e observação datada na parcela de Santa Maria de Sardoura."
+        }
+      }
+    },
+    {
+      "id": "teixo",
+      "campo": "toxicidade",
+      "antes": "Folhas, ramos e sementes são muito tóxicos por ingestão, mesmo secos. A polpa vermelha envolve uma semente tóxica: não coma. Use luvas e afaste os restos de crianças, animais e pastagens.",
+      "depois": "Folhas, ramos e sementes são muito tóxicos por ingestão, mesmo secos. A polpa vermelha envolve uma semente tóxica: não coma. Use luvas; afaste a planta e os restos de crianças, animais e pastagens.",
+      "condicoes_conservadas": "Folhas, ramos, sementes e restos secos; polpa e semente; luvas, crianças, animais e pastagens"
+    },
+    {
+      "id": "oliveira",
+      "campo": "legal",
+      "antes": "Peça autorização antes de arrancar ou cortar rente oliveiras em Portugal continental, salvo o caso de oliveiras isoladas previsto no Decreto-Lei n.º 120/86. Confirme o regime com a CCDR.",
+      "depois": "Peça autorização antes de arrancar ou fazer corte raso (corte junto à base) de oliveiras em Portugal continental, salvo o caso de oliveiras isoladas previsto no Decreto-Lei n.º 120/86. Confirme o regime com a CCDR.",
+      "condicoes_conservadas": "Autorização; oliveiras isoladas; DL 120/86; CCDR; termo legal «corte raso»"
+    },
+    {
+      "id": "amendoeira",
+      "campo": "poda[0].tipo",
+      "antes": "Em repouso e com tempo seco, retire madeira doente e apenas os ramos dispensáveis à formação e manutenção, segundo a idade da árvore; desinfete ferramentas. Se houver doença do chumbo, prefira o verão. Em fevereiro confirme que ainda está em repouso",
+      "depois": "Em repouso e com tempo seco, retire ramos doentes ou dispensáveis à forma da árvore; desinfete ferramentas. Se houver doença do chumbo, prefira o verão. Em fevereiro confirme que ainda está em repouso",
+      "condicoes_conservadas": "Manutenção das indicações de época, tipo de planta, cortes, exclusões, sanidade e proteção legal; números e palavras de obrigação conferidos contra original"
+    },
+    {
+      "id": "feijoa",
+      "campo": "poda[0].tipo",
+      "antes": "Não necessita de poda anual por rotina. Se necessário, faça desbaste ligeiro para manter a estrutura; a limpeza de ramos danificados pelo inverno deve esperar pela primavera, depois do frio. Evite cortar a planta como uma sebe se pretende colher fruto",
+      "depois": "Não pode por rotina. Se necessário, retire alguns ramos para manter a forma; depois do inverno espere pela primavera para limpar danos do frio. Evite aparar como sebe se quer frutos",
+      "condicoes_conservadas": "Manutenção das indicações de época, tipo de planta, cortes, exclusões, sanidade e proteção legal; números e palavras de obrigação conferidos contra original"
+    },
+    {
+      "id": "figueira",
+      "campo": "poda[0].tipo",
+      "antes": "Depois das geadas fortes, retire ramos mortos ou mal colocados e renove gradualmente apenas o necessário. Nas variedades com figos lampos, preserve as pontas dos ramos do ano anterior; ajuste a poda aos figos lampos ou vindimos pretendidos",
+      "depois": "Depois das geadas fortes, retire ramos mortos ou mal colocados; renove aos poucos. Se dá figos lampos, preserve pontas do ano anterior. Ajuste aos figos lampos ou vindimos pretendidos",
+      "condicoes_conservadas": "Manutenção das indicações de época, tipo de planta, cortes, exclusões, sanidade e proteção legal; números e palavras de obrigação conferidos contra original"
+    },
+    {
+      "id": "macieira",
+      "campo": "poda[0].tipo",
+      "antes": "Em árvores adultas de copa livre e em repouso, depois da queda das folhas e antes de abrir gomos, retire ramos mortos ou cruzados e abra a copa. Preserve madeira de frutificação e pontas produtivas; não encurte todos os rebentos nem faça poda forte",
+      "depois": "Na árvore adulta de copa livre, pode em repouso, após cair a folha e antes de abrir gomos. Retire ramos mortos ou cruzados; preserve madeira e pontas produtivas. Evite encurtar tudo ou podar forte",
+      "condicoes_conservadas": "Manutenção das indicações de época, tipo de planta, cortes, exclusões, sanidade e proteção legal; números e palavras de obrigação conferidos contra original"
+    },
+    {
+      "id": "pereira",
+      "campo": "poda[0].tipo",
+      "antes": "Em árvores adultas de copa livre e em repouso, depois da queda das folhas e antes de abrir gomos, retire ramos mortos ou cruzados e abra a copa. Preserve madeira de frutificação e pontas produtivas; não encurte todos os rebentos nem faça poda forte",
+      "depois": "Na árvore adulta de copa livre, pode em repouso, após cair a folha e antes de abrir gomos. Retire ramos mortos ou cruzados; preserve madeira e pontas produtivas. Evite encurtar tudo ou podar forte",
+      "condicoes_conservadas": "Manutenção das indicações de época, tipo de planta, cortes, exclusões, sanidade e proteção legal; números e palavras de obrigação conferidos contra original"
+    },
+    {
+      "id": "pistacheiro",
+      "campo": "poda[0].tipo",
+      "antes": "Na árvore jovem em repouso, escolha ramos principais bem distribuídos. Na adulta, retire ramos partidos ou sobrepostos para entrar luz. Não encurte todos os ramos produtivos; ao cortar pontas, conserve gomos de folha acima dos de flor",
+      "depois": "Na árvore jovem em repouso, escolha ramos principais espaçados. Na adulta, retire ramos partidos ou sobrepostos. Preserve ramos produtivos e, nas pontas, gomos de folha acima dos de flor",
+      "condicoes_conservadas": "Manutenção das indicações de época, tipo de planta, cortes, exclusões, sanidade e proteção legal; números e palavras de obrigação conferidos contra original"
+    },
+    {
+      "id": "kiwi",
+      "campo": "poda[0].tipo",
+      "antes": "Nas fêmeas adultas, em repouso e antes da subida da seiva, substitua ramos que deram fruto por ramos sãos de um ano bem distribuídos. Nos machos, faça a poda principal após a floração. Pode em tempo seco, deixe plantas com PSA para o fim, retire lenha doente e desinfete ferramentas",
+      "depois": "Na fêmea em repouso, antes de subir a seiva, substitua ramos que deram fruto por ramos sãos de um ano. No macho, pode após a floração. Em tempo seco, deixe plantas com PSA para o fim; retire lenha doente e desinfete ferramentas",
+      "condicoes_conservadas": "Manutenção das indicações de época, tipo de planta, cortes, exclusões, sanidade e proteção legal; números e palavras de obrigação conferidos contra original"
+    },
+    {
+      "id": "mirtilo",
+      "campo": "poda[0].tipo",
+      "antes": "Nos dois primeiros anos, retire só ramos danificados ou cruzados. No adulto, antes de os gomos abrirem, retire ramos mortos, fracos e rasteiros; renove alguns dos mais velhos pela base e preserve ramos fortes de várias idades com gomos florais",
+      "depois": "Nos dois primeiros anos, retire só ramos danificados ou cruzados. No adulto, antes de abrir gomos, retire ramos mortos, fracos e rasteiros; renove alguns velhos pela base. Preserve ramos fortes de várias idades com gomos de flor",
+      "condicoes_conservadas": "Manutenção das indicações de época, tipo de planta, cortes, exclusões, sanidade e proteção legal; números e palavras de obrigação conferidos contra original"
+    },
+    {
+      "id": "uva_mesa",
+      "campo": "poda[0].tipo",
+      "antes": "Em repouso, depois da queda da folha e antes de abrir gomos, pode com tempo seco e sem geada forte. Ajuste poda curta ou longa à variedade, vigor e fertilidade dos gomos; não é sempre mais longa que na vinha de vinho. Evite cortes grandes; deixe cepas doentes para o fim e desinfete ferramentas",
+      "depois": "Em repouso, após cair a folha e antes de abrir gomos, pode sem geada forte e em tempo seco. Ajuste cortes curtos ou longos à variedade, vigor e gomos férteis; não são sempre mais longos que na vinha. Evite cortes grandes; deixe videiras doentes para o fim e desinfete",
+      "condicoes_conservadas": "Manutenção das indicações de época, tipo de planta, cortes, exclusões, sanidade e proteção legal; números e palavras de obrigação conferidos contra original"
+    },
+    {
+      "id": "pinheiro_manso",
+      "campo": "poda[0].tipo",
+      "antes": "Só se necessário, retire ramos baixos sem ferir o anel inchado na base de cada ramo. Faça antes o Manifesto de Abate, Desramação e Circulação de Madeira de Coníferas exigido pelo ICNF; cumpra as regras do nemátodo e dos sobrantes",
+      "depois": "Só se necessário, retire ramos baixos sem ferir o anel inchado da base. Obtenha antes o Manifesto de Abate, Desramação e Circulação de Madeira de Coníferas (ICNF); cumpra as regras do nemátodo e dos restos",
+      "condicoes_conservadas": "Manutenção das indicações de época, tipo de planta, cortes, exclusões, sanidade e proteção legal; números e palavras de obrigação conferidos contra original"
+    },
+    {
+      "id": "fotinia",
+      "campo": "poda[0].tipo",
+      "antes": "Apare só se necessário para dar forma ou adensar a Photinia × fraseri, na primavera ou verão. Nas sebes, desponte rebentos jovens; prefira tesoura para não cortar as folhas a meio. Evite cortes tardios que provoquem rebentação antes das geadas de outono",
+      "depois": "Apare Photinia × fraseri só se necessário, na primavera ou verão, para dar forma. Na sebe, corte pontas jovens com tesoura sem cortar folhas a meio. Evite cortes tardios antes das geadas de outono",
+      "condicoes_conservadas": "Manutenção das indicações de época, tipo de planta, cortes, exclusões, sanidade e proteção legal; números e palavras de obrigação conferidos contra original"
+    },
+    {
+      "id": "hortensia_carvalho",
+      "campo": "poda[0].tipo",
+      "antes": "A Hydrangea quercifolia geralmente precisa de pouca poda. Se for necessário reduzir ou dar forma, faça-o logo depois da floração, preservando a madeira para os gomos do ano seguinte. Se essa oportunidade já passou, adie a redução em vez de cortar no fim do verão por calendário",
+      "depois": "A Hydrangea quercifolia precisa de pouca poda. Se necessário, reduza logo após a floração, preservando ramos com futuros gomos de flor. Se passou essa época, adie em vez de cortar no fim do verão",
+      "condicoes_conservadas": "Manutenção das indicações de época, tipo de planta, cortes, exclusões, sanidade e proteção legal; números e palavras de obrigação conferidos contra original"
+    },
+    {
+      "id": "lucia_lima",
+      "campo": "poda[0].tipo",
+      "antes": "Quando os gomos vivos começarem a abrir depois do frio forte, retire as pontas secas até madeira viva e encurte conforme o vigor, acima de rebentos sãos. Não corte por calendário se a planta ainda não mostrar onde vai rebentar",
+      "depois": "Depois do frio forte, quando os gomos começarem a abrir, corte pontas secas até madeira viva e encurte acima de rebentos sãos. Espere se ainda não consegue distinguir os ramos vivos",
+      "condicoes_conservadas": "Manutenção das indicações de época, tipo de planta, cortes, exclusões, sanidade e proteção legal; números e palavras de obrigação conferidos contra original"
+    },
+    {
+      "id": "pitosporo",
+      "campo": "poda[0].tipo",
+      "antes": "No Pittosporum tobira isolado, mantenha o porte natural e corte apenas pontas danificadas pelo inverno ou rebentos que saiam do contorno, quando retomar o crescimento. Não trate esta manutenção como uma tosquia de sebe ou uma poda forte obrigatória",
+      "depois": "No Pittosporum tobira isolado, mantenha a forma natural. Quando recomeçar a crescer, retire pontas danificadas no inverno ou ramos fora do contorno. Não faça tosquia de sebe nem poda forte por rotina",
+      "condicoes_conservadas": "Manutenção das indicações de época, tipo de planta, cortes, exclusões, sanidade e proteção legal; números e palavras de obrigação conferidos contra original"
+    },
+    {
+      "id": "roseira",
+      "campo": "poda[0].tipo",
+      "antes": "Primeiro identifique o tipo. Nas arbustivas que voltam a florir, retire ramos mortos ou cruzados no fim do inverno. Nas trepadeiras, conserve os ramos principais. Não aplique esta poda às de floração única nem corte um número fixo de gomos",
+      "depois": "Identifique o tipo. Nas arbustivas que voltam a florir, retire ramos mortos ou cruzados no fim do inverno; nas trepadeiras, conserve os principais. Não aplique às de floração única nem conte um número fixo de gomos",
+      "condicoes_conservadas": "Manutenção das indicações de época, tipo de planta, cortes, exclusões, sanidade e proteção legal; números e palavras de obrigação conferidos contra original"
+    },
+    {
+      "id": "tamargueira",
+      "campo": "poda[1].tipo",
+      "antes": "Só nas tamargueiras de floração de primavera, se for necessário, ajuste ligeiramente a forma logo depois da floração, preservando ramos novos para o ano seguinte. Não é uma poda forte anual nem uma segunda poda para as plantas de floração de verão",
+      "depois": "Nas tamargueiras de floração primaveril, apare ligeiramente se necessário logo após a flor, preservando ramos novos para o ano seguinte. Não faça poda forte anual nem repita nas que florescem no verão",
+      "condicoes_conservadas": "Manutenção das indicações de época, tipo de planta, cortes, exclusões, sanidade e proteção legal; números e palavras de obrigação conferidos contra original"
+    },
+    {
+      "id": "tomate",
+      "campo": "poda[0].tipo",
+      "antes": "Em tomate de crescimento indeterminado conduzido a uma haste, retirar os ladrões; em variedades determinadas/arbustivas não os retirar sistematicamente. Folhas inferiores: retirar apenas quando necessário para sanidade e arejamento",
+      "depois": "No tomate de crescimento indeterminado conduzido a uma haste, retire rebentos entre folha e caule. Nos determinados/arbustivos não os tire por rotina; remova folhas inferiores só se necessário para arejar e evitar doenças",
+      "condicoes_conservadas": "Manutenção das indicações de época, tipo de planta, cortes, exclusões, sanidade e proteção legal; números e palavras de obrigação conferidos contra original"
+    },
+    {
+      "id": "pinheiro_bravo",
+      "campo": "poda[0].tipo",
+      "antes": "Só se necessário, retire ramos baixos sem ferir o anel inchado na base de cada ramo. Faça antes o Manifesto de Abate, Desramação e Circulação de Madeira de Coníferas exigido pelo ICNF; cumpra as regras do nemátodo e dos sobrantes",
+      "depois": "Só se necessário, retire ramos baixos sem ferir o anel inchado da base. Obtenha antes o Manifesto de Abate, Desramação e Circulação de Madeira de Coníferas (ICNF); cumpra as regras do nemátodo e dos restos",
+      "condicoes_conservadas": "Manutenção das indicações de época, tipo de planta, cortes, exclusões, sanidade e proteção legal; números e palavras de obrigação conferidos contra original"
+    },
+    {
+      "id": "marmeleiro_japao",
+      "campo": "poda[0].tipo",
+      "antes": "Depois de terminar a floração, pode ligeiramente só se necessário, retirando ramos velhos, cruzados ou mal colocados. Evite a poda de rotina no inverno, que retira gomos de flor. Se quiser colher frutos, conserve os ramos com frutos em formação: a poda depois da floração pode reduzir a colheita desse ano",
+      "depois": "Após a floração, pode ligeiramente só se necessário: retire ramos velhos, cruzados ou mal colocados. Evite o inverno, que retira botões de flor; preserve ramos com frutos se quiser colhê-los",
+      "condicoes_conservadas": "Manutenção das indicações de época, tipo de planta, cortes, exclusões, sanidade e proteção legal; números e palavras de obrigação conferidos contra original"
+    },
+    {
+      "id": "marmeleiro_japao",
+      "campo": "poda[1].tipo",
+      "antes": "Só nas plantas conduzidas em muro ou espaldeira, faça no verão um ajuste ligeiro dos laterais novos demasiado compridos ou salientes, mantendo a estrutura. Julho é orientativo; evite cortar ramos com frutos se quiser colhê-los",
+      "depois": "Só nas plantas em muro ou espaldeira, apare no verão ramos laterais novos demasiado longos, mantendo a estrutura. Julho é orientativo; se pretende frutos, não corte os ramos que os têm",
+      "condicoes_conservadas": "Manutenção das indicações de época, tipo de planta, cortes, exclusões, sanidade e proteção legal; números e palavras de obrigação conferidos contra original"
+    },
+    {
+      "id": "macieira",
+      "campo": "notas.podas.1",
+      "antes": "Em árvores adultas de copa livre e em repouso, depois da queda das folhas e antes de abrir gomos, retire ramos mortos ou cruzados e abra a copa. Preserve madeira de frutificação e pontas produtivas; não encurte todos os rebentos nem faça poda forte.",
+      "depois": "Na árvore adulta de copa livre, pode em repouso, após cair a folha e antes de abrir gomos. Retire ramos mortos ou cruzados; preserve madeira e pontas produtivas. Evite encurtar tudo ou podar forte.",
+      "condicoes_conservadas": "Mesmas condições de poda que o campo de método correspondente; pontuação automática não alterada"
+    },
+    {
+      "id": "macieira",
+      "campo": "notas.podas.2",
+      "antes": "Em árvores adultas de copa livre e em repouso, depois da queda das folhas e antes de abrir gomos, retire ramos mortos ou cruzados e abra a copa. Preserve madeira de frutificação e pontas produtivas; não encurte todos os rebentos nem faça poda forte.",
+      "depois": "Na árvore adulta de copa livre, pode em repouso, após cair a folha e antes de abrir gomos. Retire ramos mortos ou cruzados; preserve madeira e pontas produtivas. Evite encurtar tudo ou podar forte.",
+      "condicoes_conservadas": "Mesmas condições de poda que o campo de método correspondente; pontuação automática não alterada"
+    },
+    {
+      "id": "macieira",
+      "campo": "notas.podas.12",
+      "antes": "Em árvores adultas de copa livre e em repouso, depois da queda das folhas e antes de abrir gomos, retire ramos mortos ou cruzados e abra a copa. Preserve madeira de frutificação e pontas produtivas; não encurte todos os rebentos nem faça poda forte.",
+      "depois": "Na árvore adulta de copa livre, pode em repouso, após cair a folha e antes de abrir gomos. Retire ramos mortos ou cruzados; preserve madeira e pontas produtivas. Evite encurtar tudo ou podar forte.",
+      "condicoes_conservadas": "Mesmas condições de poda que o campo de método correspondente; pontuação automática não alterada"
+    },
+    {
+      "id": "pereira",
+      "campo": "notas.podas.1",
+      "antes": "Em árvores adultas de copa livre e em repouso, depois da queda das folhas e antes de abrir gomos, retire ramos mortos ou cruzados e abra a copa. Preserve madeira de frutificação e pontas produtivas; não encurte todos os rebentos nem faça poda forte.",
+      "depois": "Na árvore adulta de copa livre, pode em repouso, após cair a folha e antes de abrir gomos. Retire ramos mortos ou cruzados; preserve madeira e pontas produtivas. Evite encurtar tudo ou podar forte.",
+      "condicoes_conservadas": "Mesmas condições de poda que o campo de método correspondente; pontuação automática não alterada"
+    },
+    {
+      "id": "pereira",
+      "campo": "notas.podas.2",
+      "antes": "Em árvores adultas de copa livre e em repouso, depois da queda das folhas e antes de abrir gomos, retire ramos mortos ou cruzados e abra a copa. Preserve madeira de frutificação e pontas produtivas; não encurte todos os rebentos nem faça poda forte.",
+      "depois": "Na árvore adulta de copa livre, pode em repouso, após cair a folha e antes de abrir gomos. Retire ramos mortos ou cruzados; preserve madeira e pontas produtivas. Evite encurtar tudo ou podar forte.",
+      "condicoes_conservadas": "Mesmas condições de poda que o campo de método correspondente; pontuação automática não alterada"
+    },
+    {
+      "id": "pereira",
+      "campo": "notas.podas.12",
+      "antes": "Em árvores adultas de copa livre e em repouso, depois da queda das folhas e antes de abrir gomos, retire ramos mortos ou cruzados e abra a copa. Preserve madeira de frutificação e pontas produtivas; não encurte todos os rebentos nem faça poda forte.",
+      "depois": "Na árvore adulta de copa livre, pode em repouso, após cair a folha e antes de abrir gomos. Retire ramos mortos ou cruzados; preserve madeira e pontas produtivas. Evite encurtar tudo ou podar forte.",
+      "condicoes_conservadas": "Mesmas condições de poda que o campo de método correspondente; pontuação automática não alterada"
+    },
+    {
+      "id": "mirtilo",
+      "campo": "notas.podas.2",
+      "antes": "Nos dois primeiros anos, retire só ramos danificados ou cruzados. No adulto, antes de os gomos abrirem, retire ramos mortos, fracos e rasteiros; renove alguns dos mais velhos pela base e preserve ramos fortes de várias idades com gomos florais.",
+      "depois": "Nos dois primeiros anos, retire só ramos danificados ou cruzados. No adulto, antes de abrir gomos, retire ramos mortos, fracos e rasteiros; renove alguns velhos pela base. Preserve ramos fortes de várias idades com gomos de flor.",
+      "condicoes_conservadas": "Mesmas condições de poda que o campo de método correspondente; pontuação automática não alterada"
+    },
+    {
+      "id": "uva_mesa",
+      "campo": "notas.podas.1",
+      "antes": "Em repouso, depois da queda da folha e antes de abrir gomos, pode com tempo seco e sem geada forte. Ajuste poda curta ou longa à variedade, vigor e fertilidade dos gomos; não é sempre mais longa que na vinha de vinho. Evite cortes grandes; deixe cepas doentes para o fim e desinfete ferramentas.",
+      "depois": "Em repouso, após cair a folha e antes de abrir gomos, pode sem geada forte e em tempo seco. Ajuste cortes curtos ou longos à variedade, vigor e gomos férteis; não são sempre mais longos que na vinha. Evite cortes grandes; deixe videiras doentes para o fim e desinfete.",
+      "condicoes_conservadas": "Mesmas condições de poda que o campo de método correspondente; pontuação automática não alterada"
+    },
+    {
+      "id": "uva_mesa",
+      "campo": "notas.podas.2",
+      "antes": "Em repouso, depois da queda da folha e antes de abrir gomos, pode com tempo seco e sem geada forte. Ajuste poda curta ou longa à variedade, vigor e fertilidade dos gomos; não é sempre mais longa que na vinha de vinho. Evite cortes grandes; deixe cepas doentes para o fim e desinfete ferramentas.",
+      "depois": "Em repouso, após cair a folha e antes de abrir gomos, pode sem geada forte e em tempo seco. Ajuste cortes curtos ou longos à variedade, vigor e gomos férteis; não são sempre mais longos que na vinha. Evite cortes grandes; deixe videiras doentes para o fim e desinfete.",
+      "condicoes_conservadas": "Mesmas condições de poda que o campo de método correspondente; pontuação automática não alterada"
+    },
+    {
+      "id": "fotinia",
+      "campo": "notas.podas.4",
+      "antes": "Apare só se necessário para dar forma ou adensar a Photinia × fraseri, na primavera ou verão. Nas sebes, desponte rebentos jovens; prefira tesoura para não cortar as folhas a meio. Evite cortes tardios que provoquem rebentação antes das geadas de outono.",
+      "depois": "Apare Photinia × fraseri só se necessário, na primavera ou verão, para dar forma. Na sebe, corte pontas jovens com tesoura sem cortar folhas a meio. Evite cortes tardios antes das geadas de outono.",
+      "condicoes_conservadas": "Mesmas condições de poda que o campo de método correspondente; pontuação automática não alterada"
+    },
+    {
+      "id": "roseira",
+      "campo": "notas.podas.2",
+      "antes": "Primeiro identifique o tipo. Nas arbustivas que voltam a florir, retire ramos mortos ou cruzados no fim do inverno. Nas trepadeiras, conserve os ramos principais. Não aplique esta poda às de floração única nem corte um número fixo de gomos.",
+      "depois": "Identifique o tipo. Nas arbustivas que voltam a florir, retire ramos mortos ou cruzados no fim do inverno; nas trepadeiras, conserve os principais. Não aplique às de floração única nem conte um número fixo de gomos.",
+      "condicoes_conservadas": "Mesmas condições de poda que o campo de método correspondente; pontuação automática não alterada"
+    }
+  ]
+}
