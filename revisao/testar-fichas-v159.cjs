@@ -8,7 +8,10 @@ const bt=sha(rt)===m.base_treat_sha256?rt:(process.env.AGENDA_V159_BASE_TREAT?fs
 const ep=makePlants(bp),et=makeTreatments(bt);
 if(process.argv.includes('--aplicar')){assert.equal(sha(rp),m.base_plant_sha256);assert.equal(sha(rt),m.base_treat_sha256);fs.writeFileSync('plantas.json',ep);fs.writeFileSync('tratamentos.json',et);}
 if(process.argv.includes('--verificar')){assert.equal(sha(rp),m.output_plant_sha256);assert.equal(sha(rt),m.output_treat_sha256);}
-assert(/const C=["']agenda-v159["']/.test(fs.readFileSync('sw.js','utf8')));
+const sw=fs.readFileSync('sw.js','utf8');const historicalSw=/const C=["']agenda-v159["']/.test(sw)?sw:show('556476b','sw.js');
+assert(/const C=["']agenda-v159["']/.test(historicalSw),'Cache publicada v159 incorreta');
+if(sha(rp)!==m.output_plant_sha256)assert.equal(sha(show('556476b','plantas.json')),m.output_plant_sha256,'OUTPUT plantas v159 incorreto');
+if(sha(rt)!==m.output_treat_sha256)assert.equal(sha(show('556476b','tratamentos.json')),m.output_treat_sha256,'OUTPUT tratamentos v159 incorreto');
 const a=JSON.parse(bp),b=JSON.parse(ep),x=JSON.parse(bt),y=JSON.parse(et);
 const changed=new Set(m.alteracoes.map(z=>z.id));assert.equal(m.classificacao.length,80);
 const num=s=>(String(s||'').match(/\d+/g)||[]).sort();

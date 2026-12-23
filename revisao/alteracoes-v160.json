@@ -1,0 +1,438 @@
+{
+  "versao": "v160",
+  "base": "556476b",
+  "cache": "agenda-v160",
+  "base_sha256": "4f36e2356024e4857091033e8fc77f60a0ebed54a910d1d643306f868c35e0c5",
+  "output_sha256": "30528e59244ec986b5846c540891f226d1db60892885f95caa66cb6ad7fa76ce",
+  "treat_sha256": "585a81aeff7d9aa4a8a05c0ee204ef303ab2881b783616e5dbe5cb257478bfb0",
+  "alteracoes": [
+    {
+      "id": "amendoeira",
+      "nome": "Amendoeira",
+      "antes_v159": "Prefira estacas de rebentos adequados à época. A alporquia aérea pode falhar; se a experimentar, só separe depois de criar raízes.",
+      "antes_v158": null,
+      "depois": "Prefira enxertia em porta-enxerto compatível; estacas tenras em junho–julho são uma alternativa difícil. A alporquia pode falhar.",
+      "condicoes_preservadas": "Meses, dificuldade, revisão e demais campos intactos; raízes antes de separar, toxicidade e perda de porta-enxerto onde aplicáveis."
+    },
+    {
+      "id": "aveleira",
+      "nome": "Aveleira",
+      "antes_v159": "Use um ramo são e vigoroso; envolva a ferida com musgo húmido e proteção. Corte abaixo da zona só após formar raízes.",
+      "antes_v158": "Pode fazer alporquia aérea num ramo vigoroso, com substrato húmido acima do solo. Separe apenas depois de formar raízes; ajuste a época à atividade da planta.",
+      "depois": "Escolha ramo são de 1–2 anos; faça corte inclinado de cerca de 2,5 cm. Envolva com musgo húmido e plástico preto. Separe só com raízes fortes. Ajuste ao crescimento.",
+      "condicoes_preservadas": "Meses, dificuldade, revisão e demais campos intactos; raízes antes de separar, toxicidade e perda de porta-enxerto onde aplicáveis."
+    },
+    {
+      "id": "castanheiro",
+      "nome": "Castanheiro",
+      "antes_v159": "Prefira enxertia compatível para Judia ou Longal. A alporquia pode falhar; não a confunda com a mergulhia de ramos baixos.",
+      "antes_v158": "A alporquia aérea do castanheiro tem sucesso incerto. Para conservar Judia ou Longal, prefira enxertia em porta-enxerto de compatibilidade comprovada; não confunda com mergulhia.",
+      "depois": "Prefira enxertia em porta-enxerto comprovadamente compatível com Judia ou Longal. A alporquia pode falhar; não é mergulhia de ramos baixos.",
+      "condicoes_preservadas": "Meses, dificuldade, revisão e demais campos intactos; raízes antes de separar, toxicidade e perda de porta-enxerto onde aplicáveis."
+    },
+    {
+      "id": "cerejeira",
+      "nome": "Cerejeira",
+      "antes_v159": "Prefira enxertia ou borbulhia em porta-enxerto compatível. A alporquia aérea pode não pegar.",
+      "antes_v158": "A alporquia aérea da cerejeira tem sucesso incerto. Para conservar a variedade, prefira enxertia ou borbulhia em porta-enxerto compatível.",
+      "depois": "Prefira enxertia ou borbulhia em porta-enxerto compatível para conservar a variedade. A alporquia aérea pode falhar.",
+      "condicoes_preservadas": "Meses, dificuldade, revisão e demais campos intactos; raízes antes de separar, toxicidade e perda de porta-enxerto onde aplicáveis."
+    },
+    {
+      "id": "laranjeira",
+      "nome": "Laranjeira",
+      "antes_v159": "Use um ramo saudável, com musgo húmido na ferida. Separe só com raízes; a muda fica sem os benefícios do porta-enxerto.",
+      "antes_v158": "A alporquia aérea é possível em citrinos. Confirmar raízes antes de separar; não conserva o porta-enxerto.",
+      "depois": "Escolha ramo são; retire um anel de casca, cubra com musgo húmido e plástico escuro. Separe só com raízes. A muda fica nas próprias raízes, sem o porta-enxerto.",
+      "condicoes_preservadas": "Meses, dificuldade, revisão e demais campos intactos; raízes antes de separar, toxicidade e perda de porta-enxerto onde aplicáveis."
+    },
+    {
+      "id": "limoeiro",
+      "nome": "Limoeiro",
+      "antes_v159": "Escolha um ramo saudável; envolva a ferida com musgo húmido. Separe só após enraizar; perde o porta-enxerto original.",
+      "antes_v158": "Pode tentar alporquia aérea, mantendo o substrato húmido até formar raízes. A planta ficará nas próprias raízes, sem os benefícios do porta-enxerto original.",
+      "depois": "Escolha ramo são; retire um anel de casca, cubra com musgo húmido e plástico escuro. Separe só com raízes. A muda fica nas próprias raízes, sem o porta-enxerto.",
+      "condicoes_preservadas": "Meses, dificuldade, revisão e demais campos intactos; raízes antes de separar, toxicidade e perda de porta-enxerto onde aplicáveis."
+    },
+    {
+      "id": "tangerineira",
+      "nome": "Tangerineira",
+      "antes_v159": "Use um ramo saudável; mantenha a ferida em musgo húmido e separe só com raízes; perde as vantagens do porta-enxerto.",
+      "antes_v158": "A alporquia aérea é possível em citrinos. Mantenha o substrato húmido até surgirem raízes; a muda ficará nas próprias raízes, sem as propriedades do porta-enxerto.",
+      "depois": "Escolha ramo são; retire um anel de casca, cubra com musgo húmido e plástico escuro. Separe só com raízes. A muda fica nas próprias raízes, sem o porta-enxerto.",
+      "condicoes_preservadas": "Meses, dificuldade, revisão e demais campos intactos; raízes antes de separar, toxicidade e perda de porta-enxerto onde aplicáveis."
+    },
+    {
+      "id": "diospireiro",
+      "nome": "Diospireiro",
+      "antes_v159": "Prefira enxertia em porta-enxerto compatível. A alporquia aérea pode falhar; não separe o ramo sem raízes.",
+      "antes_v158": null,
+      "depois": "Prefira enxertia em porta-enxerto compatível; a alporquia aérea pode falhar. Se a tentar, só separe depois de criar raízes.",
+      "condicoes_preservadas": "Meses, dificuldade, revisão e demais campos intactos; raízes antes de separar, toxicidade e perda de porta-enxerto onde aplicáveis."
+    },
+    {
+      "id": "feijoa",
+      "nome": "Feijoa",
+      "antes_v159": "Escolha um ramo saudável; envolva a ferida em musgo húmido e separe só depois de criar raízes. A pega pode variar.",
+      "antes_v158": "Pode tentar alporquia aérea em feijoa. Mantenha o substrato húmido e separe apenas depois de surgirem raízes suficientes; a pega e a época podem variar.",
+      "depois": "Escolha ramo são; retire um anel de casca, cubra com musgo húmido e plástico escuro. Separe só com raízes. A pega pode variar.",
+      "condicoes_preservadas": "Meses, dificuldade, revisão e demais campos intactos; raízes antes de separar, toxicidade e perda de porta-enxerto onde aplicáveis."
+    },
+    {
+      "id": "figueira",
+      "nome": "Figueira",
+      "antes_v159": "Use um ramo vigoroso durante o crescimento, sem geada forte. Envolva a ferida em musgo húmido e separe só com raízes.",
+      "antes_v158": "Envolva um ramo ligado à figueira com substrato húmido e separe só quando tiver raízes. Escolha um período de crescimento ativo e sem geadas fortes; a pega pode variar.",
+      "depois": "Escolha ramo são de 1–2 anos; faça corte inclinado de cerca de 2,5 cm. Envolva com musgo húmido e plástico preto. Separe só com raízes fortes. Faça em crescimento ativo, sem geada forte; a pega varia.",
+      "condicoes_preservadas": "Meses, dificuldade, revisão e demais campos intactos; raízes antes de separar, toxicidade e perda de porta-enxerto onde aplicáveis."
+    },
+    {
+      "id": "macieira",
+      "nome": "Macieira",
+      "antes_v159": "Use um ramo saudável e musgo húmido na ferida; separe só com raízes fortes. A muda perde os efeitos do porta-enxerto.",
+      "antes_v158": "A alporquia aérea pode ser usada em macieiras. A muda mantém a copa, mas não o porta-enxerto; confirmar raízes antes de separar.",
+      "depois": "Escolha ramo são; retire um anel de casca, cubra com musgo húmido e plástico escuro. Separe só com raízes. A muda fica nas próprias raízes, sem o porta-enxerto.",
+      "condicoes_preservadas": "Meses, dificuldade, revisão e demais campos intactos; raízes antes de separar, toxicidade e perda de porta-enxerto onde aplicáveis."
+    },
+    {
+      "id": "medronheiro",
+      "nome": "Medronheiro",
+      "antes_v159": "Prefira sementeira ou estacas semilenhosas no fim do verão. A alporquia aérea pode falhar.",
+      "antes_v158": "A alporquia aérea do medronheiro tem sucesso incerto. Em alternativa, use sementes ou estacas semilenhosas no fim do verão; o enraizamento pode ser irregular.",
+      "depois": "Prefira sementes ou estacas semilenhosas no fim do verão. A alporquia aérea pode falhar; a pega das estacas pode variar.",
+      "condicoes_preservadas": "Meses, dificuldade, revisão e demais campos intactos; raízes antes de separar, toxicidade e perda de porta-enxerto onde aplicáveis."
+    },
+    {
+      "id": "oliveira",
+      "nome": "Oliveira",
+      "antes_v159": "Use um ramo saudável; mantenha musgo húmido protegido na ferida. Separe só depois de criar raízes; a pega varia.",
+      "antes_v158": "Pode tentar alporquia aérea, mantendo o substrato húmido e separando só depois de haver raízes. A resposta varia com o clima; abril–junho não garante sucesso.",
+      "depois": "Escolha ramo são; retire um anel de casca, cubra com musgo húmido e plástico escuro. Separe só com raízes. A pega varia com o clima.",
+      "condicoes_preservadas": "Meses, dificuldade, revisão e demais campos intactos; raízes antes de separar, toxicidade e perda de porta-enxerto onde aplicáveis."
+    },
+    {
+      "id": "pereira",
+      "nome": "Pereira",
+      "antes_v159": "Use um ramo saudável; envolva a ferida em musgo húmido. Separe apenas com raízes; perde os efeitos do porta-enxerto.",
+      "antes_v158": "A alporquia aérea pode ser usada em pereiras. A nova planta fica nas próprias raízes, sem os efeitos do porta-enxerto original.",
+      "depois": "Escolha ramo são; retire um anel de casca, cubra com musgo húmido e plástico escuro. Separe só com raízes. A muda fica nas próprias raízes, sem o porta-enxerto.",
+      "condicoes_preservadas": "Meses, dificuldade, revisão e demais campos intactos; raízes antes de separar, toxicidade e perda de porta-enxerto onde aplicáveis."
+    },
+    {
+      "id": "romazeira",
+      "nome": "Romãzeira",
+      "antes_v159": "Use um ramo saudável, com musgo húmido na ferida. Separe apenas quando tiver raízes suficientes.",
+      "antes_v158": "Pode fazer alporquia aérea num ramo saudável; mantenha o substrato húmido e separe só após formar raízes. Ajuste a época ao crescimento e ao calor.",
+      "depois": "Escolha ramo são; retire um anel de casca, cubra com musgo húmido e plástico escuro. Separe só com raízes. Ajuste ao calor e crescimento.",
+      "condicoes_preservadas": "Meses, dificuldade, revisão e demais campos intactos; raízes antes de separar, toxicidade e perda de porta-enxerto onde aplicáveis."
+    },
+    {
+      "id": "kiwi",
+      "nome": "Kiwi",
+      "antes_v159": "Prefira estacas tenras ou mergulhia de um ramo baixo. A alporquia aérea pode falhar; mergulhia simples é outra técnica.",
+      "antes_v158": "A alporquia aérea do kiwi tem sucesso incerto. Para multiplicar a planta, prefira estacas tenras ou mergulhia de rebentos baixos; não são a mesma técnica.",
+      "depois": "Prefira estacas tenras ou mergulhia de rebentos baixos. A alporquia aérea pode falhar; não confunda as técnicas.",
+      "condicoes_preservadas": "Meses, dificuldade, revisão e demais campos intactos; raízes antes de separar, toxicidade e perda de porta-enxerto onde aplicáveis."
+    },
+    {
+      "id": "mirtilo",
+      "nome": "Mirtilo",
+      "antes_v159": "Prefira estacas tenras ou semilenhosas, conforme o rebento. A alporquia aérea pode falhar.",
+      "antes_v158": "A alporquia aérea do mirtilo tem sucesso incerto. Prefira estacas tenras no fim da primavera ou semilenhosas no início do verão.",
+      "depois": "Prefira estacas tenras no fim da primavera ou semilenhosas no início do verão. A alporquia aérea pode falhar.",
+      "condicoes_preservadas": "Meses, dificuldade, revisão e demais campos intactos; raízes antes de separar, toxicidade e perda de porta-enxerto onde aplicáveis."
+    },
+    {
+      "id": "alecrim",
+      "nome": "Alecrim",
+      "antes_v159": "Prefira estacas ou mergulhia de um ramo baixo. A alporquia aérea pode falhar; mergulhia é outra técnica.",
+      "antes_v158": "A alporquia aérea do alecrim tem sucesso incerto. Prefira mergulhia de ramos baixos na primavera ou outono, ou estacas; a mergulhia não é alporquia aérea.",
+      "depois": "Prefira mergulhia de um ramo baixo na primavera ou outono, ou estacas; a alporquia aérea pode falhar e não é a mesma técnica.",
+      "condicoes_preservadas": "Meses, dificuldade, revisão e demais campos intactos; raízes antes de separar, toxicidade e perda de porta-enxerto onde aplicáveis."
+    },
+    {
+      "id": "salva",
+      "nome": "Salva",
+      "antes_v159": "Prefira estacas de rebentos adequados à época. A alporquia aérea pode falhar; se a experimentar, só separe depois de criar raízes.",
+      "antes_v158": null,
+      "depois": "Prefira estacas tenras ou rebentos laterais com talão em junho e julho. A alporquia aérea pode falhar.",
+      "condicoes_preservadas": "Meses, dificuldade, revisão e demais campos intactos; raízes antes de separar, toxicidade e perda de porta-enxerto onde aplicáveis."
+    },
+    {
+      "id": "tomilho",
+      "nome": "Tomilho",
+      "antes_v159": "Prefira divisão ou estacas no tomilho-comum. A alporquia aérea pode falhar; confirme a espécie.",
+      "antes_v158": "A alporquia aérea de tomilhos tem resultado incerto. Em tomilho-comum (Thymus vulgaris), prefira divisão ou estacas basais; noutras espécies, confirme o método.",
+      "depois": "No tomilho-comum, prefira divisão ou estacas basais (da base da planta). A alporquia aérea pode falhar; confirme a espécie.",
+      "condicoes_preservadas": "Meses, dificuldade, revisão e demais campos intactos; raízes antes de separar, toxicidade e perda de porta-enxerto onde aplicáveis."
+    },
+    {
+      "id": "amieiro",
+      "nome": "Amieiro",
+      "antes_v159": "Prefira sementes ou estacas de ramo maduro entre novembro e fevereiro. A alporquia aérea pode falhar.",
+      "antes_v158": "A alporquia aérea do amieiro tem sucesso incerto. Prefira sementeira ou estacas lenhosas; não use os meses da estacaria para decidir a alporquia.",
+      "depois": "Prefira sementes ou estacas de ramos maduros de novembro a fevereiro. A alporquia aérea pode falhar.",
+      "condicoes_preservadas": "Meses, dificuldade, revisão e demais campos intactos; raízes antes de separar, toxicidade e perda de porta-enxerto onde aplicáveis."
+    },
+    {
+      "id": "azevinho",
+      "nome": "Azevinho",
+      "antes_v159": "Prefira estacas de rebentos adequados à época. A alporquia aérea pode falhar; se a experimentar, só separe depois de criar raízes.",
+      "antes_v158": "A alporquia aérea do azevinho tem sucesso incerto. Experimente estacas semilenhosas no fim do verão ou lenhosas com calor de fundo.",
+      "depois": "Prefira estacas semilenhosas no fim do verão ou lenhosas com calor de fundo. A alporquia aérea pode falhar.",
+      "condicoes_preservadas": "Meses, dificuldade, revisão e demais campos intactos; raízes antes de separar, toxicidade e perda de porta-enxerto onde aplicáveis."
+    },
+    {
+      "id": "bordo_japones",
+      "nome": "Bordo-japonês",
+      "antes_v159": "Use um ramo saudável; envolva a ferida com musgo húmido e proteção. Separe só quando houver raízes fortes.",
+      "antes_v158": "Melhor método; separa-se no outono.",
+      "depois": "Escolha ramo são de 1–2 anos; faça corte inclinado de cerca de 2,5 cm. Envolva com musgo húmido e plástico preto. Separe só com raízes fortes.",
+      "condicoes_preservadas": "Meses, dificuldade, revisão e demais campos intactos; raízes antes de separar, toxicidade e perda de porta-enxerto onde aplicáveis."
+    },
+    {
+      "id": "cerejeira_brava",
+      "nome": "Cerejeira-brava",
+      "antes_v159": "Prefira estacas de rebentos tenros. A alporquia aérea pode falhar; se a experimentar, só separe depois de criar raízes.",
+      "antes_v158": "A alporquia aérea da cerejeira-brava tem sucesso incerto. Prefira enxertia ou borbulhia; estacas tenras no início do verão são outra opção, mas difícil.",
+      "depois": "Prefira enxertia ou borbulhia para manter a variedade. Estacas tenras no início do verão são outra opção difícil; a alporquia aérea pode falhar.",
+      "condicoes_preservadas": "Meses, dificuldade, revisão e demais campos intactos; raízes antes de separar, toxicidade e perda de porta-enxerto onde aplicáveis."
+    },
+    {
+      "id": "cerejeira_japao",
+      "nome": "Cerejeira-do-Japão",
+      "antes_v159": "Prefira estacas de rebentos adequados à época. A alporquia aérea pode falhar; se a experimentar, só separe depois de criar raízes.",
+      "antes_v158": null,
+      "depois": "Prefira enxertia ou estacas tenras de maio a julho, com calor por baixo; o enraizamento é incerto. A alporquia aérea pode falhar.",
+      "condicoes_preservadas": "Meses, dificuldade, revisão e demais campos intactos; raízes antes de separar, toxicidade e perda de porta-enxerto onde aplicáveis."
+    },
+    {
+      "id": "cornus_kousa",
+      "nome": "Corniso-japonês",
+      "antes_v159": "Escolha um ramo são; envolva a ferida com musgo húmido e proteção. Separe só depois de formar raízes.",
+      "antes_v158": null,
+      "depois": "Escolha ramo são de 1–2 anos; faça corte inclinado de cerca de 2,5 cm. Envolva com musgo húmido e plástico preto. Separe só com raízes fortes.",
+      "condicoes_preservadas": "Meses, dificuldade, revisão e demais campos intactos; raízes antes de separar, toxicidade e perda de porta-enxerto onde aplicáveis."
+    },
+    {
+      "id": "ginkgo",
+      "nome": "Ginkgo",
+      "antes_v159": "Prefira sementes ou estacas semilenhosas; para manter a variedade, use propagação vegetativa. A alporquia pode falhar.",
+      "antes_v158": "A alporquia aérea do ginkgo tem sucesso incerto. Pode multiplicar por semente ou estacas semilenhosas; para uma cultivar, prefira propagação vegetativa.",
+      "depois": "Prefira sementes ou estacas semilenhosas; para conservar a variedade, use propagação vegetativa. A alporquia aérea pode falhar.",
+      "condicoes_preservadas": "Meses, dificuldade, revisão e demais campos intactos; raízes antes de separar, toxicidade e perda de porta-enxerto onde aplicáveis."
+    },
+    {
+      "id": "magnolia_grandiflora",
+      "nome": "Magnólia-de-flor-grande",
+      "antes_v159": "Escolha um ramo vigoroso; envolva a ferida com musgo húmido e proteção. Separe apenas quando tiver raízes fortes.",
+      "antes_v158": null,
+      "depois": "Escolha ramo são de 1–2 anos; faça corte inclinado de cerca de 2,5 cm. Envolva com musgo húmido e plástico preto. Separe só com raízes fortes.",
+      "condicoes_preservadas": "Meses, dificuldade, revisão e demais campos intactos; raízes antes de separar, toxicidade e perda de porta-enxerto onde aplicáveis."
+    },
+    {
+      "id": "magnolia_stellata",
+      "nome": "Magnólia-estrelada",
+      "antes_v159": "Use um ramo são; envolva a ferida com musgo húmido e proteção. Separe só depois de formar raízes.",
+      "antes_v158": null,
+      "depois": "Escolha ramo são de 1–2 anos; faça corte inclinado de cerca de 2,5 cm. Envolva com musgo húmido e plástico preto. Separe só com raízes fortes.",
+      "condicoes_preservadas": "Meses, dificuldade, revisão e demais campos intactos; raízes antes de separar, toxicidade e perda de porta-enxerto onde aplicáveis."
+    },
+    {
+      "id": "platano",
+      "nome": "Plátano",
+      "antes_v159": "Prefira estacas de ramo maduro no inverno. A alporquia aérea pode falhar.",
+      "antes_v158": "A alporquia aérea deste plátano tem sucesso incerto. Prefira estacas lenhosas de inverno ou rebentos de raiz na época adequada.",
+      "depois": "Prefira estacas lenhosas no inverno ou rebentos de raiz com raízes próprias. A alporquia aérea pode falhar.",
+      "condicoes_preservadas": "Meses, dificuldade, revisão e demais campos intactos; raízes antes de separar, toxicidade e perda de porta-enxerto onde aplicáveis."
+    },
+    {
+      "id": "salgueiro_cinzento",
+      "nome": "Salgueiro-cinzento",
+      "antes_v159": "Prefira estacas de ramo maduro ou mergulhia simples de Salix atrocinerea. A alporquia aérea pode falhar.",
+      "antes_v158": "A alporquia aérea de Salix atrocinerea tem sucesso incerto. Prefira estacas lenhosas ou mergulhia comum; não confunda com Salix cinerea.",
+      "depois": "Prefira estacas lenhosas ou mergulhia simples de Salix atrocinerea; não é Salix cinerea. A alporquia aérea pode falhar.",
+      "condicoes_preservadas": "Meses, dificuldade, revisão e demais campos intactos; raízes antes de separar, toxicidade e perda de porta-enxerto onde aplicáveis."
+    },
+    {
+      "id": "sanguinho",
+      "nome": "Sanguinho-de-água",
+      "antes_v159": "Prefira sementes com preparação prévia para germinar. A alporquia aérea pode falhar.",
+      "antes_v158": "A alporquia aérea do sanguinho-de-água tem sucesso incerto. Prefira sementeira, preparando as sementes para a dormência; a época de sementeira não determina a da alporquia.",
+      "depois": "Prefira sementes preparadas para vencer o repouso (dormência). A alporquia aérea pode falhar.",
+      "condicoes_preservadas": "Meses, dificuldade, revisão e demais campos intactos; raízes antes de separar, toxicidade e perda de porta-enxerto onde aplicáveis."
+    },
+    {
+      "id": "tilia",
+      "nome": "Tília",
+      "antes_v159": "Prefira sementeira ou enxertia; a alporquia aérea pode falhar. Não procure estacas nos meses de verão.",
+      "antes_v158": null,
+      "depois": "Prefira sementeira ou enxertia; a alporquia aérea pode falhar.",
+      "condicoes_preservadas": "Meses, dificuldade, revisão e demais campos intactos; raízes antes de separar, toxicidade e perda de porta-enxerto onde aplicáveis."
+    },
+    {
+      "id": "azalea",
+      "nome": "Azálea",
+      "antes_v159": "Escolha um ramo saudável; envolva a ferida com musgo húmido e proteção. Separe apenas depois de formar raízes.",
+      "antes_v158": "A alporquia aérea pode não funcionar da mesma forma em todas as azáleas. Prefira mergulhia simples de ramos baixos e confirme a espécie antes de escolher o método.",
+      "depois": "Escolha ramo são de 1–2 anos; faça corte inclinado de cerca de 2,5 cm. Envolva com musgo húmido e plástico preto. Separe só com raízes fortes. O resultado varia entre azáleas.",
+      "condicoes_preservadas": "Meses, dificuldade, revisão e demais campos intactos; raízes antes de separar, toxicidade e perda de porta-enxerto onde aplicáveis."
+    },
+    {
+      "id": "buxo",
+      "nome": "Buxo",
+      "antes_v159": "Prefira estacas semilenhosas de rebentos sãos, em terra com boa drenagem. A alporquia aérea pode falhar.",
+      "antes_v158": "A alporquia aérea do buxo tem sucesso incerto. Prefira estacas semilenhosas, usando rebentos saudáveis e substrato drenante.",
+      "depois": "Prefira estacas semilenhosas de rebentos sãos em substrato drenante. A alporquia aérea pode falhar.",
+      "condicoes_preservadas": "Meses, dificuldade, revisão e demais campos intactos; raízes antes de separar, toxicidade e perda de porta-enxerto onde aplicáveis."
+    },
+    {
+      "id": "camelia",
+      "nome": "Camélia",
+      "antes_v159": "Escolha um ramo são de um ou dois anos; envolva a ferida com musgo húmido e proteção. Separe depois de enraizar.",
+      "antes_v158": null,
+      "depois": "Escolha ramo são de 1–2 anos; faça corte inclinado de cerca de 2,5 cm. Envolva com musgo húmido e plástico preto. Separe só com raízes fortes.",
+      "condicoes_preservadas": "Meses, dificuldade, revisão e demais campos intactos; raízes antes de separar, toxicidade e perda de porta-enxerto onde aplicáveis."
+    },
+    {
+      "id": "folhado",
+      "nome": "Folhado",
+      "antes_v159": "Use um ramo vigoroso; envolva a ferida com musgo húmido e proteção. Separe só quando tiver raízes.",
+      "antes_v158": "A alporquia aérea do folhado tem sucesso incerto. Prefira estacas semilenhosas no verão.",
+      "depois": "Escolha ramo são de 1–2 anos; faça corte inclinado de cerca de 2,5 cm. Envolva com musgo húmido e plástico preto. Separe só com raízes fortes. Estacas semilenhosas no verão são outra opção.",
+      "condicoes_preservadas": "Meses, dificuldade, revisão e demais campos intactos; raízes antes de separar, toxicidade e perda de porta-enxerto onde aplicáveis."
+    },
+    {
+      "id": "forsitia",
+      "nome": "Forsítia",
+      "antes_v159": "Escolha um ramo saudável; mantenha a ferida envolta em musgo húmido. Separe apenas quando criar raízes.",
+      "antes_v158": null,
+      "depois": "Escolha ramo são de 1–2 anos; faça corte inclinado de cerca de 2,5 cm. Envolva com musgo húmido e plástico preto. Separe só com raízes fortes.",
+      "condicoes_preservadas": "Meses, dificuldade, revisão e demais campos intactos; raízes antes de separar, toxicidade e perda de porta-enxerto onde aplicáveis."
+    },
+    {
+      "id": "fotinia",
+      "nome": "Fotínia",
+      "antes_v159": "Prefira estacas de rebentos jovens ou com base firme, para conservar a variedade. A alporquia aérea pode falhar.",
+      "antes_v158": "A alporquia aérea da fotínia tem resultado incerto. Para manter a cultivar, prefira estacas tenras no início do verão ou semilenhosas quando os rebentos ficarem firmes.",
+      "depois": "Para manter a variedade, prefira estacas tenras no início do verão ou semilenhosas quando a base ficar firme. A alporquia pode falhar.",
+      "condicoes_preservadas": "Meses, dificuldade, revisão e demais campos intactos; raízes antes de separar, toxicidade e perda de porta-enxerto onde aplicáveis."
+    },
+    {
+      "id": "hamamelis",
+      "nome": "Hamamélis",
+      "antes_v159": "Use um ramo vigoroso; envolva a ferida com musgo húmido e proteção. Separe só com raízes; confirme o tipo de hamamélis.",
+      "antes_v158": null,
+      "depois": "Escolha ramo são de 1–2 anos; faça corte inclinado de cerca de 2,5 cm. Envolva com musgo húmido e plástico preto. Separe só com raízes fortes. Confirme a espécie.",
+      "condicoes_preservadas": "Meses, dificuldade, revisão e demais campos intactos; raízes antes de separar, toxicidade e perda de porta-enxerto onde aplicáveis."
+    },
+    {
+      "id": "hortensia",
+      "nome": "Hortênsia",
+      "antes_v159": "Prefira estacas tenras no verão ou de ramo maduro no inverno. A alporquia aérea pode falhar.",
+      "antes_v158": "A alporquia aérea nesta hortênsia tem resultado incerto. Para multiplicar a planta, prefira estacas tenras no início do verão ou lenhosas no inverno.",
+      "depois": "Prefira estacas tenras no início do verão ou lenhosas no inverno. A alporquia aérea pode falhar.",
+      "condicoes_preservadas": "Meses, dificuldade, revisão e demais campos intactos; raízes antes de separar, toxicidade e perda de porta-enxerto onde aplicáveis."
+    },
+    {
+      "id": "hortensia_carvalho",
+      "nome": "Hortênsia-folha-de-carvalho",
+      "antes_v159": "Prefira estacas tenras. A alporquia aérea pode falhar; a mergulhia de hortênsia trepadeira não prova esta técnica.",
+      "antes_v158": "A alporquia aérea da hortênsia-de-folha-de-carvalho tem sucesso incerto. Prefira estacas tenras; a mergulhia de hortênsias trepadeiras não prova que resulte aqui.",
+      "depois": "Prefira estacas tenras. A alporquia aérea pode falhar; a mergulhia da hortênsia trepadeira não confirma esta técnica.",
+      "condicoes_preservadas": "Meses, dificuldade, revisão e demais campos intactos; raízes antes de separar, toxicidade e perda de porta-enxerto onde aplicáveis."
+    },
+    {
+      "id": "jasmim",
+      "nome": "Jasmim",
+      "antes_v159": "Escolha um ramo saudável; mantenha musgo húmido protegido na ferida. Corte abaixo da zona só após enraizar.",
+      "antes_v158": null,
+      "depois": "Escolha ramo são de 1–2 anos; faça corte inclinado de cerca de 2,5 cm. Envolva com musgo húmido e plástico preto. Separe só com raízes fortes.",
+      "condicoes_preservadas": "Meses, dificuldade, revisão e demais campos intactos; raízes antes de separar, toxicidade e perda de porta-enxerto onde aplicáveis."
+    },
+    {
+      "id": "lilas",
+      "nome": "Lilás",
+      "antes_v159": "Use um ramo saudável; envolva a ferida em musgo húmido e proteção. Separe apenas quando tiver raízes fortes.",
+      "antes_v158": "Alporquia aérea: primavera ou outono, em ramo saudável; envolver o local com musgo húmido e verificar raízes antes de separar. Os meses são indicativos.",
+      "depois": "Escolha ramo são de 1–2 anos; faça corte inclinado de cerca de 2,5 cm. Envolva com musgo húmido e plástico preto. Separe só com raízes fortes. A época depende do crescimento. Primavera ou outono são períodos possíveis, conforme o crescimento.",
+      "condicoes_preservadas": "Meses, dificuldade, revisão e demais campos intactos; raízes antes de separar, toxicidade e perda de porta-enxerto onde aplicáveis."
+    },
+    {
+      "id": "loendro",
+      "nome": "Loendro",
+      "antes_v159": "Use luvas: toda a planta é tóxica. Escolha um ramo são; envolva a ferida com musgo húmido e separe só com raízes.",
+      "antes_v158": "Pode fazer alporquia aérea na primavera; os resultados variam com o clima. Use luvas: toda a planta é tóxica. Confirme as raízes antes de separar.",
+      "depois": "Use luvas: toda a planta é tóxica. Escolha ramo são de 1–2 anos; faça corte inclinado de cerca de 2,5 cm. Envolva com musgo húmido e plástico preto. Separe só com raízes fortes.",
+      "condicoes_preservadas": "Meses, dificuldade, revisão e demais campos intactos; raízes antes de separar, toxicidade e perda de porta-enxerto onde aplicáveis."
+    },
+    {
+      "id": "osmanto",
+      "nome": "Osmanto",
+      "antes_v159": "Prefira estacas de rebentos adequados à época. A alporquia aérea pode falhar; se a experimentar, só separe depois de criar raízes.",
+      "antes_v158": null,
+      "depois": "Prefira estacas semilenhosas de julho a setembro, com a base já firme. A alporquia aérea pode falhar.",
+      "condicoes_preservadas": "Meses, dificuldade, revisão e demais campos intactos; raízes antes de separar, toxicidade e perda de porta-enxerto onde aplicáveis."
+    },
+    {
+      "id": "pitosporo",
+      "nome": "Pitósporo",
+      "antes_v159": "Prefira estacas semilenhosas ou sementes. A alporquia aérea pode falhar; mergulhia simples é diferente.",
+      "antes_v158": "A alporquia aérea do pitósporo tem sucesso incerto. Prefira sementeira ou estacas semilenhosas; mergulhia simples e alporquia aérea são diferentes.",
+      "depois": "Prefira sementes ou estacas semilenhosas. A mergulhia simples não confirma alporquia aérea, que pode falhar.",
+      "condicoes_preservadas": "Meses, dificuldade, revisão e demais campos intactos; raízes antes de separar, toxicidade e perda de porta-enxerto onde aplicáveis."
+    },
+    {
+      "id": "roseira",
+      "nome": "Roseira",
+      "antes_v159": "Prefira estacas tenras ou de ramo maduro. A alporquia pode falhar; a planta de estaca perde os efeitos de eventual porta-enxerto.",
+      "antes_v158": "A alporquia aérea da roseira tem sucesso incerto. Prefira estacas tenras ou lenhosas; uma planta de estaca não conserva os efeitos de eventual porta-enxerto.",
+      "depois": "Prefira estacas tenras ou lenhosas. A alporquia pode falhar; uma muda de estaca perde os benefícios de eventual porta-enxerto.",
+      "condicoes_preservadas": "Meses, dificuldade, revisão e demais campos intactos; raízes antes de separar, toxicidade e perda de porta-enxerto onde aplicáveis."
+    }
+  ],
+  "favoraveis": [
+    "aveleira",
+    "azalea",
+    "bordo_japones",
+    "camelia",
+    "cornus_kousa",
+    "feijoa",
+    "figueira",
+    "folhado",
+    "forsitia",
+    "hamamelis",
+    "jasmim",
+    "laranjeira",
+    "lilas",
+    "limoeiro",
+    "loendro",
+    "macieira",
+    "magnolia_grandiflora",
+    "magnolia_stellata",
+    "oliveira",
+    "pereira",
+    "romazeira",
+    "tangerineira"
+  ],
+  "fontes_tecnica": [
+    {
+      "titulo": "Air layering plants",
+      "url": "https://www.rhs.org.uk/propagation/air-layering-plants",
+      "seccao": "How to air layer plants",
+      "cita": "Choose a one- to two-year-old stem"
+    },
+    {
+      "titulo": "Air Layering For Difficult-To-Root Plants",
+      "url": "https://aggie-horticulture.tamu.edu/earthkind/landscape/air-layering/",
+      "seccao": "Steps for air layering",
+      "cita": "remove the ring of bark"
+    },
+    {
+      "titulo": "Nerium oleander L.",
+      "url": "https://www.rhs.org.uk/plants/98456/nerium-oleander-l/details/",
+      "seccao": "Propagation / harmful plants",
+      "cita": "by air layering in spring"
+    }
+  ]
+}
