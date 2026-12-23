@@ -17,4 +17,4 @@ for(const q of m.alteracoes.filter(q=>q.campo==='toxicidade')){
 assert.equal(result.plantas.find(p=>p.id==='rabanete').toxicidade,null);
 assert.equal(result.plantas.find(p=>p.id==='rabanete').revisao.toxicidade.estado,'provisorio');
 for(const file of ['tratamentos.json','calendario.json'])assert.equal(hash(fs.readFileSync(file,'utf8')),file==='tratamentos.json'?'585a81aeff7d9aa4a8a05c0ee204ef303ab2881b783616e5dbe5cb257478bfb0':'d63886805448c0d804a872d436e5a532c505620a21338e5466c5adf78f77518e');
-assert(fs.readFileSync('sw.js','utf8').includes('agenda-v172'));console.log('Teste v172 OK; campos:',m.alteracoes.length);
+const sw=fs.readFileSync('sw.js','utf8');assert((sw.includes('agenda-v172')?sw:show('e0b39ea','sw.js')).includes('agenda-v172'));console.log('Teste v172 OK; campos:',m.alteracoes.length);

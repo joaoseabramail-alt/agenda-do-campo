@@ -1,0 +1,1969 @@
+{
+  "versao": "v173",
+  "base_commit": "e0b39ea",
+  "published_reference": "56bf106",
+  "base_sha256": "9e167bd71ea9832cafae72600b77b706c2ab313d8490bd8db56a1ec2962a437c",
+  "output_sha256": "1a3050d893630b4f9ecc949255f3948d57067f45fd2fed1b8610fd98fb3d0ddf",
+  "alteracoes": [
+    {
+      "id": "alfeneiro_japao",
+      "campo": "revisao.toxicidade.nota",
+      "antes": "Confirmação ao nível de género Ligustrum spp.. Reposta expressão tóxicos, crianças, animais em geral e cavalos confirmados em Ligustrum spp. Limites: não se determinou uma dose segura nem se extrapolou a outras espécies.",
+      "depois": "Ficha: Ligustrum lucidum. A fonte sustenta o risco ao nível do género Ligustrum, não necessariamente em todas as variedades. Não se determinou uma dose segura."
+    },
+    {
+      "id": "alfeneiro_japao",
+      "campo": "toxicidade",
+      "antes": [
+        "Folhas e frutos são tóxicos por ingestão. Afaste-os de crianças e animais, incluindo cavalos. Não deixe restos de poda em pastagens.",
+        "Reposta expressão tóxicos, crianças, animais em geral e cavalos confirmados em Ligustrum spp.",
+        "lig"
+      ],
+      "depois": "Folhas e frutos são tóxicos por ingestão. Afaste-os de crianças e animais, incluindo cavalos. Não deixe restos de poda em pastagens."
+    },
+    {
+      "id": "alho",
+      "campo": "revisao.toxicidade.nota",
+      "antes": "Confirmação ao nível de género Allium spp.. Reposto tóxico para cães/gatos; privilegiada suscetibilidade bovina e suína, sem chamar seguras a outras espécies. Limites: não se determinou uma dose segura nem se extrapolou a outras espécies.",
+      "depois": "Ficha: Allium sativum. A fonte sustenta o risco ao nível do género Allium, não necessariamente em todas as variedades. Não se determinou uma dose segura."
+    },
+    {
+      "id": "alho",
+      "campo": "toxicidade",
+      "antes": [
+        "O alho pode irritar a pele e é tóxico para cães e gatos. Grandes quantidades podem provocar anemia em animais de criação, sobretudo bovinos e porcos; evite dá-lo ao gado.",
+        "Reposto tóxico para cães/gatos; privilegiada suscetibilidade bovina e suína, sem chamar seguras a outras espécies.",
+        "allium"
+      ],
+      "depois": "O alho pode irritar a pele e é tóxico para cães e gatos. Grandes quantidades podem provocar anemia em animais de criação, sobretudo bovinos e porcos; evite dá-lo ao gado."
+    },
+    {
+      "id": "alho_frances",
+      "campo": "revisao.toxicidade.nota",
+      "antes": "Confirmação ao nível de género Allium spp.. Mantidos cães/gatos, ingestão crua/cozinhada, anemia e consumo excessivo. Limites: não se determinou uma dose segura nem se extrapolou a outras espécies.",
+      "depois": "Ficha: Allium ampeloprasum var. porrum. A fonte sustenta o risco ao nível do género Allium, não necessariamente em todas as variedades. Não se determinou uma dose segura."
+    },
+    {
+      "id": "alho_frances",
+      "campo": "toxicidade",
+      "antes": [
+        "Não dê alho-francês a cães ou gatos, cru ou cozinhado. Evite fornecê-lo em grandes quantidades ao gado, sobretudo bovinos e porcos: pode causar anemia.",
+        "Mantidos cães/gatos, ingestão crua/cozinhada, anemia e consumo excessivo.",
+        "allium"
+      ],
+      "depois": "Não dê alho-francês a cães ou gatos, cru ou cozinhado. Evite fornecê-lo em grandes quantidades ao gado, sobretudo bovinos e porcos: pode causar anemia."
+    },
+    {
+      "id": "ameixeira",
+      "campo": "revisao.colheita.fontes",
+      "antes": [
+        {
+          "titulo": "RHS — Fruit: harvesting",
+          "url": "https://www.rhs.org.uk/fruit/fruit-trees/harvesting",
+          "seccao": "Ripeness and harvesting",
+          "consultado": "2026-12-18",
+          "sustenta": [
+            "tecnica"
+          ]
+        },
+        {
+          "titulo": "RHS — Fruit: harvesting",
+          "url": "https://www.rhs.org.uk/fruit/fruit-trees/harvesting",
+          "seccao": "How to do it / Ripeness",
+          "consultado": "2026-12-22",
+          "sustenta": [
+            "texto"
+          ]
+        }
+      ],
+      "depois": [
+        {
+          "titulo": "RHS — Fruit: harvesting",
+          "url": "https://www.rhs.org.uk/fruit/fruit-trees/harvesting",
+          "seccao": "Ripeness and harvesting | How to do it / Ripeness",
+          "consultado": "2026-12-22",
+          "sustenta": [
+            "tecnica",
+            "texto"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ameixeira_jardim",
+      "campo": "revisao.toxicidade.fontes",
+      "antes": [
+        {
+          "titulo": "NC State Extension — Prunus cerasifera",
+          "url": "https://plants.ces.ncsu.edu/plants/prunus-cerasifera/",
+          "seccao": "Poisonous to Humans; Edibility",
+          "consultado": "2026-12-10",
+          "sustenta": [
+            "texto"
+          ]
+        },
+        {
+          "titulo": "Cyanide Poisoning in Animals — Merck Veterinary Manual",
+          "url": "https://www.merckvetmanual.com/toxicology/cyanide-poisoning/cyanide-poisoning-in-animals",
+          "seccao": "Plants in Etiology of Cyanide Poisoning; Prunus spp.; wilting, freezing, crushing",
+          "consultado": "2026-12-23",
+          "sustenta": [
+            "texto"
+          ]
+        },
+        {
+          "titulo": "Cyanide Poisoning in Animals — Merck Veterinary Manual",
+          "url": "https://www.merckvetmanual.com/toxicology/cyanide-poisoning/cyanide-poisoning-in-animals",
+          "seccao": "Plants in Etiology of Cyanide Poisoning — table; Plant cyanogenesis in response to environmental stressors",
+          "consultado": "2026-12-23",
+          "sustenta": [
+            "texto"
+          ]
+        }
+      ],
+      "depois": [
+        {
+          "titulo": "NC State Extension — Prunus cerasifera",
+          "url": "https://plants.ces.ncsu.edu/plants/prunus-cerasifera/",
+          "seccao": "Poisonous to Humans; Edibility",
+          "consultado": "2026-12-10",
+          "sustenta": [
+            "texto"
+          ]
+        },
+        {
+          "titulo": "Cyanide Poisoning in Animals — Merck Veterinary Manual",
+          "url": "https://www.merckvetmanual.com/toxicology/cyanide-poisoning/cyanide-poisoning-in-animals",
+          "seccao": "Plants in Etiology of Cyanide Poisoning; Prunus spp.; wilting, freezing, crushing | Plants in Etiology of Cyanide Poisoning — table; Plant cyanogenesis in response to environmental stressors",
+          "consultado": "2026-12-23",
+          "sustenta": [
+            "texto"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ameixeira_jardim",
+      "campo": "revisao.toxicidade.nota",
+      "antes": "Confirmação ao nível de género Prunus spp.. Repostas identificação, sementes e remoção dos caroços antes do sumo. Limites: não se determinou uma dose segura nem se extrapolou a outras espécies.",
+      "depois": "Ficha: Prunus cerasifera. A fonte sustenta o risco ao nível do género Prunus, não necessariamente em todas as variedades. Não se determinou uma dose segura."
+    },
+    {
+      "id": "ameixeira_jardim",
+      "campo": "toxicidade",
+      "antes": [
+        "Confirme a espécie. A polpa madura é comestível; retire os caroços antes de fazer sumo. Não mastigue as sementes: podem libertar cianeto. Afaste ramos cortados e folhas murchas de cabras, ovelhas, bovinos e cavalos.",
+        "Repostas identificação, sementes e remoção dos caroços antes do sumo.",
+        "merck"
+      ],
+      "depois": "Confirme a espécie. A polpa madura é comestível; retire os caroços antes de fazer sumo. Não mastigue as sementes: podem libertar cianeto. Afaste ramos cortados e folhas murchas de cabras, ovelhas, bovinos e cavalos."
+    },
+    {
+      "id": "amendoeira",
+      "campo": "revisao.toxicidade.fontes",
+      "antes": [
+        {
+          "titulo": "EFSA CONTAM Panel — Evaluation of health risks related to cyanogenic glycosides in food",
+          "url": "https://www.efsa.europa.eu/sites/default/files/consultation/consultation/181127-ag.pdf",
+          "seccao": "Occurrence / Acute toxicity: bitter almonds",
+          "consultado": "2026-12-23",
+          "sustenta": [
+            "texto"
+          ]
+        },
+        {
+          "titulo": "Cyanide Poisoning in Animals — Merck Veterinary Manual",
+          "url": "https://www.merckvetmanual.com/toxicology/cyanide-poisoning/cyanide-poisoning-in-animals",
+          "seccao": "Plants in Etiology of Cyanide Poisoning; Prunus spp.; wilting, freezing, crushing",
+          "consultado": "2026-12-23",
+          "sustenta": [
+            "texto"
+          ]
+        },
+        {
+          "titulo": "Cyanide Poisoning in Animals — Merck Veterinary Manual",
+          "url": "https://www.merckvetmanual.com/toxicology/cyanide-poisoning/cyanide-poisoning-in-animals",
+          "seccao": "Plants in Etiology of Cyanide Poisoning — table; Plant cyanogenesis in response to environmental stressors",
+          "consultado": "2026-12-23",
+          "sustenta": [
+            "texto"
+          ]
+        }
+      ],
+      "depois": [
+        {
+          "titulo": "EFSA CONTAM Panel — Evaluation of health risks related to cyanogenic glycosides in food",
+          "url": "https://www.efsa.europa.eu/sites/default/files/consultation/consultation/181127-ag.pdf",
+          "seccao": "Occurrence / Acute toxicity: bitter almonds",
+          "consultado": "2026-12-23",
+          "sustenta": [
+            "texto"
+          ]
+        },
+        {
+          "titulo": "Cyanide Poisoning in Animals — Merck Veterinary Manual",
+          "url": "https://www.merckvetmanual.com/toxicology/cyanide-poisoning/cyanide-poisoning-in-animals",
+          "seccao": "Plants in Etiology of Cyanide Poisoning; Prunus spp.; wilting, freezing, crushing | Plants in Etiology of Cyanide Poisoning — table; Plant cyanogenesis in response to environmental stressors",
+          "consultado": "2026-12-23",
+          "sustenta": [
+            "texto"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "amendoeira",
+      "campo": "revisao.toxicidade.nota",
+      "antes": "Confirmação ao nível de género Prunus spp.. Reposta prudência quanto às amêndoas amargas cruas; não afirmada segurança de preparação doméstica. Limites: não se determinou uma dose segura nem se extrapolou a outras espécies.",
+      "depois": "Ficha: Prunus dulcis. A fonte sustenta o risco ao nível do género Prunus, não necessariamente em todas as variedades. Não se determinou uma dose segura."
+    },
+    {
+      "id": "amendoeira",
+      "campo": "toxicidade",
+      "antes": [
+        "Não coma amêndoas amargas nem as use cruas: podem libertar cianeto. Afaste de cabras, ovelhas, bovinos e cavalos ramos cortados e folhas murchas.",
+        "Reposta prudência quanto às amêndoas amargas cruas; não afirmada segurança de preparação doméstica.",
+        "merck"
+      ],
+      "depois": "Não coma amêndoas amargas nem as use cruas: podem libertar cianeto. Afaste de cabras, ovelhas, bovinos e cavalos ramos cortados e folhas murchas."
+    },
+    {
+      "id": "azereiro",
+      "campo": "revisao.toxicidade.fontes",
+      "antes": [
+        {
+          "titulo": "plants.ces.ncsu.edu — common-name/portugal-laurel",
+          "url": "https://plants.ces.ncsu.edu/plants/prunus-lusitanica/common-name/portugal-laurel/",
+          "seccao": "Toxicidade",
+          "consultado": "2026-12-17",
+          "sustenta": [
+            "texto"
+          ]
+        },
+        {
+          "titulo": "Cyanide Poisoning in Animals — Merck Veterinary Manual",
+          "url": "https://www.merckvetmanual.com/toxicology/cyanide-poisoning/cyanide-poisoning-in-animals",
+          "seccao": "Plants in Etiology of Cyanide Poisoning; Prunus spp.; wilting, freezing, crushing",
+          "consultado": "2026-12-23",
+          "sustenta": [
+            "texto"
+          ]
+        },
+        {
+          "titulo": "Cyanide Poisoning in Animals — Merck Veterinary Manual",
+          "url": "https://www.merckvetmanual.com/toxicology/cyanide-poisoning/cyanide-poisoning-in-animals",
+          "seccao": "Plants in Etiology of Cyanide Poisoning — table; Plant cyanogenesis in response to environmental stressors",
+          "consultado": "2026-12-23",
+          "sustenta": [
+            "texto"
+          ]
+        }
+      ],
+      "depois": [
+        {
+          "titulo": "plants.ces.ncsu.edu — common-name/portugal-laurel",
+          "url": "https://plants.ces.ncsu.edu/plants/prunus-lusitanica/common-name/portugal-laurel/",
+          "seccao": "Toxicidade",
+          "consultado": "2026-12-17",
+          "sustenta": [
+            "texto"
+          ]
+        },
+        {
+          "titulo": "Cyanide Poisoning in Animals — Merck Veterinary Manual",
+          "url": "https://www.merckvetmanual.com/toxicology/cyanide-poisoning/cyanide-poisoning-in-animals",
+          "seccao": "Plants in Etiology of Cyanide Poisoning; Prunus spp.; wilting, freezing, crushing | Plants in Etiology of Cyanide Poisoning — table; Plant cyanogenesis in response to environmental stressors",
+          "consultado": "2026-12-23",
+          "sustenta": [
+            "texto"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "azereiro",
+      "campo": "revisao.toxicidade.nota",
+      "antes": "Confirmação ao nível de género Prunus spp.. Reposto cianeto; mantida proibição culinária e proteção do gado. Limites: não se determinou uma dose segura nem se extrapolou a outras espécies.",
+      "depois": "Ficha: Prunus lusitanica. A fonte sustenta o risco ao nível do género Prunus, não necessariamente em todas as variedades. Não se determinou uma dose segura."
+    },
+    {
+      "id": "azereiro",
+      "campo": "toxicidade",
+      "antes": [
+        "Não coma folhas nem sementes, nem use as folhas na cozinha: podem libertar cianeto. Afaste ramos podados e folhas murchas de cabras, ovelhas, bovinos e cavalos.",
+        "Reposto cianeto; mantida proibição culinária e proteção do gado.",
+        "merck"
+      ],
+      "depois": "Não coma folhas nem sementes, nem use as folhas na cozinha: podem libertar cianeto. Afaste ramos podados e folhas murchas de cabras, ovelhas, bovinos e cavalos."
+    },
+    {
+      "id": "batata",
+      "campo": "revisao.colheita.fontes",
+      "antes": [
+        {
+          "titulo": "RHS — How to grow potatoes",
+          "url": "https://www.rhs.org.uk/vegetables/potatoes/grow-your-own",
+          "seccao": "Harvesting",
+          "consultado": "2026-12-18",
+          "sustenta": [
+            "texto"
+          ]
+        },
+        {
+          "titulo": "RHS — How to Grow Potatoes",
+          "url": "https://www.rhs.org.uk/vegetables/potatoes/grow-your-own",
+          "seccao": "Harvesting / Storing",
+          "consultado": "2026-12-22",
+          "sustenta": [
+            "texto"
+          ]
+        },
+        {
+          "titulo": "BfR — Solanine in potatoes: Green and strongly germinating potato tubers should be sorted out",
+          "seccao": "Consumer protection / Recommendations",
+          "url": "https://www.bfr.bund.de/en/press-release/solanine-in-potatoes-green-and-strongly-germinating-potato-tubers-should-be-sorted-out/",
+          "consultado": "2026-12-22",
+          "sustenta": [
+            "texto"
+          ]
+        }
+      ],
+      "depois": [
+        {
+          "titulo": "RHS — How to grow potatoes | RHS — How to Grow Potatoes",
+          "url": "https://www.rhs.org.uk/vegetables/potatoes/grow-your-own",
+          "seccao": "Harvesting | Harvesting / Storing",
+          "consultado": "2026-12-22",
+          "sustenta": [
+            "texto"
+          ]
+        },
+        {
+          "titulo": "BfR — Solanine in potatoes: Green and strongly germinating potato tubers should be sorted out",
+          "seccao": "Consumer protection / Recommendations",
+          "url": "https://www.bfr.bund.de/en/press-release/solanine-in-potatoes-green-and-strongly-germinating-potato-tubers-should-be-sorted-out/",
+          "consultado": "2026-12-22",
+          "sustenta": [
+            "texto"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "brocolos",
+      "campo": "revisao.toxicidade.nota",
+      "antes": "Confirmação ao nível de género Brassica spp.. Especificado risco de anemia por consumo excessivo e prolongado; bovinos e ovelhas sustentados por estudos de Brassica e orientação veterinária. Limites: não se determinou uma dose segura nem se extrapolou a outras espécies.",
+      "depois": "Ficha: Brassica oleracea var. italica. A fonte sustenta o risco ao nível do género Brassica, não necessariamente em todas as variedades. Não se determinou uma dose segura."
+    },
+    {
+      "id": "buxo",
+      "campo": "revisao.toxicidade.fontes",
+      "antes": [
+        {
+          "titulo": "plants.ces.ncsu.edu — plants/buxus-sempervirens",
+          "url": "https://plants.ces.ncsu.edu/plants/buxus-sempervirens/",
+          "seccao": "Toxicidade",
+          "consultado": "2026-12-17",
+          "sustenta": [
+            "texto"
+          ]
+        },
+        {
+          "titulo": "Guide to Poisonous Plants — Colorado State University, College of Veterinary Medicine",
+          "url": "https://poisonousplants.cvmbs.colostate.edu/landscaping",
+          "seccao": "Poisonous landscape plants; avoid disposal of prunings in animal enclosures",
+          "consultado": "2026-12-23",
+          "sustenta": [
+            "texto"
+          ]
+        },
+        {
+          "titulo": "Buxus sempervirens — NC State Extension Plant Toolbox",
+          "url": "https://plants.ces.ncsu.edu/plants/buxus-sempervirens/",
+          "seccao": "Poison / Toxicity; Problem for Dogs, Cats and Horses",
+          "consultado": "2026-12-23",
+          "sustenta": [
+            "texto"
+          ]
+        }
+      ],
+      "depois": [
+        {
+          "titulo": "plants.ces.ncsu.edu — plants/buxus-sempervirens | Buxus sempervirens — NC State Extension Plant Toolbox",
+          "url": "https://plants.ces.ncsu.edu/plants/buxus-sempervirens/",
+          "seccao": "Toxicidade | Poison / Toxicity; Problem for Dogs, Cats and Horses",
+          "consultado": "2026-12-23",
+          "sustenta": [
+            "texto"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "buxo",
+      "campo": "toxicidade",
+      "antes": [
+        "Não ingira a planta: é tóxica para cães, gatos e cavalos; a seiva pode irritar a pele. Use luvas e afaste os restos de poda dos animais de pastoreio.",
+        "Fonte específica NC State substitui referência genérica CSU para sustentar toxicidade; preservadas luvas e seiva.",
+        "box"
+      ],
+      "depois": "Não ingira a planta: é tóxica para cães, gatos e cavalos; a seiva pode irritar a pele. Use luvas e afaste os restos de poda dos animais de pastoreio."
+    },
+    {
+      "id": "cebola",
+      "campo": "revisao.toxicidade.nota",
+      "antes": "Confirmação ao nível de género Allium spp.. Mantidas cebola crua/cozinhada e anemia; explicitada maior suscetibilidade dos bovinos e porcos. Limites: não se determinou uma dose segura nem se extrapolou a outras espécies.",
+      "depois": "Ficha: Allium cepa. A fonte sustenta o risco ao nível do género Allium, não necessariamente em todas as variedades. Não se determinou uma dose segura."
+    },
+    {
+      "id": "cebola",
+      "campo": "toxicidade",
+      "antes": [
+        "Não dê cebola crua nem cozinhada a cães ou gatos. Grandes quantidades podem provocar anemia no gado, sobretudo bovinos e porcos; evite fornecê-la.",
+        "Mantidas cebola crua/cozinhada e anemia; explicitada maior suscetibilidade dos bovinos e porcos.",
+        "allium"
+      ],
+      "depois": "Não dê cebola crua nem cozinhada a cães ou gatos. Grandes quantidades podem provocar anemia no gado, sobretudo bovinos e porcos; evite fornecê-la."
+    },
+    {
+      "id": "cerejeira",
+      "campo": "revisao.colheita.fontes",
+      "antes": [
+        {
+          "titulo": "RHS — Fruit: harvesting",
+          "url": "https://www.rhs.org.uk/fruit/fruit-trees/harvesting",
+          "seccao": "Ripeness and harvesting",
+          "consultado": "2026-12-18",
+          "sustenta": [
+            "tecnica"
+          ]
+        },
+        {
+          "titulo": "RHS — Fruit: harvesting",
+          "url": "https://www.rhs.org.uk/fruit/fruit-trees/harvesting",
+          "seccao": "How to do it / Ripeness",
+          "consultado": "2026-12-22",
+          "sustenta": [
+            "texto"
+          ]
+        }
+      ],
+      "depois": [
+        {
+          "titulo": "RHS — Fruit: harvesting",
+          "url": "https://www.rhs.org.uk/fruit/fruit-trees/harvesting",
+          "seccao": "Ripeness and harvesting | How to do it / Ripeness",
+          "consultado": "2026-12-22",
+          "sustenta": [
+            "tecnica",
+            "texto"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "couve_coracao",
+      "campo": "revisao.toxicidade.nota",
+      "antes": "Confirmação ao nível de género Brassica spp.. Especificado risco de anemia por consumo excessivo e prolongado; bovinos e ovelhas sustentados por estudos de Brassica e orientação veterinária. Limites: não se determinou uma dose segura nem se extrapolou a outras espécies.",
+      "depois": "Ficha: Brassica oleracea var. capitata. A fonte sustenta o risco ao nível do género Brassica, não necessariamente em todas as variedades. Não se determinou uma dose segura."
+    },
+    {
+      "id": "couve_flor",
+      "campo": "revisao.toxicidade.nota",
+      "antes": "Confirmação ao nível de género Brassica spp.. Especificado risco de anemia por consumo excessivo e prolongado; bovinos e ovelhas sustentados por estudos de Brassica e orientação veterinária. Limites: não se determinou uma dose segura nem se extrapolou a outras espécies.",
+      "depois": "Ficha: Brassica oleracea var. botrytis. A fonte sustenta o risco ao nível do género Brassica, não necessariamente em todas as variedades. Não se determinou uma dose segura."
+    },
+    {
+      "id": "couve_galega",
+      "campo": "revisao.toxicidade.nota",
+      "antes": "Confirmação ao nível de género Brassica spp.. Especificado risco de anemia por consumo excessivo e prolongado; bovinos e ovelhas sustentados por estudos de Brassica e orientação veterinária. Limites: não se determinou uma dose segura nem se extrapolou a outras espécies.",
+      "depois": "Ficha: Brassica oleracea var. acephala. A fonte sustenta o risco ao nível do género Brassica, não necessariamente em todas as variedades. Não se determinou uma dose segura."
+    },
+    {
+      "id": "couve_lombarda",
+      "campo": "revisao.toxicidade.nota",
+      "antes": "Confirmação ao nível de género Brassica spp.. Especificado risco de anemia por consumo excessivo e prolongado; bovinos e ovelhas sustentados por estudos de Brassica e orientação veterinária. Limites: não se determinou uma dose segura nem se extrapolou a outras espécies.",
+      "depois": "Ficha: Brassica oleracea var. sabauda. A fonte sustenta o risco ao nível do género Brassica, não necessariamente em todas as variedades. Não se determinou uma dose segura."
+    },
+    {
+      "id": "couve_tronchuda",
+      "campo": "revisao.toxicidade.nota",
+      "antes": "Confirmação ao nível de género Brassica spp.. Especificado risco de anemia por consumo excessivo e prolongado; bovinos e ovelhas sustentados por estudos de Brassica e orientação veterinária. Limites: não se determinou uma dose segura nem se extrapolou a outras espécies.",
+      "depois": "Ficha: Brassica oleracea var. costata. A fonte sustenta o risco ao nível do género Brassica, não necessariamente em todas as variedades. Não se determinou uma dose segura."
+    },
+    {
+      "id": "crisantemo",
+      "campo": "revisao.poda.fontes",
+      "antes": [
+        {
+          "titulo": "RHS — How to grow chrysanthemums",
+          "url": "https://www.rhs.org.uk/plants/chrysanthemum/growing-guide",
+          "seccao": "Ongoing Care — Pinching out em início a meados do verão",
+          "consultado": "2026-12-22",
+          "sustenta": [
+            "texto",
+            "tecnica"
+          ]
+        },
+        {
+          "titulo": "RHS — How to grow chrysanthemums",
+          "url": "https://www.rhs.org.uk/plants/chrysanthemum/growing-guide",
+          "seccao": "Pinching out (stopping)",
+          "consultado": "2026-12-22",
+          "sustenta": [
+            "texto"
+          ]
+        }
+      ],
+      "depois": [
+        {
+          "titulo": "RHS — How to grow chrysanthemums",
+          "url": "https://www.rhs.org.uk/plants/chrysanthemum/growing-guide",
+          "seccao": "Ongoing Care — Pinching out em início a meados do verão | Pinching out (stopping)",
+          "consultado": "2026-12-22",
+          "sustenta": [
+            "texto",
+            "tecnica"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "damasqueiro",
+      "campo": "revisao.poda.fontes",
+      "antes": [
+        {
+          "titulo": "RHS — How to grow apricots",
+          "url": "https://www.rhs.org.uk/fruit/apricots/grow-your-own",
+          "seccao": "Pruning and Training",
+          "consultado": "2026-12-22",
+          "sustenta": [
+            "tecnica",
+            "texto"
+          ]
+        },
+        {
+          "titulo": "RHS — How to grow apricots",
+          "url": "https://www.rhs.org.uk/fruit/apricots/grow-your-own",
+          "seccao": "Pruning and Training",
+          "consultado": "2026-12-22",
+          "sustenta": [
+            "texto"
+          ]
+        }
+      ],
+      "depois": [
+        {
+          "titulo": "RHS — How to grow apricots",
+          "url": "https://www.rhs.org.uk/fruit/apricots/grow-your-own",
+          "seccao": "Pruning and Training",
+          "consultado": "2026-12-22",
+          "sustenta": [
+            "tecnica",
+            "texto"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "damasqueiro",
+      "campo": "revisao.toxicidade.fontes",
+      "antes": [
+        {
+          "titulo": "RHS — Damasqueiro",
+          "url": "https://www.rhs.org.uk/plants/13949/prunus-armeniaca/details",
+          "seccao": "Potentially harmful — seed kernels",
+          "consultado": "2026-12-18",
+          "sustenta": [
+            "texto"
+          ]
+        },
+        {
+          "titulo": "Cyanide Poisoning in Animals — Merck Veterinary Manual",
+          "url": "https://www.merckvetmanual.com/toxicology/cyanide-poisoning/cyanide-poisoning-in-animals",
+          "seccao": "Plants in Etiology of Cyanide Poisoning; Prunus spp.; wilting, freezing, crushing",
+          "consultado": "2026-12-23",
+          "sustenta": [
+            "texto"
+          ]
+        },
+        {
+          "titulo": "Cyanide Poisoning in Animals — Merck Veterinary Manual",
+          "url": "https://www.merckvetmanual.com/toxicology/cyanide-poisoning/cyanide-poisoning-in-animals",
+          "seccao": "Plants in Etiology of Cyanide Poisoning — table; Plant cyanogenesis in response to environmental stressors",
+          "consultado": "2026-12-23",
+          "sustenta": [
+            "texto"
+          ]
+        }
+      ],
+      "depois": [
+        {
+          "titulo": "RHS — Damasqueiro",
+          "url": "https://www.rhs.org.uk/plants/13949/prunus-armeniaca/details",
+          "seccao": "Potentially harmful — seed kernels",
+          "consultado": "2026-12-18",
+          "sustenta": [
+            "texto"
+          ]
+        },
+        {
+          "titulo": "Cyanide Poisoning in Animals — Merck Veterinary Manual",
+          "url": "https://www.merckvetmanual.com/toxicology/cyanide-poisoning/cyanide-poisoning-in-animals",
+          "seccao": "Plants in Etiology of Cyanide Poisoning; Prunus spp.; wilting, freezing, crushing | Plants in Etiology of Cyanide Poisoning — table; Plant cyanogenesis in response to environmental stressors",
+          "consultado": "2026-12-23",
+          "sustenta": [
+            "texto"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "damasqueiro",
+      "campo": "revisao.toxicidade.nota",
+      "antes": "Confirmação ao nível de género Prunus spp.. Reposto motivo cianeto; mantida diferença polpa/caroço e animais. Limites: não se determinou uma dose segura nem se extrapolou a outras espécies.",
+      "depois": "Ficha: Prunus armeniaca. A fonte sustenta o risco ao nível do género Prunus, não necessariamente em todas as variedades. Não se determinou uma dose segura."
+    },
+    {
+      "id": "damasqueiro",
+      "campo": "toxicidade",
+      "antes": [
+        "Não coma o interior do caroço do damasco: pode libertar cianeto; a polpa madura é comestível. Afaste ramos cortados e folhas murchas de cabras, ovelhas, bovinos e cavalos.",
+        "Reposto motivo cianeto; mantida diferença polpa/caroço e animais.",
+        "merck"
+      ],
+      "depois": "Não coma o interior do caroço do damasco: pode libertar cianeto; a polpa madura é comestível. Afaste ramos cortados e folhas murchas de cabras, ovelhas, bovinos e cavalos."
+    },
+    {
+      "id": "forsitia",
+      "campo": "revisao.poda.fontes",
+      "antes": [
+        {
+          "titulo": "RHS — How to grow forsythia — pruning",
+          "url": "https://www.rhs.org.uk/plants/forsythia/growing-guide",
+          "seccao": "How to grow forsythia — pruning",
+          "consultado": "2026-12-22",
+          "sustenta": [
+            "tecnica",
+            "texto"
+          ]
+        },
+        {
+          "titulo": "RHS — How to grow forsythia",
+          "url": "https://www.rhs.org.uk/plants/forsythia/growing-guide",
+          "seccao": "Pruning",
+          "consultado": "2026-12-22",
+          "sustenta": [
+            "texto"
+          ]
+        }
+      ],
+      "depois": [
+        {
+          "titulo": "RHS — How to grow forsythia — pruning | RHS — How to grow forsythia",
+          "url": "https://www.rhs.org.uk/plants/forsythia/growing-guide",
+          "seccao": "How to grow forsythia — pruning | Pruning",
+          "consultado": "2026-12-22",
+          "sustenta": [
+            "tecnica",
+            "texto"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "goji",
+      "campo": "revisao.colheita.fontes",
+      "antes": [
+        {
+          "titulo": "RHS — Goji berries",
+          "url": "https://www.rhs.org.uk/fruit/goji-berries/grow-your-own",
+          "seccao": "Harvesting; Propagation",
+          "consultado": "2026-12-10",
+          "sustenta": [
+            "tecnica"
+          ]
+        },
+        {
+          "titulo": "Utah State University Extension — Goji in the garden",
+          "url": "https://extension.usu.edu/yardandgarden/research/goji-in-the-garden",
+          "seccao": "Pruning; How to Harvest and Use Goji Berries",
+          "consultado": "2026-12-10",
+          "sustenta": [
+            "tecnica"
+          ]
+        },
+        {
+          "titulo": "RHS — Goji berries",
+          "url": "https://www.rhs.org.uk/fruit/goji-berries/grow-your-own",
+          "seccao": "Harvesting",
+          "consultado": "2026-12-22",
+          "sustenta": [
+            "texto"
+          ]
+        }
+      ],
+      "depois": [
+        {
+          "titulo": "RHS — Goji berries",
+          "url": "https://www.rhs.org.uk/fruit/goji-berries/grow-your-own",
+          "seccao": "Harvesting; Propagation | Harvesting",
+          "consultado": "2026-12-22",
+          "sustenta": [
+            "tecnica",
+            "texto"
+          ]
+        },
+        {
+          "titulo": "Utah State University Extension — Goji in the garden",
+          "url": "https://extension.usu.edu/yardandgarden/research/goji-in-the-garden",
+          "seccao": "Pruning; How to Harvest and Use Goji Berries",
+          "consultado": "2026-12-10",
+          "sustenta": [
+            "tecnica"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "hortensia",
+      "campo": "revisao.toxicidade.fontes",
+      "antes": [
+        {
+          "titulo": "www.rhs.org.uk — Hydrangea macrophylla",
+          "url": "https://www.rhs.org.uk/plants/40792/hydrangea-macrophylla-h/details",
+          "seccao": "Toxicidade e precauções",
+          "consultado": "2026-12-17",
+          "sustenta": [
+            "texto"
+          ]
+        },
+        {
+          "titulo": "Cyanide Poisoning in Animals — Merck Veterinary Manual",
+          "url": "https://www.merckvetmanual.com/toxicology/cyanide-poisoning/cyanide-poisoning-in-animals",
+          "seccao": "Plants in Etiology of Cyanide Poisoning; Prunus spp.; wilting, freezing, crushing",
+          "consultado": "2026-12-23",
+          "sustenta": [
+            "texto"
+          ]
+        },
+        {
+          "titulo": "Hydrangea macrophylla — RHS",
+          "url": "https://www.rhs.org.uk/plants/40792/hydrangea-macrophylla-h/details",
+          "seccao": "Toxicity / Potentially harmful",
+          "consultado": "2026-12-23",
+          "sustenta": [
+            "texto"
+          ]
+        }
+      ],
+      "depois": [
+        {
+          "titulo": "www.rhs.org.uk — Hydrangea macrophylla | Hydrangea macrophylla — RHS",
+          "url": "https://www.rhs.org.uk/plants/40792/hydrangea-macrophylla-h/details",
+          "seccao": "Toxicidade e precauções | Toxicity / Potentially harmful",
+          "consultado": "2026-12-23",
+          "sustenta": [
+            "texto"
+          ]
+        },
+        {
+          "titulo": "Cyanide Poisoning in Animals — Merck Veterinary Manual",
+          "url": "https://www.merckvetmanual.com/toxicology/cyanide-poisoning/cyanide-poisoning-in-animals",
+          "seccao": "Plants in Etiology of Cyanide Poisoning; Prunus spp.; wilting, freezing, crushing",
+          "consultado": "2026-12-23",
+          "sustenta": [
+            "texto"
+          ]
+        },
+        {
+          "titulo": "Hydrangea — ASPCA Animal Poison Control",
+          "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/hydrangea",
+          "seccao": "Toxicity: Toxic to Dogs, Cats and Horses; Scientific Name: Hydrangea arborescens",
+          "consultado": "2026-12-23",
+          "sustenta": [
+            "texto"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "hortensia",
+      "campo": "revisao.toxicidade.nota",
+      "antes": "Confirmação ao nível de género Hydrangea spp.. Repostos cães, gatos, alergia cutânea e proteção dos restos; fonte veterinária ao nível do género/específica de outra hortênsia. Limites: não se determinou uma dose segura nem se extrapolou a outras espécies.",
+      "depois": "Ficha: Hydrangea macrophylla. RHS para esta espécie; a ASPCA documenta cães, gatos e cavalos em Hydrangea arborescens, não especificamente nesta espécie. Não se determinou uma dose segura."
+    },
+    {
+      "id": "hortensia",
+      "campo": "toxicidade",
+      "antes": [
+        "Não ingira folhas nem flores: são tóxicas para cães, gatos e cavalos. A planta pode causar alergia na pele; use luvas. Afaste os restos de poda de animais.",
+        "Repostos cães, gatos, alergia cutânea e proteção dos restos; fonte veterinária ao nível do género/específica de outra hortênsia.",
+        "hydmac"
+      ],
+      "depois": "Não ingira folhas nem flores: são tóxicas para cães, gatos e cavalos. A planta pode causar alergia na pele; use luvas. Afaste os restos de poda de animais."
+    },
+    {
+      "id": "hortensia_carvalho",
+      "campo": "revisao.toxicidade.fontes",
+      "antes": [
+        {
+          "titulo": "www.rhs.org.uk — Hydrangea quercifolia",
+          "url": "https://www.rhs.org.uk/plants/8949/hydrangea-quercifolia/details/",
+          "seccao": "Toxicidade e precauções",
+          "consultado": "2026-12-17",
+          "sustenta": [
+            "texto"
+          ]
+        },
+        {
+          "titulo": "Cyanide Poisoning in Animals — Merck Veterinary Manual",
+          "url": "https://www.merckvetmanual.com/toxicology/cyanide-poisoning/cyanide-poisoning-in-animals",
+          "seccao": "Plants in Etiology of Cyanide Poisoning; Prunus spp.; wilting, freezing, crushing",
+          "consultado": "2026-12-23",
+          "sustenta": [
+            "texto"
+          ]
+        },
+        {
+          "titulo": "Hydrangea quercifolia — NC State Extension Plant Toolbox",
+          "url": "https://plants.ces.ncsu.edu/plants/hydrangea-quercifolia/",
+          "seccao": "Poison / Problem for Cats, Dogs and Horses",
+          "consultado": "2026-12-23",
+          "sustenta": [
+            "texto"
+          ]
+        }
+      ],
+      "depois": [
+        {
+          "titulo": "www.rhs.org.uk — Hydrangea quercifolia",
+          "url": "https://www.rhs.org.uk/plants/8949/hydrangea-quercifolia/details/",
+          "seccao": "Toxicidade e precauções",
+          "consultado": "2026-12-17",
+          "sustenta": [
+            "texto"
+          ]
+        },
+        {
+          "titulo": "Cyanide Poisoning in Animals — Merck Veterinary Manual",
+          "url": "https://www.merckvetmanual.com/toxicology/cyanide-poisoning/cyanide-poisoning-in-animals",
+          "seccao": "Plants in Etiology of Cyanide Poisoning; Prunus spp.; wilting, freezing, crushing",
+          "consultado": "2026-12-23",
+          "sustenta": [
+            "texto"
+          ]
+        },
+        {
+          "titulo": "Hydrangea quercifolia — NC State Extension Plant Toolbox",
+          "url": "https://plants.ces.ncsu.edu/plants/hydrangea-quercifolia/",
+          "seccao": "Poison / Problem for Cats, Dogs and Horses",
+          "consultado": "2026-12-23",
+          "sustenta": [
+            "texto"
+          ]
+        },
+        {
+          "titulo": "Hydrangea — ASPCA Animal Poison Control (outra espécie do mesmo género)",
+          "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/hydrangea",
+          "seccao": "Scientific Name: Hydrangea arborescens; Toxic to Dogs, Cats and Horses",
+          "consultado": "2026-12-23",
+          "sustenta": [
+            "texto"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "hortensia_carvalho",
+      "campo": "revisao.toxicidade.nota",
+      "antes": "Confirmação ao nível da espécie Hydrangea quercifolia. Repostos cães, gatos e risco cutâneo pré-existente; NC State confirma risco por ingestão para a espécie. Limites: não se determinou uma dose segura nem se extrapolou a outras espécies.",
+      "depois": "Ficha: Hydrangea quercifolia. NC State identifica cães e gatos na espécie; a referência ASPCA para cavalos é de Hydrangea arborescens. Não se determinou uma dose segura."
+    },
+    {
+      "id": "hortensia_carvalho",
+      "campo": "toxicidade",
+      "antes": [
+        "Não ingira folhas nem flores: são tóxicas para cães, gatos e cavalos. A planta pode causar alergia na pele; use luvas. Afaste os restos de poda de animais.",
+        "Repostos cães, gatos e risco cutâneo pré-existente; NC State confirma risco por ingestão para a espécie.",
+        "hydqu"
+      ],
+      "depois": "Não ingira folhas nem flores: são tóxicas para cães, gatos e cavalos. A planta pode causar alergia na pele; use luvas. Afaste os restos de poda de animais."
+    },
+    {
+      "id": "jasmim",
+      "campo": "revisao.poda.fontes",
+      "antes": [
+        {
+          "titulo": "RHS — How to grow jasmine — pruning",
+          "url": "https://www.rhs.org.uk/plants/jasmine/growing-guide",
+          "seccao": "How to grow jasmine — pruning",
+          "consultado": "2026-12-22",
+          "sustenta": [
+            "tecnica",
+            "texto"
+          ]
+        },
+        {
+          "titulo": "RHS — How to grow jasmine",
+          "url": "https://www.rhs.org.uk/plants/jasmine/growing-guide",
+          "seccao": "Pruning and Training",
+          "consultado": "2026-12-22",
+          "sustenta": [
+            "texto"
+          ]
+        }
+      ],
+      "depois": [
+        {
+          "titulo": "RHS — How to grow jasmine — pruning | RHS — How to grow jasmine",
+          "url": "https://www.rhs.org.uk/plants/jasmine/growing-guide",
+          "seccao": "How to grow jasmine — pruning | Pruning and Training",
+          "consultado": "2026-12-22",
+          "sustenta": [
+            "tecnica",
+            "texto"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "loendro",
+      "campo": "revisao.toxicidade.nota",
+      "antes": "Confirmação ao nível de género Nerium spp.. Reposto por ingestão; preservados luvas, não queime, animais e material seco. Limites: não se determinou uma dose segura nem se extrapolou a outras espécies.",
+      "depois": "Ficha: Nerium oleander. A fonte sustenta o risco ao nível do género Nerium, não necessariamente em todas as variedades. Não se determinou uma dose segura."
+    },
+    {
+      "id": "loendro",
+      "campo": "toxicidade",
+      "antes": [
+        "Toda a planta é muito tóxica por ingestão, mesmo seca. Use luvas, não queime os ramos e não deixe folhas ou restos de poda ao alcance dos animais.",
+        "Reposto por ingestão; preservados luvas, não queime, animais e material seco.",
+        null
+      ],
+      "depois": "Toda a planta é muito tóxica por ingestão, mesmo seca. Use luvas, não queime os ramos e não deixe folhas ou restos de poda ao alcance dos animais."
+    },
+    {
+      "id": "louro_cerejo",
+      "campo": "revisao.toxicidade.fontes",
+      "antes": [
+        {
+          "titulo": "plants.ces.ncsu.edu — plants/prunus-laurocerasus",
+          "url": "https://plants.ces.ncsu.edu/plants/prunus-laurocerasus/",
+          "seccao": "Toxicidade",
+          "consultado": "2026-12-17",
+          "sustenta": [
+            "texto"
+          ]
+        },
+        {
+          "titulo": "Cyanide Poisoning in Animals — Merck Veterinary Manual",
+          "url": "https://www.merckvetmanual.com/toxicology/cyanide-poisoning/cyanide-poisoning-in-animals",
+          "seccao": "Plants in Etiology of Cyanide Poisoning; Prunus spp.; wilting, freezing, crushing",
+          "consultado": "2026-12-23",
+          "sustenta": [
+            "texto"
+          ]
+        },
+        {
+          "titulo": "Cyanide Poisoning in Animals — Merck Veterinary Manual",
+          "url": "https://www.merckvetmanual.com/toxicology/cyanide-poisoning/cyanide-poisoning-in-animals",
+          "seccao": "Plants in Etiology of Cyanide Poisoning — table; Plant cyanogenesis in response to environmental stressors",
+          "consultado": "2026-12-23",
+          "sustenta": [
+            "texto"
+          ]
+        }
+      ],
+      "depois": [
+        {
+          "titulo": "plants.ces.ncsu.edu — plants/prunus-laurocerasus",
+          "url": "https://plants.ces.ncsu.edu/plants/prunus-laurocerasus/",
+          "seccao": "Toxicidade",
+          "consultado": "2026-12-17",
+          "sustenta": [
+            "texto"
+          ]
+        },
+        {
+          "titulo": "Cyanide Poisoning in Animals — Merck Veterinary Manual",
+          "url": "https://www.merckvetmanual.com/toxicology/cyanide-poisoning/cyanide-poisoning-in-animals",
+          "seccao": "Plants in Etiology of Cyanide Poisoning; Prunus spp.; wilting, freezing, crushing | Plants in Etiology of Cyanide Poisoning — table; Plant cyanogenesis in response to environmental stressors",
+          "consultado": "2026-12-23",
+          "sustenta": [
+            "texto"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "louro_cerejo",
+      "campo": "revisao.toxicidade.nota",
+      "antes": "Confirmação ao nível de género Prunus spp.. Reposto cianeto; mantida proibição culinária e restos de poda. Limites: não se determinou uma dose segura nem se extrapolou a outras espécies.",
+      "depois": "Ficha: Prunus laurocerasus. A fonte sustenta o risco ao nível do género Prunus, não necessariamente em todas as variedades. Não se determinou uma dose segura."
+    },
+    {
+      "id": "louro_cerejo",
+      "campo": "toxicidade",
+      "antes": [
+        "Não coma folhas nem sementes nem as use na cozinha: podem libertar cianeto. Afaste ramos cortados e folhas murchas de cabras, ovelhas, bovinos e cavalos.",
+        "Reposto cianeto; mantida proibição culinária e restos de poda.",
+        "merck"
+      ],
+      "depois": "Não coma folhas nem sementes nem as use na cozinha: podem libertar cianeto. Afaste ramos cortados e folhas murchas de cabras, ovelhas, bovinos e cavalos."
+    },
+    {
+      "id": "macieira",
+      "campo": "revisao.colheita.fontes",
+      "antes": [
+        {
+          "titulo": "RHS — Fruit: harvesting",
+          "url": "https://www.rhs.org.uk/fruit/fruit-trees/harvesting",
+          "seccao": "Ripeness and harvesting",
+          "consultado": "2026-12-18",
+          "sustenta": [
+            "tecnica"
+          ]
+        },
+        {
+          "titulo": "RHS — Fruit: harvesting",
+          "url": "https://www.rhs.org.uk/fruit/fruit-trees/harvesting",
+          "seccao": "How to do it / Ripeness",
+          "consultado": "2026-12-22",
+          "sustenta": [
+            "texto"
+          ]
+        },
+        {
+          "titulo": "RHS — How to Grow Apples",
+          "url": "https://www.rhs.org.uk/fruit/apples/grow-your-own",
+          "seccao": "Harvesting",
+          "consultado": "2026-12-22",
+          "sustenta": [
+            "texto"
+          ]
+        }
+      ],
+      "depois": [
+        {
+          "titulo": "RHS — Fruit: harvesting",
+          "url": "https://www.rhs.org.uk/fruit/fruit-trees/harvesting",
+          "seccao": "Ripeness and harvesting | How to do it / Ripeness",
+          "consultado": "2026-12-22",
+          "sustenta": [
+            "tecnica",
+            "texto"
+          ]
+        },
+        {
+          "titulo": "RHS — How to Grow Apples",
+          "url": "https://www.rhs.org.uk/fruit/apples/grow-your-own",
+          "seccao": "Harvesting",
+          "consultado": "2026-12-22",
+          "sustenta": [
+            "texto"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "magnolia_grandiflora",
+      "campo": "revisao.poda.fontes",
+      "antes": [
+        {
+          "titulo": "RHS — How to grow magnolias",
+          "url": "https://www.rhs.org.uk/plants/magnolia/growing-guide",
+          "seccao": "Evergreen magnolias: poda ligeira; livres na primavera; conduzidas em parede no verão",
+          "consultado": "2026-12-22",
+          "sustenta": [
+            "texto",
+            "tecnica"
+          ]
+        },
+        {
+          "titulo": "RHS — How to grow magnolias",
+          "url": "https://www.rhs.org.uk/plants/magnolia/growing-guide",
+          "seccao": "Pruning and Training",
+          "consultado": "2026-12-22",
+          "sustenta": [
+            "texto"
+          ]
+        },
+        {
+          "titulo": "RHS — How to grow magnolias",
+          "url": "https://www.rhs.org.uk/plants/magnolia/growing-guide",
+          "seccao": "Pruning and Training — Evergreen magnolias",
+          "consultado": "2026-12-22",
+          "sustenta": [
+            "texto",
+            "meses"
+          ]
+        }
+      ],
+      "depois": [
+        {
+          "titulo": "RHS — How to grow magnolias",
+          "url": "https://www.rhs.org.uk/plants/magnolia/growing-guide",
+          "seccao": "Evergreen magnolias: poda ligeira; livres na primavera; conduzidas em parede no verão | Pruning and Training | Pruning and Training — Evergreen magnolias",
+          "consultado": "2026-12-22",
+          "sustenta": [
+            "texto",
+            "tecnica",
+            "meses"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "magnolia_stellata",
+      "campo": "revisao.poda.fontes",
+      "antes": [
+        {
+          "titulo": "RHS — Shrubs and trees: light pruning",
+          "url": "https://www.rhs.org.uk/plants/types/trees/trees-shrubs-light-pruning",
+          "seccao": "Grupo 1: magnólias caducas; poda leve e risco de sangramento",
+          "consultado": "2026-12-22",
+          "sustenta": [
+            "texto",
+            "tecnica"
+          ]
+        },
+        {
+          "titulo": "RHS — Shrubs and trees: light pruning",
+          "url": "https://www.rhs.org.uk/plants/types/trees/trees-shrubs-light-pruning",
+          "seccao": "When to lightly prune",
+          "consultado": "2026-12-22",
+          "sustenta": [
+            "texto"
+          ]
+        }
+      ],
+      "depois": [
+        {
+          "titulo": "RHS — Shrubs and trees: light pruning",
+          "url": "https://www.rhs.org.uk/plants/types/trees/trees-shrubs-light-pruning",
+          "seccao": "Grupo 1: magnólias caducas; poda leve e risco de sangramento | When to lightly prune",
+          "consultado": "2026-12-22",
+          "sustenta": [
+            "texto",
+            "tecnica"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "manjericao",
+      "campo": "revisao.poda.fontes",
+      "antes": [
+        {
+          "titulo": "RHS — How to grow basil — care",
+          "url": "https://www.rhs.org.uk/herbs/basil/grow-your-own",
+          "seccao": "How to grow basil — care",
+          "consultado": "2026-12-22",
+          "sustenta": [
+            "tecnica",
+            "texto"
+          ]
+        },
+        {
+          "titulo": "RHS — How to grow basil",
+          "url": "https://www.rhs.org.uk/herbs/basil/grow-your-own",
+          "seccao": "Harvesting; Pinching out",
+          "consultado": "2026-12-22",
+          "sustenta": [
+            "texto"
+          ]
+        }
+      ],
+      "depois": [
+        {
+          "titulo": "RHS — How to grow basil — care | RHS — How to grow basil",
+          "url": "https://www.rhs.org.uk/herbs/basil/grow-your-own",
+          "seccao": "How to grow basil — care | Harvesting; Pinching out",
+          "consultado": "2026-12-22",
+          "sustenta": [
+            "tecnica",
+            "texto"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "marmeleiro_japao",
+      "campo": "revisao.colheita.fontes",
+      "antes": [
+        {
+          "titulo": "NC State Extension — Chaenomeles speciosa",
+          "url": "https://plants.ces.ncsu.edu/plants/chaenomeles-speciosa/",
+          "seccao": "Description e Fruit",
+          "consultado": "2026-12-10",
+          "sustenta": [
+            "texto"
+          ]
+        },
+        {
+          "titulo": "RHS — Chaenomeles japonica",
+          "url": "https://www.rhs.org.uk/plants/3461/chaenomeles-japonica/details",
+          "seccao": "Descrição e Potentially harmful",
+          "consultado": "2026-12-10",
+          "sustenta": [
+            "texto"
+          ]
+        },
+        {
+          "titulo": "RHS — Chaenomeles japonica",
+          "url": "https://www.rhs.org.uk/plants/3461/chaenomeles-japonica/details",
+          "seccao": "Botanical details / Potentially harmful",
+          "consultado": "2026-12-22",
+          "sustenta": [
+            "texto"
+          ]
+        }
+      ],
+      "depois": [
+        {
+          "titulo": "NC State Extension — Chaenomeles speciosa",
+          "url": "https://plants.ces.ncsu.edu/plants/chaenomeles-speciosa/",
+          "seccao": "Description e Fruit",
+          "consultado": "2026-12-10",
+          "sustenta": [
+            "texto"
+          ]
+        },
+        {
+          "titulo": "RHS — Chaenomeles japonica",
+          "url": "https://www.rhs.org.uk/plants/3461/chaenomeles-japonica/details",
+          "seccao": "Descrição e Potentially harmful | Botanical details / Potentially harmful",
+          "consultado": "2026-12-22",
+          "sustenta": [
+            "texto"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "marmeleiro_japao",
+      "campo": "revisao.toxicidade.nota",
+      "antes": "Confirmação ao nível de género Chaenomeles spp.. Reposto Chaenomeles spp. na tabela de cianeto, sem retirar identificação, cozedura, sementes ou espinhos. Limites: não se determinou uma dose segura nem se extrapolou a outras espécies.",
+      "depois": "Ficha: Chaenomeles spp.. A fonte sustenta o risco ao nível do género Chaenomeles, não necessariamente em todas as variedades. Não se determinou uma dose segura."
+    },
+    {
+      "id": "marmeleiro_japao",
+      "campo": "toxicidade",
+      "antes": [
+        "Use frutos maduros de planta identificada, cozinhados; crus são duros, ácidos e adstringentes. Retire as sementes: podem libertar cianeto. Use luvas nos ramos com espinhos e afaste os restos do gado.",
+        "Reposto Chaenomeles spp. na tabela de cianeto, sem retirar identificação, cozedura, sementes ou espinhos.",
+        "merck"
+      ],
+      "depois": "Use frutos maduros de planta identificada, cozinhados; crus são duros, ácidos e adstringentes. Retire as sementes: podem libertar cianeto. Use luvas nos ramos com espinhos e afaste os restos do gado."
+    },
+    {
+      "id": "morangueiro",
+      "campo": "revisao.poda.fontes",
+      "antes": [
+        {
+          "titulo": "RHS — How to grow strawberries",
+          "url": "https://www.rhs.org.uk/fruit/strawberries/grow-your-own",
+          "seccao": "After harvest: leaf removal for summer-fruiting cultivars; not perpetual ones",
+          "consultado": "2026-12-22",
+          "sustenta": [
+            "tecnica",
+            "texto"
+          ]
+        },
+        {
+          "titulo": "RHS — How to grow strawberries",
+          "url": "https://www.rhs.org.uk/fruit/strawberries/grow-your-own",
+          "seccao": "After harvesting",
+          "consultado": "2026-12-22",
+          "sustenta": [
+            "texto"
+          ]
+        }
+      ],
+      "depois": [
+        {
+          "titulo": "RHS — How to grow strawberries",
+          "url": "https://www.rhs.org.uk/fruit/strawberries/grow-your-own",
+          "seccao": "After harvest: leaf removal for summer-fruiting cultivars; not perpetual ones | After harvesting",
+          "consultado": "2026-12-22",
+          "sustenta": [
+            "tecnica",
+            "texto"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "nabo",
+      "campo": "revisao.toxicidade.nota",
+      "antes": "Confirmação ao nível de género Brassica spp.. Especificado risco de anemia por consumo excessivo e prolongado; bovinos e ovelhas sustentados por estudos de Brassica e orientação veterinária. Limites: não se determinou uma dose segura nem se extrapolou a outras espécies.",
+      "depois": "Ficha: Brassica rapa. A fonte sustenta o risco ao nível do género Brassica, não necessariamente em todas as variedades. Não se determinou uma dose segura."
+    },
+    {
+      "id": "nectarina",
+      "campo": "revisao.toxicidade.fontes",
+      "antes": [
+        {
+          "titulo": "Poison Control — Are peach pits poisonous?",
+          "url": "https://www.poison.org/articles/are-peach-pits-poisonous-224",
+          "seccao": "Prevention tips; What is in a peach pit? — sementes de pêssegos, cerejas, ameixas e alperces",
+          "consultado": "2026-12-18",
+          "sustenta": [
+            "texto"
+          ]
+        },
+        {
+          "titulo": "Cyanide Poisoning in Animals — Merck Veterinary Manual",
+          "url": "https://www.merckvetmanual.com/toxicology/cyanide-poisoning/cyanide-poisoning-in-animals",
+          "seccao": "Plants in Etiology of Cyanide Poisoning; Prunus spp.; wilting, freezing, crushing",
+          "consultado": "2026-12-23",
+          "sustenta": [
+            "texto"
+          ]
+        },
+        {
+          "titulo": "Cyanide Poisoning in Animals — Merck Veterinary Manual",
+          "url": "https://www.merckvetmanual.com/toxicology/cyanide-poisoning/cyanide-poisoning-in-animals",
+          "seccao": "Plants in Etiology of Cyanide Poisoning — table; Plant cyanogenesis in response to environmental stressors",
+          "consultado": "2026-12-23",
+          "sustenta": [
+            "texto"
+          ]
+        }
+      ],
+      "depois": [
+        {
+          "titulo": "Poison Control — Are peach pits poisonous?",
+          "url": "https://www.poison.org/articles/are-peach-pits-poisonous-224",
+          "seccao": "Prevention tips; What is in a peach pit? — sementes de pêssegos, cerejas, ameixas e alperces",
+          "consultado": "2026-12-18",
+          "sustenta": [
+            "texto"
+          ]
+        },
+        {
+          "titulo": "Cyanide Poisoning in Animals — Merck Veterinary Manual",
+          "url": "https://www.merckvetmanual.com/toxicology/cyanide-poisoning/cyanide-poisoning-in-animals",
+          "seccao": "Plants in Etiology of Cyanide Poisoning; Prunus spp.; wilting, freezing, crushing | Plants in Etiology of Cyanide Poisoning — table; Plant cyanogenesis in response to environmental stressors",
+          "consultado": "2026-12-23",
+          "sustenta": [
+            "texto"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "nectarina",
+      "campo": "revisao.toxicidade.nota",
+      "antes": "Confirmação ao nível de género Prunus spp.. Reposto cianeto; mantida remoção antes de triturar. Limites: não se determinou uma dose segura nem se extrapolou a outras espécies.",
+      "depois": "Ficha: Prunus persica var. nucipersica. A fonte sustenta o risco ao nível do género Prunus, não necessariamente em todas as variedades. Não se determinou uma dose segura."
+    },
+    {
+      "id": "nectarina",
+      "campo": "toxicidade",
+      "antes": [
+        "Não coma o interior do caroço: pode libertar cianeto. Retire o caroço antes de triturar o fruto. Afaste ramos cortados e folhas murchas de cabras, ovelhas, bovinos e cavalos.",
+        "Reposto cianeto; mantida remoção antes de triturar.",
+        "merck"
+      ],
+      "depois": "Não coma o interior do caroço: pode libertar cianeto. Retire o caroço antes de triturar o fruto. Afaste ramos cortados e folhas murchas de cabras, ovelhas, bovinos e cavalos."
+    },
+    {
+      "id": "pereira",
+      "campo": "revisao.colheita.fontes",
+      "antes": [
+        {
+          "titulo": "RHS — Fruit: harvesting",
+          "url": "https://www.rhs.org.uk/fruit/fruit-trees/harvesting",
+          "seccao": "Ripeness and harvesting",
+          "consultado": "2026-12-18",
+          "sustenta": [
+            "tecnica"
+          ]
+        },
+        {
+          "titulo": "RHS — Fruit: harvesting",
+          "url": "https://www.rhs.org.uk/fruit/fruit-trees/harvesting",
+          "seccao": "How to do it / Ripeness",
+          "consultado": "2026-12-22",
+          "sustenta": [
+            "texto"
+          ]
+        },
+        {
+          "titulo": "Oregon State University Extension — Growing tree fruits and nuts at home",
+          "url": "https://extension.oregonstate.edu/catalog/pub/ec-819-growing-tree-fruits-nuts-home",
+          "seccao": "Harvesting and storage",
+          "consultado": "2026-12-22",
+          "sustenta": [
+            "texto"
+          ]
+        }
+      ],
+      "depois": [
+        {
+          "titulo": "RHS — Fruit: harvesting",
+          "url": "https://www.rhs.org.uk/fruit/fruit-trees/harvesting",
+          "seccao": "Ripeness and harvesting | How to do it / Ripeness",
+          "consultado": "2026-12-22",
+          "sustenta": [
+            "tecnica",
+            "texto"
+          ]
+        },
+        {
+          "titulo": "Oregon State University Extension — Growing tree fruits and nuts at home",
+          "url": "https://extension.oregonstate.edu/catalog/pub/ec-819-growing-tree-fruits-nuts-home",
+          "seccao": "Harvesting and storage",
+          "consultado": "2026-12-22",
+          "sustenta": [
+            "texto"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "pessegueiro",
+      "campo": "revisao.colheita.fontes",
+      "antes": [
+        {
+          "titulo": "RHS — Fruit: harvesting",
+          "url": "https://www.rhs.org.uk/fruit/fruit-trees/harvesting",
+          "seccao": "Ripeness and harvesting",
+          "consultado": "2026-12-18",
+          "sustenta": [
+            "tecnica"
+          ]
+        },
+        {
+          "titulo": "Oregon State University Extension — Growing tree fruits and nuts at home",
+          "url": "https://extension.oregonstate.edu/catalog/pub/ec-819-growing-tree-fruits-nuts-home",
+          "seccao": "Harvesting and storage",
+          "consultado": "2026-12-22",
+          "sustenta": [
+            "texto"
+          ]
+        },
+        {
+          "titulo": "RHS — Fruit: harvesting",
+          "url": "https://www.rhs.org.uk/fruit/fruit-trees/harvesting",
+          "seccao": "How to do it / Ripeness",
+          "consultado": "2026-12-22",
+          "sustenta": [
+            "texto"
+          ]
+        }
+      ],
+      "depois": [
+        {
+          "titulo": "RHS — Fruit: harvesting",
+          "url": "https://www.rhs.org.uk/fruit/fruit-trees/harvesting",
+          "seccao": "Ripeness and harvesting | How to do it / Ripeness",
+          "consultado": "2026-12-22",
+          "sustenta": [
+            "tecnica",
+            "texto"
+          ]
+        },
+        {
+          "titulo": "Oregon State University Extension — Growing tree fruits and nuts at home",
+          "url": "https://extension.oregonstate.edu/catalog/pub/ec-819-growing-tree-fruits-nuts-home",
+          "seccao": "Harvesting and storage",
+          "consultado": "2026-12-22",
+          "sustenta": [
+            "texto"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "pessegueiro",
+      "campo": "revisao.toxicidade.fontes",
+      "antes": [
+        {
+          "titulo": "Poison Control — Are peach pits poisonous?",
+          "url": "https://www.poison.org/articles/are-peach-pits-poisonous-224",
+          "seccao": "Prevention tips; What is in a peach pit? — sementes de pêssegos, cerejas, ameixas e alperces",
+          "consultado": "2026-12-18",
+          "sustenta": [
+            "texto"
+          ]
+        },
+        {
+          "titulo": "Cyanide Poisoning in Animals — Merck Veterinary Manual",
+          "url": "https://www.merckvetmanual.com/toxicology/cyanide-poisoning/cyanide-poisoning-in-animals",
+          "seccao": "Plants in Etiology of Cyanide Poisoning; Prunus spp.; wilting, freezing, crushing",
+          "consultado": "2026-12-23",
+          "sustenta": [
+            "texto"
+          ]
+        },
+        {
+          "titulo": "Cyanide Poisoning in Animals — Merck Veterinary Manual",
+          "url": "https://www.merckvetmanual.com/toxicology/cyanide-poisoning/cyanide-poisoning-in-animals",
+          "seccao": "Plants in Etiology of Cyanide Poisoning — table; Plant cyanogenesis in response to environmental stressors",
+          "consultado": "2026-12-23",
+          "sustenta": [
+            "texto"
+          ]
+        }
+      ],
+      "depois": [
+        {
+          "titulo": "Poison Control — Are peach pits poisonous?",
+          "url": "https://www.poison.org/articles/are-peach-pits-poisonous-224",
+          "seccao": "Prevention tips; What is in a peach pit? — sementes de pêssegos, cerejas, ameixas e alperces",
+          "consultado": "2026-12-18",
+          "sustenta": [
+            "texto"
+          ]
+        },
+        {
+          "titulo": "Cyanide Poisoning in Animals — Merck Veterinary Manual",
+          "url": "https://www.merckvetmanual.com/toxicology/cyanide-poisoning/cyanide-poisoning-in-animals",
+          "seccao": "Plants in Etiology of Cyanide Poisoning; Prunus spp.; wilting, freezing, crushing | Plants in Etiology of Cyanide Poisoning — table; Plant cyanogenesis in response to environmental stressors",
+          "consultado": "2026-12-23",
+          "sustenta": [
+            "texto"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "pessegueiro",
+      "campo": "revisao.toxicidade.nota",
+      "antes": "Confirmação ao nível de género Prunus spp.. Reposto cianeto; mantida remoção antes de triturar. Limites: não se determinou uma dose segura nem se extrapolou a outras espécies.",
+      "depois": "Ficha: Prunus persica. A fonte sustenta o risco ao nível do género Prunus, não necessariamente em todas as variedades. Não se determinou uma dose segura."
+    },
+    {
+      "id": "pessegueiro",
+      "campo": "toxicidade",
+      "antes": [
+        "Não coma o interior do caroço: pode libertar cianeto. Retire o caroço antes de triturar o fruto. Afaste ramos cortados e folhas murchas de cabras, ovelhas, bovinos e cavalos.",
+        "Reposto cianeto; mantida remoção antes de triturar.",
+        "merck"
+      ],
+      "depois": "Não coma o interior do caroço: pode libertar cianeto. Retire o caroço antes de triturar o fruto. Afaste ramos cortados e folhas murchas de cabras, ovelhas, bovinos e cavalos."
+    },
+    {
+      "id": "rabanete",
+      "campo": "revisao.toxicidade.nota",
+      "antes": "Confirmação ao nível de género Raphanus spp.. Fonte anterior documentava Brassica e nabo, não Raphanus sativus. Reposto estado provisorio; não implica inocuidade. Limites: não se determinou uma dose segura nem se extrapolou a outras espécies.",
+      "depois": "Ficha: Raphanus sativus. A fonte sustenta o risco ao nível do género Raphanus, não necessariamente em todas as variedades. Não se determinou uma dose segura."
+    },
+    {
+      "id": "teixo",
+      "campo": "revisao.toxicidade.fontes",
+      "antes": [
+        {
+          "titulo": "plants.ces.ncsu.edu — plants/taxus-baccata",
+          "url": "https://plants.ces.ncsu.edu/plants/taxus-baccata/",
+          "seccao": "Toxicidade",
+          "consultado": "2026-12-17",
+          "sustenta": [
+            "texto"
+          ]
+        },
+        {
+          "titulo": "publications.mgcafe.uky.edu — files/ID2.pdf#page=42",
+          "url": "https://publications.mgcafe.uky.edu/sites/publications.ca.uky.edu/files/ID2.pdf#page=42",
+          "seccao": "Toxicidade",
+          "consultado": "2026-12-17",
+          "sustenta": [
+            "texto"
+          ]
+        },
+        {
+          "titulo": "Plants Poisonous to Animals — Merck Veterinary Manual",
+          "url": "https://www.merckvetmanual.com/special-pet-topics/poisoning/plants-poisonous-to-animals?media=full",
+          "seccao": "Poisonous plants table: Taxus, Ligustrum, Nerium, Brassica and Raphanus",
+          "consultado": "2026-12-23",
+          "sustenta": [
+            "texto"
+          ]
+        },
+        {
+          "titulo": "Cyanide Poisoning in Animals — Merck Veterinary Manual",
+          "url": "https://www.merckvetmanual.com/toxicology/cyanide-poisoning/cyanide-poisoning-in-animals",
+          "seccao": "Plants in Etiology of Cyanide Poisoning — table; Plant cyanogenesis in response to environmental stressors",
+          "consultado": "2026-12-23",
+          "sustenta": [
+            "texto"
+          ]
+        }
+      ],
+      "depois": [
+        {
+          "titulo": "plants.ces.ncsu.edu — plants/taxus-baccata",
+          "url": "https://plants.ces.ncsu.edu/plants/taxus-baccata/",
+          "seccao": "Toxicidade",
+          "consultado": "2026-12-17",
+          "sustenta": [
+            "texto"
+          ]
+        },
+        {
+          "titulo": "publications.mgcafe.uky.edu — files/ID2.pdf#page=42",
+          "url": "https://publications.mgcafe.uky.edu/sites/publications.ca.uky.edu/files/ID2.pdf#page=42",
+          "seccao": "Toxicidade",
+          "consultado": "2026-12-17",
+          "sustenta": [
+            "texto"
+          ]
+        },
+        {
+          "titulo": "Plants Poisonous to Animals — Merck Veterinary Manual",
+          "url": "https://www.merckvetmanual.com/special-pet-topics/poisoning/plants-poisonous-to-animals?media=full",
+          "seccao": "Poisonous plants table: Taxus, Ligustrum, Nerium, Brassica and Raphanus",
+          "consultado": "2026-12-23",
+          "sustenta": [
+            "texto"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "teixo",
+      "campo": "revisao.toxicidade.nota",
+      "antes": "Confirmação ao nível de género Taxus spp.. Repostos luvas e risco por ingestão; permanecem partes, animais, crianças, pastagens e frutos. Limites: não se determinou uma dose segura nem se extrapolou a outras espécies.",
+      "depois": "Ficha: Taxus baccata. A fonte sustenta o risco ao nível do género Taxus, não necessariamente em todas as variedades. Não se determinou uma dose segura."
+    },
+    {
+      "id": "teixo",
+      "campo": "toxicidade",
+      "antes": [
+        "Use luvas. Folhas, ramos e sementes são muito tóxicos por ingestão, mesmo secos. Não coma a semente dentro da polpa vermelha. Afaste a planta e os restos de crianças, animais e pastagens.",
+        "Repostos luvas e risco por ingestão; permanecem partes, animais, crianças, pastagens e frutos.",
+        "merck"
+      ],
+      "depois": "Use luvas. Folhas, ramos e sementes são muito tóxicos por ingestão, mesmo secos. Não coma a semente dentro da polpa vermelha. Afaste a planta e os restos de crianças, animais e pastagens."
+    },
+    {
+      "id": "tomate",
+      "campo": "revisao.poda.fontes",
+      "antes": [
+        {
+          "titulo": "RHS — How to grow tomatoes",
+          "url": "https://www.rhs.org.uk/vegetables/tomatoes/grow-your-own",
+          "seccao": "Remove side shoots on cordon tomatoes, but retain on bush varieties",
+          "consultado": "2026-12-22",
+          "sustenta": [
+            "tecnica",
+            "texto"
+          ]
+        },
+        {
+          "titulo": "RHS — How to grow tomatoes",
+          "url": "https://www.rhs.org.uk/vegetables/tomatoes/grow-your-own",
+          "seccao": "Cordons: removing side-shoots",
+          "consultado": "2026-12-22",
+          "sustenta": [
+            "texto"
+          ]
+        }
+      ],
+      "depois": [
+        {
+          "titulo": "RHS — How to grow tomatoes",
+          "url": "https://www.rhs.org.uk/vegetables/tomatoes/grow-your-own",
+          "seccao": "Remove side shoots on cordon tomatoes, but retain on bush varieties | Cordons: removing side-shoots",
+          "consultado": "2026-12-22",
+          "sustenta": [
+            "tecnica",
+            "texto"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "tomilho",
+      "campo": "revisao.poda.fontes",
+      "antes": [
+        {
+          "titulo": "RHS — How to grow thyme — care",
+          "url": "https://www.rhs.org.uk/herbs/thyme/grow-your-own",
+          "seccao": "How to grow thyme — care",
+          "consultado": "2026-12-22",
+          "sustenta": [
+            "tecnica",
+            "texto"
+          ]
+        },
+        {
+          "titulo": "RHS — How to grow thyme",
+          "url": "https://www.rhs.org.uk/herbs/thyme/grow-your-own",
+          "seccao": "Pruning and Training",
+          "consultado": "2026-12-22",
+          "sustenta": [
+            "texto"
+          ]
+        }
+      ],
+      "depois": [
+        {
+          "titulo": "RHS — How to grow thyme — care | RHS — How to grow thyme",
+          "url": "https://www.rhs.org.uk/herbs/thyme/grow-your-own",
+          "seccao": "How to grow thyme — care | Pruning and Training",
+          "consultado": "2026-12-22",
+          "sustenta": [
+            "tecnica",
+            "texto"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "vidoeiro",
+      "campo": "revisao.poda.fontes",
+      "antes": [
+        {
+          "titulo": "RHS — Light pruning — Betula",
+          "url": "https://www.rhs.org.uk/plants/types/trees/trees-shrubs-light-pruning",
+          "seccao": "Light pruning — Betula",
+          "consultado": "2026-12-22",
+          "sustenta": [
+            "tecnica",
+            "texto"
+          ]
+        },
+        {
+          "titulo": "RHS — Shrubs and trees: light pruning",
+          "url": "https://www.rhs.org.uk/plants/types/trees/trees-shrubs-light-pruning",
+          "seccao": "When to lightly prune",
+          "consultado": "2026-12-22",
+          "sustenta": [
+            "texto"
+          ]
+        },
+        {
+          "titulo": "RHS — Shrubs and trees: light pruning",
+          "url": "https://www.rhs.org.uk/plants/types/trees/trees-shrubs-light-pruning",
+          "seccao": "When to lightly prune — plants that bleed; Betula",
+          "consultado": "2026-12-22",
+          "sustenta": [
+            "texto",
+            "meses"
+          ]
+        }
+      ],
+      "depois": [
+        {
+          "titulo": "RHS — Light pruning — Betula | RHS — Shrubs and trees: light pruning",
+          "url": "https://www.rhs.org.uk/plants/types/trees/trees-shrubs-light-pruning",
+          "seccao": "Light pruning — Betula | When to lightly prune | When to lightly prune — plants that bleed; Betula",
+          "consultado": "2026-12-22",
+          "sustenta": [
+            "tecnica",
+            "texto",
+            "meses"
+          ]
+        }
+      ]
+    }
+  ],
+  "registos_tipo_corrigidos": [
+    "amendoeira",
+    "damasqueiro",
+    "nectarina",
+    "pessegueiro",
+    "azereiro",
+    "buxo",
+    "hortensia",
+    "hortensia_carvalho",
+    "loendro",
+    "louro_cerejo",
+    "alho",
+    "alho_frances",
+    "cebola",
+    "teixo",
+    "ameixeira_jardim",
+    "alfeneiro_japao",
+    "marmeleiro_japao"
+  ],
+  "fontes_agrupadas": [
+    {
+      "id": "ameixeira",
+      "revisao": "colheita",
+      "url": "https://www.rhs.org.uk/fruit/fruit-trees/harvesting",
+      "seccoes_unificadas": "Ripeness and harvesting | How to do it / Ripeness"
+    },
+    {
+      "id": "amendoeira",
+      "revisao": "toxicidade",
+      "url": "https://www.merckvetmanual.com/toxicology/cyanide-poisoning/cyanide-poisoning-in-animals",
+      "seccoes_unificadas": "Plants in Etiology of Cyanide Poisoning; Prunus spp.; wilting, freezing, crushing | Plants in Etiology of Cyanide Poisoning — table; Plant cyanogenesis in response to environmental stressors"
+    },
+    {
+      "id": "cerejeira",
+      "revisao": "colheita",
+      "url": "https://www.rhs.org.uk/fruit/fruit-trees/harvesting",
+      "seccoes_unificadas": "Ripeness and harvesting | How to do it / Ripeness"
+    },
+    {
+      "id": "damasqueiro",
+      "revisao": "poda",
+      "url": "https://www.rhs.org.uk/fruit/apricots/grow-your-own",
+      "seccoes_unificadas": "Pruning and Training"
+    },
+    {
+      "id": "damasqueiro",
+      "revisao": "toxicidade",
+      "url": "https://www.merckvetmanual.com/toxicology/cyanide-poisoning/cyanide-poisoning-in-animals",
+      "seccoes_unificadas": "Plants in Etiology of Cyanide Poisoning; Prunus spp.; wilting, freezing, crushing | Plants in Etiology of Cyanide Poisoning — table; Plant cyanogenesis in response to environmental stressors"
+    },
+    {
+      "id": "macieira",
+      "revisao": "colheita",
+      "url": "https://www.rhs.org.uk/fruit/fruit-trees/harvesting",
+      "seccoes_unificadas": "Ripeness and harvesting | How to do it / Ripeness"
+    },
+    {
+      "id": "nectarina",
+      "revisao": "toxicidade",
+      "url": "https://www.merckvetmanual.com/toxicology/cyanide-poisoning/cyanide-poisoning-in-animals",
+      "seccoes_unificadas": "Plants in Etiology of Cyanide Poisoning; Prunus spp.; wilting, freezing, crushing | Plants in Etiology of Cyanide Poisoning — table; Plant cyanogenesis in response to environmental stressors"
+    },
+    {
+      "id": "pereira",
+      "revisao": "colheita",
+      "url": "https://www.rhs.org.uk/fruit/fruit-trees/harvesting",
+      "seccoes_unificadas": "Ripeness and harvesting | How to do it / Ripeness"
+    },
+    {
+      "id": "pessegueiro",
+      "revisao": "colheita",
+      "url": "https://www.rhs.org.uk/fruit/fruit-trees/harvesting",
+      "seccoes_unificadas": "Ripeness and harvesting | How to do it / Ripeness"
+    },
+    {
+      "id": "pessegueiro",
+      "revisao": "toxicidade",
+      "url": "https://www.merckvetmanual.com/toxicology/cyanide-poisoning/cyanide-poisoning-in-animals",
+      "seccoes_unificadas": "Plants in Etiology of Cyanide Poisoning; Prunus spp.; wilting, freezing, crushing | Plants in Etiology of Cyanide Poisoning — table; Plant cyanogenesis in response to environmental stressors"
+    },
+    {
+      "id": "morangueiro",
+      "revisao": "poda",
+      "url": "https://www.rhs.org.uk/fruit/strawberries/grow-your-own",
+      "seccoes_unificadas": "After harvest: leaf removal for summer-fruiting cultivars; not perpetual ones | After harvesting"
+    },
+    {
+      "id": "manjericao",
+      "revisao": "poda",
+      "url": "https://www.rhs.org.uk/herbs/basil/grow-your-own",
+      "seccoes_unificadas": "How to grow basil — care | Harvesting; Pinching out"
+    },
+    {
+      "id": "tomilho",
+      "revisao": "poda",
+      "url": "https://www.rhs.org.uk/herbs/thyme/grow-your-own",
+      "seccoes_unificadas": "How to grow thyme — care | Pruning and Training"
+    },
+    {
+      "id": "azereiro",
+      "revisao": "toxicidade",
+      "url": "https://www.merckvetmanual.com/toxicology/cyanide-poisoning/cyanide-poisoning-in-animals",
+      "seccoes_unificadas": "Plants in Etiology of Cyanide Poisoning; Prunus spp.; wilting, freezing, crushing | Plants in Etiology of Cyanide Poisoning — table; Plant cyanogenesis in response to environmental stressors"
+    },
+    {
+      "id": "magnolia_grandiflora",
+      "revisao": "poda",
+      "url": "https://www.rhs.org.uk/plants/magnolia/growing-guide",
+      "seccoes_unificadas": "Evergreen magnolias: poda ligeira; livres na primavera; conduzidas em parede no verão | Pruning and Training"
+    },
+    {
+      "id": "magnolia_grandiflora",
+      "revisao": "poda",
+      "url": "https://www.rhs.org.uk/plants/magnolia/growing-guide",
+      "seccoes_unificadas": "Evergreen magnolias: poda ligeira; livres na primavera; conduzidas em parede no verão | Pruning and Training | Pruning and Training — Evergreen magnolias"
+    },
+    {
+      "id": "magnolia_stellata",
+      "revisao": "poda",
+      "url": "https://www.rhs.org.uk/plants/types/trees/trees-shrubs-light-pruning",
+      "seccoes_unificadas": "Grupo 1: magnólias caducas; poda leve e risco de sangramento | When to lightly prune"
+    },
+    {
+      "id": "vidoeiro",
+      "revisao": "poda",
+      "url": "https://www.rhs.org.uk/plants/types/trees/trees-shrubs-light-pruning",
+      "seccoes_unificadas": "Light pruning — Betula | When to lightly prune"
+    },
+    {
+      "id": "vidoeiro",
+      "revisao": "poda",
+      "url": "https://www.rhs.org.uk/plants/types/trees/trees-shrubs-light-pruning",
+      "seccoes_unificadas": "Light pruning — Betula | When to lightly prune | When to lightly prune — plants that bleed; Betula"
+    },
+    {
+      "id": "buxo",
+      "revisao": "toxicidade",
+      "url": "https://plants.ces.ncsu.edu/plants/buxus-sempervirens/",
+      "seccoes_unificadas": "Toxicidade | Poison / Toxicity; Problem for Dogs, Cats and Horses"
+    },
+    {
+      "id": "crisantemo",
+      "revisao": "poda",
+      "url": "https://www.rhs.org.uk/plants/chrysanthemum/growing-guide",
+      "seccoes_unificadas": "Ongoing Care — Pinching out em início a meados do verão | Pinching out (stopping)"
+    },
+    {
+      "id": "forsitia",
+      "revisao": "poda",
+      "url": "https://www.rhs.org.uk/plants/forsythia/growing-guide",
+      "seccoes_unificadas": "How to grow forsythia — pruning | Pruning"
+    },
+    {
+      "id": "hortensia",
+      "revisao": "toxicidade",
+      "url": "https://www.rhs.org.uk/plants/40792/hydrangea-macrophylla-h/details",
+      "seccoes_unificadas": "Toxicidade e precauções | Toxicity / Potentially harmful"
+    },
+    {
+      "id": "jasmim",
+      "revisao": "poda",
+      "url": "https://www.rhs.org.uk/plants/jasmine/growing-guide",
+      "seccoes_unificadas": "How to grow jasmine — pruning | Pruning and Training"
+    },
+    {
+      "id": "louro_cerejo",
+      "revisao": "toxicidade",
+      "url": "https://www.merckvetmanual.com/toxicology/cyanide-poisoning/cyanide-poisoning-in-animals",
+      "seccoes_unificadas": "Plants in Etiology of Cyanide Poisoning; Prunus spp.; wilting, freezing, crushing | Plants in Etiology of Cyanide Poisoning — table; Plant cyanogenesis in response to environmental stressors"
+    },
+    {
+      "id": "batata",
+      "revisao": "colheita",
+      "url": "https://www.rhs.org.uk/vegetables/potatoes/grow-your-own",
+      "seccoes_unificadas": "Harvesting | Harvesting / Storing"
+    },
+    {
+      "id": "tomate",
+      "revisao": "poda",
+      "url": "https://www.rhs.org.uk/vegetables/tomatoes/grow-your-own",
+      "seccoes_unificadas": "Remove side shoots on cordon tomatoes, but retain on bush varieties | Cordons: removing side-shoots"
+    },
+    {
+      "id": "ameixeira_jardim",
+      "revisao": "toxicidade",
+      "url": "https://www.merckvetmanual.com/toxicology/cyanide-poisoning/cyanide-poisoning-in-animals",
+      "seccoes_unificadas": "Plants in Etiology of Cyanide Poisoning; Prunus spp.; wilting, freezing, crushing | Plants in Etiology of Cyanide Poisoning — table; Plant cyanogenesis in response to environmental stressors"
+    },
+    {
+      "id": "goji",
+      "revisao": "colheita",
+      "url": "https://www.rhs.org.uk/fruit/goji-berries/grow-your-own",
+      "seccoes_unificadas": "Harvesting; Propagation | Harvesting"
+    },
+    {
+      "id": "marmeleiro_japao",
+      "revisao": "colheita",
+      "url": "https://www.rhs.org.uk/plants/3461/chaenomeles-japonica/details",
+      "seccoes_unificadas": "Descrição e Potentially harmful | Botanical details / Potentially harmful"
+    }
+  ],
+  "excecoes_tipo_publicado": {
+    "rabanete.toxicidade": "string → null: reversão justificada na v172 por ausência de fonte própria para Raphanus sativus"
+  }
+}

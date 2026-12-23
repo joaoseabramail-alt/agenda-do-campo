@@ -64,3 +64,9 @@ run('Ausentes contam explicitamente no resumo',p=>{
 },0);
 console.log(JSON.stringify(results,null,2));
 if(!process.argv.includes('--diagnostico'))assert(results.every(x=>x.pass),'Falhou a validação da revisão');
+// Teste de regressão permanente para tipos e textos apresentados na interface.
+{
+ const t=spawnSync(process.execPath,[path.join(root,'revisao/validar-textos-visiveis-v173.cjs')],{cwd:root,encoding:'utf8',env:process.env});
+ assert.equal(t.status,0,'Validação de tipos e textos visíveis falhou:\n'+t.stdout+'\n'+t.stderr);
+ console.log(t.stdout.trim());
+}
