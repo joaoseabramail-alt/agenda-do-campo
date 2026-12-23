@@ -73,7 +73,7 @@
     "o_que": "raiz nua ou torrão"
    },
    "adubacao": "Ajuste o adubo à força do crescimento e à análise da terra. No jardim, ponha folhas, casca ou composto sobre o solo; adube mais só se faltar algum nutriente.",
-   "rega": "Mantenha humidade regular enquanto cria raízes e durante o crescimento dos frutos. Regue em tempo seco, sem encharcar.",
+   "rega": "Mantenha humidade regular enquanto a planta cria raízes e durante o crescimento dos frutos. Regue em tempo seco, sem encharcar.",
    "floracao": "Floresce no início da primavera. A época depende da variedade e do ano.",
    "solo": "Solo fértil e bem drenado.",
    "resistencia_geada": "Flores e frutos recém-formados são sensíveis às geadas tardias. Evite fundos onde se acumule ar frio.",
@@ -605,7 +605,7 @@
     "o_que": "raiz nua ou torrão"
    },
    "adubacao": "Ajuste o adubo à força do crescimento e à análise da terra. No jardim, ponha folhas, casca ou composto sobre o solo; adube mais só se faltar algum nutriente.",
-   "rega": "Regue enquanto cria raízes e avalie a humidade do solo na estação seca. Evite molhar continuamente o colo.",
+   "rega": "Regue enquanto a planta cria raízes e avalie a humidade do solo na estação seca. Evite molhar continuamente o colo.",
    "floracao": "Floresce cedo, normalmente no fim do inverno. A época depende muito da variedade.",
    "solo": "Solo fértil e bem drenado. Evite depressões onde se acumula ar frio.",
    "resistencia_geada": "Flores e frutos recém-formados são sensíveis às geadas tardias. Evite fundos onde se acumule ar frio.",
@@ -615,8 +615,8 @@
    "notas": {
     "podas": {},
     "plantar": {
-     "2": "Com risco de geadas de inverno, prefira o fim do inverno. Plante de raiz nua apenas antes da rebentação, sem geada nem encharcamento.",
-     "3": "Com risco de geadas de inverno, prefira o fim do inverno. Plante de raiz nua apenas antes da rebentação, sem geada nem encharcamento."
+     "2": "Se houver risco de geadas, prefira o fim do inverno. Plante árvores sem terra nas raízes (raiz nua) antes de os gomos abrirem, sem geada nem solo encharcado.",
+     "3": "Se houver risco de geadas, prefira o fim do inverno. Plante árvores sem terra nas raízes (raiz nua) antes de os gomos abrirem, sem geada nem solo encharcado."
     },
     "enx": {
      "2": "Em viveiro protegido, una à inglesa com lingueta (cortes oblíquos encaixados) um ramo com gomos a um porta-enxerto jovem ainda em repouso.",
@@ -1713,7 +1713,7 @@
     }
    ],
    "adubacao": "Ajuste o adubo à força do crescimento e à análise da terra. No jardim, ponha folhas, casca ou composto sobre o solo; adube mais só se faltar algum nutriente.",
-   "rega": "Evite seca prolongada enquanto cria raízes e enquanto as avelãs enchem.",
+   "rega": "Evite seca prolongada enquanto a planta cria raízes e enquanto as avelãs enchem.",
    "floracao": "Os cachos pendentes de flores masculinas (amentilhos) e as flores femininas surgem no inverno/início da primavera. Escolha polinizadores compatíveis que floresçam ao mesmo tempo.",
    "solo": "Solo bem drenado, com reserva de humidade.",
    "resistencia_geada": "Resiste bem ao frio em repouso, mas a tolerância dos amentilhos e das flores femininas varia com a variedade, a fase da floração e a intensidade da geada. Evite locais onde se acumula ar frio: danos nas flores podem reduzir a colheita.",
@@ -2244,7 +2244,7 @@
       10,
       11
      ],
-     "nota": "Castanhas frescas; servem de cavalo para enxertar.",
+     "nota": "Semeie castanhas frescas para obter porta-enxertos.",
      "fiel_variedade": false
     },
     "enxertia": {
@@ -8381,7 +8381,7 @@
     "o_que": "em torrão"
    },
    "adubacao": "Cubra a terra com folhas, casca ou composto. Veja a força do crescimento antes de adubar mais; corrija só a falta de nutrientes confirmada, sem doses fixas de rotina.",
-   "rega": "Regue enquanto cria raízes e em períodos secos prolongados, sobretudo as plantas jovens. Use uma camada de folhas ou composto para conservar humidade.",
+   "rega": "Regue enquanto a planta cria raízes e em períodos secos prolongados, sobretudo as plantas jovens. Use uma camada de folhas ou composto para conservar humidade.",
    "floracao": "No outono, por vezes enquanto amadurecem os frutos da floração anterior.",
    "solo": "Solo fértil, rico em matéria orgânica e bem drenado.",
    "resistencia_geada": "Exemplares jovens são mais vulneráveis ao gelo e podem beneficiar de proteção no inverno.",
@@ -10433,7 +10433,7 @@
     "o_que": "em torrão"
    },
    "adubacao": "Ajuste o adubo à análise da terra e à força do crescimento. No jardim, não adube por rotina se a planta crescer bem.",
-   "rega": "Regue enquanto cria raízes e acompanhe a humidade em tempo seco, sobretudo em vaso. Evite encharcar.",
+   "rega": "Regue enquanto a planta cria raízes e acompanhe a humidade em tempo seco, sobretudo em vaso. Evite encharcar.",
    "floracao": "Em Portugal ocorre geralmente de abril a junho, consoante região, variedade e ano.",
    "solo": "Solo bem drenado. Evite solos pesados que permaneçam encharcados.",
    "resistencia_geada": "Geadas fortes podem danificar folhas e ramos. Plantas jovens e em vaso precisam de mais proteção.",
@@ -12082,7 +12082,7 @@
     "o_que": "de raiz nua"
    },
    "adubacao": "Ajuste o adubo à força do crescimento e à análise da terra. No jardim, ponha folhas, casca ou composto sobre o solo; adube mais só se faltar algum nutriente.",
-   "rega": "Ajuste a rega à chuva e ao solo, sobretudo enquanto cria raízes e os frutos enchem.",
+   "rega": "Ajuste a rega à chuva e ao solo, sobretudo enquanto a planta cria raízes e os frutos enchem.",
    "floracao": "Floração na primavera. As árvores masculinas e femininas devem ter floração coincidente.",
    "solo": "Solo profundo, bem drenado. Evite encharcamento prolongado.",
    "resistencia_geada": "Evite fundos de vale: geadas na floração e no crescimento inicial podem comprometer a produção.",
@@ -12555,7 +12555,7 @@
       3,
       4
      ],
-     "nota": "Prefira estacas de ramo maduro. Para mudar a variedade, faça enxertia de fenda (racha no porta-enxerto) apenas antes de a planta rebentar."
+     "nota": "Prefira estacas de ramo maduro. Recorra à enxertia só para mudar a variedade e antes de a planta rebentar."
     },
     "alporquia": {
      "dificuldade": 1,
@@ -12599,7 +12599,7 @@
    "notas": {
     "enx": {
      "3": "Em porta-enxerto grosso, espere pelo início da circulação da seiva.",
-     "4": "Só antes de rebentar, faça fenda (racha no porta-enxerto) junto à base, segundo a técnica tradicional."
+     "4": "Antes da rebentação, faça uma enxertia de fenda (racha no porta-enxerto), junto à base, segundo a técnica tradicional."
     },
     "plantar": {
      "2": "Prefira o fim do repouso, antes da rebentação, sem geada nem solo encharcado.",
@@ -14026,7 +14026,7 @@
       3,
       4
      ],
-     "nota": "Antes da sementeira, estratifique em frio húmido cerca de três semanas.",
+     "nota": "Antes de semear, mantenha as sementes húmidas e frias durante cerca de três semanas.",
      "fiel_variedade": false
     },
     "enxertia": {
@@ -15517,7 +15517,7 @@
       8,
       9
      ],
-     "nota": "Use 101-14 em solo fresco ou 1103 P/110 R em solo seco, conforme a água disponível. Confirme a união com a variedade e a sanidade do material para a enxertia."
+     "nota": "Use porta-enxerto 101-14 em solo fresco ou 1103 P/110 R em solo seco, conforme a água disponível. Confirme que é compatível com a casta e que o material é são."
     },
     "alporquia": {
      "dificuldade": 1,
@@ -16090,7 +16090,7 @@
       8,
       9
      ],
-     "nota": "Para Loureiro, use 101-14 se o solo permitir; em solos secos, 1103 P/110 R. Confirme a união com a casta (variedade) e use material são."
+     "nota": "Para Loureiro, use porta-enxerto 101-14 se o solo permitir; em solos secos, 1103 P/110 R. Confirme que é compatível com a casta (variedade) e use material são."
     },
     "alporquia": {
      "dificuldade": 1,
@@ -17103,7 +17103,7 @@
    ],
    "adubacao": "Em vaso, dê adubo durante o crescimento, seguindo o rótulo. Na terra, ajuste-o à força do crescimento e à fertilidade.",
    "rega": "Mantenha húmido até à emergência. Depois, no solo, regue em seca prolongada. Vigie os vasos com mais frequência.",
-   "floracao": "Flores brancas ou rosadas durante o crescimento. Calor, seca e sementeira densa antecipam a subida à flor.",
+   "floracao": "Flores brancas ou rosadas durante o crescimento. Calor, seca e sementeira densa antecipam a formação precoce de flores.",
    "solo": "Solo leve, fértil e drenado, sem secar depressa.",
    "resistencia_geada": "Prefira tempo fresco. Proteja as plantas jovens do frio intenso.",
    "exposicao": "Sol ou meia-sombra.",
@@ -21073,9 +21073,9 @@
    },
    "notas": {
     "plantar": {
-     "3": "Mantenha o torrão intacto. Evite plantar em terra gelada ou encharcada.",
-     "10": "Mantenha o torrão intacto. Evite plantar em terra gelada ou encharcada.",
-     "11": "Mantenha o torrão intacto. Evite plantar em terra gelada ou encharcada."
+     "3": "Mantenha intacta a terra agarrada às raízes (torrão). Não plante em terra gelada ou encharcada.",
+     "10": "Mantenha intacta a terra agarrada às raízes (torrão). Não plante em terra gelada ou encharcada.",
+     "11": "Mantenha intacta a terra agarrada às raízes (torrão). Não plante em terra gelada ou encharcada."
     },
     "podas": {
      "6": "Apare só as pontas verdes da sebe, sem cortar fundo em madeira velha. Retire ramos secos pela base; antes de cortar, confirme que não há ninhos ocupados.",
@@ -22632,7 +22632,7 @@
    },
    "adubacao": "Espalhe uma camada de folhas, casca ou composto sobre a terra, longe do tronco. Só adube mais se crescer pouco ou uma análise mostrar falta de nutrientes.",
    "rega": "Mantenha a humidade enquanto a planta cria raízes, sem deixar o terreno permanentemente encharcado.",
-   "floracao": "Flores discretas na primavera, com cachos pendentes de flores (amentilhos) masculinos.",
+   "floracao": "Flores discretas na primavera, com cachos pendentes de flores masculinas (amentilhos).",
    "solo": "Solo ácido a neutro, fresco mas drenado. Evite terreno calcário, que favorece a clorose.",
    "resistencia_geada": "Em geral rústica no solo. Resguarde exemplares recém-plantados e vasos em períodos de geada forte.",
    "toxicidade": null,
@@ -29147,7 +29147,7 @@
       3,
       4
      ],
-     "nota": "Use pinhões viáveis em alvéolos. Proteja a sementeira de animais."
+     "nota": "Use pinhões capazes de germinar, em tabuleiros com divisões (alvéolos). Proteja as sementes dos animais."
     },
     "enxertia": {
      "dificuldade": 3,
@@ -29199,8 +29199,8 @@
      "12": "Espere pelas primeiras chuvas e plante com o solo drenado."
     },
     "enx": {
-     "4": "Na segunda quinzena, enxerte quando as agulhas do ramo a enxertar (garfo) começarem a aparecer sob as escamas.",
-     "5": "Até meados do mês, insira um ramo a enxertar (garfo) cortado em bisel até 6 cm. Prenda com fita PVC e proteja com saco de papel sob plástico furado."
+     "4": "Na segunda quinzena, enxerte quando as agulhas do ramo a enxertar começarem a aparecer sob as escamas.",
+     "5": "Até meados do mês, insira um ramo a enxertar cortado em bisel até 6 cm. Prenda com fita PVC e proteja com saco de papel sob plástico furado."
     }
    },
    "legal": "Nemátodo da madeira do pinheiro: Decreto-Lei n.º 95/2011, na redação atual (alterado pelo DL n.º 123/2015, retificado pela Declaração n.º 38/2015 e alterado pelo DL n.º 9/2021), arts. 6.º–11.º e anexos. Na zona de restrição, abate e desramação exigem comunicação prévia pelo manifesto de abate, desramação e circulação (MADC); o transporte exige MADC, salvo exceções legais. As árvores com sintomas de declínio devem ser abatidas e os sobrantes eliminados segundo as regras aplicáveis, mesmo sem notificação. Os requisitos e prazos de remoção, tratamento e transporte dependem da zona, do material e da época (1 de novembro–1 de abril / 2 de abril–31 de outubro). Confirme o enquadramento da parcela com o ICNF; não guarde nem transporte material suspeito como lenha.",
@@ -30924,7 +30924,7 @@
    },
    "adubacao": "Espalhe uma camada de folhas, casca ou composto sobre a terra, longe do tronco. Só adube mais se crescer pouco ou uma análise mostrar falta de nutrientes.",
    "rega": "Regue enquanto a planta cria raízes. Depois regue em secas prolongadas; em vaso, deixe secar a superfície da mistura entre regas.",
-   "floracao": "Flores discretas na primavera, incluindo cachos pendentes de flores (amentilhos) masculinos.",
+   "floracao": "Flores discretas na primavera, incluindo cachos pendentes de flores masculinas (amentilhos).",
    "solo": "Solo drenado, em geral ácido ou pouco calcário. Evite saturação prolongada.",
    "resistencia_geada": "Prefere invernos moderados; plantas jovens são mais vulneráveis a geadas fortes.",
    "exposicao": "Sol pleno.",
@@ -31380,9 +31380,9 @@
    },
    "notas": {
     "plantar": {
-     "3": "Mantenha o torrão intacto. Evite plantar em terra gelada ou encharcada.",
-     "10": "Mantenha o torrão intacto. Evite plantar em terra gelada ou encharcada.",
-     "11": "Mantenha o torrão intacto. Evite plantar em terra gelada ou encharcada."
+     "3": "Mantenha intacta a terra agarrada às raízes (torrão). Não plante em terra gelada ou encharcada.",
+     "10": "Mantenha intacta a terra agarrada às raízes (torrão). Não plante em terra gelada ou encharcada.",
+     "11": "Mantenha intacta a terra agarrada às raízes (torrão). Não plante em terra gelada ou encharcada."
     }
    }
   },
@@ -31853,7 +31853,7 @@
       4,
       8
      ],
-     "nota": "Em viveiro, introduza um gomo com casca (borbulha em escudo) no porta-enxerto. Meses indicativos para tílias."
+     "nota": "Faça a enxertia apenas em viveiro, sobre um porta-enxerto adequado. As épocas indicadas são aproximadas para tílias."
     },
     "alporquia": {
      "dificuldade": 2,
@@ -31907,8 +31907,8 @@
      "12": "Plante em repouso. Adie se o solo estiver gelado ou encharcado. Reserve espaço para a árvore adulta."
     },
     "enx": {
-     "4": "Insira um gomo com casca (borbulha ativa) se a casca do porta-enxerto se soltar facilmente.",
-     "8": "Insira um gomo com casca (borbulha dormente) se a casca do porta-enxerto se soltar; o gomo só rebenta na primavera seguinte."
+     "4": "Se a casca do porta-enxerto se soltar facilmente, introduza um gomo com casca (borbulha em escudo ativa).",
+     "8": "Se a casca do porta-enxerto se soltar, introduza um gomo com casca (borbulha em escudo dormente); só rebenta na primavera seguinte."
     }
    },
    "foto": "Tilia",
@@ -33315,7 +33315,7 @@
       9,
       10
      ],
-     "nota": "No fim do verão, prefira estacas semilenhosas (base firme, ponta flexível). A pega e o tempo de enraizamento variam."
+     "nota": "Prefira fazer estacas no fim do verão, usando ramos semilenhosos (base firme, ponta flexível). A pega e o tempo de enraizamento variam."
     },
     "sementeira": {
      "dificuldade": 3,
@@ -33360,9 +33360,9 @@
    "notas": {
     "sem": {},
     "plantar": {
-     "3": "Mantenha o torrão intacto. Evite plantar em terra gelada ou encharcada.",
-     "10": "Mantenha o torrão intacto. Evite plantar em terra gelada ou encharcada.",
-     "11": "Mantenha o torrão intacto. Evite plantar em terra gelada ou encharcada."
+     "3": "Mantenha intacta a terra agarrada às raízes (torrão). Não plante em terra gelada ou encharcada.",
+     "10": "Mantenha intacta a terra agarrada às raízes (torrão). Não plante em terra gelada ou encharcada.",
+     "11": "Mantenha intacta a terra agarrada às raízes (torrão). Não plante em terra gelada ou encharcada."
     }
    },
    "revisao": {
@@ -33780,10 +33780,10 @@
      "2": "Em estufa aquecida, una lateralmente um ramo com gomos a um rododendro novo da grossura de um lápis, logo acima da base."
     },
     "plantar": {
-     "3": "Mantenha o torrão intacto. Evite plantar em terra gelada ou encharcada.",
-     "4": "Mantenha o torrão intacto. Evite plantar em terra gelada ou encharcada.",
-     "10": "Mantenha o torrão intacto. Evite plantar em terra gelada ou encharcada.",
-     "11": "Mantenha o torrão intacto. Evite plantar em terra gelada ou encharcada."
+     "3": "Mantenha intacta a terra agarrada às raízes (torrão). Não plante em terra gelada ou encharcada.",
+     "4": "Mantenha intacta a terra agarrada às raízes (torrão). Não plante em terra gelada ou encharcada.",
+     "10": "Mantenha intacta a terra agarrada às raízes (torrão). Não plante em terra gelada ou encharcada.",
+     "11": "Mantenha intacta a terra agarrada às raízes (torrão). Não plante em terra gelada ou encharcada."
     },
     "podas": {
      "5": "Após a floração, retire flores murchas sem ferir os rebentos novos; corte pontas compridas acima de uma folha. Evite poda forte. Use luvas.",
@@ -34665,10 +34665,10 @@
    },
    "notas": {
     "plantar": {
-     "3": "Mantenha o torrão intacto. Evite plantar em terra gelada ou encharcada.",
-     "4": "Mantenha o torrão intacto. Evite plantar em terra gelada ou encharcada.",
-     "10": "Mantenha o torrão intacto. Evite plantar em terra gelada ou encharcada.",
-     "11": "Mantenha o torrão intacto. Evite plantar em terra gelada ou encharcada."
+     "3": "Mantenha intacta a terra agarrada às raízes (torrão). Não plante em terra gelada ou encharcada.",
+     "4": "Mantenha intacta a terra agarrada às raízes (torrão). Não plante em terra gelada ou encharcada.",
+     "10": "Mantenha intacta a terra agarrada às raízes (torrão). Não plante em terra gelada ou encharcada.",
+     "11": "Mantenha intacta a terra agarrada às raízes (torrão). Não plante em terra gelada ou encharcada."
     }
    }
   },
@@ -35182,9 +35182,9 @@
      "9": ""
     },
     "plantar": {
-     "3": "Mantenha o torrão intacto. Evite plantar em terra gelada ou encharcada.",
-     "10": "Mantenha o torrão intacto. Evite plantar em terra gelada ou encharcada.",
-     "11": "Mantenha o torrão intacto. Evite plantar em terra gelada ou encharcada."
+     "3": "Mantenha intacta a terra agarrada às raízes (torrão). Não plante em terra gelada ou encharcada.",
+     "10": "Mantenha intacta a terra agarrada às raízes (torrão). Não plante em terra gelada ou encharcada.",
+     "11": "Mantenha intacta a terra agarrada às raízes (torrão). Não plante em terra gelada ou encharcada."
     },
     "podas": {
      "5": "Apare só as pontas verdes para manter a forma; retire ramos secos até madeira sã. Use luvas e confirme que não há ninhos ocupados antes de cortar a sebe.",
@@ -37424,10 +37424,10 @@
    "toxicidade": "Os pequenos frutos da fotínia são ornamentais: não os coma nem os use em preparações alimentares.",
    "notas": {
     "plantar": {
-     "3": "Mantenha o torrão intacto. Evite plantar em terra gelada ou encharcada.",
-     "4": "Mantenha o torrão intacto. Evite plantar em terra gelada ou encharcada.",
-     "10": "Mantenha o torrão intacto. Evite plantar em terra gelada ou encharcada.",
-     "11": "Mantenha o torrão intacto. Evite plantar em terra gelada ou encharcada."
+     "3": "Mantenha intacta a terra agarrada às raízes (torrão). Não plante em terra gelada ou encharcada.",
+     "4": "Mantenha intacta a terra agarrada às raízes (torrão). Não plante em terra gelada ou encharcada.",
+     "10": "Mantenha intacta a terra agarrada às raízes (torrão). Não plante em terra gelada ou encharcada.",
+     "11": "Mantenha intacta a terra agarrada às raízes (torrão). Não plante em terra gelada ou encharcada."
     },
     "podas": {
      "4": "Apare Photinia × fraseri só se necessário, na primavera ou verão, para dar forma. Na sebe, corte pontas jovens com tesoura sem cortar folhas a meio. Evite cortes tardios: os rebentos novos sofrem com geadas de outono."
@@ -38271,7 +38271,7 @@
     "o_que": "em torrão"
    },
    "adubacao": "Evite excesso de azoto (nutriente que estimula folhas). Adube mais só se a terra ou a força do crescimento o justificar.",
-   "rega": "Regue enquanto cria raízes e em períodos secos, sobretudo em solos arenosos.",
+   "rega": "Regue enquanto a planta cria raízes e em períodos secos, sobretudo em solos arenosos.",
    "floracao": "Cachos na primavera, em geral antes ou juntamente com as folhas.",
    "solo": "Solo fértil e bem drenado.",
    "resistencia_geada": "A geada de primavera pode danificar as flores e provocar a queda dos botões.",
@@ -38291,10 +38291,10 @@
      "12": "Durante o repouso, use estacas lenhosas de ramos sãos."
     },
     "plantar": {
-     "3": "Mantenha o torrão intacto. Evite plantar em terra gelada ou encharcada.",
-     "4": "Mantenha o torrão intacto. Evite plantar em terra gelada ou encharcada.",
-     "10": "Mantenha o torrão intacto. Evite plantar em terra gelada ou encharcada.",
-     "11": "Mantenha o torrão intacto. Evite plantar em terra gelada ou encharcada."
+     "3": "Mantenha intacta a terra agarrada às raízes (torrão). Não plante em terra gelada ou encharcada.",
+     "4": "Mantenha intacta a terra agarrada às raízes (torrão). Não plante em terra gelada ou encharcada.",
+     "10": "Mantenha intacta a terra agarrada às raízes (torrão). Não plante em terra gelada ou encharcada.",
+     "11": "Mantenha intacta a terra agarrada às raízes (torrão). Não plante em terra gelada ou encharcada."
     }
    },
    "divisao": [
@@ -39689,10 +39689,10 @@
      "7": "Só enquanto os rebentos se mantiverem tenros."
     },
     "plantar": {
-     "3": "Mantenha o torrão intacto. Evite plantar em terra gelada ou encharcada.",
-     "4": "Mantenha o torrão intacto. Evite plantar em terra gelada ou encharcada.",
-     "10": "Mantenha o torrão intacto. Evite plantar em terra gelada ou encharcada.",
-     "11": "Mantenha o torrão intacto. Evite plantar em terra gelada ou encharcada."
+     "3": "Mantenha intacta a terra agarrada às raízes (torrão). Não plante em terra gelada ou encharcada.",
+     "4": "Mantenha intacta a terra agarrada às raízes (torrão). Não plante em terra gelada ou encharcada.",
+     "10": "Mantenha intacta a terra agarrada às raízes (torrão). Não plante em terra gelada ou encharcada.",
+     "11": "Mantenha intacta a terra agarrada às raízes (torrão). Não plante em terra gelada ou encharcada."
     }
    },
    "metodo_recomendado": [
@@ -40565,10 +40565,10 @@
    },
    "notas": {
     "plantar": {
-     "3": "Mantenha o torrão intacto. Evite plantar em terra gelada ou encharcada.",
-     "4": "Mantenha o torrão intacto. Evite plantar em terra gelada ou encharcada.",
-     "10": "Mantenha o torrão intacto. Evite plantar em terra gelada ou encharcada.",
-     "11": "Mantenha o torrão intacto. Evite plantar em terra gelada ou encharcada."
+     "3": "Mantenha intacta a terra agarrada às raízes (torrão). Não plante em terra gelada ou encharcada.",
+     "4": "Mantenha intacta a terra agarrada às raízes (torrão). Não plante em terra gelada ou encharcada.",
+     "10": "Mantenha intacta a terra agarrada às raízes (torrão). Não plante em terra gelada ou encharcada.",
+     "11": "Mantenha intacta a terra agarrada às raízes (torrão). Não plante em terra gelada ou encharcada."
     }
    }
   },
@@ -41410,7 +41410,7 @@
      "meses": [
       2
      ],
-     "nota": "Em viveiro, com ambos em repouso, una à inglesa (cortes oblíquos) um ramo com gomos a um porta-enxerto compatível. Proteja a união até cicatrizar."
+     "nota": "Em viveiro, com ambos em repouso, una à inglesa (cortes oblíquos) um ramo com gomos de folha, não de flor, a um porta-enxerto compatível. Proteja a união até cicatrizar."
     },
     "alporquia": {
      "dificuldade": 1,
@@ -41896,7 +41896,7 @@
       8,
       9
      ],
-     "nota": "Corte rebentos do ano com base firme e ponta flexível (semilenhosos). Use mistura que escoe bem; com hormona, conte 4–8 semanas."
+     "nota": "Corte rebentos do ano com base firme e ponta flexível (semilenhosos). Use mistura que escoe bem e mantenha humidade; com hormona, conte 4–8 semanas."
     },
     "sementeira": {
      "dificuldade": 1,
@@ -42388,7 +42388,7 @@
     "o_que": "em torrão"
    },
    "adubacao": "Em vaso, dê adubo durante o crescimento, seguindo o rótulo. Na terra, ajuste-o à força do crescimento e à fertilidade.",
-   "rega": "Regue em tempo seco enquanto cria raízes. Depois de bem enraizado, tolera seca e beneficia de regas profundas ocasionais.",
+   "rega": "Regue em tempo seco enquanto a planta cria raízes. Depois de bem enraizado, tolera seca e beneficia de regas profundas ocasionais.",
    "floracao": "Flores do verão ao início do outono, com calor suficiente.",
    "solo": "Solo fresco e bem drenado.",
    "resistencia_geada": "Escolha um local sem geadas. Proteja os vasos no inverno.",
@@ -42844,10 +42844,10 @@
    "autoctone": false,
    "notas": {
     "plantar": {
-     "2": "Mantenha o torrão intacto. Evite plantar em terra gelada ou encharcada.",
-     "3": "Mantenha o torrão intacto. Evite plantar em terra gelada ou encharcada.",
-     "10": "Mantenha o torrão intacto. Evite plantar em terra gelada ou encharcada.",
-     "11": "Mantenha o torrão intacto. Evite plantar em terra gelada ou encharcada."
+     "2": "Mantenha intacta a terra agarrada às raízes (torrão). Não plante em terra gelada ou encharcada.",
+     "3": "Mantenha intacta a terra agarrada às raízes (torrão). Não plante em terra gelada ou encharcada.",
+     "10": "Mantenha intacta a terra agarrada às raízes (torrão). Não plante em terra gelada ou encharcada.",
+     "11": "Mantenha intacta a terra agarrada às raízes (torrão). Não plante em terra gelada ou encharcada."
     },
     "podas": {
      "6": "Antes de aparar a sebe, verifique ninhos ocupados. Corte ramos alongados até uma folha ou ramo lateral; use tesoura de mão para não rasgar folhas.",
@@ -43610,7 +43610,7 @@
      "meses": [
       3
      ],
-     "nota": "Para Osmanthus fragrans, prefira estacas. Em março, só como indicação, faça fenda (racha) ou à inglesa (cortes oblíquos) no início da primavera."
+     "nota": "Para Osmanthus fragrans, prefira estacas. Se enxertar, faça fenda (racha) ou à inglesa (cortes oblíquos) no início da primavera; março é só indicativo."
     },
     "alporquia": {
      "dificuldade": 1,
@@ -44026,7 +44026,7 @@
       8,
       9
      ],
-     "nota": "Corte ramos do ano com base firme e ponta flexível (semilenhosos) de julho a setembro, conforme a maturação, não só o mês."
+     "nota": "Corte ramos do ano de julho a setembro, conforme a maturação do rebento, não apenas pelo mês."
     },
     "sementeira": {
      "dificuldade": 2,
@@ -44073,7 +44073,7 @@
    "toxicidade": null,
    "notas": {
     "estacas": {
-     "8": "Use ramos do ano com base firme e ponta flexível (estacas semilenhosas)."
+     "8": "Escolha um ramo com base firme e ponta flexível (estaca semilenhosa)."
     },
     "plantar": {
      "5": "Aclimate ao exterior e espere que passe o risco de geada. Em locais frios prefira vaso com abrigo no inverno.",
@@ -44987,7 +44987,7 @@
     "o_que": "raiz nua ou torrão, em repouso e sem encharcamento"
    },
    "adubacao": "Use composto e ajuste o adubo à força do crescimento. Em vaso, durante o crescimento, siga a quantidade indicada no rótulo do adubo para roseiras.",
-   "rega": "Regue em tempo seco e enquanto cria raízes, de preferência na base. Em vaso, controle a humidade com frequência.",
+   "rega": "Regue em tempo seco e enquanto a planta cria raízes, de preferência na base. Em vaso, controle a humidade com frequência.",
    "floracao": "Da primavera ao outono, em função de a variedade ser remontante ou de floração única.",
    "solo": "Solo fértil, profundo, fresco e drenado.",
    "resistencia_geada": "A tolerância varia entre espécies e variedades. Confirme a resistência ao frio da planta identificada.",
@@ -46310,7 +46310,7 @@
     10
    ],
    "adubacao": "Misture composto bem curtido na preparação da terra. Ajuste o adubo à fertilidade do solo e à força do crescimento.",
-   "rega": "Mantenha humidade regular enquanto cria raízes e durante o crescimento dos frutos. Regue em tempo seco, sem encharcar.",
+   "rega": "Mantenha humidade regular enquanto a planta cria raízes e durante o crescimento dos frutos. Regue em tempo seco, sem encharcar.",
    "floracao": "Flores masculinas e femininas na mesma planta durante o crescimento de verão.",
    "solo": "Solo fértil e bem drenado.",
    "resistencia_geada": "Sensível à geada. Instale no exterior quando tiver passado o risco.",
@@ -46654,7 +46654,7 @@
    ],
    "adubacao": "Misture composto bem curtido na preparação da terra. Ajuste o adubo à fertilidade do solo e à força do crescimento.",
    "rega": "Regue regularmente enquanto as plantas criam raízes e as folhas crescem.",
-   "floracao": "Em cultivo de folha, colhe-se antes da subida à flor.",
+   "floracao": "Em cultivo de folha, colhe-se antes da formação precoce de flores.",
    "solo": "Solo fértil e bem drenado.",
    "resistencia_geada": "Depois de as plantas estarem bem enraizadas, toleram geadas ligeiras; proteja as mudas do frio forte.",
    "exposicao": "Sol ou meia-sombra leve.",
@@ -46662,11 +46662,11 @@
    "toxicidade": null,
    "notas": {
     "plantar": {
-     "3": "Semeie em alvéolos.",
-     "4": "Semeie em alvéolos. Transplante com pelo menos 5 cm e raízes bem formadas.",
-     "5": "Semeie em alvéolos. Transplante com pelo menos 5 cm e raízes bem formadas.",
-     "6": "Semeie em alvéolos. Transplante com pelo menos 5 cm e raízes bem formadas.",
-     "7": "Semeie em alvéolos. Transplante com pelo menos 5 cm e raízes bem formadas.",
+     "3": "Semeie num tabuleiro com divisões (alvéolos).",
+     "4": "Semeie num tabuleiro com divisões (alvéolos). Transplante com pelo menos 5 cm e raízes bem formadas.",
+     "5": "Semeie num tabuleiro com divisões (alvéolos). Transplante com pelo menos 5 cm e raízes bem formadas.",
+     "6": "Semeie num tabuleiro com divisões (alvéolos). Transplante com pelo menos 5 cm e raízes bem formadas.",
+     "7": "Semeie num tabuleiro com divisões (alvéolos). Transplante com pelo menos 5 cm e raízes bem formadas.",
      "8": "Transplante com pelo menos 5 cm e raízes bem formadas."
     },
     "colheita": {
@@ -47005,8 +47005,8 @@
      "4": "Proteja as primeiras sementeiras e as mudas do frio; evite encharcamento.",
      "5": "Semeie pequenas quantidades por etapas e mantenha humidade regular.",
      "6": "Semeie pequenas quantidades por etapas e mantenha humidade regular.",
-     "7": "No calor, prefira variedades resistentes à subida à flor e alguma sombra nas horas mais quentes.",
-     "8": "No calor, prefira variedades resistentes à subida à flor e alguma sombra nas horas mais quentes.",
+     "7": "No calor, prefira variedades resistentes à formação precoce de flores e alguma sombra nas horas mais quentes.",
+     "8": "No calor, prefira variedades resistentes à formação precoce de flores e alguma sombra nas horas mais quentes.",
      "9": "Semeie por etapas; para atravessar o inverno escolha variedades resistentes e planeie proteção.",
      "10": "Para cultivar no inverno, escolha variedade resistente e proteja as mudas do frio.",
      "11": "Para cultivar no inverno, escolha variedade resistente e proteja as mudas do frio."
@@ -47956,8 +47956,8 @@
    "toxicidade": "Não consuma batatas verdes nem as folhas, caules ou frutos da batateira. Mantenha os tubérculos protegidos da luz.",
    "notas": {
     "plantar": {
-     "3": "Use batata-semente certificada. Espere que a terra aqueça e drene. Faça a amontoa para proteger os rebentos de geadas tardias.",
-     "4": "Use batata-semente certificada. Espere que a terra aqueça e drene. Faça a amontoa para proteger os rebentos de geadas tardias."
+     "3": "Use batata-semente certificada. Espere que a terra aqueça e drene. Chegue terra ao pé das plantas (amontoa) para proteger os rebentos de geadas tardias.",
+     "4": "Use batata-semente certificada. Espere que a terra aqueça e drene. Chegue terra ao pé das plantas (amontoa) para proteger os rebentos de geadas tardias."
     },
     "colheita": {
      "5": "Nas precoces, desenterre quando os tubérculos tiverem bom tamanho; para guardar, espere pela rama amarela. Colha sem ferir. Nunca coma batatas verdes ou muito greladas.",
@@ -48529,7 +48529,7 @@
     10
    ],
    "adubacao": "Em vaso, dê regularmente adubo para hortícolas de fruto, seguindo o rótulo. Na terra, ajuste-o à fertilidade.",
-   "rega": "Mantenha humidade regular enquanto cria raízes e durante o crescimento dos frutos. Regue em tempo seco, sem encharcar.",
+   "rega": "Mantenha humidade regular enquanto a planta cria raízes e durante o crescimento dos frutos. Regue em tempo seco, sem encharcar.",
    "floracao": "As flores aparecem durante o crescimento, antes da formação dos frutos.",
    "solo": "Solo fértil e bem drenado.",
    "resistencia_geada": "Sensível à geada. Instale no exterior quando tiver passado o risco.",
@@ -48857,7 +48857,7 @@
      7
     ],
     "modo": "alfobre",
-    "nota": "Semeie em alvéolos para transplantar com torrão."
+    "nota": "Semeie num tabuleiro com divisões (alvéolos) para transplantar com a terra agarrada às raízes (torrão)."
    },
    "plantacao": {
     "meses": [
@@ -48888,11 +48888,11 @@
    "toxicidade": null,
    "notas": {
     "plantar": {
-     "3": "Semeie em alvéolos para transplantar com torrão.",
-     "4": "Semeie em alvéolos para transplantar com torrão. Passe o torrão inteiro para a terra sem separar as plântulas.",
-     "5": "Semeie em alvéolos para transplantar com torrão. Passe o torrão inteiro para a terra sem separar as plântulas.",
-     "6": "Semeie em alvéolos para transplantar com torrão. Passe o torrão inteiro para a terra sem separar as plântulas.",
-     "7": "Semeie em alvéolos para transplantar com torrão. Passe o torrão inteiro para a terra sem separar as plântulas.",
+     "3": "Semeie num tabuleiro com divisões (alvéolos) para depois transplantar com a terra agarrada às raízes (torrão).",
+     "4": "Semeie num tabuleiro com divisões (alvéolos) para depois transplantar com a terra agarrada às raízes (torrão). Passe o torrão inteiro para a terra sem separar as plântulas.",
+     "5": "Semeie num tabuleiro com divisões (alvéolos) para depois transplantar com a terra agarrada às raízes (torrão). Passe o torrão inteiro para a terra sem separar as plântulas.",
+     "6": "Semeie num tabuleiro com divisões (alvéolos) para depois transplantar com a terra agarrada às raízes (torrão). Passe o torrão inteiro para a terra sem separar as plântulas.",
+     "7": "Semeie em tabuleiro com divisões (alvéolos) para transplantar com terra agarrada às raízes (torrão). Não separe as plantas do mesmo conjunto.",
      "8": "Passe o torrão inteiro para a terra sem separar as plântulas."
     },
     "colheita": {
@@ -49221,13 +49221,13 @@
    "notas": {
     "plantar": {
      "2": "Proteja as primeiras sementeiras do frio. Semeie por etapas.",
-     "3": "Proteja as primeiras sementeiras do frio. Semeie por etapas. Use mudas de um alfobre anterior. Adie se o terreno estiver encharcado.",
-     "4": "Proteja as primeiras sementeiras do frio. Semeie por etapas. Use mudas de um alfobre anterior. Adie se o terreno estiver encharcado.",
-     "5": "Proteja as primeiras sementeiras do frio. Semeie por etapas. Use mudas de um alfobre anterior. Adie se o terreno estiver encharcado.",
-     "6": "Proteja as primeiras sementeiras do frio. Semeie por etapas. Use mudas de um alfobre anterior. Adie se o terreno estiver encharcado.",
-     "7": "Proteja as primeiras sementeiras do frio. Semeie por etapas. Use mudas de um alfobre anterior. Adie se o terreno estiver encharcado.",
-     "8": "Use mudas de um alfobre anterior. Adie se o terreno estiver encharcado.",
-     "9": "Use mudas de um alfobre anterior. Adie se o terreno estiver encharcado."
+     "3": "Proteja do frio as primeiras sementeiras. Semeie por etapas. Use plantas jovens de um canteiro ou tabuleiro de sementeira anterior. Adie se o terreno estiver encharcado.",
+     "4": "Proteja do frio as primeiras sementeiras. Semeie por etapas. Use plantas jovens de um canteiro ou tabuleiro de sementeira anterior. Adie se o terreno estiver encharcado.",
+     "5": "Proteja do frio as primeiras sementeiras. Semeie por etapas. Use plantas jovens de um canteiro ou tabuleiro de sementeira anterior. Adie se o terreno estiver encharcado.",
+     "6": "Proteja do frio as primeiras sementeiras. Semeie por etapas. Use plantas jovens de um canteiro ou tabuleiro de sementeira anterior. Adie se o terreno estiver encharcado.",
+     "7": "Proteja do frio as primeiras sementeiras. Semeie por etapas. Use plantas jovens de um canteiro ou tabuleiro de sementeira anterior. Adie se o terreno estiver encharcado.",
+     "8": "Use plantas jovens criadas num canteiro ou tabuleiro de sementeira. Adie se o terreno estiver encharcado.",
+     "9": "Use plantas jovens criadas num canteiro ou tabuleiro de sementeira. Adie se o terreno estiver encharcado."
     },
     "colheita": {
      "1": "Corte as cabeças ou rebentos quando os botões estiverem fechados, antes de abrirem flores.",
@@ -50164,7 +50164,7 @@
      5
     ],
     "modo": "alfobre",
-    "nota": "Para chicória de folha sem forçagem, semeie ao abrigo."
+    "nota": "Para chicória de folha sem cultivo forçado para produzir rebentos no escuro, semeie ao abrigo."
    },
    "plantacao": {
     "meses": [
@@ -50191,9 +50191,9 @@
    "toxicidade": null,
    "notas": {
     "plantar": {
-     "4": "Para chicória de folha sem forçagem, semeie ao abrigo.",
-     "5": "Para chicória de folha sem forçagem, semeie ao abrigo. Espere por tempo ameno. O frio pode antecipar a subida à flor.",
-     "6": "Espere por tempo ameno. O frio pode antecipar a subida à flor."
+     "4": "Para chicória de folha sem cultivo forçado para produzir rebentos no escuro, semeie ao abrigo.",
+     "5": "Para chicória de folha sem cultivo forçado para produzir rebentos no escuro, semeie ao abrigo. Espere por tempo ameno. O frio pode antecipar a formação precoce de flores.",
+     "6": "Espere por tempo ameno. O frio pode antecipar a formação precoce de flores."
     },
     "colheita": {
      "6": "Nas variedades de folhas, colha folhas tenras; nas de cabeça, corte a cabeça formada antes de a planta começar a dar flor.",
@@ -50484,7 +50484,7 @@
      8
     ],
     "modo": "alfobre",
-    "nota": "Escolha uma variedade própria da época. Faça sementeiras escalonadas."
+    "nota": "Escolha uma variedade adequada à época. Semeie um pouco de cada vez, em várias datas."
    },
    "plantacao": {
     "meses": [
@@ -50520,14 +50520,14 @@
    "toxicidade": null,
    "notas": {
     "plantar": {
-     "3": "Escolha uma variedade própria da época. Faça sementeiras escalonadas.",
-     "4": "Escolha uma variedade própria da época. Faça sementeiras escalonadas. Use mudas de um alfobre anterior. Adie se o terreno estiver encharcado.",
-     "5": "Escolha uma variedade própria da época. Faça sementeiras escalonadas. Use mudas de um alfobre anterior. Adie se o terreno estiver encharcado.",
-     "6": "Escolha uma variedade própria da época. Faça sementeiras escalonadas. Use mudas de um alfobre anterior. Adie se o terreno estiver encharcado.",
-     "7": "Escolha uma variedade própria da época. Faça sementeiras escalonadas. Use mudas de um alfobre anterior. Adie se o terreno estiver encharcado.",
-     "8": "Escolha uma variedade própria da época. Faça sementeiras escalonadas. Use mudas de um alfobre anterior. Adie se o terreno estiver encharcado.",
-     "9": "Use mudas de um alfobre anterior. Adie se o terreno estiver encharcado.",
-     "10": "Use mudas de um alfobre anterior. Adie se o terreno estiver encharcado."
+     "3": "Escolha uma variedade própria da época. Semeie um pouco de cada vez, em várias datas.",
+     "4": "Escolha uma variedade própria da época. Semeie um pouco de cada vez, em várias datas. Use plantas jovens de um canteiro ou tabuleiro de sementeira anterior. Adie se o terreno estiver encharcado.",
+     "5": "Escolha uma variedade própria da época. Semeie um pouco de cada vez, em várias datas. Use plantas jovens de um canteiro ou tabuleiro de sementeira anterior. Adie se o terreno estiver encharcado.",
+     "6": "Escolha uma variedade própria da época. Semeie um pouco de cada vez, em várias datas. Use plantas jovens de um canteiro ou tabuleiro de sementeira anterior. Adie se o terreno estiver encharcado.",
+     "7": "Escolha uma variedade própria da época. Semeie um pouco de cada vez, em várias datas. Use plantas jovens de um canteiro ou tabuleiro de sementeira anterior. Adie se o terreno estiver encharcado.",
+     "8": "Escolha uma variedade própria da época. Semeie um pouco de cada vez, em várias datas. Use plantas jovens de um canteiro ou tabuleiro de sementeira anterior. Adie se o terreno estiver encharcado.",
+     "9": "Use plantas jovens criadas num canteiro ou tabuleiro de sementeira. Adie se o terreno estiver encharcado.",
+     "10": "Use plantas jovens criadas num canteiro ou tabuleiro de sementeira. Adie se o terreno estiver encharcado."
     },
     "colheita": {
      "1": "Colha a cabeça firme e formada, do tamanho pretendido, antes de abrir ou rachar.",
@@ -50838,7 +50838,7 @@
      5
     ],
     "modo": "alfobre",
-    "nota": "Escolha uma variedade própria da época. Faça sementeiras escalonadas."
+    "nota": "Escolha uma variedade adequada à época. Semeie um pouco de cada vez, em várias datas."
    },
    "plantacao": {
     "meses": [
@@ -50863,7 +50863,7 @@
     3
    ],
    "adubacao": "Misture composto bem curtido na preparação da terra. Ajuste o adubo à fertilidade do solo e à força do crescimento.",
-   "rega": "Regue enquanto cria raízes e regularmente enquanto se formam as cabeças de flores.",
+   "rega": "Regue enquanto a planta cria raízes e regularmente enquanto se formam as cabeças de flores.",
    "floracao": "Colha as inflorescências antes de abrirem as flores.",
    "solo": "Solo fértil, firme e bem drenado, que retenha humidade.",
    "resistencia_geada": "Depois de as plantas estarem bem enraizadas, toleram geadas ligeiras; proteja as mudas do frio forte.",
@@ -51153,9 +51153,9 @@
    },
    "notas": {
     "plantar": {
-     "3": "Escolha uma variedade própria da época. Faça sementeiras escalonadas.",
-     "4": "Escolha uma variedade própria da época. Faça sementeiras escalonadas. Transplante com três a cinco folhas verdadeiras.",
-     "5": "Escolha uma variedade própria da época. Faça sementeiras escalonadas. Transplante com três a cinco folhas verdadeiras.",
+     "3": "Escolha uma variedade própria da época. Semeie um pouco de cada vez, em várias datas.",
+     "4": "Escolha uma variedade própria da época. Semeie um pouco de cada vez, em várias datas. Transplante com três a cinco folhas verdadeiras.",
+     "5": "Escolha uma variedade própria da época. Semeie um pouco de cada vez, em várias datas. Transplante com três a cinco folhas verdadeiras.",
      "6": "Transplante com três a cinco folhas verdadeiras.",
      "7": "Transplante com três a cinco folhas verdadeiras.",
      "8": "Transplante com três a cinco folhas verdadeiras."
@@ -51233,14 +51233,14 @@
    "notas": {
     "plantar": {
      "2": "Proteja as primeiras sementeiras do frio.",
-     "3": "Proteja as primeiras sementeiras do frio. Use mudas de um alfobre anterior. Adie se o terreno estiver encharcado.",
-     "4": "Proteja as primeiras sementeiras do frio. Use mudas de um alfobre anterior. Adie se o terreno estiver encharcado.",
-     "5": "Proteja as primeiras sementeiras do frio. Use mudas de um alfobre anterior. Adie se o terreno estiver encharcado.",
-     "6": "Proteja as primeiras sementeiras do frio. Use mudas de um alfobre anterior. Adie se o terreno estiver encharcado.",
-     "7": "Proteja as primeiras sementeiras do frio. Use mudas de um alfobre anterior. Adie se o terreno estiver encharcado.",
-     "8": "Proteja as primeiras sementeiras do frio. Use mudas de um alfobre anterior. Adie se o terreno estiver encharcado.",
-     "9": "Proteja as primeiras sementeiras do frio. Use mudas de um alfobre anterior. Adie se o terreno estiver encharcado.",
-     "10": "Use mudas de um alfobre anterior. Adie se o terreno estiver encharcado."
+     "3": "Proteja do frio as primeiras sementeiras. Use plantas jovens de um canteiro ou tabuleiro de sementeira anterior. Adie se o terreno estiver encharcado.",
+     "4": "Proteja do frio as primeiras sementeiras. Use plantas jovens de um canteiro ou tabuleiro de sementeira anterior. Adie se o terreno estiver encharcado.",
+     "5": "Proteja do frio as primeiras sementeiras. Use plantas jovens de um canteiro ou tabuleiro de sementeira anterior. Adie se o terreno estiver encharcado.",
+     "6": "Proteja do frio as primeiras sementeiras. Use plantas jovens de um canteiro ou tabuleiro de sementeira anterior. Adie se o terreno estiver encharcado.",
+     "7": "Proteja do frio as primeiras sementeiras. Use plantas jovens de um canteiro ou tabuleiro de sementeira anterior. Adie se o terreno estiver encharcado.",
+     "8": "Proteja do frio as primeiras sementeiras. Use plantas jovens de um canteiro ou tabuleiro de sementeira anterior. Adie se o terreno estiver encharcado.",
+     "9": "Proteja do frio as primeiras sementeiras. Use plantas jovens de um canteiro ou tabuleiro de sementeira anterior. Adie se o terreno estiver encharcado.",
+     "10": "Use plantas jovens criadas num canteiro ou tabuleiro de sementeira. Adie se o terreno estiver encharcado."
     },
     "colheita": {
      "1": "Colha gradualmente folhas exteriores tenras, mantendo o centro a crescer.",
@@ -51564,7 +51564,7 @@
      6
     ],
     "modo": "alfobre",
-    "nota": "Escolha uma variedade própria da época. Faça sementeiras escalonadas."
+    "nota": "Escolha uma variedade adequada à época. Semeie um pouco de cada vez, em várias datas."
    },
    "plantacao": {
     "meses": [
@@ -51598,12 +51598,12 @@
    "toxicidade": null,
    "notas": {
     "plantar": {
-     "3": "Escolha uma variedade própria da época. Faça sementeiras escalonadas.",
-     "4": "Escolha uma variedade própria da época. Faça sementeiras escalonadas. Use mudas de um alfobre anterior. Adie se o terreno estiver encharcado.",
-     "5": "Escolha uma variedade própria da época. Faça sementeiras escalonadas. Use mudas de um alfobre anterior. Adie se o terreno estiver encharcado.",
-     "6": "Escolha uma variedade própria da época. Faça sementeiras escalonadas. Use mudas de um alfobre anterior. Adie se o terreno estiver encharcado.",
-     "7": "Use mudas de um alfobre anterior. Adie se o terreno estiver encharcado.",
-     "8": "Use mudas de um alfobre anterior. Adie se o terreno estiver encharcado."
+     "3": "Escolha uma variedade própria da época. Semeie um pouco de cada vez, em várias datas.",
+     "4": "Escolha uma variedade própria da época. Semeie um pouco de cada vez, em várias datas. Use plantas jovens de um canteiro ou tabuleiro de sementeira anterior. Adie se o terreno estiver encharcado.",
+     "5": "Escolha uma variedade própria da época. Semeie um pouco de cada vez, em várias datas. Use plantas jovens de um canteiro ou tabuleiro de sementeira anterior. Adie se o terreno estiver encharcado.",
+     "6": "Escolha uma variedade própria da época. Semeie um pouco de cada vez, em várias datas. Use plantas jovens de um canteiro ou tabuleiro de sementeira anterior. Adie se o terreno estiver encharcado.",
+     "7": "Use plantas jovens criadas num canteiro ou tabuleiro de sementeira. Adie se o terreno estiver encharcado.",
+     "8": "Use plantas jovens criadas num canteiro ou tabuleiro de sementeira. Adie se o terreno estiver encharcado."
     },
     "colheita": {
      "1": "Colha quando a cabeça enrugada estiver firme e formada; não espere que rache.",
@@ -51954,13 +51954,13 @@
    "notas": {
     "plantar": {
      "2": "Proteja as primeiras sementeiras do frio.",
-     "3": "Proteja as primeiras sementeiras do frio. Use mudas de um alfobre anterior. Adie se o terreno estiver encharcado.",
-     "4": "Proteja as primeiras sementeiras do frio. Use mudas de um alfobre anterior. Adie se o terreno estiver encharcado.",
-     "5": "Proteja as primeiras sementeiras do frio. Use mudas de um alfobre anterior. Adie se o terreno estiver encharcado.",
-     "6": "Proteja as primeiras sementeiras do frio. Use mudas de um alfobre anterior. Adie se o terreno estiver encharcado.",
-     "7": "Proteja as primeiras sementeiras do frio. Use mudas de um alfobre anterior. Adie se o terreno estiver encharcado.",
-     "8": "Proteja as primeiras sementeiras do frio. Use mudas de um alfobre anterior. Adie se o terreno estiver encharcado.",
-     "9": "Use mudas de um alfobre anterior. Adie se o terreno estiver encharcado."
+     "3": "Proteja do frio as primeiras sementeiras. Use plantas jovens de um canteiro ou tabuleiro de sementeira anterior. Adie se o terreno estiver encharcado.",
+     "4": "Proteja do frio as primeiras sementeiras. Use plantas jovens de um canteiro ou tabuleiro de sementeira anterior. Adie se o terreno estiver encharcado.",
+     "5": "Proteja do frio as primeiras sementeiras. Use plantas jovens de um canteiro ou tabuleiro de sementeira anterior. Adie se o terreno estiver encharcado.",
+     "6": "Proteja do frio as primeiras sementeiras. Use plantas jovens de um canteiro ou tabuleiro de sementeira anterior. Adie se o terreno estiver encharcado.",
+     "7": "Proteja do frio as primeiras sementeiras. Use plantas jovens de um canteiro ou tabuleiro de sementeira anterior. Adie se o terreno estiver encharcado.",
+     "8": "Proteja do frio as primeiras sementeiras. Use plantas jovens de um canteiro ou tabuleiro de sementeira anterior. Adie se o terreno estiver encharcado.",
+     "9": "Use plantas jovens criadas num canteiro ou tabuleiro de sementeira. Adie se o terreno estiver encharcado."
     },
     "colheita": {
      "1": "Colha folhas exteriores jovens, conservando o centro de crescimento; ajuste à variedade.",
@@ -52298,7 +52298,7 @@
     10
    ],
    "adubacao": "Misture composto bem curtido na preparação da terra. Ajuste o adubo à fertilidade do solo e à força do crescimento.",
-   "rega": "Mantenha humidade regular enquanto cria raízes e durante o crescimento dos frutos. Regue em tempo seco, sem encharcar.",
+   "rega": "Mantenha humidade regular enquanto a planta cria raízes e durante o crescimento dos frutos. Regue em tempo seco, sem encharcar.",
    "floracao": "Flores masculinas e femininas na mesma planta durante o crescimento de verão.",
    "solo": "Solo fértil e bem drenado.",
    "resistencia_geada": "Sensível à geada. Instale no exterior quando tiver passado o risco.",
@@ -53278,7 +53278,7 @@
     }
    ],
    "adubacao": "Misture composto bem curtido na preparação da terra. Ajuste o adubo à fertilidade do solo e à força do crescimento.",
-   "rega": "Regue enquanto cria raízes e em seca prolongada. Após a colheita, deixe desenvolver a rama.",
+   "rega": "Regue enquanto a planta cria raízes e em seca prolongada. Após a colheita, deixe desenvolver a rama.",
    "floracao": "Floresce na rama que cresce após a fase de colheita dos turões.",
    "solo": "Solo profundo e drenado; evite encharcamento no inverno.",
    "resistencia_geada": "As coroas em repouso toleram frio, mas os turões novos podem sofrer com a geada.",
@@ -55526,8 +55526,8 @@
    "notas": {
     "plantar": {
      "7": "Para colheita de outono, semeie variedades de época se conseguir manter o solo fresco e húmido.",
-     "8": "Sementeira direta.",
-     "9": "Sementeira direta."
+     "8": "Semeie diretamente no local definitivo.",
+     "9": "Semeie diretamente no local definitivo."
     },
     "colheita": {
      "1": "Colha raízes ainda novas e tenras, antes de ficarem duras ou fibrosas; avalie o tamanho da variedade.",
@@ -55789,7 +55789,7 @@
     10
    ],
    "adubacao": "Misture composto bem curtido na preparação da terra. Ajuste o adubo à fertilidade do solo e à força do crescimento.",
-   "rega": "Mantenha humidade regular enquanto cria raízes e durante o crescimento dos frutos. Regue em tempo seco, sem encharcar.",
+   "rega": "Mantenha humidade regular enquanto a planta cria raízes e durante o crescimento dos frutos. Regue em tempo seco, sem encharcar.",
    "floracao": "Floresce durante o crescimento. A necessidade de polinização depende da cultura e da variedade.",
    "solo": "Solo quente, rico em matéria orgânica e drenado.",
    "resistencia_geada": "Sensível à geada. Instale no exterior quando tiver passado o risco.",
@@ -56470,8 +56470,8 @@
      "2": "Semeie num tabuleiro de sementeira aquecido e com boa luz; uma parede abrigada não substitui o calor necessário à germinação.",
      "3": "Semeie num tabuleiro de sementeira quente e luminoso; não transplante ainda para o frio.",
      "4": "Mantenha protegido; habitue gradualmente ao exterior antes do transplante. Não decida por uma data fixa do fim das geadas.",
-     "5": "Transplantar após aclimatação, sem risco de geada e com noites suficientemente quentes; adiar se continuar frio.",
-     "6": "Transplantar plantas aclimatadas; manter rega regular durante a instalação."
+     "5": "Transplante depois de habituar as mudas ao exterior, sem risco de geada e com noites suficientemente quentes; adie se continuar frio.",
+     "6": "Transplante mudas já habituadas ao exterior; mantenha rega regular enquanto as plantas criam raízes."
     },
     "colheita": {
      "6": "Colha verde-claro, ainda tenro e imaturo, em regra com 3,5–5,5 cm. Corte pelo pé do fruto sem rasgar a planta; apanhe várias vezes ao longo da produção.",
@@ -57929,7 +57929,7 @@
     }
    ],
    "adubacao": "Em vaso, adube enquanto as folhas estão verdes, seguindo o rótulo do adubo para bolbos. Em terra fértil, dispense reforços desnecessários.",
-   "rega": "Regue enquanto cria raízes e em períodos secos durante o crescimento. Deixe a folhagem secar naturalmente.",
+   "rega": "Regue enquanto a planta cria raízes e em períodos secos durante o crescimento. Deixe a folhagem secar naturalmente.",
    "floracao": "Do fim do inverno à primavera, conforme a espécie e a variedade.",
    "solo": "Solo bem drenado. Evite zonas encharcadas.",
    "resistencia_geada": "A tolerância varia entre espécies e variedades. Confirme a resistência ao frio da planta identificada.",
@@ -59330,7 +59330,7 @@
     "o_que": "em torrão"
    },
    "adubacao": "Dispensa adubação regular; quando plantar, cubra a terra com folhas, casca ou composto.",
-   "rega": "Regue enquanto cria raízes. Depois tolera bem a seca.",
+   "rega": "Regue enquanto a planta cria raízes. Depois tolera bem a seca.",
    "floracao": "Cachos lilás perfumados na primavera.",
    "solo": "Tolera solos pobres; prefere solo bem drenado.",
    "resistencia_geada": "Escolha uma posição abrigada. Proteja do gelo, sobretudo enquanto jovem.",
@@ -60217,7 +60217,7 @@
     "o_que": "em torrão"
    },
    "adubacao": "Dispensa adubação regular; quando plantar, cubra a terra com folhas, casca ou composto.",
-   "rega": "Regue enquanto cria raízes e nos primeiros verões. Depois tolera alguma seca.",
+   "rega": "Regue enquanto a planta cria raízes e nos primeiros verões. Depois tolera alguma seca.",
    "floracao": "Não tem flores verdadeiras; forma pinhas que amadurecem no segundo ano.",
    "solo": "Solo bem drenado. Abrigue de ventos frios e secos.",
    "resistencia_geada": "Tolera geadas moderadas; geadas fortes e vento frio podem queimar a folhagem.",
@@ -60232,9 +60232,9 @@
    ],
    "notas": {
     "plantar": {
-     "3": "Mantenha o torrão intacto. Evite plantar em terra gelada ou encharcada.",
-     "10": "Mantenha o torrão intacto. Evite plantar em terra gelada ou encharcada.",
-     "11": "Mantenha o torrão intacto. Evite plantar em terra gelada ou encharcada."
+     "3": "Mantenha intacta a terra agarrada às raízes (torrão). Não plante em terra gelada ou encharcada.",
+     "10": "Mantenha intacta a terra agarrada às raízes (torrão). Não plante em terra gelada ou encharcada.",
+     "11": "Mantenha intacta a terra agarrada às raízes (torrão). Não plante em terra gelada ou encharcada."
     }
    },
    "revisao": {
@@ -60601,7 +60601,7 @@
     10
    ],
    "adubacao": "Quando plantar, cubra a terra com folhas, casca ou composto. Adube apenas se a análise da terra indicar necessidade.",
-   "rega": "Regue enquanto cria raízes e em verões secos nos primeiros anos.",
+   "rega": "Regue enquanto a planta cria raízes e em verões secos nos primeiros anos.",
    "floracao": "Cachos brancos perfumados no fim da primavera; floresce melhor em anos alternados.",
    "solo": "Solo fértil e bem drenado; tolera solo ácido ou calcário.",
    "resistencia_geada": "Muito rústica.",
@@ -61003,7 +61003,7 @@
     "o_que": "raiz nua ou torrão"
    },
    "adubacao": "Espalhe uma camada de folhas, casca ou composto sobre a terra, longe do tronco. Só adube mais se crescer pouco ou uma análise mostrar falta de nutrientes.",
-   "rega": "Prefere solo húmido; regue bem enquanto cria raízes e em verões secos.",
+   "rega": "Prefere solo húmido; regue bem enquanto a planta cria raízes e em verões secos.",
    "floracao": "Cachos pendentes de flores (amentilhos) no fim do inverno ou início da primavera, antes das folhas; há árvores masculinas e femininas.",
    "solo": "Solo fresco a húmido, profundo; adequado a margens de rios e terrenos baixos.",
    "resistencia_geada": "Muito rústico.",
@@ -61428,7 +61428,7 @@
     "o_que": "raiz nua ou torrão"
    },
    "adubacao": "Espalhe uma camada de folhas, casca ou composto sobre a terra, longe do tronco. Só adube mais se crescer pouco ou uma análise mostrar falta de nutrientes.",
-   "rega": "Regue bem enquanto cria raízes e em verões secos.",
+   "rega": "Regue bem enquanto a planta cria raízes e em verões secos.",
    "floracao": "Cachos pendentes de flores (amentilhos) no fim do inverno ou início da primavera, antes das folhas.",
    "solo": "Solo fresco a húmido; tolera solos arenosos e alguma salinidade.",
    "resistencia_geada": "Muito rústico.",
@@ -62770,7 +62770,7 @@
     12
    ],
    "adubacao": "Dispensa adubo; quando plantar, cubra a terra com folhas, casca ou composto.",
-   "rega": "Regue só enquanto cria raízes e nos primeiros verões secos; depois tolera bem a seca.",
+   "rega": "Regue só enquanto a planta cria raízes e nos primeiros verões secos; depois tolera bem a seca.",
    "floracao": "Cachos pendentes de flores (amentilhos) na primavera.",
    "solo": "Solo bem drenado, mesmo pobre ou pedregoso; não tolera encharcamento.",
    "resistencia_geada": "Rústica depois de bem enraizada.",
@@ -63181,9 +63181,9 @@
    },
    "notas": {
     "plantar": {
-     "3": "Mantenha o torrão intacto. Evite plantar em terra gelada ou encharcada.",
-     "10": "Mantenha o torrão intacto. Evite plantar em terra gelada ou encharcada.",
-     "11": "Mantenha o torrão intacto. Evite plantar em terra gelada ou encharcada."
+     "3": "Mantenha intacta a terra agarrada às raízes (torrão). Não plante em terra gelada ou encharcada.",
+     "10": "Mantenha intacta a terra agarrada às raízes (torrão). Não plante em terra gelada ou encharcada.",
+     "11": "Mantenha intacta a terra agarrada às raízes (torrão). Não plante em terra gelada ou encharcada."
     }
    }
   },
@@ -64550,9 +64550,9 @@
    },
    "notas": {
     "plantar": {
-     "3": "Mantenha o torrão intacto. Evite plantar em terra gelada ou encharcada.",
-     "10": "Mantenha o torrão intacto. Evite plantar em terra gelada ou encharcada.",
-     "11": "Mantenha o torrão intacto. Evite plantar em terra gelada ou encharcada."
+     "3": "Mantenha intacta a terra agarrada às raízes (torrão). Não plante em terra gelada ou encharcada.",
+     "10": "Mantenha intacta a terra agarrada às raízes (torrão). Não plante em terra gelada ou encharcada.",
+     "11": "Mantenha intacta a terra agarrada às raízes (torrão). Não plante em terra gelada ou encharcada."
     }
    }
   },
@@ -64992,7 +64992,7 @@
     "sementeira": {
      "dificuldade": null,
      "meses": [],
-     "nota": "Calendário suspenso nesta revisão: falta confirmar um protocolo específico de Pyrus cordata em fonte técnica primária. Não aplicar automaticamente o calendário ou o porta-enxerto da pereira cultivada."
+     "nota": "Calendário suspenso nesta revisão: falta confirmar um método específico de Pyrus cordata numa fonte técnica primária. Não use automaticamente o calendário nem o porta-enxerto da pereira cultivada."
     },
     "estacas": {
      "dificuldade": 4,
@@ -65454,7 +65454,7 @@
     3
    ],
    "adubacao": "Dispensa adubo.",
-   "rega": "Regue só enquanto cria raízes, se o tempo estiver seco.",
+   "rega": "Regue só enquanto a planta cria raízes, se o tempo estiver seco.",
    "floracao": "Pinhas masculinas na primavera; não tem flores verdadeiras.",
    "solo": "Solo arenoso ou pobre, ácido e bem drenado.",
    "resistencia_geada": "Rústico.",
@@ -65858,12 +65858,12 @@
    },
    "notas": {
     "plantar": {
-     "1": "Mantenha o torrão intacto. Evite plantar em terra gelada ou encharcada.",
-     "2": "Mantenha o torrão intacto. Evite plantar em terra gelada ou encharcada.",
-     "3": "Mantenha o torrão intacto. Evite plantar em terra gelada ou encharcada.",
-     "10": "Mantenha o torrão intacto. Evite plantar em terra gelada ou encharcada.",
-     "11": "Mantenha o torrão intacto. Evite plantar em terra gelada ou encharcada.",
-     "12": "Mantenha o torrão intacto. Evite plantar em terra gelada ou encharcada."
+     "1": "Mantenha intacta a terra agarrada às raízes (torrão). Não plante em terra gelada ou encharcada.",
+     "2": "Mantenha intacta a terra agarrada às raízes (torrão). Não plante em terra gelada ou encharcada.",
+     "3": "Mantenha intacta a terra agarrada às raízes (torrão). Não plante em terra gelada ou encharcada.",
+     "10": "Mantenha intacta a terra agarrada às raízes (torrão). Não plante em terra gelada ou encharcada.",
+     "11": "Mantenha intacta a terra agarrada às raízes (torrão). Não plante em terra gelada ou encharcada.",
+     "12": "Mantenha intacta a terra agarrada às raízes (torrão). Não plante em terra gelada ou encharcada."
     }
    }
   },
@@ -66319,7 +66319,7 @@
     "o_que": "torrão; adiar se solo encharcado ou gelado; evitar plantação em calor ou seca intensos"
    },
    "adubacao": "Espalhe uma camada de folhas, casca ou composto sobre a terra, longe do tronco. Só adube mais se crescer pouco ou uma análise mostrar falta de nutrientes.",
-   "rega": "Regue em períodos secos enquanto cria raízes. Depois, só em secas prolongadas.",
+   "rega": "Regue em períodos secos enquanto a planta cria raízes. Depois, só em secas prolongadas.",
    "floracao": "Flores pequenas, escuras e perfumadas na primavera.",
    "solo": "Solo bem drenado.",
    "resistencia_geada": "Resiste a geadas moderadas; ventos frios podem queimar a folhagem variegada.",
@@ -67505,7 +67505,7 @@
       8,
       9
      ],
-     "nota": "No fim do verão/início do outono, use ramos com base firme (semilenhosos), em abrigo húmido. Não confunda com ramos maduros e duros de inverno."
+     "nota": "No fim do verão/início do outono, use ramos com base firme (semilenhosos), mantendo humidade controlada em abrigo. Não confunda com ramos maduros e duros de inverno."
     }
    },
    "poda": [
@@ -67528,7 +67528,7 @@
     "o_que": "torrão; adiar se solo encharcado ou gelado; evitar plantação em calor ou seca intensos"
    },
    "adubacao": "Espalhe uma camada de folhas, casca ou composto sobre a terra, longe do tronco. Só adube mais se crescer pouco ou uma análise mostrar falta de nutrientes.",
-   "rega": "Regue enquanto cria raízes; depois de bem enraizado tolera bem a secura.",
+   "rega": "Regue enquanto a planta cria raízes; depois de bem enraizado tolera bem a secura.",
    "floracao": "Conífera, sem flores vistosas.",
    "solo": "Solo bem drenado; tolera solos pobres e secos.",
    "resistencia_geada": "Rústico no solo.",
@@ -67932,7 +67932,7 @@
     8
    ],
    "adubacao": "Espalhe uma camada de folhas, casca ou composto sobre a terra, longe do tronco. Só adube mais se crescer pouco ou uma análise mostrar falta de nutrientes.",
-   "rega": "Regue em períodos secos enquanto cria raízes. Depois, só em secas prolongadas.",
+   "rega": "Regue em períodos secos enquanto a planta cria raízes. Depois, só em secas prolongadas.",
    "floracao": "Floração precoce, no fim do inverno ou início da primavera, dependente da variedade e do clima.",
    "solo": "Pouco exigente; prefere solo bem drenado.",
    "resistencia_geada": "Rústica no solo; as flores precoces podem queimar com geadas tardias.",
@@ -68396,7 +68396,7 @@
     "o_que": "torrão"
    },
    "adubacao": "Não adube por rotina. Se necessário, use adubo com pouco fósforo próprio para proteáceas, segundo o rótulo; evite adubações fortes e estrume.",
-   "rega": "Regue enquanto cria raízes. Depois de bem enraizado tolera secura; o encharcamento mata a planta.",
+   "rega": "Regue enquanto a planta cria raízes. Depois de bem enraizado tolera secura; o encharcamento mata a planta.",
    "floracao": "Brácteas coloridas do outono à primavera; floração sobretudo no inverno e primavera, variável com o local.",
    "solo": "Use solo muito bem drenado. Esta variedade pode tolerar alguma alcalinidade; não a plante onde a terra fique encharcada.",
    "resistencia_geada": "Tolera geadas ligeiras; proteja as plantas jovens e as de vaso nas geadas fortes.",
@@ -68706,7 +68706,7 @@
       1,
       2
      ],
-     "nota": "No verão, use rebentos com base firme (semilenhosos); no inverno, ramos maduros e duros (lenhosos), de planta-mãe identificada. A pega varia."
+     "nota": "Use material de uma planta-mãe identificada. A capacidade de enraizar varia com a maturação e as condições."
     },
     "sementeira": {
      "dificuldade": null,
@@ -68745,7 +68745,7 @@
     "o_que": "torrão; adiar se solo encharcado ou gelado; evitar plantação em calor ou seca intensos"
    },
    "adubacao": "Espalhe uma camada de folhas, casca ou composto sobre a terra, longe do tronco. Só adube mais se crescer pouco ou uma análise mostrar falta de nutrientes.",
-   "rega": "Regue em períodos secos enquanto cria raízes. Depois, só em secas prolongadas.",
+   "rega": "Regue em períodos secos enquanto a planta cria raízes. Depois, só em secas prolongadas.",
    "floracao": "Cachos de flores brancas e perfumadas no início do verão; frutos negros no outono e inverno.",
    "solo": "Prefira solo bem drenado.",
    "resistencia_geada": "Rústico no solo.",
@@ -68762,12 +68762,12 @@
    "invasora": false,
    "notas": {
     "estacas": {
-     "1": "Estacas lenhosas no inverno.",
-     "2": "Estacas lenhosas no inverno.",
-     "7": "Use ramos com base firme e ponta flexível (semilenhosos) no verão, conforme a maturação.",
-     "8": "Use ramos com base firme e ponta flexível (semilenhosos) no verão, conforme a maturação.",
-     "9": "Use ramos com base firme e ponta flexível (semilenhosos) no verão, conforme a maturação.",
-     "12": "Estacas lenhosas no inverno."
+     "1": "No inverno, use ramos maduros e duros (lenhosos).",
+     "2": "No inverno, use ramos maduros e duros (lenhosos).",
+     "7": "No verão, escolha ramos do ano com base firme e ponta flexível (semilenhosos), conforme a maturação.",
+     "8": "No verão, escolha ramos do ano com base firme e ponta flexível (semilenhosos), conforme a maturação.",
+     "9": "No verão, escolha ramos do ano com base firme e ponta flexível (semilenhosos), conforme a maturação.",
+     "12": "No inverno, use ramos maduros e duros (lenhosos)."
     }
    },
    "revisao": {
@@ -69199,7 +69199,7 @@
     10
    ],
    "adubacao": "Espalhe uma camada de folhas, casca ou composto sobre a terra, longe do tronco. Só adube mais se crescer pouco ou uma análise mostrar falta de nutrientes.",
-   "rega": "Regue em períodos secos enquanto cria raízes e os frutos crescem; depois de bem enraizado tolera alguma secura.",
+   "rega": "Regue em períodos secos enquanto a planta cria raízes e os frutos crescem; depois de bem enraizado tolera alguma secura.",
    "floracao": "Pequenas flores violeta do fim da primavera ao verão.",
    "solo": "Pouco exigente; prefere solo bem drenado.",
    "resistencia_geada": "Rústico no solo.",
@@ -69756,7 +69756,7 @@
     10
    ],
    "adubacao": "Cubra a terra com folhas, casca ou composto, afastados da base. Só adube mais se crescer pouco ou uma análise indicar falta de nutrientes.",
-   "rega": "Regue em períodos secos enquanto cria raízes. Depois, só em secas prolongadas.",
+   "rega": "Regue em períodos secos enquanto a planta cria raízes. Depois, só em secas prolongadas.",
    "floracao": "Flores vermelhas, cor-de-rosa ou brancas do fim do inverno à primavera. Alguns híbridos florescem até ao início do verão.",
    "solo": "Solo bem drenado.",
    "resistencia_geada": "Rústico no solo; as flores precoces podem queimar com geadas tardias.",
