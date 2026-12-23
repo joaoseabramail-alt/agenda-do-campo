@@ -2938,8 +2938,8 @@
      "8": "Após a colheita e com tempo seco, retire ramos secos ou cruzados até madeira sã e reduza os compridos a laterais. Evite poda de inverno: mais risco de cancro."
     },
     "colheita": {
-     "5": "Colha cerejas bem coloridas e saborosas, já maduras. Corte o pé do fruto com tesoura para não rasgar o fruto; manuseie com cuidado e conserve no frio.",
-     "6": "Colha cerejas bem coloridas e saborosas, já maduras. Corte o pé do fruto com tesoura para não rasgar o fruto; manuseie com cuidado e conserve no frio."
+     "5": "Colha cerejas bem coloridas e saborosas, já maduras. Corte o pé da cereja com tesoura para não a rasgar; manuseie com cuidado e conserve no frio.",
+     "6": "Colha cerejas bem coloridas e saborosas, já maduras. Corte o pé da cereja com tesoura para não a rasgar; manuseie com cuidado e conserve no frio."
     }
    },
    "metodo_recomendado": [
@@ -3478,7 +3478,7 @@
    "adubacao": "Ajuste o adubo à força do crescimento e à falta de nutrientes confirmada. Em vaso, use adubo para citrinos conforme o rótulo.",
    "rega": "Regue com regularidade durante o crescimento e deixe escoar o excesso. Reduza no inverno conforme a humidade e a temperatura.",
    "floracao": "A principal floração costuma ocorrer na primavera. Alguns citrinos, sobretudo limoeiros, podem voltar a florescer noutras épocas.",
-   "solo": "Solo bem drenado, com matéria orgânica. Em vaso, use terra ou mistura para vaso que escoe livremente.",
+   "solo": "Solo bem drenado, com matéria orgânica. Em vaso, use mistura para vaso que deixe escoar a água.",
    "resistencia_geada": "Sensível a geada, sobretudo nas plantas jovens, rebentos e frutos. A tolerância depende da variedade e da duração do frio.",
    "exposicao": "Sol pleno, em local abrigado.",
    "autoctone": null,
@@ -4055,7 +4055,7 @@
    "adubacao": "Ajuste o adubo à força do crescimento e à falta de nutrientes confirmada. Em vaso, use adubo para citrinos conforme o rótulo.",
    "rega": "Regue com regularidade durante o crescimento e deixe escoar o excesso. Reduza no inverno conforme a humidade e a temperatura.",
    "floracao": "A principal floração costuma ocorrer na primavera. Alguns citrinos, sobretudo limoeiros, podem voltar a florescer noutras épocas.",
-   "solo": "Solo bem drenado, com matéria orgânica. Em vaso, use terra ou mistura para vaso que escoe livremente.",
+   "solo": "Solo bem drenado, com matéria orgânica. Em vaso, use mistura para vaso que deixe escoar a água.",
    "resistencia_geada": "Proteja os frutos, a rebentação e as árvores jovens. A variedade Eureka é particularmente sensível à geada.",
    "exposicao": "Sol pleno, em local abrigado.",
    "autoctone": null,
@@ -4631,7 +4631,7 @@
    "adubacao": "Ajuste o adubo à força do crescimento e à falta de nutrientes confirmada. Em vaso, use adubo para citrinos conforme o rótulo.",
    "rega": "Regue com regularidade durante o crescimento e deixe escoar o excesso. Reduza no inverno conforme a humidade e a temperatura.",
    "floracao": "A principal floração costuma ocorrer na primavera. Alguns citrinos, sobretudo limoeiros, podem voltar a florescer noutras épocas.",
-   "solo": "Solo bem drenado, com matéria orgânica. Em vaso, use terra ou mistura para vaso que escoe livremente.",
+   "solo": "Solo bem drenado, com matéria orgânica. Em vaso, use mistura para vaso que deixe escoar a água.",
    "resistencia_geada": "Em geral tolera melhor o frio que o limoeiro Eureka. Mesmo assim, proteja árvores jovens, rebentos e frutos da geada.",
    "exposicao": "Sol pleno, em local abrigado.",
    "autoctone": null,
@@ -6753,7 +6753,7 @@
    "adubacao": "Evite excesso de azoto (nutriente que estimula folhas). Em vaso, adube moderadamente durante o crescimento.",
    "rega": "Regue na instalação e quando o solo secar durante o crescimento. Vigie mais de perto os vasos.",
    "floracao": "As flores desenvolvem-se dentro dos figos jovens. A época e o número de produções dependem da variedade.",
-   "solo": "Solo bem drenado. Em vaso, use terra ou mistura para vaso que não fique saturado.",
+   "solo": "Solo bem drenado. Em vaso, use mistura para vaso que não fique encharcada.",
    "resistencia_geada": "Os rebentos e figos jovens sofrem com geada. Proteja plantas jovens ou em vaso do frio intenso.",
    "exposicao": "Sol pleno, em local abrigado.",
    "autoctone": true,
@@ -14637,8 +14637,8 @@
     "o_que": "em vaso ou torrão"
    },
    "adubacao": "Se já cobre a terra com folhas, casca ou composto, não adube por rotina. Em vaso ou se confirmar falta de nutrientes, use adubo para plantas de solo ácido.",
-   "rega": "Mantenha o terra ou mistura para vaso regularmente húmido, sobretudo em vaso e durante o crescimento dos frutos. Prefira água da chuva quando a água da rede for calcária.",
-   "floracao": "Floresce na primavera. A época varia com a variedade; variedades de floração coincidente favorecem a polinização cruzada.",
+   "rega": "Mantenha a terra húmida, sobretudo durante o crescimento dos frutos. Em vaso, mantenha a mistura húmida sem encharcar. Prefira água da chuva se a da rede for calcária.",
+   "floracao": "Floresce na primavera. A época depende da variedade; plante variedades que floresçam ao mesmo tempo para favorecer a polinização cruzada.",
    "resistencia_geada": "O frio primaveril pode danificar as flores. Em vaso, proteja também as raízes durante períodos de frio intenso.",
    "exposicao": "Sol ou meia-sombra leve, em local abrigado. O sol favorece a produção.",
    "autoctone": null,
@@ -15587,9 +15587,9 @@
      "9": "Insira gomo em lasca ou garfo lateral no porta-enxerto; o gomo rebenta na primavera seguinte."
     },
     "colheita": {
-     "8": "Prove vários bagos do cacho: devem estar doces e com cor própria. A uva não amadurece depois de cortada. Corte o cacho inteiro pelo pé do cacho, sem esmagar bagos.",
-     "9": "Prove vários bagos do cacho: devem estar doces e com cor própria. A uva não amadurece depois de cortada. Corte o cacho inteiro pelo pé do cacho, sem esmagar bagos.",
-     "10": "Prove vários bagos do cacho: devem estar doces e com cor própria. A uva não amadurece depois de cortada. Corte o cacho inteiro pelo pé do cacho, sem esmagar bagos."
+     "8": "Prove vários bagos do cacho: devem estar doces e com cor própria. A uva não amadurece depois de cortada. Corte o cacho inteiro pelo pé, sem esmagar bagos.",
+     "9": "Prove vários bagos do cacho: devem estar doces e com cor própria. A uva não amadurece depois de cortada. Corte o cacho inteiro pelo pé, sem esmagar bagos.",
+     "10": "Prove vários bagos do cacho: devem estar doces e com cor própria. A uva não amadurece depois de cortada. Corte o cacho inteiro pelo pé, sem esmagar bagos."
     }
    },
    "metodo_recomendado": [
@@ -16711,7 +16711,7 @@
     "o_que": "em torrão"
    },
    "adubacao": "No jardim, não adube por rotina. Em vaso ou se confirmar falta de nutrientes, dê uma quantidade moderada de adubo.",
-   "rega": "Regue enquanto enraíza. Depois regue em secas prolongadas; em vaso, deixe a superfície do terra ou mistura para vaso secar entre regas.",
+   "rega": "Regue enquanto a planta cria raízes. Depois regue em secas prolongadas; em vaso, deixe secar a superfície da mistura entre regas.",
    "floracao": "Em geral da primavera ao início do verão, com novas flores em condições amenas.",
    "solo": "Solo bem drenado. Evite zonas encharcadas.",
    "resistencia_geada": "Tolera algum frio em solo drenado; geadas persistentes e solo húmido aumentam o risco.",
@@ -17449,7 +17449,7 @@
     "o_que": "em torrão"
    },
    "adubacao": "No jardim, não adube por rotina. Em vaso ou se confirmar falta de nutrientes, dê uma quantidade moderada de adubo.",
-   "rega": "Regue enquanto enraíza. Depois regue em secas prolongadas; em vaso, deixe a superfície do terra ou mistura para vaso secar entre regas.",
+   "rega": "Regue enquanto a planta cria raízes. Depois regue em secas prolongadas; em vaso, deixe secar a superfície da mistura entre regas.",
    "floracao": "Da primavera ao verão, conforme a espécie.",
    "solo": "Solo leve, mesmo pobre, com drenagem rápida.",
    "resistencia_geada": "As lavandas inglesas são em geral mais rústicas; outras espécies precisam de abrigo quando há geada.",
@@ -17860,7 +17860,7 @@
     "o_que": "em torrão"
    },
    "adubacao": "Em vaso, dê adubo durante o crescimento, seguindo o rótulo. Na terra, ajuste-o à força do crescimento e à fertilidade.",
-   "rega": "Mantenha humidade regular durante o crescimento, sem saturar o solo. Em vaso, verifique o terra ou mistura para vaso mais vezes.",
+   "rega": "Mantenha a terra húmida durante o crescimento, sem encharcar. Em vaso, verifique a humidade da mistura com mais frequência.",
    "floracao": "Pequenas flores na primavera; as femininas e masculinas ocorrem normalmente em plantas diferentes.",
    "solo": "Solo bem drenado. Evite zonas encharcadas.",
    "resistencia_geada": "Abrigue de frio forte e ventos secos. Em vaso, proteja também as raízes.",
@@ -18270,7 +18270,7 @@
     9
    ],
    "adubacao": "Em vaso, dê adubo durante o crescimento, seguindo o rótulo. Na terra, ajuste-o à força do crescimento e à fertilidade.",
-   "rega": "Mantenha humidade regular durante o crescimento, sem saturar o solo. Em vaso, verifique o terra ou mistura para vaso mais vezes.",
+   "rega": "Mantenha a terra húmida durante o crescimento, sem encharcar. Em vaso, verifique a humidade da mistura com mais frequência.",
    "floracao": "Floresce no verão; retirar as hastes florais prolonga a produção de folhas.",
    "solo": "Solo fértil e drenado, com humidade regular.",
    "resistencia_geada": "Sensível à geada. Só leve para o exterior depois de passar o frio e de as noites aquecerem.",
@@ -18642,7 +18642,7 @@
     12
    ],
    "adubacao": "Em vaso, dê adubo durante o crescimento, seguindo o rótulo. Na terra, ajuste-o à força do crescimento e à fertilidade.",
-   "rega": "Mantenha humidade regular durante o crescimento, sem saturar o solo. Em vaso, verifique o terra ou mistura para vaso mais vezes.",
+   "rega": "Mantenha a terra húmida durante o crescimento, sem encharcar. Em vaso, verifique a humidade da mistura com mais frequência.",
    "floracao": "Bienal: em geral floresce no segundo ano, se a planta ficar no terreno.",
    "solo": "Solo fértil, fresco e bem drenado.",
    "resistencia_geada": "Tolera algum frio; proteja as folhas e mudas nos períodos de geada.",
@@ -18970,7 +18970,7 @@
     "o_que": "em torrão"
    },
    "adubacao": "No jardim, não adube por rotina. Em vaso ou se confirmar falta de nutrientes, dê uma quantidade moderada de adubo.",
-   "rega": "Regue enquanto enraíza. Depois regue em secas prolongadas; em vaso, deixe a superfície do terra ou mistura para vaso secar entre regas.",
+   "rega": "Regue enquanto a planta cria raízes. Depois regue em secas prolongadas; em vaso, deixe secar a superfície da mistura entre regas.",
    "floracao": "Flores no fim da primavera e início do verão.",
    "solo": "Solo leve, drenado, de neutro a alcalino.",
    "resistencia_geada": "Tolera frio em condições drenadas; a humidade persistente no inverno aumenta o risco.",
@@ -19353,7 +19353,7 @@
     "o_que": "em torrão"
    },
    "adubacao": "No jardim, não adube por rotina. Em vaso ou se confirmar falta de nutrientes, dê uma quantidade moderada de adubo.",
-   "rega": "Regue enquanto enraíza. Depois regue em secas prolongadas; em vaso, deixe a superfície do terra ou mistura para vaso secar entre regas.",
+   "rega": "Regue enquanto a planta cria raízes. Depois regue em secas prolongadas; em vaso, deixe secar a superfície da mistura entre regas.",
    "floracao": "Em geral da primavera ao verão; confirme a espécie.",
    "solo": "Solo leve ou pedregoso, muito bem drenado.",
    "resistencia_geada": "A tolerância varia entre espécies e variedades. Confirme a rusticidade da planta identificada.",
@@ -21657,7 +21657,7 @@
     "o_que": "em torrão, em solo drenado e sem geada"
    },
    "adubacao": "Espalhe uma camada de folhas, casca ou composto sobre a terra, longe do tronco. Só adube mais se crescer pouco ou uma análise mostrar falta de nutrientes.",
-   "rega": "No primeiro ano regue em estiagem e verifique a humidade junto às raízes. Em vaso, mantenha o terra ou mistura para vaso húmido mas não encharcado.",
+   "rega": "No primeiro ano, regue em tempo seco e verifique a humidade junto às raízes. Em vaso, mantenha a mistura húmida, mas não encharcada.",
    "floracao": "Flores pequenas na primavera, habitualmente discretas.",
    "solo": "Solo rico em matéria orgânica, fresco e bem drenado. Evite solos muito alcalinos.",
    "resistencia_geada": "Tolera o frio em repouso. Geadas tardias podem danificar rebentos ou flores.",
@@ -29184,7 +29184,7 @@
     "o_que": "em torrão"
    },
    "adubacao": "Espalhe uma camada de folhas, casca ou composto sobre a terra, longe do tronco. Só adube mais se crescer pouco ou uma análise mostrar falta de nutrientes.",
-   "rega": "Regue enquanto enraíza. Depois regue em secas prolongadas; em vaso, deixe a superfície do terra ou mistura para vaso secar entre regas.",
+   "rega": "Regue enquanto a planta cria raízes. Depois regue em secas prolongadas; em vaso, deixe secar a superfície da mistura entre regas.",
    "floracao": "Estróbilos masculinos e femininos na primavera; não tem flores verdadeiras.",
    "solo": "Solo bem drenado, incluindo arenoso. Evite encharcamento.",
    "resistencia_geada": "As plantas jovens são mais vulneráveis a geadas fortes.",
@@ -30923,7 +30923,7 @@
     "o_que": "em torrão"
    },
    "adubacao": "Espalhe uma camada de folhas, casca ou composto sobre a terra, longe do tronco. Só adube mais se crescer pouco ou uma análise mostrar falta de nutrientes.",
-   "rega": "Regue enquanto enraíza. Depois regue em secas prolongadas; em vaso, deixe a superfície do terra ou mistura para vaso secar entre regas.",
+   "rega": "Regue enquanto a planta cria raízes. Depois regue em secas prolongadas; em vaso, deixe secar a superfície da mistura entre regas.",
    "floracao": "Flores discretas na primavera, incluindo amentilhos masculinos.",
    "solo": "Solo drenado, em geral ácido ou pouco calcário. Evite saturação prolongada.",
    "resistencia_geada": "Prefere invernos moderados; plantas jovens são mais vulneráveis a geadas fortes.",
@@ -36072,7 +36072,7 @@
     }
    ],
    "adubacao": "Em vaso, dê adubo durante o crescimento, seguindo o rótulo. Na terra, ajuste-o à força do crescimento e à fertilidade.",
-   "rega": "Mantenha humidade regular durante o crescimento, sem saturar o solo. Em vaso, verifique o terra ou mistura para vaso mais vezes.",
+   "rega": "Mantenha a terra húmida durante o crescimento, sem encharcar. Em vaso, verifique a humidade da mistura com mais frequência.",
    "floracao": "Habitualmente do fim do verão ao outono. A época depende da variedade e do comprimento do dia.",
    "solo": "Solo fértil, fresco e bem drenado.",
    "resistencia_geada": "A tolerância varia entre espécies e variedades. Confirme a rusticidade da planta identificada.",
@@ -37829,7 +37829,7 @@
     "o_que": "em torrão"
    },
    "adubacao": "Em vaso, dê adubo durante o crescimento, seguindo o rótulo. Na terra, ajuste-o à força do crescimento e à fertilidade.",
-   "rega": "Mantenha humidade regular durante o crescimento, sem saturar o solo. Em vaso, verifique o terra ou mistura para vaso mais vezes.",
+   "rega": "Mantenha a terra húmida durante o crescimento, sem encharcar. Em vaso, verifique a humidade da mistura com mais frequência.",
    "floracao": "Do verão ao outono, em função do tipo de fúcsia.",
    "solo": "Solo fértil, fresco e bem drenado.",
    "resistencia_geada": "As fúcsias rústicas diferem das tenras; proteja estas últimas da geada.",
@@ -38764,7 +38764,7 @@
    },
    "adubacao": "Espalhe uma camada de folhas, casca ou composto sobre a terra, longe do tronco. Só adube mais se crescer pouco ou uma análise mostrar falta de nutrientes.",
    "rega": "Regue em períodos secos durante a instalação, com água suficiente para humedecer a zona das raízes. Depois, ajuste à chuva e à humidade do solo.",
-   "floracao": "Em muitos variedades, do fim do outono ao fim do inverno; confirme a espécie.",
+   "floracao": "Em muitas variedades, do fim do outono ao fim do inverno; confirme a espécie.",
    "solo": "Solo rico em matéria orgânica, fresco e drenado, preferencialmente ácido a neutro.",
    "resistencia_geada": "A tolerância varia entre espécies e variedades. Confirme a rusticidade da planta identificada.",
    "exposicao": "Sol ou meia-sombra.",
@@ -41029,7 +41029,7 @@
    },
    "adubacao": null,
    "rega": null,
-   "floracao": "Flores do fim da primavera ao outono. Espécie invasora: não variedade nem propagar.",
+   "floracao": "Flores do fim da primavera ao outono. Espécie invasora: não a cultive nem propague.",
    "solo": null,
    "resistencia_geada": null,
    "exposicao": null,
@@ -41934,7 +41934,7 @@
     "o_que": "em torrão"
    },
    "adubacao": "Em vaso, dê adubo durante o crescimento, seguindo o rótulo. Na terra, ajuste-o à força do crescimento e à fertilidade.",
-   "rega": "Mantenha humidade regular durante o crescimento, sem saturar o solo. Em vaso, verifique o terra ou mistura para vaso mais vezes.",
+   "rega": "Mantenha a terra húmida durante o crescimento, sem encharcar. Em vaso, verifique a humidade da mistura com mais frequência.",
    "floracao": "Inflorescências cilíndricas sobretudo do fim da primavera ao verão.",
    "solo": "Solo fértil e bem drenado, preferencialmente com pH ácido a neutro.",
    "resistencia_geada": "Escolha um local quente e abrigado. Evite baixas sujeitas a geadas e proteja os vasos no inverno.",
@@ -42797,7 +42797,7 @@
       10,
       11
      ],
-     "nota": "Recolha frutos maduros, separe e limpe as sementes e semeie no outono. Sementes e folhas são tóxicas por ingestão; manusear sem ingerir."
+     "nota": "Recolha frutos maduros, separe e limpe as sementes e semeie no outono. Sementes e folhas são tóxicas se ingeridas; manuseie-as sem as levar à boca."
     },
     "alporquia": {
      "dificuldade": 1,
@@ -43226,7 +43226,7 @@
     "o_que": "mudas de viveiro"
    },
    "adubacao": "Em vaso, dê adubo durante o crescimento, seguindo o rótulo. Na terra, ajuste-o à força do crescimento e à fertilidade.",
-   "rega": "Mantenha humidade regular durante o crescimento, sem saturar o solo. Em vaso, verifique o terra ou mistura para vaso mais vezes.",
+   "rega": "Mantenha a terra húmida durante o crescimento, sem encharcar. Em vaso, verifique a humidade da mistura com mais frequência.",
    "floracao": "Pequenas flores claras no verão ou início do outono.",
    "solo": "Solo bem drenado. Evite zonas encharcadas.",
    "resistencia_geada": "Sensível a geadas. Proteja em local abrigado e mantenha os vasos sem geada no inverno.",
@@ -44064,7 +44064,7 @@
     "o_que": "em torrão"
    },
    "adubacao": "Espalhe uma camada de folhas, casca ou composto sobre a terra, longe do tronco. Só adube mais se crescer pouco ou uma análise mostrar falta de nutrientes.",
-   "rega": "Regue enquanto enraíza. Depois regue em secas prolongadas; em vaso, deixe a superfície do terra ou mistura para vaso secar entre regas.",
+   "rega": "Regue enquanto a planta cria raízes. Depois regue em secas prolongadas; em vaso, deixe secar a superfície da mistura entre regas.",
    "floracao": "Flores perfumadas na primavera ou início do verão.",
    "solo": "Solo bem drenado. Evite zonas encharcadas.",
    "resistencia_geada": "Escolha um local quente e abrigado. Evite baixas sujeitas a geadas e proteja os vasos no inverno.",
@@ -44527,7 +44527,7 @@
     "o_que": "em torrão"
    },
    "adubacao": "Em vaso, dê adubo durante o crescimento, seguindo o rótulo. Na terra, ajuste-o à força do crescimento e à fertilidade.",
-   "rega": "Mantenha humidade regular durante o crescimento, sem saturar o solo. Em vaso, verifique o terra ou mistura para vaso mais vezes.",
+   "rega": "Mantenha a terra húmida durante o crescimento, sem encharcar. Em vaso, verifique a humidade da mistura com mais frequência.",
    "floracao": "Flores roxas habitualmente do fim do verão ao outono.",
    "solo": "Substrato fértil, húmido mas bem drenado.",
    "resistencia_geada": "Sensível a geadas. Proteja em local abrigado e mantenha os vasos sem geada no inverno.",
@@ -44986,7 +44986,7 @@
     ],
     "o_que": "raiz nua ou torrão, em repouso e sem encharcamento"
    },
-   "adubacao": "Use composto e ajuste o adubo à força do crescimento. Em vaso, siga a quantidade indicada no rótulo do adubo para roseiras.",
+   "adubacao": "Use composto e ajuste o adubo à força do crescimento. Em vaso, durante o crescimento, siga a quantidade indicada no rótulo do adubo para roseiras.",
    "rega": "Regue em estiagem e durante a instalação, de preferência na base. Em vaso, controle a humidade com frequência.",
    "floracao": "Da primavera ao outono, em função de a variedade ser remontante ou de floração única.",
    "solo": "Solo fértil, profundo, fresco e drenado.",
@@ -45856,7 +45856,7 @@
     "o_que": "raiz nua ou torrão, em repouso e sem encharcamento"
    },
    "adubacao": "No jardim, não adube por rotina. Em vaso ou se confirmar falta de nutrientes, dê uma quantidade moderada de adubo.",
-   "rega": "Regue enquanto enraíza. Depois regue em secas prolongadas; em vaso, deixe a superfície do terra ou mistura para vaso secar entre regas.",
+   "rega": "Regue enquanto a planta cria raízes. Depois regue em secas prolongadas; em vaso, deixe secar a superfície da mistura entre regas.",
    "floracao": "Pode florir na primavera ou no verão, conforme a espécie.",
    "solo": "Solo drenado. Várias espécies toleram salinidade e solos pobres.",
    "resistencia_geada": "A tolerância varia entre espécies e variedades. Confirme a rusticidade da planta identificada.",
@@ -56468,8 +56468,8 @@
    "notas": {
     "plantar": {
      "2": "Semeie num tabuleiro de sementeira aquecido e com boa luz; uma parede abrigada não substitui o calor necessário à germinação.",
-     "3": "Semeie num tabuleiro de sementeira quente e luminoso; ainda não transplantar para o frio.",
-     "4": "Mantenha protegido; habitue gradualmente ao exterior antes do transplante. Não decidir por uma data fixa do fim das geadas.",
+     "3": "Semeie num tabuleiro de sementeira quente e luminoso; não transplante ainda para o frio.",
+     "4": "Mantenha protegido; habitue gradualmente ao exterior antes do transplante. Não decida por uma data fixa do fim das geadas.",
      "5": "Transplantar após aclimatação, sem risco de geada e com noites suficientemente quentes; adiar se continuar frio.",
      "6": "Transplantar plantas aclimatadas; manter rega regular durante a instalação."
     },
@@ -58549,9 +58549,9 @@
     }
    ],
    "adubacao": null,
-   "rega": "O intervalo depende da espécie e da estação. Para muitas suculentas de vaso, deixe o terra ou mistura para vaso secar entre regas e evite água acumulada.",
+   "rega": "O intervalo depende da espécie e da estação. Para muitas suculentas em vaso, deixe a mistura secar entre regas e evite água acumulada.",
    "floracao": null,
-   "solo": "Para muitas suculentas de vaso, use terra ou mistura para vaso muito drenante. Confirme primeiro a espécie e o seu estatuto.",
+   "solo": "Para muitas suculentas em vaso, use mistura que escoe bem a água. Confirme primeiro a espécie e o seu estatuto.",
    "resistencia_geada": "A tolerância varia muito. Identifique a espécie antes de a deixar no exterior durante geadas.",
    "exposicao": null,
    "autoctone": null,
@@ -58917,7 +58917,7 @@
     "o_que": "em torrão"
    },
    "adubacao": "Cubra a terra com folhas, casca ou composto. Evite excesso de azoto, que favorece folhas em vez de flores.",
-   "rega": "No solo, regue em tempo seco durante a instalação. Em vaso, deixe secar entre regas. No inverno só regue com o terra ou mistura para vaso seco.",
+   "rega": "No solo, regue em tempo seco enquanto enraíza. Em vaso, deixe a mistura secar entre regas; no inverno, regue só quando estiver seca.",
    "floracao": "Flores azul-violeta no fim da primavera, por vezes de novo no fim do verão.",
    "solo": "Solo leve e bem drenado. Evite encharcamento.",
    "resistencia_geada": "Sensível à geada. Abrigue os vasos no inverno.",
@@ -62352,7 +62352,7 @@
    "adubacao": "Espalhe uma camada de folhas, casca ou composto sobre a terra, longe do tronco. Só adube mais se crescer pouco ou uma análise mostrar falta de nutrientes.",
    "rega": "Regue em períodos secos durante a instalação, com água suficiente para humedecer a zona das raízes. Depois, ajuste à chuva e à humidade do solo.",
    "floracao": "Amentilhos na primavera, com a saída das folhas.",
-   "solo": "Indiferente ao tipo de terra ou mistura para vaso; escolha solo com drenagem e humidade suficientes para a instalação. Evite encharcamento.",
+   "solo": "Indiferente ao tipo de solo; escolha um local com drenagem e humidade suficientes para a planta criar raízes. Evite encharcamento.",
    "resistencia_geada": "Proteja as plantas jovens de geadas fortes até se estabelecerem.",
    "exposicao": "Local luminoso. Em viveiro, resguarde as plântulas do sol forte no verão.",
    "revisoes_anteriores": [
@@ -65026,7 +65026,7 @@
    "adubacao": "Espalhe uma camada de folhas, casca ou composto sobre a terra, longe do tronco. Só adube mais se crescer pouco ou uma análise mostrar falta de nutrientes.",
    "rega": "Regue em períodos secos durante a instalação, com água suficiente para humedecer a zona das raízes. Depois, ajuste à chuva e à humidade do solo.",
    "floracao": "Flores brancas na primavera; pequenos frutos procurados pela fauna.",
-   "solo": "Indiferente ao terra ou mistura para vaso; ocorre em orlas e clareiras de bosques, matagais e sebes. Prefira solo bem drenado.",
+   "solo": "Indiferente ao tipo de solo; ocorre em orlas e clareiras de bosques, matagais e sebes. Prefira solo bem drenado.",
    "resistencia_geada": "Rústica.",
    "exposicao": "Sol pleno.",
    "divisao": [
@@ -66708,7 +66708,7 @@
     ],
     "o_que": "torrão ou vaso"
    },
-   "adubacao": "Evite excessos: não use automaticamente o adubo dos outros citrinos. Faça pequenas aplicações conforme o crescimento, a terra e o rótulo.",
+   "adubacao": "Evite excessos: não copie as doses nem a frequência de adubação dos outros citrinos. Faça pequenas aplicações conforme o crescimento, a terra e o rótulo.",
    "rega": "Mantenha a terra húmida sem encharcar, sobretudo em vaso e durante o crescimento dos frutos.",
    "floracao": "Flores brancas, sobretudo na primavera.",
    "solo": "Solo ligeiramente ácido a neutro, bem drenado.",
@@ -68758,7 +68758,7 @@
     "sem",
     "estacas"
    ],
-   "nota_variedade": "Não confundir Ligustrum lucidum com L. japonicum pelo nome comum. Para conservar uma variedade, use propagação vegetativa de material identificado.",
+   "nota_variedade": "Distinga Ligustrum lucidum de L. japonicum, apesar do nome comum. Para conservar uma variedade, use material identificado e reprodução vegetativa.",
    "invasora": false,
    "notas": {
     "estacas": {

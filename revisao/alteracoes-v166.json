@@ -1,0 +1,295 @@
+{
+  "versao": "v166",
+  "base_commit": "5a532f3",
+  "base_sha256": "635358314675e99b332b95bf942cd79c3b2f935cad81cba73feed5d0b4ba2573",
+  "output_sha256": "fc7e1bb7ff58b45f7ec4066fe0a91caf46c02e43a1e70881ba314769fda5d18a",
+  "alteracoes": [
+    {
+      "id": "mirtilo",
+      "campo": "rega",
+      "antes": "Mantenha o terra ou mistura para vaso regularmente húmido, sobretudo em vaso e durante o crescimento dos frutos. Prefira água da chuva quando a água da rede for calcária.",
+      "depois": "Mantenha a terra húmida, sobretudo durante o crescimento dos frutos. Em vaso, mantenha a mistura húmida sem encharcar. Prefira água da chuva se a da rede for calcária.",
+      "condicoes_conservadas": "Rega e drenagem preservadas; em vaso usa mistura própria, no terreno usa solo"
+    },
+    {
+      "id": "alecrim",
+      "campo": "rega",
+      "antes": "Regue enquanto enraíza. Depois regue em secas prolongadas; em vaso, deixe a superfície do terra ou mistura para vaso secar entre regas.",
+      "depois": "Regue enquanto a planta cria raízes. Depois regue em secas prolongadas; em vaso, deixe secar a superfície da mistura entre regas.",
+      "condicoes_conservadas": "Rega e drenagem preservadas; em vaso usa mistura própria, no terreno usa solo"
+    },
+    {
+      "id": "lavanda",
+      "campo": "rega",
+      "antes": "Regue enquanto enraíza. Depois regue em secas prolongadas; em vaso, deixe a superfície do terra ou mistura para vaso secar entre regas.",
+      "depois": "Regue enquanto a planta cria raízes. Depois regue em secas prolongadas; em vaso, deixe secar a superfície da mistura entre regas.",
+      "condicoes_conservadas": "Rega e drenagem preservadas; em vaso usa mistura própria, no terreno usa solo"
+    },
+    {
+      "id": "salva",
+      "campo": "rega",
+      "antes": "Regue enquanto enraíza. Depois regue em secas prolongadas; em vaso, deixe a superfície do terra ou mistura para vaso secar entre regas.",
+      "depois": "Regue enquanto a planta cria raízes. Depois regue em secas prolongadas; em vaso, deixe secar a superfície da mistura entre regas.",
+      "condicoes_conservadas": "Rega e drenagem preservadas; em vaso usa mistura própria, no terreno usa solo"
+    },
+    {
+      "id": "tomilho",
+      "campo": "rega",
+      "antes": "Regue enquanto enraíza. Depois regue em secas prolongadas; em vaso, deixe a superfície do terra ou mistura para vaso secar entre regas.",
+      "depois": "Regue enquanto a planta cria raízes. Depois regue em secas prolongadas; em vaso, deixe secar a superfície da mistura entre regas.",
+      "condicoes_conservadas": "Rega e drenagem preservadas; em vaso usa mistura própria, no terreno usa solo"
+    },
+    {
+      "id": "pinheiro_manso",
+      "campo": "rega",
+      "antes": "Regue enquanto enraíza. Depois regue em secas prolongadas; em vaso, deixe a superfície do terra ou mistura para vaso secar entre regas.",
+      "depois": "Regue enquanto a planta cria raízes. Depois regue em secas prolongadas; em vaso, deixe secar a superfície da mistura entre regas.",
+      "condicoes_conservadas": "Rega e drenagem preservadas; em vaso usa mistura própria, no terreno usa solo"
+    },
+    {
+      "id": "sobreiro",
+      "campo": "rega",
+      "antes": "Regue enquanto enraíza. Depois regue em secas prolongadas; em vaso, deixe a superfície do terra ou mistura para vaso secar entre regas.",
+      "depois": "Regue enquanto a planta cria raízes. Depois regue em secas prolongadas; em vaso, deixe secar a superfície da mistura entre regas.",
+      "condicoes_conservadas": "Rega e drenagem preservadas; em vaso usa mistura própria, no terreno usa solo"
+    },
+    {
+      "id": "pitosporo",
+      "campo": "rega",
+      "antes": "Regue enquanto enraíza. Depois regue em secas prolongadas; em vaso, deixe a superfície do terra ou mistura para vaso secar entre regas.",
+      "depois": "Regue enquanto a planta cria raízes. Depois regue em secas prolongadas; em vaso, deixe secar a superfície da mistura entre regas.",
+      "condicoes_conservadas": "Rega e drenagem preservadas; em vaso usa mistura própria, no terreno usa solo"
+    },
+    {
+      "id": "tamargueira",
+      "campo": "rega",
+      "antes": "Regue enquanto enraíza. Depois regue em secas prolongadas; em vaso, deixe a superfície do terra ou mistura para vaso secar entre regas.",
+      "depois": "Regue enquanto a planta cria raízes. Depois regue em secas prolongadas; em vaso, deixe secar a superfície da mistura entre regas.",
+      "condicoes_conservadas": "Rega e drenagem preservadas; em vaso usa mistura própria, no terreno usa solo"
+    },
+    {
+      "id": "loureiro",
+      "campo": "rega",
+      "antes": "Mantenha humidade regular durante o crescimento, sem saturar o solo. Em vaso, verifique o terra ou mistura para vaso mais vezes.",
+      "depois": "Mantenha a terra húmida durante o crescimento, sem encharcar. Em vaso, verifique a humidade da mistura com mais frequência.",
+      "condicoes_conservadas": "Rega e drenagem preservadas; em vaso usa mistura própria, no terreno usa solo"
+    },
+    {
+      "id": "manjericao",
+      "campo": "rega",
+      "antes": "Mantenha humidade regular durante o crescimento, sem saturar o solo. Em vaso, verifique o terra ou mistura para vaso mais vezes.",
+      "depois": "Mantenha a terra húmida durante o crescimento, sem encharcar. Em vaso, verifique a humidade da mistura com mais frequência.",
+      "condicoes_conservadas": "Rega e drenagem preservadas; em vaso usa mistura própria, no terreno usa solo"
+    },
+    {
+      "id": "salsa",
+      "campo": "rega",
+      "antes": "Mantenha humidade regular durante o crescimento, sem saturar o solo. Em vaso, verifique o terra ou mistura para vaso mais vezes.",
+      "depois": "Mantenha a terra húmida durante o crescimento, sem encharcar. Em vaso, verifique a humidade da mistura com mais frequência.",
+      "condicoes_conservadas": "Rega e drenagem preservadas; em vaso usa mistura própria, no terreno usa solo"
+    },
+    {
+      "id": "crisantemo",
+      "campo": "rega",
+      "antes": "Mantenha humidade regular durante o crescimento, sem saturar o solo. Em vaso, verifique o terra ou mistura para vaso mais vezes.",
+      "depois": "Mantenha a terra húmida durante o crescimento, sem encharcar. Em vaso, verifique a humidade da mistura com mais frequência.",
+      "condicoes_conservadas": "Rega e drenagem preservadas; em vaso usa mistura própria, no terreno usa solo"
+    },
+    {
+      "id": "fucsia",
+      "campo": "rega",
+      "antes": "Mantenha humidade regular durante o crescimento, sem saturar o solo. Em vaso, verifique o terra ou mistura para vaso mais vezes.",
+      "depois": "Mantenha a terra húmida durante o crescimento, sem encharcar. Em vaso, verifique a humidade da mistura com mais frequência.",
+      "condicoes_conservadas": "Rega e drenagem preservadas; em vaso usa mistura própria, no terreno usa solo"
+    },
+    {
+      "id": "limpa_garrafas",
+      "campo": "rega",
+      "antes": "Mantenha humidade regular durante o crescimento, sem saturar o solo. Em vaso, verifique o terra ou mistura para vaso mais vezes.",
+      "depois": "Mantenha a terra húmida durante o crescimento, sem encharcar. Em vaso, verifique a humidade da mistura com mais frequência.",
+      "condicoes_conservadas": "Rega e drenagem preservadas; em vaso usa mistura própria, no terreno usa solo"
+    },
+    {
+      "id": "lucia_lima",
+      "campo": "rega",
+      "antes": "Mantenha humidade regular durante o crescimento, sem saturar o solo. Em vaso, verifique o terra ou mistura para vaso mais vezes.",
+      "depois": "Mantenha a terra húmida durante o crescimento, sem encharcar. Em vaso, verifique a humidade da mistura com mais frequência.",
+      "condicoes_conservadas": "Rega e drenagem preservadas; em vaso usa mistura própria, no terreno usa solo"
+    },
+    {
+      "id": "quaresmeira",
+      "campo": "rega",
+      "antes": "Mantenha humidade regular durante o crescimento, sem saturar o solo. Em vaso, verifique o terra ou mistura para vaso mais vezes.",
+      "depois": "Mantenha a terra húmida durante o crescimento, sem encharcar. Em vaso, verifique a humidade da mistura com mais frequência.",
+      "condicoes_conservadas": "Rega e drenagem preservadas; em vaso usa mistura própria, no terreno usa solo"
+    },
+    {
+      "id": "bordo_japones",
+      "campo": "rega",
+      "antes": "No primeiro ano regue em estiagem e verifique a humidade junto às raízes. Em vaso, mantenha o terra ou mistura para vaso húmido mas não encharcado.",
+      "depois": "No primeiro ano, regue em tempo seco e verifique a humidade junto às raízes. Em vaso, mantenha a mistura húmida, mas não encharcada.",
+      "condicoes_conservadas": "Rega e drenagem preservadas; em vaso usa mistura própria, no terreno usa solo"
+    },
+    {
+      "id": "suculentas",
+      "campo": "rega",
+      "antes": "O intervalo depende da espécie e da estação. Para muitas suculentas de vaso, deixe o terra ou mistura para vaso secar entre regas e evite água acumulada.",
+      "depois": "O intervalo depende da espécie e da estação. Para muitas suculentas em vaso, deixe a mistura secar entre regas e evite água acumulada.",
+      "condicoes_conservadas": "Rega e drenagem preservadas; em vaso usa mistura própria, no terreno usa solo"
+    },
+    {
+      "id": "jacaranda",
+      "campo": "rega",
+      "antes": "No solo, regue em tempo seco durante a instalação. Em vaso, deixe secar entre regas. No inverno só regue com o terra ou mistura para vaso seco.",
+      "depois": "No solo, regue em tempo seco enquanto enraíza. Em vaso, deixe a mistura secar entre regas; no inverno, regue só quando estiver seca.",
+      "condicoes_conservadas": "Rega e drenagem preservadas; em vaso usa mistura própria, no terreno usa solo"
+    },
+    {
+      "id": "laranjeira",
+      "campo": "solo",
+      "antes": "Solo bem drenado, com matéria orgânica. Em vaso, use terra ou mistura para vaso que escoe livremente.",
+      "depois": "Solo bem drenado, com matéria orgânica. Em vaso, use mistura para vaso que deixe escoar a água.",
+      "condicoes_conservadas": "Solo natural ou mistura para vaso corretamente distinguidos; drenagem e habitat preservados"
+    },
+    {
+      "id": "limoeiro",
+      "campo": "solo",
+      "antes": "Solo bem drenado, com matéria orgânica. Em vaso, use terra ou mistura para vaso que escoe livremente.",
+      "depois": "Solo bem drenado, com matéria orgânica. Em vaso, use mistura para vaso que deixe escoar a água.",
+      "condicoes_conservadas": "Solo natural ou mistura para vaso corretamente distinguidos; drenagem e habitat preservados"
+    },
+    {
+      "id": "tangerineira",
+      "campo": "solo",
+      "antes": "Solo bem drenado, com matéria orgânica. Em vaso, use terra ou mistura para vaso que escoe livremente.",
+      "depois": "Solo bem drenado, com matéria orgânica. Em vaso, use mistura para vaso que deixe escoar a água.",
+      "condicoes_conservadas": "Solo natural ou mistura para vaso corretamente distinguidos; drenagem e habitat preservados"
+    },
+    {
+      "id": "figueira",
+      "campo": "solo",
+      "antes": "Solo bem drenado. Em vaso, use terra ou mistura para vaso que não fique saturado.",
+      "depois": "Solo bem drenado. Em vaso, use mistura para vaso que não fique encharcada.",
+      "condicoes_conservadas": "Solo natural ou mistura para vaso corretamente distinguidos; drenagem e habitat preservados"
+    },
+    {
+      "id": "suculentas",
+      "campo": "solo",
+      "antes": "Para muitas suculentas de vaso, use terra ou mistura para vaso muito drenante. Confirme primeiro a espécie e o seu estatuto.",
+      "depois": "Para muitas suculentas em vaso, use mistura que escoe bem a água. Confirme primeiro a espécie e o seu estatuto.",
+      "condicoes_conservadas": "Solo natural ou mistura para vaso corretamente distinguidos; drenagem e habitat preservados"
+    },
+    {
+      "id": "carvalho_cerquinho",
+      "campo": "solo",
+      "antes": "Indiferente ao tipo de terra ou mistura para vaso; escolha solo com drenagem e humidade suficientes para a instalação. Evite encharcamento.",
+      "depois": "Indiferente ao tipo de solo; escolha um local com drenagem e humidade suficientes para a planta criar raízes. Evite encharcamento.",
+      "condicoes_conservadas": "Solo natural ou mistura para vaso corretamente distinguidos; drenagem e habitat preservados"
+    },
+    {
+      "id": "pereira_brava",
+      "campo": "solo",
+      "antes": "Indiferente ao terra ou mistura para vaso; ocorre em orlas e clareiras de bosques, matagais e sebes. Prefira solo bem drenado.",
+      "depois": "Indiferente ao tipo de solo; ocorre em orlas e clareiras de bosques, matagais e sebes. Prefira solo bem drenado.",
+      "condicoes_conservadas": "Solo natural ou mistura para vaso corretamente distinguidos; drenagem e habitat preservados"
+    },
+    {
+      "id": "lantana",
+      "campo": "floracao",
+      "antes": "Flores do fim da primavera ao outono. Espécie invasora: não variedade nem propagar.",
+      "depois": "Flores do fim da primavera ao outono. Espécie invasora: não a cultive nem propague.",
+      "condicoes_conservadas": "Proibição de cultivar e propagar restaurada sem alterar época de floração"
+    },
+    {
+      "id": "hamamelis",
+      "campo": "floracao",
+      "antes": "Em muitos variedades, do fim do outono ao fim do inverno; confirme a espécie.",
+      "depois": "Em muitas variedades, do fim do outono ao fim do inverno; confirme a espécie.",
+      "condicoes_conservadas": "Época e reserva taxonómica preservadas"
+    },
+    {
+      "id": "mirtilo",
+      "campo": "floracao",
+      "antes": "Floresce na primavera. A época varia com a variedade; variedades de floração coincidente favorecem a polinização cruzada.",
+      "depois": "Floresce na primavera. A época depende da variedade; plante variedades que floresçam ao mesmo tempo para favorecer a polinização cruzada.",
+      "condicoes_conservadas": "Floração e requisito de polinização cruzada mantidos"
+    },
+    {
+      "id": "cerejeira",
+      "campo": "notas.colheita.5",
+      "antes": "Colha cerejas bem coloridas e saborosas, já maduras. Corte o pé do fruto com tesoura para não rasgar o fruto; manuseie com cuidado e conserve no frio.",
+      "depois": "Colha cerejas bem coloridas e saborosas, já maduras. Corte o pé da cereja com tesoura para não a rasgar; manuseie com cuidado e conserve no frio.",
+      "condicoes_conservadas": "Fruta madura, corte com tesoura, manuseamento e conservação no frio"
+    },
+    {
+      "id": "cerejeira",
+      "campo": "notas.colheita.6",
+      "antes": "Colha cerejas bem coloridas e saborosas, já maduras. Corte o pé do fruto com tesoura para não rasgar o fruto; manuseie com cuidado e conserve no frio.",
+      "depois": "Colha cerejas bem coloridas e saborosas, já maduras. Corte o pé da cereja com tesoura para não a rasgar; manuseie com cuidado e conserve no frio.",
+      "condicoes_conservadas": "Fruta madura, corte com tesoura, manuseamento e conservação no frio"
+    },
+    {
+      "id": "uva_mesa",
+      "campo": "notas.colheita.8",
+      "antes": "Prove vários bagos do cacho: devem estar doces e com cor própria. A uva não amadurece depois de cortada. Corte o cacho inteiro pelo pé do cacho, sem esmagar bagos.",
+      "depois": "Prove vários bagos do cacho: devem estar doces e com cor própria. A uva não amadurece depois de cortada. Corte o cacho inteiro pelo pé, sem esmagar bagos.",
+      "condicoes_conservadas": "Maturação, prova, cacho inteiro e cuidado com os bagos"
+    },
+    {
+      "id": "uva_mesa",
+      "campo": "notas.colheita.9",
+      "antes": "Prove vários bagos do cacho: devem estar doces e com cor própria. A uva não amadurece depois de cortada. Corte o cacho inteiro pelo pé do cacho, sem esmagar bagos.",
+      "depois": "Prove vários bagos do cacho: devem estar doces e com cor própria. A uva não amadurece depois de cortada. Corte o cacho inteiro pelo pé, sem esmagar bagos.",
+      "condicoes_conservadas": "Maturação, prova, cacho inteiro e cuidado com os bagos"
+    },
+    {
+      "id": "uva_mesa",
+      "campo": "notas.colheita.10",
+      "antes": "Prove vários bagos do cacho: devem estar doces e com cor própria. A uva não amadurece depois de cortada. Corte o cacho inteiro pelo pé do cacho, sem esmagar bagos.",
+      "depois": "Prove vários bagos do cacho: devem estar doces e com cor própria. A uva não amadurece depois de cortada. Corte o cacho inteiro pelo pé, sem esmagar bagos.",
+      "condicoes_conservadas": "Maturação, prova, cacho inteiro e cuidado com os bagos"
+    },
+    {
+      "id": "roseira",
+      "campo": "adubacao",
+      "antes": "Use composto e ajuste o adubo à força do crescimento. Em vaso, siga a quantidade indicada no rótulo do adubo para roseiras.",
+      "depois": "Use composto e ajuste o adubo à força do crescimento. Em vaso, durante o crescimento, siga a quantidade indicada no rótulo do adubo para roseiras.",
+      "condicoes_conservadas": "Composto, crescimento e rótulo; condição temporal em vaso recuperada"
+    },
+    {
+      "id": "lima_dedo",
+      "campo": "adubacao",
+      "antes": "Evite excessos: não use automaticamente o adubo dos outros citrinos. Faça pequenas aplicações conforme o crescimento, a terra e o rótulo.",
+      "depois": "Evite excessos: não copie as doses nem a frequência de adubação dos outros citrinos. Faça pequenas aplicações conforme o crescimento, a terra e o rótulo.",
+      "condicoes_conservadas": "Doses, frequência, solo, crescimento e rótulo preservados"
+    },
+    {
+      "id": "louro_cerejo",
+      "campo": "propagacao.sementeira.nota",
+      "antes": "Recolha frutos maduros, separe e limpe as sementes e semeie no outono. Sementes e folhas são tóxicas por ingestão; manusear sem ingerir.",
+      "depois": "Recolha frutos maduros, separe e limpe as sementes e semeie no outono. Sementes e folhas são tóxicas se ingeridas; manuseie-as sem as levar à boca.",
+      "condicoes_conservadas": "Sementeira de outono e aviso de toxicidade de sementes e folhas"
+    },
+    {
+      "id": "pimento_padron",
+      "campo": "notas.plantar.3",
+      "antes": "Semeie num tabuleiro de sementeira quente e luminoso; ainda não transplantar para o frio.",
+      "depois": "Semeie num tabuleiro de sementeira quente e luminoso; não transplante ainda para o frio.",
+      "condicoes_conservadas": "Calor e luz para germinação; adiamento do transplante"
+    },
+    {
+      "id": "pimento_padron",
+      "campo": "notas.plantar.4",
+      "antes": "Mantenha protegido; habitue gradualmente ao exterior antes do transplante. Não decidir por uma data fixa do fim das geadas.",
+      "depois": "Mantenha protegido; habitue gradualmente ao exterior antes do transplante. Não decida por uma data fixa do fim das geadas.",
+      "condicoes_conservadas": "Proteção, adaptação gradual e avaliação real da geada"
+    },
+    {
+      "id": "alfeneiro_japao",
+      "campo": "nota_variedade",
+      "antes": "Não confundir Ligustrum lucidum com L. japonicum pelo nome comum. Para conservar uma variedade, use propagação vegetativa de material identificado.",
+      "depois": "Distinga Ligustrum lucidum de L. japonicum, apesar do nome comum. Para conservar uma variedade, use material identificado e reprodução vegetativa.",
+      "condicoes_conservadas": "Nomes científicos e fidelidade da variedade conservados"
+    }
+  ]
+}

@@ -5,7 +5,7 @@ const current=fs.readFileSync('plantas.json','utf8');
 const base=hash(current)===m.base_sha256?current:(process.env.AGENDA_V165_BASE?fs.readFileSync(process.env.AGENDA_V165_BASE,'utf8'):show('9a876fc','plantas.json'));
 const output=generate(base),old=JSON.parse(base),next=JSON.parse(output);
 if(process.argv.includes('--aplicar')){assert.equal(hash(current),m.base_sha256,'--aplicar exige a BASE');fs.writeFileSync('plantas.json',output);}
-if(process.argv.includes('--verificar'))assert.equal(hash(fs.readFileSync('plantas.json','utf8')),m.output_sha256,'OUTPUT plantas diferente');
+if(process.argv.includes('--verificar')){const seen=hash(fs.readFileSync('plantas.json','utf8'));const historical=seen===m.output_sha256?fs.readFileSync('plantas.json','utf8'):show('5a532f3','plantas.json');assert.equal(hash(historical),m.output_sha256,'OUTPUT histórico v165 diferente');}
 const om=new Map(old.plantas.map(p=>[p.id,p])),nm=new Map(next.plantas.map(p=>[p.id,p]));
 const nums=s=>[...String(s).matchAll(/\d+(?:[.,–/-]\d+)*/g)].map(x=>x[0]).sort();
 const allow=new Set(['poda','notas','propagacao','divisao','adubacao','rega','solo','floracao','resistencia_geada','toxicidade','nota_variedade','nota_sardoura','sementeira']);
@@ -15,7 +15,7 @@ const final=JSON.parse(output);let nPoda=0;
 for(const p of final.plantas){for(const x of p.poda||[]){nPoda++;assert(!x.tipo.endsWith('.'),p.id);}for(const x of p.divisao||[])assert(!x.metodo.endsWith('.'),p.id);}
 assert.equal(final.plantas.length,161);assert.equal(hash(fs.readFileSync('tratamentos.json','utf8')),'585a81aeff7d9aa4a8a05c0ee204ef303ab2881b783616e5dbe5cb257478bfb0');
 assert.equal(hash(fs.readFileSync('calendario.json','utf8')),'d63886805448c0d804a872d436e5a532c505620a21338e5466c5adf78f77518e');
-assert(fs.readFileSync('sw.js','utf8').includes('agenda-v165'),'Cache não atualizada');
+const historicalSw=hash(fs.readFileSync('plantas.json','utf8'))===m.output_sha256?fs.readFileSync('sw.js','utf8'):show('5a532f3','sw.js');assert(historicalSw.includes('agenda-v165'),'Cache histórica v165 diferente');
 assert(final.plantas.find(p=>p.id==='figueira').notas.plantar['1'].includes('gomos prevista'));
 assert(final.plantas.find(p=>p.id==='salgueiro_cinzento').poda[0].tipo.includes('os gomos'));
 assert(!final.plantas.find(p=>p.id==='morangueiro').poda[0].tipo.includes(': cortar folhas velhas'));
