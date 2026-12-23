@@ -1,0 +1,2200 @@
+{
+  "versao": "v159",
+  "base": "40a84e4",
+  "cache": "agenda-v159",
+  "base_plant_sha256": "5c102111de864fb61019d2e756c8181c07165cf6fbb4c7d7cd2e6299e004c18f",
+  "output_plant_sha256": "4f36e2356024e4857091033e8fc77f60a0ebed54a910d1d643306f868c35e0c5",
+  "base_treat_sha256": "7dbe188279846addf2eadc0c570b60fb4a91a9597bd0a968e5ac4578712fb258",
+  "output_treat_sha256": "585a81aeff7d9aa4a8a05c0ee204ef303ab2881b783616e5dbe5cb257478bfb0",
+  "alteracoes": [
+    {
+      "id": "ameixeira",
+      "caminho": [
+        "propagacao",
+        "alporquia",
+        "nota"
+      ],
+      "antes": "A alporquia aérea da ameixeira tem resultado incerto. A muda fica nas próprias raízes e perde as vantagens do porta-enxerto. Para conservar a variedade, prefira enxertia compatível.",
+      "depois": "Prefira enxertia em porta-enxerto compatível. A alporquia pode falhar e perde os benefícios das raízes do porta-enxerto.",
+      "condicoes_preservadas": "Avisos e alternativas anteriores; sem alteração de época, dificuldade ou estado. Não separar sem raízes quando aplicável."
+    },
+    {
+      "id": "amendoeira",
+      "caminho": [
+        "propagacao",
+        "alporquia",
+        "nota"
+      ],
+      "antes": null,
+      "depois": "Prefira estacas de rebentos adequados à época. A alporquia aérea pode falhar; se a experimentar, só separe depois de criar raízes.",
+      "condicoes_preservadas": "Avisos e alternativas anteriores; sem alteração de época, dificuldade ou estado. Não separar sem raízes quando aplicável."
+    },
+    {
+      "id": "amoreira",
+      "caminho": [
+        "propagacao",
+        "alporquia",
+        "nota"
+      ],
+      "antes": null,
+      "depois": "Prefira estacas de ramos maduros. A alporquia aérea pode falhar; se a experimentar, só separe depois de criar raízes.",
+      "condicoes_preservadas": "Avisos e alternativas anteriores; sem alteração de época, dificuldade ou estado. Não separar sem raízes quando aplicável."
+    },
+    {
+      "id": "aveleira",
+      "caminho": [
+        "propagacao",
+        "alporquia",
+        "nota"
+      ],
+      "antes": "Pode fazer alporquia aérea num ramo vigoroso, com substrato húmido acima do solo. Separe apenas depois de formar raízes; ajuste a época à atividade da planta.",
+      "depois": "Use um ramo são e vigoroso; envolva a ferida com musgo húmido e proteção. Corte abaixo da zona só após formar raízes.",
+      "condicoes_preservadas": "Avisos e alternativas anteriores; sem alteração de época, dificuldade ou estado. Não separar sem raízes quando aplicável."
+    },
+    {
+      "id": "castanheiro",
+      "caminho": [
+        "propagacao",
+        "alporquia",
+        "nota"
+      ],
+      "antes": "A alporquia aérea do castanheiro tem sucesso incerto. Para conservar Judia ou Longal, prefira enxertia em porta-enxerto de compatibilidade comprovada; não confunda com mergulhia.",
+      "depois": "Prefira enxertia compatível para Judia ou Longal. A alporquia pode falhar; não a confunda com a mergulhia de ramos baixos.",
+      "condicoes_preservadas": "Avisos e alternativas anteriores; sem alteração de época, dificuldade ou estado. Não separar sem raízes quando aplicável."
+    },
+    {
+      "id": "cerejeira",
+      "caminho": [
+        "propagacao",
+        "alporquia",
+        "nota"
+      ],
+      "antes": "A alporquia aérea da cerejeira tem sucesso incerto. Para conservar a variedade, prefira enxertia ou borbulhia em porta-enxerto compatível.",
+      "depois": "Prefira enxertia ou borbulhia em porta-enxerto compatível. A alporquia aérea pode não pegar.",
+      "condicoes_preservadas": "Avisos e alternativas anteriores; sem alteração de época, dificuldade ou estado. Não separar sem raízes quando aplicável."
+    },
+    {
+      "id": "laranjeira",
+      "caminho": [
+        "propagacao",
+        "alporquia",
+        "nota"
+      ],
+      "antes": "A alporquia aérea é possível em citrinos. Confirmar raízes antes de separar; não conserva o porta-enxerto.",
+      "depois": "Use um ramo saudável, com musgo húmido na ferida. Separe só com raízes; a muda fica sem os benefícios do porta-enxerto.",
+      "condicoes_preservadas": "Avisos e alternativas anteriores; sem alteração de época, dificuldade ou estado. Não separar sem raízes quando aplicável."
+    },
+    {
+      "id": "limoeiro",
+      "caminho": [
+        "propagacao",
+        "alporquia",
+        "nota"
+      ],
+      "antes": "Pode tentar alporquia aérea, mantendo o substrato húmido até formar raízes. A planta ficará nas próprias raízes, sem os benefícios do porta-enxerto original.",
+      "depois": "Escolha um ramo saudável; envolva a ferida com musgo húmido. Separe só após enraizar; perde o porta-enxerto original.",
+      "condicoes_preservadas": "Avisos e alternativas anteriores; sem alteração de época, dificuldade ou estado. Não separar sem raízes quando aplicável."
+    },
+    {
+      "id": "tangerineira",
+      "caminho": [
+        "propagacao",
+        "alporquia",
+        "nota"
+      ],
+      "antes": "A alporquia aérea é possível em citrinos. Mantenha o substrato húmido até surgirem raízes; a muda ficará nas próprias raízes, sem as propriedades do porta-enxerto.",
+      "depois": "Use um ramo saudável; mantenha a ferida em musgo húmido e separe só com raízes; perde as vantagens do porta-enxerto.",
+      "condicoes_preservadas": "Avisos e alternativas anteriores; sem alteração de época, dificuldade ou estado. Não separar sem raízes quando aplicável."
+    },
+    {
+      "id": "damasqueiro",
+      "caminho": [
+        "propagacao",
+        "alporquia",
+        "nota"
+      ],
+      "antes": "A alporquia aérea do damasqueiro tem sucesso incerto. Para conservar a variedade, prefira borbulhia ou enxertia em porta-enxerto compatível.",
+      "depois": "Prefira enxertia ou borbulhia em porta-enxerto compatível. A alporquia aérea pode falhar.",
+      "condicoes_preservadas": "Avisos e alternativas anteriores; sem alteração de época, dificuldade ou estado. Não separar sem raízes quando aplicável."
+    },
+    {
+      "id": "diospireiro",
+      "caminho": [
+        "propagacao",
+        "alporquia",
+        "nota"
+      ],
+      "antes": null,
+      "depois": "Prefira enxertia em porta-enxerto compatível. A alporquia aérea pode falhar; não separe o ramo sem raízes.",
+      "condicoes_preservadas": "Avisos e alternativas anteriores; sem alteração de época, dificuldade ou estado. Não separar sem raízes quando aplicável."
+    },
+    {
+      "id": "feijoa",
+      "caminho": [
+        "propagacao",
+        "alporquia",
+        "nota"
+      ],
+      "antes": "Pode tentar alporquia aérea em feijoa. Mantenha o substrato húmido e separe apenas depois de surgirem raízes suficientes; a pega e a época podem variar.",
+      "depois": "Escolha um ramo saudável; envolva a ferida em musgo húmido e separe só depois de criar raízes. A pega pode variar.",
+      "condicoes_preservadas": "Avisos e alternativas anteriores; sem alteração de época, dificuldade ou estado. Não separar sem raízes quando aplicável."
+    },
+    {
+      "id": "figueira",
+      "caminho": [
+        "propagacao",
+        "alporquia",
+        "nota"
+      ],
+      "antes": "Envolva um ramo ligado à figueira com substrato húmido e separe só quando tiver raízes. Escolha um período de crescimento ativo e sem geadas fortes; a pega pode variar.",
+      "depois": "Use um ramo vigoroso durante o crescimento, sem geada forte. Envolva a ferida em musgo húmido e separe só com raízes.",
+      "condicoes_preservadas": "Avisos e alternativas anteriores; sem alteração de época, dificuldade ou estado. Não separar sem raízes quando aplicável."
+    },
+    {
+      "id": "macieira",
+      "caminho": [
+        "propagacao",
+        "alporquia",
+        "nota"
+      ],
+      "antes": "A alporquia aérea pode ser usada em macieiras. A muda mantém a copa, mas não o porta-enxerto; confirmar raízes antes de separar.",
+      "depois": "Use um ramo saudável e musgo húmido na ferida; separe só com raízes fortes. A muda perde os efeitos do porta-enxerto.",
+      "condicoes_preservadas": "Avisos e alternativas anteriores; sem alteração de época, dificuldade ou estado. Não separar sem raízes quando aplicável."
+    },
+    {
+      "id": "marmeleiro",
+      "caminho": [
+        "propagacao",
+        "alporquia",
+        "nota"
+      ],
+      "antes": null,
+      "depois": "Prefira estacas de ramos maduros. A alporquia aérea pode falhar; se a experimentar, só separe depois de criar raízes.",
+      "condicoes_preservadas": "Avisos e alternativas anteriores; sem alteração de época, dificuldade ou estado. Não separar sem raízes quando aplicável."
+    },
+    {
+      "id": "medronheiro",
+      "caminho": [
+        "propagacao",
+        "alporquia",
+        "nota"
+      ],
+      "antes": "A alporquia aérea do medronheiro tem sucesso incerto. Em alternativa, use sementes ou estacas semilenhosas no fim do verão; o enraizamento pode ser irregular.",
+      "depois": "Prefira sementeira ou estacas semilenhosas no fim do verão. A alporquia aérea pode falhar.",
+      "condicoes_preservadas": "Avisos e alternativas anteriores; sem alteração de época, dificuldade ou estado. Não separar sem raízes quando aplicável."
+    },
+    {
+      "id": "nectarina",
+      "caminho": [
+        "propagacao",
+        "alporquia",
+        "nota"
+      ],
+      "antes": "A alporquia aérea da nectarina tem sucesso incerto. Para conservar a variedade, prefira borbulhia ou enxertia em porta-enxerto compatível.",
+      "depois": "Prefira enxertia ou borbulhia em porta-enxerto compatível. A alporquia aérea pode falhar.",
+      "condicoes_preservadas": "Avisos e alternativas anteriores; sem alteração de época, dificuldade ou estado. Não separar sem raízes quando aplicável."
+    },
+    {
+      "id": "nespereira",
+      "caminho": [
+        "propagacao",
+        "alporquia",
+        "nota"
+      ],
+      "antes": null,
+      "depois": "Prefira estacas de rebentos com base firme. A alporquia aérea pode falhar; se a experimentar, só separe depois de criar raízes.",
+      "condicoes_preservadas": "Avisos e alternativas anteriores; sem alteração de época, dificuldade ou estado. Não separar sem raízes quando aplicável."
+    },
+    {
+      "id": "oliveira",
+      "caminho": [
+        "propagacao",
+        "alporquia",
+        "nota"
+      ],
+      "antes": "Pode tentar alporquia aérea, mantendo o substrato húmido e separando só depois de haver raízes. A resposta varia com o clima; abril–junho não garante sucesso.",
+      "depois": "Use um ramo saudável; mantenha musgo húmido protegido na ferida. Separe só depois de criar raízes; a pega varia.",
+      "condicoes_preservadas": "Avisos e alternativas anteriores; sem alteração de época, dificuldade ou estado. Não separar sem raízes quando aplicável."
+    },
+    {
+      "id": "pereira",
+      "caminho": [
+        "propagacao",
+        "alporquia",
+        "nota"
+      ],
+      "antes": "A alporquia aérea pode ser usada em pereiras. A nova planta fica nas próprias raízes, sem os efeitos do porta-enxerto original.",
+      "depois": "Use um ramo saudável; envolva a ferida em musgo húmido. Separe apenas com raízes; perde os efeitos do porta-enxerto.",
+      "condicoes_preservadas": "Avisos e alternativas anteriores; sem alteração de época, dificuldade ou estado. Não separar sem raízes quando aplicável."
+    },
+    {
+      "id": "pessegueiro",
+      "caminho": [
+        "propagacao",
+        "alporquia",
+        "nota"
+      ],
+      "antes": "A alporquia aérea do pessegueiro tem sucesso incerto. Para conservar a variedade, prefira borbulhia ou enxertia em porta-enxerto compatível.",
+      "depois": "Prefira enxertia ou borbulhia em porta-enxerto compatível. A alporquia aérea pode falhar.",
+      "condicoes_preservadas": "Avisos e alternativas anteriores; sem alteração de época, dificuldade ou estado. Não separar sem raízes quando aplicável."
+    },
+    {
+      "id": "romazeira",
+      "caminho": [
+        "propagacao",
+        "alporquia",
+        "nota"
+      ],
+      "antes": "Pode fazer alporquia aérea num ramo saudável; mantenha o substrato húmido e separe só após formar raízes. Ajuste a época ao crescimento e ao calor.",
+      "depois": "Use um ramo saudável, com musgo húmido na ferida. Separe apenas quando tiver raízes suficientes.",
+      "condicoes_preservadas": "Avisos e alternativas anteriores; sem alteração de época, dificuldade ou estado. Não separar sem raízes quando aplicável."
+    },
+    {
+      "id": "groselheira",
+      "caminho": [
+        "propagacao",
+        "alporquia",
+        "nota"
+      ],
+      "antes": null,
+      "depois": "Prefira estacas de ramos maduros. A alporquia aérea pode falhar; se a experimentar, só separe depois de criar raízes.",
+      "condicoes_preservadas": "Avisos e alternativas anteriores; sem alteração de época, dificuldade ou estado. Não separar sem raízes quando aplicável."
+    },
+    {
+      "id": "kiwi",
+      "caminho": [
+        "propagacao",
+        "alporquia",
+        "nota"
+      ],
+      "antes": "A alporquia aérea do kiwi tem sucesso incerto. Para multiplicar a planta, prefira estacas tenras ou mergulhia de rebentos baixos; não são a mesma técnica.",
+      "depois": "Prefira estacas tenras ou mergulhia de um ramo baixo. A alporquia aérea pode falhar; mergulhia simples é outra técnica.",
+      "condicoes_preservadas": "Avisos e alternativas anteriores; sem alteração de época, dificuldade ou estado. Não separar sem raízes quando aplicável."
+    },
+    {
+      "id": "mirtilo",
+      "caminho": [
+        "propagacao",
+        "alporquia",
+        "nota"
+      ],
+      "antes": "A alporquia aérea do mirtilo tem sucesso incerto. Prefira estacas tenras no fim da primavera ou semilenhosas no início do verão.",
+      "depois": "Prefira estacas tenras ou semilenhosas, conforme o rebento. A alporquia aérea pode falhar.",
+      "condicoes_preservadas": "Avisos e alternativas anteriores; sem alteração de época, dificuldade ou estado. Não separar sem raízes quando aplicável."
+    },
+    {
+      "id": "uva_mesa",
+      "caminho": [
+        "propagacao",
+        "alporquia",
+        "nota"
+      ],
+      "antes": "A alporquia aérea da uva de mesa tem sucesso incerto. Pode usar estacas lenhosas; para plantar, prefira videiras certificadas enxertadas em porta-enxerto adequado.",
+      "depois": "Prefira planta certificada enxertada em porta-enxerto adequado; estacas lenhosas são outra opção. A alporquia aérea pode falhar.",
+      "condicoes_preservadas": "Avisos e alternativas anteriores; sem alteração de época, dificuldade ou estado. Não separar sem raízes quando aplicável."
+    },
+    {
+      "id": "videira",
+      "caminho": [
+        "propagacao",
+        "alporquia",
+        "nota"
+      ],
+      "antes": "A alporquia aérea da videira tem sucesso incerto. Pode usar estacas lenhosas; para instalar vinha, prefira plantas certificadas enxertadas em porta-enxerto resistente à filoxera.",
+      "depois": "Prefira videira certificada enxertada contra a filoxera; estacas lenhosas são outra opção. A alporquia aérea pode falhar.",
+      "condicoes_preservadas": "Avisos e alternativas anteriores; sem alteração de época, dificuldade ou estado. Não separar sem raízes quando aplicável."
+    },
+    {
+      "id": "alecrim",
+      "caminho": [
+        "propagacao",
+        "alporquia",
+        "nota"
+      ],
+      "antes": "A alporquia aérea do alecrim tem sucesso incerto. Prefira mergulhia de ramos baixos na primavera ou outono, ou estacas; a mergulhia não é alporquia aérea.",
+      "depois": "Prefira estacas ou mergulhia de um ramo baixo. A alporquia aérea pode falhar; mergulhia é outra técnica.",
+      "condicoes_preservadas": "Avisos e alternativas anteriores; sem alteração de época, dificuldade ou estado. Não separar sem raízes quando aplicável."
+    },
+    {
+      "id": "lavanda",
+      "caminho": [
+        "propagacao",
+        "alporquia",
+        "nota"
+      ],
+      "antes": null,
+      "depois": "Prefira estacas de rebentos com base firme. A alporquia aérea pode falhar; se a experimentar, só separe depois de criar raízes.",
+      "condicoes_preservadas": "Avisos e alternativas anteriores; sem alteração de época, dificuldade ou estado. Não separar sem raízes quando aplicável."
+    },
+    {
+      "id": "loureiro",
+      "caminho": [
+        "propagacao",
+        "alporquia",
+        "nota"
+      ],
+      "antes": "A alporquia aérea do loureiro tem sucesso incerto. Prefira estacas semilenhosas no fim do verão ou início do outono.",
+      "depois": "Prefira estacas semilenhosas no fim do verão ou início do outono. A alporquia aérea pode falhar.",
+      "condicoes_preservadas": "Avisos e alternativas anteriores; sem alteração de época, dificuldade ou estado. Não separar sem raízes quando aplicável."
+    },
+    {
+      "id": "salva",
+      "caminho": [
+        "propagacao",
+        "alporquia",
+        "nota"
+      ],
+      "antes": null,
+      "depois": "Prefira estacas de rebentos adequados à época. A alporquia aérea pode falhar; se a experimentar, só separe depois de criar raízes.",
+      "condicoes_preservadas": "Avisos e alternativas anteriores; sem alteração de época, dificuldade ou estado. Não separar sem raízes quando aplicável."
+    },
+    {
+      "id": "tomilho",
+      "caminho": [
+        "propagacao",
+        "alporquia",
+        "nota"
+      ],
+      "antes": "A alporquia aérea de tomilhos tem resultado incerto. Em tomilho-comum (Thymus vulgaris), prefira divisão ou estacas basais; noutras espécies, confirme o método.",
+      "depois": "Prefira divisão ou estacas no tomilho-comum. A alporquia aérea pode falhar; confirme a espécie.",
+      "condicoes_preservadas": "Avisos e alternativas anteriores; sem alteração de época, dificuldade ou estado. Não separar sem raízes quando aplicável."
+    },
+    {
+      "id": "amieiro",
+      "caminho": [
+        "propagacao",
+        "alporquia",
+        "nota"
+      ],
+      "antes": "A alporquia aérea do amieiro tem sucesso incerto. Prefira sementeira ou estacas lenhosas; não use os meses da estacaria para decidir a alporquia.",
+      "depois": "Prefira sementes ou estacas de ramo maduro entre novembro e fevereiro. A alporquia aérea pode falhar.",
+      "condicoes_preservadas": "Avisos e alternativas anteriores; sem alteração de época, dificuldade ou estado. Não separar sem raízes quando aplicável."
+    },
+    {
+      "id": "arvore_ferro",
+      "caminho": [
+        "propagacao",
+        "alporquia",
+        "nota"
+      ],
+      "antes": null,
+      "depois": "Prefira estacas de rebentos tenros. A alporquia aérea pode falhar; se a experimentar, só separe depois de criar raízes.",
+      "condicoes_preservadas": "Avisos e alternativas anteriores; sem alteração de época, dificuldade ou estado. Não separar sem raízes quando aplicável."
+    },
+    {
+      "id": "azereiro",
+      "caminho": [
+        "propagacao",
+        "alporquia",
+        "nota"
+      ],
+      "antes": "A alporquia aérea do azereiro tem sucesso incerto. Prefira estacas tenras no início do verão; os meses da estacaria não servem para prever a alporquia.",
+      "depois": "Prefira estacas tenras no início do verão. A alporquia aérea pode falhar.",
+      "condicoes_preservadas": "Avisos e alternativas anteriores; sem alteração de época, dificuldade ou estado. Não separar sem raízes quando aplicável."
+    },
+    {
+      "id": "azevinho",
+      "caminho": [
+        "propagacao",
+        "alporquia",
+        "nota"
+      ],
+      "antes": "A alporquia aérea do azevinho tem sucesso incerto. Experimente estacas semilenhosas no fim do verão ou lenhosas com calor de fundo.",
+      "depois": "Prefira estacas de rebentos adequados à época. A alporquia aérea pode falhar; se a experimentar, só separe depois de criar raízes.",
+      "condicoes_preservadas": "Avisos e alternativas anteriores; sem alteração de época, dificuldade ou estado. Não separar sem raízes quando aplicável."
+    },
+    {
+      "id": "bordo_japones",
+      "caminho": [
+        "propagacao",
+        "alporquia",
+        "nota"
+      ],
+      "antes": "Melhor método; separa-se no outono.",
+      "depois": "Use um ramo saudável; envolva a ferida com musgo húmido e proteção. Separe só quando houver raízes fortes.",
+      "condicoes_preservadas": "Avisos e alternativas anteriores; sem alteração de época, dificuldade ou estado. Não separar sem raízes quando aplicável."
+    },
+    {
+      "id": "cerejeira_brava",
+      "caminho": [
+        "propagacao",
+        "alporquia",
+        "nota"
+      ],
+      "antes": "A alporquia aérea da cerejeira-brava tem sucesso incerto. Prefira enxertia ou borbulhia; estacas tenras no início do verão são outra opção, mas difícil.",
+      "depois": "Prefira estacas de rebentos tenros. A alporquia aérea pode falhar; se a experimentar, só separe depois de criar raízes.",
+      "condicoes_preservadas": "Avisos e alternativas anteriores; sem alteração de época, dificuldade ou estado. Não separar sem raízes quando aplicável."
+    },
+    {
+      "id": "cerejeira_japao",
+      "caminho": [
+        "propagacao",
+        "alporquia",
+        "nota"
+      ],
+      "antes": null,
+      "depois": "Prefira estacas de rebentos adequados à época. A alporquia aérea pode falhar; se a experimentar, só separe depois de criar raízes.",
+      "condicoes_preservadas": "Avisos e alternativas anteriores; sem alteração de época, dificuldade ou estado. Não separar sem raízes quando aplicável."
+    },
+    {
+      "id": "choupo",
+      "caminho": [
+        "propagacao",
+        "alporquia",
+        "nota"
+      ],
+      "antes": null,
+      "depois": "Prefira estacas de ramos maduros. A alporquia aérea pode falhar; se a experimentar, só separe depois de criar raízes.",
+      "condicoes_preservadas": "Avisos e alternativas anteriores; sem alteração de época, dificuldade ou estado. Não separar sem raízes quando aplicável."
+    },
+    {
+      "id": "cornus_kousa",
+      "caminho": [
+        "propagacao",
+        "alporquia",
+        "nota"
+      ],
+      "antes": null,
+      "depois": "Escolha um ramo são; envolva a ferida com musgo húmido e proteção. Separe só depois de formar raízes.",
+      "condicoes_preservadas": "Avisos e alternativas anteriores; sem alteração de época, dificuldade ou estado. Não separar sem raízes quando aplicável."
+    },
+    {
+      "id": "extremosa",
+      "caminho": [
+        "propagacao",
+        "alporquia",
+        "nota"
+      ],
+      "antes": null,
+      "depois": "Prefira estacas de rebentos tenros. A alporquia aérea pode falhar; se a experimentar, só separe depois de criar raízes.",
+      "condicoes_preservadas": "Avisos e alternativas anteriores; sem alteração de época, dificuldade ou estado. Não separar sem raízes quando aplicável."
+    },
+    {
+      "id": "freixo",
+      "caminho": [
+        "propagacao",
+        "alporquia",
+        "nota"
+      ],
+      "antes": "A alporquia aérea do freixo-de-folha-estreita tem sucesso incerto. Prefira sementeira ou enxertia; confirme a espécie antes de escolher o método.",
+      "depois": "Prefira sementeira ou enxertia. A alporquia aérea pode falhar; confirme que é freixo-de-folha-estreita.",
+      "condicoes_preservadas": "Avisos e alternativas anteriores; sem alteração de época, dificuldade ou estado. Não separar sem raízes quando aplicável."
+    },
+    {
+      "id": "ginkgo",
+      "caminho": [
+        "propagacao",
+        "alporquia",
+        "nota"
+      ],
+      "antes": "A alporquia aérea do ginkgo tem sucesso incerto. Pode multiplicar por semente ou estacas semilenhosas; para uma cultivar, prefira propagação vegetativa.",
+      "depois": "Prefira sementes ou estacas semilenhosas; para manter a variedade, use propagação vegetativa. A alporquia pode falhar.",
+      "condicoes_preservadas": "Avisos e alternativas anteriores; sem alteração de época, dificuldade ou estado. Não separar sem raízes quando aplicável."
+    },
+    {
+      "id": "liquidambar",
+      "caminho": [
+        "propagacao",
+        "alporquia",
+        "nota"
+      ],
+      "antes": null,
+      "depois": "Prefira estacas de rebentos com base firme. A alporquia aérea pode falhar; se a experimentar, só separe depois de criar raízes.",
+      "condicoes_preservadas": "Avisos e alternativas anteriores; sem alteração de época, dificuldade ou estado. Não separar sem raízes quando aplicável."
+    },
+    {
+      "id": "magnolia_grandiflora",
+      "caminho": [
+        "propagacao",
+        "alporquia",
+        "nota"
+      ],
+      "antes": null,
+      "depois": "Escolha um ramo vigoroso; envolva a ferida com musgo húmido e proteção. Separe apenas quando tiver raízes fortes.",
+      "condicoes_preservadas": "Avisos e alternativas anteriores; sem alteração de época, dificuldade ou estado. Não separar sem raízes quando aplicável."
+    },
+    {
+      "id": "magnolia_stellata",
+      "caminho": [
+        "propagacao",
+        "alporquia",
+        "nota"
+      ],
+      "antes": null,
+      "depois": "Use um ramo são; envolva a ferida com musgo húmido e proteção. Separe só depois de formar raízes.",
+      "condicoes_preservadas": "Avisos e alternativas anteriores; sem alteração de época, dificuldade ou estado. Não separar sem raízes quando aplicável."
+    },
+    {
+      "id": "olaia",
+      "caminho": [
+        "propagacao",
+        "alporquia",
+        "nota"
+      ],
+      "antes": null,
+      "depois": "Prefira estacas de rebentos com base firme. A alporquia aérea pode falhar; se a experimentar, só separe depois de criar raízes.",
+      "condicoes_preservadas": "Avisos e alternativas anteriores; sem alteração de época, dificuldade ou estado. Não separar sem raízes quando aplicável."
+    },
+    {
+      "id": "pilriteiro",
+      "caminho": [
+        "propagacao",
+        "alporquia",
+        "nota"
+      ],
+      "antes": null,
+      "depois": "Prefira sementeira ou enxertia. A alporquia aérea pode falhar.",
+      "condicoes_preservadas": "Avisos e alternativas anteriores; sem alteração de época, dificuldade ou estado. Não separar sem raízes quando aplicável."
+    },
+    {
+      "id": "platano",
+      "caminho": [
+        "propagacao",
+        "alporquia",
+        "nota"
+      ],
+      "antes": "A alporquia aérea deste plátano tem sucesso incerto. Prefira estacas lenhosas de inverno ou rebentos de raiz na época adequada.",
+      "depois": "Prefira estacas de ramo maduro no inverno. A alporquia aérea pode falhar.",
+      "condicoes_preservadas": "Avisos e alternativas anteriores; sem alteração de época, dificuldade ou estado. Não separar sem raízes quando aplicável."
+    },
+    {
+      "id": "salgueiro_cinzento",
+      "caminho": [
+        "propagacao",
+        "alporquia",
+        "nota"
+      ],
+      "antes": "A alporquia aérea de Salix atrocinerea tem sucesso incerto. Prefira estacas lenhosas ou mergulhia comum; não confunda com Salix cinerea.",
+      "depois": "Prefira estacas de ramo maduro ou mergulhia simples de Salix atrocinerea. A alporquia aérea pode falhar.",
+      "condicoes_preservadas": "Avisos e alternativas anteriores; sem alteração de época, dificuldade ou estado. Não separar sem raízes quando aplicável."
+    },
+    {
+      "id": "sanguinho",
+      "caminho": [
+        "propagacao",
+        "alporquia",
+        "nota"
+      ],
+      "antes": "A alporquia aérea do sanguinho-de-água tem sucesso incerto. Prefira sementeira, preparando as sementes para a dormência; a época de sementeira não determina a da alporquia.",
+      "depois": "Prefira sementes com preparação prévia para germinar. A alporquia aérea pode falhar.",
+      "condicoes_preservadas": "Avisos e alternativas anteriores; sem alteração de época, dificuldade ou estado. Não separar sem raízes quando aplicável."
+    },
+    {
+      "id": "stewartia",
+      "caminho": [
+        "propagacao",
+        "alporquia",
+        "nota"
+      ],
+      "antes": null,
+      "depois": "Prefira estacas de rebentos tenros. A alporquia aérea pode falhar; se a experimentar, só separe depois de criar raízes.",
+      "condicoes_preservadas": "Avisos e alternativas anteriores; sem alteração de época, dificuldade ou estado. Não separar sem raízes quando aplicável."
+    },
+    {
+      "id": "tilia",
+      "caminho": [
+        "propagacao",
+        "alporquia",
+        "nota"
+      ],
+      "antes": null,
+      "depois": "Prefira sementeira ou enxertia; a alporquia aérea pode falhar. Não procure estacas nos meses de verão.",
+      "condicoes_preservadas": "Avisos e alternativas anteriores; sem alteração de época, dificuldade ou estado. Não separar sem raízes quando aplicável."
+    },
+    {
+      "id": "vidoeiro",
+      "caminho": [
+        "propagacao",
+        "alporquia",
+        "nota"
+      ],
+      "antes": null,
+      "depois": "Prefira estacas de rebentos tenros. A alporquia aérea pode falhar; se a experimentar, só separe depois de criar raízes.",
+      "condicoes_preservadas": "Avisos e alternativas anteriores; sem alteração de época, dificuldade ou estado. Não separar sem raízes quando aplicável."
+    },
+    {
+      "id": "aucuba",
+      "caminho": [
+        "propagacao",
+        "alporquia",
+        "nota"
+      ],
+      "antes": "A alporquia aérea da aucuba tem sucesso incerto. Prefira estacas semilenhosas ou mergulhia de ramos junto ao solo; esta última é outra técnica.",
+      "depois": "Prefira estacas semilenhosas ou mergulhia de ramo baixo. A alporquia aérea pode falhar; não confunda as técnicas.",
+      "condicoes_preservadas": "Avisos e alternativas anteriores; sem alteração de época, dificuldade ou estado. Não separar sem raízes quando aplicável."
+    },
+    {
+      "id": "azalea",
+      "caminho": [
+        "propagacao",
+        "alporquia",
+        "nota"
+      ],
+      "antes": "A alporquia aérea pode não funcionar da mesma forma em todas as azáleas. Prefira mergulhia simples de ramos baixos e confirme a espécie antes de escolher o método.",
+      "depois": "Escolha um ramo saudável; envolva a ferida com musgo húmido e proteção. Separe apenas depois de formar raízes.",
+      "condicoes_preservadas": "Avisos e alternativas anteriores; sem alteração de época, dificuldade ou estado. Não separar sem raízes quando aplicável."
+    },
+    {
+      "id": "budleia",
+      "caminho": [
+        "propagacao",
+        "alporquia",
+        "nota"
+      ],
+      "antes": "A alporquia aérea da budleia tem sucesso incerto. Prefira estacas; as estacas lenhosas são uma opção de propagação.",
+      "depois": "Prefira estacas, incluindo material de ramo maduro no repouso. A alporquia aérea pode falhar.",
+      "condicoes_preservadas": "Avisos e alternativas anteriores; sem alteração de época, dificuldade ou estado. Não separar sem raízes quando aplicável."
+    },
+    {
+      "id": "buganvilia",
+      "caminho": [
+        "propagacao",
+        "alporquia",
+        "nota"
+      ],
+      "antes": null,
+      "depois": "Prefira estacas de rebentos com base firme. A alporquia aérea pode falhar; se a experimentar, só separe depois de criar raízes.",
+      "condicoes_preservadas": "Avisos e alternativas anteriores; sem alteração de época, dificuldade ou estado. Não separar sem raízes quando aplicável."
+    },
+    {
+      "id": "buxo",
+      "caminho": [
+        "propagacao",
+        "alporquia",
+        "nota"
+      ],
+      "antes": "A alporquia aérea do buxo tem sucesso incerto. Prefira estacas semilenhosas, usando rebentos saudáveis e substrato drenante.",
+      "depois": "Prefira estacas semilenhosas de rebentos sãos, em terra com boa drenagem. A alporquia aérea pode falhar.",
+      "condicoes_preservadas": "Avisos e alternativas anteriores; sem alteração de época, dificuldade ou estado. Não separar sem raízes quando aplicável."
+    },
+    {
+      "id": "camelia",
+      "caminho": [
+        "propagacao",
+        "alporquia",
+        "nota"
+      ],
+      "antes": null,
+      "depois": "Escolha um ramo são de um ou dois anos; envolva a ferida com musgo húmido e proteção. Separe depois de enraizar.",
+      "condicoes_preservadas": "Avisos e alternativas anteriores; sem alteração de época, dificuldade ou estado. Não separar sem raízes quando aplicável."
+    },
+    {
+      "id": "folhado",
+      "caminho": [
+        "propagacao",
+        "alporquia",
+        "nota"
+      ],
+      "antes": "A alporquia aérea do folhado tem sucesso incerto. Prefira estacas semilenhosas no verão.",
+      "depois": "Use um ramo vigoroso; envolva a ferida com musgo húmido e proteção. Separe só quando tiver raízes.",
+      "condicoes_preservadas": "Avisos e alternativas anteriores; sem alteração de época, dificuldade ou estado. Não separar sem raízes quando aplicável."
+    },
+    {
+      "id": "forsitia",
+      "caminho": [
+        "propagacao",
+        "alporquia",
+        "nota"
+      ],
+      "antes": null,
+      "depois": "Escolha um ramo saudável; mantenha a ferida envolta em musgo húmido. Separe apenas quando criar raízes.",
+      "condicoes_preservadas": "Avisos e alternativas anteriores; sem alteração de época, dificuldade ou estado. Não separar sem raízes quando aplicável."
+    },
+    {
+      "id": "fotinia",
+      "caminho": [
+        "propagacao",
+        "alporquia",
+        "nota"
+      ],
+      "antes": "A alporquia aérea da fotínia tem resultado incerto. Para manter a cultivar, prefira estacas tenras no início do verão ou semilenhosas quando os rebentos ficarem firmes.",
+      "depois": "Prefira estacas de rebentos jovens ou com base firme, para conservar a variedade. A alporquia aérea pode falhar.",
+      "condicoes_preservadas": "Avisos e alternativas anteriores; sem alteração de época, dificuldade ou estado. Não separar sem raízes quando aplicável."
+    },
+    {
+      "id": "fucsia",
+      "caminho": [
+        "propagacao",
+        "alporquia",
+        "nota"
+      ],
+      "antes": null,
+      "depois": "Prefira estacas de rebentos tenros. A alporquia aérea pode falhar; se a experimentar, só separe depois de criar raízes.",
+      "condicoes_preservadas": "Avisos e alternativas anteriores; sem alteração de época, dificuldade ou estado. Não separar sem raízes quando aplicável."
+    },
+    {
+      "id": "hamamelis",
+      "caminho": [
+        "propagacao",
+        "alporquia",
+        "nota"
+      ],
+      "antes": null,
+      "depois": "Use um ramo vigoroso; envolva a ferida com musgo húmido e proteção. Separe só com raízes; confirme o tipo de hamamélis.",
+      "condicoes_preservadas": "Avisos e alternativas anteriores; sem alteração de época, dificuldade ou estado. Não separar sem raízes quando aplicável."
+    },
+    {
+      "id": "hibisco",
+      "caminho": [
+        "propagacao",
+        "alporquia",
+        "nota"
+      ],
+      "antes": null,
+      "depois": "Prefira estacas de rebentos tenros. A alporquia aérea pode falhar; se a experimentar, só separe depois de criar raízes.",
+      "condicoes_preservadas": "Avisos e alternativas anteriores; sem alteração de época, dificuldade ou estado. Não separar sem raízes quando aplicável."
+    },
+    {
+      "id": "hortensia",
+      "caminho": [
+        "propagacao",
+        "alporquia",
+        "nota"
+      ],
+      "antes": "A alporquia aérea nesta hortênsia tem resultado incerto. Para multiplicar a planta, prefira estacas tenras no início do verão ou lenhosas no inverno.",
+      "depois": "Prefira estacas tenras no verão ou de ramo maduro no inverno. A alporquia aérea pode falhar.",
+      "condicoes_preservadas": "Avisos e alternativas anteriores; sem alteração de época, dificuldade ou estado. Não separar sem raízes quando aplicável."
+    },
+    {
+      "id": "hortensia_carvalho",
+      "caminho": [
+        "propagacao",
+        "alporquia",
+        "nota"
+      ],
+      "antes": "A alporquia aérea da hortênsia-de-folha-de-carvalho tem sucesso incerto. Prefira estacas tenras; a mergulhia de hortênsias trepadeiras não prova que resulte aqui.",
+      "depois": "Prefira estacas tenras. A alporquia aérea pode falhar; a mergulhia de hortênsia trepadeira não prova esta técnica.",
+      "condicoes_preservadas": "Avisos e alternativas anteriores; sem alteração de época, dificuldade ou estado. Não separar sem raízes quando aplicável."
+    },
+    {
+      "id": "jasmim",
+      "caminho": [
+        "propagacao",
+        "alporquia",
+        "nota"
+      ],
+      "antes": null,
+      "depois": "Escolha um ramo saudável; mantenha musgo húmido protegido na ferida. Corte abaixo da zona só após enraizar.",
+      "condicoes_preservadas": "Avisos e alternativas anteriores; sem alteração de época, dificuldade ou estado. Não separar sem raízes quando aplicável."
+    },
+    {
+      "id": "lilas",
+      "caminho": [
+        "propagacao",
+        "alporquia",
+        "nota"
+      ],
+      "antes": "Alporquia aérea: primavera ou outono, em ramo saudável; envolver o local com musgo húmido e verificar raízes antes de separar. Os meses são indicativos.",
+      "depois": "Use um ramo saudável; envolva a ferida em musgo húmido e proteção. Separe apenas quando tiver raízes fortes.",
+      "condicoes_preservadas": "Avisos e alternativas anteriores; sem alteração de época, dificuldade ou estado. Não separar sem raízes quando aplicável."
+    },
+    {
+      "id": "limpa_garrafas",
+      "caminho": [
+        "propagacao",
+        "alporquia",
+        "nota"
+      ],
+      "antes": null,
+      "depois": "Prefira estacas de rebentos com base firme. A alporquia aérea pode falhar; se a experimentar, só separe depois de criar raízes.",
+      "condicoes_preservadas": "Avisos e alternativas anteriores; sem alteração de época, dificuldade ou estado. Não separar sem raízes quando aplicável."
+    },
+    {
+      "id": "loendro",
+      "caminho": [
+        "propagacao",
+        "alporquia",
+        "nota"
+      ],
+      "antes": "Pode fazer alporquia aérea na primavera; os resultados variam com o clima. Use luvas: toda a planta é tóxica. Confirme as raízes antes de separar.",
+      "depois": "Use luvas: toda a planta é tóxica. Escolha um ramo são; envolva a ferida com musgo húmido e separe só com raízes.",
+      "condicoes_preservadas": "Avisos e alternativas anteriores; sem alteração de época, dificuldade ou estado. Não separar sem raízes quando aplicável."
+    },
+    {
+      "id": "louro_cerejo",
+      "caminho": [
+        "propagacao",
+        "alporquia",
+        "nota"
+      ],
+      "antes": "A alporquia aérea do louro-cerejo tem sucesso incerto. Prefira estacas semilenhosas no fim do verão ou lenhosas no inverno.",
+      "depois": "Prefira estacas semilenhosas no fim do verão ou maduras no inverno. A alporquia aérea pode falhar.",
+      "condicoes_preservadas": "Avisos e alternativas anteriores; sem alteração de época, dificuldade ou estado. Não separar sem raízes quando aplicável."
+    },
+    {
+      "id": "lucia_lima",
+      "caminho": [
+        "propagacao",
+        "alporquia",
+        "nota"
+      ],
+      "antes": null,
+      "depois": "Prefira estacas de rebentos tenros. A alporquia aérea pode falhar; se a experimentar, só separe depois de criar raízes.",
+      "condicoes_preservadas": "Avisos e alternativas anteriores; sem alteração de época, dificuldade ou estado. Não separar sem raízes quando aplicável."
+    },
+    {
+      "id": "osmanto",
+      "caminho": [
+        "propagacao",
+        "alporquia",
+        "nota"
+      ],
+      "antes": null,
+      "depois": "Prefira estacas de rebentos adequados à época. A alporquia aérea pode falhar; se a experimentar, só separe depois de criar raízes.",
+      "condicoes_preservadas": "Avisos e alternativas anteriores; sem alteração de época, dificuldade ou estado. Não separar sem raízes quando aplicável."
+    },
+    {
+      "id": "pitosporo",
+      "caminho": [
+        "propagacao",
+        "alporquia",
+        "nota"
+      ],
+      "antes": "A alporquia aérea do pitósporo tem sucesso incerto. Prefira sementeira ou estacas semilenhosas; mergulhia simples e alporquia aérea são diferentes.",
+      "depois": "Prefira estacas semilenhosas ou sementes. A alporquia aérea pode falhar; mergulhia simples é diferente.",
+      "condicoes_preservadas": "Avisos e alternativas anteriores; sem alteração de época, dificuldade ou estado. Não separar sem raízes quando aplicável."
+    },
+    {
+      "id": "quaresmeira",
+      "caminho": [
+        "propagacao",
+        "alporquia",
+        "nota"
+      ],
+      "antes": null,
+      "depois": "Prefira estacas de rebentos com base firme. A alporquia aérea pode falhar; se a experimentar, só separe depois de criar raízes.",
+      "condicoes_preservadas": "Avisos e alternativas anteriores; sem alteração de época, dificuldade ou estado. Não separar sem raízes quando aplicável."
+    },
+    {
+      "id": "roseira",
+      "caminho": [
+        "propagacao",
+        "alporquia",
+        "nota"
+      ],
+      "antes": "A alporquia aérea da roseira tem sucesso incerto. Prefira estacas tenras ou lenhosas; uma planta de estaca não conserva os efeitos de eventual porta-enxerto.",
+      "depois": "Prefira estacas tenras ou de ramo maduro. A alporquia pode falhar; a planta de estaca perde os efeitos de eventual porta-enxerto.",
+      "condicoes_preservadas": "Avisos e alternativas anteriores; sem alteração de época, dificuldade ou estado. Não separar sem raízes quando aplicável."
+    },
+    {
+      "id": "tamargueira",
+      "caminho": [
+        "propagacao",
+        "alporquia",
+        "nota"
+      ],
+      "antes": null,
+      "depois": "Prefira estacas de ramos maduros. A alporquia aérea pode falhar; se a experimentar, só separe depois de criar raízes.",
+      "condicoes_preservadas": "Avisos e alternativas anteriores; sem alteração de época, dificuldade ou estado. Não separar sem raízes quando aplicável."
+    }
+  ],
+  "correcoes_tratamentos": [
+    {
+      "grupo": "Macieira e pereira",
+      "indice": 1,
+      "antes": "Pedrado: nas variedades sensíveis, vigie gomos a abrir, folhas, frutos e previsão de chuva. A prevenção deve começar antes da infeção, conforme o aviso agrícola e a fase de cada espécie. Recolha folhas e frutos afetados para reduzir a doença no ano seguinte. Se for preciso tratar, use só um produto autorizado no SIFITO para esta cultura e este problema, e permitido ao seu tipo de utilizador. Cumpra o rótulo, incluindo a época e o intervalo de segurança.",
+      "depois": "Pedrado: vigie gomos a abrir, folhas, frutos e previsão de chuva, sobretudo nas variedades sensíveis. A prevenção deve começar antes da infeção, conforme o aviso agrícola e a fase de cada espécie. Recolha folhas e frutos afetados para reduzir a doença no ano seguinte. Se for preciso tratar, use só um produto autorizado no SIFITO para esta cultura e este problema, e permitido ao seu tipo de utilizador. Cumpra o rótulo, incluindo a época e o intervalo de segurança."
+    },
+    {
+      "grupo": "Roseira",
+      "indice": 1,
+      "antes": "Oídio: nas roseiras mais sensíveis, procure pó branco em folhas, pontas e botões. Areje a planta, evite adubo azotado em excesso e retire rebentos muito afetados. Pode surgir sem chuva; confirme o ataque antes de ponderar fungicida. Se for preciso tratar, use só um produto autorizado no SIFITO para esta cultura e este problema, e permitido ao seu tipo de utilizador. Cumpra o rótulo, incluindo a época e o intervalo de segurança.",
+      "depois": "Oídio: procure pó branco em folhas, pontas e botões, sobretudo nas roseiras mais sensíveis. Areje a planta, evite adubo azotado em excesso e retire rebentos muito afetados. Pode surgir sem chuva; confirme o ataque antes de ponderar fungicida. Se for preciso tratar, use só um produto autorizado no SIFITO para esta cultura e este problema, e permitido ao seu tipo de utilizador. Cumpra o rótulo, incluindo a época e o intervalo de segurança."
+    }
+  ],
+  "classificacao": [
+    {
+      "especie": "Ameixeira",
+      "id": "ameixeira",
+      "meses": [
+        4,
+        5,
+        6
+      ],
+      "categoria": "fonte apenas para outros métodos ou evidência indireta",
+      "proposta": "propor suspensão se faltar fonte direta específica, sujeito a decisão",
+      "fontes_existentes": [
+        {
+          "titulo": "RHS — Propagação e técnicas",
+          "url": "https://www.rhs.org.uk/fruit/fruit-trees/grafting-ornamental",
+          "seccao": "Propagação / layering"
+        }
+      ],
+      "nota_antes": "A alporquia aérea da ameixeira tem resultado incerto. A muda fica nas próprias raízes e perde as vantagens do porta-enxerto. Para conservar a variedade, prefira enxertia compatível.",
+      "nota_depois": "Prefira enxertia em porta-enxerto compatível. A alporquia pode falhar e perde os benefícios das raízes do porta-enxerto."
+    },
+    {
+      "especie": "Amendoeira",
+      "id": "amendoeira",
+      "meses": [
+        4,
+        5,
+        6
+      ],
+      "categoria": "fonte apenas para outros métodos ou evidência indireta",
+      "proposta": "propor suspensão se faltar fonte direta específica, sujeito a decisão",
+      "fontes_existentes": [],
+      "nota_antes": null,
+      "nota_depois": "Prefira estacas de rebentos adequados à época. A alporquia aérea pode falhar; se a experimentar, só separe depois de criar raízes."
+    },
+    {
+      "especie": "Amoreira",
+      "id": "amoreira",
+      "meses": [
+        4,
+        5,
+        6
+      ],
+      "categoria": "fonte apenas para outros métodos ou evidência indireta",
+      "proposta": "propor suspensão se faltar fonte direta específica, sujeito a decisão",
+      "fontes_existentes": [],
+      "nota_antes": null,
+      "nota_depois": "Prefira estacas de ramos maduros. A alporquia aérea pode falhar; se a experimentar, só separe depois de criar raízes."
+    },
+    {
+      "especie": "Aveleira",
+      "id": "aveleira",
+      "meses": [
+        4,
+        5,
+        6
+      ],
+      "categoria": "fonte favorável para técnica (algumas ao nível do género)",
+      "proposta": "manter; rever época por espécie",
+      "fontes_existentes": [
+        {
+          "titulo": "RHS — Propagação e técnicas",
+          "url": "https://www.rhs.org.uk/propagation/air-layering-plants",
+          "seccao": "Propagação / layering"
+        }
+      ],
+      "nota_antes": "Pode fazer alporquia aérea num ramo vigoroso, com substrato húmido acima do solo. Separe apenas depois de formar raízes; ajuste a época à atividade da planta.",
+      "nota_depois": "Use um ramo são e vigoroso; envolva a ferida com musgo húmido e proteção. Corte abaixo da zona só após formar raízes."
+    },
+    {
+      "especie": "Castanheiro",
+      "id": "castanheiro",
+      "meses": [
+        4,
+        5,
+        6
+      ],
+      "categoria": "fonte apenas para outros métodos ou evidência indireta",
+      "proposta": "propor suspensão se faltar fonte direta específica, sujeito a decisão",
+      "fontes_existentes": [
+        {
+          "titulo": "RHS — Propagação e técnicas",
+          "url": "https://www.rhs.org.uk/propagation/techniques",
+          "seccao": "Propagação / layering"
+        }
+      ],
+      "nota_antes": "A alporquia aérea do castanheiro tem sucesso incerto. Para conservar Judia ou Longal, prefira enxertia em porta-enxerto de compatibilidade comprovada; não confunda com mergulhia.",
+      "nota_depois": "Prefira enxertia compatível para Judia ou Longal. A alporquia pode falhar; não a confunda com a mergulhia de ramos baixos."
+    },
+    {
+      "especie": "Cerejeira",
+      "id": "cerejeira",
+      "meses": [
+        4,
+        5,
+        6
+      ],
+      "categoria": "fonte apenas para outros métodos ou evidência indireta",
+      "proposta": "propor suspensão se faltar fonte direta específica, sujeito a decisão",
+      "fontes_existentes": [],
+      "nota_antes": "A alporquia aérea da cerejeira tem sucesso incerto. Para conservar a variedade, prefira enxertia ou borbulhia em porta-enxerto compatível.",
+      "nota_depois": "Prefira enxertia ou borbulhia em porta-enxerto compatível. A alporquia aérea pode não pegar."
+    },
+    {
+      "especie": "Laranjeira",
+      "id": "laranjeira",
+      "meses": [
+        4,
+        5,
+        6
+      ],
+      "categoria": "fonte favorável para técnica (algumas ao nível do género)",
+      "proposta": "manter; rever época por espécie",
+      "fontes_existentes": [
+        {
+          "titulo": "Texas A&M AgriLife — Air layering for difficult-to-root plants",
+          "url": "https://aggie-horticulture.tamu.edu/earthkind/landscape/air-layering/",
+          "seccao": "Fruteiras e citrinos indicados entre lenhosas propagadas por alporquia aérea"
+        }
+      ],
+      "nota_antes": "A alporquia aérea é possível em citrinos. Confirmar raízes antes de separar; não conserva o porta-enxerto.",
+      "nota_depois": "Use um ramo saudável, com musgo húmido na ferida. Separe só com raízes; a muda fica sem os benefícios do porta-enxerto."
+    },
+    {
+      "especie": "Limoeiro",
+      "id": "limoeiro",
+      "meses": [
+        4,
+        5,
+        6
+      ],
+      "categoria": "fonte favorável para técnica (algumas ao nível do género)",
+      "proposta": "manter; rever época por espécie",
+      "fontes_existentes": [
+        {
+          "titulo": "Texas A&M AgriLife — Air layering for difficult-to-root plants",
+          "url": "https://aggie-horticulture.tamu.edu/earthkind/landscape/air-layering/",
+          "seccao": "Fruteiras e citrinos indicados entre lenhosas propagadas por alporquia aérea"
+        }
+      ],
+      "nota_antes": "Pode tentar alporquia aérea, mantendo o substrato húmido até formar raízes. A planta ficará nas próprias raízes, sem os benefícios do porta-enxerto original.",
+      "nota_depois": "Escolha um ramo saudável; envolva a ferida com musgo húmido. Separe só após enraizar; perde o porta-enxerto original."
+    },
+    {
+      "especie": "Tangerineira",
+      "id": "tangerineira",
+      "meses": [
+        4,
+        5,
+        6
+      ],
+      "categoria": "fonte favorável para técnica (algumas ao nível do género)",
+      "proposta": "manter; rever época por espécie",
+      "fontes_existentes": [
+        {
+          "titulo": "Texas A&M AgriLife — Air layering for difficult-to-root plants",
+          "url": "https://aggie-horticulture.tamu.edu/earthkind/landscape/air-layering/",
+          "seccao": "Fruteiras e citrinos indicados entre lenhosas propagadas por alporquia aérea"
+        }
+      ],
+      "nota_antes": "A alporquia aérea é possível em citrinos. Mantenha o substrato húmido até surgirem raízes; a muda ficará nas próprias raízes, sem as propriedades do porta-enxerto.",
+      "nota_depois": "Use um ramo saudável; mantenha a ferida em musgo húmido e separe só com raízes; perde as vantagens do porta-enxerto."
+    },
+    {
+      "especie": "Damasqueiro",
+      "id": "damasqueiro",
+      "meses": [
+        4,
+        5,
+        6
+      ],
+      "categoria": "fonte apenas para outros métodos ou evidência indireta",
+      "proposta": "propor suspensão se faltar fonte direta específica, sujeito a decisão",
+      "fontes_existentes": [],
+      "nota_antes": "A alporquia aérea do damasqueiro tem sucesso incerto. Para conservar a variedade, prefira borbulhia ou enxertia em porta-enxerto compatível.",
+      "nota_depois": "Prefira enxertia ou borbulhia em porta-enxerto compatível. A alporquia aérea pode falhar."
+    },
+    {
+      "especie": "Diospireiro",
+      "id": "diospireiro",
+      "meses": [
+        4,
+        5,
+        6
+      ],
+      "categoria": "fonte apenas para outros métodos ou evidência indireta",
+      "proposta": "propor suspensão se faltar fonte direta específica, sujeito a decisão",
+      "fontes_existentes": [],
+      "nota_antes": null,
+      "nota_depois": "Prefira enxertia em porta-enxerto compatível. A alporquia aérea pode falhar; não separe o ramo sem raízes."
+    },
+    {
+      "especie": "Feijoa",
+      "id": "feijoa",
+      "meses": [
+        4,
+        5,
+        6
+      ],
+      "categoria": "fonte favorável para técnica (algumas ao nível do género)",
+      "proposta": "manter; rever época por espécie",
+      "fontes_existentes": [
+        {
+          "titulo": "UF/IFAS — Growing Feijoa Fruit in Florida",
+          "url": "https://ask.ifas.ufl.edu/publication/HS1424",
+          "seccao": "Propagation — air layering and ground layering"
+        }
+      ],
+      "nota_antes": "Pode tentar alporquia aérea em feijoa. Mantenha o substrato húmido e separe apenas depois de surgirem raízes suficientes; a pega e a época podem variar.",
+      "nota_depois": "Escolha um ramo saudável; envolva a ferida em musgo húmido e separe só depois de criar raízes. A pega pode variar."
+    },
+    {
+      "especie": "Figueira",
+      "id": "figueira",
+      "meses": [
+        4,
+        5,
+        6,
+        3
+      ],
+      "categoria": "fonte favorável para técnica (algumas ao nível do género)",
+      "proposta": "manter; rever época por espécie",
+      "fontes_existentes": [
+        {
+          "titulo": "RHS — Propagação e técnicas",
+          "url": "https://www.rhs.org.uk/propagation/air-layering-plants",
+          "seccao": "Propagação / layering"
+        }
+      ],
+      "nota_antes": "Envolva um ramo ligado à figueira com substrato húmido e separe só quando tiver raízes. Escolha um período de crescimento ativo e sem geadas fortes; a pega pode variar.",
+      "nota_depois": "Use um ramo vigoroso durante o crescimento, sem geada forte. Envolva a ferida em musgo húmido e separe só com raízes."
+    },
+    {
+      "especie": "Macieira",
+      "id": "macieira",
+      "meses": [
+        4,
+        5,
+        6
+      ],
+      "categoria": "fonte favorável para técnica (algumas ao nível do género)",
+      "proposta": "manter; rever época por espécie",
+      "fontes_existentes": [
+        {
+          "titulo": "Texas A&M AgriLife — Air layering for difficult-to-root plants",
+          "url": "https://aggie-horticulture.tamu.edu/earthkind/landscape/air-layering/",
+          "seccao": "Fruteiras e citrinos indicados entre lenhosas propagadas por alporquia aérea"
+        }
+      ],
+      "nota_antes": "A alporquia aérea pode ser usada em macieiras. A muda mantém a copa, mas não o porta-enxerto; confirmar raízes antes de separar.",
+      "nota_depois": "Use um ramo saudável e musgo húmido na ferida; separe só com raízes fortes. A muda perde os efeitos do porta-enxerto."
+    },
+    {
+      "especie": "Marmeleiro",
+      "id": "marmeleiro",
+      "meses": [
+        4,
+        5,
+        6
+      ],
+      "categoria": "fonte apenas para outros métodos ou evidência indireta",
+      "proposta": "propor suspensão se faltar fonte direta específica, sujeito a decisão",
+      "fontes_existentes": [],
+      "nota_antes": null,
+      "nota_depois": "Prefira estacas de ramos maduros. A alporquia aérea pode falhar; se a experimentar, só separe depois de criar raízes."
+    },
+    {
+      "especie": "Medronheiro",
+      "id": "medronheiro",
+      "meses": [
+        4,
+        5,
+        6
+      ],
+      "categoria": "fonte apenas para outros métodos ou evidência indireta",
+      "proposta": "propor suspensão se faltar fonte direta específica, sujeito a decisão",
+      "fontes_existentes": [],
+      "nota_antes": "A alporquia aérea do medronheiro tem sucesso incerto. Em alternativa, use sementes ou estacas semilenhosas no fim do verão; o enraizamento pode ser irregular.",
+      "nota_depois": "Prefira sementeira ou estacas semilenhosas no fim do verão. A alporquia aérea pode falhar."
+    },
+    {
+      "especie": "Nectarina",
+      "id": "nectarina",
+      "meses": [
+        4,
+        5,
+        6
+      ],
+      "categoria": "fonte apenas para outros métodos ou evidência indireta",
+      "proposta": "propor suspensão se faltar fonte direta específica, sujeito a decisão",
+      "fontes_existentes": [],
+      "nota_antes": "A alporquia aérea da nectarina tem sucesso incerto. Para conservar a variedade, prefira borbulhia ou enxertia em porta-enxerto compatível.",
+      "nota_depois": "Prefira enxertia ou borbulhia em porta-enxerto compatível. A alporquia aérea pode falhar."
+    },
+    {
+      "especie": "Nespereira",
+      "id": "nespereira",
+      "meses": [
+        4,
+        5,
+        6
+      ],
+      "categoria": "fonte apenas para outros métodos ou evidência indireta",
+      "proposta": "propor suspensão se faltar fonte direta específica, sujeito a decisão",
+      "fontes_existentes": [],
+      "nota_antes": null,
+      "nota_depois": "Prefira estacas de rebentos com base firme. A alporquia aérea pode falhar; se a experimentar, só separe depois de criar raízes."
+    },
+    {
+      "especie": "Oliveira",
+      "id": "oliveira",
+      "meses": [
+        4,
+        5,
+        6
+      ],
+      "categoria": "fonte favorável para técnica (algumas ao nível do género)",
+      "proposta": "manter; rever época por espécie",
+      "fontes_existentes": [
+        {
+          "titulo": "The PAB — Effect of different media and timing factor on rooting of olive through air layering",
+          "url": "https://www.thepab.org/index.php/journal/article/view/251",
+          "seccao": "Ensaio experimental em Peshawar; extrapolação sazonal não validada"
+        }
+      ],
+      "nota_antes": "Pode tentar alporquia aérea, mantendo o substrato húmido e separando só depois de haver raízes. A resposta varia com o clima; abril–junho não garante sucesso.",
+      "nota_depois": "Use um ramo saudável; mantenha musgo húmido protegido na ferida. Separe só depois de criar raízes; a pega varia."
+    },
+    {
+      "especie": "Pereira",
+      "id": "pereira",
+      "meses": [
+        4,
+        5,
+        6
+      ],
+      "categoria": "fonte favorável para técnica (algumas ao nível do género)",
+      "proposta": "manter; rever época por espécie",
+      "fontes_existentes": [
+        {
+          "titulo": "Texas A&M AgriLife — Air layering for difficult-to-root plants",
+          "url": "https://aggie-horticulture.tamu.edu/earthkind/landscape/air-layering/",
+          "seccao": "Fruteiras e citrinos indicados entre lenhosas propagadas por alporquia aérea"
+        }
+      ],
+      "nota_antes": "A alporquia aérea pode ser usada em pereiras. A nova planta fica nas próprias raízes, sem os efeitos do porta-enxerto original.",
+      "nota_depois": "Use um ramo saudável; envolva a ferida em musgo húmido. Separe apenas com raízes; perde os efeitos do porta-enxerto."
+    },
+    {
+      "especie": "Pessegueiro",
+      "id": "pessegueiro",
+      "meses": [
+        4,
+        5,
+        6
+      ],
+      "categoria": "fonte apenas para outros métodos ou evidência indireta",
+      "proposta": "propor suspensão se faltar fonte direta específica, sujeito a decisão",
+      "fontes_existentes": [],
+      "nota_antes": "A alporquia aérea do pessegueiro tem sucesso incerto. Para conservar a variedade, prefira borbulhia ou enxertia em porta-enxerto compatível.",
+      "nota_depois": "Prefira enxertia ou borbulhia em porta-enxerto compatível. A alporquia aérea pode falhar."
+    },
+    {
+      "especie": "Romãzeira",
+      "id": "romazeira",
+      "meses": [
+        4,
+        5,
+        6
+      ],
+      "categoria": "fonte favorável para técnica (algumas ao nível do género)",
+      "proposta": "manter; rever época por espécie",
+      "fontes_existentes": [
+        {
+          "titulo": "MANAGE — Production of quality planting materials / Pomegranate",
+          "url": "https://www.manage.gov.in/publications/eBooks/DAESI_%20Vol%20I_Study%20Material.pdf",
+          "seccao": "Propagação de romãzeira por estacaria e alporquia aérea"
+        }
+      ],
+      "nota_antes": "Pode fazer alporquia aérea num ramo saudável; mantenha o substrato húmido e separe só após formar raízes. Ajuste a época ao crescimento e ao calor.",
+      "nota_depois": "Use um ramo saudável, com musgo húmido na ferida. Separe apenas quando tiver raízes suficientes."
+    },
+    {
+      "especie": "Groselheira",
+      "id": "groselheira",
+      "meses": [
+        4,
+        5,
+        6
+      ],
+      "categoria": "fonte apenas para outros métodos ou evidência indireta",
+      "proposta": "propor suspensão se faltar fonte direta específica, sujeito a decisão",
+      "fontes_existentes": [],
+      "nota_antes": null,
+      "nota_depois": "Prefira estacas de ramos maduros. A alporquia aérea pode falhar; se a experimentar, só separe depois de criar raízes."
+    },
+    {
+      "especie": "Kiwi",
+      "id": "kiwi",
+      "meses": [
+        4,
+        5,
+        6
+      ],
+      "categoria": "fonte apenas para outros métodos ou evidência indireta",
+      "proposta": "propor suspensão se faltar fonte direta específica, sujeito a decisão",
+      "fontes_existentes": [],
+      "nota_antes": "A alporquia aérea do kiwi tem sucesso incerto. Para multiplicar a planta, prefira estacas tenras ou mergulhia de rebentos baixos; não são a mesma técnica.",
+      "nota_depois": "Prefira estacas tenras ou mergulhia de um ramo baixo. A alporquia aérea pode falhar; mergulhia simples é outra técnica."
+    },
+    {
+      "especie": "Mirtilo",
+      "id": "mirtilo",
+      "meses": [
+        4,
+        5,
+        6
+      ],
+      "categoria": "fonte apenas para outros métodos ou evidência indireta",
+      "proposta": "propor suspensão se faltar fonte direta específica, sujeito a decisão",
+      "fontes_existentes": [],
+      "nota_antes": "A alporquia aérea do mirtilo tem sucesso incerto. Prefira estacas tenras no fim da primavera ou semilenhosas no início do verão.",
+      "nota_depois": "Prefira estacas tenras ou semilenhosas, conforme o rebento. A alporquia aérea pode falhar."
+    },
+    {
+      "especie": "Uva de mesa",
+      "id": "uva_mesa",
+      "meses": [
+        4,
+        5,
+        6
+      ],
+      "categoria": "fonte apenas para outros métodos ou evidência indireta",
+      "proposta": "propor suspensão se faltar fonte direta específica, sujeito a decisão",
+      "fontes_existentes": [
+        {
+          "titulo": "Texas A&M — Propagating Grapevines",
+          "url": "https://mytexas.ag.tamu.edu/publications/propagating-grapevines/",
+          "seccao": "Propagação / layering"
+        }
+      ],
+      "nota_antes": "A alporquia aérea da uva de mesa tem sucesso incerto. Pode usar estacas lenhosas; para plantar, prefira videiras certificadas enxertadas em porta-enxerto adequado.",
+      "nota_depois": "Prefira planta certificada enxertada em porta-enxerto adequado; estacas lenhosas são outra opção. A alporquia aérea pode falhar."
+    },
+    {
+      "especie": "Videira (vinho)",
+      "id": "videira",
+      "meses": [
+        4,
+        5,
+        6
+      ],
+      "categoria": "fonte apenas para outros métodos ou evidência indireta",
+      "proposta": "propor suspensão se faltar fonte direta específica, sujeito a decisão",
+      "fontes_existentes": [
+        {
+          "titulo": "Texas A&M — Propagating Grapevines",
+          "url": "https://mytexas.ag.tamu.edu/publications/propagating-grapevines/",
+          "seccao": "Propagação / layering"
+        }
+      ],
+      "nota_antes": "A alporquia aérea da videira tem sucesso incerto. Pode usar estacas lenhosas; para instalar vinha, prefira plantas certificadas enxertadas em porta-enxerto resistente à filoxera.",
+      "nota_depois": "Prefira videira certificada enxertada contra a filoxera; estacas lenhosas são outra opção. A alporquia aérea pode falhar."
+    },
+    {
+      "especie": "Alecrim",
+      "id": "alecrim",
+      "meses": [
+        4,
+        5,
+        6
+      ],
+      "categoria": "fonte apenas para outros métodos ou evidência indireta",
+      "proposta": "propor suspensão se faltar fonte direta específica, sujeito a decisão",
+      "fontes_existentes": [],
+      "nota_antes": "A alporquia aérea do alecrim tem sucesso incerto. Prefira mergulhia de ramos baixos na primavera ou outono, ou estacas; a mergulhia não é alporquia aérea.",
+      "nota_depois": "Prefira estacas ou mergulhia de um ramo baixo. A alporquia aérea pode falhar; mergulhia é outra técnica."
+    },
+    {
+      "especie": "Lavanda",
+      "id": "lavanda",
+      "meses": [
+        4,
+        5,
+        6
+      ],
+      "categoria": "fonte apenas para outros métodos ou evidência indireta",
+      "proposta": "propor suspensão se faltar fonte direta específica, sujeito a decisão",
+      "fontes_existentes": [],
+      "nota_antes": null,
+      "nota_depois": "Prefira estacas de rebentos com base firme. A alporquia aérea pode falhar; se a experimentar, só separe depois de criar raízes."
+    },
+    {
+      "especie": "Loureiro",
+      "id": "loureiro",
+      "meses": [
+        4,
+        5,
+        6
+      ],
+      "categoria": "fonte apenas para outros métodos ou evidência indireta",
+      "proposta": "propor suspensão se faltar fonte direta específica, sujeito a decisão",
+      "fontes_existentes": [],
+      "nota_antes": "A alporquia aérea do loureiro tem sucesso incerto. Prefira estacas semilenhosas no fim do verão ou início do outono.",
+      "nota_depois": "Prefira estacas semilenhosas no fim do verão ou início do outono. A alporquia aérea pode falhar."
+    },
+    {
+      "especie": "Salva",
+      "id": "salva",
+      "meses": [
+        4,
+        5,
+        6
+      ],
+      "categoria": "fonte apenas para outros métodos ou evidência indireta",
+      "proposta": "propor suspensão se faltar fonte direta específica, sujeito a decisão",
+      "fontes_existentes": [],
+      "nota_antes": null,
+      "nota_depois": "Prefira estacas de rebentos adequados à época. A alporquia aérea pode falhar; se a experimentar, só separe depois de criar raízes."
+    },
+    {
+      "especie": "Tomilho",
+      "id": "tomilho",
+      "meses": [
+        4,
+        5,
+        6
+      ],
+      "categoria": "fonte apenas para outros métodos ou evidência indireta",
+      "proposta": "propor suspensão se faltar fonte direta específica, sujeito a decisão",
+      "fontes_existentes": [],
+      "nota_antes": "A alporquia aérea de tomilhos tem resultado incerto. Em tomilho-comum (Thymus vulgaris), prefira divisão ou estacas basais; noutras espécies, confirme o método.",
+      "nota_depois": "Prefira divisão ou estacas no tomilho-comum. A alporquia aérea pode falhar; confirme a espécie."
+    },
+    {
+      "especie": "Amieiro",
+      "id": "amieiro",
+      "meses": [
+        4,
+        5,
+        6
+      ],
+      "categoria": "fonte apenas para outros métodos ou evidência indireta",
+      "proposta": "propor suspensão se faltar fonte direta específica, sujeito a decisão",
+      "fontes_existentes": [],
+      "nota_antes": "A alporquia aérea do amieiro tem sucesso incerto. Prefira sementeira ou estacas lenhosas; não use os meses da estacaria para decidir a alporquia.",
+      "nota_depois": "Prefira sementes ou estacas de ramo maduro entre novembro e fevereiro. A alporquia aérea pode falhar."
+    },
+    {
+      "especie": "Árvore-de-ferro",
+      "id": "arvore_ferro",
+      "meses": [
+        4,
+        5,
+        6
+      ],
+      "categoria": "fonte apenas para outros métodos ou evidência indireta",
+      "proposta": "propor suspensão se faltar fonte direta específica, sujeito a decisão",
+      "fontes_existentes": [],
+      "nota_antes": null,
+      "nota_depois": "Prefira estacas de rebentos tenros. A alporquia aérea pode falhar; se a experimentar, só separe depois de criar raízes."
+    },
+    {
+      "especie": "Azereiro",
+      "id": "azereiro",
+      "meses": [
+        4,
+        5,
+        6
+      ],
+      "categoria": "fonte apenas para outros métodos ou evidência indireta",
+      "proposta": "propor suspensão se faltar fonte direta específica, sujeito a decisão",
+      "fontes_existentes": [],
+      "nota_antes": "A alporquia aérea do azereiro tem sucesso incerto. Prefira estacas tenras no início do verão; os meses da estacaria não servem para prever a alporquia.",
+      "nota_depois": "Prefira estacas tenras no início do verão. A alporquia aérea pode falhar."
+    },
+    {
+      "especie": "Azevinho",
+      "id": "azevinho",
+      "meses": [
+        4,
+        5,
+        6
+      ],
+      "categoria": "fonte apenas para outros métodos ou evidência indireta",
+      "proposta": "propor suspensão se faltar fonte direta específica, sujeito a decisão",
+      "fontes_existentes": [],
+      "nota_antes": "A alporquia aérea do azevinho tem sucesso incerto. Experimente estacas semilenhosas no fim do verão ou lenhosas com calor de fundo.",
+      "nota_depois": "Prefira estacas de rebentos adequados à época. A alporquia aérea pode falhar; se a experimentar, só separe depois de criar raízes."
+    },
+    {
+      "especie": "Bordo-japonês",
+      "id": "bordo_japones",
+      "meses": [
+        4,
+        5,
+        6
+      ],
+      "categoria": "fonte favorável para técnica (algumas ao nível do género)",
+      "proposta": "manter; rever época por espécie",
+      "fontes_existentes": [
+        {
+          "titulo": "RHS — Air layering of plants",
+          "url": "https://www.rhs.org.uk/propagation/air-layering-plants",
+          "seccao": "Suitable for...; Air layering is effective for Ficus, Acer, magnolias, hazel, camellias, Forsythia, jasmine and lilac"
+        }
+      ],
+      "nota_antes": "Melhor método; separa-se no outono.",
+      "nota_depois": "Use um ramo saudável; envolva a ferida com musgo húmido e proteção. Separe só quando houver raízes fortes."
+    },
+    {
+      "especie": "Cerejeira-brava",
+      "id": "cerejeira_brava",
+      "meses": [
+        4,
+        5,
+        6
+      ],
+      "categoria": "fonte apenas para outros métodos ou evidência indireta",
+      "proposta": "propor suspensão se faltar fonte direta específica, sujeito a decisão",
+      "fontes_existentes": [],
+      "nota_antes": "A alporquia aérea da cerejeira-brava tem sucesso incerto. Prefira enxertia ou borbulhia; estacas tenras no início do verão são outra opção, mas difícil.",
+      "nota_depois": "Prefira estacas de rebentos tenros. A alporquia aérea pode falhar; se a experimentar, só separe depois de criar raízes."
+    },
+    {
+      "especie": "Cerejeira-do-Japão",
+      "id": "cerejeira_japao",
+      "meses": [
+        4,
+        5,
+        6
+      ],
+      "categoria": "fonte apenas para outros métodos ou evidência indireta",
+      "proposta": "propor suspensão se faltar fonte direta específica, sujeito a decisão",
+      "fontes_existentes": [],
+      "nota_antes": null,
+      "nota_depois": "Prefira estacas de rebentos adequados à época. A alporquia aérea pode falhar; se a experimentar, só separe depois de criar raízes."
+    },
+    {
+      "especie": "Choupo",
+      "id": "choupo",
+      "meses": [
+        4,
+        5,
+        6
+      ],
+      "categoria": "fonte apenas para outros métodos ou evidência indireta",
+      "proposta": "propor suspensão se faltar fonte direta específica, sujeito a decisão",
+      "fontes_existentes": [],
+      "nota_antes": null,
+      "nota_depois": "Prefira estacas de ramos maduros. A alporquia aérea pode falhar; se a experimentar, só separe depois de criar raízes."
+    },
+    {
+      "especie": "Corniso-japonês",
+      "id": "cornus_kousa",
+      "meses": [
+        4,
+        5,
+        6
+      ],
+      "categoria": "fonte favorável para técnica (algumas ao nível do género)",
+      "proposta": "manter; rever época por espécie",
+      "fontes_existentes": [
+        {
+          "titulo": "Royal Horticultural Society — alporquia",
+          "url": "https://www.rhs.org.uk/propagation/air-layering-plants",
+          "seccao": "Propagação/plantação: técnica e condições gerais"
+        }
+      ],
+      "nota_antes": null,
+      "nota_depois": "Escolha um ramo são; envolva a ferida com musgo húmido e proteção. Separe só depois de formar raízes."
+    },
+    {
+      "especie": "Extremosa",
+      "id": "extremosa",
+      "meses": [
+        4,
+        5,
+        6
+      ],
+      "categoria": "fonte apenas para outros métodos ou evidência indireta",
+      "proposta": "propor suspensão se faltar fonte direta específica, sujeito a decisão",
+      "fontes_existentes": [],
+      "nota_antes": null,
+      "nota_depois": "Prefira estacas de rebentos tenros. A alporquia aérea pode falhar; se a experimentar, só separe depois de criar raízes."
+    },
+    {
+      "especie": "Freixo",
+      "id": "freixo",
+      "meses": [
+        4,
+        5,
+        6
+      ],
+      "categoria": "fonte apenas para outros métodos ou evidência indireta",
+      "proposta": "propor suspensão se faltar fonte direta específica, sujeito a decisão",
+      "fontes_existentes": [],
+      "nota_antes": "A alporquia aérea do freixo-de-folha-estreita tem sucesso incerto. Prefira sementeira ou enxertia; confirme a espécie antes de escolher o método.",
+      "nota_depois": "Prefira sementeira ou enxertia. A alporquia aérea pode falhar; confirme que é freixo-de-folha-estreita."
+    },
+    {
+      "especie": "Ginkgo",
+      "id": "ginkgo",
+      "meses": [
+        4,
+        5,
+        6
+      ],
+      "categoria": "fonte apenas para outros métodos ou evidência indireta",
+      "proposta": "propor suspensão se faltar fonte direta específica, sujeito a decisão",
+      "fontes_existentes": [],
+      "nota_antes": "A alporquia aérea do ginkgo tem sucesso incerto. Pode multiplicar por semente ou estacas semilenhosas; para uma cultivar, prefira propagação vegetativa.",
+      "nota_depois": "Prefira sementes ou estacas semilenhosas; para manter a variedade, use propagação vegetativa. A alporquia pode falhar."
+    },
+    {
+      "especie": "Liquidâmbar",
+      "id": "liquidambar",
+      "meses": [
+        4,
+        5,
+        6
+      ],
+      "categoria": "fonte apenas para outros métodos ou evidência indireta",
+      "proposta": "propor suspensão se faltar fonte direta específica, sujeito a decisão",
+      "fontes_existentes": [],
+      "nota_antes": null,
+      "nota_depois": "Prefira estacas de rebentos com base firme. A alporquia aérea pode falhar; se a experimentar, só separe depois de criar raízes."
+    },
+    {
+      "especie": "Magnólia-de-flor-grande",
+      "id": "magnolia_grandiflora",
+      "meses": [
+        4,
+        5,
+        6
+      ],
+      "categoria": "fonte favorável para técnica (algumas ao nível do género)",
+      "proposta": "manter; rever época por espécie",
+      "fontes_existentes": [
+        {
+          "titulo": "RHS — Air layering of plants",
+          "url": "https://www.rhs.org.uk/propagation/air-layering-plants",
+          "seccao": "Suitable for...; Air layering is effective for Ficus, Acer, magnolias, hazel, camellias, Forsythia, jasmine and lilac"
+        }
+      ],
+      "nota_antes": null,
+      "nota_depois": "Escolha um ramo vigoroso; envolva a ferida com musgo húmido e proteção. Separe apenas quando tiver raízes fortes."
+    },
+    {
+      "especie": "Magnólia-estrelada",
+      "id": "magnolia_stellata",
+      "meses": [
+        4,
+        5,
+        6
+      ],
+      "categoria": "fonte favorável para técnica (algumas ao nível do género)",
+      "proposta": "manter; rever época por espécie",
+      "fontes_existentes": [
+        {
+          "titulo": "RHS — Air layering of plants",
+          "url": "https://www.rhs.org.uk/propagation/air-layering-plants",
+          "seccao": "Suitable for...; Air layering is effective for Ficus, Acer, magnolias, hazel, camellias, Forsythia, jasmine and lilac"
+        }
+      ],
+      "nota_antes": null,
+      "nota_depois": "Use um ramo são; envolva a ferida com musgo húmido e proteção. Separe só depois de formar raízes."
+    },
+    {
+      "especie": "Olaia",
+      "id": "olaia",
+      "meses": [
+        4,
+        5,
+        6
+      ],
+      "categoria": "fonte apenas para outros métodos ou evidência indireta",
+      "proposta": "propor suspensão se faltar fonte direta específica, sujeito a decisão",
+      "fontes_existentes": [],
+      "nota_antes": null,
+      "nota_depois": "Prefira estacas de rebentos com base firme. A alporquia aérea pode falhar; se a experimentar, só separe depois de criar raízes."
+    },
+    {
+      "especie": "Pilriteiro",
+      "id": "pilriteiro",
+      "meses": [
+        4,
+        5,
+        6
+      ],
+      "categoria": "fonte apenas para outros métodos ou evidência indireta",
+      "proposta": "propor suspensão se faltar fonte direta específica, sujeito a decisão",
+      "fontes_existentes": [],
+      "nota_antes": null,
+      "nota_depois": "Prefira sementeira ou enxertia. A alporquia aérea pode falhar."
+    },
+    {
+      "especie": "Plátano",
+      "id": "platano",
+      "meses": [
+        4,
+        5,
+        6
+      ],
+      "categoria": "fonte apenas para outros métodos ou evidência indireta",
+      "proposta": "propor suspensão se faltar fonte direta específica, sujeito a decisão",
+      "fontes_existentes": [],
+      "nota_antes": "A alporquia aérea deste plátano tem sucesso incerto. Prefira estacas lenhosas de inverno ou rebentos de raiz na época adequada.",
+      "nota_depois": "Prefira estacas de ramo maduro no inverno. A alporquia aérea pode falhar."
+    },
+    {
+      "especie": "Salgueiro-cinzento",
+      "id": "salgueiro_cinzento",
+      "meses": [
+        4,
+        5,
+        6
+      ],
+      "categoria": "fonte apenas para outros métodos ou evidência indireta",
+      "proposta": "propor suspensão se faltar fonte direta específica, sujeito a decisão",
+      "fontes_existentes": [],
+      "nota_antes": "A alporquia aérea de Salix atrocinerea tem sucesso incerto. Prefira estacas lenhosas ou mergulhia comum; não confunda com Salix cinerea.",
+      "nota_depois": "Prefira estacas de ramo maduro ou mergulhia simples de Salix atrocinerea. A alporquia aérea pode falhar."
+    },
+    {
+      "especie": "Sanguinho-de-água",
+      "id": "sanguinho",
+      "meses": [
+        4,
+        5,
+        6
+      ],
+      "categoria": "fonte apenas para outros métodos ou evidência indireta",
+      "proposta": "propor suspensão se faltar fonte direta específica, sujeito a decisão",
+      "fontes_existentes": [],
+      "nota_antes": "A alporquia aérea do sanguinho-de-água tem sucesso incerto. Prefira sementeira, preparando as sementes para a dormência; a época de sementeira não determina a da alporquia.",
+      "nota_depois": "Prefira sementes com preparação prévia para germinar. A alporquia aérea pode falhar."
+    },
+    {
+      "especie": "Stewartia",
+      "id": "stewartia",
+      "meses": [
+        4,
+        5,
+        6
+      ],
+      "categoria": "fonte apenas para outros métodos ou evidência indireta",
+      "proposta": "propor suspensão se faltar fonte direta específica, sujeito a decisão",
+      "fontes_existentes": [],
+      "nota_antes": null,
+      "nota_depois": "Prefira estacas de rebentos tenros. A alporquia aérea pode falhar; se a experimentar, só separe depois de criar raízes."
+    },
+    {
+      "especie": "Tília",
+      "id": "tilia",
+      "meses": [
+        4,
+        5,
+        6
+      ],
+      "categoria": "fonte apenas para outros métodos ou evidência indireta",
+      "proposta": "propor suspensão se faltar fonte direta específica, sujeito a decisão",
+      "fontes_existentes": [],
+      "nota_antes": null,
+      "nota_depois": "Prefira sementeira ou enxertia; a alporquia aérea pode falhar. Não procure estacas nos meses de verão."
+    },
+    {
+      "especie": "Vidoeiro",
+      "id": "vidoeiro",
+      "meses": [
+        4,
+        5,
+        6
+      ],
+      "categoria": "fonte apenas para outros métodos ou evidência indireta",
+      "proposta": "propor suspensão se faltar fonte direta específica, sujeito a decisão",
+      "fontes_existentes": [],
+      "nota_antes": null,
+      "nota_depois": "Prefira estacas de rebentos tenros. A alporquia aérea pode falhar; se a experimentar, só separe depois de criar raízes."
+    },
+    {
+      "especie": "Aucuba",
+      "id": "aucuba",
+      "meses": [
+        4,
+        5,
+        6
+      ],
+      "categoria": "fonte apenas para outros métodos ou evidência indireta",
+      "proposta": "propor suspensão se faltar fonte direta específica, sujeito a decisão",
+      "fontes_existentes": [],
+      "nota_antes": "A alporquia aérea da aucuba tem sucesso incerto. Prefira estacas semilenhosas ou mergulhia de ramos junto ao solo; esta última é outra técnica.",
+      "nota_depois": "Prefira estacas semilenhosas ou mergulhia de ramo baixo. A alporquia aérea pode falhar; não confunda as técnicas."
+    },
+    {
+      "especie": "Azálea",
+      "id": "azalea",
+      "meses": [
+        4,
+        5,
+        6,
+        3
+      ],
+      "categoria": "fonte favorável para técnica (algumas ao nível do género)",
+      "proposta": "manter; rever época por espécie",
+      "fontes_existentes": [
+        {
+          "titulo": "Royal Horticultural Society — alporquia",
+          "url": "https://www.rhs.org.uk/propagation/air-layering-plants",
+          "seccao": "Propagação/plantação: técnica e condições gerais"
+        }
+      ],
+      "nota_antes": "A alporquia aérea pode não funcionar da mesma forma em todas as azáleas. Prefira mergulhia simples de ramos baixos e confirme a espécie antes de escolher o método.",
+      "nota_depois": "Escolha um ramo saudável; envolva a ferida com musgo húmido e proteção. Separe apenas depois de formar raízes."
+    },
+    {
+      "especie": "Budleia",
+      "id": "budleia",
+      "meses": [
+        4,
+        5,
+        6
+      ],
+      "categoria": "fonte apenas para outros métodos ou evidência indireta",
+      "proposta": "propor suspensão se faltar fonte direta específica, sujeito a decisão",
+      "fontes_existentes": [],
+      "nota_antes": "A alporquia aérea da budleia tem sucesso incerto. Prefira estacas; as estacas lenhosas são uma opção de propagação.",
+      "nota_depois": "Prefira estacas, incluindo material de ramo maduro no repouso. A alporquia aérea pode falhar."
+    },
+    {
+      "especie": "Buganvília",
+      "id": "buganvilia",
+      "meses": [
+        4,
+        5,
+        6
+      ],
+      "categoria": "fonte apenas para outros métodos ou evidência indireta",
+      "proposta": "propor suspensão se faltar fonte direta específica, sujeito a decisão",
+      "fontes_existentes": [],
+      "nota_antes": null,
+      "nota_depois": "Prefira estacas de rebentos com base firme. A alporquia aérea pode falhar; se a experimentar, só separe depois de criar raízes."
+    },
+    {
+      "especie": "Buxo",
+      "id": "buxo",
+      "meses": [
+        4,
+        5,
+        6
+      ],
+      "categoria": "fonte apenas para outros métodos ou evidência indireta",
+      "proposta": "propor suspensão se faltar fonte direta específica, sujeito a decisão",
+      "fontes_existentes": [],
+      "nota_antes": "A alporquia aérea do buxo tem sucesso incerto. Prefira estacas semilenhosas, usando rebentos saudáveis e substrato drenante.",
+      "nota_depois": "Prefira estacas semilenhosas de rebentos sãos, em terra com boa drenagem. A alporquia aérea pode falhar."
+    },
+    {
+      "especie": "Camélia",
+      "id": "camelia",
+      "meses": [
+        4,
+        5,
+        6,
+        3
+      ],
+      "categoria": "fonte favorável para técnica (algumas ao nível do género)",
+      "proposta": "manter; rever época por espécie",
+      "fontes_existentes": [
+        {
+          "titulo": "RHS — Air layering of plants",
+          "url": "https://www.rhs.org.uk/propagation/air-layering-plants",
+          "seccao": "Suitable for...; Air layering is effective for Ficus, Acer, magnolias, hazel, camellias, Forsythia, jasmine and lilac"
+        }
+      ],
+      "nota_antes": null,
+      "nota_depois": "Escolha um ramo são de um ou dois anos; envolva a ferida com musgo húmido e proteção. Separe depois de enraizar."
+    },
+    {
+      "especie": "Folhado",
+      "id": "folhado",
+      "meses": [
+        4,
+        5,
+        6
+      ],
+      "categoria": "fonte favorável para técnica (algumas ao nível do género)",
+      "proposta": "manter; rever época por espécie",
+      "fontes_existentes": [
+        {
+          "titulo": "Royal Horticultural Society — alporquia",
+          "url": "https://www.rhs.org.uk/propagation/air-layering-plants",
+          "seccao": "Propagação/plantação: técnica e condições gerais"
+        }
+      ],
+      "nota_antes": "A alporquia aérea do folhado tem sucesso incerto. Prefira estacas semilenhosas no verão.",
+      "nota_depois": "Use um ramo vigoroso; envolva a ferida com musgo húmido e proteção. Separe só quando tiver raízes."
+    },
+    {
+      "especie": "Forsítia",
+      "id": "forsitia",
+      "meses": [
+        4,
+        5,
+        6
+      ],
+      "categoria": "fonte favorável para técnica (algumas ao nível do género)",
+      "proposta": "manter; rever época por espécie",
+      "fontes_existentes": [
+        {
+          "titulo": "RHS — Air layering of plants",
+          "url": "https://www.rhs.org.uk/propagation/air-layering-plants",
+          "seccao": "Suitable for...; Air layering is effective for Ficus, Acer, magnolias, hazel, camellias, Forsythia, jasmine and lilac"
+        }
+      ],
+      "nota_antes": null,
+      "nota_depois": "Escolha um ramo saudável; mantenha a ferida envolta em musgo húmido. Separe apenas quando criar raízes."
+    },
+    {
+      "especie": "Fotínia",
+      "id": "fotinia",
+      "meses": [
+        4,
+        5,
+        6
+      ],
+      "categoria": "fonte apenas para outros métodos ou evidência indireta",
+      "proposta": "propor suspensão se faltar fonte direta específica, sujeito a decisão",
+      "fontes_existentes": [],
+      "nota_antes": "A alporquia aérea da fotínia tem resultado incerto. Para manter a cultivar, prefira estacas tenras no início do verão ou semilenhosas quando os rebentos ficarem firmes.",
+      "nota_depois": "Prefira estacas de rebentos jovens ou com base firme, para conservar a variedade. A alporquia aérea pode falhar."
+    },
+    {
+      "especie": "Fúcsia",
+      "id": "fucsia",
+      "meses": [
+        4,
+        5,
+        6
+      ],
+      "categoria": "fonte apenas para outros métodos ou evidência indireta",
+      "proposta": "propor suspensão se faltar fonte direta específica, sujeito a decisão",
+      "fontes_existentes": [],
+      "nota_antes": null,
+      "nota_depois": "Prefira estacas de rebentos tenros. A alporquia aérea pode falhar; se a experimentar, só separe depois de criar raízes."
+    },
+    {
+      "especie": "Hamamélis",
+      "id": "hamamelis",
+      "meses": [
+        4,
+        5,
+        6
+      ],
+      "categoria": "fonte favorável para técnica (algumas ao nível do género)",
+      "proposta": "manter; rever época por espécie",
+      "fontes_existentes": [
+        {
+          "titulo": "Royal Horticultural Society — alporquia",
+          "url": "https://www.rhs.org.uk/propagation/air-layering-plants",
+          "seccao": "Propagação/plantação: técnica e condições gerais"
+        }
+      ],
+      "nota_antes": null,
+      "nota_depois": "Use um ramo vigoroso; envolva a ferida com musgo húmido e proteção. Separe só com raízes; confirme o tipo de hamamélis."
+    },
+    {
+      "especie": "Hibisco",
+      "id": "hibisco",
+      "meses": [
+        4,
+        5,
+        6
+      ],
+      "categoria": "fonte apenas para outros métodos ou evidência indireta",
+      "proposta": "propor suspensão se faltar fonte direta específica, sujeito a decisão",
+      "fontes_existentes": [],
+      "nota_antes": null,
+      "nota_depois": "Prefira estacas de rebentos tenros. A alporquia aérea pode falhar; se a experimentar, só separe depois de criar raízes."
+    },
+    {
+      "especie": "Hortênsia",
+      "id": "hortensia",
+      "meses": [
+        4,
+        5,
+        6
+      ],
+      "categoria": "fonte apenas para outros métodos ou evidência indireta",
+      "proposta": "propor suspensão se faltar fonte direta específica, sujeito a decisão",
+      "fontes_existentes": [
+        {
+          "titulo": "RHS — Layering",
+          "url": "https://www.rhs.org.uk/propagation/layering",
+          "seccao": "Suitable for... Hydrangea and other shrubs; layering is a general group technique"
+        }
+      ],
+      "nota_antes": "A alporquia aérea nesta hortênsia tem resultado incerto. Para multiplicar a planta, prefira estacas tenras no início do verão ou lenhosas no inverno.",
+      "nota_depois": "Prefira estacas tenras no verão ou de ramo maduro no inverno. A alporquia aérea pode falhar."
+    },
+    {
+      "especie": "Hortênsia-folha-de-carvalho",
+      "id": "hortensia_carvalho",
+      "meses": [
+        4,
+        5,
+        6
+      ],
+      "categoria": "fonte apenas para outros métodos ou evidência indireta",
+      "proposta": "propor suspensão se faltar fonte direta específica, sujeito a decisão",
+      "fontes_existentes": [
+        {
+          "titulo": "RHS — Layering",
+          "url": "https://www.rhs.org.uk/propagation/layering",
+          "seccao": "Suitable for... Hydrangea and other shrubs; layering is a general group technique"
+        }
+      ],
+      "nota_antes": "A alporquia aérea da hortênsia-de-folha-de-carvalho tem sucesso incerto. Prefira estacas tenras; a mergulhia de hortênsias trepadeiras não prova que resulte aqui.",
+      "nota_depois": "Prefira estacas tenras. A alporquia aérea pode falhar; a mergulhia de hortênsia trepadeira não prova esta técnica."
+    },
+    {
+      "especie": "Jasmim",
+      "id": "jasmim",
+      "meses": [
+        4,
+        5,
+        6
+      ],
+      "categoria": "fonte favorável para técnica (algumas ao nível do género)",
+      "proposta": "manter; rever época por espécie",
+      "fontes_existentes": [
+        {
+          "titulo": "RHS — Air layering of plants",
+          "url": "https://www.rhs.org.uk/propagation/air-layering-plants",
+          "seccao": "Suitable for...; Air layering is effective for Ficus, Acer, magnolias, hazel, camellias, Forsythia, jasmine and lilac"
+        }
+      ],
+      "nota_antes": null,
+      "nota_depois": "Escolha um ramo saudável; mantenha musgo húmido protegido na ferida. Corte abaixo da zona só após enraizar."
+    },
+    {
+      "especie": "Lilás",
+      "id": "lilas",
+      "meses": [
+        4,
+        5,
+        6,
+        9,
+        10,
+        11
+      ],
+      "categoria": "fonte favorável para técnica (algumas ao nível do género)",
+      "proposta": "manter; rever época por espécie",
+      "fontes_existentes": [
+        {
+          "titulo": "RHS — Air layering of plants",
+          "url": "https://www.rhs.org.uk/propagation/air-layering-plants",
+          "seccao": "Suitable for; When to air layer"
+        },
+        {
+          "titulo": "RHS — How to grow lilac",
+          "url": "https://www.rhs.org.uk/plants/lilac/how-to-grow-lilacs",
+          "seccao": "Propagation"
+        }
+      ],
+      "nota_antes": "Alporquia aérea: primavera ou outono, em ramo saudável; envolver o local com musgo húmido e verificar raízes antes de separar. Os meses são indicativos.",
+      "nota_depois": "Use um ramo saudável; envolva a ferida em musgo húmido e proteção. Separe apenas quando tiver raízes fortes."
+    },
+    {
+      "especie": "Limpa-garrafas",
+      "id": "limpa_garrafas",
+      "meses": [
+        4,
+        5,
+        6
+      ],
+      "categoria": "fonte apenas para outros métodos ou evidência indireta",
+      "proposta": "propor suspensão se faltar fonte direta específica, sujeito a decisão",
+      "fontes_existentes": [],
+      "nota_antes": null,
+      "nota_depois": "Prefira estacas de rebentos com base firme. A alporquia aérea pode falhar; se a experimentar, só separe depois de criar raízes."
+    },
+    {
+      "especie": "Loendro",
+      "id": "loendro",
+      "meses": [
+        4,
+        5,
+        6
+      ],
+      "categoria": "fonte favorável para técnica (algumas ao nível do género)",
+      "proposta": "manter; rever época por espécie",
+      "fontes_existentes": [],
+      "nota_antes": "Pode fazer alporquia aérea na primavera; os resultados variam com o clima. Use luvas: toda a planta é tóxica. Confirme as raízes antes de separar.",
+      "nota_depois": "Use luvas: toda a planta é tóxica. Escolha um ramo são; envolva a ferida com musgo húmido e separe só com raízes."
+    },
+    {
+      "especie": "Louro-cerejo",
+      "id": "louro_cerejo",
+      "meses": [
+        4,
+        5,
+        6
+      ],
+      "categoria": "nenhuma fonte específica identificada",
+      "proposta": "propor suspensão sujeita a confirmação documental",
+      "fontes_existentes": [],
+      "nota_antes": "A alporquia aérea do louro-cerejo tem sucesso incerto. Prefira estacas semilenhosas no fim do verão ou lenhosas no inverno.",
+      "nota_depois": "Prefira estacas semilenhosas no fim do verão ou maduras no inverno. A alporquia aérea pode falhar."
+    },
+    {
+      "especie": "Lúcia-lima",
+      "id": "lucia_lima",
+      "meses": [
+        4,
+        5,
+        6
+      ],
+      "categoria": "fonte apenas para outros métodos ou evidência indireta",
+      "proposta": "propor suspensão se faltar fonte direta específica, sujeito a decisão",
+      "fontes_existentes": [],
+      "nota_antes": null,
+      "nota_depois": "Prefira estacas de rebentos tenros. A alporquia aérea pode falhar; se a experimentar, só separe depois de criar raízes."
+    },
+    {
+      "especie": "Osmanto",
+      "id": "osmanto",
+      "meses": [
+        4,
+        5,
+        6
+      ],
+      "categoria": "fonte apenas para outros métodos ou evidência indireta",
+      "proposta": "propor suspensão se faltar fonte direta específica, sujeito a decisão",
+      "fontes_existentes": [],
+      "nota_antes": null,
+      "nota_depois": "Prefira estacas de rebentos adequados à época. A alporquia aérea pode falhar; se a experimentar, só separe depois de criar raízes."
+    },
+    {
+      "especie": "Pitósporo",
+      "id": "pitosporo",
+      "meses": [
+        4,
+        5,
+        6
+      ],
+      "categoria": "fonte apenas para outros métodos ou evidência indireta",
+      "proposta": "propor suspensão se faltar fonte direta específica, sujeito a decisão",
+      "fontes_existentes": [],
+      "nota_antes": "A alporquia aérea do pitósporo tem sucesso incerto. Prefira sementeira ou estacas semilenhosas; mergulhia simples e alporquia aérea são diferentes.",
+      "nota_depois": "Prefira estacas semilenhosas ou sementes. A alporquia aérea pode falhar; mergulhia simples é diferente."
+    },
+    {
+      "especie": "Quaresmeira",
+      "id": "quaresmeira",
+      "meses": [
+        4,
+        5,
+        6
+      ],
+      "categoria": "fonte apenas para outros métodos ou evidência indireta",
+      "proposta": "propor suspensão se faltar fonte direta específica, sujeito a decisão",
+      "fontes_existentes": [],
+      "nota_antes": null,
+      "nota_depois": "Prefira estacas de rebentos com base firme. A alporquia aérea pode falhar; se a experimentar, só separe depois de criar raízes."
+    },
+    {
+      "especie": "Roseira",
+      "id": "roseira",
+      "meses": [
+        4,
+        5,
+        6
+      ],
+      "categoria": "fonte apenas para outros métodos ou evidência indireta",
+      "proposta": "propor suspensão se faltar fonte direta específica, sujeito a decisão",
+      "fontes_existentes": [],
+      "nota_antes": "A alporquia aérea da roseira tem sucesso incerto. Prefira estacas tenras ou lenhosas; uma planta de estaca não conserva os efeitos de eventual porta-enxerto.",
+      "nota_depois": "Prefira estacas tenras ou de ramo maduro. A alporquia pode falhar; a planta de estaca perde os efeitos de eventual porta-enxerto."
+    },
+    {
+      "especie": "Tamargueira",
+      "id": "tamargueira",
+      "meses": [
+        4,
+        5,
+        6
+      ],
+      "categoria": "fonte apenas para outros métodos ou evidência indireta",
+      "proposta": "propor suspensão se faltar fonte direta específica, sujeito a decisão",
+      "fontes_existentes": [],
+      "nota_antes": null,
+      "nota_depois": "Prefira estacas de ramos maduros. A alporquia aérea pode falhar; se a experimentar, só separe depois de criar raízes."
+    }
+  ]
+}

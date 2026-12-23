@@ -9,8 +9,10 @@ assert.equal(sha(base),m.base_treat_sha256);
 const expected=make(base);assert.equal(sha(expected),m.output_treat_sha256);
 if(process.argv.includes('--aplicar')){assert.equal(got,m.base_treat_sha256);fs.writeFileSync('tratamentos.json',expected);}
 if(process.argv.includes('--verificar'))assert.equal(got,m.output_treat_sha256);
-assert.equal(sha(fs.readFileSync('plantas.json','utf8')),m.plant_sha256);
-assert(/const C=["']agenda-v158["']/.test(fs.readFileSync('sw.js','utf8')));
+assert.equal(sha(show('40a84e4','plantas.json')),m.plant_sha256);
+const historical=got===m.output_treat_sha256 || got===m.base_treat_sha256 ? fs.readFileSync('sw.js','utf8') : show('40a84e4','sw.js');
+assert(/const C=["']agenda-v158["']/.test(historical));
+if(got!==m.output_treat_sha256)assert.equal(sha(show('40a84e4','tratamentos.json')),m.output_treat_sha256,'OUTPUT publicado v158 incorreto');
 const a=JSON.parse(base),b=JSON.parse(expected),LEGAL='Se for preciso tratar, use só um produto autorizado no SIFITO para esta cultura e este problema, e permitido ao seu tipo de utilizador. Cumpra o rótulo, incluindo a época e o intervalo de segurança.';
 const nums=s=>(s.match(/\d+/g)||[]).sort();
 const changed=new Set(m.alteracoes.map(x=>x.grupo+'|'+x.indice));assert.equal(changed.size,m.alteracoes.length);

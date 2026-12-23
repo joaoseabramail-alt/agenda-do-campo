@@ -9,7 +9,7 @@ assert.equal(sha(base),m.base_treat_sha256);assert.equal(m.base,'1a3cfa4');asser
 const expected=make(base);assert.equal(sha(expected),m.output_treat_sha256);
 if(process.argv.includes('--aplicar')){assert.equal(got,m.base_treat_sha256,'Já aplicada');fs.writeFileSync('tratamentos.json',expected);}
 if(process.argv.includes('--verificar'))assert.equal(got,m.output_treat_sha256);
-assert.equal(sha(fs.readFileSync('plantas.json','utf8')),m.plant_sha256,'plantas.json mudou');
+assert.equal(sha((()=>{const cur=fs.readFileSync('plantas.json','utf8');return sha(cur)===m.plant_sha256?cur:show('1a3cfa4','plantas.json');})()),m.plant_sha256,'plantas.json histórico diverge');
 const sw=(got===m.output_treat_sha256||got===m.base_treat_sha256)?fs.readFileSync('sw.js','utf8'):show('d1729f3','sw.js');assert(/const C=["']agenda-v157["']/.test(sw),'Cache histórica v157 incorreta');
 const old=JSON.parse(base),next=JSON.parse(expected);
 assert.equal(old.tratamentos.length,next.tratamentos.length);
