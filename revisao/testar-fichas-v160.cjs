@@ -8,7 +8,7 @@ if(process.argv.includes('--verificar'))assert.equal(sha(rp),m.output_sha256);
 const sw=fs.readFileSync('sw.js','utf8');const historicSw=/const C=["']agenda-v160["']/.test(sw)?sw:show('80ac098','sw.js');
 assert(/const C=["']agenda-v160["']/.test(historicSw),'Cache histórica v160');
 if(sha(rp)!==m.output_sha256)assert.equal(sha(show('80ac098','plantas.json')),m.output_sha256,'OUTPUT plantas v160');
-assert.equal(sha(fs.readFileSync('tratamentos.json','utf8')),m.treat_sha256);
+assert.equal(sha(show('80ac098','tratamentos.json')),m.treat_sha256);
 const a=JSON.parse(base),b=JSON.parse(out),ids=new Set(m.alteracoes.map(x=>x.id));let count=0;
 for(let i=0;i<a.plantas.length;i++){const x=structuredClone(a.plantas[i]),y=structuredClone(b.plantas[i]);assert.equal(x.id,y.id);if(x.propagacao?.alporquia?.meses?.length)count++;
  if(ids.has(x.id)){assert.equal(y.propagacao.alporquia.nota,m.alteracoes.find(z=>z.id===x.id).depois);assert(y.propagacao.alporquia.nota.length<=260);assert(!/\.\.|\b(\w{3,})\s+\1\b/iu.test(y.propagacao.alporquia.nota));delete x.propagacao.alporquia.nota;delete y.propagacao.alporquia.nota;}

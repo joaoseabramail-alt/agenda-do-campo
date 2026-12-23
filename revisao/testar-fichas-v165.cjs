@@ -13,7 +13,7 @@ for(const q of m.alteracoes){const o=om.get(q.id),n=nm.get(q.id);assert(o&&n&&al
 assert.deepEqual(next,old,'Alteração fora dos campos autorizados');
 const final=JSON.parse(output);let nPoda=0;
 for(const p of final.plantas){for(const x of p.poda||[]){nPoda++;assert(!x.tipo.endsWith('.'),p.id);}for(const x of p.divisao||[])assert(!x.metodo.endsWith('.'),p.id);}
-assert.equal(final.plantas.length,161);assert.equal(hash(fs.readFileSync('tratamentos.json','utf8')),'585a81aeff7d9aa4a8a05c0ee204ef303ab2881b783616e5dbe5cb257478bfb0');
+assert.equal(final.plantas.length,161);assert.equal(hash(show('5a532f3','tratamentos.json')),'585a81aeff7d9aa4a8a05c0ee204ef303ab2881b783616e5dbe5cb257478bfb0');
 assert.equal(hash(fs.readFileSync('calendario.json','utf8')),'d63886805448c0d804a872d436e5a532c505620a21338e5466c5adf78f77518e');
 const historicalSw=hash(fs.readFileSync('plantas.json','utf8'))===m.output_sha256?fs.readFileSync('sw.js','utf8'):show('5a532f3','sw.js');assert(historicalSw.includes('agenda-v165'),'Cache histórica v165 diferente');
 assert(final.plantas.find(p=>p.id==='figueira').notas.plantar['1'].includes('gomos prevista'));

@@ -10,5 +10,7 @@ assert.equal(m.registos_tipo_corrigidos.length,17);for(const id of m.registos_ti
 const v=path.join(root,'revisao/validar-textos-visiveis-v173.cjs'),pub=process.env.AGENDA_V173_PUBLICADA;
 const outFile=path.join(os.tmpdir(),`agenda-v173-${process.pid}.json`),badFile=path.join(os.tmpdir(),`agenda-v172-${process.pid}.json`);
 try{fs.writeFileSync(outFile,out);fs.writeFileSync(badFile,base);for(const [file,shouldPass] of [[badFile,false],[outFile,true]]){const r=cp.spawnSync(process.execPath,[v,file,...(pub?[pub]:[])],{encoding:'utf8'});assert.equal(r.status===0,shouldPass,`Validação ${file}: ${r.stdout} ${r.stderr}`);if(!shouldPass)assert(r.stderr.includes('toxicidade'),'A regressão de 17 tipos deve ser identificada');}console.log('Prova: v172 REPROVADA; v173 APROVADA.');}finally{fs.rmSync(outFile,{force:true});fs.rmSync(badFile,{force:true});}
-assert(fs.readFileSync('sw.js','utf8').includes('agenda-v173'));
+const historicalSw=show('fd24c8e','sw.js');
+assert(historicalSw.includes('agenda-v173'));
+if(hash(live)!==m.output_sha256)assert.equal(hash(show('fd24c8e','plantas.json')),m.output_sha256,'OUTPUT histórico da v173');
 console.log(`Teste v173 OK; ${m.alteracoes.length} alterações, 17 avisos convertidos para texto.`);

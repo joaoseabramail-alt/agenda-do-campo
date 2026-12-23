@@ -19,7 +19,7 @@ const map=new Map(JSON.parse(output).plantas.map(p=>[p.id,p]));assert(map.get('l
 assert(map.get('roseira').adubacao.includes('durante o crescimento'));
 assert(map.get('lima_dedo').adubacao.includes('doses nem a frequência'));
 assert.equal(JSON.parse(output).plantas.length,161);
-assert.equal(hash(fs.readFileSync('tratamentos.json','utf8')),'585a81aeff7d9aa4a8a05c0ee204ef303ab2881b783616e5dbe5cb257478bfb0');
+assert.equal(hash(show('42ba1db','tratamentos.json')),'585a81aeff7d9aa4a8a05c0ee204ef303ab2881b783616e5dbe5cb257478bfb0');
 assert.equal(hash(fs.readFileSync('calendario.json','utf8')),'d63886805448c0d804a872d436e5a532c505620a21338e5466c5adf78f77518e');
 const sw=fs.readFileSync('sw.js','utf8');assert((sw.includes('agenda-v166')?sw:show('42ba1db','sw.js')).includes('agenda-v166'));
 console.log('Teste v166 OK: '+m.alteracoes.length+' campos, 161 plantas, números, estados, calendários e ficheiros externos conservados.');

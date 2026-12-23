@@ -36,7 +36,7 @@ for(const p of JSON.parse(output).plantas){
  for(const s of [p.rega,p.floracao,p.propagacao?.enxertia?.nota,p.propagacao?.estacas?.nota].filter(x=>typeof x==='string'))scan(s,p.id);
 }
 assert.equal(JSON.parse(output).plantas.length,161);
-assert.equal(hash(fs.readFileSync('tratamentos.json','utf8')),'585a81aeff7d9aa4a8a05c0ee204ef303ab2881b783616e5dbe5cb257478bfb0');
+assert.equal(hash(show('d58ef81','tratamentos.json')),'585a81aeff7d9aa4a8a05c0ee204ef303ab2881b783616e5dbe5cb257478bfb0');
 assert.equal(hash(fs.readFileSync('calendario.json','utf8')),'d63886805448c0d804a872d436e5a532c505620a21338e5466c5adf78f77518e');
 assert((fs.readFileSync('sw.js','utf8').includes('agenda-v168')?fs.readFileSync('sw.js','utf8'):show('d58ef81','sw.js')).includes('agenda-v168'));
 console.log('Teste v168 OK: '+m.alteracoes.length+' textos, composição mensal, números, estados e calendário intactos.');

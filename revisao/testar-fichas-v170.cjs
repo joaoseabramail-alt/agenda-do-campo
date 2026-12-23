@@ -12,6 +12,6 @@ const result=JSON.parse(output),counts={parcial:0,confirmado:0,provisorio:0,susp
 for(const id of m.promocoes){const p=result.plantas.find(x=>x.id===id);assert.equal(p.toxicidade,null);assert.equal(p.revisao.toxicidade.estado,'parcial');assert(p.revisao.toxicidade.fontes.some(f=>f.sustenta.includes('texto')));}
 for(const id of m.carvalhos){const p=result.plantas.find(x=>x.id===id);assert(p.toxicidade.includes('ovelhas')&&p.toxicidade.includes('cabras'));}
 assert.equal(counts.parcial,48+m.promocoes.length+1);assert.equal(counts.confirmado,24);assert.equal(counts.provisorio,89-m.promocoes.length-1);assert.equal(counts.suspenso,0);
-assert.equal(hash(fs.readFileSync('tratamentos.json','utf8')),'585a81aeff7d9aa4a8a05c0ee204ef303ab2881b783616e5dbe5cb257478bfb0');
+assert.equal(hash(show('24bec5f','tratamentos.json')),'585a81aeff7d9aa4a8a05c0ee204ef303ab2881b783616e5dbe5cb257478bfb0');
 assert.equal(hash(fs.readFileSync('calendario.json','utf8')),'d63886805448c0d804a872d436e5a532c505620a21338e5466c5adf78f77518e');{const sw=fs.readFileSync('sw.js','utf8');assert((sw.includes('agenda-v170')?sw:show('24bec5f','sw.js')).includes('agenda-v170'));}
 console.log('Teste v170 OK:',m.promocoes.length,'promoções específicas, 1 aviso de bolor, 6 carvalhos, calendários intactos.');

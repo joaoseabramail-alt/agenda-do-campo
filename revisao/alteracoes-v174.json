@@ -1,0 +1,3282 @@
+{
+  "versao": "174",
+  "base_commit": "fd24c8e",
+  "base_sha256": "585a81aeff7d9aa4a8a05c0ee204ef303ab2881b783616e5dbe5cb257478bfb0",
+  "output_sha256": "9ac63c6a210ba64818ad7eb3decdd3e3d114b032eb37ab6e5af5c581760abdea",
+  "alteracoes": [
+    {
+      "grupo": "Macieira e pereira",
+      "indice": 0,
+      "antes": "Cochonilhas e afídeos: procure-os nos ramos durante o repouso e quando os gomos começarem a inchar. Avalie ataques anteriores e o risco atual; só pondere tratar se houver infestação. Não trate só por ser inverno. Se for preciso tratar, use só um produto autorizado no SIFITO para esta cultura e este problema, e permitido ao seu tipo de utilizador. Cumpra o rótulo, incluindo a época e o intervalo de segurança.",
+      "depois": "Cochonilhas e afídeos: procure-os nos ramos durante o repouso e quando os gomos começarem a inchar. Avalie ataques anteriores e o risco atual; só pondere tratar se houver infestação. Não trate só por ser inverno. Se for preciso tratar, use só um produto autorizado no SIFITO para esta cultura e este problema, e permitido ao seu tipo de utilizador. Cumpra o rótulo, incluindo a época, o intervalo de segurança e, quando aplicável, o prazo para os animais entrarem na área tratada.",
+      "revisao_antes": {
+        "estado": "parcial",
+        "data_revisao": "2026-11-20",
+        "alcance": {
+          "verificado": [
+            "texto",
+            "tecnica"
+          ],
+          "por_rever": [
+            "meses",
+            "produto"
+          ]
+        },
+        "fontes": [
+          {
+            "titulo": "CCDR-Norte — Avisos de Entre Douro e Minho, circular 03/2026 (13 de março)",
+            "url": "https://agricultura.ccdr-n.pt/divulgacao/component-phocadownload-categories/73-avisos-agricolas/157-entre-douro-e-minho/161-2026?download=870:circ-03-13mar-2026",
+            "seccao": "p. 7: afídeos, pulgão-lanígero e cochonilha de São José",
+            "consultado": "2026-11-20",
+            "sustenta": [
+              "texto",
+              "tecnica"
+            ]
+          },
+          {
+            "titulo": "DGAV — SIFITO: Manual de Consulta, atualizado em maio de 2026",
+            "url": "https://www.dgav.pt/wp-content/uploads/2026/06/SIFITO-Manual-de-Consulta_rev_20260529_M.pdf",
+            "seccao": "§ 2.2, pp. 15–22: finalidade e condições de utilização",
+            "consultado": "2026-11-20",
+            "sustenta": [
+              "texto"
+            ]
+          }
+        ],
+        "adaptacao_local": {
+          "estado": "provisoria",
+          "nota": "Janela indicativa; falta observar a fenologia e o risco na parcela de Sardoura."
+        },
+        "nota": "A janela dezembro–janeiro foi deslocada para janeiro–março para lembrar a avaliação antes da rebentação. A fonte sustenta os alvos e o posicionamento, não um calendário fixo para todas as variedades das duas culturas. Identificação da praga e escolha do produto continuam dependentes da parcela."
+      },
+      "revisao_depois": {
+        "estado": "parcial",
+        "data_revisao": "2026-12-23",
+        "alcance": {
+          "verificado": [
+            "texto",
+            "tecnica"
+          ],
+          "por_rever": [
+            "meses",
+            "produto"
+          ]
+        },
+        "fontes": [
+          {
+            "titulo": "CCDR-Norte — Avisos de Entre Douro e Minho, circular 03/2026 (13 de março)",
+            "url": "https://agricultura.ccdr-n.pt/divulgacao/component-phocadownload-categories/73-avisos-agricolas/157-entre-douro-e-minho/161-2026?download=870:circ-03-13mar-2026",
+            "seccao": "p. 7: afídeos, pulgão-lanígero e cochonilha de São José",
+            "consultado": "2026-11-20",
+            "sustenta": [
+              "texto",
+              "tecnica"
+            ]
+          },
+          {
+            "titulo": "DGAV — SIFITO: Manual de Consulta, atualizado em maio de 2026",
+            "url": "https://www.dgav.pt/wp-content/uploads/2026/06/SIFITO-Manual-de-Consulta_rev_20260529_M.pdf",
+            "seccao": "§ 2.2, pp. 15–22: finalidade e condições de utilização",
+            "consultado": "2026-11-20",
+            "sustenta": [
+              "texto"
+            ]
+          },
+          {
+            "titulo": "DGAV — Manual de Rotulagem de Produtos Fitofarmacêuticos (rev. 2, julho de 2019)",
+            "url": "https://www.dgav.pt/wp-content/uploads/2021/05/REQ-ROTULAGEM_DGAV_rev-2-julho-2019.pdf",
+            "seccao": "p. 14, intervalos de segurança e reentrada: acesso de pessoas ou animais à cultura tratada",
+            "consultado": "2026-12-23",
+            "sustenta": [
+              "texto"
+            ]
+          }
+        ],
+        "adaptacao_local": {
+          "estado": "provisoria",
+          "nota": "Janela indicativa; falta observar a fenologia e o risco na parcela de Sardoura."
+        },
+        "nota": "A janela dezembro–janeiro foi deslocada para janeiro–março para lembrar a avaliação antes da rebentação. A fonte sustenta os alvos e o posicionamento, não um calendário fixo para todas as variedades das duas culturas. Identificação da praga e escolha do produto continuam dependentes da parcela."
+      },
+      "fontes_novas": [
+        {
+          "titulo": "DGAV — Manual de Rotulagem de Produtos Fitofarmacêuticos (rev. 2, julho de 2019)",
+          "url": "https://www.dgav.pt/wp-content/uploads/2021/05/REQ-ROTULAGEM_DGAV_rev-2-julho-2019.pdf",
+          "seccao": "p. 14, intervalos de segurança e reentrada: acesso de pessoas ou animais à cultura tratada",
+          "consultado": "2026-12-23",
+          "sustenta": [
+            "texto"
+          ]
+        }
+      ]
+    },
+    {
+      "grupo": "Macieira e pereira",
+      "indice": 1,
+      "antes": "Pedrado: vigie gomos a abrir, folhas, frutos e previsão de chuva, sobretudo nas variedades sensíveis. A prevenção deve começar antes da infeção, conforme o aviso agrícola e a fase de cada espécie. Recolha folhas e frutos afetados para reduzir a doença no ano seguinte. Se for preciso tratar, use só um produto autorizado no SIFITO para esta cultura e este problema, e permitido ao seu tipo de utilizador. Cumpra o rótulo, incluindo a época e o intervalo de segurança.",
+      "depois": "Pedrado: vigie gomos a abrir, folhas, frutos e previsão de chuva, sobretudo nas variedades sensíveis. A prevenção deve começar antes da infeção, conforme o aviso agrícola e a fase de cada espécie. Recolha folhas e frutos afetados para reduzir a doença no ano seguinte. Se for preciso tratar, use só um produto autorizado no SIFITO para esta cultura e este problema, e permitido ao seu tipo de utilizador. Cumpra o rótulo, incluindo a época, o intervalo de segurança e, quando aplicável, o prazo para os animais entrarem na área tratada.",
+      "revisao_antes": {
+        "estado": "parcial",
+        "data_revisao": "2026-12-18",
+        "alcance": {
+          "verificado": [
+            "texto",
+            "tecnica"
+          ],
+          "por_rever": [
+            "meses",
+            "produto"
+          ]
+        },
+        "fontes": [
+          {
+            "titulo": "CCDR-Norte — Avisos de Entre Douro e Minho, circular 03/2026 (13 de março)",
+            "url": "https://agricultura.ccdr-n.pt/divulgacao/component-phocadownload-categories/73-avisos-agricolas/157-entre-douro-e-minho/161-2026?download=870:circ-03-13mar-2026",
+            "seccao": "pp. 5–6: pedrado da macieira e da pereira",
+            "consultado": "2026-11-20",
+            "sustenta": [
+              "texto",
+              "tecnica"
+            ]
+          },
+          {
+            "titulo": "DGAV — SIFITO: Manual de Consulta, atualizado em maio de 2026",
+            "url": "https://www.dgav.pt/wp-content/uploads/2026/06/SIFITO-Manual-de-Consulta_rev_20260529_M.pdf",
+            "seccao": "§ 2.2, pp. 15–22: finalidade e condições de utilização",
+            "consultado": "2026-11-20",
+            "sustenta": [
+              "texto"
+            ]
+          },
+          {
+            "titulo": "RHS — Apple and pear scab",
+            "url": "https://www.rhs.org.uk/disease/apple-and-pear-scab",
+            "seccao": "Non-chemical control: retirar folhas caídas, frutos afetados e ramos com sintomas",
+            "consultado": "2026-12-18",
+            "sustenta": [
+              "texto"
+            ]
+          }
+        ],
+        "adaptacao_local": {
+          "estado": "provisoria",
+          "nota": "Janela indicativa; falta observar a fenologia e o risco na parcela de Sardoura."
+        },
+        "nota": "Confirmados o fundamento e o momento biológico; os meses não constituem uma ordem de aplicação. Nenhum produto comercial ou rótulo foi validado para a parcela. Adição v105: apenas medida cultural documentada; não altera a decisão de tratar nem os meses."
+      },
+      "revisao_depois": {
+        "estado": "parcial",
+        "data_revisao": "2026-12-23",
+        "alcance": {
+          "verificado": [
+            "texto",
+            "tecnica"
+          ],
+          "por_rever": [
+            "meses",
+            "produto"
+          ]
+        },
+        "fontes": [
+          {
+            "titulo": "CCDR-Norte — Avisos de Entre Douro e Minho, circular 03/2026 (13 de março)",
+            "url": "https://agricultura.ccdr-n.pt/divulgacao/component-phocadownload-categories/73-avisos-agricolas/157-entre-douro-e-minho/161-2026?download=870:circ-03-13mar-2026",
+            "seccao": "pp. 5–6: pedrado da macieira e da pereira",
+            "consultado": "2026-11-20",
+            "sustenta": [
+              "texto",
+              "tecnica"
+            ]
+          },
+          {
+            "titulo": "DGAV — SIFITO: Manual de Consulta, atualizado em maio de 2026",
+            "url": "https://www.dgav.pt/wp-content/uploads/2026/06/SIFITO-Manual-de-Consulta_rev_20260529_M.pdf",
+            "seccao": "§ 2.2, pp. 15–22: finalidade e condições de utilização",
+            "consultado": "2026-11-20",
+            "sustenta": [
+              "texto"
+            ]
+          },
+          {
+            "titulo": "RHS — Apple and pear scab",
+            "url": "https://www.rhs.org.uk/disease/apple-and-pear-scab",
+            "seccao": "Non-chemical control: retirar folhas caídas, frutos afetados e ramos com sintomas",
+            "consultado": "2026-12-18",
+            "sustenta": [
+              "texto"
+            ]
+          },
+          {
+            "titulo": "DGAV — Manual de Rotulagem de Produtos Fitofarmacêuticos (rev. 2, julho de 2019)",
+            "url": "https://www.dgav.pt/wp-content/uploads/2021/05/REQ-ROTULAGEM_DGAV_rev-2-julho-2019.pdf",
+            "seccao": "p. 14, intervalos de segurança e reentrada: acesso de pessoas ou animais à cultura tratada",
+            "consultado": "2026-12-23",
+            "sustenta": [
+              "texto"
+            ]
+          }
+        ],
+        "adaptacao_local": {
+          "estado": "provisoria",
+          "nota": "Janela indicativa; falta observar a fenologia e o risco na parcela de Sardoura."
+        },
+        "nota": "Confirmados o fundamento e o momento biológico; os meses não constituem uma ordem de aplicação. Nenhum produto comercial ou rótulo foi validado para a parcela. Adição v105: apenas medida cultural documentada; não altera a decisão de tratar nem os meses."
+      },
+      "fontes_novas": [
+        {
+          "titulo": "DGAV — Manual de Rotulagem de Produtos Fitofarmacêuticos (rev. 2, julho de 2019)",
+          "url": "https://www.dgav.pt/wp-content/uploads/2021/05/REQ-ROTULAGEM_DGAV_rev-2-julho-2019.pdf",
+          "seccao": "p. 14, intervalos de segurança e reentrada: acesso de pessoas ou animais à cultura tratada",
+          "consultado": "2026-12-23",
+          "sustenta": [
+            "texto"
+          ]
+        }
+      ]
+    },
+    {
+      "grupo": "Pessegueiro e nectarina",
+      "indice": 0,
+      "antes": "Lepra: vigie os primeiros sinais de inchamento e abertura dos gomos, antes de surgirem folhas. A prevenção precede os sintomas; siga a fase da árvore, os ataques anteriores e o aviso agrícola. Junto a paredes, proteja da chuva se possível; retire folhas deformadas antes de produzirem esporos. Se for preciso tratar, use só um produto autorizado no SIFITO para esta cultura e este problema, e permitido ao seu tipo de utilizador. Cumpra o rótulo, incluindo a época e o intervalo de segurança.",
+      "depois": "Lepra: vigie os primeiros sinais de inchamento e abertura dos gomos, antes de surgirem folhas. A prevenção precede os sintomas; siga a fase da árvore, os ataques anteriores e o aviso agrícola. Junto a paredes, proteja da chuva se possível; retire folhas deformadas antes de produzirem esporos. Se for preciso tratar, use só um produto autorizado no SIFITO para esta cultura e este problema, e permitido ao seu tipo de utilizador. Cumpra o rótulo, incluindo a época, o intervalo de segurança e, quando aplicável, o prazo para os animais entrarem na área tratada.",
+      "revisao_antes": {
+        "estado": "parcial",
+        "data_revisao": "2026-12-18",
+        "alcance": {
+          "verificado": [
+            "texto",
+            "tecnica"
+          ],
+          "por_rever": [
+            "meses",
+            "produto"
+          ]
+        },
+        "fontes": [
+          {
+            "titulo": "CCDR-Norte — Avisos de Entre Douro e Minho, circular 02/2026 (25 de fevereiro)",
+            "url": "https://agricultura.ccdr-n.pt/divulgacao/component-phocadownload-categories/73-avisos-agricolas/157-entre-douro-e-minho/161-2026?download=866:circ-2-2026-eaedm-pdf",
+            "seccao": "p. 5: lepra do pessegueiro",
+            "consultado": "2026-11-20",
+            "sustenta": [
+              "texto",
+              "tecnica"
+            ]
+          },
+          {
+            "titulo": "CCDR-Norte — Avisos de Entre Douro e Minho, circular 01/2026 (23 de janeiro)",
+            "url": "https://agricultura.ccdr-n.pt/divulgacao/component-phocadownload-categories/73-avisos-agricolas/157-entre-douro-e-minho/161-2026?download=861:circ-01-2026-compressed",
+            "seccao": "p. 6 e quadro 1: desenvolvimento dos gomos foliares",
+            "consultado": "2026-11-20",
+            "sustenta": [
+              "texto",
+              "tecnica"
+            ]
+          },
+          {
+            "titulo": "DGAV — SIFITO: Manual de Consulta, atualizado em maio de 2026",
+            "url": "https://www.dgav.pt/wp-content/uploads/2026/06/SIFITO-Manual-de-Consulta_rev_20260529_M.pdf",
+            "seccao": "§ 2.2, pp. 15–22: finalidade e condições de utilização",
+            "consultado": "2026-11-20",
+            "sustenta": [
+              "texto"
+            ]
+          },
+          {
+            "titulo": "RHS — Peach leaf curl",
+            "url": "https://www.rhs.org.uk/disease/peach-leaf-curl",
+            "seccao": "Non-chemical control: proteger da chuva antes da infeção; remover folhas infetadas antes dos esporos",
+            "consultado": "2026-12-18",
+            "sustenta": [
+              "texto"
+            ]
+          }
+        ],
+        "adaptacao_local": {
+          "estado": "provisoria",
+          "nota": "Janela indicativa; falta observar a fenologia e o risco na parcela de Sardoura."
+        },
+        "nota": "Inclui março para variedades ou locais mais tardios, como janela provisória. O aviso regional descreve pessegueiro; a nectarina pertence à mesma espécie, mas a finalidade autorizada tem de ser confirmada para a cultura indicada no rótulo. Não generalizar cobre a folhas já abertas. Adição v105: apenas medida cultural documentada; não altera a decisão de tratar nem os meses."
+      },
+      "revisao_depois": {
+        "estado": "parcial",
+        "data_revisao": "2026-12-23",
+        "alcance": {
+          "verificado": [
+            "texto",
+            "tecnica"
+          ],
+          "por_rever": [
+            "meses",
+            "produto"
+          ]
+        },
+        "fontes": [
+          {
+            "titulo": "CCDR-Norte — Avisos de Entre Douro e Minho, circular 02/2026 (25 de fevereiro)",
+            "url": "https://agricultura.ccdr-n.pt/divulgacao/component-phocadownload-categories/73-avisos-agricolas/157-entre-douro-e-minho/161-2026?download=866:circ-2-2026-eaedm-pdf",
+            "seccao": "p. 5: lepra do pessegueiro",
+            "consultado": "2026-11-20",
+            "sustenta": [
+              "texto",
+              "tecnica"
+            ]
+          },
+          {
+            "titulo": "CCDR-Norte — Avisos de Entre Douro e Minho, circular 01/2026 (23 de janeiro)",
+            "url": "https://agricultura.ccdr-n.pt/divulgacao/component-phocadownload-categories/73-avisos-agricolas/157-entre-douro-e-minho/161-2026?download=861:circ-01-2026-compressed",
+            "seccao": "p. 6 e quadro 1: desenvolvimento dos gomos foliares",
+            "consultado": "2026-11-20",
+            "sustenta": [
+              "texto",
+              "tecnica"
+            ]
+          },
+          {
+            "titulo": "DGAV — SIFITO: Manual de Consulta, atualizado em maio de 2026",
+            "url": "https://www.dgav.pt/wp-content/uploads/2026/06/SIFITO-Manual-de-Consulta_rev_20260529_M.pdf",
+            "seccao": "§ 2.2, pp. 15–22: finalidade e condições de utilização",
+            "consultado": "2026-11-20",
+            "sustenta": [
+              "texto"
+            ]
+          },
+          {
+            "titulo": "RHS — Peach leaf curl",
+            "url": "https://www.rhs.org.uk/disease/peach-leaf-curl",
+            "seccao": "Non-chemical control: proteger da chuva antes da infeção; remover folhas infetadas antes dos esporos",
+            "consultado": "2026-12-18",
+            "sustenta": [
+              "texto"
+            ]
+          },
+          {
+            "titulo": "DGAV — Manual de Rotulagem de Produtos Fitofarmacêuticos (rev. 2, julho de 2019)",
+            "url": "https://www.dgav.pt/wp-content/uploads/2021/05/REQ-ROTULAGEM_DGAV_rev-2-julho-2019.pdf",
+            "seccao": "p. 14, intervalos de segurança e reentrada: acesso de pessoas ou animais à cultura tratada",
+            "consultado": "2026-12-23",
+            "sustenta": [
+              "texto"
+            ]
+          }
+        ],
+        "adaptacao_local": {
+          "estado": "provisoria",
+          "nota": "Janela indicativa; falta observar a fenologia e o risco na parcela de Sardoura."
+        },
+        "nota": "Inclui março para variedades ou locais mais tardios, como janela provisória. O aviso regional descreve pessegueiro; a nectarina pertence à mesma espécie, mas a finalidade autorizada tem de ser confirmada para a cultura indicada no rótulo. Não generalizar cobre a folhas já abertas. Adição v105: apenas medida cultural documentada; não altera a decisão de tratar nem os meses."
+      },
+      "fontes_novas": [
+        {
+          "titulo": "DGAV — Manual de Rotulagem de Produtos Fitofarmacêuticos (rev. 2, julho de 2019)",
+          "url": "https://www.dgav.pt/wp-content/uploads/2021/05/REQ-ROTULAGEM_DGAV_rev-2-julho-2019.pdf",
+          "seccao": "p. 14, intervalos de segurança e reentrada: acesso de pessoas ou animais à cultura tratada",
+          "consultado": "2026-12-23",
+          "sustenta": [
+            "texto"
+          ]
+        }
+      ]
+    },
+    {
+      "grupo": "Pessegueiro e nectarina",
+      "indice": 2,
+      "antes": "Lepra: reveja o histórico de folhas deformadas e os avisos à queda da folha. Confirme se o rótulo abrange o pessegueiro ou a nectarina e esta fase. Se for preciso tratar, use só um produto autorizado no SIFITO para esta cultura e este problema, e permitido ao seu tipo de utilizador. Cumpra o rótulo, incluindo a época e o intervalo de segurança.",
+      "depois": "Lepra: reveja o histórico de folhas deformadas e os avisos à queda da folha. Confirme se o rótulo abrange o pessegueiro ou a nectarina e esta fase. Se for preciso tratar, use só um produto autorizado no SIFITO para esta cultura e este problema, e permitido ao seu tipo de utilizador. Cumpra o rótulo, incluindo a época, o intervalo de segurança e, quando aplicável, o prazo para os animais entrarem na área tratada.",
+      "revisao_antes": {
+        "estado": "parcial",
+        "data_revisao": "2026-12-16",
+        "alcance": {
+          "verificado": [
+            "texto"
+          ],
+          "por_rever": [
+            "meses",
+            "produto"
+          ]
+        },
+        "fontes": [
+          {
+            "titulo": "UC IPM",
+            "url": "https://ipm.ucanr.edu/agriculture/nectarine/peach-leaf-curl/",
+            "seccao": "Peach leaf curl",
+            "consultado": "2026-12-16",
+            "sustenta": [
+              "texto"
+            ]
+          },
+          {
+            "titulo": "DGAV, SIFITO",
+            "url": "https://sifito.dgav.pt/divulgacao/usos",
+            "seccao": "Pessegueiro / Lepra (aut. 2645, filtro Pessegueiro:Lepra, 93 registos)",
+            "consultado": "2026-12-16",
+            "sustenta": [
+              "texto"
+            ]
+          },
+          {
+            "titulo": "DGAV, SIFITO",
+            "url": "https://sifito.dgav.pt/divulgacao/usos",
+            "seccao": "Nectarina / Lepra (aut. 0242, filtro Nectarina:Lepra, 57 registos)",
+            "consultado": "2026-12-16",
+            "sustenta": [
+              "texto"
+            ]
+          }
+        ],
+        "adaptacao_local": {
+          "estado": "provisoria",
+          "nota": "Meses indicativos, sem validação na parcela em Sardoura."
+        }
+      },
+      "revisao_depois": {
+        "estado": "parcial",
+        "data_revisao": "2026-12-23",
+        "alcance": {
+          "verificado": [
+            "texto"
+          ],
+          "por_rever": [
+            "meses",
+            "produto"
+          ]
+        },
+        "fontes": [
+          {
+            "titulo": "UC IPM",
+            "url": "https://ipm.ucanr.edu/agriculture/nectarine/peach-leaf-curl/",
+            "seccao": "Peach leaf curl",
+            "consultado": "2026-12-16",
+            "sustenta": [
+              "texto"
+            ]
+          },
+          {
+            "titulo": "DGAV, SIFITO",
+            "url": "https://sifito.dgav.pt/divulgacao/usos",
+            "seccao": "Pessegueiro / Lepra (aut. 2645, filtro Pessegueiro:Lepra, 93 registos)",
+            "consultado": "2026-12-16",
+            "sustenta": [
+              "texto"
+            ]
+          },
+          {
+            "titulo": "DGAV, SIFITO",
+            "url": "https://sifito.dgav.pt/divulgacao/usos",
+            "seccao": "Nectarina / Lepra (aut. 0242, filtro Nectarina:Lepra, 57 registos)",
+            "consultado": "2026-12-16",
+            "sustenta": [
+              "texto"
+            ]
+          },
+          {
+            "titulo": "DGAV — Manual de Rotulagem de Produtos Fitofarmacêuticos (rev. 2, julho de 2019)",
+            "url": "https://www.dgav.pt/wp-content/uploads/2021/05/REQ-ROTULAGEM_DGAV_rev-2-julho-2019.pdf",
+            "seccao": "p. 14, intervalos de segurança e reentrada: acesso de pessoas ou animais à cultura tratada",
+            "consultado": "2026-12-23",
+            "sustenta": [
+              "texto"
+            ]
+          }
+        ],
+        "adaptacao_local": {
+          "estado": "provisoria",
+          "nota": "Meses indicativos, sem validação na parcela em Sardoura."
+        }
+      },
+      "fontes_novas": [
+        {
+          "titulo": "DGAV — Manual de Rotulagem de Produtos Fitofarmacêuticos (rev. 2, julho de 2019)",
+          "url": "https://www.dgav.pt/wp-content/uploads/2021/05/REQ-ROTULAGEM_DGAV_rev-2-julho-2019.pdf",
+          "seccao": "p. 14, intervalos de segurança e reentrada: acesso de pessoas ou animais à cultura tratada",
+          "consultado": "2026-12-23",
+          "sustenta": [
+            "texto"
+          ]
+        }
+      ]
+    },
+    {
+      "grupo": "Ameixeira e damasqueiro",
+      "indice": 0,
+      "antes": "Moniliose: vigie desde os botões florais até à queda das pétalas, sobretudo com chuva. No damasqueiro, o risco pode começar antes da flor abrir. Se necessário, previna a infeção segundo a fase da árvore, a variedade e o aviso agrícola. Se for preciso tratar, use só um produto autorizado no SIFITO para esta cultura e este problema, e permitido ao seu tipo de utilizador. Cumpra o rótulo, incluindo a época e o intervalo de segurança.",
+      "depois": "Moniliose: vigie desde os botões florais até à queda das pétalas, sobretudo com chuva. No damasqueiro, o risco pode começar antes da flor abrir. Se necessário, previna a infeção segundo a fase da árvore, a variedade e o aviso agrícola. Se for preciso tratar, use só um produto autorizado no SIFITO para esta cultura e este problema, e permitido ao seu tipo de utilizador. Cumpra o rótulo, incluindo a época, o intervalo de segurança e, quando aplicável, o prazo para os animais entrarem na área tratada.",
+      "revisao_antes": {
+        "estado": "parcial",
+        "data_revisao": "2026-11-20",
+        "alcance": {
+          "verificado": [
+            "texto",
+            "tecnica"
+          ],
+          "por_rever": [
+            "meses",
+            "produto"
+          ]
+        },
+        "fontes": [
+          {
+            "titulo": "DRAP Norte — Avisos de Entre Douro e Minho, circular 03/2019",
+            "url": "https://www.drapnorte.gov.pt/drapn/conteudos/edm/Circular_03_2019.pdf",
+            "seccao": "p. 5: moniliose na ameixeira",
+            "consultado": "2026-11-20",
+            "sustenta": [
+              "texto",
+              "tecnica"
+            ]
+          },
+          {
+            "titulo": "University of California IPM — Apricot: Brown Rot Blossom and Twig Blight",
+            "url": "https://ipm.ucanr.edu/agriculture/apricot/brown-rot-blossom-and-twig-blight/",
+            "seccao": "Comments on the Disease; Management: estádio red bud no damasqueiro",
+            "consultado": "2026-11-20",
+            "sustenta": [
+              "texto",
+              "tecnica"
+            ]
+          },
+          {
+            "titulo": "DGAV — SIFITO: Manual de Consulta, atualizado em maio de 2026",
+            "url": "https://www.dgav.pt/wp-content/uploads/2026/06/SIFITO-Manual-de-Consulta_rev_20260529_M.pdf",
+            "seccao": "§ 2.2, pp. 15–22: finalidade e condições de utilização",
+            "consultado": "2026-11-20",
+            "sustenta": [
+              "texto"
+            ]
+          }
+        ],
+        "adaptacao_local": {
+          "estado": "provisoria",
+          "nota": "Janela indicativa; falta observar a fenologia e o risco na parcela de Sardoura."
+        },
+        "nota": "Fevereiro isolado não cobre a diversidade de florações; fevereiro–abril é uma janela provisória. A fonte da Califórnia sustenta biologia/fenologia do damasqueiro, não meses, doses ou autorizações em Portugal. A lista de produtos do aviso de 2019 não foi reutilizada."
+      },
+      "revisao_depois": {
+        "estado": "parcial",
+        "data_revisao": "2026-12-23",
+        "alcance": {
+          "verificado": [
+            "texto",
+            "tecnica"
+          ],
+          "por_rever": [
+            "meses",
+            "produto"
+          ]
+        },
+        "fontes": [
+          {
+            "titulo": "DRAP Norte — Avisos de Entre Douro e Minho, circular 03/2019",
+            "url": "https://www.drapnorte.gov.pt/drapn/conteudos/edm/Circular_03_2019.pdf",
+            "seccao": "p. 5: moniliose na ameixeira",
+            "consultado": "2026-11-20",
+            "sustenta": [
+              "texto",
+              "tecnica"
+            ]
+          },
+          {
+            "titulo": "University of California IPM — Apricot: Brown Rot Blossom and Twig Blight",
+            "url": "https://ipm.ucanr.edu/agriculture/apricot/brown-rot-blossom-and-twig-blight/",
+            "seccao": "Comments on the Disease; Management: estádio red bud no damasqueiro",
+            "consultado": "2026-11-20",
+            "sustenta": [
+              "texto",
+              "tecnica"
+            ]
+          },
+          {
+            "titulo": "DGAV — SIFITO: Manual de Consulta, atualizado em maio de 2026",
+            "url": "https://www.dgav.pt/wp-content/uploads/2026/06/SIFITO-Manual-de-Consulta_rev_20260529_M.pdf",
+            "seccao": "§ 2.2, pp. 15–22: finalidade e condições de utilização",
+            "consultado": "2026-11-20",
+            "sustenta": [
+              "texto"
+            ]
+          },
+          {
+            "titulo": "DGAV — Manual de Rotulagem de Produtos Fitofarmacêuticos (rev. 2, julho de 2019)",
+            "url": "https://www.dgav.pt/wp-content/uploads/2021/05/REQ-ROTULAGEM_DGAV_rev-2-julho-2019.pdf",
+            "seccao": "p. 14, intervalos de segurança e reentrada: acesso de pessoas ou animais à cultura tratada",
+            "consultado": "2026-12-23",
+            "sustenta": [
+              "texto"
+            ]
+          }
+        ],
+        "adaptacao_local": {
+          "estado": "provisoria",
+          "nota": "Janela indicativa; falta observar a fenologia e o risco na parcela de Sardoura."
+        },
+        "nota": "Fevereiro isolado não cobre a diversidade de florações; fevereiro–abril é uma janela provisória. A fonte da Califórnia sustenta biologia/fenologia do damasqueiro, não meses, doses ou autorizações em Portugal. A lista de produtos do aviso de 2019 não foi reutilizada."
+      },
+      "fontes_novas": [
+        {
+          "titulo": "DGAV — Manual de Rotulagem de Produtos Fitofarmacêuticos (rev. 2, julho de 2019)",
+          "url": "https://www.dgav.pt/wp-content/uploads/2021/05/REQ-ROTULAGEM_DGAV_rev-2-julho-2019.pdf",
+          "seccao": "p. 14, intervalos de segurança e reentrada: acesso de pessoas ou animais à cultura tratada",
+          "consultado": "2026-12-23",
+          "sustenta": [
+            "texto"
+          ]
+        }
+      ]
+    },
+    {
+      "grupo": "Cerejeira",
+      "indice": 2,
+      "antes": "Cancro bacteriano: procure zonas deprimidas de casca morta. À queda da folha, avalie o risco segundo os avisos. Confirme o diagnóstico. Se for preciso tratar, use só um produto autorizado no SIFITO para esta cultura e este problema, e permitido ao seu tipo de utilizador. Cumpra o rótulo, incluindo a época e o intervalo de segurança.",
+      "depois": "Cancro bacteriano: procure zonas deprimidas de casca morta. À queda da folha, avalie o risco segundo os avisos. Confirme o diagnóstico. Se for preciso tratar, use só um produto autorizado no SIFITO para esta cultura e este problema, e permitido ao seu tipo de utilizador. Cumpra o rótulo, incluindo a época, o intervalo de segurança e, quando aplicável, o prazo para os animais entrarem na área tratada.",
+      "revisao_antes": {
+        "estado": "parcial",
+        "data_revisao": "2026-12-16",
+        "alcance": {
+          "verificado": [
+            "texto"
+          ],
+          "por_rever": [
+            "meses",
+            "produto"
+          ]
+        },
+        "fontes": [
+          {
+            "titulo": "RHS",
+            "url": "https://www.rhs.org.uk/disease/bacterial-canker",
+            "seccao": "Bacterial canker, symptoms",
+            "consultado": "2026-12-16",
+            "sustenta": [
+              "texto"
+            ]
+          },
+          {
+            "titulo": "DGAV, SIFITO",
+            "url": "https://sifito.dgav.pt/divulgacao/usos",
+            "seccao": "Cerejeira / Cancro-bacteriano (aut. 2271, filtro Cerejeira:Cancro, 29 registos)",
+            "consultado": "2026-12-16",
+            "sustenta": [
+              "texto"
+            ]
+          }
+        ],
+        "adaptacao_local": {
+          "estado": "provisoria",
+          "nota": "Meses indicativos, sem validação na parcela em Sardoura."
+        }
+      },
+      "revisao_depois": {
+        "estado": "parcial",
+        "data_revisao": "2026-12-23",
+        "alcance": {
+          "verificado": [
+            "texto"
+          ],
+          "por_rever": [
+            "meses",
+            "produto"
+          ]
+        },
+        "fontes": [
+          {
+            "titulo": "RHS",
+            "url": "https://www.rhs.org.uk/disease/bacterial-canker",
+            "seccao": "Bacterial canker, symptoms",
+            "consultado": "2026-12-16",
+            "sustenta": [
+              "texto"
+            ]
+          },
+          {
+            "titulo": "DGAV, SIFITO",
+            "url": "https://sifito.dgav.pt/divulgacao/usos",
+            "seccao": "Cerejeira / Cancro-bacteriano (aut. 2271, filtro Cerejeira:Cancro, 29 registos)",
+            "consultado": "2026-12-16",
+            "sustenta": [
+              "texto"
+            ]
+          },
+          {
+            "titulo": "DGAV — Manual de Rotulagem de Produtos Fitofarmacêuticos (rev. 2, julho de 2019)",
+            "url": "https://www.dgav.pt/wp-content/uploads/2021/05/REQ-ROTULAGEM_DGAV_rev-2-julho-2019.pdf",
+            "seccao": "p. 14, intervalos de segurança e reentrada: acesso de pessoas ou animais à cultura tratada",
+            "consultado": "2026-12-23",
+            "sustenta": [
+              "texto"
+            ]
+          }
+        ],
+        "adaptacao_local": {
+          "estado": "provisoria",
+          "nota": "Meses indicativos, sem validação na parcela em Sardoura."
+        }
+      },
+      "fontes_novas": [
+        {
+          "titulo": "DGAV — Manual de Rotulagem de Produtos Fitofarmacêuticos (rev. 2, julho de 2019)",
+          "url": "https://www.dgav.pt/wp-content/uploads/2021/05/REQ-ROTULAGEM_DGAV_rev-2-julho-2019.pdf",
+          "seccao": "p. 14, intervalos de segurança e reentrada: acesso de pessoas ou animais à cultura tratada",
+          "consultado": "2026-12-23",
+          "sustenta": [
+            "texto"
+          ]
+        }
+      ]
+    },
+    {
+      "grupo": "Amendoeira",
+      "indice": 0,
+      "antes": "Moniliose: vigie a floração com tempo húmido, sobretudo em variedades sensíveis ou se já houve ataques. Pondere prevenção no início da floração segundo o aviso agrícola. O crivado é outra doença: avalie-a e decida separadamente. Se for preciso tratar, use só um produto autorizado no SIFITO para esta cultura e este problema, e permitido ao seu tipo de utilizador. Cumpra o rótulo, incluindo a época e o intervalo de segurança.",
+      "depois": "Moniliose: vigie a floração com tempo húmido, sobretudo em variedades sensíveis ou se já houve ataques. Pondere prevenção no início da floração segundo o aviso agrícola. O crivado é outra doença: avalie-a e decida separadamente. Se for preciso tratar, use só um produto autorizado no SIFITO para esta cultura e este problema, e permitido ao seu tipo de utilizador. Cumpra o rótulo, incluindo a época, o intervalo de segurança e, quando aplicável, o prazo para os animais entrarem na área tratada.",
+      "revisao_antes": {
+        "estado": "parcial",
+        "data_revisao": "2026-11-20",
+        "alcance": {
+          "verificado": [
+            "texto",
+            "tecnica"
+          ],
+          "por_rever": [
+            "meses",
+            "produto"
+          ]
+        },
+        "fontes": [
+          {
+            "titulo": "INIAV — Manual de boas práticas de fruticultura: amendoeira",
+            "url": "https://www.iniav.pt/images/publicacoes/livros-manuais/manual_de_fruticultura_amendoeira.pdf",
+            "seccao": "Proteção fitossanitária: moniliose e crivado",
+            "consultado": "2026-11-20",
+            "sustenta": [
+              "texto",
+              "tecnica"
+            ]
+          },
+          {
+            "titulo": "DGAV — SIFITO: Manual de Consulta, atualizado em maio de 2026",
+            "url": "https://www.dgav.pt/wp-content/uploads/2026/06/SIFITO-Manual-de-Consulta_rev_20260529_M.pdf",
+            "seccao": "§ 2.2, pp. 15–22: finalidade e condições de utilização",
+            "consultado": "2026-11-20",
+            "sustenta": [
+              "texto"
+            ]
+          }
+        ],
+        "adaptacao_local": {
+          "estado": "provisoria",
+          "nota": "Janela indicativa; falta observar a fenologia e o risco na parcela de Sardoura."
+        },
+        "nota": "Separados os dois alvos antes agrupados na mesma indicação. Fevereiro–março é provisório e depende da variedade; não significa tratar o crivado durante a floração. A intervenção de outubro fica fora desta ronda."
+      },
+      "revisao_depois": {
+        "estado": "parcial",
+        "data_revisao": "2026-12-23",
+        "alcance": {
+          "verificado": [
+            "texto",
+            "tecnica"
+          ],
+          "por_rever": [
+            "meses",
+            "produto"
+          ]
+        },
+        "fontes": [
+          {
+            "titulo": "INIAV — Manual de boas práticas de fruticultura: amendoeira",
+            "url": "https://www.iniav.pt/images/publicacoes/livros-manuais/manual_de_fruticultura_amendoeira.pdf",
+            "seccao": "Proteção fitossanitária: moniliose e crivado",
+            "consultado": "2026-11-20",
+            "sustenta": [
+              "texto",
+              "tecnica"
+            ]
+          },
+          {
+            "titulo": "DGAV — SIFITO: Manual de Consulta, atualizado em maio de 2026",
+            "url": "https://www.dgav.pt/wp-content/uploads/2026/06/SIFITO-Manual-de-Consulta_rev_20260529_M.pdf",
+            "seccao": "§ 2.2, pp. 15–22: finalidade e condições de utilização",
+            "consultado": "2026-11-20",
+            "sustenta": [
+              "texto"
+            ]
+          },
+          {
+            "titulo": "DGAV — Manual de Rotulagem de Produtos Fitofarmacêuticos (rev. 2, julho de 2019)",
+            "url": "https://www.dgav.pt/wp-content/uploads/2021/05/REQ-ROTULAGEM_DGAV_rev-2-julho-2019.pdf",
+            "seccao": "p. 14, intervalos de segurança e reentrada: acesso de pessoas ou animais à cultura tratada",
+            "consultado": "2026-12-23",
+            "sustenta": [
+              "texto"
+            ]
+          }
+        ],
+        "adaptacao_local": {
+          "estado": "provisoria",
+          "nota": "Janela indicativa; falta observar a fenologia e o risco na parcela de Sardoura."
+        },
+        "nota": "Separados os dois alvos antes agrupados na mesma indicação. Fevereiro–março é provisório e depende da variedade; não significa tratar o crivado durante a floração. A intervenção de outubro fica fora desta ronda."
+      },
+      "fontes_novas": [
+        {
+          "titulo": "DGAV — Manual de Rotulagem de Produtos Fitofarmacêuticos (rev. 2, julho de 2019)",
+          "url": "https://www.dgav.pt/wp-content/uploads/2021/05/REQ-ROTULAGEM_DGAV_rev-2-julho-2019.pdf",
+          "seccao": "p. 14, intervalos de segurança e reentrada: acesso de pessoas ou animais à cultura tratada",
+          "consultado": "2026-12-23",
+          "sustenta": [
+            "texto"
+          ]
+        }
+      ]
+    },
+    {
+      "grupo": "Amendoeira",
+      "indice": 1,
+      "antes": "Crivado: considere o histórico de pequenas manchas que deixam furos nas folhas. À queda da folha, siga os avisos para a amendoeira. Se for preciso tratar, use só um produto autorizado no SIFITO para esta cultura e este problema, e permitido ao seu tipo de utilizador. Cumpra o rótulo, incluindo a época e o intervalo de segurança.",
+      "depois": "Crivado: considere o histórico de pequenas manchas que deixam furos nas folhas. À queda da folha, siga os avisos para a amendoeira. Se for preciso tratar, use só um produto autorizado no SIFITO para esta cultura e este problema, e permitido ao seu tipo de utilizador. Cumpra o rótulo, incluindo a época, o intervalo de segurança e, quando aplicável, o prazo para os animais entrarem na área tratada.",
+      "revisao_antes": {
+        "estado": "parcial",
+        "data_revisao": "2026-12-16",
+        "alcance": {
+          "verificado": [
+            "texto"
+          ],
+          "por_rever": [
+            "meses",
+            "produto"
+          ]
+        },
+        "fontes": [
+          {
+            "titulo": "INIAV",
+            "url": "https://www.iniav.pt/images/Noticias/manual_de_fruticultura_amendoeira.pdf",
+            "seccao": "Manual de fruticultura, crivado",
+            "consultado": "2026-12-16",
+            "sustenta": [
+              "texto"
+            ]
+          },
+          {
+            "titulo": "DGAV, SIFITO",
+            "url": "https://sifito.dgav.pt/divulgacao/usos",
+            "seccao": "Amendoeira / Crivado (aut. 1797, filtro Amendoeira:Crivado, 54 registos)",
+            "consultado": "2026-12-16",
+            "sustenta": [
+              "texto"
+            ]
+          }
+        ],
+        "adaptacao_local": {
+          "estado": "provisoria",
+          "nota": "Meses indicativos, sem validação na parcela em Sardoura."
+        }
+      },
+      "revisao_depois": {
+        "estado": "parcial",
+        "data_revisao": "2026-12-23",
+        "alcance": {
+          "verificado": [
+            "texto"
+          ],
+          "por_rever": [
+            "meses",
+            "produto"
+          ]
+        },
+        "fontes": [
+          {
+            "titulo": "INIAV",
+            "url": "https://www.iniav.pt/images/Noticias/manual_de_fruticultura_amendoeira.pdf",
+            "seccao": "Manual de fruticultura, crivado",
+            "consultado": "2026-12-16",
+            "sustenta": [
+              "texto"
+            ]
+          },
+          {
+            "titulo": "DGAV, SIFITO",
+            "url": "https://sifito.dgav.pt/divulgacao/usos",
+            "seccao": "Amendoeira / Crivado (aut. 1797, filtro Amendoeira:Crivado, 54 registos)",
+            "consultado": "2026-12-16",
+            "sustenta": [
+              "texto"
+            ]
+          },
+          {
+            "titulo": "DGAV — Manual de Rotulagem de Produtos Fitofarmacêuticos (rev. 2, julho de 2019)",
+            "url": "https://www.dgav.pt/wp-content/uploads/2021/05/REQ-ROTULAGEM_DGAV_rev-2-julho-2019.pdf",
+            "seccao": "p. 14, intervalos de segurança e reentrada: acesso de pessoas ou animais à cultura tratada",
+            "consultado": "2026-12-23",
+            "sustenta": [
+              "texto"
+            ]
+          }
+        ],
+        "adaptacao_local": {
+          "estado": "provisoria",
+          "nota": "Meses indicativos, sem validação na parcela em Sardoura."
+        }
+      },
+      "fontes_novas": [
+        {
+          "titulo": "DGAV — Manual de Rotulagem de Produtos Fitofarmacêuticos (rev. 2, julho de 2019)",
+          "url": "https://www.dgav.pt/wp-content/uploads/2021/05/REQ-ROTULAGEM_DGAV_rev-2-julho-2019.pdf",
+          "seccao": "p. 14, intervalos de segurança e reentrada: acesso de pessoas ou animais à cultura tratada",
+          "consultado": "2026-12-23",
+          "sustenta": [
+            "texto"
+          ]
+        }
+      ]
+    },
+    {
+      "grupo": "Amendoeira",
+      "indice": 2,
+      "antes": "Da floração ao verão, procure flores e rebentos secos (moniliose) e manchas nas folhas que deixam furos (crivado), sobretudo após chuva. Retire frutos mumificados e ramos infetados em tempo seco.",
+      "depois": "Da floração ao verão, procure flores e rebentos secos (moniliose) e manchas nas folhas que deixam furos (crivado), sobretudo após chuva. Retire frutos mumificados e ramos infetados em tempo seco. Não deixe os ramos cortados ao alcance dos animais de pastoreio.",
+      "revisao_antes": {
+        "estado": "parcial",
+        "data_revisao": "2026-12-22",
+        "alcance": {
+          "verificado": [
+            "texto",
+            "tecnica"
+          ],
+          "por_rever": [
+            "meses"
+          ]
+        },
+        "fontes": [
+          {
+            "titulo": "CCDR-Norte — Estação de Avisos da Terra Quente, Circular 03/2026, 20 de abril",
+            "url": "https://agricultura.ccdr-n.pt/divulgacao/component-phocadownload-categories/73-avisos-agricolas/154-terra-quente/159-2026?download=877:circular-3-26-eatq-1-pdf",
+            "seccao": "pp. 4–5: moniliose, crivado e remoção de frutos mumificados e ramos infetados",
+            "consultado": "2026-12-22",
+            "sustenta": [
+              "texto",
+              "tecnica"
+            ]
+          }
+        ],
+        "adaptacao_local": {
+          "estado": "provisoria",
+          "nota": "Meses herdados de vigiar; a intensidade de observação depende da cultura, meteorologia e condições de Sardoura."
+        },
+        "nota": "Auditoria v139: Circular de Mirandela documenta moniliose, crivado e a higiene do pomar; não determina periodicidade semanal fixa. As épocas e a frequência dependem da fenologia e das condições locais; vigiar e meses da intervenção preservados."
+      },
+      "revisao_depois": {
+        "estado": "parcial",
+        "data_revisao": "2026-12-23",
+        "alcance": {
+          "verificado": [
+            "texto",
+            "tecnica"
+          ],
+          "por_rever": [
+            "meses"
+          ]
+        },
+        "fontes": [
+          {
+            "titulo": "CCDR-Norte — Estação de Avisos da Terra Quente, Circular 03/2026, 20 de abril",
+            "url": "https://agricultura.ccdr-n.pt/divulgacao/component-phocadownload-categories/73-avisos-agricolas/154-terra-quente/159-2026?download=877:circular-3-26-eatq-1-pdf",
+            "seccao": "pp. 4–5: moniliose, crivado e remoção de frutos mumificados e ramos infetados",
+            "consultado": "2026-12-22",
+            "sustenta": [
+              "texto",
+              "tecnica"
+            ]
+          },
+          {
+            "titulo": "Merck Veterinary Manual — Cyanide Poisoning in Animals",
+            "url": "https://www.merckvetmanual.com/toxicology/cyanide-poisoning/cyanide-poisoning-in-animals",
+            "seccao": "Etiology and Pathogenesis: Prunus spp. e tecidos danificados ou murchos",
+            "consultado": "2026-12-23",
+            "sustenta": [
+              "texto"
+            ]
+          }
+        ],
+        "adaptacao_local": {
+          "estado": "provisoria",
+          "nota": "Meses herdados de vigiar; a intensidade de observação depende da cultura, meteorologia e condições de Sardoura."
+        },
+        "nota": "Auditoria v139: Circular de Mirandela documenta moniliose, crivado e a higiene do pomar; não determina periodicidade semanal fixa. As épocas e a frequência dependem da fenologia e das condições locais; vigiar e meses da intervenção preservados."
+      },
+      "fontes_novas": [
+        {
+          "titulo": "Merck Veterinary Manual — Cyanide Poisoning in Animals",
+          "url": "https://www.merckvetmanual.com/toxicology/cyanide-poisoning/cyanide-poisoning-in-animals",
+          "seccao": "Etiology and Pathogenesis: Prunus spp. e tecidos danificados ou murchos",
+          "consultado": "2026-12-23",
+          "sustenta": [
+            "texto"
+          ]
+        }
+      ]
+    },
+    {
+      "grupo": "Oliveira",
+      "indice": 2,
+      "antes": "Com as chuvas de outono, avalie separadamente o olho-de-pavão nas folhas e a gafa nos frutos. Uma autorização para uma doença pode não abranger a outra. Atenção à proximidade da colheita. Se for preciso tratar, use só um produto autorizado no SIFITO para esta cultura e este problema, e permitido ao seu tipo de utilizador. Cumpra o rótulo, incluindo a época e o intervalo de segurança.",
+      "depois": "Com as chuvas de outono, avalie separadamente o olho-de-pavão nas folhas e a gafa nos frutos. Uma autorização para uma doença pode não abranger a outra. Atenção à proximidade da colheita. Se for preciso tratar, use só um produto autorizado no SIFITO para esta cultura e este problema, e permitido ao seu tipo de utilizador. Cumpra o rótulo, incluindo a época, o intervalo de segurança e, quando aplicável, o prazo para os animais entrarem na área tratada.",
+      "revisao_antes": {
+        "estado": "parcial",
+        "data_revisao": "2026-12-16",
+        "alcance": {
+          "verificado": [
+            "texto"
+          ],
+          "por_rever": [
+            "meses",
+            "produto"
+          ]
+        },
+        "fontes": [
+          {
+            "titulo": "DGAV",
+            "url": "https://snaa.dgav.pt/images/fichas_culturas/ficha_olival.pdf",
+            "seccao": "Olival, 6 e 7",
+            "consultado": "2026-12-16",
+            "sustenta": [
+              "texto"
+            ]
+          },
+          {
+            "titulo": "DGAV, SIFITO",
+            "url": "https://sifito.dgav.pt/divulgacao/usos",
+            "seccao": "Oliveira / Olho-de-pavão (aut. 0106, filtro Oliveira:Olho, 149 registos)",
+            "consultado": "2026-12-16",
+            "sustenta": [
+              "texto"
+            ]
+          },
+          {
+            "titulo": "DGAV, SIFITO",
+            "url": "https://sifito.dgav.pt/divulgacao/usos",
+            "seccao": "Oliveira / Gafa (aut. 1797, filtro Oliveira:Gafa, 65 registos)",
+            "consultado": "2026-12-16",
+            "sustenta": [
+              "texto"
+            ]
+          }
+        ],
+        "adaptacao_local": {
+          "estado": "provisoria",
+          "nota": "Meses indicativos, sem validação na parcela em Sardoura."
+        }
+      },
+      "revisao_depois": {
+        "estado": "parcial",
+        "data_revisao": "2026-12-23",
+        "alcance": {
+          "verificado": [
+            "texto"
+          ],
+          "por_rever": [
+            "meses",
+            "produto"
+          ]
+        },
+        "fontes": [
+          {
+            "titulo": "DGAV",
+            "url": "https://snaa.dgav.pt/images/fichas_culturas/ficha_olival.pdf",
+            "seccao": "Olival, 6 e 7",
+            "consultado": "2026-12-16",
+            "sustenta": [
+              "texto"
+            ]
+          },
+          {
+            "titulo": "DGAV, SIFITO",
+            "url": "https://sifito.dgav.pt/divulgacao/usos",
+            "seccao": "Oliveira / Olho-de-pavão (aut. 0106, filtro Oliveira:Olho, 149 registos)",
+            "consultado": "2026-12-16",
+            "sustenta": [
+              "texto"
+            ]
+          },
+          {
+            "titulo": "DGAV, SIFITO",
+            "url": "https://sifito.dgav.pt/divulgacao/usos",
+            "seccao": "Oliveira / Gafa (aut. 1797, filtro Oliveira:Gafa, 65 registos)",
+            "consultado": "2026-12-16",
+            "sustenta": [
+              "texto"
+            ]
+          },
+          {
+            "titulo": "DGAV — Manual de Rotulagem de Produtos Fitofarmacêuticos (rev. 2, julho de 2019)",
+            "url": "https://www.dgav.pt/wp-content/uploads/2021/05/REQ-ROTULAGEM_DGAV_rev-2-julho-2019.pdf",
+            "seccao": "p. 14, intervalos de segurança e reentrada: acesso de pessoas ou animais à cultura tratada",
+            "consultado": "2026-12-23",
+            "sustenta": [
+              "texto"
+            ]
+          }
+        ],
+        "adaptacao_local": {
+          "estado": "provisoria",
+          "nota": "Meses indicativos, sem validação na parcela em Sardoura."
+        }
+      },
+      "fontes_novas": [
+        {
+          "titulo": "DGAV — Manual de Rotulagem de Produtos Fitofarmacêuticos (rev. 2, julho de 2019)",
+          "url": "https://www.dgav.pt/wp-content/uploads/2021/05/REQ-ROTULAGEM_DGAV_rev-2-julho-2019.pdf",
+          "seccao": "p. 14, intervalos de segurança e reentrada: acesso de pessoas ou animais à cultura tratada",
+          "consultado": "2026-12-23",
+          "sustenta": [
+            "texto"
+          ]
+        }
+      ]
+    },
+    {
+      "grupo": "Videira e uva de mesa",
+      "indice": 0,
+      "antes": "Míldio: vigie os rebentos a abrir, a chuva e as folhas molhadas por orvalho ou nevoeiro. Avalie também o risco desta parcela. Se houver risco, previna a infeção antes de aparecerem manchas, conforme a fase da vinha e os avisos de Entre Douro e Minho. Se for preciso tratar, use só um produto autorizado no SIFITO para esta cultura e este problema, e permitido ao seu tipo de utilizador. Cumpra o rótulo, incluindo a época e o intervalo de segurança.",
+      "depois": "Míldio: vigie os rebentos a abrir, a chuva e as folhas molhadas por orvalho ou nevoeiro. Avalie também o risco desta parcela. Se houver risco, previna a infeção antes de aparecerem manchas, conforme a fase da vinha e os avisos de Entre Douro e Minho. Se for preciso tratar, use só um produto autorizado no SIFITO para esta cultura e este problema, e permitido ao seu tipo de utilizador. Cumpra o rótulo, incluindo a época, o intervalo de segurança e, quando aplicável, o prazo para os animais entrarem na área tratada.",
+      "revisao_antes": {
+        "estado": "parcial",
+        "data_revisao": "2026-11-20",
+        "alcance": {
+          "verificado": [
+            "texto",
+            "tecnica"
+          ],
+          "por_rever": [
+            "meses",
+            "produto"
+          ]
+        },
+        "fontes": [
+          {
+            "titulo": "CCDR-Norte, EDM, Circular 04/2026, 7 de abril",
+            "url": "https://agricultura.ccdr-n.pt/divulgacao/component-phocadownload-categories/73-avisos-agricolas/157-entre-douro-e-minho/161-2026?download=873:circ-04-2026-eaedm",
+            "seccao": "pp. 1–2: míldio e traça da videira",
+            "consultado": "2026-11-20",
+            "sustenta": [
+              "texto",
+              "tecnica"
+            ]
+          },
+          {
+            "titulo": "DGAV, SIFITO — consulta de finalidades em 20/11/2026",
+            "url": "https://sifito.dgav.pt/divulgacao/usos",
+            "ficheiro": "revisao/fontes/SIFITO-primavera-A-2026-11-20.json",
+            "seccao": "Matriz de verificação: Videira e uva de mesa #0; testemunhos de existência, não seleção de produto",
+            "consultado": "2026-11-20",
+            "sustenta": [
+              "texto"
+            ]
+          }
+        ],
+        "adaptacao_local": {
+          "estado": "provisoria",
+          "nota": "Lembrete para Sardoura; ajustar à fenologia, ao ciclo da cultura, ao tempo e aos avisos atuais de Entre Douro e Minho. Não há validação mensal local."
+        },
+        "nota": "Verificação da finalidade limitada à existência de usos; nenhum produto comercial, dose, intervalo ou programa de aplicações foi validado. Meses herdados mantidos como lembrete; não constituem uma janela exclusiva de risco."
+      },
+      "revisao_depois": {
+        "estado": "parcial",
+        "data_revisao": "2026-12-23",
+        "alcance": {
+          "verificado": [
+            "texto",
+            "tecnica"
+          ],
+          "por_rever": [
+            "meses",
+            "produto"
+          ]
+        },
+        "fontes": [
+          {
+            "titulo": "CCDR-Norte, EDM, Circular 04/2026, 7 de abril",
+            "url": "https://agricultura.ccdr-n.pt/divulgacao/component-phocadownload-categories/73-avisos-agricolas/157-entre-douro-e-minho/161-2026?download=873:circ-04-2026-eaedm",
+            "seccao": "pp. 1–2: míldio e traça da videira",
+            "consultado": "2026-11-20",
+            "sustenta": [
+              "texto",
+              "tecnica"
+            ]
+          },
+          {
+            "titulo": "DGAV, SIFITO — consulta de finalidades em 20/11/2026",
+            "url": "https://sifito.dgav.pt/divulgacao/usos",
+            "ficheiro": "revisao/fontes/SIFITO-primavera-A-2026-11-20.json",
+            "seccao": "Matriz de verificação: Videira e uva de mesa #0; testemunhos de existência, não seleção de produto",
+            "consultado": "2026-11-20",
+            "sustenta": [
+              "texto"
+            ]
+          },
+          {
+            "titulo": "DGAV — Manual de Rotulagem de Produtos Fitofarmacêuticos (rev. 2, julho de 2019)",
+            "url": "https://www.dgav.pt/wp-content/uploads/2021/05/REQ-ROTULAGEM_DGAV_rev-2-julho-2019.pdf",
+            "seccao": "p. 14, intervalos de segurança e reentrada: acesso de pessoas ou animais à cultura tratada",
+            "consultado": "2026-12-23",
+            "sustenta": [
+              "texto"
+            ]
+          }
+        ],
+        "adaptacao_local": {
+          "estado": "provisoria",
+          "nota": "Lembrete para Sardoura; ajustar à fenologia, ao ciclo da cultura, ao tempo e aos avisos atuais de Entre Douro e Minho. Não há validação mensal local."
+        },
+        "nota": "Verificação da finalidade limitada à existência de usos; nenhum produto comercial, dose, intervalo ou programa de aplicações foi validado. Meses herdados mantidos como lembrete; não constituem uma janela exclusiva de risco."
+      },
+      "fontes_novas": [
+        {
+          "titulo": "DGAV — Manual de Rotulagem de Produtos Fitofarmacêuticos (rev. 2, julho de 2019)",
+          "url": "https://www.dgav.pt/wp-content/uploads/2021/05/REQ-ROTULAGEM_DGAV_rev-2-julho-2019.pdf",
+          "seccao": "p. 14, intervalos de segurança e reentrada: acesso de pessoas ou animais à cultura tratada",
+          "consultado": "2026-12-23",
+          "sustenta": [
+            "texto"
+          ]
+        }
+      ]
+    },
+    {
+      "grupo": "Videira e uva de mesa",
+      "indice": 1,
+      "antes": "Oídio: procure pó branco nas folhas, rebentos e cachos, da pré-floração até os bagos começarem a mudar de cor (pintor). Pode surgir sem chuva. Areje a copa, evite excesso de vigor e não retire folhas em excesso. Siga os avisos para prevenir antes de aparecer pó nos cachos. Se for preciso tratar, use só um produto autorizado no SIFITO para esta cultura e este problema, e permitido ao seu tipo de utilizador. Cumpra o rótulo, incluindo a época e o intervalo de segurança.",
+      "depois": "Oídio: procure pó branco nas folhas, rebentos e cachos, da pré-floração até os bagos começarem a mudar de cor (pintor). Pode surgir sem chuva. Areje a copa, evite excesso de vigor e não retire folhas em excesso. Siga os avisos para prevenir antes de aparecer pó nos cachos. Se for preciso tratar, use só um produto autorizado no SIFITO para esta cultura e este problema, e permitido ao seu tipo de utilizador. Cumpra o rótulo, incluindo a época, o intervalo de segurança e, quando aplicável, o prazo para os animais entrarem na área tratada.",
+      "revisao_antes": {
+        "estado": "parcial",
+        "data_revisao": "2026-12-18",
+        "alcance": {
+          "verificado": [
+            "texto",
+            "tecnica"
+          ],
+          "por_rever": [
+            "meses",
+            "produto"
+          ]
+        },
+        "fontes": [
+          {
+            "titulo": "CCDR-Norte, EDM, Circular 05/2026, 27 de abril",
+            "url": "https://agricultura.ccdr-n.pt/divulgacao/component-phocadownload-categories/73-avisos-agricolas/157-entre-douro-e-minho/161-2026?download=879:circ-05-abril-2026-eaedm",
+            "seccao": "Secções Oídio da videira, Podridão cinzenta e Cigarrinha-verde.",
+            "consultado": "2026-11-20",
+            "sustenta": [
+              "texto",
+              "tecnica"
+            ]
+          },
+          {
+            "titulo": "CCDR-Norte, EDM, Circular 09/2026, 15 de junho",
+            "url": "https://agricultura.ccdr-n.pt/divulgacao/component-phocadownload-categories/73-avisos-agricolas/157-entre-douro-e-minho/161-2026?download=893:circ-09-2026-eaedm",
+            "seccao": "pp. 2–3: traça, cigarrinha-verde e vetor da flavescência; p. 5: míldio e escaravelho da batateira",
+            "consultado": "2026-11-20",
+            "sustenta": [
+              "texto",
+              "tecnica"
+            ]
+          },
+          {
+            "titulo": "DGAV, SIFITO — consulta de finalidades em 20/11/2026",
+            "url": "https://sifito.dgav.pt/divulgacao/usos",
+            "ficheiro": "revisao/fontes/SIFITO-primavera-A-2026-11-20.json",
+            "seccao": "Matriz de verificação: Videira e uva de mesa #1; testemunhos de existência, não seleção de produto",
+            "consultado": "2026-11-20",
+            "sustenta": [
+              "texto"
+            ]
+          },
+          {
+            "titulo": "RHS — Grapevine diseases",
+            "url": "https://www.rhs.org.uk/disease/grapevine-diseases",
+            "seccao": "Non-chemical control: retirar rebentos excessivos, favorecendo a circulação de ar",
+            "consultado": "2026-12-18",
+            "sustenta": [
+              "texto"
+            ]
+          }
+        ],
+        "adaptacao_local": {
+          "estado": "provisoria",
+          "nota": "Lembrete para Sardoura; ajustar à fenologia, ao ciclo da cultura, ao tempo e aos avisos atuais de Entre Douro e Minho. Não há validação mensal local."
+        },
+        "nota": "Verificação da finalidade limitada à existência de usos; nenhum produto comercial, dose, intervalo ou programa de aplicações foi validado. Acrescenta abril: a pré-floração e os avisos regionais de abril já exigem acompanhamento. O pintor e a casta, não julho, determinam o fim do período sensível. Adição v105: apenas medida cultural documentada; não altera a decisão de tratar nem os meses."
+      },
+      "revisao_depois": {
+        "estado": "parcial",
+        "data_revisao": "2026-12-23",
+        "alcance": {
+          "verificado": [
+            "texto",
+            "tecnica"
+          ],
+          "por_rever": [
+            "meses",
+            "produto"
+          ]
+        },
+        "fontes": [
+          {
+            "titulo": "CCDR-Norte, EDM, Circular 05/2026, 27 de abril",
+            "url": "https://agricultura.ccdr-n.pt/divulgacao/component-phocadownload-categories/73-avisos-agricolas/157-entre-douro-e-minho/161-2026?download=879:circ-05-abril-2026-eaedm",
+            "seccao": "Secções Oídio da videira, Podridão cinzenta e Cigarrinha-verde.",
+            "consultado": "2026-11-20",
+            "sustenta": [
+              "texto",
+              "tecnica"
+            ]
+          },
+          {
+            "titulo": "CCDR-Norte, EDM, Circular 09/2026, 15 de junho",
+            "url": "https://agricultura.ccdr-n.pt/divulgacao/component-phocadownload-categories/73-avisos-agricolas/157-entre-douro-e-minho/161-2026?download=893:circ-09-2026-eaedm",
+            "seccao": "pp. 2–3: traça, cigarrinha-verde e vetor da flavescência; p. 5: míldio e escaravelho da batateira",
+            "consultado": "2026-11-20",
+            "sustenta": [
+              "texto",
+              "tecnica"
+            ]
+          },
+          {
+            "titulo": "DGAV, SIFITO — consulta de finalidades em 20/11/2026",
+            "url": "https://sifito.dgav.pt/divulgacao/usos",
+            "ficheiro": "revisao/fontes/SIFITO-primavera-A-2026-11-20.json",
+            "seccao": "Matriz de verificação: Videira e uva de mesa #1; testemunhos de existência, não seleção de produto",
+            "consultado": "2026-11-20",
+            "sustenta": [
+              "texto"
+            ]
+          },
+          {
+            "titulo": "RHS — Grapevine diseases",
+            "url": "https://www.rhs.org.uk/disease/grapevine-diseases",
+            "seccao": "Non-chemical control: retirar rebentos excessivos, favorecendo a circulação de ar",
+            "consultado": "2026-12-18",
+            "sustenta": [
+              "texto"
+            ]
+          },
+          {
+            "titulo": "DGAV — Manual de Rotulagem de Produtos Fitofarmacêuticos (rev. 2, julho de 2019)",
+            "url": "https://www.dgav.pt/wp-content/uploads/2021/05/REQ-ROTULAGEM_DGAV_rev-2-julho-2019.pdf",
+            "seccao": "p. 14, intervalos de segurança e reentrada: acesso de pessoas ou animais à cultura tratada",
+            "consultado": "2026-12-23",
+            "sustenta": [
+              "texto"
+            ]
+          }
+        ],
+        "adaptacao_local": {
+          "estado": "provisoria",
+          "nota": "Lembrete para Sardoura; ajustar à fenologia, ao ciclo da cultura, ao tempo e aos avisos atuais de Entre Douro e Minho. Não há validação mensal local."
+        },
+        "nota": "Verificação da finalidade limitada à existência de usos; nenhum produto comercial, dose, intervalo ou programa de aplicações foi validado. Acrescenta abril: a pré-floração e os avisos regionais de abril já exigem acompanhamento. O pintor e a casta, não julho, determinam o fim do período sensível. Adição v105: apenas medida cultural documentada; não altera a decisão de tratar nem os meses."
+      },
+      "fontes_novas": [
+        {
+          "titulo": "DGAV — Manual de Rotulagem de Produtos Fitofarmacêuticos (rev. 2, julho de 2019)",
+          "url": "https://www.dgav.pt/wp-content/uploads/2021/05/REQ-ROTULAGEM_DGAV_rev-2-julho-2019.pdf",
+          "seccao": "p. 14, intervalos de segurança e reentrada: acesso de pessoas ou animais à cultura tratada",
+          "consultado": "2026-12-23",
+          "sustenta": [
+            "texto"
+          ]
+        }
+      ]
+    },
+    {
+      "grupo": "Citrinos",
+      "indice": 3,
+      "antes": "Aguado: vigie após chuva no outono, inverno e primavera. Melhore a drenagem e evite água junto do tronco. Se necessário, previna antes da infeção conforme o aviso; qualquer repetição depende do tempo e do rótulo. Se for preciso tratar, use só um produto autorizado no SIFITO para esta cultura e este problema, e permitido ao seu tipo de utilizador. Cumpra o rótulo, incluindo a época e o intervalo de segurança.",
+      "depois": "Aguado: vigie após chuva no outono, inverno e primavera. Melhore a drenagem e evite água junto do tronco. Se necessário, previna antes da infeção conforme o aviso; qualquer repetição depende do tempo e do rótulo. Se for preciso tratar, use só um produto autorizado no SIFITO para esta cultura e este problema, e permitido ao seu tipo de utilizador. Cumpra o rótulo, incluindo a época, o intervalo de segurança e, quando aplicável, o prazo para os animais entrarem na área tratada.",
+      "revisao_antes": {
+        "estado": "parcial",
+        "data_revisao": "2026-11-20",
+        "alcance": {
+          "verificado": [
+            "texto",
+            "tecnica"
+          ],
+          "por_rever": [
+            "meses",
+            "produto"
+          ]
+        },
+        "fontes": [
+          {
+            "titulo": "CCDR-Norte — Avisos de Entre Douro e Minho, circular 01/2026 (23 de janeiro)",
+            "url": "https://agricultura.ccdr-n.pt/divulgacao/component-phocadownload-categories/73-avisos-agricolas/157-entre-douro-e-minho/161-2026?download=861:circ-01-2026-compressed",
+            "seccao": "pp. 6–7: gomose e míldio (aguado)",
+            "consultado": "2026-11-20",
+            "sustenta": [
+              "texto",
+              "tecnica"
+            ]
+          },
+          {
+            "titulo": "DRAP Norte — Avisos de Entre Douro e Minho, circular 03/2019",
+            "url": "https://www.drapnorte.gov.pt/drapn/conteudos/edm/Circular_03_2019.pdf",
+            "seccao": "p. 5: aguado na primavera",
+            "consultado": "2026-11-20",
+            "sustenta": [
+              "texto",
+              "tecnica"
+            ]
+          },
+          {
+            "titulo": "DGAV — SIFITO: Manual de Consulta, atualizado em maio de 2026",
+            "url": "https://www.dgav.pt/wp-content/uploads/2026/06/SIFITO-Manual-de-Consulta_rev_20260529_M.pdf",
+            "seccao": "§ 2.2, pp. 15–22: finalidade e condições de utilização",
+            "consultado": "2026-11-20",
+            "sustenta": [
+              "texto"
+            ]
+          }
+        ],
+        "adaptacao_local": {
+          "estado": "provisoria",
+          "nota": "Janela indicativa; falta observar a fenologia e o risco na parcela de Sardoura."
+        },
+        "nota": "Corrigida a omissão do inverno: a indicação anterior só aparecia em setembro–novembro. A extensão até março é indicativa e não certifica o fim do risco nesse mês. Não se fixa limiar de chuva ou repetição sem o rótulo do produto escolhido."
+      },
+      "revisao_depois": {
+        "estado": "parcial",
+        "data_revisao": "2026-12-23",
+        "alcance": {
+          "verificado": [
+            "texto",
+            "tecnica"
+          ],
+          "por_rever": [
+            "meses",
+            "produto"
+          ]
+        },
+        "fontes": [
+          {
+            "titulo": "CCDR-Norte — Avisos de Entre Douro e Minho, circular 01/2026 (23 de janeiro)",
+            "url": "https://agricultura.ccdr-n.pt/divulgacao/component-phocadownload-categories/73-avisos-agricolas/157-entre-douro-e-minho/161-2026?download=861:circ-01-2026-compressed",
+            "seccao": "pp. 6–7: gomose e míldio (aguado)",
+            "consultado": "2026-11-20",
+            "sustenta": [
+              "texto",
+              "tecnica"
+            ]
+          },
+          {
+            "titulo": "DRAP Norte — Avisos de Entre Douro e Minho, circular 03/2019",
+            "url": "https://www.drapnorte.gov.pt/drapn/conteudos/edm/Circular_03_2019.pdf",
+            "seccao": "p. 5: aguado na primavera",
+            "consultado": "2026-11-20",
+            "sustenta": [
+              "texto",
+              "tecnica"
+            ]
+          },
+          {
+            "titulo": "DGAV — SIFITO: Manual de Consulta, atualizado em maio de 2026",
+            "url": "https://www.dgav.pt/wp-content/uploads/2026/06/SIFITO-Manual-de-Consulta_rev_20260529_M.pdf",
+            "seccao": "§ 2.2, pp. 15–22: finalidade e condições de utilização",
+            "consultado": "2026-11-20",
+            "sustenta": [
+              "texto"
+            ]
+          },
+          {
+            "titulo": "DGAV — Manual de Rotulagem de Produtos Fitofarmacêuticos (rev. 2, julho de 2019)",
+            "url": "https://www.dgav.pt/wp-content/uploads/2021/05/REQ-ROTULAGEM_DGAV_rev-2-julho-2019.pdf",
+            "seccao": "p. 14, intervalos de segurança e reentrada: acesso de pessoas ou animais à cultura tratada",
+            "consultado": "2026-12-23",
+            "sustenta": [
+              "texto"
+            ]
+          }
+        ],
+        "adaptacao_local": {
+          "estado": "provisoria",
+          "nota": "Janela indicativa; falta observar a fenologia e o risco na parcela de Sardoura."
+        },
+        "nota": "Corrigida a omissão do inverno: a indicação anterior só aparecia em setembro–novembro. A extensão até março é indicativa e não certifica o fim do risco nesse mês. Não se fixa limiar de chuva ou repetição sem o rótulo do produto escolhido."
+      },
+      "fontes_novas": [
+        {
+          "titulo": "DGAV — Manual de Rotulagem de Produtos Fitofarmacêuticos (rev. 2, julho de 2019)",
+          "url": "https://www.dgav.pt/wp-content/uploads/2021/05/REQ-ROTULAGEM_DGAV_rev-2-julho-2019.pdf",
+          "seccao": "p. 14, intervalos de segurança e reentrada: acesso de pessoas ou animais à cultura tratada",
+          "consultado": "2026-12-23",
+          "sustenta": [
+            "texto"
+          ]
+        }
+      ]
+    },
+    {
+      "grupo": "Nogueira",
+      "indice": 0,
+      "antes": "Bacteriose: vigie gomos e flores desde que começam a abrir, sobretudo com chuva e ataques anteriores. Siga o aviso agrícola. Se ponderar cobre, não o aplique com flores femininas abertas; confirme a autorização para esta doença. Se for preciso tratar, use só um produto autorizado no SIFITO para esta cultura e este problema, e permitido ao seu tipo de utilizador. Cumpra o rótulo, incluindo a época e o intervalo de segurança.",
+      "depois": "Bacteriose: vigie gomos e flores desde que começam a abrir, sobretudo com chuva e ataques anteriores. Siga o aviso agrícola. Se ponderar cobre, não o aplique com flores femininas abertas; confirme a autorização para esta doença. Se usar cobre, não deixe ovelhas pastar na área tratada até cumprir as condições do rótulo. Se for preciso tratar, use só um produto autorizado no SIFITO para esta cultura e este problema, e permitido ao seu tipo de utilizador. Cumpra o rótulo, incluindo a época, o intervalo de segurança e, quando aplicável, o prazo para os animais entrarem na área tratada.",
+      "revisao_antes": {
+        "estado": "parcial",
+        "data_revisao": "2026-11-20",
+        "alcance": {
+          "verificado": [
+            "texto",
+            "tecnica"
+          ],
+          "por_rever": [
+            "meses",
+            "produto"
+          ]
+        },
+        "fontes": [
+          {
+            "titulo": "DRAPN, EDM, Circular 03/2021, 12 de março",
+            "url": "https://www.drapnorte.gov.pt/drapn/conteudos/edm/Circular_03_2021.pdf",
+            "seccao": "Nogueira: abrolhamento; Ornamentais: lagartas de Cydalima já ativas em março; apenas biologia, não a antiga lista de produtos",
+            "consultado": "2026-11-20",
+            "sustenta": [
+              "texto",
+              "tecnica"
+            ]
+          },
+          {
+            "titulo": "CCDR-Norte, EDM, Circular 06/2026, 5 de maio",
+            "url": "https://agricultura.ccdr-n.pt/divulgacao/component-phocadownload-categories/73-avisos-agricolas/157-entre-douro-e-minho/161-2026?download=883:circ-06-maio-2026-eaedm",
+            "seccao": "p. 2: bacteriose da nogueira; precaução com cobre na floração feminina",
+            "consultado": "2026-11-20",
+            "sustenta": [
+              "texto",
+              "tecnica"
+            ]
+          },
+          {
+            "titulo": "DGAV, SIFITO — consulta de finalidades em 20/11/2026",
+            "url": "https://sifito.dgav.pt/divulgacao/usos",
+            "ficheiro": "revisao/fontes/SIFITO-primavera-A-2026-11-20.json",
+            "seccao": "Matriz de verificação: Nogueira #0; testemunhos de existência, não seleção de produto",
+            "consultado": "2026-11-20",
+            "sustenta": [
+              "texto"
+            ]
+          }
+        ],
+        "adaptacao_local": {
+          "estado": "provisoria",
+          "nota": "Lembrete para Sardoura; ajustar à fenologia, ao ciclo da cultura, ao tempo e aos avisos atuais de Entre Douro e Minho. Não há validação mensal local."
+        },
+        "nota": "Verificação da finalidade limitada à existência de usos; nenhum produto comercial, dose, intervalo ou programa de aplicações foi validado. Acrescenta março porque o abrolhamento pode começar nesse mês, como documentado pelo aviso regional de 12/03/2021. Não significa tratar antes de a nogueira entrar na fase sensível."
+      },
+      "revisao_depois": {
+        "estado": "parcial",
+        "data_revisao": "2026-12-23",
+        "alcance": {
+          "verificado": [
+            "texto",
+            "tecnica"
+          ],
+          "por_rever": [
+            "meses",
+            "produto"
+          ]
+        },
+        "fontes": [
+          {
+            "titulo": "DRAPN, EDM, Circular 03/2021, 12 de março",
+            "url": "https://www.drapnorte.gov.pt/drapn/conteudos/edm/Circular_03_2021.pdf",
+            "seccao": "Nogueira: abrolhamento; Ornamentais: lagartas de Cydalima já ativas em março; apenas biologia, não a antiga lista de produtos",
+            "consultado": "2026-11-20",
+            "sustenta": [
+              "texto",
+              "tecnica"
+            ]
+          },
+          {
+            "titulo": "CCDR-Norte, EDM, Circular 06/2026, 5 de maio",
+            "url": "https://agricultura.ccdr-n.pt/divulgacao/component-phocadownload-categories/73-avisos-agricolas/157-entre-douro-e-minho/161-2026?download=883:circ-06-maio-2026-eaedm",
+            "seccao": "p. 2: bacteriose da nogueira; precaução com cobre na floração feminina",
+            "consultado": "2026-11-20",
+            "sustenta": [
+              "texto",
+              "tecnica"
+            ]
+          },
+          {
+            "titulo": "DGAV, SIFITO — consulta de finalidades em 20/11/2026",
+            "url": "https://sifito.dgav.pt/divulgacao/usos",
+            "ficheiro": "revisao/fontes/SIFITO-primavera-A-2026-11-20.json",
+            "seccao": "Matriz de verificação: Nogueira #0; testemunhos de existência, não seleção de produto",
+            "consultado": "2026-11-20",
+            "sustenta": [
+              "texto"
+            ]
+          },
+          {
+            "titulo": "DGAV — Manual de Rotulagem de Produtos Fitofarmacêuticos (rev. 2, julho de 2019)",
+            "url": "https://www.dgav.pt/wp-content/uploads/2021/05/REQ-ROTULAGEM_DGAV_rev-2-julho-2019.pdf",
+            "seccao": "p. 14, intervalos de segurança e reentrada: acesso de pessoas ou animais à cultura tratada",
+            "consultado": "2026-12-23",
+            "sustenta": [
+              "texto"
+            ]
+          },
+          {
+            "titulo": "FiBL — Sheep in vineyards: toxicity risk evaluation of vineyard copper treatment on sheep",
+            "url": "https://www.fibl.org/en/themes/projectdatabase/projectitem/project/1323",
+            "seccao": "Abstract: tratamentos cúpricos, deposição na pastagem e possível ingestão por ovelhas",
+            "consultado": "2026-12-23",
+            "sustenta": [
+              "texto"
+            ]
+          },
+          {
+            "titulo": "Merck Veterinary Manual — Copper Toxicosis in Animals",
+            "url": "https://www.merckvetmanual.com/toxicology/copper-toxicosis/copper-toxicosis-in-animals",
+            "seccao": "Clinical Findings of Copper Toxicosis; Treatment and Control: acumulação no fígado e vulnerabilidade das ovelhas",
+            "consultado": "2026-12-23",
+            "sustenta": [
+              "texto"
+            ]
+          }
+        ],
+        "adaptacao_local": {
+          "estado": "provisoria",
+          "nota": "Lembrete para Sardoura; ajustar à fenologia, ao ciclo da cultura, ao tempo e aos avisos atuais de Entre Douro e Minho. Não há validação mensal local."
+        },
+        "nota": "Verificação da finalidade limitada à existência de usos; nenhum produto comercial, dose, intervalo ou programa de aplicações foi validado. Acrescenta março porque o abrolhamento pode começar nesse mês, como documentado pelo aviso regional de 12/03/2021. Não significa tratar antes de a nogueira entrar na fase sensível."
+      },
+      "fontes_novas": [
+        {
+          "titulo": "DGAV — Manual de Rotulagem de Produtos Fitofarmacêuticos (rev. 2, julho de 2019)",
+          "url": "https://www.dgav.pt/wp-content/uploads/2021/05/REQ-ROTULAGEM_DGAV_rev-2-julho-2019.pdf",
+          "seccao": "p. 14, intervalos de segurança e reentrada: acesso de pessoas ou animais à cultura tratada",
+          "consultado": "2026-12-23",
+          "sustenta": [
+            "texto"
+          ]
+        },
+        {
+          "titulo": "FiBL — Sheep in vineyards: toxicity risk evaluation of vineyard copper treatment on sheep",
+          "url": "https://www.fibl.org/en/themes/projectdatabase/projectitem/project/1323",
+          "seccao": "Abstract: tratamentos cúpricos, deposição na pastagem e possível ingestão por ovelhas",
+          "consultado": "2026-12-23",
+          "sustenta": [
+            "texto"
+          ]
+        },
+        {
+          "titulo": "Merck Veterinary Manual — Copper Toxicosis in Animals",
+          "url": "https://www.merckvetmanual.com/toxicology/copper-toxicosis/copper-toxicosis-in-animals",
+          "seccao": "Clinical Findings of Copper Toxicosis; Treatment and Control: acumulação no fígado e vulnerabilidade das ovelhas",
+          "consultado": "2026-12-23",
+          "sustenta": [
+            "texto"
+          ]
+        }
+      ]
+    },
+    {
+      "grupo": "Nogueira",
+      "indice": 1,
+      "antes": "Bacteriose e antracnose: confirme qual a doença; a autorização para uma não serve para a outra. Vigie chuva e folhas novas, siga o aviso agrícola e, se ponderar cobre contra bacteriose, espere pelo fim da floração feminina. Se for preciso tratar, use só um produto autorizado no SIFITO para esta cultura e este problema, e permitido ao seu tipo de utilizador. Cumpra o rótulo, incluindo a época e o intervalo de segurança.",
+      "depois": "Bacteriose e antracnose: confirme qual a doença; a autorização para uma não serve para a outra. Vigie chuva e folhas novas, siga o aviso agrícola e, se ponderar cobre contra bacteriose, espere pelo fim da floração feminina. Se usar cobre, não deixe ovelhas pastar na área tratada até cumprir as condições do rótulo. Se for preciso tratar, use só um produto autorizado no SIFITO para esta cultura e este problema, e permitido ao seu tipo de utilizador. Cumpra o rótulo, incluindo a época, o intervalo de segurança e, quando aplicável, o prazo para os animais entrarem na área tratada.",
+      "revisao_antes": {
+        "estado": "parcial",
+        "data_revisao": "2026-11-20",
+        "alcance": {
+          "verificado": [
+            "texto",
+            "tecnica"
+          ],
+          "por_rever": [
+            "meses",
+            "produto"
+          ]
+        },
+        "fontes": [
+          {
+            "titulo": "CCDR-Norte, EDM, Circular 06/2026, 5 de maio",
+            "url": "https://agricultura.ccdr-n.pt/divulgacao/component-phocadownload-categories/73-avisos-agricolas/157-entre-douro-e-minho/161-2026?download=883:circ-06-maio-2026-eaedm",
+            "seccao": "p. 2: bacteriose da nogueira; precaução com cobre na floração feminina",
+            "consultado": "2026-11-20",
+            "sustenta": [
+              "texto",
+              "tecnica"
+            ]
+          },
+          {
+            "titulo": "CNCFS / António Ramos, Nogueira: Estado da Produção, maio de 2017",
+            "url": "https://cncfs.pt/sites/default/files/documentos/2024-04/nogueiraproducao.pdf",
+            "seccao": "8.4, pp. impressas 53–55 (PDF 60–62): bichado e antracnose; apenas biologia e técnica de observação, não receitas químicas antigas",
+            "consultado": "2026-11-20",
+            "sustenta": [
+              "texto",
+              "tecnica"
+            ]
+          },
+          {
+            "titulo": "DGAV, SIFITO — consulta de finalidades em 20/11/2026",
+            "url": "https://sifito.dgav.pt/divulgacao/usos",
+            "ficheiro": "revisao/fontes/SIFITO-primavera-A-2026-11-20.json",
+            "seccao": "Matriz de verificação: Nogueira #1; testemunhos de existência, não seleção de produto",
+            "consultado": "2026-11-20",
+            "sustenta": [
+              "texto"
+            ]
+          }
+        ],
+        "adaptacao_local": {
+          "estado": "provisoria",
+          "nota": "Lembrete para Sardoura; ajustar à fenologia, ao ciclo da cultura, ao tempo e aos avisos atuais de Entre Douro e Minho. Não há validação mensal local."
+        },
+        "nota": "Verificação da finalidade limitada à existência de usos; nenhum produto comercial, dose, intervalo ou programa de aplicações foi validado. Acrescenta junho para acompanhar tecidos novos e períodos húmidos após a floração; a persistência do risco e os limites locais continuam por rever."
+      },
+      "revisao_depois": {
+        "estado": "parcial",
+        "data_revisao": "2026-12-23",
+        "alcance": {
+          "verificado": [
+            "texto",
+            "tecnica"
+          ],
+          "por_rever": [
+            "meses",
+            "produto"
+          ]
+        },
+        "fontes": [
+          {
+            "titulo": "CCDR-Norte, EDM, Circular 06/2026, 5 de maio",
+            "url": "https://agricultura.ccdr-n.pt/divulgacao/component-phocadownload-categories/73-avisos-agricolas/157-entre-douro-e-minho/161-2026?download=883:circ-06-maio-2026-eaedm",
+            "seccao": "p. 2: bacteriose da nogueira; precaução com cobre na floração feminina",
+            "consultado": "2026-11-20",
+            "sustenta": [
+              "texto",
+              "tecnica"
+            ]
+          },
+          {
+            "titulo": "CNCFS / António Ramos, Nogueira: Estado da Produção, maio de 2017",
+            "url": "https://cncfs.pt/sites/default/files/documentos/2024-04/nogueiraproducao.pdf",
+            "seccao": "8.4, pp. impressas 53–55 (PDF 60–62): bichado e antracnose; apenas biologia e técnica de observação, não receitas químicas antigas",
+            "consultado": "2026-11-20",
+            "sustenta": [
+              "texto",
+              "tecnica"
+            ]
+          },
+          {
+            "titulo": "DGAV, SIFITO — consulta de finalidades em 20/11/2026",
+            "url": "https://sifito.dgav.pt/divulgacao/usos",
+            "ficheiro": "revisao/fontes/SIFITO-primavera-A-2026-11-20.json",
+            "seccao": "Matriz de verificação: Nogueira #1; testemunhos de existência, não seleção de produto",
+            "consultado": "2026-11-20",
+            "sustenta": [
+              "texto"
+            ]
+          },
+          {
+            "titulo": "DGAV — Manual de Rotulagem de Produtos Fitofarmacêuticos (rev. 2, julho de 2019)",
+            "url": "https://www.dgav.pt/wp-content/uploads/2021/05/REQ-ROTULAGEM_DGAV_rev-2-julho-2019.pdf",
+            "seccao": "p. 14, intervalos de segurança e reentrada: acesso de pessoas ou animais à cultura tratada",
+            "consultado": "2026-12-23",
+            "sustenta": [
+              "texto"
+            ]
+          },
+          {
+            "titulo": "FiBL — Sheep in vineyards: toxicity risk evaluation of vineyard copper treatment on sheep",
+            "url": "https://www.fibl.org/en/themes/projectdatabase/projectitem/project/1323",
+            "seccao": "Abstract: tratamentos cúpricos, deposição na pastagem e possível ingestão por ovelhas",
+            "consultado": "2026-12-23",
+            "sustenta": [
+              "texto"
+            ]
+          },
+          {
+            "titulo": "Merck Veterinary Manual — Copper Toxicosis in Animals",
+            "url": "https://www.merckvetmanual.com/toxicology/copper-toxicosis/copper-toxicosis-in-animals",
+            "seccao": "Clinical Findings of Copper Toxicosis; Treatment and Control: acumulação no fígado e vulnerabilidade das ovelhas",
+            "consultado": "2026-12-23",
+            "sustenta": [
+              "texto"
+            ]
+          }
+        ],
+        "adaptacao_local": {
+          "estado": "provisoria",
+          "nota": "Lembrete para Sardoura; ajustar à fenologia, ao ciclo da cultura, ao tempo e aos avisos atuais de Entre Douro e Minho. Não há validação mensal local."
+        },
+        "nota": "Verificação da finalidade limitada à existência de usos; nenhum produto comercial, dose, intervalo ou programa de aplicações foi validado. Acrescenta junho para acompanhar tecidos novos e períodos húmidos após a floração; a persistência do risco e os limites locais continuam por rever."
+      },
+      "fontes_novas": [
+        {
+          "titulo": "DGAV — Manual de Rotulagem de Produtos Fitofarmacêuticos (rev. 2, julho de 2019)",
+          "url": "https://www.dgav.pt/wp-content/uploads/2021/05/REQ-ROTULAGEM_DGAV_rev-2-julho-2019.pdf",
+          "seccao": "p. 14, intervalos de segurança e reentrada: acesso de pessoas ou animais à cultura tratada",
+          "consultado": "2026-12-23",
+          "sustenta": [
+            "texto"
+          ]
+        },
+        {
+          "titulo": "FiBL — Sheep in vineyards: toxicity risk evaluation of vineyard copper treatment on sheep",
+          "url": "https://www.fibl.org/en/themes/projectdatabase/projectitem/project/1323",
+          "seccao": "Abstract: tratamentos cúpricos, deposição na pastagem e possível ingestão por ovelhas",
+          "consultado": "2026-12-23",
+          "sustenta": [
+            "texto"
+          ]
+        },
+        {
+          "titulo": "Merck Veterinary Manual — Copper Toxicosis in Animals",
+          "url": "https://www.merckvetmanual.com/toxicology/copper-toxicosis/copper-toxicosis-in-animals",
+          "seccao": "Clinical Findings of Copper Toxicosis; Treatment and Control: acumulação no fígado e vulnerabilidade das ovelhas",
+          "consultado": "2026-12-23",
+          "sustenta": [
+            "texto"
+          ]
+        }
+      ]
+    },
+    {
+      "grupo": "Kiwi",
+      "indice": 1,
+      "antes": "PSA: vigie os cortes da poda de inverno. Se houver risco, avalie prevenção após podar segundo o aviso agrícola. Tratar não cura ramos infetados: limpe as ferramentas e retire material doente. Se for preciso tratar, use só um produto autorizado no SIFITO para esta cultura e este problema, e permitido ao seu tipo de utilizador. Cumpra o rótulo, incluindo a época e o intervalo de segurança.",
+      "depois": "PSA: vigie os cortes da poda de inverno. Se houver risco, avalie prevenção após podar segundo o aviso agrícola. Tratar não cura ramos infetados: limpe as ferramentas e retire material doente. Se for preciso tratar, use só um produto autorizado no SIFITO para esta cultura e este problema, e permitido ao seu tipo de utilizador. Cumpra o rótulo, incluindo a época, o intervalo de segurança e, quando aplicável, o prazo para os animais entrarem na área tratada.",
+      "revisao_antes": {
+        "estado": "parcial",
+        "data_revisao": "2026-11-20",
+        "alcance": {
+          "verificado": [
+            "texto",
+            "tecnica"
+          ],
+          "por_rever": [
+            "meses",
+            "produto"
+          ]
+        },
+        "fontes": [
+          {
+            "titulo": "CCDR-Norte — Avisos de Entre Douro e Minho, circular 01/2026 (23 de janeiro)",
+            "url": "https://agricultura.ccdr-n.pt/divulgacao/component-phocadownload-categories/73-avisos-agricolas/157-entre-douro-e-minho/161-2026?download=861:circ-01-2026-compressed",
+            "seccao": "p. 2 e quadro 7: PSA e proteção após a poda de inverno",
+            "consultado": "2026-11-20",
+            "sustenta": [
+              "texto",
+              "tecnica"
+            ]
+          },
+          {
+            "titulo": "DGAV — SIFITO: Manual de Consulta, atualizado em maio de 2026",
+            "url": "https://www.dgav.pt/wp-content/uploads/2026/06/SIFITO-Manual-de-Consulta_rev_20260529_M.pdf",
+            "seccao": "§ 2.2, pp. 15–22: finalidade e condições de utilização",
+            "consultado": "2026-11-20",
+            "sustenta": [
+              "texto"
+            ]
+          }
+        ],
+        "adaptacao_local": {
+          "estado": "provisoria",
+          "nota": "Janela indicativa; falta observar a fenologia e o risco na parcela de Sardoura."
+        },
+        "nota": "Confirmados o fundamento e o momento biológico; os meses não constituem uma ordem de aplicação. Nenhum produto comercial ou rótulo foi validado para a parcela."
+      },
+      "revisao_depois": {
+        "estado": "parcial",
+        "data_revisao": "2026-12-23",
+        "alcance": {
+          "verificado": [
+            "texto",
+            "tecnica"
+          ],
+          "por_rever": [
+            "meses",
+            "produto"
+          ]
+        },
+        "fontes": [
+          {
+            "titulo": "CCDR-Norte — Avisos de Entre Douro e Minho, circular 01/2026 (23 de janeiro)",
+            "url": "https://agricultura.ccdr-n.pt/divulgacao/component-phocadownload-categories/73-avisos-agricolas/157-entre-douro-e-minho/161-2026?download=861:circ-01-2026-compressed",
+            "seccao": "p. 2 e quadro 7: PSA e proteção após a poda de inverno",
+            "consultado": "2026-11-20",
+            "sustenta": [
+              "texto",
+              "tecnica"
+            ]
+          },
+          {
+            "titulo": "DGAV — SIFITO: Manual de Consulta, atualizado em maio de 2026",
+            "url": "https://www.dgav.pt/wp-content/uploads/2026/06/SIFITO-Manual-de-Consulta_rev_20260529_M.pdf",
+            "seccao": "§ 2.2, pp. 15–22: finalidade e condições de utilização",
+            "consultado": "2026-11-20",
+            "sustenta": [
+              "texto"
+            ]
+          },
+          {
+            "titulo": "DGAV — Manual de Rotulagem de Produtos Fitofarmacêuticos (rev. 2, julho de 2019)",
+            "url": "https://www.dgav.pt/wp-content/uploads/2021/05/REQ-ROTULAGEM_DGAV_rev-2-julho-2019.pdf",
+            "seccao": "p. 14, intervalos de segurança e reentrada: acesso de pessoas ou animais à cultura tratada",
+            "consultado": "2026-12-23",
+            "sustenta": [
+              "texto"
+            ]
+          }
+        ],
+        "adaptacao_local": {
+          "estado": "provisoria",
+          "nota": "Janela indicativa; falta observar a fenologia e o risco na parcela de Sardoura."
+        },
+        "nota": "Confirmados o fundamento e o momento biológico; os meses não constituem uma ordem de aplicação. Nenhum produto comercial ou rótulo foi validado para a parcela."
+      },
+      "fontes_novas": [
+        {
+          "titulo": "DGAV — Manual de Rotulagem de Produtos Fitofarmacêuticos (rev. 2, julho de 2019)",
+          "url": "https://www.dgav.pt/wp-content/uploads/2021/05/REQ-ROTULAGEM_DGAV_rev-2-julho-2019.pdf",
+          "seccao": "p. 14, intervalos de segurança e reentrada: acesso de pessoas ou animais à cultura tratada",
+          "consultado": "2026-12-23",
+          "sustenta": [
+            "texto"
+          ]
+        }
+      ]
+    },
+    {
+      "grupo": "Kiwi",
+      "indice": 2,
+      "antes": "PSA: após a colheita e com a queda das folhas, vigie pequenas feridas que facilitam a infeção. Avalie prevenção segundo o aviso agrícola. Esta fase é diferente da proteção dos cortes da poda. Se for preciso tratar, use só um produto autorizado no SIFITO para esta cultura e este problema, e permitido ao seu tipo de utilizador. Cumpra o rótulo, incluindo a época e o intervalo de segurança.",
+      "depois": "PSA: após a colheita e com a queda das folhas, vigie pequenas feridas que facilitam a infeção. Avalie prevenção segundo o aviso agrícola. Esta fase é diferente da proteção dos cortes da poda. Se for preciso tratar, use só um produto autorizado no SIFITO para esta cultura e este problema, e permitido ao seu tipo de utilizador. Cumpra o rótulo, incluindo a época, o intervalo de segurança e, quando aplicável, o prazo para os animais entrarem na área tratada.",
+      "revisao_antes": {
+        "estado": "parcial",
+        "data_revisao": "2026-11-20",
+        "alcance": {
+          "verificado": [
+            "texto",
+            "tecnica"
+          ],
+          "por_rever": [
+            "meses",
+            "produto"
+          ]
+        },
+        "fontes": [
+          {
+            "titulo": "CCDR-Norte — Avisos de Entre Douro e Minho, circular 13/2026 (23 de setembro)",
+            "url": "https://agrodigital.ccdr-n.pt/sia/Portals/0/Avisos/Circulares/EntreDouro/CIRC_13_EAEDM_2026_compressed.pdf",
+            "seccao": "p. 2: depois da colheita, início e fim da queda das folhas",
+            "consultado": "2026-11-20",
+            "sustenta": [
+              "texto",
+              "tecnica"
+            ]
+          },
+          {
+            "titulo": "DGAV — SIFITO: Manual de Consulta, atualizado em maio de 2026",
+            "url": "https://www.dgav.pt/wp-content/uploads/2026/06/SIFITO-Manual-de-Consulta_rev_20260529_M.pdf",
+            "seccao": "§ 2.2, pp. 15–22: finalidade e condições de utilização",
+            "consultado": "2026-11-20",
+            "sustenta": [
+              "texto"
+            ]
+          }
+        ],
+        "adaptacao_local": {
+          "estado": "provisoria",
+          "nota": "Janela indicativa; falta observar a fenologia e o risco na parcela de Sardoura."
+        },
+        "nota": "Confirmados o fundamento e o momento biológico; os meses não constituem uma ordem de aplicação. Nenhum produto comercial ou rótulo foi validado para a parcela."
+      },
+      "revisao_depois": {
+        "estado": "parcial",
+        "data_revisao": "2026-12-23",
+        "alcance": {
+          "verificado": [
+            "texto",
+            "tecnica"
+          ],
+          "por_rever": [
+            "meses",
+            "produto"
+          ]
+        },
+        "fontes": [
+          {
+            "titulo": "CCDR-Norte — Avisos de Entre Douro e Minho, circular 13/2026 (23 de setembro)",
+            "url": "https://agrodigital.ccdr-n.pt/sia/Portals/0/Avisos/Circulares/EntreDouro/CIRC_13_EAEDM_2026_compressed.pdf",
+            "seccao": "p. 2: depois da colheita, início e fim da queda das folhas",
+            "consultado": "2026-11-20",
+            "sustenta": [
+              "texto",
+              "tecnica"
+            ]
+          },
+          {
+            "titulo": "DGAV — SIFITO: Manual de Consulta, atualizado em maio de 2026",
+            "url": "https://www.dgav.pt/wp-content/uploads/2026/06/SIFITO-Manual-de-Consulta_rev_20260529_M.pdf",
+            "seccao": "§ 2.2, pp. 15–22: finalidade e condições de utilização",
+            "consultado": "2026-11-20",
+            "sustenta": [
+              "texto"
+            ]
+          },
+          {
+            "titulo": "DGAV — Manual de Rotulagem de Produtos Fitofarmacêuticos (rev. 2, julho de 2019)",
+            "url": "https://www.dgav.pt/wp-content/uploads/2021/05/REQ-ROTULAGEM_DGAV_rev-2-julho-2019.pdf",
+            "seccao": "p. 14, intervalos de segurança e reentrada: acesso de pessoas ou animais à cultura tratada",
+            "consultado": "2026-12-23",
+            "sustenta": [
+              "texto"
+            ]
+          }
+        ],
+        "adaptacao_local": {
+          "estado": "provisoria",
+          "nota": "Janela indicativa; falta observar a fenologia e o risco na parcela de Sardoura."
+        },
+        "nota": "Confirmados o fundamento e o momento biológico; os meses não constituem uma ordem de aplicação. Nenhum produto comercial ou rótulo foi validado para a parcela."
+      },
+      "fontes_novas": [
+        {
+          "titulo": "DGAV — Manual de Rotulagem de Produtos Fitofarmacêuticos (rev. 2, julho de 2019)",
+          "url": "https://www.dgav.pt/wp-content/uploads/2021/05/REQ-ROTULAGEM_DGAV_rev-2-julho-2019.pdf",
+          "seccao": "p. 14, intervalos de segurança e reentrada: acesso de pessoas ou animais à cultura tratada",
+          "consultado": "2026-12-23",
+          "sustenta": [
+            "texto"
+          ]
+        }
+      ]
+    },
+    {
+      "grupo": "Tomate",
+      "indice": 0,
+      "antes": "Míldio: vigie após chuva, nevoeiro, orvalho ou rega que molhe as folhas. Regue ao solo, siga a previsão e o aviso agrícola. Se necessário, previna antes de a doença destruir folhas e frutos. Se for preciso tratar, use só um produto autorizado no SIFITO para esta cultura e este problema, e permitido ao seu tipo de utilizador. Cumpra o rótulo, incluindo a época e o intervalo de segurança.",
+      "depois": "Míldio: vigie após chuva, nevoeiro, orvalho ou rega que molhe as folhas. Regue ao solo, siga a previsão e o aviso agrícola. Se necessário, previna antes de a doença destruir folhas e frutos. Se for preciso tratar, use só um produto autorizado no SIFITO para esta cultura e este problema, e permitido ao seu tipo de utilizador. Cumpra o rótulo, incluindo a época, o intervalo de segurança e, quando aplicável, o prazo para os animais entrarem na área tratada.",
+      "revisao_antes": {
+        "estado": "parcial",
+        "data_revisao": "2026-11-20",
+        "alcance": {
+          "verificado": [
+            "texto",
+            "tecnica"
+          ],
+          "por_rever": [
+            "meses",
+            "produto"
+          ]
+        },
+        "fontes": [
+          {
+            "titulo": "DRAPN, EDM, Circular 09/2021",
+            "url": "https://www.drapnorte.gov.pt/drapn/conteudos/edm/Circular_09_2021.pdf",
+            "seccao": "pp. 6–7: míldio da batateira e do tomateiro; humidade persistente e prevenção; não as listas antigas de produtos",
+            "consultado": "2026-11-20",
+            "sustenta": [
+              "texto",
+              "tecnica"
+            ]
+          },
+          {
+            "titulo": "DGAV, SIFITO — consulta de finalidades em 20/11/2026",
+            "url": "https://sifito.dgav.pt/divulgacao/usos",
+            "ficheiro": "revisao/fontes/SIFITO-primavera-A-2026-11-20.json",
+            "seccao": "Matriz de verificação: Tomate #0; testemunhos de existência, não seleção de produto",
+            "consultado": "2026-11-20",
+            "sustenta": [
+              "texto"
+            ]
+          }
+        ],
+        "adaptacao_local": {
+          "estado": "provisoria",
+          "nota": "Lembrete para Sardoura; ajustar à fenologia, ao ciclo da cultura, ao tempo e aos avisos atuais de Entre Douro e Minho. Não há validação mensal local."
+        },
+        "nota": "Verificação da finalidade limitada à existência de usos; nenhum produto comercial, dose, intervalo ou programa de aplicações foi validado. Meses herdados mantidos como lembrete; não constituem uma janela exclusiva de risco."
+      },
+      "revisao_depois": {
+        "estado": "parcial",
+        "data_revisao": "2026-12-23",
+        "alcance": {
+          "verificado": [
+            "texto",
+            "tecnica"
+          ],
+          "por_rever": [
+            "meses",
+            "produto"
+          ]
+        },
+        "fontes": [
+          {
+            "titulo": "DRAPN, EDM, Circular 09/2021",
+            "url": "https://www.drapnorte.gov.pt/drapn/conteudos/edm/Circular_09_2021.pdf",
+            "seccao": "pp. 6–7: míldio da batateira e do tomateiro; humidade persistente e prevenção; não as listas antigas de produtos",
+            "consultado": "2026-11-20",
+            "sustenta": [
+              "texto",
+              "tecnica"
+            ]
+          },
+          {
+            "titulo": "DGAV, SIFITO — consulta de finalidades em 20/11/2026",
+            "url": "https://sifito.dgav.pt/divulgacao/usos",
+            "ficheiro": "revisao/fontes/SIFITO-primavera-A-2026-11-20.json",
+            "seccao": "Matriz de verificação: Tomate #0; testemunhos de existência, não seleção de produto",
+            "consultado": "2026-11-20",
+            "sustenta": [
+              "texto"
+            ]
+          },
+          {
+            "titulo": "DGAV — Manual de Rotulagem de Produtos Fitofarmacêuticos (rev. 2, julho de 2019)",
+            "url": "https://www.dgav.pt/wp-content/uploads/2021/05/REQ-ROTULAGEM_DGAV_rev-2-julho-2019.pdf",
+            "seccao": "p. 14, intervalos de segurança e reentrada: acesso de pessoas ou animais à cultura tratada",
+            "consultado": "2026-12-23",
+            "sustenta": [
+              "texto"
+            ]
+          }
+        ],
+        "adaptacao_local": {
+          "estado": "provisoria",
+          "nota": "Lembrete para Sardoura; ajustar à fenologia, ao ciclo da cultura, ao tempo e aos avisos atuais de Entre Douro e Minho. Não há validação mensal local."
+        },
+        "nota": "Verificação da finalidade limitada à existência de usos; nenhum produto comercial, dose, intervalo ou programa de aplicações foi validado. Meses herdados mantidos como lembrete; não constituem uma janela exclusiva de risco."
+      },
+      "fontes_novas": [
+        {
+          "titulo": "DGAV — Manual de Rotulagem de Produtos Fitofarmacêuticos (rev. 2, julho de 2019)",
+          "url": "https://www.dgav.pt/wp-content/uploads/2021/05/REQ-ROTULAGEM_DGAV_rev-2-julho-2019.pdf",
+          "seccao": "p. 14, intervalos de segurança e reentrada: acesso de pessoas ou animais à cultura tratada",
+          "consultado": "2026-12-23",
+          "sustenta": [
+            "texto"
+          ]
+        }
+      ]
+    },
+    {
+      "grupo": "Batata",
+      "indice": 1,
+      "antes": "Míldio: vigie a rama após chuva, nevoeiro, orvalho ou rega por aspersão. Acompanhe a previsão e os avisos agrícolas. Se necessário, previna antes de surgirem ataques generalizados. Se for preciso tratar, use só um produto autorizado no SIFITO para esta cultura e este problema, e permitido ao seu tipo de utilizador. Cumpra o rótulo, incluindo a época e o intervalo de segurança.",
+      "depois": "Míldio: vigie a rama após chuva, nevoeiro, orvalho ou rega por aspersão. Acompanhe a previsão e os avisos agrícolas. Se necessário, previna antes de surgirem ataques generalizados. Se for preciso tratar, use só um produto autorizado no SIFITO para esta cultura e este problema, e permitido ao seu tipo de utilizador. Cumpra o rótulo, incluindo a época, o intervalo de segurança e, quando aplicável, o prazo para os animais entrarem na área tratada.",
+      "revisao_antes": {
+        "estado": "parcial",
+        "data_revisao": "2026-11-20",
+        "alcance": {
+          "verificado": [
+            "texto",
+            "tecnica"
+          ],
+          "por_rever": [
+            "meses",
+            "produto"
+          ]
+        },
+        "fontes": [
+          {
+            "titulo": "DRAPN, EDM, Circular 09/2021",
+            "url": "https://www.drapnorte.gov.pt/drapn/conteudos/edm/Circular_09_2021.pdf",
+            "seccao": "pp. 6–7: míldio da batateira e do tomateiro; humidade persistente e prevenção; não as listas antigas de produtos",
+            "consultado": "2026-11-20",
+            "sustenta": [
+              "texto",
+              "tecnica"
+            ]
+          },
+          {
+            "titulo": "DGAV, SIFITO — consulta de finalidades em 20/11/2026",
+            "url": "https://sifito.dgav.pt/divulgacao/usos",
+            "ficheiro": "revisao/fontes/SIFITO-primavera-A-2026-11-20.json",
+            "seccao": "Matriz de verificação: Batata #1; testemunhos de existência, não seleção de produto",
+            "consultado": "2026-11-20",
+            "sustenta": [
+              "texto"
+            ]
+          },
+          {
+            "titulo": "CCDR-Norte, EDM, Circular 03/2024, 20 de março",
+            "url": "https://agricultura.ccdr-n.pt/component/phocadownload/category/73-avisos-agricolas?download=751:circ-03-2024-edm-20-mar2024-ccdr",
+            "seccao": "pp. 6–7: princípios da proteção contra míldio da batateira desde a instalação, observação e prevenção; apenas técnica, não a lista de produtos de 2024",
+            "consultado": "2026-11-20",
+            "sustenta": [
+              "texto",
+              "tecnica"
+            ]
+          }
+        ],
+        "adaptacao_local": {
+          "estado": "provisoria",
+          "nota": "Lembrete para Sardoura; ajustar à fenologia, ao ciclo da cultura, ao tempo e aos avisos atuais de Entre Douro e Minho. Não há validação mensal local."
+        },
+        "nota": "Verificação da finalidade limitada à existência de usos; nenhum produto comercial, dose, intervalo ou programa de aplicações foi validado. Março–julho em vez de maio–junho: culturas com rama não ficam sem risco fora desses dois meses. Lembrete provisório segundo o ciclo; colheitas tardias podem exigir observação posterior, que os meses não excluem."
+      },
+      "revisao_depois": {
+        "estado": "parcial",
+        "data_revisao": "2026-12-23",
+        "alcance": {
+          "verificado": [
+            "texto",
+            "tecnica"
+          ],
+          "por_rever": [
+            "meses",
+            "produto"
+          ]
+        },
+        "fontes": [
+          {
+            "titulo": "DRAPN, EDM, Circular 09/2021",
+            "url": "https://www.drapnorte.gov.pt/drapn/conteudos/edm/Circular_09_2021.pdf",
+            "seccao": "pp. 6–7: míldio da batateira e do tomateiro; humidade persistente e prevenção; não as listas antigas de produtos",
+            "consultado": "2026-11-20",
+            "sustenta": [
+              "texto",
+              "tecnica"
+            ]
+          },
+          {
+            "titulo": "DGAV, SIFITO — consulta de finalidades em 20/11/2026",
+            "url": "https://sifito.dgav.pt/divulgacao/usos",
+            "ficheiro": "revisao/fontes/SIFITO-primavera-A-2026-11-20.json",
+            "seccao": "Matriz de verificação: Batata #1; testemunhos de existência, não seleção de produto",
+            "consultado": "2026-11-20",
+            "sustenta": [
+              "texto"
+            ]
+          },
+          {
+            "titulo": "CCDR-Norte, EDM, Circular 03/2024, 20 de março",
+            "url": "https://agricultura.ccdr-n.pt/component/phocadownload/category/73-avisos-agricolas?download=751:circ-03-2024-edm-20-mar2024-ccdr",
+            "seccao": "pp. 6–7: princípios da proteção contra míldio da batateira desde a instalação, observação e prevenção; apenas técnica, não a lista de produtos de 2024",
+            "consultado": "2026-11-20",
+            "sustenta": [
+              "texto",
+              "tecnica"
+            ]
+          },
+          {
+            "titulo": "DGAV — Manual de Rotulagem de Produtos Fitofarmacêuticos (rev. 2, julho de 2019)",
+            "url": "https://www.dgav.pt/wp-content/uploads/2021/05/REQ-ROTULAGEM_DGAV_rev-2-julho-2019.pdf",
+            "seccao": "p. 14, intervalos de segurança e reentrada: acesso de pessoas ou animais à cultura tratada",
+            "consultado": "2026-12-23",
+            "sustenta": [
+              "texto"
+            ]
+          }
+        ],
+        "adaptacao_local": {
+          "estado": "provisoria",
+          "nota": "Lembrete para Sardoura; ajustar à fenologia, ao ciclo da cultura, ao tempo e aos avisos atuais de Entre Douro e Minho. Não há validação mensal local."
+        },
+        "nota": "Verificação da finalidade limitada à existência de usos; nenhum produto comercial, dose, intervalo ou programa de aplicações foi validado. Março–julho em vez de maio–junho: culturas com rama não ficam sem risco fora desses dois meses. Lembrete provisório segundo o ciclo; colheitas tardias podem exigir observação posterior, que os meses não excluem."
+      },
+      "fontes_novas": [
+        {
+          "titulo": "DGAV — Manual de Rotulagem de Produtos Fitofarmacêuticos (rev. 2, julho de 2019)",
+          "url": "https://www.dgav.pt/wp-content/uploads/2021/05/REQ-ROTULAGEM_DGAV_rev-2-julho-2019.pdf",
+          "seccao": "p. 14, intervalos de segurança e reentrada: acesso de pessoas ou animais à cultura tratada",
+          "consultado": "2026-12-23",
+          "sustenta": [
+            "texto"
+          ]
+        }
+      ]
+    },
+    {
+      "grupo": "Abóbora e curgete",
+      "indice": 0,
+      "antes": "Oídio: procure manchas brancas pulverulentas nas duas faces das folhas. Identifique a curgete ou o tipo exato de abóbora. A autorização não se estende automaticamente a todas as abóboras. Se for preciso tratar, use só um produto autorizado no SIFITO para esta cultura e este problema, e permitido ao seu tipo de utilizador. Cumpra o rótulo, incluindo a época e o intervalo de segurança.",
+      "depois": "Oídio: procure manchas brancas pulverulentas nas duas faces das folhas. Identifique a curgete ou o tipo exato de abóbora. A autorização não se estende automaticamente a todas as abóboras. Se for preciso tratar, use só um produto autorizado no SIFITO para esta cultura e este problema, e permitido ao seu tipo de utilizador. Cumpra o rótulo, incluindo a época, o intervalo de segurança e, quando aplicável, o prazo para os animais entrarem na área tratada.",
+      "revisao_antes": {
+        "estado": "parcial",
+        "data_revisao": "2026-12-16",
+        "alcance": {
+          "verificado": [
+            "texto"
+          ],
+          "por_rever": [
+            "meses",
+            "produto"
+          ]
+        },
+        "fontes": [
+          {
+            "titulo": "UMN",
+            "url": "https://extension.umn.edu/agriculture/specialty-crops/vegetable-farming/disease-management/powdery-mildew-of-cucurbits",
+            "seccao": "Powdery mildew of cucurbits",
+            "consultado": "2026-12-16",
+            "sustenta": [
+              "texto"
+            ]
+          },
+          {
+            "titulo": "DGAV, SIFITO",
+            "url": "https://sifito.dgav.pt/divulgacao/usos",
+            "seccao": "Abóbora (abóbora-almiscarada, abóbora-manteiga) / Oídio (aut. 2242, filtro Abóbora:Oídio, 404 registos)",
+            "consultado": "2026-12-16",
+            "sustenta": [
+              "texto"
+            ]
+          },
+          {
+            "titulo": "DGAV, SIFITO",
+            "url": "https://sifito.dgav.pt/divulgacao/usos",
+            "seccao": "Aboborinha (=\"courgette\") / Oídio (aut. 1013, filtro Courgette:Oídio, 149 registos)",
+            "consultado": "2026-12-16",
+            "sustenta": [
+              "texto"
+            ]
+          }
+        ],
+        "adaptacao_local": {
+          "estado": "provisoria",
+          "nota": "Meses indicativos, sem validação na parcela em Sardoura."
+        }
+      },
+      "revisao_depois": {
+        "estado": "parcial",
+        "data_revisao": "2026-12-23",
+        "alcance": {
+          "verificado": [
+            "texto"
+          ],
+          "por_rever": [
+            "meses",
+            "produto"
+          ]
+        },
+        "fontes": [
+          {
+            "titulo": "UMN",
+            "url": "https://extension.umn.edu/agriculture/specialty-crops/vegetable-farming/disease-management/powdery-mildew-of-cucurbits",
+            "seccao": "Powdery mildew of cucurbits",
+            "consultado": "2026-12-16",
+            "sustenta": [
+              "texto"
+            ]
+          },
+          {
+            "titulo": "DGAV, SIFITO",
+            "url": "https://sifito.dgav.pt/divulgacao/usos",
+            "seccao": "Abóbora (abóbora-almiscarada, abóbora-manteiga) / Oídio (aut. 2242, filtro Abóbora:Oídio, 404 registos)",
+            "consultado": "2026-12-16",
+            "sustenta": [
+              "texto"
+            ]
+          },
+          {
+            "titulo": "DGAV, SIFITO",
+            "url": "https://sifito.dgav.pt/divulgacao/usos",
+            "seccao": "Aboborinha (=\"courgette\") / Oídio (aut. 1013, filtro Courgette:Oídio, 149 registos)",
+            "consultado": "2026-12-16",
+            "sustenta": [
+              "texto"
+            ]
+          },
+          {
+            "titulo": "DGAV — Manual de Rotulagem de Produtos Fitofarmacêuticos (rev. 2, julho de 2019)",
+            "url": "https://www.dgav.pt/wp-content/uploads/2021/05/REQ-ROTULAGEM_DGAV_rev-2-julho-2019.pdf",
+            "seccao": "p. 14, intervalos de segurança e reentrada: acesso de pessoas ou animais à cultura tratada",
+            "consultado": "2026-12-23",
+            "sustenta": [
+              "texto"
+            ]
+          }
+        ],
+        "adaptacao_local": {
+          "estado": "provisoria",
+          "nota": "Meses indicativos, sem validação na parcela em Sardoura."
+        }
+      },
+      "fontes_novas": [
+        {
+          "titulo": "DGAV — Manual de Rotulagem de Produtos Fitofarmacêuticos (rev. 2, julho de 2019)",
+          "url": "https://www.dgav.pt/wp-content/uploads/2021/05/REQ-ROTULAGEM_DGAV_rev-2-julho-2019.pdf",
+          "seccao": "p. 14, intervalos de segurança e reentrada: acesso de pessoas ou animais à cultura tratada",
+          "consultado": "2026-12-23",
+          "sustenta": [
+            "texto"
+          ]
+        }
+      ]
+    },
+    {
+      "grupo": "Melancia, melão e pepino",
+      "indice": 0,
+      "antes": "Oídio: examine as duas faces das folhas à procura de manchas brancas pulverulentas. Verifique a cultura exata, pois melancia, meloeiro e pepino podem ter usos diferentes. Se for preciso tratar, use só um produto autorizado no SIFITO para esta cultura e este problema, e permitido ao seu tipo de utilizador. Cumpra o rótulo, incluindo a época e o intervalo de segurança.",
+      "depois": "Oídio: examine as duas faces das folhas à procura de manchas brancas pulverulentas. Verifique a cultura exata, pois melancia, meloeiro e pepino podem ter usos diferentes. Se for preciso tratar, use só um produto autorizado no SIFITO para esta cultura e este problema, e permitido ao seu tipo de utilizador. Cumpra o rótulo, incluindo a época, o intervalo de segurança e, quando aplicável, o prazo para os animais entrarem na área tratada.",
+      "revisao_antes": {
+        "estado": "parcial",
+        "data_revisao": "2026-12-16",
+        "alcance": {
+          "verificado": [
+            "texto"
+          ],
+          "por_rever": [
+            "meses",
+            "produto"
+          ]
+        },
+        "fontes": [
+          {
+            "titulo": "UMN",
+            "url": "https://extension.umn.edu/agriculture/specialty-crops/vegetable-farming/disease-management/powdery-mildew-of-cucurbits",
+            "seccao": "Powdery mildew of cucurbits",
+            "consultado": "2026-12-16",
+            "sustenta": [
+              "texto"
+            ]
+          },
+          {
+            "titulo": "DGAV, SIFITO",
+            "url": "https://sifito.dgav.pt/divulgacao/usos",
+            "seccao": "Melancia / Oídio (aut. 1676, filtro Melancia:Oídio, 123 registos)",
+            "consultado": "2026-12-16",
+            "sustenta": [
+              "texto"
+            ]
+          },
+          {
+            "titulo": "DGAV, SIFITO",
+            "url": "https://sifito.dgav.pt/divulgacao/usos",
+            "seccao": "Meloeiro / Oídio (aut. 0106, filtro Meloeiro:Oídio, 165 registos)",
+            "consultado": "2026-12-16",
+            "sustenta": [
+              "texto"
+            ]
+          },
+          {
+            "titulo": "DGAV, SIFITO",
+            "url": "https://sifito.dgav.pt/divulgacao/usos",
+            "seccao": "Pepino / Oídio (aut. 1013, filtro Pepino:Oídio, 188 registos)",
+            "consultado": "2026-12-16",
+            "sustenta": [
+              "texto"
+            ]
+          }
+        ],
+        "adaptacao_local": {
+          "estado": "provisoria",
+          "nota": "Meses indicativos, sem validação na parcela em Sardoura."
+        }
+      },
+      "revisao_depois": {
+        "estado": "parcial",
+        "data_revisao": "2026-12-23",
+        "alcance": {
+          "verificado": [
+            "texto"
+          ],
+          "por_rever": [
+            "meses",
+            "produto"
+          ]
+        },
+        "fontes": [
+          {
+            "titulo": "UMN",
+            "url": "https://extension.umn.edu/agriculture/specialty-crops/vegetable-farming/disease-management/powdery-mildew-of-cucurbits",
+            "seccao": "Powdery mildew of cucurbits",
+            "consultado": "2026-12-16",
+            "sustenta": [
+              "texto"
+            ]
+          },
+          {
+            "titulo": "DGAV, SIFITO",
+            "url": "https://sifito.dgav.pt/divulgacao/usos",
+            "seccao": "Melancia / Oídio (aut. 1676, filtro Melancia:Oídio, 123 registos)",
+            "consultado": "2026-12-16",
+            "sustenta": [
+              "texto"
+            ]
+          },
+          {
+            "titulo": "DGAV, SIFITO",
+            "url": "https://sifito.dgav.pt/divulgacao/usos",
+            "seccao": "Meloeiro / Oídio (aut. 0106, filtro Meloeiro:Oídio, 165 registos)",
+            "consultado": "2026-12-16",
+            "sustenta": [
+              "texto"
+            ]
+          },
+          {
+            "titulo": "DGAV, SIFITO",
+            "url": "https://sifito.dgav.pt/divulgacao/usos",
+            "seccao": "Pepino / Oídio (aut. 1013, filtro Pepino:Oídio, 188 registos)",
+            "consultado": "2026-12-16",
+            "sustenta": [
+              "texto"
+            ]
+          },
+          {
+            "titulo": "DGAV — Manual de Rotulagem de Produtos Fitofarmacêuticos (rev. 2, julho de 2019)",
+            "url": "https://www.dgav.pt/wp-content/uploads/2021/05/REQ-ROTULAGEM_DGAV_rev-2-julho-2019.pdf",
+            "seccao": "p. 14, intervalos de segurança e reentrada: acesso de pessoas ou animais à cultura tratada",
+            "consultado": "2026-12-23",
+            "sustenta": [
+              "texto"
+            ]
+          }
+        ],
+        "adaptacao_local": {
+          "estado": "provisoria",
+          "nota": "Meses indicativos, sem validação na parcela em Sardoura."
+        }
+      },
+      "fontes_novas": [
+        {
+          "titulo": "DGAV — Manual de Rotulagem de Produtos Fitofarmacêuticos (rev. 2, julho de 2019)",
+          "url": "https://www.dgav.pt/wp-content/uploads/2021/05/REQ-ROTULAGEM_DGAV_rev-2-julho-2019.pdf",
+          "seccao": "p. 14, intervalos de segurança e reentrada: acesso de pessoas ou animais à cultura tratada",
+          "consultado": "2026-12-23",
+          "sustenta": [
+            "texto"
+          ]
+        }
+      ]
+    },
+    {
+      "grupo": "Couves e brócolos",
+      "indice": 0,
+      "antes": "Lagartas: procure ovos e larvas sob as folhas. Retire pequenos focos à mão e proteja os insetos úteis. Só pondere tratar se o ataque justificar, quando as larvas estiverem na fase indicada no rótulo; o momento depende da praga e do seu desenvolvimento. Confirme a couve: autorização para couve-flor não abrange todas. Se for preciso tratar, use só um produto autorizado no SIFITO para esta cultura e este problema, e permitido ao seu tipo de utilizador. Cumpra o rótulo, incluindo a época e o intervalo de segurança.",
+      "depois": "Lagartas: procure ovos e larvas sob as folhas. Retire pequenos focos à mão e proteja os insetos úteis. Só pondere tratar se o ataque justificar, quando as larvas estiverem na fase indicada no rótulo; o momento depende da praga e do seu desenvolvimento. Confirme a couve: autorização para couve-flor não abrange todas. Se for preciso tratar, use só um produto autorizado no SIFITO para esta cultura e este problema, e permitido ao seu tipo de utilizador. Cumpra o rótulo, incluindo a época, o intervalo de segurança e, quando aplicável, o prazo para os animais entrarem na área tratada.",
+      "revisao_antes": {
+        "estado": "parcial",
+        "data_revisao": "2026-11-20",
+        "alcance": {
+          "verificado": [
+            "texto",
+            "tecnica"
+          ],
+          "por_rever": [
+            "meses",
+            "produto"
+          ]
+        },
+        "fontes": [
+          {
+            "titulo": "CCDR-Norte, EDM, Circular 13/2026, 23 de setembro",
+            "url": "https://agrodigital.ccdr-n.pt/sia/Portals/0/Avisos/Circulares/EntreDouro/CIRC_13_EAEDM_2026_compressed.pdf",
+            "seccao": "p. 7: lagarta verde da couve; observação e remoção manual de ovos/lagartas em hortas familiares",
+            "consultado": "2026-11-20",
+            "sustenta": [
+              "texto",
+              "tecnica"
+            ]
+          },
+          {
+            "titulo": "DGAV, SIFITO — consulta de finalidades em 20/11/2026",
+            "url": "https://sifito.dgav.pt/divulgacao/usos",
+            "ficheiro": "revisao/fontes/SIFITO-primavera-A-2026-11-20.json",
+            "seccao": "Matriz de verificação: Couves e brócolos #0; testemunhos de existência, não seleção de produto",
+            "consultado": "2026-11-20",
+            "sustenta": [
+              "texto"
+            ]
+          }
+        ],
+        "adaptacao_local": {
+          "estado": "provisoria",
+          "nota": "Lembrete para Sardoura; ajustar à fenologia, ao ciclo da cultura, ao tempo e aos avisos atuais de Entre Douro e Minho. Não há validação mensal local."
+        },
+        "nota": "Verificação da finalidade limitada à existência de usos; nenhum produto comercial, dose, intervalo ou programa de aplicações foi validado. Meses herdados mantidos como lembrete; não constituem uma janela exclusiva de risco."
+      },
+      "revisao_depois": {
+        "estado": "parcial",
+        "data_revisao": "2026-12-23",
+        "alcance": {
+          "verificado": [
+            "texto",
+            "tecnica"
+          ],
+          "por_rever": [
+            "meses",
+            "produto"
+          ]
+        },
+        "fontes": [
+          {
+            "titulo": "CCDR-Norte, EDM, Circular 13/2026, 23 de setembro",
+            "url": "https://agrodigital.ccdr-n.pt/sia/Portals/0/Avisos/Circulares/EntreDouro/CIRC_13_EAEDM_2026_compressed.pdf",
+            "seccao": "p. 7: lagarta verde da couve; observação e remoção manual de ovos/lagartas em hortas familiares",
+            "consultado": "2026-11-20",
+            "sustenta": [
+              "texto",
+              "tecnica"
+            ]
+          },
+          {
+            "titulo": "DGAV, SIFITO — consulta de finalidades em 20/11/2026",
+            "url": "https://sifito.dgav.pt/divulgacao/usos",
+            "ficheiro": "revisao/fontes/SIFITO-primavera-A-2026-11-20.json",
+            "seccao": "Matriz de verificação: Couves e brócolos #0; testemunhos de existência, não seleção de produto",
+            "consultado": "2026-11-20",
+            "sustenta": [
+              "texto"
+            ]
+          },
+          {
+            "titulo": "DGAV — Manual de Rotulagem de Produtos Fitofarmacêuticos (rev. 2, julho de 2019)",
+            "url": "https://www.dgav.pt/wp-content/uploads/2021/05/REQ-ROTULAGEM_DGAV_rev-2-julho-2019.pdf",
+            "seccao": "p. 14, intervalos de segurança e reentrada: acesso de pessoas ou animais à cultura tratada",
+            "consultado": "2026-12-23",
+            "sustenta": [
+              "texto"
+            ]
+          }
+        ],
+        "adaptacao_local": {
+          "estado": "provisoria",
+          "nota": "Lembrete para Sardoura; ajustar à fenologia, ao ciclo da cultura, ao tempo e aos avisos atuais de Entre Douro e Minho. Não há validação mensal local."
+        },
+        "nota": "Verificação da finalidade limitada à existência de usos; nenhum produto comercial, dose, intervalo ou programa de aplicações foi validado. Meses herdados mantidos como lembrete; não constituem uma janela exclusiva de risco."
+      },
+      "fontes_novas": [
+        {
+          "titulo": "DGAV — Manual de Rotulagem de Produtos Fitofarmacêuticos (rev. 2, julho de 2019)",
+          "url": "https://www.dgav.pt/wp-content/uploads/2021/05/REQ-ROTULAGEM_DGAV_rev-2-julho-2019.pdf",
+          "seccao": "p. 14, intervalos de segurança e reentrada: acesso de pessoas ou animais à cultura tratada",
+          "consultado": "2026-12-23",
+          "sustenta": [
+            "texto"
+          ]
+        }
+      ]
+    },
+    {
+      "grupo": "Alface, acelga e espinafre",
+      "indice": 0,
+      "antes": "Lesmas e caracóis: procure folhas roídas e rastos, sobretudo com humidade e após plantar. Retire-os à mão e reduza abrigos e restos. Só pondere tratar se o ataque persistir; confirme a autorização para cada cultura. Se for preciso tratar, use só um produto autorizado no SIFITO para esta cultura e este problema, e permitido ao seu tipo de utilizador. Cumpra o rótulo, incluindo a época e o intervalo de segurança.",
+      "depois": "Lesmas e caracóis: procure folhas roídas e rastos, sobretudo com humidade e após plantar. Retire-os à mão e reduza abrigos e restos. Só pondere tratar se o ataque persistir; confirme a autorização para cada cultura. Se for preciso tratar, use só um produto autorizado no SIFITO para esta cultura e este problema, e permitido ao seu tipo de utilizador. Cumpra o rótulo, incluindo a época, o intervalo de segurança e, quando aplicável, o prazo para os animais entrarem na área tratada.",
+      "revisao_antes": {
+        "estado": "parcial",
+        "data_revisao": "2026-11-20",
+        "alcance": {
+          "verificado": [
+            "texto",
+            "tecnica"
+          ],
+          "por_rever": [
+            "meses",
+            "produto"
+          ]
+        },
+        "fontes": [
+          {
+            "titulo": "CCDR-Norte — Avisos de Entre Douro e Minho, circular 13/2026 (23 de setembro)",
+            "url": "https://agrodigital.ccdr-n.pt/sia/Portals/0/Avisos/Circulares/EntreDouro/CIRC_13_EAEDM_2026_compressed.pdf",
+            "seccao": "p. 7: hortícolas, caracóis e lesmas",
+            "consultado": "2026-11-20",
+            "sustenta": [
+              "texto",
+              "tecnica"
+            ]
+          },
+          {
+            "titulo": "DGAV — Proteção Integrada e Modos de Produção",
+            "url": "https://www.dgav.pt/plantas/conteudo/sanidade-vegetal/protecao-integrada-e-modos-de-producao/",
+            "seccao": "Princípios de proteção integrada: preferência pelos meios não químicos",
+            "consultado": "2026-11-20",
+            "sustenta": [
+              "texto",
+              "tecnica"
+            ]
+          },
+          {
+            "titulo": "DGAV — SIFITO: Manual de Consulta, atualizado em maio de 2026",
+            "url": "https://www.dgav.pt/wp-content/uploads/2026/06/SIFITO-Manual-de-Consulta_rev_20260529_M.pdf",
+            "seccao": "§ 2.2, pp. 15–22: finalidade e condições de utilização",
+            "consultado": "2026-11-20",
+            "sustenta": [
+              "texto"
+            ]
+          }
+        ],
+        "adaptacao_local": {
+          "estado": "provisoria",
+          "nota": "Janela indicativa; falta observar a fenologia e o risco na parcela de Sardoura."
+        },
+        "nota": "Mantida a janela de setembro–maio como indicação provisória, sem excluir ataques noutras épocas. Retirado o exemplo de fosfato férrico sem rótulo verificado para cada cultura. Não se atribui a alface/acelga/espinafre uma autorização comum por estarem no mesmo grupo."
+      },
+      "revisao_depois": {
+        "estado": "parcial",
+        "data_revisao": "2026-12-23",
+        "alcance": {
+          "verificado": [
+            "texto",
+            "tecnica"
+          ],
+          "por_rever": [
+            "meses",
+            "produto"
+          ]
+        },
+        "fontes": [
+          {
+            "titulo": "CCDR-Norte — Avisos de Entre Douro e Minho, circular 13/2026 (23 de setembro)",
+            "url": "https://agrodigital.ccdr-n.pt/sia/Portals/0/Avisos/Circulares/EntreDouro/CIRC_13_EAEDM_2026_compressed.pdf",
+            "seccao": "p. 7: hortícolas, caracóis e lesmas",
+            "consultado": "2026-11-20",
+            "sustenta": [
+              "texto",
+              "tecnica"
+            ]
+          },
+          {
+            "titulo": "DGAV — Proteção Integrada e Modos de Produção",
+            "url": "https://www.dgav.pt/plantas/conteudo/sanidade-vegetal/protecao-integrada-e-modos-de-producao/",
+            "seccao": "Princípios de proteção integrada: preferência pelos meios não químicos",
+            "consultado": "2026-11-20",
+            "sustenta": [
+              "texto",
+              "tecnica"
+            ]
+          },
+          {
+            "titulo": "DGAV — SIFITO: Manual de Consulta, atualizado em maio de 2026",
+            "url": "https://www.dgav.pt/wp-content/uploads/2026/06/SIFITO-Manual-de-Consulta_rev_20260529_M.pdf",
+            "seccao": "§ 2.2, pp. 15–22: finalidade e condições de utilização",
+            "consultado": "2026-11-20",
+            "sustenta": [
+              "texto"
+            ]
+          },
+          {
+            "titulo": "DGAV — Manual de Rotulagem de Produtos Fitofarmacêuticos (rev. 2, julho de 2019)",
+            "url": "https://www.dgav.pt/wp-content/uploads/2021/05/REQ-ROTULAGEM_DGAV_rev-2-julho-2019.pdf",
+            "seccao": "p. 14, intervalos de segurança e reentrada: acesso de pessoas ou animais à cultura tratada",
+            "consultado": "2026-12-23",
+            "sustenta": [
+              "texto"
+            ]
+          }
+        ],
+        "adaptacao_local": {
+          "estado": "provisoria",
+          "nota": "Janela indicativa; falta observar a fenologia e o risco na parcela de Sardoura."
+        },
+        "nota": "Mantida a janela de setembro–maio como indicação provisória, sem excluir ataques noutras épocas. Retirado o exemplo de fosfato férrico sem rótulo verificado para cada cultura. Não se atribui a alface/acelga/espinafre uma autorização comum por estarem no mesmo grupo."
+      },
+      "fontes_novas": [
+        {
+          "titulo": "DGAV — Manual de Rotulagem de Produtos Fitofarmacêuticos (rev. 2, julho de 2019)",
+          "url": "https://www.dgav.pt/wp-content/uploads/2021/05/REQ-ROTULAGEM_DGAV_rev-2-julho-2019.pdf",
+          "seccao": "p. 14, intervalos de segurança e reentrada: acesso de pessoas ou animais à cultura tratada",
+          "consultado": "2026-12-23",
+          "sustenta": [
+            "texto"
+          ]
+        }
+      ]
+    },
+    {
+      "grupo": "Buxo",
+      "indice": 1,
+      "antes": "Traça-do-buxo (Cydalima perspectalis): procure lagartas vivas, teias e folhas roídas no interior. Retire focos pequenos; não trate só por ver borboletas ou danos antigos. Se necessário, siga no rótulo a fase das lagartas mais vulnerável. Se for preciso tratar, use só um produto autorizado no SIFITO para esta cultura e este problema, e permitido ao seu tipo de utilizador. Cumpra o rótulo, incluindo a época e o intervalo de segurança.",
+      "depois": "Traça-do-buxo (Cydalima perspectalis): procure lagartas vivas, teias e folhas roídas no interior. Retire focos pequenos; não trate só por ver borboletas ou danos antigos. Se necessário, siga no rótulo a fase das lagartas mais vulnerável. Se for preciso tratar, use só um produto autorizado no SIFITO para esta cultura e este problema, e permitido ao seu tipo de utilizador. Cumpra o rótulo, incluindo a época, o intervalo de segurança e, quando aplicável, o prazo para os animais entrarem na área tratada.",
+      "revisao_antes": {
+        "estado": "parcial",
+        "data_revisao": "2026-11-20",
+        "alcance": {
+          "verificado": [
+            "texto",
+            "tecnica"
+          ],
+          "por_rever": [
+            "meses",
+            "produto"
+          ]
+        },
+        "fontes": [
+          {
+            "titulo": "DRAPN, EDM, Circular 03/2021, 12 de março",
+            "url": "https://www.drapnorte.gov.pt/drapn/conteudos/edm/Circular_03_2021.pdf",
+            "seccao": "Nogueira: abrolhamento; Ornamentais: lagartas de Cydalima já ativas em março; apenas biologia, não a antiga lista de produtos",
+            "consultado": "2026-11-20",
+            "sustenta": [
+              "texto",
+              "tecnica"
+            ]
+          },
+          {
+            "titulo": "CCDR-Norte, EDM, Circular 08/2026, 21 de maio",
+            "url": "https://agricultura.ccdr-n.pt/divulgacao/component-phocadownload-categories/73-avisos-agricolas/157-entre-douro-e-minho/161-2026?download=887:circ-08-22-maio-2026-eeadm-compressed",
+            "seccao": "Secções Bichado das pomóideas; Cigarrinha-verde (estimativa do risco); Traça-do-buxo. Datas e produtos de 2026 não são prescrições para campanhas seguintes.",
+            "consultado": "2026-11-20",
+            "sustenta": [
+              "texto",
+              "tecnica"
+            ]
+          },
+          {
+            "titulo": "DGAV, SIFITO — consulta de finalidades em 20/11/2026",
+            "url": "https://sifito.dgav.pt/divulgacao/usos",
+            "ficheiro": "revisao/fontes/SIFITO-primavera-A-2026-11-20.json",
+            "seccao": "Matriz de verificação: Buxo #1; testemunhos de existência, não seleção de produto",
+            "consultado": "2026-11-20",
+            "sustenta": [
+              "texto"
+            ]
+          }
+        ],
+        "adaptacao_local": {
+          "estado": "provisoria",
+          "nota": "Lembrete para Sardoura; ajustar à fenologia, ao ciclo da cultura, ao tempo e aos avisos atuais de Entre Douro e Minho. Não há validação mensal local."
+        },
+        "nota": "Verificação da finalidade limitada à existência de usos; nenhum produto comercial, dose, intervalo ou programa de aplicações foi validado. Acrescenta março: o aviso regional de 12/03/2021 documenta lagartas já ativas. A monitorização #0 fica para a ronda B; em março mantém-se também o lembrete geral do grupo."
+      },
+      "revisao_depois": {
+        "estado": "parcial",
+        "data_revisao": "2026-12-23",
+        "alcance": {
+          "verificado": [
+            "texto",
+            "tecnica"
+          ],
+          "por_rever": [
+            "meses",
+            "produto"
+          ]
+        },
+        "fontes": [
+          {
+            "titulo": "DRAPN, EDM, Circular 03/2021, 12 de março",
+            "url": "https://www.drapnorte.gov.pt/drapn/conteudos/edm/Circular_03_2021.pdf",
+            "seccao": "Nogueira: abrolhamento; Ornamentais: lagartas de Cydalima já ativas em março; apenas biologia, não a antiga lista de produtos",
+            "consultado": "2026-11-20",
+            "sustenta": [
+              "texto",
+              "tecnica"
+            ]
+          },
+          {
+            "titulo": "CCDR-Norte, EDM, Circular 08/2026, 21 de maio",
+            "url": "https://agricultura.ccdr-n.pt/divulgacao/component-phocadownload-categories/73-avisos-agricolas/157-entre-douro-e-minho/161-2026?download=887:circ-08-22-maio-2026-eeadm-compressed",
+            "seccao": "Secções Bichado das pomóideas; Cigarrinha-verde (estimativa do risco); Traça-do-buxo. Datas e produtos de 2026 não são prescrições para campanhas seguintes.",
+            "consultado": "2026-11-20",
+            "sustenta": [
+              "texto",
+              "tecnica"
+            ]
+          },
+          {
+            "titulo": "DGAV, SIFITO — consulta de finalidades em 20/11/2026",
+            "url": "https://sifito.dgav.pt/divulgacao/usos",
+            "ficheiro": "revisao/fontes/SIFITO-primavera-A-2026-11-20.json",
+            "seccao": "Matriz de verificação: Buxo #1; testemunhos de existência, não seleção de produto",
+            "consultado": "2026-11-20",
+            "sustenta": [
+              "texto"
+            ]
+          },
+          {
+            "titulo": "DGAV — Manual de Rotulagem de Produtos Fitofarmacêuticos (rev. 2, julho de 2019)",
+            "url": "https://www.dgav.pt/wp-content/uploads/2021/05/REQ-ROTULAGEM_DGAV_rev-2-julho-2019.pdf",
+            "seccao": "p. 14, intervalos de segurança e reentrada: acesso de pessoas ou animais à cultura tratada",
+            "consultado": "2026-12-23",
+            "sustenta": [
+              "texto"
+            ]
+          }
+        ],
+        "adaptacao_local": {
+          "estado": "provisoria",
+          "nota": "Lembrete para Sardoura; ajustar à fenologia, ao ciclo da cultura, ao tempo e aos avisos atuais de Entre Douro e Minho. Não há validação mensal local."
+        },
+        "nota": "Verificação da finalidade limitada à existência de usos; nenhum produto comercial, dose, intervalo ou programa de aplicações foi validado. Acrescenta março: o aviso regional de 12/03/2021 documenta lagartas já ativas. A monitorização #0 fica para a ronda B; em março mantém-se também o lembrete geral do grupo."
+      },
+      "fontes_novas": [
+        {
+          "titulo": "DGAV — Manual de Rotulagem de Produtos Fitofarmacêuticos (rev. 2, julho de 2019)",
+          "url": "https://www.dgav.pt/wp-content/uploads/2021/05/REQ-ROTULAGEM_DGAV_rev-2-julho-2019.pdf",
+          "seccao": "p. 14, intervalos de segurança e reentrada: acesso de pessoas ou animais à cultura tratada",
+          "consultado": "2026-12-23",
+          "sustenta": [
+            "texto"
+          ]
+        }
+      ]
+    },
+    {
+      "grupo": "Roseira",
+      "indice": 1,
+      "antes": "Oídio: procure pó branco em folhas, pontas e botões, sobretudo nas roseiras mais sensíveis. Areje a planta, evite adubo azotado em excesso e retire rebentos muito afetados. Pode surgir sem chuva; confirme o ataque antes de ponderar fungicida. Se for preciso tratar, use só um produto autorizado no SIFITO para esta cultura e este problema, e permitido ao seu tipo de utilizador. Cumpra o rótulo, incluindo a época e o intervalo de segurança.",
+      "depois": "Oídio: procure pó branco em folhas, pontas e botões, sobretudo nas roseiras mais sensíveis. Areje a planta, evite adubo azotado em excesso e retire rebentos muito afetados. Pode surgir sem chuva; confirme o ataque antes de ponderar fungicida. Se for preciso tratar, use só um produto autorizado no SIFITO para esta cultura e este problema, e permitido ao seu tipo de utilizador. Cumpra o rótulo, incluindo a época, o intervalo de segurança e, quando aplicável, o prazo para os animais entrarem na área tratada.",
+      "revisao_antes": {
+        "estado": "parcial",
+        "data_revisao": "2026-11-20",
+        "alcance": {
+          "verificado": [
+            "texto",
+            "tecnica"
+          ],
+          "por_rever": [
+            "meses",
+            "produto"
+          ]
+        },
+        "fontes": [
+          {
+            "titulo": "RHS, Rose powdery mildew",
+            "url": "https://www.rhs.org.uk/disease/rose-powdery-mildew",
+            "seccao": "Symptoms, Non-chemical control e Biology; apenas biologia e técnica, não produtos britânicos",
+            "consultado": "2026-11-20",
+            "sustenta": [
+              "texto",
+              "tecnica"
+            ]
+          },
+          {
+            "titulo": "DGAV, SIFITO — consulta de finalidades em 20/11/2026",
+            "url": "https://sifito.dgav.pt/divulgacao/usos",
+            "ficheiro": "revisao/fontes/SIFITO-primavera-A-2026-11-20.json",
+            "seccao": "Matriz de verificação: Roseira #1; testemunhos de existência, não seleção de produto",
+            "consultado": "2026-11-20",
+            "sustenta": [
+              "texto"
+            ]
+          }
+        ],
+        "adaptacao_local": {
+          "estado": "provisoria",
+          "nota": "Lembrete para Sardoura; ajustar à fenologia, ao ciclo da cultura, ao tempo e aos avisos atuais de Entre Douro e Minho. Não há validação mensal local."
+        },
+        "nota": "Verificação da finalidade limitada à existência de usos; nenhum produto comercial, dose, intervalo ou programa de aplicações foi validado. Meses herdados mantidos como lembrete; não constituem uma janela exclusiva de risco."
+      },
+      "revisao_depois": {
+        "estado": "parcial",
+        "data_revisao": "2026-12-23",
+        "alcance": {
+          "verificado": [
+            "texto",
+            "tecnica"
+          ],
+          "por_rever": [
+            "meses",
+            "produto"
+          ]
+        },
+        "fontes": [
+          {
+            "titulo": "RHS, Rose powdery mildew",
+            "url": "https://www.rhs.org.uk/disease/rose-powdery-mildew",
+            "seccao": "Symptoms, Non-chemical control e Biology; apenas biologia e técnica, não produtos britânicos",
+            "consultado": "2026-11-20",
+            "sustenta": [
+              "texto",
+              "tecnica"
+            ]
+          },
+          {
+            "titulo": "DGAV, SIFITO — consulta de finalidades em 20/11/2026",
+            "url": "https://sifito.dgav.pt/divulgacao/usos",
+            "ficheiro": "revisao/fontes/SIFITO-primavera-A-2026-11-20.json",
+            "seccao": "Matriz de verificação: Roseira #1; testemunhos de existência, não seleção de produto",
+            "consultado": "2026-11-20",
+            "sustenta": [
+              "texto"
+            ]
+          },
+          {
+            "titulo": "DGAV — Manual de Rotulagem de Produtos Fitofarmacêuticos (rev. 2, julho de 2019)",
+            "url": "https://www.dgav.pt/wp-content/uploads/2021/05/REQ-ROTULAGEM_DGAV_rev-2-julho-2019.pdf",
+            "seccao": "p. 14, intervalos de segurança e reentrada: acesso de pessoas ou animais à cultura tratada",
+            "consultado": "2026-12-23",
+            "sustenta": [
+              "texto"
+            ]
+          }
+        ],
+        "adaptacao_local": {
+          "estado": "provisoria",
+          "nota": "Lembrete para Sardoura; ajustar à fenologia, ao ciclo da cultura, ao tempo e aos avisos atuais de Entre Douro e Minho. Não há validação mensal local."
+        },
+        "nota": "Verificação da finalidade limitada à existência de usos; nenhum produto comercial, dose, intervalo ou programa de aplicações foi validado. Meses herdados mantidos como lembrete; não constituem uma janela exclusiva de risco."
+      },
+      "fontes_novas": [
+        {
+          "titulo": "DGAV — Manual de Rotulagem de Produtos Fitofarmacêuticos (rev. 2, julho de 2019)",
+          "url": "https://www.dgav.pt/wp-content/uploads/2021/05/REQ-ROTULAGEM_DGAV_rev-2-julho-2019.pdf",
+          "seccao": "p. 14, intervalos de segurança e reentrada: acesso de pessoas ou animais à cultura tratada",
+          "consultado": "2026-12-23",
+          "sustenta": [
+            "texto"
+          ]
+        }
+      ]
+    },
+    {
+      "grupo": "Pinheiro-manso e pinheiro-bravo",
+      "indice": 2,
+      "antes": "Processionária: confirme com um técnico se há lagartas nos primeiros estádios e se é necessário intervir. Não toque nas lagartas. Distinga pinheiro-manso e pinheiro-bravo. Se for preciso tratar, use só um produto autorizado no SIFITO para esta cultura e este problema, e permitido ao seu tipo de utilizador. Cumpra o rótulo, incluindo a época e o intervalo de segurança.",
+      "depois": "Processionária: confirme com um técnico se há lagartas nos primeiros estádios e se é necessário intervir. Não toque nas lagartas. Distinga pinheiro-manso e pinheiro-bravo. Se for preciso tratar, use só um produto autorizado no SIFITO para esta cultura e este problema, e permitido ao seu tipo de utilizador. Cumpra o rótulo, incluindo a época, o intervalo de segurança e, quando aplicável, o prazo para os animais entrarem na área tratada.",
+      "revisao_antes": {
+        "estado": "parcial",
+        "data_revisao": "2026-12-16",
+        "alcance": {
+          "verificado": [
+            "texto"
+          ],
+          "por_rever": [
+            "meses",
+            "produto"
+          ]
+        },
+        "fontes": [
+          {
+            "titulo": "ICNF",
+            "url": "https://www.icnf.pt/api/file/doc/412f00324c90eb6c",
+            "seccao": "Processionária, outono e inverno",
+            "consultado": "2026-12-16",
+            "sustenta": [
+              "texto"
+            ]
+          },
+          {
+            "titulo": "DGAV, SIFITO",
+            "url": "https://sifito.dgav.pt/divulgacao/usos",
+            "seccao": "Pinheiro-bravo / Processionária-do-pinheiro (aut. 0172, filtro Pinheiro:Processionária, 20 registos)",
+            "consultado": "2026-12-16",
+            "sustenta": [
+              "texto"
+            ]
+          },
+          {
+            "titulo": "DGAV, SIFITO",
+            "url": "https://sifito.dgav.pt/divulgacao/usos",
+            "seccao": "Pinheiro-manso / Processionária-do-pinheiro (aut. 0173, filtro Pinheiro:Processionária, 20 registos)",
+            "consultado": "2026-12-16",
+            "sustenta": [
+              "texto"
+            ]
+          }
+        ],
+        "adaptacao_local": {
+          "estado": "provisoria",
+          "nota": "Meses indicativos, sem validação na parcela em Sardoura."
+        }
+      },
+      "revisao_depois": {
+        "estado": "parcial",
+        "data_revisao": "2026-12-23",
+        "alcance": {
+          "verificado": [
+            "texto"
+          ],
+          "por_rever": [
+            "meses",
+            "produto"
+          ]
+        },
+        "fontes": [
+          {
+            "titulo": "ICNF",
+            "url": "https://www.icnf.pt/api/file/doc/412f00324c90eb6c",
+            "seccao": "Processionária, outono e inverno",
+            "consultado": "2026-12-16",
+            "sustenta": [
+              "texto"
+            ]
+          },
+          {
+            "titulo": "DGAV, SIFITO",
+            "url": "https://sifito.dgav.pt/divulgacao/usos",
+            "seccao": "Pinheiro-bravo / Processionária-do-pinheiro (aut. 0172, filtro Pinheiro:Processionária, 20 registos)",
+            "consultado": "2026-12-16",
+            "sustenta": [
+              "texto"
+            ]
+          },
+          {
+            "titulo": "DGAV, SIFITO",
+            "url": "https://sifito.dgav.pt/divulgacao/usos",
+            "seccao": "Pinheiro-manso / Processionária-do-pinheiro (aut. 0173, filtro Pinheiro:Processionária, 20 registos)",
+            "consultado": "2026-12-16",
+            "sustenta": [
+              "texto"
+            ]
+          },
+          {
+            "titulo": "DGAV — Manual de Rotulagem de Produtos Fitofarmacêuticos (rev. 2, julho de 2019)",
+            "url": "https://www.dgav.pt/wp-content/uploads/2021/05/REQ-ROTULAGEM_DGAV_rev-2-julho-2019.pdf",
+            "seccao": "p. 14, intervalos de segurança e reentrada: acesso de pessoas ou animais à cultura tratada",
+            "consultado": "2026-12-23",
+            "sustenta": [
+              "texto"
+            ]
+          }
+        ],
+        "adaptacao_local": {
+          "estado": "provisoria",
+          "nota": "Meses indicativos, sem validação na parcela em Sardoura."
+        }
+      },
+      "fontes_novas": [
+        {
+          "titulo": "DGAV — Manual de Rotulagem de Produtos Fitofarmacêuticos (rev. 2, julho de 2019)",
+          "url": "https://www.dgav.pt/wp-content/uploads/2021/05/REQ-ROTULAGEM_DGAV_rev-2-julho-2019.pdf",
+          "seccao": "p. 14, intervalos de segurança e reentrada: acesso de pessoas ou animais à cultura tratada",
+          "consultado": "2026-12-23",
+          "sustenta": [
+            "texto"
+          ]
+        }
+      ]
+    },
+    {
+      "grupo": "Extremosa",
+      "indice": 0,
+      "antes": "Oídio: procure pó branco nas folhas, pontas e botões. Sombra e pouco ar favorecem a doença. Avalie os danos antes de ponderar tratar. Confirme a autorização para ornamentais ao ar livre: uma autorização só para estufa não serve. Se for preciso tratar, use só um produto autorizado no SIFITO para esta cultura e este problema, e permitido ao seu tipo de utilizador. Cumpra o rótulo, incluindo a época e o intervalo de segurança.",
+      "depois": "Oídio: procure pó branco nas folhas, pontas e botões. Sombra e pouco ar favorecem a doença. Avalie os danos antes de ponderar tratar. Confirme a autorização para ornamentais ao ar livre: uma autorização só para estufa não serve. Se for preciso tratar, use só um produto autorizado no SIFITO para esta cultura e este problema, e permitido ao seu tipo de utilizador. Cumpra o rótulo, incluindo a época, o intervalo de segurança e, quando aplicável, o prazo para os animais entrarem na área tratada.",
+      "revisao_antes": {
+        "estado": "parcial",
+        "data_revisao": "2026-11-20",
+        "alcance": {
+          "verificado": [
+            "texto",
+            "tecnica"
+          ],
+          "por_rever": [
+            "meses",
+            "produto"
+          ]
+        },
+        "fontes": [
+          {
+            "titulo": "UF/IFAS, Key Plant, Key Pests: Crapemyrtle (Lagerstroemia), revisão fevereiro de 2025",
+            "url": "https://ask.ifas.ufl.edu/publication/ep560",
+            "seccao": "Powdery Mildew (Oidium sp./Erysiphe lagerstroemiae); biologia/identificação, sem transpor meses da Florida nem produtos dos EUA",
+            "consultado": "2026-11-20",
+            "sustenta": [
+              "texto",
+              "tecnica"
+            ]
+          },
+          {
+            "titulo": "DGAV, SIFITO — consulta de finalidades em 20/11/2026",
+            "url": "https://sifito.dgav.pt/divulgacao/usos",
+            "ficheiro": "revisao/fontes/SIFITO-primavera-A-2026-11-20.json",
+            "seccao": "Matriz de verificação: Extremosa #0; testemunhos de existência, não seleção de produto",
+            "consultado": "2026-11-20",
+            "sustenta": [
+              "texto"
+            ]
+          }
+        ],
+        "adaptacao_local": {
+          "estado": "provisoria",
+          "nota": "Lembrete para Sardoura; ajustar à fenologia, ao ciclo da cultura, ao tempo e aos avisos atuais de Entre Douro e Minho. Não há validação mensal local."
+        },
+        "nota": "Verificação da finalidade limitada à existência de usos; nenhum produto comercial, dose, intervalo ou programa de aplicações foi validado. Meses herdados mantidos como lembrete; não constituem uma janela exclusiva de risco."
+      },
+      "revisao_depois": {
+        "estado": "parcial",
+        "data_revisao": "2026-12-23",
+        "alcance": {
+          "verificado": [
+            "texto",
+            "tecnica"
+          ],
+          "por_rever": [
+            "meses",
+            "produto"
+          ]
+        },
+        "fontes": [
+          {
+            "titulo": "UF/IFAS, Key Plant, Key Pests: Crapemyrtle (Lagerstroemia), revisão fevereiro de 2025",
+            "url": "https://ask.ifas.ufl.edu/publication/ep560",
+            "seccao": "Powdery Mildew (Oidium sp./Erysiphe lagerstroemiae); biologia/identificação, sem transpor meses da Florida nem produtos dos EUA",
+            "consultado": "2026-11-20",
+            "sustenta": [
+              "texto",
+              "tecnica"
+            ]
+          },
+          {
+            "titulo": "DGAV, SIFITO — consulta de finalidades em 20/11/2026",
+            "url": "https://sifito.dgav.pt/divulgacao/usos",
+            "ficheiro": "revisao/fontes/SIFITO-primavera-A-2026-11-20.json",
+            "seccao": "Matriz de verificação: Extremosa #0; testemunhos de existência, não seleção de produto",
+            "consultado": "2026-11-20",
+            "sustenta": [
+              "texto"
+            ]
+          },
+          {
+            "titulo": "DGAV — Manual de Rotulagem de Produtos Fitofarmacêuticos (rev. 2, julho de 2019)",
+            "url": "https://www.dgav.pt/wp-content/uploads/2021/05/REQ-ROTULAGEM_DGAV_rev-2-julho-2019.pdf",
+            "seccao": "p. 14, intervalos de segurança e reentrada: acesso de pessoas ou animais à cultura tratada",
+            "consultado": "2026-12-23",
+            "sustenta": [
+              "texto"
+            ]
+          }
+        ],
+        "adaptacao_local": {
+          "estado": "provisoria",
+          "nota": "Lembrete para Sardoura; ajustar à fenologia, ao ciclo da cultura, ao tempo e aos avisos atuais de Entre Douro e Minho. Não há validação mensal local."
+        },
+        "nota": "Verificação da finalidade limitada à existência de usos; nenhum produto comercial, dose, intervalo ou programa de aplicações foi validado. Meses herdados mantidos como lembrete; não constituem uma janela exclusiva de risco."
+      },
+      "fontes_novas": [
+        {
+          "titulo": "DGAV — Manual de Rotulagem de Produtos Fitofarmacêuticos (rev. 2, julho de 2019)",
+          "url": "https://www.dgav.pt/wp-content/uploads/2021/05/REQ-ROTULAGEM_DGAV_rev-2-julho-2019.pdf",
+          "seccao": "p. 14, intervalos de segurança e reentrada: acesso de pessoas ou animais à cultura tratada",
+          "consultado": "2026-12-23",
+          "sustenta": [
+            "texto"
+          ]
+        }
+      ]
+    }
+  ],
+  "clausula_original": "Cumpra o rótulo, incluindo a época e o intervalo de segurança.",
+  "clausula_nova": "Cumpra o rótulo, incluindo a época, o intervalo de segurança e, quando aplicável, o prazo para os animais entrarem na área tratada.",
+  "fontes_referencia": {
+    "dgav": {
+      "titulo": "DGAV — Manual de Rotulagem de Produtos Fitofarmacêuticos (rev. 2, julho de 2019)",
+      "url": "https://www.dgav.pt/wp-content/uploads/2021/05/REQ-ROTULAGEM_DGAV_rev-2-julho-2019.pdf",
+      "seccao": "p. 14, intervalos de segurança e reentrada: acesso de pessoas ou animais à cultura tratada",
+      "consultado": "2026-12-23",
+      "sustenta": [
+        "texto"
+      ]
+    },
+    "merck": {
+      "titulo": "Merck Veterinary Manual — Copper Toxicosis in Animals",
+      "url": "https://www.merckvetmanual.com/toxicology/copper-toxicosis/copper-toxicosis-in-animals",
+      "seccao": "Clinical Findings of Copper Toxicosis; Treatment and Control: acumulação no fígado e vulnerabilidade das ovelhas",
+      "consultado": "2026-12-23",
+      "sustenta": [
+        "texto"
+      ]
+    },
+    "fibl": {
+      "titulo": "FiBL — Sheep in vineyards: toxicity risk evaluation of vineyard copper treatment on sheep",
+      "url": "https://www.fibl.org/en/themes/projectdatabase/projectitem/project/1323",
+      "seccao": "Abstract: tratamentos cúpricos, deposição na pastagem e possível ingestão por ovelhas",
+      "consultado": "2026-12-23",
+      "sustenta": [
+        "texto"
+      ]
+    },
+    "prunus": {
+      "titulo": "Merck Veterinary Manual — Cyanide Poisoning in Animals",
+      "url": "https://www.merckvetmanual.com/toxicology/cyanide-poisoning/cyanide-poisoning-in-animals",
+      "seccao": "Etiology and Pathogenesis: Prunus spp. e tecidos danificados ou murchos",
+      "consultado": "2026-12-23",
+      "sustenta": [
+        "texto"
+      ]
+    }
+  }
+}

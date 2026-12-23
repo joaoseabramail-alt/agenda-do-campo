@@ -10,5 +10,5 @@ for(let i=0;i<old.length;i++){let a=structuredClone(old[i]),b=structuredClone(ne
 assert.equal(count,m.alteracoes.length);const n=s=>Array.from(s.matchAll(/\d+(?:[.,–/-]\d+)*/g),x=>x[0]);
 for(const q of m.alteracoes){if(q.campo==='legal')assert.deepEqual(n(q.antes).sort(),n(q.depois).sort(),'Número legal perdido '+q.id);assert(!/\.\./.test(q.depois));}
 for(let i=0;i<old.length;i++)for(const method of ['sementeira','estacas','alporquia','enxertia','divisao'])for(let month=1;month<=12;month++)assert.equal(old[i].propagacao?.[method]?.meses?.includes(month),newdata[i].propagacao?.[method]?.meses?.includes(month));
-assert.equal(hash(fs.readFileSync('tratamentos.json','utf8')),m.tratamentos_sha256);assert.equal(hash(fs.readFileSync('calendario.json','utf8')),m.calendario_sha256);const sw=hash(current)===m.output_sha256?fs.readFileSync('sw.js','utf8'):show('70e7eae','sw.js');assert(/agenda-v162/.test(sw));
+assert.equal(hash(show('70e7eae','tratamentos.json')),m.tratamentos_sha256);assert.equal(hash(fs.readFileSync('calendario.json','utf8')),m.calendario_sha256);const sw=hash(current)===m.output_sha256?fs.readFileSync('sw.js','utf8'):show('70e7eae','sw.js');assert(/agenda-v162/.test(sw));
 console.log('Teste v162 OK: avisos legais/toxicidade, meses e campos fora do âmbito preservados.');

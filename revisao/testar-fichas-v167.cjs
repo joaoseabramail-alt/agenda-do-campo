@@ -18,7 +18,7 @@ const walk=(v,loc)=>{if(Array.isArray(v)){v.forEach((x,i)=>walk(x,loc+'.'+i));re
 for(const p of clean.plantas)walk(p,p.id);
 assert.equal(clean.plantas.length,161);
 for(const p of clean.plantas){for(const tech of ['estacas','enxertia']){const n=p.propagacao?.[tech]?.nota;if(typeof n==='string'&&n)assert(n.length<=240,'Nota geral longa '+p.id+'/'+tech);}}
-assert.equal(hash(fs.readFileSync('tratamentos.json','utf8')),'585a81aeff7d9aa4a8a05c0ee204ef303ab2881b783616e5dbe5cb257478bfb0');
+assert.equal(hash(show('2e4878c','tratamentos.json')),'585a81aeff7d9aa4a8a05c0ee204ef303ab2881b783616e5dbe5cb257478bfb0');
 assert.equal(hash(fs.readFileSync('calendario.json','utf8')),'d63886805448c0d804a872d436e5a532c505620a21338e5466c5adf78f77518e');
 const sw=fs.readFileSync('sw.js','utf8');assert((sw.includes('agenda-v167')?sw:show('2e4878c','sw.js')).includes('agenda-v167'));
 console.log('Teste v167 OK: '+m.alteracoes.length+' campos, 161 plantas, números, estados, calendários e dados externos intactos.');

@@ -9,5 +9,5 @@ const A=structuredClone(result),by=new Map(A.plantas.map(p=>[p.id,p]));for(const
 for(const q of m.alteracoes.filter(q=>q.campo==='toxicidade')){assert(typeof q.depois==='string'&&q.depois.length<=220,q.id);assert(!q.depois.includes('..'));const p=result.plantas.find(x=>x.id===q.id);assert(p.revisao.toxicidade.fontes.some(f=>f.sustenta.includes('texto')));}
 
 const cnt=x=>x.plantas.map(p=>p.revisao.toxicidade.estado).reduce((a,s)=>(a[s]=(a[s]||0)+1,a),{});console.log('Revisões toxicidade',cnt(result));
-assert.equal(hash(fs.readFileSync('tratamentos.json','utf8')),'585a81aeff7d9aa4a8a05c0ee204ef303ab2881b783616e5dbe5cb257478bfb0');
+assert.equal(hash(show('56bf106','tratamentos.json')),'585a81aeff7d9aa4a8a05c0ee204ef303ab2881b783616e5dbe5cb257478bfb0');
 assert.equal(hash(fs.readFileSync('calendario.json','utf8')),'d63886805448c0d804a872d436e5a532c505620a21338e5466c5adf78f77518e');{const sw=fs.readFileSync('sw.js','utf8');assert((sw.includes('agenda-v171')?sw:show('56bf106','sw.js')).includes('agenda-v171'));}console.log('Teste v171 OK',m.ids.length,'espécies com avisos revistos.');

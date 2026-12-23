@@ -12,7 +12,7 @@ const allowed=new Set(['poda','notas','resistencia_geada','rega','floracao']);
 for(const q of m.alteracoes){const o=om.get(q.id),n=nm.get(q.id);assert(o&&n&&allowed.has(q.campo.split('.')[0]));const [a,k]=target(o,q.campo),[b,k2]=target(n,q.campo);assert.deepEqual(a[k],q.antes);assert.deepEqual(b[k2],q.depois);assert.deepEqual(nums(q.antes),nums(q.depois),'Números diferentes '+q.id+' '+q.campo);assert(!/\.\./.test(q.depois),'Pontos duplicados '+q.id+' '+q.campo);b[k2]=q.antes;}
 assert.deepEqual(next,old,'Algum campo não autorizado foi modificado');
 const outputData=JSON.parse(output);let nPoda=0;for(const p of outputData.plantas){for(const {tipo} of p.poda||[]){nPoda++;assert(!tipo.endsWith('.'),p.id);assert(!/\b(?:não\s+pode|pode\s+(?:em|no|na|apenas|ligeiramente|por|sem|após)\b)/i.test(tipo),'Ambiguidade tipo '+p.id+': '+tipo);}for(const t of Object.values(p.notas?.podas||{}))assert(!/\b(?:não\s+pode|pode\s+(?:em|no|na|apenas|ligeiramente|por|sem|após)\b)/i.test(t),'Ambiguidade nota '+p.id+': '+t);}
-assert.equal(hash(fs.readFileSync('tratamentos.json','utf8')),'585a81aeff7d9aa4a8a05c0ee204ef303ab2881b783616e5dbe5cb257478bfb0');
+assert.equal(hash(show('9a876fc','tratamentos.json')),'585a81aeff7d9aa4a8a05c0ee204ef303ab2881b783616e5dbe5cb257478bfb0');
 assert.equal(hash(fs.readFileSync('calendario.json','utf8')),'d63886805448c0d804a872d436e5a532c505620a21338e5466c5adf78f77518e');
 const sw=fs.readFileSync('sw.js','utf8');const historico=sw.includes('agenda-v164')?sw:show('9a876fc','sw.js');assert(historico.includes('agenda-v164'));
 // BASE 867ea8c; OUTPUT da ronda e sw.js publicados em 9a876fc.
