@@ -1,0 +1,452 @@
+{
+  "versao": "v158",
+  "base": "d1729f3",
+  "cache": "agenda-v158",
+  "base_treat_sha256": "4205c4b82293c3e2d39e70de8f6726e2fab7726aa037abdf497f94163a35fda2",
+  "output_treat_sha256": "7dbe188279846addf2eadc0c570b60fb4a91a9597bd0a968e5ac4578712fb258",
+  "plant_sha256": "5c102111de864fb61019d2e756c8181c07165cf6fbb4c7d7cd2e6299e004c18f",
+  "intervencoes_antes": 164,
+  "intervencoes_depois": 164,
+  "alteracoes": [
+    {
+      "grupo": "Pinheiro-manso e pinheiro-bravo",
+      "indice": 3,
+      "tipo": "monitorizacao",
+      "meses": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "antes": "Nemátodo: vigie todo o ano secura e amarelecimento anormais; só os sintomas não confirmam a causa. Em Portugal continental, abata coníferas hospedeiras em declínio e elimine os restos, mesmo sem notificação. Na zona tampão, avise logo o ICNF. Na zona tampão e nos locais de intervenção, retire árvores afetadas com urgência o ano inteiro. Confirme com o ICNF a zona, os prazos, o transporte e a armazenagem. Faça a comunicação prévia pelo Manifesto de Abate, Desramação e Circulação de Madeira de Coníferas (MADC), salvo exceções legais. DL 95/2011, arts. 6.º a 11.º e anexos.",
+      "depois": "Nemátodo: vigie todo o ano secura e amarelecimento anormais; só os sintomas não confirmam a causa. Em Portugal continental, é obrigatório abater as coníferas hospedeiras em declínio e eliminar os restos, mesmo sem notificação. Na zona tampão, avise logo o ICNF. Na zona tampão e nos locais de intervenção, retire árvores afetadas com urgência o ano inteiro. Confirme com o ICNF a zona, os prazos, o transporte e a armazenagem. É obrigatória a comunicação prévia pelo Manifesto de Abate, Desramação e Circulação de Madeira de Coníferas (MADC), salvo exceções legais. DL 95/2011, arts. 6.º a 11.º e anexos.",
+      "condicoes_preservadas": "Obrigação legal, coníferas hospedeiras, restos e ausência de notificação; MADC, comunicação prévia obrigatória, exceções, DL 95/2011 e ICNF"
+    },
+    {
+      "grupo": "Diospireiro",
+      "indice": 1,
+      "tipo": "cultural",
+      "meses": [
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "antes": "Se precisar de regar, aplique água ao solo para reduzir o tempo de tempo em que as folhas ficam molhadas.",
+      "depois": "Se precisar de regar, aplique água ao solo para as folhas ficarem molhadas menos tempo.",
+      "condicoes_preservadas": "Rega no solo e redução da duração da humidade foliar"
+    },
+    {
+      "grupo": "Ameixeira e damasqueiro",
+      "indice": 0,
+      "tipo": "fitofarmaco",
+      "meses": [
+        2,
+        3,
+        4
+      ],
+      "antes": "Moniliose: vigie os botões e as flores, sobretudo com chuva. No damasqueiro, o risco pode começar antes da flor abrir. Se necessário, previna a infeção segundo a fase da árvore, a variedade e o aviso agrícola. Se for preciso tratar, use só um produto autorizado no SIFITO para esta cultura e este problema, e permitido ao seu tipo de utilizador. Cumpra o rótulo, incluindo a época e o intervalo de segurança.",
+      "depois": "Moniliose: vigie desde os botões florais até à queda das pétalas, sobretudo com chuva. No damasqueiro, o risco pode começar antes da flor abrir. Se necessário, previna a infeção segundo a fase da árvore, a variedade e o aviso agrícola. Se for preciso tratar, use só um produto autorizado no SIFITO para esta cultura e este problema, e permitido ao seu tipo de utilizador. Cumpra o rótulo, incluindo a época e o intervalo de segurança.",
+      "condicoes_preservadas": "Período desde botões florais até queda das pétalas, chuva, damasqueiro, variedade, prevenção e aviso agrícola"
+    },
+    {
+      "grupo": "Pessegueiro e nectarina",
+      "indice": 0,
+      "tipo": "fitofarmaco",
+      "meses": [
+        1,
+        2,
+        3
+      ],
+      "antes": "Lepra: vigie o inchaço dos gomos, antes de abrirem e de surgirem folhas. A prevenção precede os sintomas; siga a fase da árvore e o aviso agrícola. Junto a paredes, proteja da chuva se possível; retire folhas deformadas antes de produzirem esporos. Se for preciso tratar, use só um produto autorizado no SIFITO para esta cultura e este problema, e permitido ao seu tipo de utilizador. Cumpra o rótulo, incluindo a época e o intervalo de segurança.",
+      "depois": "Lepra: vigie os primeiros sinais de inchamento e abertura dos gomos, antes de surgirem folhas. A prevenção precede os sintomas; siga a fase da árvore, os ataques anteriores e o aviso agrícola. Junto a paredes, proteja da chuva se possível; retire folhas deformadas antes de produzirem esporos. Se for preciso tratar, use só um produto autorizado no SIFITO para esta cultura e este problema, e permitido ao seu tipo de utilizador. Cumpra o rótulo, incluindo a época e o intervalo de segurança.",
+      "condicoes_preservadas": "Primeiros sinais de inchamento e abertura, prevenção, chuva, folhas deformadas e aviso agrícola; Histórico de ataques anteriores"
+    },
+    {
+      "grupo": "Roseira",
+      "indice": 1,
+      "tipo": "fitofarmaco",
+      "meses": [
+        4,
+        5,
+        6
+      ],
+      "antes": "Oídio: procure pó branco em folhas, pontas e botões. Areje a planta, evite adubo azotado em excesso e retire rebentos muito afetados. Pode surgir sem chuva; confirme o ataque antes de ponderar fungicida. Se for preciso tratar, use só um produto autorizado no SIFITO para esta cultura e este problema, e permitido ao seu tipo de utilizador. Cumpra o rótulo, incluindo a época e o intervalo de segurança.",
+      "depois": "Oídio: nas roseiras mais sensíveis, procure pó branco em folhas, pontas e botões. Areje a planta, evite adubo azotado em excesso e retire rebentos muito afetados. Pode surgir sem chuva; confirme o ataque antes de ponderar fungicida. Se for preciso tratar, use só um produto autorizado no SIFITO para esta cultura e este problema, e permitido ao seu tipo de utilizador. Cumpra o rótulo, incluindo a época e o intervalo de segurança.",
+      "condicoes_preservadas": "Sensibilidade da variedade, sintomas, risco e cláusula SIFITO"
+    },
+    {
+      "grupo": "Amendoeira",
+      "indice": 0,
+      "tipo": "fitofarmaco",
+      "meses": [
+        2,
+        3
+      ],
+      "antes": "Moniliose: vigie a floração com tempo húmido, sobretudo se já houve ataques. Pondere prevenção no início da floração segundo o aviso agrícola. O crivado é outra doença: avalie-a e decida separadamente. Se for preciso tratar, use só um produto autorizado no SIFITO para esta cultura e este problema, e permitido ao seu tipo de utilizador. Cumpra o rótulo, incluindo a época e o intervalo de segurança.",
+      "depois": "Moniliose: vigie a floração com tempo húmido, sobretudo em variedades sensíveis ou se já houve ataques. Pondere prevenção no início da floração segundo o aviso agrícola. O crivado é outra doença: avalie-a e decida separadamente. Se for preciso tratar, use só um produto autorizado no SIFITO para esta cultura e este problema, e permitido ao seu tipo de utilizador. Cumpra o rótulo, incluindo a época e o intervalo de segurança.",
+      "condicoes_preservadas": "Variedades sensíveis, ataques anteriores, início da floração, crivado distinto"
+    },
+    {
+      "grupo": "Videira e uva de mesa",
+      "indice": 0,
+      "tipo": "fitofarmaco",
+      "meses": [
+        4,
+        5,
+        6,
+        7
+      ],
+      "antes": "Míldio: vigie os rebentos a abrir, a chuva e as folhas molhadas por orvalho ou nevoeiro. Se houver risco, previna a infeção antes de aparecerem manchas, conforme a fase da vinha e os avisos de Entre Douro e Minho. Se for preciso tratar, use só um produto autorizado no SIFITO para esta cultura e este problema, e permitido ao seu tipo de utilizador. Cumpra o rótulo, incluindo a época e o intervalo de segurança.",
+      "depois": "Míldio: vigie os rebentos a abrir, a chuva e as folhas molhadas por orvalho ou nevoeiro. Avalie também o risco desta parcela. Se houver risco, previna a infeção antes de aparecerem manchas, conforme a fase da vinha e os avisos de Entre Douro e Minho. Se for preciso tratar, use só um produto autorizado no SIFITO para esta cultura e este problema, e permitido ao seu tipo de utilizador. Cumpra o rótulo, incluindo a época e o intervalo de segurança.",
+      "condicoes_preservadas": "Risco próprio da parcela, prevenção antes da infeção, aviso regional, fase e chuva"
+    },
+    {
+      "grupo": "Couves e brócolos",
+      "indice": 0,
+      "tipo": "fitofarmaco",
+      "meses": [
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "antes": "Lagartas: procure ovos e larvas sob as folhas. Retire pequenos focos à mão e proteja os insetos úteis. Só pondere tratar se o ataque justificar, na fase das larvas certa. Confirme a couve: autorização para couve-flor não abrange todas. Se for preciso tratar, use só um produto autorizado no SIFITO para esta cultura e este problema, e permitido ao seu tipo de utilizador. Cumpra o rótulo, incluindo a época e o intervalo de segurança.",
+      "depois": "Lagartas: procure ovos e larvas sob as folhas. Retire pequenos focos à mão e proteja os insetos úteis. Só pondere tratar se o ataque justificar, quando as larvas estiverem na fase indicada no rótulo; o momento depende da praga e do seu desenvolvimento. Confirme a couve: autorização para couve-flor não abrange todas. Se for preciso tratar, use só um produto autorizado no SIFITO para esta cultura e este problema, e permitido ao seu tipo de utilizador. Cumpra o rótulo, incluindo a época e o intervalo de segurança.",
+      "condicoes_preservadas": "Momento segundo praga e estado das larvas, cultura específica, auxiliares, rótulo"
+    },
+    {
+      "grupo": "Macieira e pereira",
+      "indice": 1,
+      "tipo": "fitofarmaco",
+      "meses": [
+        2,
+        3
+      ],
+      "antes": "Pedrado: vigie gomos a abrir, folhas, frutos e previsão de chuva. A prevenção deve começar antes da infeção, conforme o aviso agrícola e a fase de cada espécie. Recolha folhas e frutos afetados para reduzir a doença no ano seguinte. Se for preciso tratar, use só um produto autorizado no SIFITO para esta cultura e este problema, e permitido ao seu tipo de utilizador. Cumpra o rótulo, incluindo a época e o intervalo de segurança.",
+      "depois": "Pedrado: nas variedades sensíveis, vigie gomos a abrir, folhas, frutos e previsão de chuva. A prevenção deve começar antes da infeção, conforme o aviso agrícola e a fase de cada espécie. Recolha folhas e frutos afetados para reduzir a doença no ano seguinte. Se for preciso tratar, use só um produto autorizado no SIFITO para esta cultura e este problema, e permitido ao seu tipo de utilizador. Cumpra o rótulo, incluindo a época e o intervalo de segurança.",
+      "condicoes_preservadas": "Variedades sensíveis, fases diferentes, aviso agrícola e prevenção anterior à infeção"
+    },
+    {
+      "grupo": "Videira e uva de mesa",
+      "indice": 1,
+      "tipo": "fitofarmaco",
+      "meses": [
+        4,
+        5,
+        6,
+        7
+      ],
+      "antes": "Oídio: procure pó branco nas folhas, rebentos e cachos, da pré-floração até ao pintor. Pode surgir sem chuva. Areje a copa, evite excesso de vigor e não retire folhas em excesso. Siga os avisos para prevenir antes de aparecer pó nos cachos. Se for preciso tratar, use só um produto autorizado no SIFITO para esta cultura e este problema, e permitido ao seu tipo de utilizador. Cumpra o rótulo, incluindo a época e o intervalo de segurança.",
+      "depois": "Oídio: procure pó branco nas folhas, rebentos e cachos, da pré-floração até os bagos começarem a mudar de cor (pintor). Pode surgir sem chuva. Areje a copa, evite excesso de vigor e não retire folhas em excesso. Siga os avisos para prevenir antes de aparecer pó nos cachos. Se for preciso tratar, use só um produto autorizado no SIFITO para esta cultura e este problema, e permitido ao seu tipo de utilizador. Cumpra o rótulo, incluindo a época e o intervalo de segurança.",
+      "condicoes_preservadas": "Pintor explicado sem alterar fase da vinha"
+    },
+    {
+      "grupo": "Castanheiro",
+      "indice": 1,
+      "tipo": "monitorizacao",
+      "meses": [
+        4,
+        5,
+        6
+      ],
+      "antes": "Vespa-das-galhas: procure galhas depois de os gomos abrirem. Não corte nem destrua galhas verdes ou secas por rotina, pois podem alojar o parasitoide Torymus sinensis. Peça acompanhamento técnico para avaliar a praga e o estabelecimento do auxiliar; as largadas exigem orientação e acompanhamento.",
+      "depois": "Vespa-das-galhas: procure galhas depois de os gomos abrirem. Não corte nem destrua galhas verdes ou secas por rotina, pois podem alojar Torymus sinensis, uma pequena vespa que parasita a praga. Peça acompanhamento técnico para avaliar a praga e o estabelecimento do auxiliar; as largadas exigem orientação e acompanhamento.",
+      "condicoes_preservadas": "Torymus sinensis e proteção de galhas, auxiliar da praga"
+    },
+    {
+      "grupo": "Pessegueiro e nectarina",
+      "indice": 1,
+      "tipo": "monitorizacao",
+      "meses": [
+        3,
+        4,
+        5,
+        6
+      ],
+      "antes": "Afídeos: observe os rebentos em crescimento e o verso das folhas, procurando colónias, enrolamento e melada. Avalie o ataque e a presença de auxiliares antes de decidir qualquer combate; a presença de alguns piolhos não justifica uma pulverização automática.",
+      "depois": "Afídeos: observe os rebentos em crescimento e o verso das folhas, procurando colónias, enrolamento e melada. Avalie o ataque e a presença de insetos úteis (auxiliares) antes de decidir qualquer combate; a presença de alguns piolhos não justifica uma pulverização automática.",
+      "condicoes_preservadas": "Preservação dos insetos auxiliares"
+    },
+    {
+      "grupo": "Ameixeira e damasqueiro",
+      "indice": 1,
+      "tipo": "monitorizacao",
+      "meses": [
+        3,
+        4,
+        5,
+        6
+      ],
+      "antes": "Afídeos: observe os rebentos em crescimento e o verso das folhas, procurando colónias, enrolamento e melada. Avalie o ataque e a presença de auxiliares antes de decidir qualquer combate; a presença de alguns piolhos não justifica uma pulverização automática.",
+      "depois": "Afídeos: observe os rebentos em crescimento e o verso das folhas, procurando colónias, enrolamento e melada. Avalie o ataque e a presença de insetos úteis (auxiliares) antes de decidir qualquer combate; a presença de alguns piolhos não justifica uma pulverização automática.",
+      "condicoes_preservadas": "Preservação dos insetos auxiliares"
+    },
+    {
+      "grupo": "Cerejeira",
+      "indice": 0,
+      "tipo": "monitorizacao",
+      "meses": [
+        4,
+        5,
+        6
+      ],
+      "antes": "Afídeo-negro nas cerejeiras de fruto: examine rebentos novos e folhas enroladas, procurando colónias e melada. Acompanhe a evolução e preserve os auxiliares; as árvores jovens exigem atenção especial. Confirme a praga antes de decidir qualquer combate.",
+      "depois": "Afídeo-negro nas cerejeiras de fruto: examine rebentos novos e folhas enroladas, procurando colónias e melada. Acompanhe a evolução e preserve os insetos úteis (auxiliares); as árvores jovens exigem atenção especial. Confirme a praga antes de decidir qualquer combate.",
+      "condicoes_preservadas": "Preservação de inimigos naturais"
+    },
+    {
+      "grupo": "Citrinos",
+      "indice": 0,
+      "tipo": "monitorizacao",
+      "meses": [
+        12,
+        1,
+        2,
+        3
+      ],
+      "antes": "Cochonilhas dos citrinos: observe folhas, ramos e frutos e identifique a espécie e as formas presentes. A presença de cochonilhas não justifica automaticamente uma pulverização em fevereiro. A decisão depende da intensidade do ataque, dos auxiliares e da fase vulnerável da praga; siga o aviso agrícola.",
+      "depois": "Cochonilhas dos citrinos: observe folhas, ramos e frutos e identifique a espécie e as formas presentes. A presença de cochonilhas não justifica automaticamente uma pulverização em fevereiro. A decisão depende da intensidade do ataque, dos insetos úteis (auxiliares) e da fase vulnerável da praga; siga o aviso agrícola.",
+      "condicoes_preservadas": "Consideração de auxiliares e intensidade do ataque"
+    },
+    {
+      "grupo": "Citrinos",
+      "indice": 1,
+      "tipo": "monitorizacao",
+      "meses": [
+        4,
+        5,
+        6
+      ],
+      "antes": "Afídeos dos citrinos: examine rebentos tenros e o verso das folhas, procurando colónias, deformação e melada. Observe também os auxiliares e a evolução do ataque. A presença da praga não equivale a uma ordem de tratamento; proteja os polinizadores durante a floração.",
+      "depois": "Afídeos dos citrinos: examine rebentos tenros e o verso das folhas, procurando colónias, deformação e melada. Observe também os insetos úteis (auxiliares) e a evolução do ataque. A presença da praga não equivale a uma ordem de tratamento; proteja os polinizadores durante a floração.",
+      "condicoes_preservadas": "Inimigos naturais e polinizadores"
+    },
+    {
+      "grupo": "Couves e brócolos",
+      "indice": 1,
+      "tipo": "monitorizacao",
+      "meses": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "antes": "Afídeos das couves: observe o verso das folhas, os pontos de crescimento e as partes que serão colhidas. Registe a evolução das colónias e os auxiliares, especialmente nas plantas jovens. Pequenos focos podem ser removidos manualmente; decida pelo ataque e pelos danos, não apenas pela presença de piolhos.",
+      "depois": "Afídeos das couves: observe o verso das folhas, os pontos de crescimento e as partes que serão colhidas. Registe a evolução das colónias e os insetos úteis (auxiliares), especialmente nas plantas jovens. Pequenos focos podem ser removidos manualmente; decida pelo ataque e pelos danos, não apenas pela presença de piolhos.",
+      "condicoes_preservadas": "Inimigos naturais, praga e remoção manual"
+    },
+    {
+      "grupo": "Fava, ervilha e feijão",
+      "indice": 1,
+      "tipo": "monitorizacao",
+      "meses": [
+        2,
+        6,
+        7,
+        8,
+        9
+      ],
+      "antes": "Na primavera e verão, observe rebentos e verso das folhas: colónias de afídeos, sobretudo em favas e feijões. Nos feijões, procure pústulas de ferrugem; remova folhas muito afetadas e favoreça os auxiliares.",
+      "depois": "Na primavera e verão, observe rebentos e verso das folhas: colónias de afídeos, sobretudo em favas e feijões. Nos feijões, procure pústulas de ferrugem; remova folhas muito afetadas e favoreça os insetos úteis (auxiliares).",
+      "condicoes_preservadas": "Inimigos naturais e ferrugem do feijão"
+    },
+    {
+      "grupo": "Loureiro",
+      "indice": 1,
+      "tipo": "monitorizacao",
+      "meses": [
+        3,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "antes": "Psila: folhas novas com bordos grossos, curvados e amarelados. Cochonilha: veja escamas em folhas e ramos. Poucos insetos podem ser tolerados; favoreça auxiliares.",
+      "depois": "Psila: folhas novas com bordos grossos, curvados e amarelados. Cochonilha: veja escamas em folhas e ramos. Poucos insetos podem ser tolerados; favoreça insetos úteis (auxiliares).",
+      "condicoes_preservadas": "Inimigos naturais e vigilância da psila"
+    },
+    {
+      "grupo": "Loureiro",
+      "indice": 2,
+      "tipo": "monitorizacao",
+      "meses": [
+        4,
+        5
+      ],
+      "antes": "Cochonilha: procure escamas nas folhas e ramos e vigie a evolução; conserve os insetos auxiliares.",
+      "depois": "Cochonilha: procure escamas nas folhas e ramos e vigie a evolução; conserve os insetos úteis (auxiliares).",
+      "condicoes_preservadas": "Preservação de auxiliares"
+    },
+    {
+      "grupo": "Extremosa",
+      "indice": 1,
+      "tipo": "monitorizacao",
+      "meses": [
+        5,
+        8,
+        9
+      ],
+      "antes": "Oídio: procure pó branco em folhas novas. Afídeos: veja colónias nos rebentos e no verso das folhas; favoreça auxiliares e o arejamento.",
+      "depois": "Oídio: procure pó branco em folhas novas. Afídeos: veja colónias nos rebentos e no verso das folhas; favoreça insetos úteis (auxiliares) e o arejamento.",
+      "condicoes_preservadas": "Preservação de auxiliares"
+    },
+    {
+      "grupo": "Extremosa",
+      "indice": 2,
+      "tipo": "monitorizacao",
+      "meses": [
+        6,
+        7
+      ],
+      "antes": "Afídeos: procure colónias nos rebentos novos e verso das folhas; preserve joaninhas e outros auxiliares.",
+      "depois": "Afídeos: procure colónias nos rebentos novos e verso das folhas; preserve joaninhas e outros insetos úteis (auxiliares).",
+      "condicoes_preservadas": "Preservação de joaninhas e outros auxiliares"
+    },
+    {
+      "grupo": "Quaresmeira",
+      "indice": 1,
+      "tipo": "monitorizacao",
+      "meses": [
+        4,
+        5,
+        6,
+        9,
+        10
+      ],
+      "antes": "Ácaros: procure pontilhado claro e pequenos ácaros no verso das folhas, sobretudo em calor seco. Cochonilha: veja escamas em folhas e ramos; preserve auxiliares.",
+      "depois": "Ácaros: procure pontilhado claro e pequenos ácaros no verso das folhas, sobretudo em calor seco. Cochonilha: veja escamas em folhas e ramos; preserve insetos úteis (auxiliares).",
+      "condicoes_preservadas": "Preservação de auxiliares"
+    },
+    {
+      "grupo": "Figueira",
+      "indice": 1,
+      "tipo": "monitorizacao",
+      "meses": [
+        2,
+        3
+      ],
+      "antes": "Cochonilha da figueira: observe os ramos antes de os gomos abrirem, procurando infestação e fumagina associada. Se encontrar cochonilhas, confirme a identificação e peça avaliação do controlo adequado; esta observação não autoriza a aplicação de um óleo.",
+      "depois": "Cochonilha da figueira: observe os ramos antes de os gomos abrirem, procurando infestação e fumagina (camada preta de fungos) associada. Se encontrar cochonilhas, confirme a identificação e peça avaliação do controlo adequado; esta observação não autoriza a aplicação de um óleo.",
+      "condicoes_preservadas": "Sintoma de fumagina, identificação e suspensão fitofarmacêutica"
+    },
+    {
+      "grupo": "Figueira",
+      "indice": 2,
+      "tipo": "monitorizacao",
+      "meses": [
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "antes": "Cochonilhas: veja ramos, axilas e verso das folhas; procure carapaças, melada e fumagina, e remova focos pequenos. Podridão/azedamento: quando os figos amadurecem, procure cheiro fermentado e frutos deteriorados; retire os caídos.",
+      "depois": "Cochonilhas: veja ramos, axilas e verso das folhas; procure carapaças, melada e fumagina (camada preta de fungos), e remova focos pequenos. Podridão/azedamento: quando os figos amadurecem, procure cheiro fermentado e frutos deteriorados; retire os caídos.",
+      "condicoes_preservadas": "Melada, fumagina e podridão/azedamento"
+    },
+    {
+      "grupo": "Camélia e azálea",
+      "indice": 0,
+      "tipo": "monitorizacao",
+      "meses": [
+        5,
+        6
+      ],
+      "antes": "Procure cochonilhas nos ramos e folhas. Verifique se estão vivas. Algumas espécies deixam melada e fumagina.",
+      "depois": "Procure cochonilhas nos ramos e folhas. Verifique se estão vivas. Algumas espécies deixam melada e fumagina (camada preta de fungos).",
+      "condicoes_preservadas": "Sintomas de fumagina"
+    },
+    {
+      "grupo": "Amoreira",
+      "indice": 0,
+      "tipo": "monitorizacao",
+      "meses": [
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "antes": "Observe raminhos e folhas. Procure pequenas carapaças aderentes e confirme se contêm insetos vivos. Algumas cochonilhas deixam melada e fumagina. Vigie se a presença está a aumentar.",
+      "depois": "Observe raminhos e folhas. Procure pequenas carapaças aderentes e confirme se contêm insetos vivos. Algumas cochonilhas deixam melada e fumagina (camada preta de fungos). Vigie se a presença está a aumentar.",
+      "condicoes_preservadas": "Sintomas e presença de cochonilhas"
+    },
+    {
+      "grupo": "Citrinos",
+      "indice": 4,
+      "tipo": "monitorizacao",
+      "meses": [
+        3
+      ],
+      "antes": "Mineira: nas folhas novas, procure galerias sinuosas. Afídeos: veja colónias nos rebentos tenros e auxiliares. Evite podas severas que provoquem muita rebentação.",
+      "depois": "Mineira: nas folhas novas, procure galerias sinuosas. Afídeos: veja colónias nos rebentos tenros e insetos úteis (auxiliares). Evite podas severas que provoquem muita rebentação.",
+      "condicoes_preservadas": "Presença de afídeos e auxiliares"
+    },
+    {
+      "grupo": "Citrinos",
+      "indice": 5,
+      "tipo": "monitorizacao",
+      "meses": [
+        4,
+        5
+      ],
+      "antes": "Mineira: veja galerias nas folhas novas. Cochonilha: procure escamas nas folhas e ramos, melada e auxiliares; elimine focos pequenos quando possível.",
+      "depois": "Mineira: veja galerias nas folhas novas. Cochonilha: procure escamas nas folhas e ramos, melada e insetos úteis (auxiliares); elimine focos pequenos quando possível.",
+      "condicoes_preservadas": "Cochonilha e auxiliares"
+    },
+    {
+      "grupo": "Citrinos",
+      "indice": 6,
+      "tipo": "monitorizacao",
+      "meses": [
+        6
+      ],
+      "antes": "Cochonilha: observe folhas e ramos, especialmente o verso das folhas; procure escamas, melada e auxiliares. Evite intervir por rotina.",
+      "depois": "Cochonilha: observe folhas e ramos, especialmente o verso das folhas; procure escamas, melada e insetos úteis (auxiliares). Evite intervir por rotina.",
+      "condicoes_preservadas": "Cochonilha e auxiliares"
+    },
+    {
+      "grupo": "Citrinos",
+      "indice": 7,
+      "tipo": "monitorizacao",
+      "meses": [
+        7,
+        8,
+        9
+      ],
+      "antes": "Afídeos: procure colónias nos rebentos novos e verifique auxiliares. Cochonilha: observe escamas nas folhas e ramos; remova focos pequenos se possível.",
+      "depois": "Afídeos: procure colónias nos rebentos novos e verifique insetos úteis (auxiliares). Cochonilha: observe escamas nas folhas e ramos; remova focos pequenos se possível.",
+      "condicoes_preservadas": "Afídeos e auxiliares"
+    },
+    {
+      "grupo": "Citrinos",
+      "indice": 8,
+      "tipo": "monitorizacao",
+      "meses": [
+        10,
+        11
+      ],
+      "antes": "Mineira: procure galerias em folhas novas, se houver rebentação. Afídeos: observe rebentos tenros. Cochonilha: procure escamas e melada; preserve os auxiliares.",
+      "depois": "Mineira: procure galerias em folhas novas, se houver rebentação. Afídeos: observe rebentos tenros. Cochonilha: procure escamas e melada; preserve os insetos úteis (auxiliares).",
+      "condicoes_preservadas": "Afídeos, cochonilha e auxiliares"
+    }
+  ]
+}

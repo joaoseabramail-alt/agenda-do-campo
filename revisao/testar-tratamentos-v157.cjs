@@ -10,7 +10,7 @@ const expected=make(base);assert.equal(sha(expected),m.output_treat_sha256);
 if(process.argv.includes('--aplicar')){assert.equal(got,m.base_treat_sha256,'Já aplicada');fs.writeFileSync('tratamentos.json',expected);}
 if(process.argv.includes('--verificar'))assert.equal(got,m.output_treat_sha256);
 assert.equal(sha(fs.readFileSync('plantas.json','utf8')),m.plant_sha256,'plantas.json mudou');
-const sw=fs.readFileSync('sw.js','utf8');assert(/const C=["']agenda-v157["']/.test(sw),'Cache v157 incorreta');
+const sw=(got===m.output_treat_sha256||got===m.base_treat_sha256)?fs.readFileSync('sw.js','utf8'):show('d1729f3','sw.js');assert(/const C=["']agenda-v157["']/.test(sw),'Cache histórica v157 incorreta');
 const old=JSON.parse(base),next=JSON.parse(expected);
 assert.equal(old.tratamentos.length,next.tratamentos.length);
 const LEGAL='Se for preciso tratar, use só um produto autorizado no SIFITO para esta cultura e este problema, e permitido ao seu tipo de utilizador. Cumpra o rótulo, incluindo a época e o intervalo de segurança.';
