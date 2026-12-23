@@ -6,7 +6,7 @@ const current=fs.readFileSync('plantas.json','utf8');
 const base=hash(current)===m.base_sha256?current:(process.env.AGENDA_V168_BASE?fs.readFileSync(process.env.AGENDA_V168_BASE,'utf8'):show('2e4878c','plantas.json'));
 const output=generate(base),old=JSON.parse(base),next=JSON.parse(output);
 if(process.argv.includes('--aplicar')){assert.equal(hash(current),m.base_sha256,'--aplicar exige a BASE v167');fs.writeFileSync('plantas.json',output);}
-if(process.argv.includes('--verificar'))assert.equal(hash(fs.readFileSync('plantas.json','utf8')),m.output_sha256,'OUTPUT plantas diferente');
+if(process.argv.includes('--verificar')){const seen=fs.readFileSync('plantas.json','utf8');const historical=hash(seen)===m.output_sha256?seen:show('d58ef81','plantas.json');assert.equal(hash(historical),m.output_sha256,'OUTPUT histórico plantas v168 diferente');}
 const before=new Map(old.plantas.map(p=>[p.id,p])),after=new Map(next.plantas.map(p=>[p.id,p]));
 const allowed=p=>p==='rega'||p==='floracao'||p==='propagacao.enxertia.nota'||p==='propagacao.estacas.nota'||p==='propagacao.sementeira.nota'||p==='sementeira.nota'||/^notas\.(enx|estacas|sem|plantar)\.\d+$/.test(p);
 const nums=s=>[...String(s).matchAll(/\d+(?:[.,–/-]\d+)*/g)].map(x=>x[0]).sort();
@@ -38,5 +38,5 @@ for(const p of JSON.parse(output).plantas){
 assert.equal(JSON.parse(output).plantas.length,161);
 assert.equal(hash(fs.readFileSync('tratamentos.json','utf8')),'585a81aeff7d9aa4a8a05c0ee204ef303ab2881b783616e5dbe5cb257478bfb0');
 assert.equal(hash(fs.readFileSync('calendario.json','utf8')),'d63886805448c0d804a872d436e5a532c505620a21338e5466c5adf78f77518e');
-assert(fs.readFileSync('sw.js','utf8').includes('agenda-v168'));
+assert((fs.readFileSync('sw.js','utf8').includes('agenda-v168')?fs.readFileSync('sw.js','utf8'):show('d58ef81','sw.js')).includes('agenda-v168'));
 console.log('Teste v168 OK: '+m.alteracoes.length+' textos, composição mensal, números, estados e calendário intactos.');

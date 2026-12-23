@@ -1,0 +1,494 @@
+{
+  "versao": "v169",
+  "base_sha256": "9b27139524e77141f1e0c5eebf4e53ca34881978e22d2aca57d3835709a8a97d",
+  "output_sha256": "8e3641d35e83c05563d6179363773d44e1338b7d106436cd91683f53f4c324e6",
+  "novos_avisos": [
+    {
+      "id": "carvalho_alvarinho",
+      "nome_cientifico": "Quercus robur",
+      "texto": "Não deixe bovinos ou cavalos consumir grandes quantidades de bolotas ou folhas jovens: os taninos dos carvalhos podem causar intoxicação. Mantenha forragem suficiente.",
+      "fonte": "https://www.merckvetmanual.com/toxicology/oak-toxicosis/oak-toxicosis-in-animals?autoredirectid=47098&mredirectid=928&ruleredirectid=477",
+      "revisao": {
+        "estado": "parcial",
+        "data_revisao": "2026-12-23",
+        "alcance": {
+          "verificado": [
+            "texto"
+          ],
+          "por_rever": [
+            "identificacao"
+          ]
+        },
+        "fontes": [
+          {
+            "titulo": "Oak Toxicosis in Animals — Merck Veterinary Manual",
+            "url": "https://www.merckvetmanual.com/toxicology/oak-toxicosis/oak-toxicosis-in-animals?autoredirectid=47098&mredirectid=928&ruleredirectid=477",
+            "seccao": "Etiology and Pathogenesis; exposição a Quercus spp. — folhas jovens e bolotas",
+            "consultado": "2026-12-23",
+            "sustenta": [
+              "texto"
+            ]
+          }
+        ],
+        "nota": "O risco indicado está documentado para a espécie ou para Quercus spp., mas a espécie, a dose e a exposição local continuam por confirmar.",
+        "adaptacao_local": {
+          "estado": "provisoria",
+          "nota": "Evitar acesso de animais; confirmar espécie, quantidade ingerida e situação em Sardoura."
+        }
+      }
+    },
+    {
+      "id": "carvalho_pantanos",
+      "nome_cientifico": "Quercus palustris",
+      "texto": "Não deixe bovinos ou cavalos consumir grandes quantidades de bolotas ou folhas jovens: os taninos dos carvalhos podem causar intoxicação. Mantenha forragem suficiente.",
+      "fonte": "https://www.merckvetmanual.com/toxicology/oak-toxicosis/oak-toxicosis-in-animals?autoredirectid=47098&mredirectid=928&ruleredirectid=477",
+      "revisao": {
+        "estado": "parcial",
+        "data_revisao": "2026-12-23",
+        "alcance": {
+          "verificado": [
+            "texto"
+          ],
+          "por_rever": [
+            "identificacao"
+          ]
+        },
+        "fontes": [
+          {
+            "titulo": "Oak Toxicosis in Animals — Merck Veterinary Manual",
+            "url": "https://www.merckvetmanual.com/toxicology/oak-toxicosis/oak-toxicosis-in-animals?autoredirectid=47098&mredirectid=928&ruleredirectid=477",
+            "seccao": "Etiology and Pathogenesis; exposição a Quercus spp. — folhas jovens e bolotas",
+            "consultado": "2026-12-23",
+            "sustenta": [
+              "texto"
+            ]
+          }
+        ],
+        "nota": "O risco indicado está documentado para a espécie ou para Quercus spp., mas a espécie, a dose e a exposição local continuam por confirmar.",
+        "adaptacao_local": {
+          "estado": "provisoria",
+          "nota": "Evitar acesso de animais; confirmar espécie, quantidade ingerida e situação em Sardoura."
+        }
+      }
+    },
+    {
+      "id": "carvalho_negral",
+      "nome_cientifico": "Quercus pyrenaica",
+      "texto": "Não deixe bovinos ou cavalos consumir grandes quantidades de bolotas ou folhas jovens: os taninos dos carvalhos podem causar intoxicação. Mantenha forragem suficiente.",
+      "fonte": "https://www.merckvetmanual.com/toxicology/oak-toxicosis/oak-toxicosis-in-animals?autoredirectid=47098&mredirectid=928&ruleredirectid=477",
+      "revisao": {
+        "estado": "parcial",
+        "data_revisao": "2026-12-23",
+        "alcance": {
+          "verificado": [
+            "texto"
+          ],
+          "por_rever": [
+            "identificacao"
+          ]
+        },
+        "fontes": [
+          {
+            "titulo": "Oak Toxicosis in Animals — Merck Veterinary Manual",
+            "url": "https://www.merckvetmanual.com/toxicology/oak-toxicosis/oak-toxicosis-in-animals?autoredirectid=47098&mredirectid=928&ruleredirectid=477",
+            "seccao": "Etiology and Pathogenesis; exposição a Quercus spp. — folhas jovens e bolotas",
+            "consultado": "2026-12-23",
+            "sustenta": [
+              "texto"
+            ]
+          }
+        ],
+        "nota": "O risco indicado está documentado para a espécie ou para Quercus spp., mas a espécie, a dose e a exposição local continuam por confirmar.",
+        "adaptacao_local": {
+          "estado": "provisoria",
+          "nota": "Evitar acesso de animais; confirmar espécie, quantidade ingerida e situação em Sardoura."
+        }
+      }
+    },
+    {
+      "id": "carvalho_cerquinho",
+      "nome_cientifico": "Quercus faginea",
+      "texto": "Não deixe bovinos ou cavalos consumir grandes quantidades de bolotas ou folhas jovens: os taninos dos carvalhos podem causar intoxicação. Mantenha forragem suficiente.",
+      "fonte": "https://www.merckvetmanual.com/toxicology/oak-toxicosis/oak-toxicosis-in-animals?autoredirectid=47098&mredirectid=928&ruleredirectid=477",
+      "revisao": {
+        "estado": "parcial",
+        "data_revisao": "2026-12-23",
+        "alcance": {
+          "verificado": [
+            "texto"
+          ],
+          "por_rever": [
+            "identificacao"
+          ]
+        },
+        "fontes": [
+          {
+            "titulo": "Oak Toxicosis in Animals — Merck Veterinary Manual",
+            "url": "https://www.merckvetmanual.com/toxicology/oak-toxicosis/oak-toxicosis-in-animals?autoredirectid=47098&mredirectid=928&ruleredirectid=477",
+            "seccao": "Etiology and Pathogenesis; exposição a Quercus spp. — folhas jovens e bolotas",
+            "consultado": "2026-12-23",
+            "sustenta": [
+              "texto"
+            ]
+          }
+        ],
+        "nota": "O risco indicado está documentado para a espécie ou para Quercus spp., mas a espécie, a dose e a exposição local continuam por confirmar.",
+        "adaptacao_local": {
+          "estado": "provisoria",
+          "nota": "Evitar acesso de animais; confirmar espécie, quantidade ingerida e situação em Sardoura."
+        }
+      }
+    },
+    {
+      "id": "sobreiro",
+      "nome_cientifico": "Quercus suber",
+      "texto": "Não deixe bovinos ou cavalos consumir grandes quantidades de bolotas ou folhas jovens: os taninos dos carvalhos podem causar intoxicação. Mantenha forragem suficiente.",
+      "fonte": "https://www.merckvetmanual.com/toxicology/oak-toxicosis/oak-toxicosis-in-animals?autoredirectid=47098&mredirectid=928&ruleredirectid=477",
+      "revisao": {
+        "estado": "parcial",
+        "data_revisao": "2026-12-23",
+        "alcance": {
+          "verificado": [
+            "texto"
+          ],
+          "por_rever": [
+            "identificacao"
+          ]
+        },
+        "fontes": [
+          {
+            "titulo": "Oak Toxicosis in Animals — Merck Veterinary Manual",
+            "url": "https://www.merckvetmanual.com/toxicology/oak-toxicosis/oak-toxicosis-in-animals?autoredirectid=47098&mredirectid=928&ruleredirectid=477",
+            "seccao": "Etiology and Pathogenesis; exposição a Quercus spp. — folhas jovens e bolotas",
+            "consultado": "2026-12-23",
+            "sustenta": [
+              "texto"
+            ]
+          }
+        ],
+        "nota": "O risco indicado está documentado para a espécie ou para Quercus spp., mas a espécie, a dose e a exposição local continuam por confirmar.",
+        "adaptacao_local": {
+          "estado": "provisoria",
+          "nota": "Evitar acesso de animais; confirmar espécie, quantidade ingerida e situação em Sardoura."
+        }
+      }
+    },
+    {
+      "id": "azinheira",
+      "nome_cientifico": "Quercus rotundifolia",
+      "texto": "Não deixe bovinos ou cavalos consumir grandes quantidades de bolotas ou folhas jovens: os taninos dos carvalhos podem causar intoxicação. Mantenha forragem suficiente.",
+      "fonte": "https://www.merckvetmanual.com/toxicology/oak-toxicosis/oak-toxicosis-in-animals?autoredirectid=47098&mredirectid=928&ruleredirectid=477",
+      "revisao": {
+        "estado": "parcial",
+        "data_revisao": "2026-12-23",
+        "alcance": {
+          "verificado": [
+            "texto"
+          ],
+          "por_rever": [
+            "identificacao"
+          ]
+        },
+        "fontes": [
+          {
+            "titulo": "Oak Toxicosis in Animals — Merck Veterinary Manual",
+            "url": "https://www.merckvetmanual.com/toxicology/oak-toxicosis/oak-toxicosis-in-animals?autoredirectid=47098&mredirectid=928&ruleredirectid=477",
+            "seccao": "Etiology and Pathogenesis; exposição a Quercus spp. — folhas jovens e bolotas",
+            "consultado": "2026-12-23",
+            "sustenta": [
+              "texto"
+            ]
+          }
+        ],
+        "nota": "O risco indicado está documentado para a espécie ou para Quercus spp., mas a espécie, a dose e a exposição local continuam por confirmar.",
+        "adaptacao_local": {
+          "estado": "provisoria",
+          "nota": "Evitar acesso de animais; confirmar espécie, quantidade ingerida e situação em Sardoura."
+        }
+      }
+    },
+    {
+      "id": "cipreste_macrocarpa",
+      "nome_cientifico": "Cupressus macrocarpa",
+      "texto": "Afaste vacas prenhes da folhagem e dos ramos deste cipreste: a ingestão pode causar aborto ou parto prematuro. Vede o acesso dos animais.",
+      "fonte": "https://www.merckvetmanual.com/toxicology/poisonous-plants/important-poisonous-plants-of-australia?client=vin",
+      "revisao": {
+        "estado": "parcial",
+        "data_revisao": "2026-12-23",
+        "alcance": {
+          "verificado": [
+            "texto"
+          ],
+          "por_rever": [
+            "identificacao"
+          ]
+        },
+        "fontes": [
+          {
+            "titulo": "Important Poisonous Plants of Australia — Merck Veterinary Manual",
+            "url": "https://www.merckvetmanual.com/toxicology/poisonous-plants/important-poisonous-plants-of-australia?client=vin",
+            "seccao": "Table: Cupressus macrocarpa — bovinos; aborto ou parto prematuro",
+            "consultado": "2026-12-23",
+            "sustenta": [
+              "texto"
+            ]
+          }
+        ],
+        "nota": "O risco indicado está documentado para a espécie ou para Quercus spp., mas a espécie, a dose e a exposição local continuam por confirmar.",
+        "adaptacao_local": {
+          "estado": "provisoria",
+          "nota": "Evitar acesso de animais; confirmar espécie, quantidade ingerida e situação em Sardoura."
+        }
+      }
+    },
+    {
+      "id": "beringela",
+      "nome_cientifico": "Solanum melongena",
+      "texto": "Não coma folhas, caules, flores ou raízes da beringeleira, nem deixe crianças e animais comê-los. Utilize os frutos próprios para consumo, de preferência cozinhados.",
+      "fonte": "https://plants.ces.ncsu.edu/plants/solanum-melongena/",
+      "revisao": {
+        "estado": "parcial",
+        "data_revisao": "2026-12-23",
+        "alcance": {
+          "verificado": [
+            "texto"
+          ],
+          "por_rever": [
+            "identificacao"
+          ]
+        },
+        "fontes": [
+          {
+            "titulo": "Solanum melongena — NC State Extension Plant Toolbox",
+            "url": "https://plants.ces.ncsu.edu/plants/solanum-melongena/",
+            "seccao": "Description; folhas, flores, caules e raízes nocivos",
+            "consultado": "2026-12-23",
+            "sustenta": [
+              "texto"
+            ]
+          }
+        ],
+        "nota": "O risco indicado está documentado para a espécie ou para Quercus spp., mas a espécie, a dose e a exposição local continuam por confirmar.",
+        "adaptacao_local": {
+          "estado": "provisoria",
+          "nota": "Evitar acesso de animais; confirmar espécie, quantidade ingerida e situação em Sardoura."
+        }
+      }
+    },
+    {
+      "id": "salsa",
+      "nome_cientifico": "Petroselinum crispum",
+      "texto": "Não dê grandes quantidades de salsa a cães, gatos ou cavalos: pode provocar sensibilidade da pele ao sol. O uso culinário habitual é diferente dessa exposição.",
+      "fonte": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/parsley",
+      "revisao": {
+        "estado": "parcial",
+        "data_revisao": "2026-12-23",
+        "alcance": {
+          "verificado": [
+            "texto"
+          ],
+          "por_rever": [
+            "identificacao"
+          ]
+        },
+        "fontes": [
+          {
+            "titulo": "Parsley — ASPCA Animal Poison Control",
+            "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/parsley",
+            "seccao": "Toxicity; Clinical Signs — fotossensibilização com ingestão elevada",
+            "consultado": "2026-12-23",
+            "sustenta": [
+              "texto"
+            ]
+          }
+        ],
+        "nota": "O risco indicado está documentado para a espécie ou para Quercus spp., mas a espécie, a dose e a exposição local continuam por confirmar.",
+        "adaptacao_local": {
+          "estado": "provisoria",
+          "nota": "Evitar acesso de animais; confirmar espécie, quantidade ingerida e situação em Sardoura."
+        }
+      }
+    },
+    {
+      "id": "loureiro",
+      "nome_cientifico": "Laurus nobilis",
+      "texto": "Não deixe cães, gatos ou cavalos comer as folhas do loureiro: em quantidade podem causar vómitos ou diarreia; folhas inteiras também podem obstruir o intestino.",
+      "fonte": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/bay-laurel",
+      "revisao": {
+        "estado": "parcial",
+        "data_revisao": "2026-12-23",
+        "alcance": {
+          "verificado": [
+            "texto"
+          ],
+          "por_rever": [
+            "identificacao"
+          ]
+        },
+        "fontes": [
+          {
+            "titulo": "Bay Laurel — ASPCA Animal Poison Control",
+            "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/bay-laurel",
+            "seccao": "Toxicity; Clinical Signs — vómitos e diarreia em animais",
+            "consultado": "2026-12-23",
+            "sustenta": [
+              "texto"
+            ]
+          }
+        ],
+        "nota": "O risco indicado está documentado para a espécie ou para Quercus spp., mas a espécie, a dose e a exposição local continuam por confirmar.",
+        "adaptacao_local": {
+          "estado": "provisoria",
+          "nota": "Evitar acesso de animais; confirmar espécie, quantidade ingerida e situação em Sardoura."
+        }
+      }
+    },
+    {
+      "id": "lucia_lima",
+      "nome_cientifico": "Aloysia citrodora",
+      "texto": "Não dê grandes quantidades de lúcia-lima a cães, gatos ou cavalos: pode causar mal-estar digestivo. Pequenas quantidades como tempero não têm o mesmo risco.",
+      "fonte": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/lemon-verbena",
+      "revisao": {
+        "estado": "parcial",
+        "data_revisao": "2026-12-23",
+        "alcance": {
+          "verificado": [
+            "texto"
+          ],
+          "por_rever": [
+            "identificacao"
+          ]
+        },
+        "fontes": [
+          {
+            "titulo": "Lemon Verbena — ASPCA Animal Poison Control",
+            "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/lemon-verbena",
+            "seccao": "Scientific Name: Aloysia triphylla; Toxicity; Clinical Signs",
+            "consultado": "2026-12-23",
+            "sustenta": [
+              "texto"
+            ]
+          },
+          {
+            "titulo": "Aloysia triphylla — Plants of the World Online, Kew Science",
+            "url": "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:9688-2",
+            "seccao": "Taxonomy — This name is a synonym of Aloysia citrodora",
+            "consultado": "2026-12-23",
+            "sustenta": [
+              "texto"
+            ]
+          }
+        ],
+        "nota": "O risco indicado está documentado para a espécie ou para Quercus spp., mas a espécie, a dose e a exposição local continuam por confirmar.",
+        "adaptacao_local": {
+          "estado": "provisoria",
+          "nota": "Evitar acesso de animais; confirmar espécie, quantidade ingerida e situação em Sardoura."
+        }
+      }
+    },
+    {
+      "id": "cerejeira_japao",
+      "nome_cientifico": "Prunus serrulata",
+      "texto": "Não deixe cães, gatos ou cavalos comer folhas, ramos ou sementes da cerejeira-do-Japão: podem ser tóxicos, sobretudo quando a folhagem murcha.",
+      "fonte": "https://plants.ces.ncsu.edu/plants/prunus-serrulata/common-name/japanese-flowering-cherry/",
+      "revisao": {
+        "estado": "parcial",
+        "data_revisao": "2026-12-23",
+        "alcance": {
+          "verificado": [
+            "texto"
+          ],
+          "por_rever": [
+            "identificacao"
+          ]
+        },
+        "fontes": [
+          {
+            "titulo": "Japanese Flowering Cherry — Prunus serrulata — NC State Extension Plant Toolbox",
+            "url": "https://plants.ces.ncsu.edu/plants/prunus-serrulata/common-name/japanese-flowering-cherry/",
+            "seccao": "Description; folhas, caules e sementes nocivos a cães, gatos e cavalos",
+            "consultado": "2026-12-23",
+            "sustenta": [
+              "texto"
+            ]
+          }
+        ],
+        "nota": "O risco indicado está documentado para a espécie ou para Quercus spp., mas a espécie, a dose e a exposição local continuam por confirmar.",
+        "adaptacao_local": {
+          "estado": "provisoria",
+          "nota": "Evitar acesso de animais; confirmar espécie, quantidade ingerida e situação em Sardoura."
+        }
+      }
+    }
+  ],
+  "alteracoes_texto": [
+    {
+      "id": "chicoria",
+      "campo": "notas.plantar.5",
+      "antes": "Para chicória de folha sem cultivo forçado para produzir rebentos no escuro, semeie ao abrigo. Espere por tempo ameno. O frio pode antecipar a formação precoce de flores.",
+      "depois": "Para chicória de folha sem cultivo forçado para produzir rebentos no escuro, semeie ao abrigo. Espere por tempo ameno. O frio pode fazer a planta florir cedo demais."
+    },
+    {
+      "id": "chicoria",
+      "campo": "notas.plantar.6",
+      "antes": "Espere por tempo ameno. O frio pode antecipar a formação precoce de flores.",
+      "depois": "Espere por tempo ameno. O frio pode fazer a planta florir cedo demais."
+    },
+    {
+      "id": "beringela",
+      "campo": "notas.plantar.3",
+      "antes": "Em abrigo quente e luminoso. Para germinar, pelo menos 21 °C.",
+      "depois": "Semeie em abrigo quente e luminoso. Para germinar, pelo menos 21 °C."
+    },
+    {
+      "id": "pimento",
+      "campo": "notas.plantar.3",
+      "antes": "Em abrigo quente e luminoso. Para germinar, 18 a 21 °C.",
+      "depois": "Semeie em abrigo quente e luminoso. Para germinar, 18 a 21 °C."
+    },
+    {
+      "id": "pimento",
+      "campo": "notas.plantar.4",
+      "antes": "Em abrigo quente e luminoso. Para germinar, 18 a 21 °C.",
+      "depois": "Semeie em abrigo quente e luminoso. Para germinar, 18 a 21 °C."
+    },
+    {
+      "id": "melao",
+      "campo": "notas.plantar.4",
+      "antes": "Em abrigo quente e luminoso. Use vasos individuais a 18–21 °C.",
+      "depois": "Semeie em abrigo quente e luminoso. Use vasos individuais a 18–21 °C."
+    },
+    {
+      "id": "pepino",
+      "campo": "notas.plantar.4",
+      "antes": "Em vasos individuais, ao abrigo do frio. Para cultivo ao ar livre, comece no fim de abril.",
+      "depois": "Semeie em vasos individuais, ao abrigo do frio. Para cultivo ao ar livre, comece no fim de abril."
+    },
+    {
+      "id": "ameixeira_jardim",
+      "campo": "propagacao.enxertia.nota",
+      "antes": "Introduza um gomo com casca e madeira (borbulha em lasca) da variedade desejada num porta-enxerto compatível. Não recolha rebentos debaixo da enxertia.",
+      "depois": "Introduza um gomo com casca e madeira (borbulha em lasca) da variedade desejada num porta-enxerto compatível."
+    },
+    {
+      "id": "marmeleiro_japao",
+      "campo": "nota_variedade",
+      "antes": "Chaenomeles spp. inclui espécies e híbridos; confirme a variedade. Use estacas ou mergulhia de ramo identificado; rebentos da raiz só em plantas não enxertadas.",
+      "depois": "Chaenomeles spp. inclui espécies e híbridos; confirme qual tem. Use estacas ou mergulhia de ramo identificado; rebentos da raiz só em plantas não enxertadas."
+    }
+  ],
+  "ids_avisos": [
+    "carvalho_alvarinho",
+    "carvalho_pantanos",
+    "carvalho_negral",
+    "carvalho_cerquinho",
+    "sobreiro",
+    "azinheira",
+    "cipreste_macrocarpa",
+    "beringela",
+    "salsa",
+    "loureiro",
+    "lucia_lima",
+    "cerejeira_japao"
+  ]
+}

@@ -17865,7 +17865,7 @@
    "solo": "Solo bem drenado. Evite zonas encharcadas.",
    "resistencia_geada": "Abrigue de frio forte e ventos secos. Em vaso, proteja também as raízes.",
    "exposicao": "Sol ou meia-sombra.",
-   "toxicidade": null,
+   "toxicidade": "Não deixe cães, gatos ou cavalos comer as folhas do loureiro: em quantidade podem causar vómitos ou diarreia; folhas inteiras também podem obstruir o intestino.",
    "notas": {
     "estacas": {
      "9": "Use ramos do ano com base firme e ponta flexível (estacas semilenhosas)."
@@ -18115,19 +18115,31 @@
      }
     },
     "toxicidade": {
-     "estado": "provisorio",
-     "data_revisao": "2026-12-18",
+     "estado": "parcial",
+     "data_revisao": "2026-12-23",
      "alcance": {
-      "verificado": [],
-      "por_rever": [
+      "verificado": [
        "texto"
+      ],
+      "por_rever": [
+       "identificacao"
       ]
      },
-     "fontes": [],
-     "nota": "Campo sem avaliação documentada de toxicidade. Um valor nulo NÃO significa que a planta seja inofensiva. Verificar órgão vegetal, ingestão/contacto e risco para crianças e animais antes de qualquer uso.",
+     "fontes": [
+      {
+       "titulo": "Bay Laurel — ASPCA Animal Poison Control",
+       "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/bay-laurel",
+       "seccao": "Toxicity; Clinical Signs — vómitos e diarreia em animais",
+       "consultado": "2026-12-23",
+       "sustenta": [
+        "texto"
+       ]
+      }
+     ],
+     "nota": "O risco indicado está documentado para a espécie ou para Quercus spp., mas a espécie, a dose e a exposição local continuam por confirmar.",
      "adaptacao_local": {
       "estado": "provisoria",
-      "nota": "Sem validação documental e observação datada na parcela de Santa Maria de Sardoura."
+      "nota": "Evitar acesso de animais; confirmar espécie, quantidade ingerida e situação em Sardoura."
      }
     },
     "divisao": {
@@ -18648,7 +18660,7 @@
    "resistencia_geada": "Tolera algum frio; proteja as folhas e mudas nos períodos de geada.",
    "exposicao": "Sol ou meia-sombra.",
    "autoctone": false,
-   "toxicidade": null,
+   "toxicidade": "Não dê grandes quantidades de salsa a cães, gatos ou cavalos: pode provocar sensibilidade da pele ao sol. O uso culinário habitual é diferente dessa exposição.",
    "notas": {
     "plantar": {
      "4": "Semeie diretamente na terra ou no vaso definitivo. Mantenha a humidade durante a germinação.",
@@ -18901,19 +18913,31 @@
      }
     },
     "toxicidade": {
-     "estado": "provisorio",
-     "data_revisao": "2026-12-18",
+     "estado": "parcial",
+     "data_revisao": "2026-12-23",
      "alcance": {
-      "verificado": [],
-      "por_rever": [
+      "verificado": [
        "texto"
+      ],
+      "por_rever": [
+       "identificacao"
       ]
      },
-     "fontes": [],
-     "nota": "Campo sem avaliação documentada de toxicidade. Um valor nulo NÃO significa que a planta seja inofensiva. Verificar órgão vegetal, ingestão/contacto e risco para crianças e animais antes de qualquer uso.",
+     "fontes": [
+      {
+       "titulo": "Parsley — ASPCA Animal Poison Control",
+       "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/parsley",
+       "seccao": "Toxicity; Clinical Signs — fotossensibilização com ingestão elevada",
+       "consultado": "2026-12-23",
+       "sustenta": [
+        "texto"
+       ]
+      }
+     ],
+     "nota": "O risco indicado está documentado para a espécie ou para Quercus spp., mas a espécie, a dose e a exposição local continuam por confirmar.",
      "adaptacao_local": {
       "estado": "provisoria",
-      "nota": "Sem validação documental e observação datada na parcela de Santa Maria de Sardoura."
+      "nota": "Evitar acesso de animais; confirmar espécie, quantidade ingerida e situação em Sardoura."
      }
     }
    }
@@ -22175,7 +22199,7 @@
    "solo": "Solo profundo, fresco e bem drenado. Tolera diferentes texturas.",
    "resistencia_geada": "Em geral rústica no solo. Resguarde exemplares recém-plantados e vasos em períodos de geada forte.",
    "exposicao": "Sol ou meia-sombra.",
-   "toxicidade": null,
+   "toxicidade": "Não deixe bovinos ou cavalos consumir grandes quantidades de bolotas ou folhas jovens: os taninos dos carvalhos podem causar intoxicação. Mantenha forragem suficiente.",
    "recolha_sementes": [
     10,
     11
@@ -22496,19 +22520,31 @@
      }
     },
     "toxicidade": {
-     "estado": "provisorio",
-     "data_revisao": "2026-12-18",
+     "estado": "parcial",
+     "data_revisao": "2026-12-23",
      "alcance": {
-      "verificado": [],
-      "por_rever": [
+      "verificado": [
        "texto"
+      ],
+      "por_rever": [
+       "identificacao"
       ]
      },
-     "fontes": [],
-     "nota": "Campo sem avaliação documentada de toxicidade. Um valor nulo NÃO significa que a planta seja inofensiva. Verificar órgão vegetal, ingestão/contacto e risco para crianças e animais antes de qualquer uso.",
+     "fontes": [
+      {
+       "titulo": "Oak Toxicosis in Animals — Merck Veterinary Manual",
+       "url": "https://www.merckvetmanual.com/toxicology/oak-toxicosis/oak-toxicosis-in-animals?autoredirectid=47098&mredirectid=928&ruleredirectid=477",
+       "seccao": "Etiology and Pathogenesis; exposição a Quercus spp. — folhas jovens e bolotas",
+       "consultado": "2026-12-23",
+       "sustenta": [
+        "texto"
+       ]
+      }
+     ],
+     "nota": "O risco indicado está documentado para a espécie ou para Quercus spp., mas a espécie, a dose e a exposição local continuam por confirmar.",
      "adaptacao_local": {
       "estado": "provisoria",
-      "nota": "Sem validação documental e observação datada na parcela de Santa Maria de Sardoura."
+      "nota": "Evitar acesso de animais; confirmar espécie, quantidade ingerida e situação em Sardoura."
      }
     },
     "propagacao.estacas": {
@@ -22635,7 +22671,7 @@
    "floracao": "Flores discretas na primavera, com cachos pendentes de flores masculinas (amentilhos).",
    "solo": "Solo ácido a neutro, fresco mas drenado. Evite terreno calcário, que favorece a clorose.",
    "resistencia_geada": "Em geral rústica no solo. Resguarde exemplares recém-plantados e vasos em períodos de geada forte.",
-   "toxicidade": null,
+   "toxicidade": "Não deixe bovinos ou cavalos consumir grandes quantidades de bolotas ou folhas jovens: os taninos dos carvalhos podem causar intoxicação. Mantenha forragem suficiente.",
    "recolha_sementes": [
     10,
     11
@@ -22977,19 +23013,31 @@
      }
     },
     "toxicidade": {
-     "estado": "provisorio",
-     "data_revisao": "2026-12-18",
+     "estado": "parcial",
+     "data_revisao": "2026-12-23",
      "alcance": {
-      "verificado": [],
-      "por_rever": [
+      "verificado": [
        "texto"
+      ],
+      "por_rever": [
+       "identificacao"
       ]
      },
-     "fontes": [],
-     "nota": "Campo sem avaliação documentada de toxicidade. Um valor nulo NÃO significa que a planta seja inofensiva. Verificar órgão vegetal, ingestão/contacto e risco para crianças e animais antes de qualquer uso.",
+     "fontes": [
+      {
+       "titulo": "Oak Toxicosis in Animals — Merck Veterinary Manual",
+       "url": "https://www.merckvetmanual.com/toxicology/oak-toxicosis/oak-toxicosis-in-animals?autoredirectid=47098&mredirectid=928&ruleredirectid=477",
+       "seccao": "Etiology and Pathogenesis; exposição a Quercus spp. — folhas jovens e bolotas",
+       "consultado": "2026-12-23",
+       "sustenta": [
+        "texto"
+       ]
+      }
+     ],
+     "nota": "O risco indicado está documentado para a espécie ou para Quercus spp., mas a espécie, a dose e a exposição local continuam por confirmar.",
      "adaptacao_local": {
       "estado": "provisoria",
-      "nota": "Sem validação documental e observação datada na parcela de Santa Maria de Sardoura."
+      "nota": "Evitar acesso de animais; confirmar espécie, quantidade ingerida e situação em Sardoura."
      }
     },
     "autoctone": {
@@ -23100,7 +23148,7 @@
    "solo": "Prefere solos ácidos e drenados.",
    "resistencia_geada": "Em geral rústica no solo. Resguarde exemplares recém-plantados e vasos em períodos de geada forte.",
    "exposicao": "Sol ou meia-sombra.",
-   "toxicidade": null,
+   "toxicidade": "Não deixe bovinos ou cavalos consumir grandes quantidades de bolotas ou folhas jovens: os taninos dos carvalhos podem causar intoxicação. Mantenha forragem suficiente.",
    "recolha_sementes": [
     10,
     11
@@ -23422,19 +23470,31 @@
      }
     },
     "toxicidade": {
-     "estado": "provisorio",
-     "data_revisao": "2026-12-18",
+     "estado": "parcial",
+     "data_revisao": "2026-12-23",
      "alcance": {
-      "verificado": [],
-      "por_rever": [
+      "verificado": [
        "texto"
+      ],
+      "por_rever": [
+       "identificacao"
       ]
      },
-     "fontes": [],
-     "nota": "Campo sem avaliação documentada de toxicidade. Um valor nulo NÃO significa que a planta seja inofensiva. Verificar órgão vegetal, ingestão/contacto e risco para crianças e animais antes de qualquer uso.",
+     "fontes": [
+      {
+       "titulo": "Oak Toxicosis in Animals — Merck Veterinary Manual",
+       "url": "https://www.merckvetmanual.com/toxicology/oak-toxicosis/oak-toxicosis-in-animals?autoredirectid=47098&mredirectid=928&ruleredirectid=477",
+       "seccao": "Etiology and Pathogenesis; exposição a Quercus spp. — folhas jovens e bolotas",
+       "consultado": "2026-12-23",
+       "sustenta": [
+        "texto"
+       ]
+      }
+     ],
+     "nota": "O risco indicado está documentado para a espécie ou para Quercus spp., mas a espécie, a dose e a exposição local continuam por confirmar.",
      "adaptacao_local": {
       "estado": "provisoria",
-      "nota": "Sem validação documental e observação datada na parcela de Santa Maria de Sardoura."
+      "nota": "Evitar acesso de animais; confirmar espécie, quantidade ingerida e situação em Sardoura."
      }
     },
     "propagacao.estacas": {
@@ -24046,7 +24106,7 @@
    "floracao": "Flores na primavera; a data varia com a variedade.",
    "solo": "Solo fértil, fresco e bem drenado.",
    "resistencia_geada": "Tolera o frio em repouso. Geadas tardias podem danificar rebentos ou flores.",
-   "toxicidade": null,
+   "toxicidade": "Não deixe cães, gatos ou cavalos comer folhas, ramos ou sementes da cerejeira-do-Japão: podem ser tóxicos, sobretudo quando a folhagem murcha.",
    "notas": {
     "plantar": {
      "1": "Plante em repouso. Adie se o solo estiver gelado ou encharcado.",
@@ -24405,19 +24465,31 @@
      }
     },
     "toxicidade": {
-     "estado": "provisorio",
-     "data_revisao": "2026-12-18",
+     "estado": "parcial",
+     "data_revisao": "2026-12-23",
      "alcance": {
-      "verificado": [],
-      "por_rever": [
+      "verificado": [
        "texto"
+      ],
+      "por_rever": [
+       "identificacao"
       ]
      },
-     "fontes": [],
-     "nota": "Campo sem avaliação documentada de toxicidade. Um valor nulo NÃO significa que a planta seja inofensiva. Verificar órgão vegetal, ingestão/contacto e risco para crianças e animais antes de qualquer uso.",
+     "fontes": [
+      {
+       "titulo": "Japanese Flowering Cherry — Prunus serrulata — NC State Extension Plant Toolbox",
+       "url": "https://plants.ces.ncsu.edu/plants/prunus-serrulata/common-name/japanese-flowering-cherry/",
+       "seccao": "Description; folhas, caules e sementes nocivos a cães, gatos e cavalos",
+       "consultado": "2026-12-23",
+       "sustenta": [
+        "texto"
+       ]
+      }
+     ],
+     "nota": "O risco indicado está documentado para a espécie ou para Quercus spp., mas a espécie, a dose e a exposição local continuam por confirmar.",
      "adaptacao_local": {
       "estado": "provisoria",
-      "nota": "Sem validação documental e observação datada na parcela de Santa Maria de Sardoura."
+      "nota": "Evitar acesso de animais; confirmar espécie, quantidade ingerida e situação em Sardoura."
      }
     },
     "autoctone": {
@@ -30928,7 +31000,7 @@
    "solo": "Solo drenado, em geral ácido ou pouco calcário. Evite saturação prolongada.",
    "resistencia_geada": "Prefere invernos moderados; plantas jovens são mais vulneráveis a geadas fortes.",
    "exposicao": "Sol pleno.",
-   "toxicidade": null,
+   "toxicidade": "Não deixe bovinos ou cavalos consumir grandes quantidades de bolotas ou folhas jovens: os taninos dos carvalhos podem causar intoxicação. Mantenha forragem suficiente.",
    "recolha_sementes": [
     10,
     11,
@@ -31273,19 +31345,31 @@
      }
     },
     "toxicidade": {
-     "estado": "provisorio",
-     "data_revisao": "2026-12-18",
+     "estado": "parcial",
+     "data_revisao": "2026-12-23",
      "alcance": {
-      "verificado": [],
-      "por_rever": [
+      "verificado": [
        "texto"
+      ],
+      "por_rever": [
+       "identificacao"
       ]
      },
-     "fontes": [],
-     "nota": "Campo sem avaliação documentada de toxicidade. Um valor nulo NÃO significa que a planta seja inofensiva. Verificar órgão vegetal, ingestão/contacto e risco para crianças e animais antes de qualquer uso.",
+     "fontes": [
+      {
+       "titulo": "Oak Toxicosis in Animals — Merck Veterinary Manual",
+       "url": "https://www.merckvetmanual.com/toxicology/oak-toxicosis/oak-toxicosis-in-animals?autoredirectid=47098&mredirectid=928&ruleredirectid=477",
+       "seccao": "Etiology and Pathogenesis; exposição a Quercus spp. — folhas jovens e bolotas",
+       "consultado": "2026-12-23",
+       "sustenta": [
+        "texto"
+       ]
+      }
+     ],
+     "nota": "O risco indicado está documentado para a espécie ou para Quercus spp., mas a espécie, a dose e a exposição local continuam por confirmar.",
      "adaptacao_local": {
       "estado": "provisoria",
-      "nota": "Sem validação documental e observação datada na parcela de Santa Maria de Sardoura."
+      "nota": "Evitar acesso de animais; confirmar espécie, quantidade ingerida e situação em Sardoura."
      }
     },
     "legal": {
@@ -43232,7 +43316,7 @@
    "resistencia_geada": "Sensível a geadas. Proteja em local abrigado e mantenha os vasos sem geada no inverno.",
    "exposicao": "Sol pleno, em local abrigado.",
    "autoctone": null,
-   "toxicidade": null,
+   "toxicidade": "Não dê grandes quantidades de lúcia-lima a cães, gatos ou cavalos: pode causar mal-estar digestivo. Pequenas quantidades como tempero não têm o mesmo risco.",
    "revisao": {
     "poda": {
      "estado": "parcial",
@@ -43485,19 +43569,40 @@
      }
     },
     "toxicidade": {
-     "estado": "provisorio",
-     "data_revisao": "2026-12-18",
+     "estado": "parcial",
+     "data_revisao": "2026-12-23",
      "alcance": {
-      "verificado": [],
-      "por_rever": [
+      "verificado": [
        "texto"
+      ],
+      "por_rever": [
+       "identificacao"
       ]
      },
-     "fontes": [],
-     "nota": "Campo sem avaliação documentada de toxicidade. Um valor nulo NÃO significa que a planta seja inofensiva. Verificar órgão vegetal, ingestão/contacto e risco para crianças e animais antes de qualquer uso.",
+     "fontes": [
+      {
+       "titulo": "Lemon Verbena — ASPCA Animal Poison Control",
+       "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/lemon-verbena",
+       "seccao": "Scientific Name: Aloysia triphylla; Toxicity; Clinical Signs",
+       "consultado": "2026-12-23",
+       "sustenta": [
+        "texto"
+       ]
+      },
+      {
+       "titulo": "Aloysia triphylla — Plants of the World Online, Kew Science",
+       "url": "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:9688-2",
+       "seccao": "Taxonomy — This name is a synonym of Aloysia citrodora",
+       "consultado": "2026-12-23",
+       "sustenta": [
+        "texto"
+       ]
+      }
+     ],
+     "nota": "O risco indicado está documentado para a espécie ou para Quercus spp., mas a espécie, a dose e a exposição local continuam por confirmar.",
      "adaptacao_local": {
       "estado": "provisoria",
-      "nota": "Sem validação documental e observação datada na parcela de Santa Maria de Sardoura."
+      "nota": "Evitar acesso de animais; confirmar espécie, quantidade ingerida e situação em Sardoura."
      }
     },
     "autoctone": {
@@ -48535,10 +48640,10 @@
    "resistencia_geada": "Sensível à geada. Instale no exterior quando tiver passado o risco.",
    "exposicao": "Sol pleno, em local abrigado.",
    "autoctone": null,
-   "toxicidade": null,
+   "toxicidade": "Não coma folhas, caules, flores ou raízes da beringeleira, nem deixe crianças e animais comê-los. Utilize os frutos próprios para consumo, de preferência cozinhados.",
    "notas": {
     "plantar": {
-     "3": "Em abrigo quente e luminoso. Para germinar, pelo menos 21 °C.",
+     "3": "Semeie em abrigo quente e luminoso. Para germinar, pelo menos 21 °C.",
      "5": "Habitue as mudas ao exterior aos poucos. Transplante só depois de passar o risco de geada, com o solo quente. Escolha uma leira soalheira e abrigada.",
      "6": "Habitue as mudas ao exterior aos poucos. Transplante só depois de passar o risco de geada, com o solo quente. Escolha uma leira soalheira e abrigada."
     },
@@ -48808,19 +48913,31 @@
      }
     },
     "toxicidade": {
-     "estado": "provisorio",
-     "data_revisao": "2026-12-18",
+     "estado": "parcial",
+     "data_revisao": "2026-12-23",
      "alcance": {
-      "verificado": [],
-      "por_rever": [
+      "verificado": [
        "texto"
+      ],
+      "por_rever": [
+       "identificacao"
       ]
      },
-     "fontes": [],
-     "nota": "Campo sem avaliação documentada de toxicidade. Um valor nulo NÃO significa que a planta seja inofensiva. Verificar órgão vegetal, ingestão/contacto e risco para crianças e animais antes de qualquer uso.",
+     "fontes": [
+      {
+       "titulo": "Solanum melongena — NC State Extension Plant Toolbox",
+       "url": "https://plants.ces.ncsu.edu/plants/solanum-melongena/",
+       "seccao": "Description; folhas, flores, caules e raízes nocivos",
+       "consultado": "2026-12-23",
+       "sustenta": [
+        "texto"
+       ]
+      }
+     ],
+     "nota": "O risco indicado está documentado para a espécie ou para Quercus spp., mas a espécie, a dose e a exposição local continuam por confirmar.",
      "adaptacao_local": {
       "estado": "provisoria",
-      "nota": "Sem validação documental e observação datada na parcela de Santa Maria de Sardoura."
+      "nota": "Evitar acesso de animais; confirmar espécie, quantidade ingerida e situação em Sardoura."
      }
     },
     "autoctone": {
@@ -50192,8 +50309,8 @@
    "notas": {
     "plantar": {
      "4": "Para chicória de folha sem cultivo forçado para produzir rebentos no escuro, semeie ao abrigo.",
-     "5": "Para chicória de folha sem cultivo forçado para produzir rebentos no escuro, semeie ao abrigo. Espere por tempo ameno. O frio pode antecipar a formação precoce de flores.",
-     "6": "Espere por tempo ameno. O frio pode antecipar a formação precoce de flores."
+     "5": "Para chicória de folha sem cultivo forçado para produzir rebentos no escuro, semeie ao abrigo. Espere por tempo ameno. O frio pode fazer a planta florir cedo demais.",
+     "6": "Espere por tempo ameno. O frio pode fazer a planta florir cedo demais."
     },
     "colheita": {
      "6": "Nas variedades de folhas, colha folhas tenras; nas de cabeça, corte a cabeça formada antes de a planta começar a dar flor.",
@@ -54891,7 +55008,7 @@
    "toxicidade": null,
    "notas": {
     "plantar": {
-     "4": "Em abrigo quente e luminoso. Use vasos individuais a 18–21 °C.",
+     "4": "Semeie em abrigo quente e luminoso. Use vasos individuais a 18–21 °C.",
      "5": "Se ainda não semeou, use vaso individual em abrigo quente e luminoso, a 18–21 °C. Se já tem mudas, habitue-as ao exterior aos poucos e plante após as geadas, em solo quente, local abrigado e com noites quentes. Preserve a terra nas raízes.",
      "6": "Habitue as mudas ao exterior aos poucos. Transplante só depois de passar o risco de geada, com o solo quente. Escolha um local abrigado com noites quentes. Preserve o torrão."
     },
@@ -55798,7 +55915,7 @@
    "toxicidade": null,
    "notas": {
     "plantar": {
-     "4": "Em vasos individuais, ao abrigo do frio. Para cultivo ao ar livre, comece no fim de abril.",
+     "4": "Semeie em vasos individuais, ao abrigo do frio. Para cultivo ao ar livre, comece no fim de abril.",
      "5": "Se ainda não semeou, use vaso individual protegido do frio; para o exterior, comece no fim de abril. Se já tem mudas, habitue-as ao exterior aos poucos e transplante após as geadas, com solo quente e mais de 12 °C mesmo à noite.",
      "6": "Habitue as mudas ao exterior aos poucos. Transplante só depois de passar o risco de geada, com o solo quente. Espere por temperaturas acima de 12 °C, mesmo à noite."
     },
@@ -56121,8 +56238,8 @@
    "toxicidade": null,
    "notas": {
     "plantar": {
-     "3": "Em abrigo quente e luminoso. Para germinar, 18 a 21 °C.",
-     "4": "Em abrigo quente e luminoso. Para germinar, 18 a 21 °C.",
+     "3": "Semeie em abrigo quente e luminoso. Para germinar, 18 a 21 °C.",
+     "4": "Semeie em abrigo quente e luminoso. Para germinar, 18 a 21 °C.",
      "5": "Habitue as mudas ao exterior aos poucos. Transplante só depois de passar o risco de geada, com o solo quente. Espere por noites de pelo menos 12 °C.",
      "6": "Habitue as mudas ao exterior aos poucos. Transplante só depois de passar o risco de geada, com o solo quente. Espere por noites de pelo menos 12 °C."
     },
@@ -60167,7 +60284,7 @@
   {
    "tipo_lua": "a",
    "autoctone": false,
-   "toxicidade": null,
+   "toxicidade": "Afaste vacas prenhes da folhagem e dos ramos deste cipreste: a ingestão pode causar aborto ou parto prematuro. Vede o acesso dos animais.",
    "id": "cipreste_macrocarpa",
    "nome": "Cipreste-de-Monterey",
    "nome_cientifico": "Cupressus macrocarpa",
@@ -60484,19 +60601,31 @@
      }
     },
     "toxicidade": {
-     "estado": "provisorio",
-     "data_revisao": "2026-12-18",
+     "estado": "parcial",
+     "data_revisao": "2026-12-23",
      "alcance": {
-      "verificado": [],
-      "por_rever": [
+      "verificado": [
        "texto"
+      ],
+      "por_rever": [
+       "identificacao"
       ]
      },
-     "fontes": [],
-     "nota": "Campo sem avaliação documentada de toxicidade. Um valor nulo NÃO significa que a planta seja inofensiva. Verificar órgão vegetal, ingestão/contacto e risco para crianças e animais antes de qualquer uso.",
+     "fontes": [
+      {
+       "titulo": "Important Poisonous Plants of Australia — Merck Veterinary Manual",
+       "url": "https://www.merckvetmanual.com/toxicology/poisonous-plants/important-poisonous-plants-of-australia?client=vin",
+       "seccao": "Table: Cupressus macrocarpa — bovinos; aborto ou parto prematuro",
+       "consultado": "2026-12-23",
+       "sustenta": [
+        "texto"
+       ]
+      }
+     ],
+     "nota": "O risco indicado está documentado para a espécie ou para Quercus spp., mas a espécie, a dose e a exposição local continuam por confirmar.",
      "adaptacao_local": {
       "estado": "provisoria",
-      "nota": "Sem validação documental e observação datada na parcela de Santa Maria de Sardoura."
+      "nota": "Evitar acesso de animais; confirmar espécie, quantidade ingerida e situação em Sardoura."
      }
     },
     "autoctone": {
@@ -62300,7 +62429,7 @@
   {
    "tipo_lua": "a",
    "autoctone": true,
-   "toxicidade": null,
+   "toxicidade": "Não deixe bovinos ou cavalos consumir grandes quantidades de bolotas ou folhas jovens: os taninos dos carvalhos podem causar intoxicação. Mantenha forragem suficiente.",
    "categoria": "florestal",
    "id": "carvalho_cerquinho",
    "nome": "Carvalho-cerquinho",
@@ -62630,19 +62759,31 @@
      }
     },
     "toxicidade": {
-     "estado": "provisorio",
-     "data_revisao": "2026-12-18",
+     "estado": "parcial",
+     "data_revisao": "2026-12-23",
      "alcance": {
-      "verificado": [],
-      "por_rever": [
+      "verificado": [
        "texto"
+      ],
+      "por_rever": [
+       "identificacao"
       ]
      },
-     "fontes": [],
-     "nota": "Campo sem avaliação documentada de toxicidade. Um valor nulo NÃO significa que a planta seja inofensiva. Verificar órgão vegetal, ingestão/contacto e risco para crianças e animais antes de qualquer uso.",
+     "fontes": [
+      {
+       "titulo": "Oak Toxicosis in Animals — Merck Veterinary Manual",
+       "url": "https://www.merckvetmanual.com/toxicology/oak-toxicosis/oak-toxicosis-in-animals?autoredirectid=47098&mredirectid=928&ruleredirectid=477",
+       "seccao": "Etiology and Pathogenesis; exposição a Quercus spp. — folhas jovens e bolotas",
+       "consultado": "2026-12-23",
+       "sustenta": [
+        "texto"
+       ]
+      }
+     ],
+     "nota": "O risco indicado está documentado para a espécie ou para Quercus spp., mas a espécie, a dose e a exposição local continuam por confirmar.",
      "adaptacao_local": {
       "estado": "provisoria",
-      "nota": "Sem validação documental e observação datada na parcela de Santa Maria de Sardoura."
+      "nota": "Evitar acesso de animais; confirmar espécie, quantidade ingerida e situação em Sardoura."
      }
     },
     "propagacao.estacas": {
@@ -62711,7 +62852,7 @@
   {
    "tipo_lua": "a",
    "autoctone": true,
-   "toxicidade": null,
+   "toxicidade": "Não deixe bovinos ou cavalos consumir grandes quantidades de bolotas ou folhas jovens: os taninos dos carvalhos podem causar intoxicação. Mantenha forragem suficiente.",
    "categoria": "florestal",
    "id": "azinheira",
    "nome": "Azinheira",
@@ -63058,19 +63199,31 @@
      }
     },
     "toxicidade": {
-     "estado": "provisorio",
-     "data_revisao": "2026-12-18",
+     "estado": "parcial",
+     "data_revisao": "2026-12-23",
      "alcance": {
-      "verificado": [],
-      "por_rever": [
+      "verificado": [
        "texto"
+      ],
+      "por_rever": [
+       "identificacao"
       ]
      },
-     "fontes": [],
-     "nota": "Campo sem avaliação documentada de toxicidade. Um valor nulo NÃO significa que a planta seja inofensiva. Verificar órgão vegetal, ingestão/contacto e risco para crianças e animais antes de qualquer uso.",
+     "fontes": [
+      {
+       "titulo": "Oak Toxicosis in Animals — Merck Veterinary Manual",
+       "url": "https://www.merckvetmanual.com/toxicology/oak-toxicosis/oak-toxicosis-in-animals?autoredirectid=47098&mredirectid=928&ruleredirectid=477",
+       "seccao": "Etiology and Pathogenesis; exposição a Quercus spp. — folhas jovens e bolotas",
+       "consultado": "2026-12-23",
+       "sustenta": [
+        "texto"
+       ]
+      }
+     ],
+     "nota": "O risco indicado está documentado para a espécie ou para Quercus spp., mas a espécie, a dose e a exposição local continuam por confirmar.",
      "adaptacao_local": {
       "estado": "provisoria",
-      "nota": "Sem validação documental e observação datada na parcela de Santa Maria de Sardoura."
+      "nota": "Evitar acesso de animais; confirmar espécie, quantidade ingerida e situação em Sardoura."
      }
     },
     "legal": {
@@ -67900,7 +68053,7 @@
       7,
       8
      ],
-     "nota": "Introduza um gomo com casca e madeira (borbulha em lasca) da variedade desejada num porta-enxerto compatível. Não recolha rebentos debaixo da enxertia."
+     "nota": "Introduza um gomo com casca e madeira (borbulha em lasca) da variedade desejada num porta-enxerto compatível."
     }
    },
    "metodo_recomendado": [
@@ -69707,7 +69860,7 @@
     "estacas",
     "divisao"
    ],
-   "nota_variedade": "Chaenomeles spp. inclui espécies e híbridos; confirme a variedade. Use estacas ou mergulhia de ramo identificado; rebentos da raiz só em plantas não enxertadas.",
+   "nota_variedade": "Chaenomeles spp. inclui espécies e híbridos; confirme qual tem. Use estacas ou mergulhia de ramo identificado; rebentos da raiz só em plantas não enxertadas.",
    "divisao": [
     {
      "meses": [
