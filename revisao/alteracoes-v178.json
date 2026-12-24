@@ -1,0 +1,51 @@
+{
+ "versao": "v178",
+ "base_commit": "5c8c001",
+ "base_sha256": "af348ef1702f50ba7534a54434efc0136633b37219e68d0f67a9bf1bff042b90",
+ "output_sha256": "8c757340346a28ed6aa3016a2af4f2ec4fb668fb32a57fcfdbc67522fec7a3d9",
+ "tratamentos_sha256": "12cacb9ea28f4acb024899d0260761c3216960437d7a74faa287b9af95f1b736",
+ "calendario_sha256": "d63886805448c0d804a872d436e5a532c505620a21338e5466c5adf78f77518e",
+ "cache": "agenda-v178",
+ "alteracoes": [
+  {
+   "nome": "Crisântemo",
+   "antes": "O contacto com crisantemos pode provocar alergia na pele. Use luvas se notar irritação.",
+   "depois": "O contacto com crisantemos pode provocar alergia na pele. Use luvas se notar irritação. Não deixe cães, gatos ou cavalos comer a planta; se ocorrer, contacte o veterinário.",
+   "fonte_nova": {
+    "titulo": "ASPCA — Chrysanthemum",
+    "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/chrysanthemum",
+    "seccao": "Chrysanthemum spp.; toxicidade para cães, gatos e cavalos",
+    "consultado": "2026-12-24",
+    "sustenta": [
+     "texto"
+    ]
+   }
+  },
+  {
+   "nome": "Ginkgo",
+   "antes": "A polpa que reveste a semente pode irritar a pele e causar mal-estar por ingestão. Use luvas.",
+   "depois": "A polpa que reveste a semente pode irritar a pele e causar mal-estar por ingestão. Use luvas. Em pessoas, não ingira a polpa e mantenha-a longe das crianças.",
+   "fonte_nova": null
+  },
+  {
+   "nome": "Loendro",
+   "antes": "Toda a planta é muito tóxica por ingestão, mesmo seca. Use luvas, não queime os ramos e não deixe folhas ou restos de poda ao alcance dos animais.",
+   "depois": "Toda a planta é muito tóxica por ingestão, mesmo seca. Use luvas, não queime os ramos e não deixe folhas ou restos de poda ao alcance dos animais. Impeça a ingestão por pessoas e animais.",
+   "fonte_nova": null
+  },
+  {
+   "nome": "Glicínia",
+   "antes": "Não ingira nenhuma parte da planta. Atenção especial às sementes e vagens.",
+   "depois": "Não ingira nenhuma parte da planta. Atenção especial às sementes e vagens. Impeça a ingestão por pessoas e animais; se ocorrer, procure ajuda médica ou veterinária.",
+   "fonte_nova": {
+    "titulo": "ASPCA — Wisteria",
+    "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/wisteria",
+    "seccao": "Wisteria spp.; toxicidade para cães, gatos e cavalos; sinais clínicos",
+    "consultado": "2026-12-24",
+    "sustenta": [
+     "texto"
+    ]
+   }
+  }
+ ]
+}

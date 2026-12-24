@@ -26558,7 +26558,7 @@
    "categoria": "ornamental",
    "folha": "caduca",
    "tipo_lua": "a",
-   "toxicidade": "A polpa que reveste a semente pode irritar a pele e causar mal-estar por ingestão. Use luvas.",
+   "toxicidade": "A polpa que reveste a semente pode irritar a pele e causar mal-estar por ingestão. Use luvas. Em pessoas, não ingira a polpa e mantenha-a longe das crianças.",
    "propagacao": {
     "estacas": {
      "dificuldade": 2,
@@ -36322,7 +36322,7 @@
    "resistencia_geada": "A tolerância varia entre espécies e variedades. Confirme a resistência ao frio da planta identificada.",
    "exposicao": "Sol pleno.",
    "autoctone": null,
-   "toxicidade": "O contacto com crisantemos pode provocar alergia na pele. Use luvas se notar irritação.",
+   "toxicidade": "O contacto com crisantemos pode provocar alergia na pele. Use luvas se notar irritação. Não deixe cães, gatos ou cavalos comer a planta; se ocorrer, contacte o veterinário.",
    "revisao": {
     "propagacao.estacas": {
      "estado": "parcial",
@@ -36594,7 +36594,7 @@
     },
     "toxicidade": {
      "estado": "parcial",
-     "data_revisao": "2026-12-18",
+     "data_revisao": "2026-12-24",
      "alcance": {
       "verificado": [
        "texto"
@@ -36609,6 +36609,15 @@
        "url": "https://www.rhs.org.uk/prevention-protection/potentially-harmful-garden-plants",
        "seccao": "Chrysanthemum — skin allergen",
        "consultado": "2026-12-18",
+       "sustenta": [
+        "texto"
+       ]
+      },
+      {
+       "titulo": "ASPCA — Chrysanthemum",
+       "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/chrysanthemum",
+       "seccao": "Chrysanthemum spp.; toxicidade para cães, gatos e cavalos",
+       "consultado": "2026-12-24",
        "sustenta": [
         "texto"
        ]
@@ -38452,7 +38461,7 @@
    "categoria": "ornamental",
    "folha": "caduca",
    "tipo_lua": "a",
-   "toxicidade": "Não ingira nenhuma parte da planta. Atenção especial às sementes e vagens.",
+   "toxicidade": "Não ingira nenhuma parte da planta. Atenção especial às sementes e vagens. Impeça a ingestão por pessoas e animais; se ocorrer, procure ajuda médica ou veterinária.",
    "propagacao": {
     "estacas": {
      "dificuldade": 2,
@@ -38732,7 +38741,7 @@
     },
     "toxicidade": {
      "estado": "confirmado",
-     "data_revisao": "2026-12-17",
+     "data_revisao": "2026-12-24",
      "alcance": {
       "verificado": [
        "texto"
@@ -38745,6 +38754,15 @@
        "url": "https://www.poison.org/articles/virginia-creeper-and-wisteria-toxicity-192",
        "seccao": "Toxicidade e precauções",
        "consultado": "2026-12-17",
+       "sustenta": [
+        "texto"
+       ]
+      },
+      {
+       "titulo": "ASPCA — Wisteria",
+       "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/wisteria",
+       "seccao": "Wisteria spp.; toxicidade para cães, gatos e cavalos; sinais clínicos",
+       "consultado": "2026-12-24",
        "sustenta": [
         "texto"
        ]
@@ -42660,7 +42678,7 @@
    "tipo_lua": "a",
    "exposicao": "Sol pleno, ao abrigo.",
    "autoctone": true,
-   "toxicidade": "Toda a planta é muito tóxica por ingestão, mesmo seca. Use luvas, não queime os ramos e não deixe folhas ou restos de poda ao alcance dos animais.",
+   "toxicidade": "Toda a planta é muito tóxica por ingestão, mesmo seca. Use luvas, não queime os ramos e não deixe folhas ou restos de poda ao alcance dos animais. Impeça a ingestão por pessoas e animais.",
    "propagacao": {
     "estacas": {
      "dificuldade": 1,

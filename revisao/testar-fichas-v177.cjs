@@ -30,7 +30,12 @@ for(let i=0;i<original.plantas.length;i++){
 }
 assert.equal(edits,3);assert.equal(allNew,allOld+1);
 for(const [file,expected] of [['tratamentos.json',m.tratamentos_sha256],['calendario.json',m.calendario_sha256]]){const atual=fs.readFileSync(file,'utf8');assert.equal(sha(sha(atual)===expected?atual:show('9132eb1',file)),expected,'Ficheiro imutável: '+file);}
-const sw=fs.readFileSync('sw.js','utf8');if(process.argv.includes('--verificar'))assert(sw.includes('agenda-v177'),'Cache v177');
+const sw=fs.readFileSync('sw.js','utf8');
+if(process.argv.includes('--verificar')){
+ const historicalSw=sw.includes('agenda-v177')?sw:show('5c8c001','sw.js');
+ assert(historicalSw.includes('agenda-v177'),'Cache histórica v177');
+ const localPlant=fs.readFileSync('plantas.json','utf8');
+ assert.equal(sha(sha(localPlant)===m.output_sha256?localPlant:show('5c8c001','plantas.json')),m.output_sha256,'OUTPUT plantas v177');
+}
 if(process.argv.includes('--aplicar')){assert.equal(localHash,m.base_sha256,'--aplicar requer v176 em plantas.json');fs.writeFileSync('plantas.json',out);}
-if(process.argv.includes('--verificar'))assert.equal(sha(fs.readFileSync('plantas.json','utf8')),m.output_sha256);
 console.log(`Teste v177 OK: ${edits} avisos, ${allOld} avisos de origem, ${allNew} finais; outros dados imutáveis`);
