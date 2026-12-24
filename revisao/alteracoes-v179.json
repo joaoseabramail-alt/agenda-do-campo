@@ -1,0 +1,278 @@
+{
+ "versao": "v179",
+ "base_commit": "a7bbe99",
+ "base_sha256": "8c757340346a28ed6aa3016a2af4f2ec4fb668fb32a57fcfdbc67522fec7a3d9",
+ "output_sha256": "134437dcebe9effbd9c853b1cbe4366035d74b5a9a877c8630fbe8ce7d4fb392",
+ "tratamentos_sha256": "12cacb9ea28f4acb024899d0260761c3216960437d7a74faa287b9af95f1b736",
+ "calendario_sha256": "d63886805448c0d804a872d436e5a532c505620a21338e5466c5adf78f77518e",
+ "cache": "agenda-v179",
+ "alteracoes": [
+  {
+   "nome": "Ameixeira",
+   "antes": "Não mastigue o interior do caroço. Não deixe cabras, ovelhas, bovinos ou cavalos comer ramos cortados ou folhas murchas: podem libertar cianeto.",
+   "depois": "Não mastigue o interior do caroço. Não deixe cabras, ovelhas, bovinos, cavalos, cães ou gatos comer ramos cortados ou folhas murchas: podem libertar cianeto.",
+   "fonte_nova": {
+    "titulo": "ASPCA — Plum",
+    "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/plum",
+    "seccao": "Scientific Name; Toxicity — toxic to dogs, cats and horses",
+    "consultado": "2026-12-24",
+    "sustenta": [
+     "texto"
+    ]
+   }
+  },
+  {
+   "nome": "Amendoeira",
+   "antes": "Não coma amêndoas amargas nem as use cruas: podem libertar cianeto. Afaste de cabras, ovelhas, bovinos e cavalos ramos cortados e folhas murchas.",
+   "depois": "Não coma amêndoas amargas nem as use cruas: podem libertar cianeto. Afaste de cabras, ovelhas, bovinos, cavalos, cães e gatos ramos cortados e folhas murchas.",
+   "fonte_nova": {
+    "titulo": "ASPCA — Cherry",
+    "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/cherry",
+    "seccao": "Scientific Name; Toxicity — toxic to dogs, cats and horses",
+    "consultado": "2026-12-24",
+    "sustenta": [
+     "texto"
+    ]
+   }
+  },
+  {
+   "nome": "Cerejeira",
+   "antes": "Não mastigue nem triture caroços. Afaste de cabras, ovelhas, bovinos e cavalos ramos cortados e folhas murchas: podem libertar cianeto.",
+   "depois": "Não mastigue nem triture caroços. Afaste de cabras, ovelhas, bovinos, cavalos, cães e gatos ramos cortados e folhas murchas: podem libertar cianeto.",
+   "fonte_nova": {
+    "titulo": "ASPCA — Sweet Cherry",
+    "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/sweet-cherry",
+    "seccao": "Scientific Name; Toxicity — toxic to dogs, cats and horses",
+    "consultado": "2026-12-24",
+    "sustenta": [
+     "texto"
+    ]
+   }
+  },
+  {
+   "nome": "Cerejeira-brava",
+   "antes": "Não mastigue nem triture caroços. Afaste de cabras, ovelhas, bovinos e cavalos ramos cortados e folhas murchas: podem libertar cianeto.",
+   "depois": "Não mastigue nem triture caroços. Afaste de cabras, ovelhas, bovinos, cavalos, cães e gatos ramos cortados e folhas murchas: podem libertar cianeto.",
+   "fonte_nova": {
+    "titulo": "ASPCA — Sweet Cherry",
+    "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/sweet-cherry",
+    "seccao": "Scientific Name; Toxicity — toxic to dogs, cats and horses",
+    "consultado": "2026-12-24",
+    "sustenta": [
+     "texto"
+    ]
+   }
+  },
+  {
+   "nome": "Damasqueiro",
+   "antes": "Não coma o interior do caroço do damasco: pode libertar cianeto; a polpa madura é comestível. Afaste ramos cortados e folhas murchas de cabras, ovelhas, bovinos e cavalos.",
+   "depois": "Não coma o interior do caroço do damasco: pode libertar cianeto; a polpa madura é comestível. Afaste ramos cortados e folhas murchas de cabras, ovelhas, bovinos, cavalos, cães e gatos.",
+   "fonte_nova": {
+    "titulo": "ASPCA — Apricot",
+    "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/apricot",
+    "seccao": "Scientific Name; Toxicity — toxic to dogs, cats and horses",
+    "consultado": "2026-12-24",
+    "sustenta": [
+     "texto"
+    ]
+   }
+  },
+  {
+   "nome": "Pessegueiro",
+   "antes": "Não coma o interior do caroço: pode libertar cianeto. Retire o caroço antes de triturar o fruto. Afaste ramos cortados e folhas murchas de cabras, ovelhas, bovinos e cavalos.",
+   "depois": "Não coma o interior do caroço: pode libertar cianeto. Retire o caroço antes de triturar o fruto. Afaste ramos cortados e folhas murchas de cabras, ovelhas, bovinos, cavalos, cães e gatos.",
+   "fonte_nova": {
+    "titulo": "ASPCA — Peach",
+    "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/peach",
+    "seccao": "Scientific Name; Toxicity — toxic to dogs, cats and horses",
+    "consultado": "2026-12-24",
+    "sustenta": [
+     "texto"
+    ]
+   }
+  },
+  {
+   "nome": "Nectarina",
+   "antes": "Não coma o interior do caroço: pode libertar cianeto. Retire o caroço antes de triturar o fruto. Afaste ramos cortados e folhas murchas de cabras, ovelhas, bovinos e cavalos.",
+   "depois": "Não coma o interior do caroço: pode libertar cianeto. Retire o caroço antes de triturar o fruto. Afaste ramos cortados e folhas murchas de cabras, ovelhas, bovinos, cavalos, cães e gatos.",
+   "fonte_nova": {
+    "titulo": "ASPCA — Peach",
+    "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/peach",
+    "seccao": "Scientific Name; Toxicity — toxic to dogs, cats and horses",
+    "consultado": "2026-12-24",
+    "sustenta": [
+     "texto"
+    ]
+   }
+  },
+  {
+   "nome": "Azereiro",
+   "antes": "Não coma folhas nem sementes, nem use as folhas na cozinha: podem libertar cianeto. Afaste ramos podados e folhas murchas de cabras, ovelhas, bovinos e cavalos.",
+   "depois": "Não coma folhas nem sementes, nem use as folhas na cozinha: podem libertar cianeto. Afaste ramos podados e folhas murchas de cabras, ovelhas, bovinos, cavalos, cães e gatos.",
+   "fonte_nova": {
+    "titulo": "ASPCA — Cherry",
+    "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/cherry",
+    "seccao": "Scientific Name; Toxicity — toxic to dogs, cats and horses",
+    "consultado": "2026-12-24",
+    "sustenta": [
+     "texto"
+    ]
+   }
+  },
+  {
+   "nome": "Louro-cerejo",
+   "antes": "Não coma folhas nem sementes nem as use na cozinha: podem libertar cianeto. Afaste ramos cortados e folhas murchas de cabras, ovelhas, bovinos e cavalos.",
+   "depois": "Não coma folhas nem sementes nem as use na cozinha: podem libertar cianeto. Afaste ramos cortados e folhas murchas de cabras, ovelhas, bovinos, cavalos, cães e gatos.",
+   "fonte_nova": {
+    "titulo": "ASPCA — Cherry",
+    "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/cherry",
+    "seccao": "Scientific Name; Toxicity — toxic to dogs, cats and horses",
+    "consultado": "2026-12-24",
+    "sustenta": [
+     "texto"
+    ]
+   }
+  },
+  {
+   "nome": "Ameixeira-de-jardim (mirabolano)",
+   "antes": "Confirme a espécie. A polpa madura é comestível; retire os caroços antes de fazer sumo. Não mastigue as sementes: podem libertar cianeto. Afaste ramos cortados e folhas murchas de cabras, ovelhas, bovinos e cavalos.",
+   "depois": "Confirme a espécie. A polpa madura é comestível; retire os caroços antes de fazer sumo. Não mastigue as sementes: podem libertar cianeto. Afaste ramos cortados e folhas murchas de cabras, ovelhas, bovinos, cavalos, cães e gatos.",
+   "fonte_nova": {
+    "titulo": "ASPCA — Cherry",
+    "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/cherry",
+    "seccao": "Scientific Name; Toxicity — toxic to dogs, cats and horses",
+    "consultado": "2026-12-24",
+    "sustenta": [
+     "texto"
+    ]
+   }
+  },
+  {
+   "nome": "Laranjeira",
+   "antes": "Não dê folhas, cascas ou restos de laranja a cães e gatos; podem irritar o aparelho digestivo, sobretudo em grande quantidade. Em pessoas, o sumo ou casca na pele seguidos de sol podem provocar reação; lave a pele e evite o sol após contacto.",
+   "depois": "Não dê folhas, cascas ou restos de laranja a cães, gatos e cavalos; podem irritar o aparelho digestivo, sobretudo em grande quantidade. Em pessoas, o sumo ou casca na pele seguidos de sol podem provocar reação; lave a pele e evite o sol após contacto.",
+   "fonte_nova": {
+    "titulo": "ASPCA — Orange",
+    "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/orange",
+    "seccao": "Scientific Name; Toxicity — toxic to dogs, cats and horses",
+    "consultado": "2026-12-24",
+    "sustenta": [
+     "texto"
+    ]
+   }
+  },
+  {
+   "nome": "Azálea",
+   "antes": "Não deixe cabras, ovelhas, vacas, cães ou gatos comer folhas, flores ou restos de poda de azálea: podem provocar intoxicação grave.",
+   "depois": "Não deixe cabras, ovelhas, vacas, cavalos, cães ou gatos comer folhas, flores ou restos de poda de azálea: podem provocar intoxicação grave.",
+   "fonte_nova": {
+    "titulo": "ASPCA — Azalea",
+    "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/azalea",
+    "seccao": "Scientific Name; Toxicity — toxic to dogs, cats and horses",
+    "consultado": "2026-12-24",
+    "sustenta": [
+     "texto"
+    ]
+   }
+  },
+  {
+   "nome": "Sardinheira",
+   "antes": "Folhas e outras partes de Pelargonium podem causar vómitos ou irritação em cães e gatos. Impeça que os animais as mastiguem.",
+   "depois": "Folhas e outras partes de Pelargonium podem causar vómitos ou irritação em cães, gatos e cavalos. Impeça que os animais as mastiguem.",
+   "fonte_nova": null
+  },
+  {
+   "nome": "Alho",
+   "antes": "O alho pode irritar a pele e é tóxico para cães e gatos. Grandes quantidades podem provocar anemia em animais de criação, sobretudo bovinos e porcos; evite dá-lo ao gado.",
+   "depois": "O alho pode irritar a pele e é tóxico para cães, gatos e cavalos. Grandes quantidades podem provocar anemia em animais de criação, sobretudo bovinos e porcos; evite dá-lo ao gado.",
+   "fonte_nova": {
+    "titulo": "ASPCA — Garlic",
+    "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/garlic",
+    "seccao": "Scientific Name; Toxicity — toxic to dogs, cats and horses",
+    "consultado": "2026-12-24",
+    "sustenta": [
+     "texto"
+    ]
+   }
+  },
+  {
+   "nome": "Alho-francês",
+   "antes": "Não dê alho-francês a cães ou gatos, cru ou cozinhado. Evite fornecê-lo em grandes quantidades ao gado, sobretudo bovinos e porcos: pode causar anemia.",
+   "depois": "Não dê alho-francês a cães, gatos ou cavalos, cru ou cozinhado. Evite fornecê-lo em grandes quantidades ao gado, sobretudo bovinos e porcos: pode causar anemia.",
+   "fonte_nova": null
+  },
+  {
+   "nome": "Cebola",
+   "antes": "Não dê cebola crua nem cozinhada a cães ou gatos. Grandes quantidades podem provocar anemia no gado, sobretudo bovinos e porcos; evite fornecê-la.",
+   "depois": "Não dê cebola crua nem cozinhada a cães, gatos ou cavalos. Grandes quantidades podem provocar anemia no gado, sobretudo bovinos e porcos; evite fornecê-la.",
+   "fonte_nova": {
+    "titulo": "ASPCA — Onion",
+    "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/onion",
+    "seccao": "Scientific Name; Toxicity — toxic to dogs, cats and horses",
+    "consultado": "2026-12-24",
+    "sustenta": [
+     "texto"
+    ]
+   }
+  },
+  {
+   "nome": "Azevinho",
+   "antes": "Não coma as bagas. A ingestão pode causar vómitos e diarreia.",
+   "depois": "Não coma as bagas. A ingestão pode causar vómitos e diarreia em pessoas, cães, gatos e cavalos. Afaste bagas e folhas dos animais.",
+   "fonte_nova": {
+    "titulo": "ASPCA — English Holly",
+    "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/english-holly",
+    "seccao": "Scientific Name; Toxicity — toxic to dogs, cats and horses",
+    "consultado": "2026-12-24",
+    "sustenta": [
+     "texto"
+    ]
+   }
+  },
+  {
+   "nome": "Jacinto",
+   "antes": "Não ingira os bolbos. Podem irritar a pele. Use luvas.",
+   "depois": "Não ingira os bolbos nem deixe cães, gatos ou cavalos comê-los. Podem irritar a pele. Use luvas.",
+   "fonte_nova": {
+    "titulo": "ASPCA — Hyacinth",
+    "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/hyacinth",
+    "seccao": "Scientific Name; Toxicity — toxic to dogs, cats and horses",
+    "consultado": "2026-12-24",
+    "sustenta": [
+     "texto"
+    ]
+   }
+  },
+  {
+   "nome": "Narciso",
+   "antes": "Toda a planta é tóxica por ingestão, sobretudo o bolbo. Guarde os bolbos separados das cebolas.",
+   "depois": "Toda a planta é tóxica por ingestão em pessoas, cães, gatos e cavalos, sobretudo o bolbo. Guarde os bolbos separados das cebolas.",
+   "fonte_nova": {
+    "titulo": "ASPCA — Narcissus",
+    "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/narcissus",
+    "seccao": "Scientific Name; Toxicity — toxic to dogs, cats and horses",
+    "consultado": "2026-12-24",
+    "sustenta": [
+     "texto"
+    ]
+   }
+  },
+  {
+   "nome": "Tulipa",
+   "antes": "Não ingira os bolbos. Podem irritar a pele. Use luvas.",
+   "depois": "Não ingira os bolbos nem deixe cães, gatos ou cavalos comê-los. Podem irritar a pele. Use luvas.",
+   "fonte_nova": {
+    "titulo": "ASPCA — Tulip",
+    "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/tulip",
+    "seccao": "Scientific Name; Toxicity — toxic to dogs, cats and horses",
+    "consultado": "2026-12-24",
+    "sustenta": [
+     "texto"
+    ]
+   }
+  }
+ ],
+ "inalterada": [
+  "Figueira"
+ ]
+}

@@ -79,7 +79,7 @@
    "resistencia_geada": "Flores e frutos recém-formados são sensíveis às geadas tardias. Evite fundos onde se acumule ar frio.",
    "exposicao": "Sol pleno, em local abrigado.",
    "autoctone": null,
-   "toxicidade": "Não mastigue o interior do caroço. Não deixe cabras, ovelhas, bovinos ou cavalos comer ramos cortados ou folhas murchas: podem libertar cianeto.",
+   "toxicidade": "Não mastigue o interior do caroço. Não deixe cabras, ovelhas, bovinos, cavalos, cães ou gatos comer ramos cortados ou folhas murchas: podem libertar cianeto.",
    "notas": {
     "enx": {
      "2": "Faça à inglesa (cortes oblíquos unidos), com ramo e porta-enxerto jovens ainda em repouso.",
@@ -453,7 +453,7 @@
     },
     "toxicidade": {
      "estado": "parcial",
-     "data_revisao": "2026-12-23",
+     "data_revisao": "2026-12-24",
      "alcance": {
       "verificado": [
        "texto"
@@ -477,6 +477,15 @@
        "url": "https://www.merckvetmanual.com/toxicology/cyanide-poisoning/cyanide-poisoning-in-animals",
        "seccao": "Plants in Etiology of Cyanide Poisoning; Prunus spp.; wilting, freezing, crushing",
        "consultado": "2026-12-23",
+       "sustenta": [
+        "texto"
+       ]
+      },
+      {
+       "titulo": "ASPCA — Plum",
+       "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/plum",
+       "seccao": "Scientific Name; Toxicity — toxic to dogs, cats and horses",
+       "consultado": "2026-12-24",
        "sustenta": [
         "texto"
        ]
@@ -612,7 +621,7 @@
    "resistencia_geada": "Flores e frutos recém-formados são sensíveis às geadas tardias. Evite fundos onde se acumule ar frio.",
    "exposicao": "Sol pleno.",
    "autoctone": false,
-   "toxicidade": "Não coma amêndoas amargas nem as use cruas: podem libertar cianeto. Afaste de cabras, ovelhas, bovinos e cavalos ramos cortados e folhas murchas.",
+   "toxicidade": "Não coma amêndoas amargas nem as use cruas: podem libertar cianeto. Afaste de cabras, ovelhas, bovinos, cavalos, cães e gatos ramos cortados e folhas murchas.",
    "notas": {
     "podas": {},
     "plantar": {
@@ -1021,7 +1030,7 @@
     },
     "toxicidade": {
      "estado": "parcial",
-     "data_revisao": "2026-12-23",
+     "data_revisao": "2026-12-24",
      "alcance": {
       "verificado": [
        "texto"
@@ -1045,6 +1054,15 @@
        "url": "https://www.merckvetmanual.com/toxicology/cyanide-poisoning/cyanide-poisoning-in-animals",
        "seccao": "Plants in Etiology of Cyanide Poisoning; Prunus spp.; wilting, freezing, crushing | Plants in Etiology of Cyanide Poisoning — table; Plant cyanogenesis in response to environmental stressors",
        "consultado": "2026-12-23",
+       "sustenta": [
+        "texto"
+       ]
+      },
+      {
+       "titulo": "ASPCA — Cherry",
+       "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/cherry",
+       "seccao": "Scientific Name; Toxicity — toxic to dogs, cats and horses",
+       "consultado": "2026-12-24",
        "sustenta": [
         "texto"
        ]
@@ -2956,7 +2974,7 @@
    "resistencia_geada": "Flores e frutos recém-formados são sensíveis às geadas tardias. Evite fundos onde se acumule ar frio.",
    "exposicao": "Sol pleno, em local abrigado.",
    "autoctone": true,
-   "toxicidade": "Não mastigue nem triture caroços. Afaste de cabras, ovelhas, bovinos e cavalos ramos cortados e folhas murchas: podem libertar cianeto.",
+   "toxicidade": "Não mastigue nem triture caroços. Afaste de cabras, ovelhas, bovinos, cavalos, cães e gatos ramos cortados e folhas murchas: podem libertar cianeto.",
    "notas": {
     "enx": {
      "3": "Só no fim do mês, com porta-enxerto ativo: use ramo do ano anterior, cortado em repouso e guardado no frio.",
@@ -3348,7 +3366,7 @@
     },
     "toxicidade": {
      "estado": "parcial",
-     "data_revisao": "2026-12-23",
+     "data_revisao": "2026-12-24",
      "alcance": {
       "verificado": [
        "texto"
@@ -3372,6 +3390,15 @@
        "url": "https://www.merckvetmanual.com/toxicology/cyanide-poisoning/cyanide-poisoning-in-animals",
        "seccao": "Plants in Etiology of Cyanide Poisoning; Prunus spp.; wilting, freezing, crushing",
        "consultado": "2026-12-23",
+       "sustenta": [
+        "texto"
+       ]
+      },
+      {
+       "titulo": "ASPCA — Sweet Cherry",
+       "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/sweet-cherry",
+       "seccao": "Scientific Name; Toxicity — toxic to dogs, cats and horses",
+       "consultado": "2026-12-24",
        "sustenta": [
         "texto"
        ]
@@ -3514,7 +3541,7 @@
    "resistencia_geada": "Sensível a geada, sobretudo nas plantas jovens, rebentos e frutos. A tolerância depende da variedade e da duração do frio.",
    "exposicao": "Sol pleno, em local abrigado.",
    "autoctone": null,
-   "toxicidade": "Não dê folhas, cascas ou restos de laranja a cães e gatos; podem irritar o aparelho digestivo, sobretudo em grande quantidade. Em pessoas, o sumo ou casca na pele seguidos de sol podem provocar reação; lave a pele e evite o sol após contacto.",
+   "toxicidade": "Não dê folhas, cascas ou restos de laranja a cães, gatos e cavalos; podem irritar o aparelho digestivo, sobretudo em grande quantidade. Em pessoas, o sumo ou casca na pele seguidos de sol podem provocar reação; lave a pele e evite o sol após contacto.",
    "notas": {
     "podas": {},
     "enx": {
@@ -3930,6 +3957,15 @@
        "titulo": "Orange and Sunlight: A Recipe for Blisters — relato clínico",
        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5506369/",
        "seccao": "Case report — fitofotodermatite por laranja e exposição solar",
+       "consultado": "2026-12-24",
+       "sustenta": [
+        "texto"
+       ]
+      },
+      {
+       "titulo": "ASPCA — Orange",
+       "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/orange",
+       "seccao": "Scientific Name; Toxicity — toxic to dogs, cats and horses",
        "consultado": "2026-12-24",
        "sustenta": [
         "texto"
@@ -5249,7 +5285,7 @@
    "resistencia_geada": "Flores e frutos recém-formados são sensíveis às geadas tardias. Evite fundos onde se acumule ar frio.",
    "exposicao": "Sol pleno, em local abrigado.",
    "autoctone": null,
-   "toxicidade": "Não coma o interior do caroço do damasco: pode libertar cianeto; a polpa madura é comestível. Afaste ramos cortados e folhas murchas de cabras, ovelhas, bovinos e cavalos.",
+   "toxicidade": "Não coma o interior do caroço do damasco: pode libertar cianeto; a polpa madura é comestível. Afaste ramos cortados e folhas murchas de cabras, ovelhas, bovinos, cavalos, cães e gatos.",
    "notas": {
     "enx": {
      "2": "Em viveiro protegido, faça à inglesa com lingueta (cortes oblíquos encaixados) num porta-enxerto jovem ainda em repouso.",
@@ -5617,7 +5653,7 @@
     },
     "toxicidade": {
      "estado": "parcial",
-     "data_revisao": "2026-12-23",
+     "data_revisao": "2026-12-24",
      "alcance": {
       "verificado": [
        "texto"
@@ -5641,6 +5677,15 @@
        "url": "https://www.merckvetmanual.com/toxicology/cyanide-poisoning/cyanide-poisoning-in-animals",
        "seccao": "Plants in Etiology of Cyanide Poisoning; Prunus spp.; wilting, freezing, crushing | Plants in Etiology of Cyanide Poisoning — table; Plant cyanogenesis in response to environmental stressors",
        "consultado": "2026-12-23",
+       "sustenta": [
+        "texto"
+       ]
+      },
+      {
+       "titulo": "ASPCA — Apricot",
+       "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/apricot",
+       "seccao": "Scientific Name; Toxicity — toxic to dogs, cats and horses",
+       "consultado": "2026-12-24",
        "sustenta": [
         "texto"
        ]
@@ -8930,7 +8975,7 @@
    "resistencia_geada": "Flores e frutos recém-formados são sensíveis às geadas tardias. Evite fundos onde se acumule ar frio.",
    "exposicao": "Sol pleno, em local abrigado.",
    "autoctone": null,
-   "toxicidade": "Não coma o interior do caroço: pode libertar cianeto. Retire o caroço antes de triturar o fruto. Afaste ramos cortados e folhas murchas de cabras, ovelhas, bovinos e cavalos.",
+   "toxicidade": "Não coma o interior do caroço: pode libertar cianeto. Retire o caroço antes de triturar o fruto. Afaste ramos cortados e folhas murchas de cabras, ovelhas, bovinos, cavalos, cães e gatos.",
    "metodo_recomendado": [
     "enxertia"
    ],
@@ -9275,7 +9320,7 @@
     },
     "toxicidade": {
      "estado": "parcial",
-     "data_revisao": "2026-12-23",
+     "data_revisao": "2026-12-24",
      "alcance": {
       "verificado": [
        "texto"
@@ -9299,6 +9344,15 @@
        "url": "https://www.merckvetmanual.com/toxicology/cyanide-poisoning/cyanide-poisoning-in-animals",
        "seccao": "Plants in Etiology of Cyanide Poisoning; Prunus spp.; wilting, freezing, crushing | Plants in Etiology of Cyanide Poisoning — table; Plant cyanogenesis in response to environmental stressors",
        "consultado": "2026-12-23",
+       "sustenta": [
+        "texto"
+       ]
+      },
+      {
+       "titulo": "ASPCA — Peach",
+       "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/peach",
+       "seccao": "Scientific Name; Toxicity — toxic to dogs, cats and horses",
+       "consultado": "2026-12-24",
        "sustenta": [
         "texto"
        ]
@@ -11650,7 +11704,7 @@
    "resistencia_geada": "Flores e frutos recém-formados são sensíveis às geadas tardias. Evite fundos onde se acumule ar frio.",
    "exposicao": "Sol pleno, em local abrigado.",
    "autoctone": null,
-   "toxicidade": "Não coma o interior do caroço: pode libertar cianeto. Retire o caroço antes de triturar o fruto. Afaste ramos cortados e folhas murchas de cabras, ovelhas, bovinos e cavalos.",
+   "toxicidade": "Não coma o interior do caroço: pode libertar cianeto. Retire o caroço antes de triturar o fruto. Afaste ramos cortados e folhas murchas de cabras, ovelhas, bovinos, cavalos, cães e gatos.",
    "notas": {
     "podas": {},
     "enx": {
@@ -11997,7 +12051,7 @@
     },
     "toxicidade": {
      "estado": "parcial",
-     "data_revisao": "2026-12-23",
+     "data_revisao": "2026-12-24",
      "alcance": {
       "verificado": [
        "texto"
@@ -12021,6 +12075,15 @@
        "url": "https://www.merckvetmanual.com/toxicology/cyanide-poisoning/cyanide-poisoning-in-animals",
        "seccao": "Plants in Etiology of Cyanide Poisoning; Prunus spp.; wilting, freezing, crushing | Plants in Etiology of Cyanide Poisoning — table; Plant cyanogenesis in response to environmental stressors",
        "consultado": "2026-12-23",
+       "sustenta": [
+        "texto"
+       ]
+      },
+      {
+       "titulo": "ASPCA — Peach",
+       "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/peach",
+       "seccao": "Scientific Name; Toxicity — toxic to dogs, cats and horses",
+       "consultado": "2026-12-24",
        "sustenta": [
         "texto"
        ]
@@ -20737,7 +20800,7 @@
    "folha": "persistente",
    "tipo_lua": "a",
    "autoctone": true,
-   "toxicidade": "Não coma folhas nem sementes, nem use as folhas na cozinha: podem libertar cianeto. Afaste ramos podados e folhas murchas de cabras, ovelhas, bovinos e cavalos.",
+   "toxicidade": "Não coma folhas nem sementes, nem use as folhas na cozinha: podem libertar cianeto. Afaste ramos podados e folhas murchas de cabras, ovelhas, bovinos, cavalos, cães e gatos.",
    "propagacao": {
     "estacas": {
      "dificuldade": 2,
@@ -20887,7 +20950,7 @@
     },
     "toxicidade": {
      "estado": "confirmado",
-     "data_revisao": "2026-12-23",
+     "data_revisao": "2026-12-24",
      "alcance": {
       "verificado": [
        "texto"
@@ -20909,6 +20972,15 @@
        "url": "https://www.merckvetmanual.com/toxicology/cyanide-poisoning/cyanide-poisoning-in-animals",
        "seccao": "Plants in Etiology of Cyanide Poisoning; Prunus spp.; wilting, freezing, crushing | Plants in Etiology of Cyanide Poisoning — table; Plant cyanogenesis in response to environmental stressors",
        "consultado": "2026-12-23",
+       "sustenta": [
+        "texto"
+       ]
+      },
+      {
+       "titulo": "ASPCA — Cherry",
+       "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/cherry",
+       "seccao": "Scientific Name; Toxicity — toxic to dogs, cats and horses",
+       "consultado": "2026-12-24",
        "sustenta": [
         "texto"
        ]
@@ -21246,7 +21318,7 @@
    "tipo_lua": "a",
    "autoctone": true,
    "exposicao": "Sol ou meia-sombra.",
-   "toxicidade": "Não coma as bagas. A ingestão pode causar vómitos e diarreia.",
+   "toxicidade": "Não coma as bagas. A ingestão pode causar vómitos e diarreia em pessoas, cães, gatos e cavalos. Afaste bagas e folhas dos animais.",
    "legal": "Não arranque, corte, transporte nem venda azevinho espontâneo em Portugal continental, salvo exceções legais licenciadas. Use plantas de origem legal. Decreto-Lei n.º 423/89.",
    "propagacao": {
     "estacas": {
@@ -21444,7 +21516,7 @@
     },
     "toxicidade": {
      "estado": "confirmado",
-     "data_revisao": "2026-12-17",
+     "data_revisao": "2026-12-24",
      "alcance": {
       "verificado": [
        "texto"
@@ -21457,6 +21529,15 @@
        "url": "https://plants.ces.ncsu.edu/plants/ilex-aquifolium/common-name/common-holly/",
        "seccao": "Toxicidade",
        "consultado": "2026-12-17",
+       "sustenta": [
+        "texto"
+       ]
+      },
+      {
+       "titulo": "ASPCA — English Holly",
+       "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/english-holly",
+       "seccao": "Scientific Name; Toxicity — toxic to dogs, cats and horses",
+       "consultado": "2026-12-24",
        "sustenta": [
         "texto"
        ]
@@ -23758,7 +23839,7 @@
    "solo": "Solo profundo, fértil e drenado.",
    "resistencia_geada": "Tolera o frio em repouso. Geadas tardias podem danificar rebentos ou flores.",
    "exposicao": "Sol pleno.",
-   "toxicidade": "Não mastigue nem triture caroços. Afaste de cabras, ovelhas, bovinos e cavalos ramos cortados e folhas murchas: podem libertar cianeto.",
+   "toxicidade": "Não mastigue nem triture caroços. Afaste de cabras, ovelhas, bovinos, cavalos, cães e gatos ramos cortados e folhas murchas: podem libertar cianeto.",
    "notas": {
     "podas": {
      "6": "Em verão seco, escolha ramos bem espaçados; retire os concorrentes e cruzados pela base, com cortes pequenos. Evite o inverno para reduzir o risco de cancro.",
@@ -24056,7 +24137,7 @@
     },
     "toxicidade": {
      "estado": "parcial",
-     "data_revisao": "2026-12-23",
+     "data_revisao": "2026-12-24",
      "alcance": {
       "verificado": [
        "texto"
@@ -24080,6 +24161,15 @@
        "url": "https://www.merckvetmanual.com/toxicology/cyanide-poisoning/cyanide-poisoning-in-animals",
        "seccao": "Plants in Etiology of Cyanide Poisoning; Prunus spp.; wilting, freezing, crushing",
        "consultado": "2026-12-23",
+       "sustenta": [
+        "texto"
+       ]
+      },
+      {
+       "titulo": "ASPCA — Sweet Cherry",
+       "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/sweet-cherry",
+       "seccao": "Scientific Name; Toxicity — toxic to dogs, cats and horses",
+       "consultado": "2026-12-24",
        "sustenta": [
         "texto"
        ]
@@ -33916,7 +34006,7 @@
    "categoria": "ornamental",
    "folha": "persistente",
    "tipo_lua": "a",
-   "toxicidade": "Não deixe cabras, ovelhas, vacas, cães ou gatos comer folhas, flores ou restos de poda de azálea: podem provocar intoxicação grave.",
+   "toxicidade": "Não deixe cabras, ovelhas, vacas, cavalos, cães ou gatos comer folhas, flores ou restos de poda de azálea: podem provocar intoxicação grave.",
    "propagacao": {
     "estacas": {
      "dificuldade": 2,
@@ -34109,7 +34199,7 @@
     },
     "toxicidade": {
      "estado": "confirmado",
-     "data_revisao": "2026-12-23",
+     "data_revisao": "2026-12-24",
      "alcance": {
       "verificado": [
        "texto"
@@ -34131,6 +34221,15 @@
        "url": "https://www.merckvetmanual.com/toxicology/poisonous-plants/houseplants-and-ornamentals-toxic-to-animals",
        "seccao": "Toxicity of Plants Containing Grayanotoxin; Cardiac Glycoside; Cyanogenic Glycoside",
        "consultado": "2026-12-23",
+       "sustenta": [
+        "texto"
+       ]
+      },
+      {
+       "titulo": "ASPCA — Azalea",
+       "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/azalea",
+       "seccao": "Scientific Name; Toxicity — toxic to dogs, cats and horses",
+       "consultado": "2026-12-24",
        "sustenta": [
         "texto"
        ]
@@ -43128,7 +43227,7 @@
    "categoria": "ornamental",
    "folha": "persistente",
    "tipo_lua": "a",
-   "toxicidade": "Não coma folhas nem sementes nem as use na cozinha: podem libertar cianeto. Afaste ramos cortados e folhas murchas de cabras, ovelhas, bovinos e cavalos.",
+   "toxicidade": "Não coma folhas nem sementes nem as use na cozinha: podem libertar cianeto. Afaste ramos cortados e folhas murchas de cabras, ovelhas, bovinos, cavalos, cães e gatos.",
    "propagacao": {
     "estacas": {
      "dificuldade": 1,
@@ -43243,7 +43342,7 @@
     },
     "toxicidade": {
      "estado": "confirmado",
-     "data_revisao": "2026-12-23",
+     "data_revisao": "2026-12-24",
      "alcance": {
       "verificado": [
        "texto"
@@ -43265,6 +43364,15 @@
        "url": "https://www.merckvetmanual.com/toxicology/cyanide-poisoning/cyanide-poisoning-in-animals",
        "seccao": "Plants in Etiology of Cyanide Poisoning; Prunus spp.; wilting, freezing, crushing | Plants in Etiology of Cyanide Poisoning — table; Plant cyanogenesis in response to environmental stressors",
        "consultado": "2026-12-23",
+       "sustenta": [
+        "texto"
+       ]
+      },
+      {
+       "titulo": "ASPCA — Cherry",
+       "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/cherry",
+       "seccao": "Scientific Name; Toxicity — toxic to dogs, cats and horses",
+       "consultado": "2026-12-24",
        "sustenta": [
         "texto"
        ]
@@ -45879,7 +45987,7 @@
    "resistencia_geada": "Sensível a geadas. Proteja em local abrigado e mantenha os vasos sem geada no inverno.",
    "exposicao": "Sol pleno.",
    "autoctone": null,
-   "toxicidade": "Folhas e outras partes de Pelargonium podem causar vómitos ou irritação em cães e gatos. Impeça que os animais as mastiguem.",
+   "toxicidade": "Folhas e outras partes de Pelargonium podem causar vómitos ou irritação em cães, gatos e cavalos. Impeça que os animais as mastiguem.",
    "foto": "Pelargonium",
    "revisao": {
     "poda": {
@@ -46152,7 +46260,7 @@
     },
     "toxicidade": {
      "estado": "parcial",
-     "data_revisao": "2026-12-23",
+     "data_revisao": "2026-12-24",
      "alcance": {
       "verificado": [
        "texto"
@@ -47741,7 +47849,7 @@
    "resistencia_geada": "Variedades de outono podem passar o inverno no solo drenado. Proteja rebentos de geadas fortes.",
    "exposicao": "Sol pleno.",
    "autoctone": null,
-   "toxicidade": "O alho pode irritar a pele e é tóxico para cães e gatos. Grandes quantidades podem provocar anemia em animais de criação, sobretudo bovinos e porcos; evite dá-lo ao gado.",
+   "toxicidade": "O alho pode irritar a pele e é tóxico para cães, gatos e cavalos. Grandes quantidades podem provocar anemia em animais de criação, sobretudo bovinos e porcos; evite dá-lo ao gado.",
    "notas": {
     "plantar": {
      "1": "Use dentes sãos em solo bem drenado. No fim do inverno escolha alho de plantação de primavera.",
@@ -47950,7 +48058,7 @@
     },
     "toxicidade": {
      "estado": "parcial",
-     "data_revisao": "2026-12-23",
+     "data_revisao": "2026-12-24",
      "alcance": {
       "verificado": [
        "texto"
@@ -47983,6 +48091,15 @@
        "url": "https://www.merckvetmanual.com/special-pet-topics/poisoning/plants-poisonous-to-animals?media=full",
        "seccao": "Allium susceptibility: cattle, pigs, horses, dogs, sheep and goats",
        "consultado": "2026-12-23",
+       "sustenta": [
+        "texto"
+       ]
+      },
+      {
+       "titulo": "ASPCA — Garlic",
+       "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/garlic",
+       "seccao": "Scientific Name; Toxicity — toxic to dogs, cats and horses",
+       "consultado": "2026-12-24",
        "sustenta": [
         "texto"
        ]
@@ -48056,7 +48173,7 @@
    "resistencia_geada": "As variedades de inverno toleram mais frio do que as de verão.",
    "exposicao": "Sol pleno.",
    "autoctone": null,
-   "toxicidade": "Não dê alho-francês a cães ou gatos, cru ou cozinhado. Evite fornecê-lo em grandes quantidades ao gado, sobretudo bovinos e porcos: pode causar anemia.",
+   "toxicidade": "Não dê alho-francês a cães, gatos ou cavalos, cru ou cozinhado. Evite fornecê-lo em grandes quantidades ao gado, sobretudo bovinos e porcos: pode causar anemia.",
    "revisao": {
     "sementeira": {
      "estado": "parcial",
@@ -48307,7 +48424,7 @@
     },
     "toxicidade": {
      "estado": "parcial",
-     "data_revisao": "2026-12-23",
+     "data_revisao": "2026-12-24",
      "alcance": {
       "verificado": [
        "texto"
@@ -50065,7 +50182,7 @@
    "resistencia_geada": "Variedades de outono já bem enraizadas toleram algum frio. Proteja mudas e variedades mais sensíveis de geadas fortes.",
    "exposicao": "Sol pleno.",
    "autoctone": null,
-   "toxicidade": "Não dê cebola crua nem cozinhada a cães ou gatos. Grandes quantidades podem provocar anemia no gado, sobretudo bovinos e porcos; evite fornecê-la.",
+   "toxicidade": "Não dê cebola crua nem cozinhada a cães, gatos ou cavalos. Grandes quantidades podem provocar anemia no gado, sobretudo bovinos e porcos; evite fornecê-la.",
    "notas": {
     "plantar": {
      "1": "Para passar o inverno, escolha uma variedade de outono.",
@@ -50334,7 +50451,7 @@
     },
     "toxicidade": {
      "estado": "parcial",
-     "data_revisao": "2026-12-23",
+     "data_revisao": "2026-12-24",
      "alcance": {
       "verificado": [
        "texto"
@@ -50367,6 +50484,15 @@
        "url": "https://www.merckvetmanual.com/special-pet-topics/poisoning/plants-poisonous-to-animals?media=full",
        "seccao": "Allium susceptibility: cattle, pigs, horses, dogs, sheep and goats",
        "consultado": "2026-12-23",
+       "sustenta": [
+        "texto"
+       ]
+      },
+      {
+       "titulo": "ASPCA — Onion",
+       "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/onion",
+       "seccao": "Scientific Name; Toxicity — toxic to dogs, cats and horses",
+       "consultado": "2026-12-24",
        "sustenta": [
         "texto"
        ]
@@ -58405,7 +58531,7 @@
    "categoria": "bolbo",
    "folha": "anual",
    "tipo_lua": "r",
-   "toxicidade": "Não ingira os bolbos. Podem irritar a pele. Use luvas.",
+   "toxicidade": "Não ingira os bolbos nem deixe cães, gatos ou cavalos comê-los. Podem irritar a pele. Use luvas.",
    "propagacao": {},
    "poda": [],
    "plantacao": {
@@ -58435,7 +58561,7 @@
    "revisao": {
     "toxicidade": {
      "estado": "confirmado",
-     "data_revisao": "2026-12-17",
+     "data_revisao": "2026-12-24",
      "alcance": {
       "verificado": [
        "texto"
@@ -58448,6 +58574,15 @@
        "url": "https://plants.ces.ncsu.edu/plants/hyacinthus-orientalis/",
        "seccao": "Toxicidade",
        "consultado": "2026-12-17",
+       "sustenta": [
+        "texto"
+       ]
+      },
+      {
+       "titulo": "ASPCA — Hyacinth",
+       "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/hyacinth",
+       "seccao": "Scientific Name; Toxicity — toxic to dogs, cats and horses",
+       "consultado": "2026-12-24",
        "sustenta": [
         "texto"
        ]
@@ -58712,7 +58847,7 @@
    "categoria": "bolbo",
    "folha": "anual",
    "tipo_lua": "r",
-   "toxicidade": "Toda a planta é tóxica por ingestão, sobretudo o bolbo. Guarde os bolbos separados das cebolas.",
+   "toxicidade": "Toda a planta é tóxica por ingestão em pessoas, cães, gatos e cavalos, sobretudo o bolbo. Guarde os bolbos separados das cebolas.",
    "propagacao": {},
    "poda": [],
    "plantacao": {
@@ -58748,7 +58883,7 @@
    "revisao": {
     "toxicidade": {
      "estado": "confirmado",
-     "data_revisao": "2026-12-17",
+     "data_revisao": "2026-12-24",
      "alcance": {
       "verificado": [
        "texto"
@@ -58761,6 +58896,15 @@
        "url": "https://www.poison.org/articles/daffodils",
        "seccao": "Toxicidade",
        "consultado": "2026-12-17",
+       "sustenta": [
+        "texto"
+       ]
+      },
+      {
+       "titulo": "ASPCA — Narcissus",
+       "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/narcissus",
+       "seccao": "Scientific Name; Toxicity — toxic to dogs, cats and horses",
+       "consultado": "2026-12-24",
        "sustenta": [
         "texto"
        ]
@@ -59042,7 +59186,7 @@
    "categoria": "bolbo",
    "folha": "anual",
    "tipo_lua": "r",
-   "toxicidade": "Não ingira os bolbos. Podem irritar a pele. Use luvas.",
+   "toxicidade": "Não ingira os bolbos nem deixe cães, gatos ou cavalos comê-los. Podem irritar a pele. Use luvas.",
    "propagacao": {},
    "poda": [],
    "plantacao": {
@@ -59071,7 +59215,7 @@
    "revisao": {
     "toxicidade": {
      "estado": "confirmado",
-     "data_revisao": "2026-12-17",
+     "data_revisao": "2026-12-24",
      "alcance": {
       "verificado": [
        "texto"
@@ -59084,6 +59228,15 @@
        "url": "https://www.rhs.org.uk/plants/tulip/growing-guide",
        "seccao": "Toxicidade",
        "consultado": "2026-12-17",
+       "sustenta": [
+        "texto"
+       ]
+      },
+      {
+       "titulo": "ASPCA — Tulip",
+       "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/tulip",
+       "seccao": "Scientific Name; Toxicity — toxic to dogs, cats and horses",
+       "consultado": "2026-12-24",
        "sustenta": [
         "texto"
        ]
@@ -68788,7 +68941,7 @@
    "resistencia_geada": "Rústica no solo; as flores precoces podem queimar com geadas tardias.",
    "exposicao": "Sol pleno.",
    "autoctone": false,
-   "toxicidade": "Confirme a espécie. A polpa madura é comestível; retire os caroços antes de fazer sumo. Não mastigue as sementes: podem libertar cianeto. Afaste ramos cortados e folhas murchas de cabras, ovelhas, bovinos e cavalos.",
+   "toxicidade": "Confirme a espécie. A polpa madura é comestível; retire os caroços antes de fazer sumo. Não mastigue as sementes: podem libertar cianeto. Afaste ramos cortados e folhas murchas de cabras, ovelhas, bovinos, cavalos, cães e gatos.",
    "notas": {
     "estacas": {
      "1": "",
@@ -68947,7 +69100,7 @@
     },
     "toxicidade": {
      "estado": "confirmado",
-     "data_revisao": "2026-12-23",
+     "data_revisao": "2026-12-24",
      "alcance": {
       "verificado": [
        "texto"
@@ -68969,6 +69122,15 @@
        "url": "https://www.merckvetmanual.com/toxicology/cyanide-poisoning/cyanide-poisoning-in-animals",
        "seccao": "Plants in Etiology of Cyanide Poisoning; Prunus spp.; wilting, freezing, crushing | Plants in Etiology of Cyanide Poisoning — table; Plant cyanogenesis in response to environmental stressors",
        "consultado": "2026-12-23",
+       "sustenta": [
+        "texto"
+       ]
+      },
+      {
+       "titulo": "ASPCA — Cherry",
+       "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/cherry",
+       "seccao": "Scientific Name; Toxicity — toxic to dogs, cats and horses",
+       "consultado": "2026-12-24",
        "sustenta": [
         "texto"
        ]
