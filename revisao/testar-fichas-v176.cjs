@@ -47,8 +47,11 @@ for(let i=0;i<original.plantas.length;i++){
 assert.deepEqual([changed,risks,safe,provisional],[12,7,5,46]);
 for(const [f,h] of [['tratamentos.json',m.tratamentos_sha256],['calendario.json',m.calendario_sha256]]){
  const local=fs.readFileSync(f,'utf8');const historical=sha(local)===h?local:show('d8b0bd1',f);
- assert.equal(sha(historical),h,'Ficheiro histórico: '+f);
+ assert.equal(sha(historical),h,'Ficheiro histórico da BASE v175: '+f);
+ assert.equal(sha(show('9132eb1',f)),h,'OUTPUT publicado v176: '+f);
 }
+assert.equal(sha(show('9132eb1','plantas.json')),m.output_plantas_sha256,'OUTPUT plantas v176 publicado');
+assert(show('9132eb1','sw.js').includes('agenda-v176'),'SW do commit v176 publicado');
 if(process.argv.includes('--aplicar')){assert.equal(current,m.base_plantas_sha256,'--aplicar exige plantas.json v175');fs.writeFileSync('plantas.json',out);}
-if(process.argv.includes('--verificar')){assert.equal(sha(fs.readFileSync('plantas.json','utf8')),m.output_plantas_sha256);assert(fs.readFileSync('sw.js','utf8').includes('agenda-v176'));}
+if(process.argv.includes('--verificar')){assert.equal(sha(show('9132eb1','plantas.json')),m.output_plantas_sha256);assert(show('9132eb1','sw.js').includes('agenda-v176'));}
 console.log(`Teste v176 OK: 161 fichas, 58 examinadas, ${risks} avisos, ${safe} não tóxicas, ${provisional} provisórias`);

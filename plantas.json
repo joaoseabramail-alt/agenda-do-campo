@@ -3514,7 +3514,7 @@
    "resistencia_geada": "Sensível a geada, sobretudo nas plantas jovens, rebentos e frutos. A tolerância depende da variedade e da duração do frio.",
    "exposicao": "Sol pleno, em local abrigado.",
    "autoctone": null,
-   "toxicidade": "Não dê folhas, cascas ou restos de laranja a cães e gatos; podem irritar o aparelho digestivo, sobretudo em grande quantidade.",
+   "toxicidade": "Não dê folhas, cascas ou restos de laranja a cães e gatos; podem irritar o aparelho digestivo, sobretudo em grande quantidade. Em pessoas, o sumo ou casca na pele seguidos de sol podem provocar reação; lave a pele e evite o sol após contacto.",
    "notas": {
     "podas": {},
     "enx": {
@@ -3898,7 +3898,7 @@
     },
     "toxicidade": {
      "estado": "parcial",
-     "data_revisao": "2026-12-23",
+     "data_revisao": "2026-12-24",
      "alcance": {
       "verificado": [
        "texto"
@@ -3916,9 +3916,27 @@
        "sustenta": [
         "texto"
        ]
+      },
+      {
+       "titulo": "NC State Extension — Citrus × sinensis",
+       "url": "https://plants.ces.ncsu.edu/plants/citrus-x-sinensis/",
+       "seccao": "Contact dermatitis; bergapten; the fruit is edible",
+       "consultado": "2026-12-24",
+       "sustenta": [
+        "texto"
+       ]
+      },
+      {
+       "titulo": "Orange and Sunlight: A Recipe for Blisters — relato clínico",
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5506369/",
+       "seccao": "Case report — fitofotodermatite por laranja e exposição solar",
+       "consultado": "2026-12-24",
+       "sustenta": [
+        "texto"
+       ]
       }
      ],
-     "nota": "Fonte sustenta o aviso indicado; não demonstra ausência de outros riscos ou adequação a outras espécies.",
+     "nota": "Fonte sustenta o aviso indicado; não demonstra ausência de outros riscos ou adequação a outras espécies. Fonte adicional específica para risco na pele; sem extrapolar a outras espécies.",
      "adaptacao_local": {
       "estado": "provisoria",
       "nota": "Sem validação documental e observação datada na parcela de Santa Maria de Sardoura."
@@ -6798,7 +6816,7 @@
    "resistencia_geada": "Os rebentos e figos jovens sofrem com geada. Proteja plantas jovens ou em vaso do frio intenso.",
    "exposicao": "Sol pleno, em local abrigado.",
    "autoctone": true,
-   "toxicidade": "A seiva da figueira pode provocar reação na pele quando exposta ao sol. Use luvas e lave a pele após contacto.",
+   "toxicidade": "Na poda ou colheita, a seiva da figueira na pele pode provocar reação ao sol. Use luvas, lave a pele após contacto e evite expô-la ao sol.",
    "notas": {
     "alp": {
      "3": "Pode iniciar a alporquia quando a planta retomar o crescimento e passar o risco de geadas fortes."
@@ -50398,7 +50416,7 @@
    "resistencia_geada": "Depois de as plantas estarem bem enraizadas, toleram geadas ligeiras; proteja as mudas do frio forte.",
    "exposicao": "Sol pleno.",
    "autoctone": null,
-   "toxicidade": null,
+   "toxicidade": "Na colheita ou ao manusear folhas de cenoura, a seiva de Daucus carota pode irritar a pele de pessoas expostas ao sol. Use luvas, lave a pele e evite o sol após contacto. A raiz continua comestível.",
    "notas": {
     "plantar": {
      "2": "Semeie pouco de cada vez em terra solta e sem pedras. Proteja as sementeiras precoces.",
@@ -50622,7 +50640,7 @@
     },
     "toxicidade": {
      "estado": "parcial",
-     "data_revisao": "2026-12-23",
+     "data_revisao": "2026-12-24",
      "alcance": {
       "verificado": [
        "texto"
@@ -50640,9 +50658,18 @@
        "sustenta": [
         "texto"
        ]
+      },
+      {
+       "titulo": "NC State Extension — Daucus carota",
+       "url": "https://plants.ces.ncsu.edu/plants/daucus-carota/",
+       "seccao": "Poison Symptoms: skin irritation from cell sap and in light; edible roots",
+       "consultado": "2026-12-24",
+       "sustenta": [
+        "texto"
+       ]
       }
      ],
-     "nota": "ASPCA classifica Daucus carota var. sativa como não tóxica para cães, gatos e cavalos; alcance exclusivamente veterinário para os animais indicados. Não equivale a segurança universal para pessoas, gado ou todas as condições de ingestão. A ASPCA adverte que psoralenos podem irritar a pele por contacto.",
+     "nota": "ASPCA classifica Daucus carota var. sativa como não tóxica para cães, gatos e cavalos; alcance exclusivamente veterinário para os animais indicados. Não equivale a segurança universal para pessoas, gado ou todas as condições de ingestão. A ASPCA adverte que psoralenos podem irritar a pele por contacto. Fonte adicional específica para risco na pele; sem extrapolar a outras espécies.",
      "adaptacao_local": {
       "estado": "provisoria",
       "nota": "Avaliação limitada aos animais especificados pela ASPCA. Não extrapolar para cabras, ovelhas, pessoas ou riscos não avaliados."
