@@ -9845,15 +9845,15 @@
      "nota": "Estatuto herdado mantido, mas ainda não demonstrado ao nível taxonómico indicado na ficha. Flora-On distingue espécies autóctones de naturalizadas; consultar a ficha taxonómica antes de usar este campo para decidir plantações ou enquadramento legal."
     },
     "poda": {
-     "estado": "provisorio",
-     "data_revisao": "2026-12-22",
+     "estado": "parcial",
+     "data_revisao": "2026-12-24",
      "alcance": {
       "verificado": [
-       "texto"
+       "texto",
+       "tecnica"
       ],
       "por_rever": [
-       "meses",
-       "tecnica"
+       "meses"
       ]
      },
      "fontes": [
@@ -9865,9 +9865,27 @@
        "sustenta": [
         "texto"
        ]
+      },
+      {
+       "titulo": "UC ANR — Loquats",
+       "url": "https://ucanr.edu/site/mg-sonoma/loquats",
+       "seccao": "Eriobotrya japonica; pruning after harvest, late summer and early autumn; reduce/thin canopy",
+       "consultado": "2026-12-24",
+       "sustenta": [
+        "tecnica"
+       ]
+      },
+      {
+       "titulo": "RHS — Eriobotrya japonica",
+       "url": "https://www.rhs.org.uk/plants/6735/eriobotrya-japonica-f/details",
+       "seccao": "Eriobotrya japonica; pruning group 1",
+       "consultado": "2026-12-24",
+       "sustenta": [
+        "tecnica"
+       ]
       }
      ],
-     "nota": "Poda ainda sem validação bibliográfica específica; a espécie, a forma de condução, o estado vegetativo e o tempo seco devem determinar a intervenção. Não executar só por surgir no calendário.",
+     "nota": "Fonte específica recomenda poda moderada após colheita e desbaste da copa; o mês da colheita varia no local. Junho e julho mantidos como janela condicional, sem validação dos meses em Sardoura.",
      "adaptacao_local": {
       "estado": "provisoria",
       "nota": "Sem validação documental e observação datada na parcela de Santa Maria de Sardoura."
@@ -28598,10 +28616,10 @@
    "poda": [
     {
      "meses": [
-      5,
-      6
+      2,
+      3
      ],
-     "tipo": "Depois da floração, poda leve de forma"
+     "tipo": "No fim do inverno, apenas limpeza de ramos secos, cruzados ou danificados"
     }
    ],
    "plantacao": {
@@ -28891,15 +28909,15 @@
      }
     },
     "poda": {
-     "estado": "provisorio",
-     "data_revisao": "2026-12-22",
+     "estado": "parcial",
+     "data_revisao": "2026-12-24",
      "alcance": {
       "verificado": [
-       "texto"
+       "texto",
+       "tecnica"
       ],
       "por_rever": [
-       "meses",
-       "tecnica"
+       "meses"
       ]
      },
      "fontes": [
@@ -28911,9 +28929,27 @@
        "sustenta": [
         "texto"
        ]
+      },
+      {
+       "titulo": "RHS — Cercis siliquastrum",
+       "url": "https://www.rhs.org.uk/plants/24283/cercis-siliquastrum/details",
+       "seccao": "Species; pruning group 1",
+       "consultado": "2026-12-24",
+       "sustenta": [
+        "tecnica"
+       ]
+      },
+      {
+       "titulo": "RHS — RHS Pruning Groups",
+       "url": "https://www.rhs.org.uk/pruning/rhs-pruning-groups",
+       "seccao": "Pruning group 1: minimal pruning and removal of damaged, crowded or crossing shoots",
+       "consultado": "2026-12-24",
+       "sustenta": [
+        "tecnica"
+       ]
       }
      ],
-     "nota": "Poda ainda sem validação bibliográfica específica; a espécie, a forma de condução, o estado vegetativo e o tempo seco devem determinar a intervenção. Não executar só por surgir no calendário.",
+     "nota": "RHS atribui Cercis siliquastrum ao grupo 1, de poda mínima no fim do inverno ou início da primavera; fevereiro-março são janela condicional em Sardoura. Floresce antes ou com as folhas, pelo que a poda pode remover botões de flor; cortar apenas o necessário e evitar podar com geada. Maio-junho deixou de ser a janela indicada.",
      "adaptacao_local": {
       "estado": "provisoria",
       "nota": "Sem validação documental e observação datada na parcela de Santa Maria de Sardoura."
@@ -29005,8 +29041,8 @@
    },
    "notas": {
     "podas": {
-     "5": "Depois da floração, retire só ramos secos, cruzados ou danificados, pela base ou até um ramo lateral. Evite cortes grandes e poda intensa.",
-     "6": "Depois da floração, retire só ramos secos, cruzados ou danificados, pela base ou até um ramo lateral. Evite cortes grandes e poda intensa."
+     "2": "No fim do inverno, retire só ramos secos, cruzados ou danificados pela base ou até um ramo lateral. Pode já haver botões de flor: corte apenas o necessário. Evite podar com geada e não faça cortes grandes.",
+     "3": "No fim do inverno ou início da primavera, retire só ramos secos, cruzados ou danificados pela base ou até um ramo lateral. Pode já haver botões de flor: corte apenas o necessário. Evite podar com geada."
     }
    }
   },
@@ -42666,15 +42702,15 @@
      }
     },
     "poda": {
-     "estado": "provisorio",
-     "data_revisao": "2026-12-22",
+     "estado": "parcial",
+     "data_revisao": "2026-12-24",
      "alcance": {
       "verificado": [
-       "texto"
+       "texto",
+       "tecnica"
       ],
       "por_rever": [
-       "meses",
-       "tecnica"
+       "meses"
       ]
      },
      "fontes": [
@@ -42686,9 +42722,27 @@
        "sustenta": [
         "texto"
        ]
+      },
+      {
+       "titulo": "RHS — Callistemon citrinus",
+       "url": "https://www.rhs.org.uk/plants/2687/callistemon-citrinus/details",
+       "seccao": "Species; pruning group 8; flowers in summer",
+       "consultado": "2026-12-24",
+       "sustenta": [
+        "tecnica"
+       ]
+      },
+      {
+       "titulo": "RHS — Shrubs: pruning evergreens",
+       "url": "https://www.rhs.org.uk/plants/types/shrubs/evergreen-pruning-guide",
+       "seccao": "Group 8: pruning immediately after flowering; deadheading and light shaping",
+       "consultado": "2026-12-24",
+       "sustenta": [
+        "tecnica"
+       ]
       }
      ],
-     "nota": "Poda ainda sem validação bibliográfica específica; a espécie, a forma de condução, o estado vegetativo e o tempo seco devem determinar a intervenção. Não executar só por surgir no calendário.",
+     "nota": "RHS atribui Callistemon citrinus ao grupo 8: retirar flores passadas e modelar ligeiramente depois da floração. Julho-agosto são condicionais; a floração local pode ocorrer noutras datas.",
      "adaptacao_local": {
       "estado": "provisoria",
       "nota": "Sem validação documental e observação datada na parcela de Santa Maria de Sardoura."
@@ -42858,6 +42912,13 @@
    "poda": [
     {
      "meses": [
+      4,
+      5
+     ],
+     "tipo": "Após passar o risco de geada, retirar ramos secos ou danificados pelo frio; use luvas, a seiva é tóxica"
+    },
+    {
+     "meses": [
       9,
       10
      ],
@@ -42890,6 +42951,8 @@
      "6": "Aclimate ao exterior e espere que passe o risco de geada. Em locais frios prefira vaso com abrigo no inverno."
     },
     "podas": {
+     "4": "Depois do risco de geada, retire ramos mortos ou danificados pelo frio. Use luvas: seiva tóxica. Não queime restos nem toque no rosto.",
+     "5": "Depois do risco de geada, retire ramos mortos ou danificados pelo frio. Use luvas: seiva tóxica. Não queime restos nem toque no rosto.",
      "9": "Após a floração, retire ramos secos pela base e encurte os longos até um ramo lateral. Use luvas: seiva tóxica. Não queime restos nem toque no rosto.",
      "10": "Após a floração, retire ramos secos pela base e encurte os longos até um ramo lateral. Use luvas: seiva tóxica. Não queime restos nem toque no rosto."
     }
@@ -43203,15 +43266,15 @@
      }
     },
     "poda": {
-     "estado": "provisorio",
-     "data_revisao": "2026-12-22",
+     "estado": "parcial",
+     "data_revisao": "2026-12-24",
      "alcance": {
       "verificado": [
-       "texto"
+       "texto",
+       "tecnica"
       ],
       "por_rever": [
-       "meses",
-       "tecnica"
+       "meses"
       ]
      },
      "fontes": [
@@ -43223,9 +43286,36 @@
        "sustenta": [
         "texto"
        ]
+      },
+      {
+       "titulo": "RHS — RHS Pruning Groups",
+       "url": "https://www.rhs.org.uk/pruning/rhs-pruning-groups",
+       "seccao": "Pruning group 9: light spring pruning of late-flowering evergreens",
+       "consultado": "2026-12-24",
+       "sustenta": [
+        "tecnica"
+       ]
+      },
+      {
+       "titulo": "RHS — Pruning evergreen shrubs",
+       "url": "https://www.rhs.org.uk/plants/types/shrubs/evergreen-pruning-guide",
+       "seccao": "Group 9: mid- to late spring, light pruning after frost",
+       "consultado": "2026-12-24",
+       "sustenta": [
+        "tecnica"
+       ]
+      },
+      {
+       "titulo": "NC State Extension — Nerium oleander",
+       "url": "https://plants.ces.ncsu.edu/plants/nerium-oleander/",
+       "seccao": "Description: prune frost-damaged and dead branches once winter passes; regular light pruning after flowering improves shape; avoid pruning after early fall",
+       "consultado": "2026-12-24",
+       "sustenta": [
+        "tecnica"
+       ]
       }
      ],
-     "nota": "Poda ainda sem validação bibliográfica específica; a espécie, a forma de condução, o estado vegetativo e o tempo seco devem determinar a intervenção. Não executar só por surgir no calendário.",
+     "nota": "RHS (grupo 9) sustenta poda ligeira na primavera; NC State distingue duas operações: retirar ramos mortos ou danificados por geada após o inverno e poda ligeira de forma depois da floração. Setembro-outubro NÃO foi substituído; ambos os períodos são condicionais, após geada em abril-maio e após floração em setembro-outubro. NC State desaconselha podar depois do início do outono para preservar botões florais: outubro só se a floração acabar cedo, sem cortes tardios ou intensos. Sempre usar luvas e evitar a seiva tóxica e a queima de resíduos.",
      "adaptacao_local": {
       "estado": "provisoria",
       "nota": "Sem validação documental e observação datada na parcela de Santa Maria de Sardoura."
@@ -61940,17 +62030,28 @@
      }
     },
     "poda": {
-     "estado": "provisorio",
-     "data_revisao": "2026-12-18",
+     "estado": "parcial",
+     "data_revisao": "2026-12-24",
      "alcance": {
-      "verificado": [],
-      "por_rever": [
-       "meses",
+      "verificado": [
        "tecnica"
+      ],
+      "por_rever": [
+       "meses"
       ]
      },
-     "fontes": [],
-     "nota": "Poda ainda sem validação bibliográfica específica; a espécie, a forma de condução, o estado vegetativo e o tempo seco devem determinar a intervenção. Não executar só por surgir no calendário.",
+     "fontes": [
+      {
+       "titulo": "NC State Extension — Cladrastis kentukea",
+       "url": "https://plants.ces.ncsu.edu/plants/cladrastis-kentukea/",
+       "seccao": "Species: correct weak branch forks; prune only in summer to prevent bleeding",
+       "consultado": "2026-12-24",
+       "sustenta": [
+        "tecnica"
+       ]
+      }
+     ],
+     "nota": "A NC State documenta poda corretiva de forquilhas frágeis exclusivamente no verão para evitar exsudação de seiva. Julho-agosto são meses de verão, mas a correspondência mensal com Sardoura continua por verificar.",
      "adaptacao_local": {
       "estado": "provisoria",
       "nota": "Sem validação documental e observação datada na parcela de Santa Maria de Sardoura."
