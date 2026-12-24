@@ -7405,7 +7405,7 @@
    "resistencia_geada": "A árvore em repouso tolera frio. Flores abertas e frutos recém-formados são vulneráveis a geadas tardias.",
    "exposicao": "Sol, em local abrigado, fora dos pontos onde o ar frio se acumula.",
    "autoctone": false,
-   "toxicidade": "Não mastigue nem triture sementes de maçã. Retire o caroço central ao preparar alimentos para crianças.",
+   "toxicidade": "Não mastigue nem triture sementes de maçã. Retire o caroço central ao preparar alimentos para crianças. Em cães, gatos e cavalos, caules, folhas e sementes podem libertar cianeto, sobretudo quando murcham. Afaste-os dos animais.",
    "notas": {
     "podas": {
      "1": "Na árvore adulta de copa livre, faça a poda em repouso, após cair a folha e antes de abrir gomos. Retire ramos mortos ou cruzados, abra a copa; preserve madeira e pontas produtivas. Evite encurtar tudo ou podar forte.",
@@ -7802,7 +7802,7 @@
     },
     "toxicidade": {
      "estado": "parcial",
-     "data_revisao": "2026-12-18",
+     "data_revisao": "2026-12-24",
      "alcance": {
       "verificado": [
        "texto"
@@ -7817,6 +7817,24 @@
        "url": "https://www.poison.org/articles/an-apple-a-day-keeps-the-doctor-away-but-what-about-the-seeds",
        "seccao": "Amygdalin and seeds of apples",
        "consultado": "2026-12-18",
+       "sustenta": [
+        "texto"
+       ]
+      },
+      {
+       "titulo": "ASPCA — Apple",
+       "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/apple",
+       "seccao": "Nome científico indicado: Malus sylvestrus; cães, gatos, cavalos; caules, folhas, sementes e murchidão",
+       "consultado": "2026-12-24",
+       "sustenta": [
+        "texto"
+       ]
+      },
+      {
+       "titulo": "Merck Veterinary Manual — Houseplants and Ornamentals Toxic to Animals",
+       "url": "https://www.merckvetmanual.com/toxicology/poisonous-plants/houseplants-and-ornamentals-toxic-to-animals",
+       "seccao": "Maçãs e outras rosáceas; glicosídeos cianogénicos nas sementes e folhas",
+       "consultado": "2026-12-24",
        "sustenta": [
         "texto"
        ]
@@ -15706,7 +15724,7 @@
    "resistencia_geada": "A cepa em repouso tolera frio, mas os rebentos depois da abertura dos gomos são vulneráveis a geada.",
    "exposicao": "Sol pleno, em local abrigado.",
    "autoctone": null,
-   "toxicidade": "Uvas e passas podem provocar lesão renal grave em cães. Não lhes dê frutos; se os ingerirem, contacte rapidamente o veterinário.",
+   "toxicidade": "Uvas e passas podem provocar lesão renal grave em cães. Não lhes dê frutos; se os ingerirem, contacte rapidamente o veterinário. Em gatos e furões há apenas relatos anedóticos, sem casos publicados; por precaução, não lhes dê uvas nem passas.",
    "notas": {
     "podas": {
      "1": "Em repouso, após cair a folha e antes de abrir gomos, faça a poda sem geada forte e em tempo seco. Ajuste cortes curtos ou longos à variedade, vigor e gomos férteis; não são sempre mais longos que na vinha. Evite cortes grandes; deixe videiras doentes para o fim e desinfete as ferramentas.",
@@ -16131,7 +16149,7 @@
     },
     "toxicidade": {
      "estado": "parcial",
-     "data_revisao": "2026-12-23",
+     "data_revisao": "2026-12-24",
      "alcance": {
       "verificado": [
        "texto"
@@ -16146,6 +16164,15 @@
        "url": "https://www.aspca.org/pet-care/aspca-poison-control/people-foods-avoid-feeding-your-pets",
        "seccao": "Grapes and Raisins",
        "consultado": "2026-12-23",
+       "sustenta": [
+        "texto"
+       ]
+      },
+      {
+       "titulo": "Merck Veterinary Manual — Grape, Raisin, and Tamarind Toxicosis in Dogs",
+       "url": "https://www.merckvetmanual.com/toxicology/food-hazards/grape-raisin-and-tamarind-vitis-spp-tamarindus-spp-toxicosis-in-dogs",
+       "seccao": "Gatos e furões: relatos anedóticos de falência renal, sem relatos de caso publicados",
+       "consultado": "2026-12-24",
        "sustenta": [
         "texto"
        ]
@@ -16281,7 +16308,7 @@
    "resistencia_geada": "A cepa em repouso tolera frio, mas os rebentos depois da abertura dos gomos são vulneráveis a geada.",
    "exposicao": "Sol pleno, em local abrigado.",
    "autoctone": null,
-   "toxicidade": "Uvas e passas podem provocar lesão renal grave em cães. Não lhes dê frutos nem restos de vindima; contacte o veterinário se os ingerirem.",
+   "toxicidade": "Uvas e passas podem provocar lesão renal grave em cães. Não lhes dê frutos nem restos de vindima; contacte o veterinário se os ingerirem. Em gatos e furões há apenas relatos anedóticos, sem casos publicados; por precaução, não lhes dê uvas nem passas.",
    "notas": {
     "podas": {
      "1": "Em repouso, depois da queda da folha e antes de abrir gomos, ajuste os cortes à variedade (casta), vigor e forma da vinha. Evite chuva, geada forte e feridas grandes; deixe videiras doentes para o fim e desinfete ferramentas.",
@@ -16718,7 +16745,7 @@
     },
     "toxicidade": {
      "estado": "parcial",
-     "data_revisao": "2026-12-23",
+     "data_revisao": "2026-12-24",
      "alcance": {
       "verificado": [
        "texto"
@@ -16733,6 +16760,15 @@
        "url": "https://www.aspca.org/pet-care/aspca-poison-control/people-foods-avoid-feeding-your-pets",
        "seccao": "Grapes and Raisins",
        "consultado": "2026-12-23",
+       "sustenta": [
+        "texto"
+       ]
+      },
+      {
+       "titulo": "Merck Veterinary Manual — Grape, Raisin, and Tamarind Toxicosis in Dogs",
+       "url": "https://www.merckvetmanual.com/toxicology/food-hazards/grape-raisin-and-tamarind-vitis-spp-tamarindus-spp-toxicosis-in-dogs",
+       "seccao": "Gatos e furões: relatos anedóticos de falência renal, sem relatos de caso publicados",
+       "consultado": "2026-12-24",
        "sustenta": [
         "texto"
        ]
@@ -48552,7 +48588,7 @@
    "resistencia_geada": "A geada queima a rama. Proteja rebentos jovens se houver risco.",
    "exposicao": "Sol pleno.",
    "autoctone": false,
-   "toxicidade": "Não consuma batatas verdes nem as folhas, caules ou frutos da batateira. Mantenha os tubérculos protegidos da luz.",
+   "toxicidade": "Não consuma batatas verdes nem as folhas, caules ou frutos da batateira. Mantenha os tubérculos protegidos da luz. Não coma os rebentos. Afaste de animais folhas, rebentos e frutos verdes: contêm solanina e podem causar intoxicação grave.",
    "notas": {
     "plantar": {
      "3": "Use batata-semente certificada. Espere que a terra aqueça e drene. Chegue terra ao pé das plantas (amontoa) para proteger os rebentos de geadas tardias.",
@@ -48775,7 +48811,7 @@
     },
     "toxicidade": {
      "estado": "parcial",
-     "data_revisao": "2026-12-18",
+     "data_revisao": "2026-12-24",
      "alcance": {
       "verificado": [
        "texto"
@@ -48790,6 +48826,24 @@
        "url": "https://www.rhs.org.uk/vegetables/potatoes/grow-your-own",
        "seccao": "Earthing up / green poisonous tubers",
        "consultado": "2026-12-18",
+       "sustenta": [
+        "texto"
+       ]
+      },
+      {
+       "titulo": "NC State Extension — Solanum tuberosum",
+       "url": "https://plants.ces.ncsu.edu/plants/solanum-tuberosum/",
+       "seccao": "Rebentos, folhas, caules, frutos e tubérculos verdes; solanina",
+       "consultado": "2026-12-24",
+       "sustenta": [
+        "texto"
+       ]
+      },
+      {
+       "titulo": "Merck Veterinary Manual — Range Plants of Temperate North America",
+       "url": "https://www.merckvetmanual.com/toxicology/poisonous-plants/range-plants-of-temperate-north-america",
+       "seccao": "Solanum spp., incluindo potato; folhas, rebentos e bagas verdes; animais",
+       "consultado": "2026-12-24",
        "sustenta": [
         "texto"
        ]
@@ -55111,7 +55165,7 @@
    "resistencia_geada": "Sensível à geada. Instale no exterior quando tiver passado o risco.",
    "exposicao": "Sol pleno, em local abrigado.",
    "autoctone": null,
-   "toxicidade": "Não coma feijões crus: coza-os adequadamente antes de consumir.",
+   "toxicidade": "Não coma feijões crus ou mal cozidos: podem causar náuseas, vómitos e diarreia intensos. Para feijões secos, demolhe pelo menos 5 horas e ferva em água nova durante pelo menos 30 minutos. Não use panela de cozedura lenta.",
    "notas": {
     "plantar": {
      "5": "Depois das geadas, com a terra já quente. O feijão de trepar pode usar o milho como tutor.",
@@ -55347,7 +55401,7 @@
     },
     "toxicidade": {
      "estado": "parcial",
-     "data_revisao": "2026-12-18",
+     "data_revisao": "2026-12-24",
      "alcance": {
       "verificado": [
        "texto"
@@ -55362,6 +55416,33 @@
        "url": "https://www.rhs.org.uk/prevention-protection/potentially-harmful-garden-plants",
        "seccao": "Phaseolus — raw pods/beans",
        "consultado": "2026-12-18",
+       "sustenta": [
+        "texto"
+       ]
+      },
+      {
+       "titulo": "NC State Extension — Phaseolus vulgaris",
+       "url": "https://plants.ces.ncsu.edu/plants/phaseolus-vulgaris/",
+       "seccao": "Feijões crus ou mal cozidos; náuseas, vómitos e diarreia",
+       "consultado": "2026-12-24",
+       "sustenta": [
+        "texto"
+       ]
+      },
+      {
+       "titulo": "FDA — Natural Toxins in Food",
+       "url": "https://www.fda.gov/food/chemical-contaminants-pesticides/natural-toxins-food",
+       "seccao": "Lectinas em feijões secos; demolhar ≥5 horas e ferver em água nova ≥30 minutos",
+       "consultado": "2026-12-24",
+       "sustenta": [
+        "texto"
+       ]
+      },
+      {
+       "titulo": "FDA — Bad Bug Book, 2nd edition",
+       "url": "https://www.fda.gov/food/foodborne-pathogens/bad-bug-book-second-edition",
+       "seccao": "Phytohaemagglutinin; cozedura insuficiente e panelas de cozedura lenta",
+       "consultado": "2026-12-24",
        "sustenta": [
         "texto"
        ]
