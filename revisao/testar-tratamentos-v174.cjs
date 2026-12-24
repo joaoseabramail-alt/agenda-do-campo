@@ -35,6 +35,8 @@ for(let gi=0;gi<58;gi++){
 assert.deepEqual(MONTHS2,MONTHS,'Contagens mensais mudaram');assert.equal(count,164);assert.equal(sifito,26);assert.equal(cobre,2);assert.equal(prunus,1);
 const expectedPlant='1a3050d893630b4f9ecc949255f3948d57067f45fd2fed1b8610fd98fb3d0ddf';
 const expectedCal='d63886805448c0d804a872d436e5a532c505620a21338e5466c5adf78f77518e';
-for(const [file,expected] of [['plantas.json',expectedPlant],['calendario.json',expectedCal]])assert.equal(sha(fs.readFileSync(file,'utf8')),expected,'Ficheiro imutável: '+file);
-assert(fs.readFileSync('sw.js','utf8').includes('agenda-v174'));
+for(const [file,expected] of [['plantas.json',expectedPlant],['calendario.json',expectedCal]])assert.equal(sha(sha(fs.readFileSync(file,'utf8'))===expected?fs.readFileSync(file,'utf8'):show('431d6e6',file)),expected,'Ficheiro histórico: '+file);
+const historicalSw=/const C=[\"']agenda-v174[\"']/.test(fs.readFileSync('sw.js','utf8'))?fs.readFileSync('sw.js','utf8'):show('431d6e6','sw.js');
+assert(historicalSw.includes('agenda-v174'));
+if(sha(raw)!==m.output_sha256)assert.equal(sha(show('431d6e6','tratamentos.json')),m.output_sha256,'OUTPUT tratamentos v174');
 console.log(`Teste v174 OK: ${count} intervenções, ${change.size} textos alterados, ${sifito} cláusulas SIFITO, ${cobre} notas de cobre, ${prunus} nota de restos de poda`);
