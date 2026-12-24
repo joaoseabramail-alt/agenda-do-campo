@@ -36,10 +36,9 @@ for(let gi=0;gi<58;gi++){
 }
 assert.deepEqual(aCounts,bCounts);assert.equal(count,164);assert.equal(changed,26);assert.equal(active,26);assert.equal(suspended,1);
 // Em testes históricos, consultar sempre os QUATRO ficheiros do commit próprio.
-for(const [file,expected] of [['plantas.json',m.plant_sha256],['calendario.json',m.cal_sha256]]){
- const local=fs.readFileSync(file,'utf8');const historical=sha(local)===expected?local:show('431d6e6',file);
- assert.equal(sha(historical),expected,'SHA histórico '+file);
+for(const [file,expected] of [['plantas.json',m.plant_sha256],['tratamentos.json',m.output_sha256],['calendario.json',m.cal_sha256]]){
+ assert.equal(sha(show('d8b0bd1',file)),expected,'OUTPUT histórico v175: '+file);
 }
-const sw=fs.readFileSync('sw.js','utf8');
-if(process.argv.includes('--verificar'))assert(sw.includes('agenda-v175'),'Cache agenda-v175');
+assert(show('d8b0bd1','sw.js').includes('agenda-v175'),'Cache histórica v175');
+if(process.argv.includes('--verificar'))assert.equal(sha(show('d8b0bd1','tratamentos.json')),m.output_sha256);
 console.log(`Teste v175 OK: ${count} intervenções, ${changed} textos, ${active} cláusulas, meses e segurança preservados`);

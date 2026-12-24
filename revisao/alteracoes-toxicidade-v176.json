@@ -1,0 +1,427 @@
+{
+  "versao": "v176",
+  "base_commit": "d8b0bd1",
+  "base_plantas_sha256": "1a3050d893630b4f9ecc949255f3948d57067f45fd2fed1b8610fd98fb3d0ddf",
+  "output_plantas_sha256": "5b8d951e1cad5f472e4b4b6cb1e7b57f816949dca30942417c5fcff0a2c9871a",
+  "tratamentos_sha256": "12cacb9ea28f4acb024899d0260761c3216960437d7a74faa287b9af95f1b736",
+  "calendario_sha256": "d63886805448c0d804a872d436e5a532c505620a21338e5466c5adf78f77518e",
+  "alteracoes": [
+    {
+      "nome": "Amoreira",
+      "nome_cientifico": "Morus nigra / Morus alba",
+      "grupo": "risco",
+      "toxicidade_depois": "Em Morus alba, frutos verdes e látex dos ramos ou folhas podem causar mal-estar de estômago e alucinações em pessoas. Não coma frutos verdes nem ingira a seiva. Se houver sintomas, procure ajuda médica.",
+      "revisao_depois": {
+        "estado": "parcial",
+        "data_revisao": "2026-12-24",
+        "alcance": {
+          "verificado": [
+            "texto"
+          ],
+          "por_rever": [
+            "identificacao"
+          ]
+        },
+        "fontes": [
+          {
+            "titulo": "NC State Extension — Morus alba",
+            "url": "https://plants.ces.ncsu.edu/plants/morus-alba/",
+            "seccao": "Morus alba; frutos verdes, folhas e látex; toxicidade baixa para pessoas",
+            "consultado": "2026-12-24",
+            "sustenta": [
+              "texto"
+            ]
+          },
+          {
+            "titulo": "ASPCA — Mulberry Tree",
+            "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/mulberry-tree",
+            "seccao": "Morus sp.; não tóxica para cães, gatos e cavalos",
+            "consultado": "2026-12-24",
+            "sustenta": [
+              "texto"
+            ]
+          }
+        ],
+        "nota": "A NC State confirma risco humano apenas em Morus alba; a ficha inclui também M. nigra. A ASPCA classifica Morus sp. como não tóxica para cães, gatos e cavalos. Não confundir destinatários.",
+        "adaptacao_local": {
+          "estado": "provisoria",
+          "nota": "Avaliação limitada à espécie ou ao género indicados e aos destinatários da fonte. Não extrapolar para outros animais."
+        }
+      }
+    },
+    {
+      "nome": "Lavanda",
+      "nome_cientifico": "Lavandula spp.",
+      "grupo": "risco",
+      "toxicidade_depois": "Em Lavandula angustifolia, a ingestão da planta pode causar náuseas e vómitos em cães e gatos; é também tóxica para cavalos. Evite o acesso e contacte o veterinário se houver ingestão.",
+      "revisao_depois": {
+        "estado": "parcial",
+        "data_revisao": "2026-12-24",
+        "alcance": {
+          "verificado": [
+            "texto"
+          ],
+          "por_rever": [
+            "identificacao"
+          ]
+        },
+        "fontes": [
+          {
+            "titulo": "ASPCA — Lavender",
+            "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/lavender",
+            "seccao": "Lavandula angustifolia; cães, gatos e cavalos",
+            "consultado": "2026-12-24",
+            "sustenta": [
+              "texto"
+            ]
+          }
+        ],
+        "nota": "A ASPCA documenta toxicidade em Lavandula angustifolia; o género Lavandula spp. da ficha inclui outras espécies, ainda por confirmar.",
+        "adaptacao_local": {
+          "estado": "provisoria",
+          "nota": "Avaliação limitada à espécie ou ao género indicados e aos destinatários da fonte. Não extrapolar para outros animais."
+        }
+      }
+    },
+    {
+      "nome": "Tomilho",
+      "nome_cientifico": "Thymus spp.",
+      "grupo": "nao_toxica",
+      "toxicidade_depois": null,
+      "revisao_depois": {
+        "estado": "parcial",
+        "data_revisao": "2026-12-24",
+        "alcance": {
+          "verificado": [
+            "texto"
+          ],
+          "por_rever": [
+            "identificacao"
+          ]
+        },
+        "fontes": [
+          {
+            "titulo": "ASPCA — Thyme",
+            "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/thyme",
+            "seccao": "Thymus vulgaris; não tóxico para cães, gatos e cavalos",
+            "consultado": "2026-12-24",
+            "sustenta": [
+              "texto"
+            ]
+          }
+        ],
+        "nota": "A ASPCA classifica Thymus vulgaris como não tóxico para cães, gatos e cavalos. A ficha é Thymus spp.; outras espécies continuam por avaliar.",
+        "adaptacao_local": {
+          "estado": "provisoria",
+          "nota": "Avaliação limitada à espécie ou ao género indicados e aos destinatários da fonte. Não extrapolar para outros animais."
+        }
+      }
+    },
+    {
+      "nome": "Buganvília",
+      "nome_cientifico": "Bougainvillea spp.",
+      "grupo": "risco",
+      "toxicidade_depois": "Os caules de Bougainvillea spp. têm espinhos que podem causar feridas em pessoas e animais. Ao podar, use luvas e evite o contacto; mantenha os animais afastados dos ramos cortados.",
+      "revisao_depois": {
+        "estado": "parcial",
+        "data_revisao": "2026-12-24",
+        "alcance": {
+          "verificado": [
+            "texto"
+          ],
+          "por_rever": [
+            "tecnica"
+          ]
+        },
+        "fontes": [
+          {
+            "titulo": "NC State Extension — Bougainvillea",
+            "url": "https://plants.ces.ncsu.edu/plants/bougainvillea/",
+            "seccao": "Bougainvillea spp.; espinhos no caule; risco mecânico, não envenenamento",
+            "consultado": "2026-12-24",
+            "sustenta": [
+              "texto"
+            ]
+          }
+        ],
+        "nota": "Aviso de ferimento mecânico pelos espinhos documentados ao nível do género; não afirma toxicidade por ingestão.",
+        "adaptacao_local": {
+          "estado": "provisoria",
+          "nota": "Avaliação limitada à espécie ou ao género indicados e aos destinatários da fonte. Não extrapolar para outros animais."
+        }
+      }
+    },
+    {
+      "nome": "Fúcsia",
+      "nome_cientifico": "Fuchsia spp.",
+      "grupo": "nao_toxica",
+      "toxicidade_depois": null,
+      "revisao_depois": {
+        "estado": "parcial",
+        "data_revisao": "2026-12-24",
+        "alcance": {
+          "verificado": [
+            "texto"
+          ],
+          "por_rever": [
+            "identificacao"
+          ]
+        },
+        "fontes": [
+          {
+            "titulo": "ASPCA — Ladies Ear Drops",
+            "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/ladies-ear-drops",
+            "seccao": "Fuchsia spp.; cães, gatos e cavalos",
+            "consultado": "2026-12-24",
+            "sustenta": [
+              "texto"
+            ]
+          }
+        ],
+        "nota": "A ASPCA classifica Fuchsia spp. como não tóxica para cães, gatos e cavalos (a fonte escreve Fuschsia); não abrange outras espécies animais.",
+        "adaptacao_local": {
+          "estado": "provisoria",
+          "nota": "Avaliação limitada à espécie ou ao género indicados e aos destinatários da fonte. Não extrapolar para outros animais."
+        }
+      }
+    },
+    {
+      "nome": "Jasmim",
+      "nome_cientifico": "Jasminum officinale",
+      "grupo": "nao_toxica",
+      "toxicidade_depois": null,
+      "revisao_depois": {
+        "estado": "parcial",
+        "data_revisao": "2026-12-24",
+        "alcance": {
+          "verificado": [
+            "texto"
+          ],
+          "por_rever": [
+            "identificacao"
+          ]
+        },
+        "fontes": [
+          {
+            "titulo": "ASPCA — Jasmine",
+            "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/jasmine",
+            "seccao": "Jasminum spp.; cães, gatos e cavalos",
+            "consultado": "2026-12-24",
+            "sustenta": [
+              "texto"
+            ]
+          }
+        ],
+        "nota": "A ASPCA classifica Jasminum spp. como não tóxico para cães, gatos e cavalos, abrangendo o género da ficha. Não confundir com plantas apelidadas de falso-jasmim.",
+        "adaptacao_local": {
+          "estado": "provisoria",
+          "nota": "Avaliação limitada à espécie ou ao género indicados e aos destinatários da fonte. Não extrapolar para outros animais."
+        }
+      }
+    },
+    {
+      "nome": "Lilás",
+      "nome_cientifico": "Syringa vulgaris",
+      "grupo": "nao_toxica",
+      "toxicidade_depois": null,
+      "revisao_depois": {
+        "estado": "parcial",
+        "data_revisao": "2026-12-24",
+        "alcance": {
+          "verificado": [
+            "texto"
+          ],
+          "por_rever": [
+            "identificacao"
+          ]
+        },
+        "fontes": [
+          {
+            "titulo": "Extension Horses — Are lilac bushes toxic to horses?",
+            "url": "https://horses.extension.org/are-lilac-bushes-toxic-to-horses/",
+            "seccao": "Syringa vulgaris; não considerado tóxico para gado; não dar aparas a cavalos",
+            "consultado": "2026-12-24",
+            "sustenta": [
+              "texto"
+            ]
+          }
+        ],
+        "nota": "Extension Horses não considera Syringa vulgaris tóxica para gado, mas recomenda não dar aparas aos cavalos e evitar-lhes o acesso aos arbustos. Não confundir com Melia azedarach.",
+        "adaptacao_local": {
+          "estado": "provisoria",
+          "nota": "Avaliação limitada à espécie ou ao género indicados e aos destinatários da fonte. Não extrapolar para outros animais."
+        }
+      }
+    },
+    {
+      "nome": "Roseira",
+      "nome_cientifico": "Rosa spp.",
+      "grupo": "nao_toxica",
+      "toxicidade_depois": null,
+      "revisao_depois": {
+        "estado": "parcial",
+        "data_revisao": "2026-12-24",
+        "alcance": {
+          "verificado": [
+            "texto"
+          ],
+          "por_rever": [
+            "identificacao"
+          ]
+        },
+        "fontes": [
+          {
+            "titulo": "ASPCA — Rose",
+            "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/rose",
+            "seccao": "Rosa spp.; cães, gatos e cavalos",
+            "consultado": "2026-12-24",
+            "sustenta": [
+              "texto"
+            ]
+          }
+        ],
+        "nota": "A ASPCA classifica Rosa spp. como não tóxica para cães, gatos e cavalos. Os espinhos podem provocar ferimentos físicos, distintos de toxicidade química.",
+        "adaptacao_local": {
+          "estado": "provisoria",
+          "nota": "Avaliação limitada à espécie ou ao género indicados e aos destinatários da fonte. Não extrapolar para outros animais."
+        }
+      }
+    },
+    {
+      "nome": "Alface",
+      "nome_cientifico": "Lactuca sativa",
+      "grupo": "risco",
+      "toxicidade_depois": "Em Lactuca sativa, a seiva pode irritar a pele de algumas pessoas durante o corte. Evite contacto prolongado e lave a pele após manusear. O aviso não diz respeito ao consumo normal da alface.",
+      "revisao_depois": {
+        "estado": "parcial",
+        "data_revisao": "2026-12-24",
+        "alcance": {
+          "verificado": [
+            "texto"
+          ],
+          "por_rever": [
+            "tecnica"
+          ]
+        },
+        "fontes": [
+          {
+            "titulo": "NC State Extension — Lactuca sativa",
+            "url": "https://plants.ces.ncsu.edu/plants/lactuca-sativa/",
+            "seccao": "Lactuca sativa; seiva; dermatite de contacto em pessoas",
+            "consultado": "2026-12-24",
+            "sustenta": [
+              "texto"
+            ]
+          }
+        ],
+        "nota": "A fonte classifica o risco como baixo e apenas por contacto com a seiva; não afirma perigo no consumo alimentar normal.",
+        "adaptacao_local": {
+          "estado": "provisoria",
+          "nota": "Avaliação limitada à espécie ou ao género indicados e aos destinatários da fonte. Não extrapolar para outros animais."
+        }
+      }
+    },
+    {
+      "nome": "Endívia",
+      "nome_cientifico": "Cichorium endivia",
+      "grupo": "risco",
+      "toxicidade_depois": "Em Cichorium endivia, a seiva pode irritar a pele de algumas pessoas ao cortar a planta. Evite o contacto e lave a pele após manusear. O aviso não se refere ao consumo normal das folhas.",
+      "revisao_depois": {
+        "estado": "parcial",
+        "data_revisao": "2026-12-24",
+        "alcance": {
+          "verificado": [
+            "texto"
+          ],
+          "por_rever": [
+            "tecnica"
+          ]
+        },
+        "fontes": [
+          {
+            "titulo": "NC State Extension — Cichorium endivia",
+            "url": "https://plants.ces.ncsu.edu/plants/cichorium-endivia/",
+            "seccao": "Cichorium endivia; seiva; irritação cutânea em pessoas",
+            "consultado": "2026-12-24",
+            "sustenta": [
+              "texto"
+            ]
+          }
+        ],
+        "nota": "A fonte indica risco baixo de irritação cutânea por contacto com seiva. Não implica perigo no consumo normal das folhas.",
+        "adaptacao_local": {
+          "estado": "provisoria",
+          "nota": "Avaliação limitada à espécie ou ao género indicados e aos destinatários da fonte. Não extrapolar para outros animais."
+        }
+      }
+    },
+    {
+      "nome": "Espinafre",
+      "nome_cientifico": "Spinacia oleracea",
+      "grupo": "risco",
+      "toxicidade_depois": "Folhas, caules e flores de Spinacia oleracea contêm oxalatos. Em pessoas, grandes quantidades por muito tempo podem prejudicar a absorção de cálcio e ferro. Evite consumo excessivo; procure orientação médica se houver sintomas.",
+      "revisao_depois": {
+        "estado": "parcial",
+        "data_revisao": "2026-12-24",
+        "alcance": {
+          "verificado": [
+            "texto"
+          ],
+          "por_rever": [
+            "identificacao"
+          ]
+        },
+        "fontes": [
+          {
+            "titulo": "NC State Extension — Spinacia oleracea",
+            "url": "https://plants.ces.ncsu.edu/plants/spinacia-oleracea/",
+            "seccao": "Spinacia oleracea; pessoas",
+            "consultado": "2026-12-24",
+            "sustenta": [
+              "texto"
+            ]
+          }
+        ],
+        "nota": "A NC State confirma oxalatos e risco baixo em pessoas por ingestão excessiva prolongada. Não extrapolar a toxicidade para gado sem fonte veterinária específica.",
+        "adaptacao_local": {
+          "estado": "provisoria",
+          "nota": "Avaliação limitada à espécie ou ao género indicados e aos destinatários da fonte. Não extrapolar para outros animais."
+        }
+      }
+    },
+    {
+      "nome": "Pimento",
+      "nome_cientifico": "Capsicum annuum",
+      "grupo": "risco",
+      "toxicidade_depois": "Nas variedades picantes de Capsicum annuum, o fruto com capsaicina pode provocar ardor na boca, olhos ou pele e perturbação digestiva. Evite contacto com olhos; lave a pele e procure assistência se houver sintomas intensos.",
+      "revisao_depois": {
+        "estado": "parcial",
+        "data_revisao": "2026-12-24",
+        "alcance": {
+          "verificado": [
+            "texto"
+          ],
+          "por_rever": [
+            "identificacao"
+          ]
+        },
+        "fontes": [
+          {
+            "titulo": "NC State Extension — Capsicum annuum Longum Group",
+            "url": "https://plants.ces.ncsu.edu/plants/capsicum-annuum-longum-group/",
+            "seccao": "Capsicum annuum grupo Longum; pessoas",
+            "consultado": "2026-12-24",
+            "sustenta": [
+              "texto"
+            ]
+          }
+        ],
+        "nota": "A fonte refere-se a variedades picantes do grupo Longum, não a todos os pimentos doces. O aviso é condicionado à variedade.",
+        "adaptacao_local": {
+          "estado": "provisoria",
+          "nota": "Avaliação limitada à espécie ou ao género indicados e aos destinatários da fonte. Não extrapolar para outros animais."
+        }
+      }
+    }
+  ]
+}

@@ -9,6 +9,7 @@ const oldBy=new Map(old.plantas.map(x=>[x.id,x]));const err=[];let total=0;
 const kind=x=>x===null?'null':Array.isArray(x)?'array':typeof x;
 function text(v,p,nullable=false,max=Infinity){if(nullable&&v===null)return;if(typeof v!=='string'||(!nullable&&!v.trim())){err.push(`${p}: era esperado texto${nullable?' ou null':''}; encontrado ${kind(v)}`);return;}total++;if(v.length>max)err.push(`${p}: excede ${max} caracteres (${v.length})`);if(/\brepost(?:o|a|os|as)?\b|,merck\b|manifesto\s+(?:de\s+alterações|interno)|\bchave da fonte\b/i.test(v))err.push(`${p}: nota interna no texto`);if(/\.\.(?!\.)/.test(v)&&!/\bspp\.\./.test(v))err.push(`${p}: dupla pontuação`);}
 function types(a,b,p){if(p.includes('.revisao'))return;if(p==='rabanete.toxicidade'&&kind(a)==='string'&&b===null)return;// Reversão autorizada na v172
+if(/^[^.]+\.toxicidade$/.test(p)&&a===null&&typeof b==='string')return;// Aviso novo onde não havia nenhum (v176); perder um aviso continua a ser erro
 if(kind(a)!==kind(b)){err.push(`${p}: mudou de ${kind(a)} para ${kind(b)}`);return;}
 if(a&&typeof a==='object'){if(Array.isArray(a)){if(a.length!==b.length)err.push(`${p}: tamanho alterado`);else a.forEach((v,i)=>types(v,b[i],`${p}[${i}]`));}else for(const k of Object.keys(a))if(k!=='revisao'&&k!=='revisoes_anteriores')types(a[k],b[k],`${p}.${k}`);}}
 for(const x of data.plantas){const prev=oldBy.get(x.id);if(prev)for(const k of Object.keys(prev))if(!['revisao','revisoes_anteriores'].includes(k))types(prev[k],x[k],`${x.id}.${k}`);
