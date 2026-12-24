@@ -13694,13 +13694,16 @@
      }
     },
     "divisao": {
-     "estado": "provisorio",
-     "data_revisao": "2026-12-22",
+     "estado": "parcial",
+     "data_revisao": "2026-12-24",
      "alcance": {
       "verificado": [
-       "texto"
+       "texto",
+       "tecnica"
       ],
-      "por_rever": []
+      "por_rever": [
+       "meses"
+      ]
      },
      "fontes": [
       {
@@ -13709,7 +13712,8 @@
        "seccao": "Propagating / Suckers",
        "consultado": "2026-12-22",
        "sustenta": [
-        "texto"
+        "texto",
+        "tecnica"
        ]
       },
       {
@@ -13722,7 +13726,7 @@
        ]
       }
      ],
-     "nota": "Campo presente sem registo documental suficiente; não considerar validado ou não aplicável por ausência de fonte. Revisão v153: instruções de utilização e ressalvas por espécie; meses e dificuldade anteriores mantidos.",
+     "nota": "Técnica documentada para framboeseira; meses exatos de divisão continuam por validar em Sardoura",
      "adaptacao_local": {
       "estado": "provisoria",
       "nota": "Sardoura: confirmação local pendente; não generalizar os parâmetros herdados."
@@ -15640,13 +15644,16 @@
      }
     },
     "divisao": {
-     "estado": "provisorio",
-     "data_revisao": "2026-12-22",
+     "estado": "parcial",
+     "data_revisao": "2026-12-24",
      "alcance": {
       "verificado": [
-       "texto"
+       "texto",
+       "tecnica"
       ],
-      "por_rever": []
+      "por_rever": [
+       "meses"
+      ]
      },
      "fontes": [
       {
@@ -15655,11 +15662,12 @@
        "seccao": "Propagating / Runners",
        "consultado": "2026-12-22",
        "sustenta": [
-        "texto"
+        "texto",
+        "tecnica"
        ]
       }
      ],
-     "nota": "Campo presente sem registo documental suficiente; não considerar validado ou não aplicável por ausência de fonte. Revisão v153: instruções de utilização e ressalvas por espécie; meses e dificuldade anteriores mantidos.",
+     "nota": "Confirma-se propagação por estolhos; junho–setembro dependem da emissão e enraizamento locais",
      "adaptacao_local": {
       "estado": "provisoria",
       "nota": "Sardoura: confirmação local pendente; não generalizar os parâmetros herdados."
@@ -18361,16 +18369,30 @@
      }
     },
     "divisao": {
-     "estado": "provisorio",
-     "data_revisao": "2026-12-18",
+     "estado": "parcial",
+     "data_revisao": "2026-12-24",
      "alcance": {
-      "verificado": [],
+      "verificado": [
+       "texto",
+       "tecnica"
+      ],
       "por_rever": [
-       "texto"
+       "meses"
       ]
      },
-     "fontes": [],
-     "nota": "Campo presente sem registo documental suficiente; não considerar validado ou não aplicável por ausência de fonte.",
+     "fontes": [
+      {
+       "titulo": "RHS — Laurus nobilis",
+       "url": "https://www.rhs.org.uk/plants/9876/laurus-nobilis/details",
+       "seccao": "Propagation",
+       "consultado": "2026-12-24",
+       "sustenta": [
+        "texto",
+        "tecnica"
+       ]
+      }
+     ],
+     "nota": "Mergulhia confirmada na espécie; outubro–novembro não estão documentados para Sardoura. Manter janela como provisória",
      "adaptacao_local": {
       "estado": "provisoria",
       "nota": "Sardoura: confirmação local pendente; não generalizar os parâmetros herdados."
@@ -36826,13 +36848,16 @@
      }
     },
     "divisao": {
-     "estado": "provisorio",
-     "data_revisao": "2026-12-22",
+     "estado": "parcial",
+     "data_revisao": "2026-12-24",
      "alcance": {
       "verificado": [
-       "texto"
+       "texto",
+       "tecnica"
       ],
-      "por_rever": []
+      "por_rever": [
+       "meses"
+      ]
      },
      "fontes": [
       {
@@ -36843,9 +36868,19 @@
        "sustenta": [
         "texto"
        ]
+      },
+      {
+       "titulo": "RHS — How to grow chrysanthemums",
+       "url": "https://www.rhs.org.uk/plants/chrysanthemum/growing-guide",
+       "seccao": "Propagation; division",
+       "consultado": "2026-12-24",
+       "sustenta": [
+        "texto",
+        "tecnica"
+       ]
       }
      ],
-     "nota": "Campo presente sem registo documental suficiente; não considerar validado ou não aplicável por ausência de fonte. Revisão v153: instruções de utilização e ressalvas por espécie; meses e dificuldade anteriores mantidos.",
+     "nota": "Técnica e estação confirmadas ao nível da cultura Chrysanthemum; março–abril dependem da geada local",
      "adaptacao_local": {
       "estado": "provisoria",
       "nota": "Sardoura: confirmação local pendente; não generalizar os parâmetros herdados."
@@ -39111,13 +39146,16 @@
      }
     },
     "divisao": {
-     "estado": "provisorio",
-     "data_revisao": "2026-12-22",
+     "estado": "parcial",
+     "data_revisao": "2026-12-24",
      "alcance": {
       "verificado": [
-       "texto"
+       "texto",
+       "tecnica"
       ],
-      "por_rever": []
+      "por_rever": [
+       "meses"
+      ]
      },
      "fontes": [
       {
@@ -39128,9 +39166,19 @@
        "sustenta": [
         "texto"
        ]
+      },
+      {
+       "titulo": "RHS — How to grow wisteria",
+       "url": "https://www.rhs.org.uk/plants/wisteria/growing-guide",
+       "seccao": "Propagation",
+       "consultado": "2026-12-24",
+       "sustenta": [
+        "texto",
+        "tecnica"
+       ]
       }
      ],
-     "nota": "Campo presente sem registo documental suficiente; não considerar validado ou não aplicável por ausência de fonte. Revisão v153: instruções de utilização e ressalvas por espécie; meses e dificuldade anteriores mantidos.",
+     "nota": "Método de mergulhia sustentado para glicínia; junho–agosto e enraizamento local pendentes",
      "adaptacao_local": {
       "estado": "provisoria",
       "nota": "Sardoura: confirmação local pendente; não generalizar os parâmetros herdados."
@@ -42954,7 +43002,7 @@
      "4": "Depois do risco de geada, retire ramos mortos ou danificados pelo frio. Use luvas: seiva tóxica. Não queime restos nem toque no rosto.",
      "5": "Depois do risco de geada, retire ramos mortos ou danificados pelo frio. Use luvas: seiva tóxica. Não queime restos nem toque no rosto.",
      "9": "Após a floração, retire ramos secos pela base e encurte os longos até um ramo lateral. Use luvas: seiva tóxica. Não queime restos nem toque no rosto.",
-     "10": "Após a floração, retire ramos secos pela base e encurte os longos até um ramo lateral. Use luvas: seiva tóxica. Não queime restos nem toque no rosto."
+     "10": "Após a floração, retire ramos secos pela base e encurte os longos até um ramo lateral. Use luvas: seiva tóxica. Não queime restos nem toque no rosto. Em outubro, só se a floração já acabou e sem cortes fortes."
     }
    },
    "revisao": {
@@ -54589,13 +54637,16 @@
      }
     },
     "divisao": {
-     "estado": "provisorio",
-     "data_revisao": "2026-12-22",
+     "estado": "parcial",
+     "data_revisao": "2026-12-24",
      "alcance": {
       "verificado": [
        "texto"
       ],
-      "por_rever": []
+      "por_rever": [
+       "meses",
+       "tecnica"
+      ]
      },
      "fontes": [
       {
@@ -54606,9 +54657,18 @@
        "sustenta": [
         "texto"
        ]
+      },
+      {
+       "titulo": "Kansas State University Extension — Transplanting Perennial Vegetables",
+       "url": "https://www.johnson.k-state.edu/programs/lawn-garden/agent-articles-fact-sheets-and-more/agent-articles/vegetables/Transplanting%20Perennial%20Vegetables.html",
+       "seccao": "Asparagus; dividing crowns",
+       "consultado": "2026-12-24",
+       "sustenta": [
+        "texto"
+       ]
       }
      ],
-     "nota": "Campo presente sem registo documental suficiente; não considerar validado ou não aplicável por ausência de fonte. Revisão v153: instruções de utilização e ressalvas por espécie; meses e dificuldade anteriores mantidos; não divida a mesma coroa mais de uma vez em cada três anos.",
+     "nota": "Fonte direta confirma divisão de coroas dormentes, mas não confirma a regra de intervalo mínimo de três anos. Método e meses visíveis conservados sem alteração; revisão parcial só quanto ao texto documentado, técnica integral e meses por rever.",
      "adaptacao_local": {
       "estado": "provisoria",
       "nota": "Sardoura: confirmação local pendente; não generalizar os parâmetros herdados."
@@ -59002,13 +59062,16 @@
      }
     },
     "divisao": {
-     "estado": "provisorio",
-     "data_revisao": "2026-12-22",
+     "estado": "parcial",
+     "data_revisao": "2026-12-24",
      "alcance": {
       "verificado": [
-       "texto"
+       "texto",
+       "tecnica"
       ],
-      "por_rever": []
+      "por_rever": [
+       "meses"
+      ]
      },
      "fontes": [
       {
@@ -59019,9 +59082,19 @@
        "sustenta": [
         "texto"
        ]
+      },
+      {
+       "titulo": "RHS — Hyacinthus orientalis",
+       "url": "https://www.rhs.org.uk/plants/53644/hyacinthus-orientalis/details",
+       "seccao": "Propagation",
+       "consultado": "2026-12-24",
+       "sustenta": [
+        "texto",
+        "tecnica"
+       ]
       }
      ],
-     "nota": "Campo presente sem registo documental suficiente; não considerar validado ou não aplicável por ausência de fonte. Revisão v153: instruções de utilização e ressalvas por espécie; meses e dificuldade anteriores mantidos.",
+     "nota": "Método e dormência estival confirmados; meses 6–8 condicionais ao amarelecimento local",
      "adaptacao_local": {
       "estado": "provisoria",
       "nota": "Sardoura: confirmação local pendente; não generalizar os parâmetros herdados."
@@ -59304,13 +59377,16 @@
      }
     },
     "divisao": {
-     "estado": "provisorio",
-     "data_revisao": "2026-12-22",
+     "estado": "parcial",
+     "data_revisao": "2026-12-24",
      "alcance": {
       "verificado": [
-       "texto"
+       "texto",
+       "tecnica"
       ],
-      "por_rever": []
+      "por_rever": [
+       "meses"
+      ]
      },
      "fontes": [
       {
@@ -59330,9 +59406,19 @@
        "sustenta": [
         "texto"
        ]
+      },
+      {
+       "titulo": "RHS — Narcissus pseudonarcissus",
+       "url": "https://www.rhs.org.uk/plants/11388/narcissus-pseudonarcissus-13/details",
+       "seccao": "Propagation",
+       "consultado": "2026-12-24",
+       "sustenta": [
+        "texto",
+        "tecnica"
+       ]
       }
      ],
-     "nota": "Campo presente sem registo documental suficiente; não considerar validado ou não aplicável por ausência de fonte. Revisão v153: instruções de utilização e ressalvas por espécie; meses e dificuldade anteriores mantidos.",
+     "nota": "Fonte direta de uma espécie do género; suporta técnica mas não todas as espécies de Narcissus nem agosto",
      "adaptacao_local": {
       "estado": "provisoria",
       "nota": "Sardoura: confirmação local pendente; não generalizar os parâmetros herdados."
@@ -59636,13 +59722,16 @@
      }
     },
     "divisao": {
-     "estado": "provisorio",
-     "data_revisao": "2026-12-22",
+     "estado": "parcial",
+     "data_revisao": "2026-12-24",
      "alcance": {
       "verificado": [
-       "texto"
+       "texto",
+       "tecnica"
       ],
-      "por_rever": []
+      "por_rever": [
+       "meses"
+      ]
      },
      "fontes": [
       {
@@ -59653,9 +59742,19 @@
        "sustenta": [
         "texto"
        ]
+      },
+      {
+       "titulo": "RHS — Tulipa × gesneriana",
+       "url": "https://www.rhs.org.uk/plants/367435/tulipa-%C3%97-gesneriana-15/details",
+       "seccao": "Propagation",
+       "consultado": "2026-12-24",
+       "sustenta": [
+        "texto",
+        "tecnica"
+       ]
       }
      ],
-     "nota": "Campo presente sem registo documental suficiente; não considerar validado ou não aplicável por ausência de fonte. Revisão v153: instruções de utilização e ressalvas por espécie; meses e dificuldade anteriores mantidos.",
+     "nota": "Fonte direta de tulipa de jardim; técnica e verão confirmados, sem extrapolar a todas as espécies",
      "adaptacao_local": {
       "estado": "provisoria",
       "nota": "Sardoura: confirmação local pendente; não generalizar os parâmetros herdados."
@@ -62937,13 +63036,16 @@
      }
     },
     "divisao": {
-     "estado": "provisorio",
-     "data_revisao": "2026-12-22",
+     "estado": "parcial",
+     "data_revisao": "2026-12-24",
      "alcance": {
       "verificado": [
-       "texto"
+       "texto",
+       "tecnica"
       ],
-      "por_rever": []
+      "por_rever": [
+       "meses"
+      ]
      },
      "fontes": [
       {
@@ -62952,7 +63054,8 @@
        "seccao": "Propagation",
        "consultado": "2026-12-22",
        "sustenta": [
-        "texto"
+        "texto",
+        "tecnica"
        ]
       },
       {
@@ -62965,7 +63068,7 @@
        ]
       }
      ],
-     "nota": "Campo presente sem registo documental suficiente; não considerar validado ou não aplicável por ausência de fonte. Revisão v153: instruções de utilização e ressalvas por espécie; meses e dificuldade anteriores mantidos.",
+     "nota": "Rebentos de raiz e época autumn/late winter confirmados; todos os meses exatos carecem de verificação",
      "adaptacao_local": {
       "estado": "provisoria",
       "nota": "Sardoura: confirmação local pendente; não generalizar os parâmetros herdados."
@@ -63406,13 +63509,16 @@
      }
     },
     "divisao": {
-     "estado": "provisorio",
-     "data_revisao": "2026-12-22",
+     "estado": "parcial",
+     "data_revisao": "2026-12-24",
      "alcance": {
       "verificado": [
-       "texto"
+       "texto",
+       "tecnica"
       ],
-      "por_rever": []
+      "por_rever": [
+       "meses"
+      ]
      },
      "fontes": [
       {
@@ -63421,7 +63527,8 @@
        "seccao": "Propagation",
        "consultado": "2026-12-22",
        "sustenta": [
-        "texto"
+        "texto",
+        "tecnica"
        ]
       },
       {
@@ -63434,7 +63541,7 @@
        ]
       }
      ],
-     "nota": "Campo presente sem registo documental suficiente; não considerar validado ou não aplicável por ausência de fonte. Revisão v153: instruções de utilização e ressalvas por espécie; meses e dificuldade anteriores mantidos.",
+     "nota": "Rebentos de raiz e época autumn/late winter confirmados; meses exatos e condições locais pendentes",
      "adaptacao_local": {
       "estado": "provisoria",
       "nota": "Sardoura: confirmação local pendente; não generalizar os parâmetros herdados."
@@ -66546,16 +66653,30 @@
      }
     },
     "divisao": {
-     "estado": "provisorio",
-     "data_revisao": "2026-12-18",
+     "estado": "parcial",
+     "data_revisao": "2026-12-24",
      "alcance": {
-      "verificado": [],
+      "verificado": [
+       "texto",
+       "tecnica"
+      ],
       "por_rever": [
-       "texto"
+       "meses"
       ]
      },
-     "fontes": [],
-     "nota": "Campo presente sem registo documental suficiente; não considerar validado ou não aplicável por ausência de fonte.",
+     "fontes": [
+      {
+       "titulo": "RHS — Pyrus cordata",
+       "url": "https://www.rhs.org.uk/plants/80716/pyrus-cordata/details",
+       "seccao": "Propagation",
+       "consultado": "2026-12-24",
+       "sustenta": [
+        "texto",
+        "tecnica"
+       ]
+      }
+     ],
+     "nota": "Método e estação de repouso confirmados; meses concretos e observação local continuam por verificar",
      "adaptacao_local": {
       "estado": "provisoria",
       "nota": "Sardoura: confirmação local pendente; não generalizar os parâmetros herdados."

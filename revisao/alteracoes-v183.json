@@ -1,0 +1,503 @@
+{
+ "versao": "v183",
+ "base_commit": "c5c6f4f",
+ "cache": "agenda-v183",
+ "base_sha256": "9f6498b32ff620a127600e330cc7a3800533e69cc8ae77ecd555e6e6b3d2c6de",
+ "output_sha256": "14eded147e7f63101142bb31d3ef9f38bb605c8dbb18cef3bdf2c0750d83c442",
+ "tratamentos_sha256": "1020a02c6a8b4c5b800a15d39ce695b7733c9f65324dee115f5a7c9cf8a83eb6",
+ "calendario_sha256": "d63886805448c0d804a872d436e5a532c505620a21338e5466c5adf78f77518e",
+ "alteracoes": [
+  {
+   "nome": "Loureiro",
+   "nome_cientifico": "Laurus nobilis",
+   "metodo_antes": "Mergulhia: fixe um ramo baixo ao solo, ainda ligado à planta-mãe, e separe-o quando tiver raízes",
+   "meses_antes": [
+    10,
+    11
+   ],
+   "metodo_depois": "Mergulhia: fixe um ramo baixo ao solo, ainda ligado à planta-mãe, e separe-o quando tiver raízes",
+   "meses_depois": [
+    10,
+    11
+   ],
+   "fonte": {
+    "titulo": "RHS — Laurus nobilis",
+    "url": "https://www.rhs.org.uk/plants/9876/laurus-nobilis/details",
+    "seccao": "Propagation",
+    "consultado": "2026-12-24",
+    "sustenta": [
+     "texto",
+     "tecnica"
+    ]
+   },
+   "frase_sustento": "Propagate by seed, layering or semi-hardwood cuttings",
+   "nota": "Mergulhia confirmada na espécie; outubro–novembro não estão documentados para Sardoura. Manter janela como provisória",
+   "nova_fonte": true,
+   "alcance_depois": {
+    "verificado": [
+     "texto",
+     "tecnica"
+    ],
+    "por_rever": [
+     "meses"
+    ]
+   }
+  },
+  {
+   "nome": "Pereira-brava",
+   "nome_cientifico": "Pyrus cordata",
+   "metodo_antes": "Separe rebentos de raiz já enraizados durante o repouso vegetativo, sem danificar excessivamente a planta-mãe",
+   "meses_antes": [
+    11,
+    12,
+    1,
+    2
+   ],
+   "metodo_depois": "Separe rebentos de raiz já enraizados durante o repouso vegetativo, sem danificar excessivamente a planta-mãe",
+   "meses_depois": [
+    11,
+    12,
+    1,
+    2
+   ],
+   "fonte": {
+    "titulo": "RHS — Pyrus cordata",
+    "url": "https://www.rhs.org.uk/plants/80716/pyrus-cordata/details",
+    "seccao": "Propagation",
+    "consultado": "2026-12-24",
+    "sustenta": [
+     "texto",
+     "tecnica"
+    ]
+   },
+   "frase_sustento": "Propagate by division, removing suckers during the dormant season",
+   "nota": "Método e estação de repouso confirmados; meses concretos e observação local continuam por verificar",
+   "nova_fonte": true,
+   "alcance_depois": {
+    "verificado": [
+     "texto",
+     "tecnica"
+    ],
+    "por_rever": [
+     "meses"
+    ]
+   }
+  },
+  {
+   "nome": "Framboeseira",
+   "nome_cientifico": "Rubus idaeus",
+   "metodo_antes": "No repouso, escolha um rebento novo com raízes próprias, de planta sã. Separe com pá e replante logo; evite rebentos de plantas com sintomas de doença",
+   "meses_antes": [
+    11,
+    12,
+    1,
+    2
+   ],
+   "metodo_depois": "No repouso, escolha um rebento novo com raízes próprias, de planta sã. Separe com pá e replante logo; evite rebentos de plantas com sintomas de doença",
+   "meses_depois": [
+    11,
+    12,
+    1,
+    2
+   ],
+   "fonte": {
+    "titulo": "RHS — How to grow raspberries",
+    "url": "https://www.rhs.org.uk/fruit/raspberries/grow-your-own",
+    "seccao": "Propagation; suckers",
+    "consultado": "2026-12-24",
+    "sustenta": [
+     "texto",
+     "tecnica"
+    ]
+   },
+   "frase_sustento": "Raspberries can be propagated from rooted suckers; dormant bare-root plants are available autumn to early spring",
+   "nota": "Técnica documentada para framboeseira; meses exatos de divisão continuam por validar em Sardoura",
+   "nova_fonte": false,
+   "alcance_depois": {
+    "verificado": [
+     "texto",
+     "tecnica"
+    ],
+    "por_rever": [
+     "meses"
+    ]
+   }
+  },
+  {
+   "nome": "Morangueiro",
+   "nome_cientifico": "Fragaria × ananassa",
+   "metodo_antes": "Prenda à terra os rebentos rastejantes com uma plantinha na ponta. Quando tiver raízes firmes, corte a ligação à planta-mãe e replante; escolha plantas sãs",
+   "meses_antes": [
+    6,
+    7,
+    8,
+    9
+   ],
+   "metodo_depois": "Prenda à terra os rebentos rastejantes com uma plantinha na ponta. Quando tiver raízes firmes, corte a ligação à planta-mãe e replante; escolha plantas sãs",
+   "meses_depois": [
+    6,
+    7,
+    8,
+    9
+   ],
+   "fonte": {
+    "titulo": "RHS — How to grow strawberries",
+    "url": "https://www.rhs.org.uk/fruit/strawberries/grow-your-own",
+    "seccao": "Propagation; runners",
+    "consultado": "2026-12-24",
+    "sustenta": [
+     "texto",
+     "tecnica"
+    ]
+   },
+   "frase_sustento": "Strawberries are propagated using runners; plantlets develop and root during summer",
+   "nota": "Confirma-se propagação por estolhos; junho–setembro dependem da emissão e enraizamento locais",
+   "nova_fonte": false,
+   "alcance_depois": {
+    "verificado": [
+     "texto",
+     "tecnica"
+    ],
+    "por_rever": [
+     "meses"
+    ]
+   }
+  },
+  {
+   "nome": "Crisântemo",
+   "nome_cientifico": "Chrysanthemum × morifolium",
+   "metodo_antes": "Na primavera, levante a planta com novos rebentos; separe partes com raízes e gomos, replante e regue. Rejeite partes doentes ou sem raízes",
+   "meses_antes": [
+    3,
+    4
+   ],
+   "metodo_depois": "Na primavera, levante a planta com novos rebentos; separe partes com raízes e gomos, replante e regue. Rejeite partes doentes ou sem raízes",
+   "meses_depois": [
+    3,
+    4
+   ],
+   "fonte": {
+    "titulo": "RHS — How to grow chrysanthemums",
+    "url": "https://www.rhs.org.uk/plants/chrysanthemum/growing-guide",
+    "seccao": "Propagation; division",
+    "consultado": "2026-12-24",
+    "sustenta": [
+     "texto",
+     "tecnica"
+    ]
+   },
+   "frase_sustento": "Overwintered plants can be divided in spring",
+   "nota": "Técnica e estação confirmadas ao nível da cultura Chrysanthemum; março–abril dependem da geada local",
+   "nova_fonte": true,
+   "alcance_depois": {
+    "verificado": [
+     "texto",
+     "tecnica"
+    ],
+    "por_rever": [
+     "meses"
+    ]
+   }
+  },
+  {
+   "nome": "Glicínia",
+   "nome_cientifico": "Wisteria sinensis",
+   "metodo_antes": "No verão, deite um ramo flexível, enterre troços alternados e deixe as pontas à luz. Separe cada parte só depois de ter raízes; não corte antes",
+   "meses_antes": [
+    6,
+    7,
+    8
+   ],
+   "metodo_depois": "No verão, deite um ramo flexível, enterre troços alternados e deixe as pontas à luz. Separe cada parte só depois de ter raízes; não corte antes",
+   "meses_depois": [
+    6,
+    7,
+    8
+   ],
+   "fonte": {
+    "titulo": "RHS — How to grow wisteria",
+    "url": "https://www.rhs.org.uk/plants/wisteria/growing-guide",
+    "seccao": "Propagation",
+    "consultado": "2026-12-24",
+    "sustenta": [
+     "texto",
+     "tecnica"
+    ]
+   },
+   "frase_sustento": "Increase your wisteria stocks by layering in summer",
+   "nota": "Método de mergulhia sustentado para glicínia; junho–agosto e enraizamento local pendentes",
+   "nova_fonte": true,
+   "alcance_depois": {
+    "verificado": [
+     "texto",
+     "tecnica"
+    ],
+    "por_rever": [
+     "meses"
+    ]
+   }
+  },
+  {
+   "nome": "Espargo",
+   "nome_cientifico": "Asparagus officinalis",
+   "metodo_antes": "Com a planta em repouso, levante uma coroa adulta; divida-a em partes com raízes e gomos vivos. Replante logo, sem colher rebentos no ano de instalação. Não divida a mesma coroa mais de uma vez em três anos",
+   "meses_antes": [
+    2,
+    3
+   ],
+   "metodo_depois": "Com a planta em repouso, levante uma coroa adulta; divida-a em partes com raízes e gomos vivos. Replante logo, sem colher rebentos no ano de instalação. Não divida a mesma coroa mais de uma vez em três anos",
+   "meses_depois": [
+    2,
+    3
+   ],
+   "fonte": {
+    "titulo": "Kansas State University Extension — Transplanting Perennial Vegetables",
+    "url": "https://www.johnson.k-state.edu/programs/lawn-garden/agent-articles-fact-sheets-and-more/agent-articles/vegetables/Transplanting%20Perennial%20Vegetables.html",
+    "seccao": "Asparagus; dividing crowns",
+    "consultado": "2026-12-24",
+    "sustenta": [
+     "texto"
+    ]
+   },
+   "frase_sustento": "Asparagus can be transplanted anytime during the dormant season, when the ground is workable; crowns may be divided before replanting",
+   "nota": "Fonte direta confirma divisão de coroas dormentes, mas não confirma a regra de intervalo mínimo de três anos. Método e meses visíveis conservados sem alteração; revisão parcial só quanto ao texto documentado, técnica integral e meses por rever.",
+   "nova_fonte": true,
+   "alcance_depois": {
+    "verificado": [
+     "texto"
+    ],
+    "por_rever": [
+     "meses",
+     "tecnica"
+    ]
+   }
+  },
+  {
+   "nome": "Jacinto",
+   "nome_cientifico": "Hyacinthus orientalis",
+   "metodo_antes": "Quando as folhas secarem, levante o bolbo e separe os bolbinhos firmes da base. Guarde em local seco e ventilado; replante os maiores no outono",
+   "meses_antes": [
+    6,
+    7,
+    8
+   ],
+   "metodo_depois": "Quando as folhas secarem, levante o bolbo e separe os bolbinhos firmes da base. Guarde em local seco e ventilado; replante os maiores no outono",
+   "meses_depois": [
+    6,
+    7,
+    8
+   ],
+   "fonte": {
+    "titulo": "RHS — Hyacinthus orientalis",
+    "url": "https://www.rhs.org.uk/plants/53644/hyacinthus-orientalis/details",
+    "seccao": "Propagation",
+    "consultado": "2026-12-24",
+    "sustenta": [
+     "texto",
+     "tecnica"
+    ]
+   },
+   "frase_sustento": "Propagate by division, separating offsets when dormant in summer",
+   "nota": "Método e dormência estival confirmados; meses 6–8 condicionais ao amarelecimento local",
+   "nova_fonte": true,
+   "alcance_depois": {
+    "verificado": [
+     "texto",
+     "tecnica"
+    ],
+    "por_rever": [
+     "meses"
+    ]
+   }
+  },
+  {
+   "nome": "Narciso",
+   "nome_cientifico": "Narcissus spp.",
+   "metodo_antes": "Quando as folhas amarelecerem, separe os bolbinhos ligados ao bolbo-mãe. Replante os sadios; não arranque enquanto a folhagem estiver verde",
+   "meses_antes": [
+    6,
+    7,
+    8
+   ],
+   "metodo_depois": "Quando as folhas amarelecerem, separe os bolbinhos ligados ao bolbo-mãe. Replante os sadios; não arranque enquanto a folhagem estiver verde",
+   "meses_depois": [
+    6,
+    7,
+    8
+   ],
+   "fonte": {
+    "titulo": "RHS — Narcissus pseudonarcissus",
+    "url": "https://www.rhs.org.uk/plants/11388/narcissus-pseudonarcissus-13/details",
+    "seccao": "Propagation",
+    "consultado": "2026-12-24",
+    "sustenta": [
+     "texto",
+     "tecnica"
+    ]
+   },
+   "frase_sustento": "Propagate by removing offsets as the leaves fade in early summer",
+   "nota": "Fonte direta de uma espécie do género; suporta técnica mas não todas as espécies de Narcissus nem agosto",
+   "nova_fonte": true,
+   "alcance_depois": {
+    "verificado": [
+     "texto",
+     "tecnica"
+    ],
+    "por_rever": [
+     "meses"
+    ]
+   }
+  },
+  {
+   "nome": "Tulipa",
+   "nome_cientifico": "Tulipa spp.",
+   "metodo_antes": "Quando as folhas amarelecerem, levante o bolbo e separe os bolbinhos sadios. Deixe-os secar e guarde-os ventilados; replante no outono",
+   "meses_antes": [
+    6,
+    7
+   ],
+   "metodo_depois": "Quando as folhas amarelecerem, levante o bolbo e separe os bolbinhos sadios. Deixe-os secar e guarde-os ventilados; replante no outono",
+   "meses_depois": [
+    6,
+    7
+   ],
+   "fonte": {
+    "titulo": "RHS — Tulipa × gesneriana",
+    "url": "https://www.rhs.org.uk/plants/367435/tulipa-%C3%97-gesneriana-15/details",
+    "seccao": "Propagation",
+    "consultado": "2026-12-24",
+    "sustenta": [
+     "texto",
+     "tecnica"
+    ]
+   },
+   "frase_sustento": "Propagate by division, separating offsets in summer",
+   "nota": "Fonte direta de tulipa de jardim; técnica e verão confirmados, sem extrapolar a todas as espécies",
+   "nova_fonte": true,
+   "alcance_depois": {
+    "verificado": [
+     "texto",
+     "tecnica"
+    ],
+    "por_rever": [
+     "meses"
+    ]
+   }
+  },
+  {
+   "nome": "Choupo-branco",
+   "nome_cientifico": "Populus alba",
+   "metodo_antes": "No repouso, escolha um rebento com raízes próprias, ainda ligado à raiz-mãe. Corte com parte dessa raiz e replante logo; evite danificar a árvore-mãe",
+   "meses_antes": [
+    11,
+    12,
+    1,
+    2
+   ],
+   "metodo_depois": "No repouso, escolha um rebento com raízes próprias, ainda ligado à raiz-mãe. Corte com parte dessa raiz e replante logo; evite danificar a árvore-mãe",
+   "meses_depois": [
+    11,
+    12,
+    1,
+    2
+   ],
+   "fonte": {
+    "titulo": "RHS — Populus alba",
+    "url": "https://www.rhs.org.uk/plants/13503/populus-alba/details",
+    "seccao": "Propagation",
+    "consultado": "2026-12-24",
+    "sustenta": [
+     "texto",
+     "tecnica"
+    ]
+   },
+   "frase_sustento": "Propagate from hardwood cuttings in winter or suckers in autumn or late winter",
+   "nota": "Rebentos de raiz e época autumn/late winter confirmados; todos os meses exatos carecem de verificação",
+   "nova_fonte": false,
+   "alcance_depois": {
+    "verificado": [
+     "texto",
+     "tecnica"
+    ],
+    "por_rever": [
+     "meses"
+    ]
+   }
+  },
+  {
+   "nome": "Choupo-tremedor",
+   "nome_cientifico": "Populus tremula",
+   "metodo_antes": "No repouso, escolha um rebento com raízes próprias. Separe-o da raiz-mãe com cuidado e replante logo; evite ferir muitas raízes da árvore",
+   "meses_antes": [
+    11,
+    12,
+    1,
+    2
+   ],
+   "metodo_depois": "No repouso, escolha um rebento com raízes próprias. Separe-o da raiz-mãe com cuidado e replante logo; evite ferir muitas raízes da árvore",
+   "meses_depois": [
+    11,
+    12,
+    1,
+    2
+   ],
+   "fonte": {
+    "titulo": "RHS — Populus tremula",
+    "url": "https://www.rhs.org.uk/plants/13520/populus-tremula/details",
+    "seccao": "Propagation",
+    "consultado": "2026-12-24",
+    "sustenta": [
+     "texto",
+     "tecnica"
+    ]
+   },
+   "frase_sustento": "Propagate from hardwood cuttings in winter or suckers in autumn or late winter",
+   "nota": "Rebentos de raiz e época autumn/late winter confirmados; meses exatos e condições locais pendentes",
+   "nova_fonte": false,
+   "alcance_depois": {
+    "verificado": [
+     "texto",
+     "tecnica"
+    ],
+    "por_rever": [
+     "meses"
+    ]
+   }
+  }
+ ],
+ "inalteradas": [
+  "Suculentas",
+  "Sorveira",
+  "Ulmeiro"
+ ],
+ "loendro_nota_10_antes": "Após a floração, retire ramos secos pela base e encurte os longos até um ramo lateral. Use luvas: seiva tóxica. Não queime restos nem toque no rosto.",
+ "loendro_acrescentar_10": " Em outubro, só se a floração já acabou e sem cortes fortes.",
+ "contagem_divisao_antes": [
+  7,
+  9,
+  8,
+  6,
+  1,
+  6,
+  6,
+  5,
+  3,
+  3,
+  10,
+  7
+ ],
+ "contagem_divisao_depois": [
+  7,
+  9,
+  8,
+  6,
+  1,
+  6,
+  6,
+  5,
+  3,
+  3,
+  10,
+  7
+ ]
+}
