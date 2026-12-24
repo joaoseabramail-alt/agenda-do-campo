@@ -6351,7 +6351,7 @@
       5
      ],
      "tipo": "fitofarmaco",
-     "texto": "Lesmas e caracóis: procure folhas roídas e rastos, sobretudo com humidade e após plantar. Retire-os à mão e reduza abrigos e restos. Só pondere tratar se o ataque persistir; confirme a autorização para cada cultura. Se for preciso tratar, use só um produto autorizado no SIFITO para esta cultura e este problema, e permitido ao seu tipo de utilizador. Cumpra o rótulo, incluindo a época, o intervalo de segurança e, quando aplicável, o prazo para os animais entrarem na área tratada. Antes de tratar, confirme no rótulo as restrições para abelhas e outros polinizadores, incluindo plantas espontâneas em flor, quando indicadas.",
+     "texto": "Lesmas e caracóis: procure folhas roídas e rastos, sobretudo com humidade e após plantar. Retire-os à mão e reduza abrigos e restos. Só pondere tratar se o ataque persistir; confirme a autorização para cada cultura. Se for preciso tratar, use só um produto autorizado no SIFITO para esta cultura e este problema, e permitido ao seu tipo de utilizador. Cumpra o rótulo, incluindo a época, o intervalo de segurança e, quando aplicável, o prazo para os animais entrarem na área tratada. Antes de tratar, confirme no rótulo as restrições para abelhas e outros polinizadores, incluindo plantas espontâneas em flor, quando indicadas. Atenção: iscos para lesmas e caracóis podem intoxicar cães, gatos e outros animais, sobretudo se contiverem metaldeído. Impeça o acesso; se houver ingestão, contacte de imediato o veterinário.",
      "revisao": {
       "estado": "parcial",
       "data_revisao": "2026-12-24",
@@ -6408,6 +6408,15 @@
         "titulo": "DGAV — Código de Conduta na Aplicação de Produtos Fitofarmacêuticos (2021)",
         "url": "https://www.dgav.pt/wp-content/uploads/2021/09/Codigo-de-Conduta-Aplicacao-de-Produtos-Fitofarmaceuticos_23_09_2021.pdf",
         "seccao": "Princípios gerais de proteção integrada, p. 75: abelhas, organismos úteis e rótulo; vegetação espontânea",
+        "consultado": "2026-12-24",
+        "sustenta": [
+         "texto"
+        ]
+       },
+       {
+        "titulo": "Merck Veterinary Manual — Metaldehyde Poisoning in Animals",
+        "url": "https://www.merckvetmanual.com/toxicology/metaldehyde-poisoning/metaldehyde-poisoning-in-animals",
+        "seccao": "Intoxicações por iscos de lesmas; cães, gatos e outras espécies domésticas e selvagens",
         "consultado": "2026-12-24",
         "sustenta": [
          "texto"

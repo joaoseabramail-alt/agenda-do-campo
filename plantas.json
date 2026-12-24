@@ -21318,7 +21318,7 @@
    "tipo_lua": "a",
    "autoctone": true,
    "exposicao": "Sol ou meia-sombra.",
-   "toxicidade": "Não coma as bagas. A ingestão pode causar vómitos e diarreia em pessoas, cães, gatos e cavalos. Afaste bagas e folhas dos animais.",
+   "toxicidade": "Não coma as bagas. Em pessoas, cães e gatos, podem causar vómitos e diarreia; em cavalos, diarreia e abatimento, mas não vómitos. Afaste bagas e folhas dos animais.",
    "legal": "Não arranque, corte, transporte nem venda azevinho espontâneo em Portugal continental, salvo exceções legais licenciadas. Use plantas de origem legal. Decreto-Lei n.º 423/89.",
    "propagacao": {
     "estacas": {
@@ -21537,6 +21537,15 @@
        "titulo": "ASPCA — English Holly",
        "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/english-holly",
        "seccao": "Scientific Name; Toxicity — toxic to dogs, cats and horses",
+       "consultado": "2026-12-24",
+       "sustenta": [
+        "texto"
+       ]
+      },
+      {
+       "titulo": "Merck Veterinary Manual — Overview of Colic in Horses",
+       "url": "https://www.merckvetmanual.com/digestive-system/colic-in-horses/overview-of-colic-in-horses",
+       "seccao": "Os cavalos não conseguem regurgitar nem vomitar (fisiologia equina)",
        "consultado": "2026-12-24",
        "sustenta": [
         "texto"
@@ -45987,7 +45996,7 @@
    "resistencia_geada": "Sensível a geadas. Proteja em local abrigado e mantenha os vasos sem geada no inverno.",
    "exposicao": "Sol pleno.",
    "autoctone": null,
-   "toxicidade": "Folhas e outras partes de Pelargonium podem causar vómitos ou irritação em cães, gatos e cavalos. Impeça que os animais as mastiguem.",
+   "toxicidade": "Folhas e outras partes de Pelargonium podem causar vómitos ou irritação em cães e gatos; em cavalos, perda de apetite, abatimento ou irritação. Impeça que os animais as mastiguem.",
    "foto": "Pelargonium",
    "revisao": {
     "poda": {
@@ -46275,6 +46284,15 @@
        "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/geranium",
        "seccao": "Toxicity / Clinical Signs",
        "consultado": "2026-12-23",
+       "sustenta": [
+        "texto"
+       ]
+      },
+      {
+       "titulo": "Merck Veterinary Manual — Overview of Colic in Horses",
+       "url": "https://www.merckvetmanual.com/digestive-system/colic-in-horses/overview-of-colic-in-horses",
+       "seccao": "Os cavalos não conseguem regurgitar nem vomitar (fisiologia equina)",
+       "consultado": "2026-12-24",
        "sustenta": [
         "texto"
        ]

@@ -1,0 +1,69 @@
+{
+ "versao": "v180",
+ "base_commit": "ee186bf",
+ "cache": "agenda-v180",
+ "base_sha256": {
+  "plantas.json": "134437dcebe9effbd9c853b1cbe4366035d74b5a9a877c8630fbe8ce7d4fb392",
+  "tratamentos.json": "12cacb9ea28f4acb024899d0260761c3216960437d7a74faa287b9af95f1b736",
+  "calendario.json": "d63886805448c0d804a872d436e5a532c505620a21338e5466c5adf78f77518e"
+ },
+ "output_sha256": {
+  "plantas.json": "5fb34265ef13c8192b707373e1df0c0b13b8f0c3fdd26f17526b634c35a5f679",
+  "tratamentos.json": "1020a02c6a8b4c5b800a15d39ce695b7733c9f65324dee115f5a7c9cf8a83eb6"
+ },
+ "alteracoes_plantas": [
+  {
+   "nome": "Azevinho",
+   "antes": "Não coma as bagas. A ingestão pode causar vómitos e diarreia em pessoas, cães, gatos e cavalos. Afaste bagas e folhas dos animais.",
+   "depois": "Não coma as bagas. Em pessoas, cães e gatos, podem causar vómitos e diarreia; em cavalos, diarreia e abatimento, mas não vómitos. Afaste bagas e folhas dos animais.",
+   "fonte_nova": {
+    "titulo": "Merck Veterinary Manual — Overview of Colic in Horses",
+    "url": "https://www.merckvetmanual.com/digestive-system/colic-in-horses/overview-of-colic-in-horses",
+    "seccao": "Os cavalos não conseguem regurgitar nem vomitar (fisiologia equina)",
+    "consultado": "2026-12-24",
+    "sustenta": [
+     "texto"
+    ]
+   }
+  },
+  {
+   "nome": "Sardinheira",
+   "antes": "Folhas e outras partes de Pelargonium podem causar vómitos ou irritação em cães, gatos e cavalos. Impeça que os animais as mastiguem.",
+   "depois": "Folhas e outras partes de Pelargonium podem causar vómitos ou irritação em cães e gatos; em cavalos, perda de apetite, abatimento ou irritação. Impeça que os animais as mastiguem.",
+   "fonte_nova": {
+    "titulo": "Merck Veterinary Manual — Overview of Colic in Horses",
+    "url": "https://www.merckvetmanual.com/digestive-system/colic-in-horses/overview-of-colic-in-horses",
+    "seccao": "Os cavalos não conseguem regurgitar nem vomitar (fisiologia equina)",
+    "consultado": "2026-12-24",
+    "sustenta": [
+     "texto"
+    ]
+   }
+  }
+ ],
+ "alteracoes_tratamentos": [
+  {
+   "grupo": "Alface, acelga e espinafre",
+   "indice": 0,
+   "tipo": "fitofarmaco",
+   "trecho_original": "Lesmas e caracóis: procure folhas roídas e rastos, sobretudo com humidade e após plantar.",
+   "acrescentar_ao_fim": " Atenção: iscos para lesmas e caracóis podem intoxicar cães, gatos e outros animais, sobretudo se contiverem metaldeído. Impeça o acesso; se houver ingestão, contacte de imediato o veterinário.",
+   "fonte_nova": {
+    "titulo": "Merck Veterinary Manual — Metaldehyde Poisoning in Animals",
+    "url": "https://www.merckvetmanual.com/toxicology/metaldehyde-poisoning/metaldehyde-poisoning-in-animals",
+    "seccao": "Intoxicações por iscos de lesmas; cães, gatos e outras espécies domésticas e selvagens",
+    "consultado": "2026-12-24",
+    "sustenta": [
+     "texto"
+    ]
+   }
+  }
+ ],
+ "inalterados": [
+  "calendario.json",
+  "meses",
+  "outros avisos de plantas",
+  "demais intervencoes"
+ ],
+ "analise_estrume": "Nenhum texto autoriza estrume fresco em hortícolas consumidas cruas; cenoura proíbe e alface/acelga/espinafre usam composto bem curtido. Sem alterações."
+}
