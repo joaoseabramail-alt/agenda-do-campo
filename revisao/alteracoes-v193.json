@@ -1,0 +1,417 @@
+{
+ "versao": "v193",
+ "base_commit": "1027531",
+ "cache": "agenda-v193",
+ "data_consulta": "2026-12-29",
+ "base_sha256": "e66dbfd6427b8c23ca4e955332c49363ae2abf41ac18b9bc68bc987c1bf41a67",
+ "output_sha256": "0581d99e4d95d6002aae84a643c694c951fe26d5d48f603eeb577109d85c05f9",
+ "fichas": [
+  {
+   "id": "acelga",
+   "nome": "Acelga",
+   "nome_cientifico": "Beta vulgaris var. cicla",
+   "resultado": "P",
+   "floracao_antes": "Em cultivo de folha, colhe-se antes da formação precoce de flores.",
+   "floracao_depois": "Colha as folhas antes de a acelga espigar. Se surgir uma haste floral, corte-a logo: a planta poderá continuar a dar folhas saborosas durante mais algum tempo.",
+   "frase_literal": "Cut off any flower stems that start to form",
+   "fonte": {
+    "titulo": "RHS — Acelga / floração e cultivo",
+    "url": "https://www.rhs.org.uk/vegetables/chard/grow-your-own",
+    "seccao": "Floracao / problemas / colheita",
+    "consultado": "2026-12-29",
+    "sustenta": [
+     "texto"
+    ]
+   },
+   "nota_tecnica": "Fonte da cultura confirma o conselho indicado; época em Sardoura e comportamento varietal por confirmar."
+  },
+  {
+   "id": "alho",
+   "nome": "Alho",
+   "nome_cientifico": "Allium sativum",
+   "resultado": "P",
+   "floracao_antes": "Cultivados para bolbo. Hastes florais podem aparecer consoante a variedade e o frio.",
+   "floracao_depois": "Cultiva-se para o bolbo. O alho de haste dura costuma formar hastes florais: retire-as cedo, para o bolbo crescer mais, e use-as na cozinha. O de haste mole pode subir à flor com calor ou seca.",
+   "frase_literal": "hardneck garlic readily produces flower stems",
+   "fonte": {
+    "titulo": "RHS — Alho / floração e cultivo",
+    "url": "https://www.rhs.org.uk/vegetables/garlic/grow-your-own",
+    "seccao": "Floracao / problemas / colheita",
+    "consultado": "2026-12-29",
+    "sustenta": [
+     "texto"
+    ]
+   },
+   "nota_tecnica": "A RHS distingue haste dura e haste mole; a NC State confirma que retirar a haste aumenta o bolbo. O papel do frio, que estava no texto anterior, não ficou confirmado.",
+   "frases_adicionais": [
+    "Softneck garlic occasionally produces flower stems due to poor growing conditions"
+   ],
+   "fonte_complementar": {
+    "titulo": "NC State Extension — Allium sativum",
+    "url": "https://plants.ces.ncsu.edu/plants/allium-sativum/",
+    "seccao": "Floração / problemas / colheita",
+    "consultado": "2026-12-29",
+    "sustenta": [
+     "texto"
+    ]
+   }
+  },
+  {
+   "id": "alho_frances",
+   "nome": "Alho-francês",
+   "nome_cientifico": "Allium ampeloprasum var. porrum",
+   "resultado": "P",
+   "floracao_antes": "Colhe-se antes da floração. Deixe florescer apenas se o objetivo for produzir semente.",
+   "floracao_depois": "Colha antes de subir à flor. Se surgir uma haste floral, retire-a logo: a floração torna o centro do alho-francês fibroso. Deixe florir apenas se quiser produzir semente.",
+   "frase_literal": "otherwise the leek will become tough and fibrous",
+   "fonte": {
+    "titulo": "RHS — Alho-francês / floração e cultivo",
+    "url": "https://www.rhs.org.uk/vegetables/leeks/grow-your-own",
+    "seccao": "Floracao / problemas / colheita",
+    "consultado": "2026-12-29",
+    "sustenta": [
+     "texto"
+    ]
+   },
+   "nota_tecnica": "Fonte da cultura confirma o conselho indicado; época em Sardoura e comportamento varietal por confirmar."
+  },
+  {
+   "id": "batata",
+   "nome": "Batata",
+   "nome_cientifico": "Solanum tuberosum",
+   "resultado": "P",
+   "floracao_antes": "As flores podem aparecer durante o crescimento, mas a presença de flores varia com a variedade.",
+   "floracao_depois": "As flores podem aparecer durante o crescimento, mas variam com a variedade. Nas batatas precoces, a abertura das flores ou queda dos botões ajuda a indicar quando começar a verificar os tubérculos.",
+   "frase_literal": "Harvest earlies when the flowers are open or the buds drop",
+   "fonte": {
+    "titulo": "RHS — Batata / floração e cultivo",
+    "url": "https://www.rhs.org.uk/vegetables/potatoes/grow-your-own",
+    "seccao": "Floracao / problemas / colheita",
+    "consultado": "2026-12-29",
+    "sustenta": [
+     "texto"
+    ]
+   },
+   "nota_tecnica": "Fonte da cultura confirma o conselho indicado; época em Sardoura e comportamento varietal por confirmar."
+  },
+  {
+   "id": "batata_doce",
+   "nome": "Batata-doce",
+   "nome_cientifico": "Ipomoea batatas",
+   "resultado": "C",
+   "floracao_antes": null,
+   "floracao_depois": null,
+   "frase_literal": "não lido",
+   "fonte": null,
+   "nota_tecnica": "Campo mantido: falta comprovação documental direta da recomendação."
+  },
+  {
+   "id": "beringela",
+   "nome": "Beringela",
+   "nome_cientifico": "Solanum melongena",
+   "resultado": "P",
+   "floracao_antes": "As flores aparecem durante o crescimento, antes da formação dos frutos.",
+   "floracao_depois": "As flores aparecem durante o crescimento e dão origem aos frutos. No verão, regue com regularidade: a planta precisa de humidade constante para frutificar bem.",
+   "frase_literal": "Aubergines also need a steady supply of moisture throughout the summer to fruit successfully",
+   "fonte": {
+    "titulo": "RHS — Aubergines: grow your own",
+    "url": "https://www.rhs.org.uk/vegetables/aubergines/grow-your-own",
+    "seccao": "Floração / problemas / colheita",
+    "consultado": "2026-12-29",
+    "sustenta": [
+     "texto"
+    ]
+   },
+   "nota_tecnica": "Fonte da cultura confirma o conselho indicado; época em Sardoura e comportamento varietal por confirmar.",
+   "fonte_complementar": {
+    "titulo": "RHS — Beringela / floração e cultivo",
+    "url": "https://www.rhs.org.uk/plants/105486/solanum-melongena/details",
+    "seccao": "Floracao / problemas / colheita",
+    "consultado": "2026-12-29",
+    "sustenta": [
+     "texto"
+    ]
+   }
+  },
+  {
+   "id": "cebola",
+   "nome": "Cebola",
+   "nome_cientifico": "Allium cepa",
+   "resultado": "P",
+   "floracao_antes": "Cultivados para bolbo. Hastes florais podem aparecer consoante a variedade e o frio.",
+   "floracao_depois": "Cultiva-se para o bolbo. O frio pode favorecer a subida à flor. Retire as hastes florais assim que apareçam: desviam energia do bolbo e prejudicam a conservação.",
+   "frase_literal": "Remove any flower stems as soon as they start to form",
+   "fonte": {
+    "titulo": "RHS — Cebola / floração e cultivo",
+    "url": "https://www.rhs.org.uk/vegetables/onions/grow-your-own",
+    "seccao": "Floracao / problemas / colheita",
+    "consultado": "2026-12-29",
+    "sustenta": [
+     "texto"
+    ]
+   },
+   "nota_tecnica": "Fonte da cultura confirma o conselho indicado; época em Sardoura e comportamento varietal por confirmar.",
+   "frases_adicionais": [
+    "crops (which grow in the first year, flower in the second) such as onions"
+   ]
+  },
+  {
+   "id": "cenoura",
+   "nome": "Cenoura",
+   "nome_cientifico": "Daucus carota",
+   "resultado": "P",
+   "floracao_antes": "Colhe-se antes da floração. Deixe florescer apenas se o objetivo for produzir semente.",
+   "floracao_depois": "Colha as raízes antes de a cenoura subir à flor: o crescimento da raiz pode parar. Deixe algumas plantas florir apenas se quiser guardar semente.",
+   "frase_literal": "carrot roots for example",
+   "fonte": {
+    "titulo": "RHS — Cenoura / floração e cultivo",
+    "url": "https://www.rhs.org.uk/vegetables/bolting",
+    "seccao": "Floracao / problemas / colheita",
+    "consultado": "2026-12-29",
+    "sustenta": [
+     "texto"
+    ]
+   },
+   "nota_tecnica": "Fonte da cultura confirma o conselho indicado; época em Sardoura e comportamento varietal por confirmar.",
+   "frases_adicionais": [
+    "their roots stop swelling and this gives us a poor crop"
+   ],
+   "fonte_complementar": {
+    "titulo": "RHS — Plant responses",
+    "url": "https://www.rhs.org.uk/advice/understanding-plants/how-plants-sense-the-environment",
+    "seccao": "Cultivo / floração",
+    "consultado": "2026-12-29",
+    "sustenta": [
+     "texto"
+    ]
+   }
+  },
+  {
+   "id": "couve_coracao",
+   "nome": "Couve-coração",
+   "nome_cientifico": "Brassica oleracea var. capitata",
+   "resultado": "P",
+   "floracao_antes": "Colhe-se antes da floração. Deixe florescer apenas se o objetivo for produzir semente.",
+   "floracao_depois": "Colha a cabeça antes de a couve subir à flor. O frio prolongado e a mudança na duração dos dias podem antecipar a floração. Deixe florir apenas as plantas destinadas a semente.",
+   "frase_literal": "some of the cabbage family",
+   "fonte": {
+    "titulo": "RHS — Couve-coração / floração e cultivo",
+    "url": "https://www.rhs.org.uk/vegetables/bolting",
+    "seccao": "Floracao / problemas / colheita",
+    "consultado": "2026-12-29",
+    "sustenta": [
+     "texto"
+    ]
+   },
+   "nota_tecnica": "O guia geral da RHS inclui parte da família das couves e indica como causas o frio e a duração do dia; não trata esta variedade em separado.",
+   "frases_adicionais": [
+    "When a vegetable plant starts flowering and forming seeds, often prematurely"
+   ],
+   "fonte_complementar": {
+    "titulo": "RHS — Cabbages",
+    "url": "https://www.rhs.org.uk/vegetables/cabbages/grow-your-own",
+    "seccao": "Cultivo / floração",
+    "consultado": "2026-12-29",
+    "sustenta": [
+     "texto"
+    ]
+   }
+  },
+  {
+   "id": "couve_lombarda",
+   "nome": "Couve lombarda",
+   "nome_cientifico": "Brassica oleracea var. sabauda",
+   "resultado": "P",
+   "floracao_antes": "Colhe-se antes da floração. Deixe florescer apenas se o objetivo for produzir semente.",
+   "floracao_depois": "Colha a cabeça antes de a couve subir à flor; o frio prolongado pode antecipar a floração. Deixe florir apenas as plantas destinadas a produzir semente.",
+   "frase_literal": "some of the cabbage family",
+   "fonte": {
+    "titulo": "RHS — Couve lombarda / floração e cultivo",
+    "url": "https://www.rhs.org.uk/vegetables/bolting",
+    "seccao": "Floracao / problemas / colheita",
+    "consultado": "2026-12-29",
+    "sustenta": [
+     "texto"
+    ]
+   },
+   "nota_tecnica": "O guia geral da RHS inclui parte da família das couves e indica como causas o frio e a duração do dia; não trata esta variedade em separado.",
+   "frases_adicionais": [
+    "When a vegetable plant starts flowering and forming seeds, often prematurely"
+   ],
+   "fonte_complementar": {
+    "titulo": "RHS — Cabbages",
+    "url": "https://www.rhs.org.uk/vegetables/cabbages/grow-your-own",
+    "seccao": "Cultivo / floração",
+    "consultado": "2026-12-29",
+    "sustenta": [
+     "texto"
+    ]
+   }
+  },
+  {
+   "id": "couve_tronchuda",
+   "nome": "Couve tronchuda",
+   "nome_cientifico": "Brassica oleracea var. costata",
+   "resultado": "P",
+   "floracao_antes": "Colhe-se antes da floração. Deixe florescer apenas se o objetivo for produzir semente.",
+   "floracao_depois": "Colha as folhas antes de a couve subir à flor. Se quiser colher semente, deixe algumas plantas florir no fim do ciclo.",
+   "frase_literal": "some of the cabbage family",
+   "fonte": {
+    "titulo": "RHS — Couve tronchuda / floração e cultivo",
+    "url": "https://www.rhs.org.uk/vegetables/bolting",
+    "seccao": "Floracao / problemas / colheita",
+    "consultado": "2026-12-29",
+    "sustenta": [
+     "texto"
+    ]
+   },
+   "nota_tecnica": "O guia geral da RHS inclui parte da família das couves e indica como causas o frio e a duração do dia; não trata esta variedade em separado.",
+   "frases_adicionais": [
+    "When a vegetable plant starts flowering and forming seeds, often prematurely"
+   ],
+   "fonte_complementar": {
+    "titulo": "RHS — Cabbages",
+    "url": "https://www.rhs.org.uk/vegetables/cabbages/grow-your-own",
+    "seccao": "Cultivo / floração",
+    "consultado": "2026-12-29",
+    "sustenta": [
+     "texto"
+    ]
+   }
+  },
+  {
+   "id": "fava",
+   "nome": "Fava",
+   "nome_cientifico": "Vicia faba",
+   "resultado": "P",
+   "floracao_antes": "Floresce durante o crescimento, antes da formação das vagens. A época varia com a sementeira.",
+   "floracao_depois": "Floresce durante o crescimento, antes de formar vagens; a época depende da sementeira. Quando as primeiras flores derem pequenas vagens, pode retirar a ponta do caule para limitar o piolho-negro.",
+   "frase_literal": "When the lowest set of flowers has formed small pods, pinch out",
+   "fonte": {
+    "titulo": "RHS — Fava / floração e cultivo",
+    "url": "https://www.rhs.org.uk/vegetables/broad-beans/grow-your-own",
+    "seccao": "Floracao / problemas / colheita",
+    "consultado": "2026-12-29",
+    "sustenta": [
+     "texto"
+    ]
+   },
+   "nota_tecnica": "Fonte da cultura confirma o conselho indicado; época em Sardoura e comportamento varietal por confirmar.",
+   "frases_adicionais": [
+    "It also reduces problems with blackfly"
+   ]
+  },
+  {
+   "id": "melancia",
+   "nome": "Melancia",
+   "nome_cientifico": "Citrullus lanatus",
+   "resultado": "P",
+   "floracao_antes": "Floresce durante o crescimento. A necessidade de polinização depende da cultura e da variedade.",
+   "floracao_depois": "Floresce durante o crescimento, com flores masculinas e femininas. A polinização das flores femininas é necessária para formar frutos; favoreça a visita de abelhas.",
+   "frase_literal": "watermelons require pollination since the plants have separate male and female flowers",
+   "fonte": {
+    "titulo": "Utah State University — Pollination",
+    "url": "https://extension.usu.edu/vegetableguide/production/pollination",
+    "seccao": "Floracao / problemas / colheita",
+    "consultado": "2026-12-29",
+    "sustenta": [
+     "texto"
+    ]
+   },
+   "nota_tecnica": "Fonte da cultura confirma o conselho indicado; época em Sardoura e comportamento varietal por confirmar."
+  },
+  {
+   "id": "pimento",
+   "nome": "Pimento",
+   "nome_cientifico": "Capsicum annuum",
+   "resultado": "P",
+   "floracao_antes": "As flores aparecem durante o crescimento, antes da formação dos frutos.",
+   "floracao_depois": "As flores surgem durante o crescimento, antes dos frutos. Regue de forma regular: se a terra ficar demasiado seca, os botões florais podem cair.",
+   "frase_literal": "Flower buds may fall off if plants get too dry",
+   "fonte": {
+    "titulo": "RHS — Pimento / floração e cultivo",
+    "url": "https://www.rhs.org.uk/vegetables/peppers/grow-your-own",
+    "seccao": "Floracao / problemas / colheita",
+    "consultado": "2026-12-29",
+    "sustenta": [
+     "texto"
+    ]
+   },
+   "nota_tecnica": "Fonte da cultura confirma o conselho indicado; época em Sardoura e comportamento varietal por confirmar."
+  },
+  {
+   "id": "pimento_padron",
+   "nome": "Pimento Padrón",
+   "nome_cientifico": "Capsicum annuum (cultivar Padrón)",
+   "resultado": "C",
+   "floracao_antes": "Floresce continuamente durante o verão.",
+   "floracao_depois": "Floresce continuamente durante o verão.",
+   "frase_literal": "não lido",
+   "fonte": null,
+   "nota_tecnica": "Campo mantido: falta comprovação documental direta da recomendação.",
+   "pagina_consultada": "https://www.rhs.org.uk/plants/346583/capsicum-annuum-padron/details"
+  },
+  {
+   "id": "rabanete",
+   "nome": "Rabanete",
+   "nome_cientifico": "Raphanus sativus",
+   "resultado": "P",
+   "floracao_antes": "Colhe-se antes da floração. Deixe florescer apenas se o objetivo for produzir semente.",
+   "floracao_depois": "Colha a raiz antes de o rabanete espigar. Calor e seca podem travar o engrossamento da raiz. Retire as plantas que subam à flor, salvo se quiser colher as vagens comestíveis.",
+   "frase_literal": "remove any that start to produce a flower stem",
+   "fonte": {
+    "titulo": "RHS — Rabanete / floração e cultivo",
+    "url": "https://www.rhs.org.uk/vegetables/radishes/grow-your-own",
+    "seccao": "Floracao / problemas / colheita",
+    "consultado": "2026-12-29",
+    "sustenta": [
+     "texto"
+    ]
+   },
+   "nota_tecnica": "Fonte da cultura confirma o conselho indicado; época em Sardoura e comportamento varietal por confirmar.",
+   "frases_adicionais": [
+    "heat and drought may cause poor root development or premature flowering"
+   ]
+  },
+  {
+   "id": "tomate",
+   "nome": "Tomate",
+   "nome_cientifico": "Solanum lycopersicum",
+   "resultado": "P",
+   "floracao_antes": "As flores aparecem durante o crescimento, antes da formação dos frutos.",
+   "floracao_depois": "As flores surgem durante o crescimento, antes dos frutos. Em estufa, quando abrirem, dê-lhes um toque ou agite-as ligeiramente para ajudar a transferir o pólen.",
+   "frase_literal": "lightly tap or shake the flowers when fully open",
+   "fonte": {
+    "titulo": "RHS — Tomate / floração e cultivo",
+    "url": "https://www.rhs.org.uk/vegetables/tomatoes/grow-your-own",
+    "seccao": "Floracao / problemas / colheita",
+    "consultado": "2026-12-29",
+    "sustenta": [
+     "texto"
+    ]
+   },
+   "nota_tecnica": "Fonte da cultura confirma o conselho indicado; época em Sardoura e comportamento varietal por confirmar."
+  },
+  {
+   "id": "suculentas",
+   "nome": "Suculentas",
+   "nome_cientifico": "Várias espécies",
+   "resultado": "C",
+   "floracao_antes": null,
+   "floracao_depois": null,
+   "frase_literal": "não lido",
+   "fonte": null,
+   "nota_tecnica": "Campo mantido: falta comprovação documental direta da recomendação."
+  }
+ ],
+ "contagens": {
+  "parcial": 15,
+  "provisorio": 3
+ },
+ "invariantes": {
+  "meses_alterados": 0,
+  "listas_meses_redimensionadas": 0,
+  "null_para_texto": 0,
+  "textos_visiveis_alterados": 15
+ }
+}

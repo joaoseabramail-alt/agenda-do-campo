@@ -48000,7 +48000,7 @@
    ],
    "adubacao": "Misture composto bem curtido na preparação da terra. Ajuste o adubo à fertilidade do solo e à força do crescimento.",
    "rega": "Regue regularmente enquanto as plantas criam raízes e as folhas crescem.",
-   "floracao": "Em cultivo de folha, colhe-se antes da formação precoce de flores.",
+   "floracao": "Colha as folhas antes de a acelga espigar. Se surgir uma haste floral, corte-a logo: a planta poderá continuar a dar folhas saborosas durante mais algum tempo.",
    "solo": "Solo fértil e bem drenado.",
    "resistencia_geada": "Depois de as plantas estarem bem enraizadas, toleram geadas ligeiras; proteja as mudas do frio forte.",
    "exposicao": "Sol ou meia-sombra leve.",
@@ -48240,16 +48240,29 @@
      }
     },
     "floracao": {
-     "estado": "provisorio",
-     "data_revisao": "2026-12-18",
+     "estado": "parcial",
+     "data_revisao": "2026-12-29",
      "alcance": {
-      "verificado": [],
-      "por_rever": [
+      "verificado": [
        "texto"
+      ],
+      "por_rever": [
+       "meses",
+       "identificacao"
       ]
      },
-     "fontes": [],
-     "nota": "Época e descrição de floração herdadas sem fonte específica verificada nesta ronda; antecipação ou atraso dependem da cultivar, exposição e meteorologia.",
+     "fontes": [
+      {
+       "titulo": "RHS — Acelga / floração e cultivo",
+       "url": "https://www.rhs.org.uk/vegetables/chard/grow-your-own",
+       "seccao": "Floracao / problemas / colheita",
+       "consultado": "2026-12-29",
+       "sustenta": [
+        "texto"
+       ]
+      }
+     ],
+     "nota": "Fonte da cultura confirma o conselho indicado; época em Sardoura e comportamento varietal por confirmar.",
      "adaptacao_local": {
       "estado": "provisoria",
       "nota": "Sem validação documental e observação datada na parcela de Santa Maria de Sardoura."
@@ -48690,7 +48703,7 @@
    ],
    "adubacao": "Ajuste o adubo à terra; evite excesso de azoto (nutriente que favorece folhas) perto da maturação.",
    "rega": "Regue em tempo seco durante o crescimento. Pare quando os bolbos estiverem bem formados. Evite molhar as folhas.",
-   "floracao": "Cultivados para bolbo. Hastes florais podem aparecer consoante a variedade e o frio.",
+   "floracao": "Cultiva-se para o bolbo. O alho de haste dura costuma formar hastes florais: retire-as cedo, para o bolbo crescer mais, e use-as na cozinha. O de haste mole pode subir à flor com calor ou seca.",
    "solo": "Solo bem drenado, sem excesso de matéria orgânica fresca.",
    "resistencia_geada": "Variedades de outono podem passar o inverno no solo drenado. Proteja rebentos de geadas fortes.",
    "exposicao": "Sol pleno.",
@@ -48887,16 +48900,38 @@
      }
     },
     "floracao": {
-     "estado": "provisorio",
-     "data_revisao": "2026-12-18",
+     "estado": "parcial",
+     "data_revisao": "2026-12-29",
      "alcance": {
-      "verificado": [],
-      "por_rever": [
+      "verificado": [
        "texto"
+      ],
+      "por_rever": [
+       "meses",
+       "identificacao"
       ]
      },
-     "fontes": [],
-     "nota": "Época e descrição de floração herdadas sem fonte específica verificada nesta ronda; antecipação ou atraso dependem da cultivar, exposição e meteorologia.",
+     "fontes": [
+      {
+       "titulo": "RHS — Alho / floração e cultivo",
+       "url": "https://www.rhs.org.uk/vegetables/garlic/grow-your-own",
+       "seccao": "Floracao / problemas / colheita",
+       "consultado": "2026-12-29",
+       "sustenta": [
+        "texto"
+       ]
+      },
+      {
+       "titulo": "NC State Extension — Allium sativum",
+       "url": "https://plants.ces.ncsu.edu/plants/allium-sativum/",
+       "seccao": "Floração / problemas / colheita",
+       "consultado": "2026-12-29",
+       "sustenta": [
+        "texto"
+       ]
+      }
+     ],
+     "nota": "A RHS distingue haste dura e haste mole; a NC State confirma que retirar a haste aumenta o bolbo. O papel do frio, que estava no texto anterior, não ficou confirmado.",
      "adaptacao_local": {
       "estado": "provisoria",
       "nota": "Sem validação documental e observação datada na parcela de Santa Maria de Sardoura."
@@ -49014,7 +49049,7 @@
    ],
    "adubacao": "Misture composto bem curtido na preparação da terra. Ajuste o adubo à fertilidade do solo e à força do crescimento.",
    "rega": "Regue regularmente enquanto as plantas criam raízes e as folhas crescem.",
-   "floracao": "Colhe-se antes da floração. Deixe florescer apenas se o objetivo for produzir semente.",
+   "floracao": "Colha antes de subir à flor. Se surgir uma haste floral, retire-a logo: a floração torna o centro do alho-francês fibroso. Deixe florir apenas se quiser produzir semente.",
    "solo": "Solo fértil, profundo, com humidade regular e boa drenagem.",
    "resistencia_geada": "As variedades de inverno toleram mais frio do que as de verão.",
    "exposicao": "Sol pleno.",
@@ -49253,16 +49288,29 @@
      }
     },
     "floracao": {
-     "estado": "provisorio",
-     "data_revisao": "2026-12-18",
+     "estado": "parcial",
+     "data_revisao": "2026-12-29",
      "alcance": {
-      "verificado": [],
-      "por_rever": [
+      "verificado": [
        "texto"
+      ],
+      "por_rever": [
+       "meses",
+       "identificacao"
       ]
      },
-     "fontes": [],
-     "nota": "Época e descrição de floração herdadas sem fonte específica verificada nesta ronda; antecipação ou atraso dependem da cultivar, exposição e meteorologia.",
+     "fontes": [
+      {
+       "titulo": "RHS — Alho-francês / floração e cultivo",
+       "url": "https://www.rhs.org.uk/vegetables/leeks/grow-your-own",
+       "seccao": "Floracao / problemas / colheita",
+       "consultado": "2026-12-29",
+       "sustenta": [
+        "texto"
+       ]
+      }
+     ],
+     "nota": "Fonte da cultura confirma o conselho indicado; época em Sardoura e comportamento varietal por confirmar.",
      "adaptacao_local": {
       "estado": "provisoria",
       "nota": "Sem validação documental e observação datada na parcela de Santa Maria de Sardoura."
@@ -49375,7 +49423,7 @@
    ],
    "adubacao": "Misture composto bem curtido na preparação da terra. Ajuste o adubo à fertilidade do solo e à força do crescimento.",
    "rega": "Priorize a rega a partir da formação dos tubérculos durante períodos secos.",
-   "floracao": "As flores podem aparecer durante o crescimento, mas a presença de flores varia com a variedade.",
+   "floracao": "As flores podem aparecer durante o crescimento, mas variam com a variedade. Nas batatas precoces, a abertura das flores ou queda dos botões ajuda a indicar quando começar a verificar os tubérculos.",
    "solo": "Solo solto, fértil e bem drenado.",
    "resistencia_geada": "A geada queima a rama. Proteja rebentos jovens se houver risco.",
    "exposicao": "Sol pleno.",
@@ -49586,16 +49634,29 @@
      }
     },
     "floracao": {
-     "estado": "provisorio",
-     "data_revisao": "2026-12-18",
+     "estado": "parcial",
+     "data_revisao": "2026-12-29",
      "alcance": {
-      "verificado": [],
-      "por_rever": [
+      "verificado": [
        "texto"
+      ],
+      "por_rever": [
+       "meses",
+       "identificacao"
       ]
      },
-     "fontes": [],
-     "nota": "Época e descrição de floração herdadas sem fonte específica verificada nesta ronda; antecipação ou atraso dependem da cultivar, exposição e meteorologia.",
+     "fontes": [
+      {
+       "titulo": "RHS — Batata / floração e cultivo",
+       "url": "https://www.rhs.org.uk/vegetables/potatoes/grow-your-own",
+       "seccao": "Floracao / problemas / colheita",
+       "consultado": "2026-12-29",
+       "sustenta": [
+        "texto"
+       ]
+      }
+     ],
+     "nota": "Fonte da cultura confirma o conselho indicado; época em Sardoura e comportamento varietal por confirmar.",
      "adaptacao_local": {
       "estado": "provisoria",
       "nota": "Sem validação documental e observação datada na parcela de Santa Maria de Sardoura."
@@ -49978,7 +50039,7 @@
    ],
    "adubacao": "Em vaso, dê regularmente adubo para hortícolas de fruto, seguindo o rótulo. Na terra, ajuste-o à fertilidade.",
    "rega": "Mantenha humidade regular enquanto a planta cria raízes e durante o crescimento dos frutos. Regue em tempo seco, sem encharcar.",
-   "floracao": "As flores aparecem durante o crescimento, antes da formação dos frutos.",
+   "floracao": "As flores aparecem durante o crescimento e dão origem aos frutos. No verão, regue com regularidade: a planta precisa de humidade constante para frutificar bem.",
    "solo": "Solo fértil e bem drenado.",
    "resistencia_geada": "Sensível à geada. Instale no exterior quando tiver passado o risco.",
    "exposicao": "Sol pleno, em local abrigado.",
@@ -50240,16 +50301,38 @@
      }
     },
     "floracao": {
-     "estado": "provisorio",
-     "data_revisao": "2026-12-18",
+     "estado": "parcial",
+     "data_revisao": "2026-12-29",
      "alcance": {
-      "verificado": [],
-      "por_rever": [
+      "verificado": [
        "texto"
+      ],
+      "por_rever": [
+       "meses",
+       "identificacao"
       ]
      },
-     "fontes": [],
-     "nota": "Época e descrição de floração herdadas sem fonte específica verificada nesta ronda; antecipação ou atraso dependem da cultivar, exposição e meteorologia.",
+     "fontes": [
+      {
+       "titulo": "RHS — Aubergines: grow your own",
+       "url": "https://www.rhs.org.uk/vegetables/aubergines/grow-your-own",
+       "seccao": "Floração / problemas / colheita",
+       "consultado": "2026-12-29",
+       "sustenta": [
+        "texto"
+       ]
+      },
+      {
+       "titulo": "RHS — Beringela / floração e cultivo",
+       "url": "https://www.rhs.org.uk/plants/105486/solanum-melongena/details",
+       "seccao": "Floracao / problemas / colheita",
+       "consultado": "2026-12-29",
+       "sustenta": [
+        "texto"
+       ]
+      }
+     ],
+     "nota": "Fonte da cultura confirma o conselho indicado; época em Sardoura e comportamento varietal por confirmar.",
      "adaptacao_local": {
       "estado": "provisoria",
       "nota": "Sem validação documental e observação datada na parcela de Santa Maria de Sardoura."
@@ -51065,7 +51148,7 @@
    ],
    "adubacao": "Ajuste o adubo à terra; evite excesso de azoto (nutriente que favorece folhas) perto da maturação.",
    "rega": "Regue em tempo seco durante o crescimento. Pare quando os bolbos estiverem bem formados. Evite molhar as folhas.",
-   "floracao": "Cultivados para bolbo. Hastes florais podem aparecer consoante a variedade e o frio.",
+   "floracao": "Cultiva-se para o bolbo. O frio pode favorecer a subida à flor. Retire as hastes florais assim que apareçam: desviam energia do bolbo e prejudicam a conservação.",
    "solo": "Solo bem drenado, sem excesso de matéria orgânica fresca.",
    "resistencia_geada": "Variedades de outono já bem enraizadas toleram algum frio. Proteja mudas e variedades mais sensíveis de geadas fortes.",
    "exposicao": "Sol pleno.",
@@ -51322,16 +51405,29 @@
      }
     },
     "floracao": {
-     "estado": "provisorio",
-     "data_revisao": "2026-12-18",
+     "estado": "parcial",
+     "data_revisao": "2026-12-29",
      "alcance": {
-      "verificado": [],
-      "por_rever": [
+      "verificado": [
        "texto"
+      ],
+      "por_rever": [
+       "meses",
+       "identificacao"
       ]
      },
-     "fontes": [],
-     "nota": "Época e descrição de floração herdadas sem fonte específica verificada nesta ronda; antecipação ou atraso dependem da cultivar, exposição e meteorologia.",
+     "fontes": [
+      {
+       "titulo": "RHS — Cebola / floração e cultivo",
+       "url": "https://www.rhs.org.uk/vegetables/onions/grow-your-own",
+       "seccao": "Floracao / problemas / colheita",
+       "consultado": "2026-12-29",
+       "sustenta": [
+        "texto"
+       ]
+      }
+     ],
+     "nota": "Fonte da cultura confirma o conselho indicado; época em Sardoura e comportamento varietal por confirmar.",
      "adaptacao_local": {
       "estado": "provisoria",
       "nota": "Sem validação documental e observação datada na parcela de Santa Maria de Sardoura."
@@ -51443,7 +51539,7 @@
    ],
    "adubacao": "Evite estrume fresco; ajuste o adubo à fertilidade da terra.",
    "rega": "Mantenha a superfície húmida até germinar. Depois de bem enraizada, regue em profundidade nas secas prolongadas.",
-   "floracao": "Colhe-se antes da floração. Deixe florescer apenas se o objetivo for produzir semente.",
+   "floracao": "Colha as raízes antes de a cenoura subir à flor: o crescimento da raiz pode parar. Deixe algumas plantas florir apenas se quiser guardar semente.",
    "solo": "Solo profundo, solto e sem pedras ou estrume fresco.",
    "resistencia_geada": "Depois de as plantas estarem bem enraizadas, toleram geadas ligeiras; proteja as mudas do frio forte.",
    "exposicao": "Sol pleno.",
@@ -51655,16 +51751,38 @@
      }
     },
     "floracao": {
-     "estado": "provisorio",
-     "data_revisao": "2026-12-18",
+     "estado": "parcial",
+     "data_revisao": "2026-12-29",
      "alcance": {
-      "verificado": [],
-      "por_rever": [
+      "verificado": [
        "texto"
+      ],
+      "por_rever": [
+       "meses",
+       "identificacao"
       ]
      },
-     "fontes": [],
-     "nota": "Época e descrição de floração herdadas sem fonte específica verificada nesta ronda; antecipação ou atraso dependem da cultivar, exposição e meteorologia.",
+     "fontes": [
+      {
+       "titulo": "RHS — Cenoura / floração e cultivo",
+       "url": "https://www.rhs.org.uk/vegetables/bolting",
+       "seccao": "Floracao / problemas / colheita",
+       "consultado": "2026-12-29",
+       "sustenta": [
+        "texto"
+       ]
+      },
+      {
+       "titulo": "RHS — Plant responses",
+       "url": "https://www.rhs.org.uk/advice/understanding-plants/how-plants-sense-the-environment",
+       "seccao": "Cultivo / floração",
+       "consultado": "2026-12-29",
+       "sustenta": [
+        "texto"
+       ]
+      }
+     ],
+     "nota": "Fonte da cultura confirma o conselho indicado; época em Sardoura e comportamento varietal por confirmar.",
      "adaptacao_local": {
       "estado": "provisoria",
       "nota": "Sem validação documental e observação datada na parcela de Santa Maria de Sardoura."
@@ -52098,7 +52216,7 @@
    ],
    "adubacao": "Misture composto bem curtido na preparação da terra. Ajuste o adubo à fertilidade do solo e à força do crescimento.",
    "rega": "Regue regularmente enquanto as plantas criam raízes e as folhas crescem.",
-   "floracao": "Colhe-se antes da floração. Deixe florescer apenas se o objetivo for produzir semente.",
+   "floracao": "Colha a cabeça antes de a couve subir à flor. O frio prolongado e a mudança na duração dos dias podem antecipar a floração. Deixe florir apenas as plantas destinadas a semente.",
    "solo": "Solo fértil, firme e bem drenado, que mantenha humidade.",
    "resistencia_geada": "A tolerância ao frio varia com a variedade; as couves de inverno já bem enraizadas suportam mais que as mudas.",
    "exposicao": "Sol pleno.",
@@ -52361,16 +52479,38 @@
      }
     },
     "floracao": {
-     "estado": "provisorio",
-     "data_revisao": "2026-12-18",
+     "estado": "parcial",
+     "data_revisao": "2026-12-29",
      "alcance": {
-      "verificado": [],
-      "por_rever": [
+      "verificado": [
        "texto"
+      ],
+      "por_rever": [
+       "meses",
+       "identificacao"
       ]
      },
-     "fontes": [],
-     "nota": "Época e descrição de floração herdadas sem fonte específica verificada nesta ronda; antecipação ou atraso dependem da cultivar, exposição e meteorologia.",
+     "fontes": [
+      {
+       "titulo": "RHS — Couve-coração / floração e cultivo",
+       "url": "https://www.rhs.org.uk/vegetables/bolting",
+       "seccao": "Floracao / problemas / colheita",
+       "consultado": "2026-12-29",
+       "sustenta": [
+        "texto"
+       ]
+      },
+      {
+       "titulo": "RHS — Cabbages",
+       "url": "https://www.rhs.org.uk/vegetables/cabbages/grow-your-own",
+       "seccao": "Cultivo / floração",
+       "consultado": "2026-12-29",
+       "sustenta": [
+        "texto"
+       ]
+      }
+     ],
+     "nota": "O guia geral da RHS inclui parte da família das couves e indica como causas o frio e a duração do dia; não trata esta variedade em separado.",
      "adaptacao_local": {
       "estado": "provisoria",
       "nota": "Sem validação documental e observação datada na parcela de Santa Maria de Sardoura."
@@ -53294,7 +53434,7 @@
    ],
    "adubacao": "Misture composto bem curtido na preparação da terra. Ajuste o adubo à fertilidade do solo e à força do crescimento.",
    "rega": "Regue regularmente enquanto as plantas criam raízes e as folhas crescem.",
-   "floracao": "Colhe-se antes da floração. Deixe florescer apenas se o objetivo for produzir semente.",
+   "floracao": "Colha a cabeça antes de a couve subir à flor; o frio prolongado pode antecipar a floração. Deixe florir apenas as plantas destinadas a produzir semente.",
    "solo": "Solo fértil, firme e bem drenado, que mantenha humidade.",
    "resistencia_geada": "A tolerância ao frio varia com a variedade; as couves de inverno já bem enraizadas suportam mais que as mudas.",
    "exposicao": "Sol pleno.",
@@ -53555,16 +53695,38 @@
      }
     },
     "floracao": {
-     "estado": "provisorio",
-     "data_revisao": "2026-12-18",
+     "estado": "parcial",
+     "data_revisao": "2026-12-29",
      "alcance": {
-      "verificado": [],
-      "por_rever": [
+      "verificado": [
        "texto"
+      ],
+      "por_rever": [
+       "meses",
+       "identificacao"
       ]
      },
-     "fontes": [],
-     "nota": "Época e descrição de floração herdadas sem fonte específica verificada nesta ronda; antecipação ou atraso dependem da cultivar, exposição e meteorologia.",
+     "fontes": [
+      {
+       "titulo": "RHS — Couve lombarda / floração e cultivo",
+       "url": "https://www.rhs.org.uk/vegetables/bolting",
+       "seccao": "Floracao / problemas / colheita",
+       "consultado": "2026-12-29",
+       "sustenta": [
+        "texto"
+       ]
+      },
+      {
+       "titulo": "RHS — Cabbages",
+       "url": "https://www.rhs.org.uk/vegetables/cabbages/grow-your-own",
+       "seccao": "Cultivo / floração",
+       "consultado": "2026-12-29",
+       "sustenta": [
+        "texto"
+       ]
+      }
+     ],
+     "nota": "O guia geral da RHS inclui parte da família das couves e indica como causas o frio e a duração do dia; não trata esta variedade em separado.",
      "adaptacao_local": {
       "estado": "provisoria",
       "nota": "Sem validação documental e observação datada na parcela de Santa Maria de Sardoura."
@@ -53679,7 +53841,7 @@
    ],
    "adubacao": "Misture composto bem curtido na preparação da terra. Ajuste o adubo à fertilidade do solo e à força do crescimento.",
    "rega": "Regue regularmente enquanto as plantas criam raízes e as folhas crescem.",
-   "floracao": "Colhe-se antes da floração. Deixe florescer apenas se o objetivo for produzir semente.",
+   "floracao": "Colha as folhas antes de a couve subir à flor. Se quiser colher semente, deixe algumas plantas florir no fim do ciclo.",
    "solo": "Solo fértil, firme e bem drenado, que mantenha humidade.",
    "resistencia_geada": "A tolerância ao frio varia com a variedade; as couves de inverno já bem enraizadas suportam mais que as mudas.",
    "exposicao": "Sol pleno.",
@@ -53964,16 +54126,38 @@
      }
     },
     "floracao": {
-     "estado": "provisorio",
-     "data_revisao": "2026-12-18",
+     "estado": "parcial",
+     "data_revisao": "2026-12-29",
      "alcance": {
-      "verificado": [],
-      "por_rever": [
+      "verificado": [
        "texto"
+      ],
+      "por_rever": [
+       "meses",
+       "identificacao"
       ]
      },
-     "fontes": [],
-     "nota": "Época e descrição de floração herdadas sem fonte específica verificada nesta ronda; antecipação ou atraso dependem da cultivar, exposição e meteorologia.",
+     "fontes": [
+      {
+       "titulo": "RHS — Couve tronchuda / floração e cultivo",
+       "url": "https://www.rhs.org.uk/vegetables/bolting",
+       "seccao": "Floracao / problemas / colheita",
+       "consultado": "2026-12-29",
+       "sustenta": [
+        "texto"
+       ]
+      },
+      {
+       "titulo": "RHS — Cabbages",
+       "url": "https://www.rhs.org.uk/vegetables/cabbages/grow-your-own",
+       "seccao": "Cultivo / floração",
+       "consultado": "2026-12-29",
+       "sustenta": [
+        "texto"
+       ]
+      }
+     ],
+     "nota": "O guia geral da RHS inclui parte da família das couves e indica como causas o frio e a duração do dia; não trata esta variedade em separado.",
      "adaptacao_local": {
       "estado": "provisoria",
       "nota": "Sem validação documental e observação datada na parcela de Santa Maria de Sardoura."
@@ -55816,7 +56000,7 @@
    ],
    "adubacao": "Adube conforme a análise da terra. Evite muito azoto (nutriente que favorece folhas), sobretudo se as raízes tiverem muitos nódulos que ajudam a obter azoto.",
    "rega": "Regue em tempo seco durante a floração e formação das vagens. Evite encharcar.",
-   "floracao": "Floresce durante o crescimento, antes da formação das vagens. A época varia com a sementeira.",
+   "floracao": "Floresce durante o crescimento, antes de formar vagens; a época depende da sementeira. Quando as primeiras flores derem pequenas vagens, pode retirar a ponta do caule para limitar o piolho-negro.",
    "solo": "Solo fértil e bem drenado.",
    "resistencia_geada": "Variedades de outono toleram algum frio depois de bem enraizadas. Flores e mudas sujeitas a geada forte podem precisar de abrigo.",
    "exposicao": "Sol pleno.",
@@ -56024,16 +56208,29 @@
      }
     },
     "floracao": {
-     "estado": "provisorio",
-     "data_revisao": "2026-12-18",
+     "estado": "parcial",
+     "data_revisao": "2026-12-29",
      "alcance": {
-      "verificado": [],
-      "por_rever": [
+      "verificado": [
        "texto"
+      ],
+      "por_rever": [
+       "meses",
+       "identificacao"
       ]
      },
-     "fontes": [],
-     "nota": "Época e descrição de floração herdadas sem fonte específica verificada nesta ronda; antecipação ou atraso dependem da cultivar, exposição e meteorologia.",
+     "fontes": [
+      {
+       "titulo": "RHS — Fava / floração e cultivo",
+       "url": "https://www.rhs.org.uk/vegetables/broad-beans/grow-your-own",
+       "seccao": "Floracao / problemas / colheita",
+       "consultado": "2026-12-29",
+       "sustenta": [
+        "texto"
+       ]
+      }
+     ],
+     "nota": "Fonte da cultura confirma o conselho indicado; época em Sardoura e comportamento varietal por confirmar.",
      "adaptacao_local": {
       "estado": "provisoria",
       "nota": "Sem validação documental e observação datada na parcela de Santa Maria de Sardoura."
@@ -56465,7 +56662,7 @@
    ],
    "adubacao": "Misture composto bem curtido na preparação da terra. Ajuste o adubo à fertilidade do solo e à força do crescimento.",
    "rega": "Regue em profundidade, espaçando as regas conforme a humidade do solo. Evite encharcar.",
-   "floracao": "Floresce durante o crescimento. A necessidade de polinização depende da cultura e da variedade.",
+   "floracao": "Floresce durante o crescimento, com flores masculinas e femininas. A polinização das flores femininas é necessária para formar frutos; favoreça a visita de abelhas.",
    "solo": "Solo quente, rico em matéria orgânica e drenado.",
    "resistencia_geada": "Sensível à geada. Instale no exterior quando tiver passado o risco.",
    "exposicao": "Sol pleno, em local abrigado.",
@@ -56726,16 +56923,29 @@
      }
     },
     "floracao": {
-     "estado": "provisorio",
-     "data_revisao": "2026-12-18",
+     "estado": "parcial",
+     "data_revisao": "2026-12-29",
      "alcance": {
-      "verificado": [],
-      "por_rever": [
+      "verificado": [
        "texto"
+      ],
+      "por_rever": [
+       "meses",
+       "identificacao"
       ]
      },
-     "fontes": [],
-     "nota": "Época e descrição de floração herdadas sem fonte específica verificada nesta ronda; antecipação ou atraso dependem da cultivar, exposição e meteorologia.",
+     "fontes": [
+      {
+       "titulo": "Utah State University — Pollination",
+       "url": "https://extension.usu.edu/vegetableguide/production/pollination",
+       "seccao": "Floracao / problemas / colheita",
+       "consultado": "2026-12-29",
+       "sustenta": [
+        "texto"
+       ]
+      }
+     ],
+     "nota": "Fonte da cultura confirma o conselho indicado; época em Sardoura e comportamento varietal por confirmar.",
      "adaptacao_local": {
       "estado": "provisoria",
       "nota": "Sem validação documental e observação datada na parcela de Santa Maria de Sardoura."
@@ -58158,7 +58368,7 @@
    ],
    "adubacao": "Em vaso, dê regularmente adubo para hortícolas de fruto, seguindo o rótulo. Na terra, ajuste-o à fertilidade.",
    "rega": "Mantenha a humidade regular, sem encharcar. A seca pode provocar queda dos botões florais.",
-   "floracao": "As flores aparecem durante o crescimento, antes da formação dos frutos.",
+   "floracao": "As flores surgem durante o crescimento, antes dos frutos. Regue de forma regular: se a terra ficar demasiado seca, os botões florais podem cair.",
    "solo": "Solo fértil e bem drenado.",
    "resistencia_geada": "Sensível à geada. Instale no exterior quando tiver passado o risco.",
    "exposicao": "Sol pleno, em local abrigado.",
@@ -58421,16 +58631,29 @@
      }
     },
     "floracao": {
-     "estado": "provisorio",
-     "data_revisao": "2026-12-18",
+     "estado": "parcial",
+     "data_revisao": "2026-12-29",
      "alcance": {
-      "verificado": [],
-      "por_rever": [
+      "verificado": [
        "texto"
+      ],
+      "por_rever": [
+       "meses",
+       "identificacao"
       ]
      },
-     "fontes": [],
-     "nota": "Época e descrição de floração herdadas sem fonte específica verificada nesta ronda; antecipação ou atraso dependem da cultivar, exposição e meteorologia.",
+     "fontes": [
+      {
+       "titulo": "RHS — Pimento / floração e cultivo",
+       "url": "https://www.rhs.org.uk/vegetables/peppers/grow-your-own",
+       "seccao": "Floracao / problemas / colheita",
+       "consultado": "2026-12-29",
+       "sustenta": [
+        "texto"
+       ]
+      }
+     ],
+     "nota": "Fonte da cultura confirma o conselho indicado; época em Sardoura e comportamento varietal por confirmar.",
      "adaptacao_local": {
       "estado": "provisoria",
       "nota": "Sem validação documental e observação datada na parcela de Santa Maria de Sardoura."
@@ -58942,7 +59165,7 @@
    ],
    "adubacao": "Misture composto bem curtido na preparação da terra. Ajuste o adubo à fertilidade do solo e à força do crescimento.",
    "rega": "Mantenha humidade regular na emergência e durante o crescimento da raiz. Evite alternar seca com regas abundantes.",
-   "floracao": "Colhe-se antes da floração. Deixe florescer apenas se o objetivo for produzir semente.",
+   "floracao": "Colha a raiz antes de o rabanete espigar. Calor e seca podem travar o engrossamento da raiz. Retire as plantas que subam à flor, salvo se quiser colher as vagens comestíveis.",
    "solo": "Solo solto, fresco e bem drenado.",
    "resistencia_geada": "Depois de as plantas estarem bem enraizadas, toleram geadas ligeiras; proteja as mudas do frio forte.",
    "exposicao": "Sol pleno.",
@@ -59168,16 +59391,29 @@
      }
     },
     "floracao": {
-     "estado": "provisorio",
-     "data_revisao": "2026-12-18",
+     "estado": "parcial",
+     "data_revisao": "2026-12-29",
      "alcance": {
-      "verificado": [],
-      "por_rever": [
+      "verificado": [
        "texto"
+      ],
+      "por_rever": [
+       "meses",
+       "identificacao"
       ]
      },
-     "fontes": [],
-     "nota": "Época e descrição de floração herdadas sem fonte específica verificada nesta ronda; antecipação ou atraso dependem da cultivar, exposição e meteorologia.",
+     "fontes": [
+      {
+       "titulo": "RHS — Rabanete / floração e cultivo",
+       "url": "https://www.rhs.org.uk/vegetables/radishes/grow-your-own",
+       "seccao": "Floracao / problemas / colheita",
+       "consultado": "2026-12-29",
+       "sustenta": [
+        "texto"
+       ]
+      }
+     ],
+     "nota": "Fonte da cultura confirma o conselho indicado; época em Sardoura e comportamento varietal por confirmar.",
      "adaptacao_local": {
       "estado": "provisoria",
       "nota": "Sem validação documental e observação datada na parcela de Santa Maria de Sardoura."
@@ -59284,7 +59520,7 @@
    ],
    "adubacao": "Em vaso, dê regularmente adubo para hortícolas de fruto, seguindo o rótulo. Na terra, ajuste-o à fertilidade.",
    "rega": "Mantenha a humidade regular, sem encharcar. Variações bruscas favorecem o rachamento e a podridão apical.",
-   "floracao": "As flores aparecem durante o crescimento, antes da formação dos frutos.",
+   "floracao": "As flores surgem durante o crescimento, antes dos frutos. Em estufa, quando abrirem, dê-lhes um toque ou agite-as ligeiramente para ajudar a transferir o pólen.",
    "solo": "Solo fértil e bem drenado.",
    "resistencia_geada": "Sensível à geada. Instale no exterior quando tiver passado o risco.",
    "exposicao": "Sol pleno, em local abrigado.",
@@ -59615,16 +59851,29 @@
      }
     },
     "floracao": {
-     "estado": "provisorio",
-     "data_revisao": "2026-12-18",
+     "estado": "parcial",
+     "data_revisao": "2026-12-29",
      "alcance": {
-      "verificado": [],
-      "por_rever": [
+      "verificado": [
        "texto"
+      ],
+      "por_rever": [
+       "meses",
+       "identificacao"
       ]
      },
-     "fontes": [],
-     "nota": "Época e descrição de floração herdadas sem fonte específica verificada nesta ronda; antecipação ou atraso dependem da cultivar, exposição e meteorologia.",
+     "fontes": [
+      {
+       "titulo": "RHS — Tomate / floração e cultivo",
+       "url": "https://www.rhs.org.uk/vegetables/tomatoes/grow-your-own",
+       "seccao": "Floracao / problemas / colheita",
+       "consultado": "2026-12-29",
+       "sustenta": [
+        "texto"
+       ]
+      }
+     ],
+     "nota": "Fonte da cultura confirma o conselho indicado; época em Sardoura e comportamento varietal por confirmar.",
      "adaptacao_local": {
       "estado": "provisoria",
       "nota": "Sem validação documental e observação datada na parcela de Santa Maria de Sardoura."
