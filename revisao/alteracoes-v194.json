@@ -1,0 +1,634 @@
+{
+ "versao": "v194",
+ "base_commit": "2fab30d",
+ "cache": "agenda-v194",
+ "data_consulta": "2026-12-29",
+ "base_sha256": "0581d99e4d95d6002aae84a643c694c951fe26d5d48f603eeb577109d85c05f9",
+ "tratamentos_sha256": "1020a02c6a8b4c5b800a15d39ce695b7733c9f65324dee115f5a7c9cf8a83eb6",
+ "calendario_sha256": "d63886805448c0d804a872d436e5a532c505620a21338e5466c5adf78f77518e",
+ "output_sha256": "533cd4960d99f96ad65b2fadfaa0ad755ab701930c257708418a167a7df6fa3f",
+ "fichas": [
+  {
+   "id": "pinheiro_manso",
+   "nome": "Pinheiro-manso",
+   "campo": "legal",
+   "antes": "Nemátodo da madeira do pinheiro: Decreto-Lei n.º 95/2011, na redação atual (alterado pelo DL n.º 123/2015, retificado pela Declaração n.º 38/2015 e alterado pelo DL n.º 9/2021), arts. 6.º–11.º e anexos. Na zona de restrição, abate e desramação exigem comunicação prévia pelo manifesto de abate, desramação e circulação (MADC); o transporte exige MADC, salvo exceções legais. As árvores com sintomas de declínio devem ser abatidas e os sobrantes eliminados segundo as regras aplicáveis, mesmo sem notificação. Os requisitos e prazos de remoção, tratamento e transporte dependem da zona, do material e da época (1 de novembro–1 de abril / 2 de abril–31 de outubro). Confirme o enquadramento da parcela com o ICNF; não guarde nem transporte material suspeito como lenha.",
+   "depois": "Nemátodo da madeira do pinheiro: Decreto-Lei n.º 95/2011, na redação atual (alterado pelo DL n.º 123/2015, retificado pela Declaração n.º 38/2015 e alterado pelo DL n.º 9/2021), arts. 6.º–11.º e anexos. Na zona de restrição, abate e desramação exigem comunicação prévia pelo manifesto de abate, desramação e circulação (MADC); o transporte exige MADC, salvo exceções legais. As árvores com sintomas de declínio devem ser abatidas e os sobrantes eliminados segundo as regras aplicáveis, mesmo sem notificação. Os requisitos e prazos de remoção, tratamento e transporte dependem da zona, do material e da época (1 de novembro–1 de abril / 2 de abril–31 de outubro). Confirme o enquadramento da parcela com o ICNF; não guarde nem transporte material suspeito como lenha.",
+   "estado_depois": "parcial",
+   "fontes": [
+    {
+     "titulo": "ICNF — Nemátodo da madeira do pinheiro (perguntas frequentes)",
+     "url": "https://icnf.pt/florestas/fitossanidade/fitossanidadefaqs",
+     "frase_literal": "O manifesto de abate, desramação e circulação de madeira de coníferas (MADC) é obrigatório, sempre que proceder ao abate e ou desramação de coníferas hospedeiras",
+     "artigo": "DL 95/2011, art. 6.º; DL 123/2015",
+     "seccao": "DL 95/2011, art. 6.º; DL 123/2015",
+     "consultado": "2026-12-29",
+     "sustenta": [
+      "texto"
+     ],
+     "frases_adicionais": []
+    },
+    {
+     "titulo": "Diário da República — Decreto-Lei 95/2011 consolidado",
+     "url": "https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2011-57189341",
+     "frase_literal": "estão obrigados a proceder ao abate dessas árvores e à eliminação dos respetivos sobrantes, ainda que não hajam sido notificados para o efeito",
+     "artigo": "DL 95/2011, arts. 6.º e 7.º e anexos",
+     "seccao": "DL 95/2011, arts. 6.º e 7.º e anexos",
+     "consultado": "2026-12-29",
+     "sustenta": [
+      "texto"
+     ],
+     "frases_adicionais": []
+    },
+    {
+     "titulo": "ICNF — perguntas frequentes MADC (2024)",
+     "url": "https://fogos.icnf.pt/manifesto/docsreferencia/FAQs_Dec-LEI_123_2015_dez2024_.pdf",
+     "frase_literal": "1 de novembro a 1 de abril e de 2 de abril a 31 de outubro",
+     "artigo": "Períodos de validade dos MADC",
+     "seccao": "Períodos de validade dos MADC",
+     "consultado": "2026-12-29",
+     "sustenta": [
+      "texto"
+     ],
+     "frases_adicionais": []
+    }
+   ],
+   "nota_tecnica": "Confirmados deveres de MADC e períodos; aplica-se a zona de restrição de Portugal continental. Os prazos de remoção e tratamento variam conforme situação e zona; confirmar casos particulares com ICNF. PROF aplicável a Sardoura: Entre Douro e Minho. Sem confirmação parcelar de LI e outros condicionamentos."
+  },
+  {
+   "id": "pinheiro_bravo",
+   "nome": "Pinheiro-bravo",
+   "campo": "legal",
+   "antes": "Nemátodo da madeira do pinheiro: Decreto-Lei n.º 95/2011, na redação atual (alterado pelo DL n.º 123/2015, retificado pela Declaração n.º 38/2015 e alterado pelo DL n.º 9/2021), arts. 6.º–11.º e anexos. Na zona de restrição, abate e desramação exigem comunicação prévia pelo manifesto de abate, desramação e circulação (MADC); o transporte exige MADC, salvo exceções legais. As árvores com sintomas de declínio devem ser abatidas e os sobrantes eliminados segundo as regras aplicáveis, mesmo sem notificação. Os requisitos e prazos de remoção, tratamento e transporte dependem da zona, do material e da época (1 de novembro–1 de abril / 2 de abril–31 de outubro). Confirme o enquadramento da parcela com o ICNF; não guarde nem transporte material suspeito como lenha.",
+   "depois": "Nemátodo da madeira do pinheiro: Decreto-Lei n.º 95/2011, na redação atual (alterado pelo DL n.º 123/2015, retificado pela Declaração n.º 38/2015 e alterado pelo DL n.º 9/2021), arts. 6.º–11.º e anexos. Na zona de restrição, abate e desramação exigem comunicação prévia pelo manifesto de abate, desramação e circulação (MADC); o transporte exige MADC, salvo exceções legais. As árvores com sintomas de declínio devem ser abatidas e os sobrantes eliminados segundo as regras aplicáveis, mesmo sem notificação. Os requisitos e prazos de remoção, tratamento e transporte dependem da zona, do material e da época (1 de novembro–1 de abril / 2 de abril–31 de outubro). Confirme o enquadramento da parcela com o ICNF; não guarde nem transporte material suspeito como lenha.",
+   "estado_depois": "parcial",
+   "fontes": [
+    {
+     "titulo": "ICNF — Nemátodo da madeira do pinheiro (perguntas frequentes)",
+     "url": "https://icnf.pt/florestas/fitossanidade/fitossanidadefaqs",
+     "frase_literal": "O manifesto de abate, desramação e circulação de madeira de coníferas (MADC) é obrigatório, sempre que proceder ao abate e ou desramação de coníferas hospedeiras",
+     "artigo": "DL 95/2011, art. 6.º; DL 123/2015",
+     "seccao": "DL 95/2011, art. 6.º; DL 123/2015",
+     "consultado": "2026-12-29",
+     "sustenta": [
+      "texto"
+     ],
+     "frases_adicionais": []
+    },
+    {
+     "titulo": "Diário da República — Decreto-Lei 95/2011 consolidado",
+     "url": "https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2011-57189341",
+     "frase_literal": "estão obrigados a proceder ao abate dessas árvores e à eliminação dos respetivos sobrantes, ainda que não hajam sido notificados para o efeito",
+     "artigo": "DL 95/2011, arts. 6.º e 7.º e anexos",
+     "seccao": "DL 95/2011, arts. 6.º e 7.º e anexos",
+     "consultado": "2026-12-29",
+     "sustenta": [
+      "texto"
+     ],
+     "frases_adicionais": []
+    },
+    {
+     "titulo": "ICNF — perguntas frequentes MADC (2024)",
+     "url": "https://fogos.icnf.pt/manifesto/docsreferencia/FAQs_Dec-LEI_123_2015_dez2024_.pdf",
+     "frase_literal": "1 de novembro a 1 de abril e de 2 de abril a 31 de outubro",
+     "artigo": "Períodos de validade dos MADC",
+     "seccao": "Períodos de validade dos MADC",
+     "consultado": "2026-12-29",
+     "sustenta": [
+      "texto"
+     ],
+     "frases_adicionais": []
+    }
+   ],
+   "nota_tecnica": "Confirmados deveres de MADC e períodos; aplica-se a zona de restrição de Portugal continental. Os prazos de remoção e tratamento variam conforme situação e zona; confirmar casos particulares com ICNF. PROF aplicável a Sardoura: Entre Douro e Minho. Sem confirmação parcelar de LI e outros condicionamentos."
+  },
+  {
+   "id": "teixo",
+   "nome": "Teixo",
+   "campo": "legal",
+   "antes": "Os exemplares espontâneos são objeto de medidas de proteção específica nos PROF, incluindo o Centro Litoral (Portaria n.º 56/2019, anexo A, art. 8.º) e Entre Douro e Minho (Portaria n.º 58/2019, anexo A, art. 8.º), nas redações atuais. Antes de cortar, podar ou recolher material em populações silvestres, confirme com o ICNF as regras do local. Os teixedos mediterrânicos constituem o habitat prioritário 9580* do DL n.º 140/99. Um teixo ornamental plantado não fica, só pela espécie, sujeito ao regime da azinheira; podem aplicar-se proteção de exemplares classificados e regras locais.",
+   "depois": "Os exemplares espontâneos são objeto de medidas de proteção específica nos PROF, incluindo o Centro Litoral (Portaria n.º 56/2019, anexo A, art. 8.º) e Entre Douro e Minho (Portaria n.º 58/2019, anexo A, art. 8.º), nas redações atuais. Antes de cortar, podar ou recolher material em populações silvestres, confirme com o ICNF as regras do local. Os teixedos mediterrânicos constituem o habitat prioritário 9580* do DL n.º 140/99. Um teixo ornamental plantado não fica, só pela espécie, sujeito ao regime da azinheira; podem aplicar-se proteção de exemplares classificados e regras locais.",
+   "estado_depois": "parcial",
+   "fontes": [
+    {
+     "titulo": "Diário da República — PROF Entre Douro e Minho",
+     "url": "https://diariodarepublica.pt/dr/legislacao-consolidada/portaria/2019-122086341",
+     "frase_literal": "Teixo (Taxus baccata).",
+     "artigo": "Portaria 58/2019, anexo A, art. 8.º",
+     "seccao": "Portaria 58/2019, anexo A, art. 8.º",
+     "consultado": "2026-12-29",
+     "sustenta": [
+      "texto"
+     ],
+     "frases_adicionais": []
+    },
+    {
+     "titulo": "Diário da República — PROF Centro Litoral",
+     "url": "https://diariodarepublica.pt/dr/legislacao-consolidada/portaria/2019-122088134",
+     "frase_literal": "Teixo (Taxus baccata);",
+     "artigo": "Portaria 56/2019, anexo A, art. 8.º",
+     "seccao": "Portaria 56/2019, anexo A, art. 8.º",
+     "consultado": "2026-12-29",
+     "sustenta": [
+      "texto"
+     ],
+     "frases_adicionais": []
+    },
+    {
+     "titulo": "Diário da República — habitat prioritário",
+     "url": "https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/1999-34527675-134907810",
+     "frase_literal": "9580 * Florestas mediterrânicas de Taxus baccata.",
+     "artigo": "DL 140/99, anexo B-I",
+     "seccao": "DL 140/99, anexo B-I",
+     "consultado": "2026-12-29",
+     "sustenta": [
+      "texto"
+     ],
+     "frases_adicionais": []
+    },
+    {
+     "titulo": "Diário da República — alteração dos PROF",
+     "url": "https://diariodarepublica.pt/dr/detalhe/portaria/18-2022-177160279",
+     "frase_literal": "O anexo iv ao regulamento constante no «anexo A» da Portaria n.º 58/2019",
+     "artigo": "Portaria 18/2022, alteração do anexo IV",
+     "seccao": "Portaria 18/2022, alteração do anexo IV",
+     "consultado": "2026-12-29",
+     "sustenta": [
+      "texto"
+     ],
+     "frases_adicionais": []
+    }
+   ],
+   "nota_tecnica": "Em Castelo de Paiva aplica-se o PROF de Entre Douro e Minho (Portaria 58/2019), não o Centro Litoral. A menção ao outro PROF tem âmbito informativo. Medidas específicas para teixos espontâneos; o habitat 9580* protege formações e não transforma automaticamente cada ornamental num habitat protegido. Confirmar regulamento municipal e classificação local."
+  },
+  {
+   "id": "budleia",
+   "nome": "Budleia",
+   "campo": "legal",
+   "antes": "Evite plantar ou propagar budleia perto de habitats naturais: é exótica e pode escapar ao cultivo no Norte de Portugal.",
+   "depois": "Evite plantar ou propagar budleia perto de habitats naturais: é exótica e, em Portugal, já aparece fora dos jardins, em baldios e à beira de estradas.",
+   "estado_depois": "parcial",
+   "fontes": [
+    {
+     "titulo": "Flora-On — Buddleja davidii",
+     "url": "https://flora-on.pt/?q=Buddleja+davidii",
+     "frase_literal": "Assilvestrada como ruderal, em baldios urbanos e viários",
+     "artigo": "Ecologia",
+     "seccao": "Ecologia",
+     "consultado": "2026-12-29",
+     "sustenta": [
+      "texto"
+     ],
+     "frases_adicionais": []
+    }
+   ],
+   "nota_tecnica": "A Flora-On classifica a espécie como exótica e assilvestrada. Retirada a referência expressa ao Norte, que não consta do texto da página. A introdução de exóticas na natureza depende de autorização do ICNF (DL 92/2019, art. 13.º). Falta rever regras locais."
+  },
+  {
+   "id": "melia",
+   "nome": "Mélia (amargoseira)",
+   "campo": "legal",
+   "antes": "Espécie exótica. Não consta do Anexo II do Decreto-Lei n.º 92/2019. A introdução na natureza de espécies exóticas está sujeita a autorização do ICNF (art. 13.º). Evite a dispersão de frutos e sementes.",
+   "depois": "Espécie exótica. Não consta do Anexo II do Decreto-Lei n.º 92/2019. A introdução na natureza de espécies exóticas está sujeita a autorização do ICNF (art. 13.º). Evite a dispersão de frutos e sementes.",
+   "estado_depois": "parcial",
+   "fontes": [
+    {
+     "titulo": "Diário da República — Decreto-Lei 92/2019 consolidado",
+     "url": "https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2019-124568069",
+     "frase_literal": "A introdução na natureza de espécies exóticas está sujeita a autorização do ICNF, I. P.",
+     "artigo": "DL 92/2019, art. 13.º e anexo II",
+     "seccao": "DL 92/2019, art. 13.º e anexo II",
+     "consultado": "2026-12-29",
+     "sustenta": [
+      "texto"
+     ],
+     "frases_adicionais": []
+    }
+   ],
+   "nota_tecnica": "Anexo II lido na versão consolidada (última alteração de 2023-05-30) em 2026-12-29: Melia azedarach não consta. Rever se a lista for alterada. Não confundir plantação em jardim com introdução na natureza."
+  },
+  {
+   "id": "amendoeira",
+   "nome": "Amendoeira",
+   "campo": "nota_sardoura",
+   "antes": "Floresce cedo: plante a meia-encosta, longe dos fundos de vale onde a geada assenta.",
+   "depois": "Floresce cedo e as geadas podem estragar as flores. Evite fundos de vale onde se acumula ar frio; escolha um local soalheiro e abrigado.",
+   "estado_depois": "parcial",
+   "fontes": [
+    {
+     "titulo": "RHS — Prunus dulcis",
+     "url": "https://www.rhs.org.uk/plants/13964/prunus-dulcis/details",
+     "frase_literal": "Plant in a sunny, sheltered site with moist but well-drained, fertile soil, away from frost pockets.",
+     "artigo": "Cultivation",
+     "seccao": "Cultivation",
+     "consultado": "2026-12-29",
+     "sustenta": [
+      "texto"
+     ],
+     "frases_adicionais": []
+    }
+   ],
+   "nota_tecnica": "As fontes sustentam o conselho geral, não a adequação da parcela de Sardoura; confirmar localmente geada, exposição, solo, drenagem e condicionantes."
+  },
+  {
+   "id": "castanheiro",
+   "nome": "Castanheiro",
+   "campo": "nota_sardoura",
+   "antes": "Use porta-enxertos resistentes à doença da tinta.",
+   "depois": "Se plantar castanheiros enxertados, escolha porta-enxertos com resistência comprovada à doença da tinta; evite zonas onde a água fique parada.",
+   "estado_depois": "parcial",
+   "fontes": [
+    {
+     "titulo": "Florestas.pt — doenças do castanheiro",
+     "url": "https://florestas.pt/saiba-mais/quais-as-principais-doencas-do-castanheiro/",
+     "frase_literal": "As soluções passam por utilizar porta-enxertos melhorados geneticamente para resistir",
+     "artigo": "Doença da tinta",
+     "seccao": "Doença da tinta",
+     "consultado": "2026-12-29",
+     "sustenta": [
+      "texto"
+     ],
+     "frases_adicionais": []
+    },
+    {
+     "titulo": "RHS — Castanea sativa",
+     "url": "https://www.rhs.org.uk/plants/3191/castanea-sativa/details",
+     "frase_literal": "Grow in well-drained soil in full sun",
+     "frases_adicionais": [],
+     "artigo": "Cultivation",
+     "seccao": "Cultivation",
+     "consultado": "2026-12-29",
+     "sustenta": [
+      "texto"
+     ]
+    }
+   ],
+   "nota_tecnica": "As fontes sustentam o conselho geral, não a adequação da parcela de Sardoura; confirmar localmente geada, exposição, solo, drenagem e condicionantes."
+  },
+  {
+   "id": "nespereira",
+   "nome": "Nespereira",
+   "campo": "nota_sardoura",
+   "antes": "Floresce no inverno: plante junto a um muro virado a sul.",
+   "depois": "Floresce no outono e no inverno; as flores podem sofrer com geadas. Prefira um local soalheiro e abrigado, por exemplo junto a um muro virado a sul.",
+   "estado_depois": "parcial",
+   "fontes": [
+    {
+     "titulo": "NC State — Eriobotrya japonica",
+     "url": "https://plants.ces.ncsu.edu/plants/eriobotrya-japonica/",
+     "frase_literal": "Blooms late fall through winter",
+     "artigo": "Flower Bloom Time",
+     "seccao": "Flower Bloom Time",
+     "consultado": "2026-12-29",
+     "sustenta": [
+      "texto"
+     ],
+     "frases_adicionais": []
+    },
+    {
+     "titulo": "RHS — proteger flores da geada",
+     "url": "https://www.rhs.org.uk/fruit/fruit-trees/frost-protection",
+     "frase_literal": "Planting fruit in a sunny, sheltered position such as a south-facing wall",
+     "artigo": "Proteção da floração",
+     "seccao": "Proteção da floração",
+     "consultado": "2026-12-29",
+     "sustenta": [
+      "texto"
+     ],
+     "frases_adicionais": []
+    }
+   ],
+   "nota_tecnica": "As fontes sustentam o conselho geral, não a adequação da parcela de Sardoura; confirmar localmente geada, exposição, solo, drenagem e condicionantes."
+  },
+  {
+   "id": "pistacheiro",
+   "nome": "Pistacheiro",
+   "campo": "nota_sardoura",
+   "antes": "Precisa de pé macho e fêmea e de verões secos: só numa leira soalheira virada a sul ou poente.",
+   "depois": "Precisa de plantas macho e fêmea que floresçam na mesma altura e de verões longos, quentes e secos. Escolha o local mais soalheiro e evite zonas onde se acumula ar frio.",
+   "estado_depois": "parcial",
+   "fontes": [
+    {
+     "titulo": "UC ANR — clima e cultivares do pistacheiro",
+     "url": "https://www.ucanr.edu/site/california-pistachio-research/climate-cultivars",
+     "frase_literal": "both male and female trees are required to produce a crop",
+     "artigo": "Polinização",
+     "seccao": "Polinização",
+     "consultado": "2026-12-29",
+     "sustenta": [
+      "texto"
+     ],
+     "frases_adicionais": []
+    },
+    {
+     "titulo": "Utah State — Pistacia vera",
+     "url": "https://extension.usu.edu/treebrowser/catalog/pistachio",
+     "frase_literal": "requires long summers, heat, dryness, and mild winters",
+     "artigo": "Clima",
+     "seccao": "Clima",
+     "consultado": "2026-12-29",
+     "sustenta": [
+      "texto"
+     ],
+     "frases_adicionais": []
+    }
+   ],
+   "nota_tecnica": "As fontes sustentam o conselho geral, não a adequação da parcela de Sardoura; confirmar localmente geada, exposição, solo, drenagem e condicionantes."
+  },
+  {
+   "id": "jacaranda",
+   "nome": "Jacarandá",
+   "campo": "nota_sardoura",
+   "antes": "Em Sardoura, escolha um ponto soalheiro e abrigado, de preferência a meia-encosta, fora dos fundos onde se acumula ar frio. Se a parcela tiver geadas frequentes, mantenha a planta em vaso e abrigue-a no inverno.",
+   "depois": "Escolha um local soalheiro e abrigado, fora dos fundos onde o ar frio se acumula. É sensível à geada; se ocorrerem geadas frequentes, cultive em vaso e abrigue no inverno.",
+   "estado_depois": "parcial",
+   "fontes": [
+    {
+     "titulo": "RHS — Jacaranda mimosifolia",
+     "url": "https://www.rhs.org.uk/plants/9429/jacaranda-mimosifolia/details",
+     "frase_literal": "Grow in any fertile, well-drained soil in full sun. Frost tender",
+     "artigo": "Cultivation",
+     "seccao": "Cultivation",
+     "consultado": "2026-12-29",
+     "sustenta": [
+      "texto"
+     ],
+     "frases_adicionais": []
+    },
+    {
+     "titulo": "RHS — cultivo de jacarandá",
+     "url": "https://www.rhs.org.uk/plants/jacaranda/growing-guide",
+     "frase_literal": "outside in summer and overwintered in greenhouses and conservatories",
+     "artigo": "Proteção no inverno",
+     "seccao": "Proteção no inverno",
+     "consultado": "2026-12-29",
+     "sustenta": [
+      "texto"
+     ],
+     "frases_adicionais": []
+    }
+   ],
+   "nota_tecnica": "As fontes sustentam o conselho geral, não a adequação da parcela de Sardoura; confirmar localmente geada, exposição, solo, drenagem e condicionantes."
+  },
+  {
+   "id": "cipreste_macrocarpa",
+   "nome": "Cipreste-de-Monterey",
+   "campo": "nota_sardoura",
+   "antes": "O cancro do cipreste é mais preocupante em locais quentes e secos do interior. Evite parcelas muito secas e regue durante a instalação.",
+   "depois": "Vigie os ramos que sequem: o cipreste-de-Monterey pode sofrer de cancro. Plante em solo com boa drenagem e regue enquanto cria raízes.",
+   "estado_depois": "parcial",
+   "fontes": [
+    {
+     "titulo": "RHS — Cupressus macrocarpa",
+     "url": "https://www.rhs.org.uk/plants/5074/cupressus-macrocarpa/details",
+     "frase_literal": "May be susceptible to various diseases including honey fungus and coryneum canker",
+     "artigo": "Pests and diseases",
+     "seccao": "Pests and diseases",
+     "consultado": "2026-12-29",
+     "sustenta": [
+      "texto"
+     ],
+     "frases_adicionais": [
+      "Grow in moist but well-drained soil in full sun"
+     ]
+    }
+   ],
+   "nota_tecnica": "As fontes sustentam o conselho geral, não a adequação da parcela de Sardoura; confirmar localmente geada, exposição, solo, drenagem e condicionantes."
+  },
+  {
+   "id": "choupo_negro",
+   "nome": "Choupo-negro",
+   "campo": "nota_sardoura",
+   "antes": "Afaste de casas, muros, poços e canalizações: as raízes crescem muito; a distância depende do solo, da árvore adulta e das construções.",
+   "depois": "Afaste de casas, muros, poços e canalizações: cresce muito, gasta muita água e lança rebentos. A distância depende do solo, da árvore adulta e das construções.",
+   "estado_depois": "parcial",
+   "fontes": [
+    {
+     "titulo": "RHS — Populus nigra",
+     "url": "https://www.rhs.org.uk/plants/13512/populus-nigra/details",
+     "frase_literal": "Its size, vigour and ability to spread by suckers give it the potential to become a nuisance",
+     "artigo": "Cultivation",
+     "seccao": "Cultivation",
+     "consultado": "2026-12-29",
+     "sustenta": [
+      "texto"
+     ],
+     "frases_adicionais": []
+    },
+    {
+     "titulo": "RHS — árvores junto a edifícios",
+     "url": "https://www.rhs.org.uk/plants/types/trees/near-buildings",
+     "frase_literal": "High water demand trees include",
+     "artigo": "Water demand",
+     "seccao": "Water demand",
+     "consultado": "2026-12-29",
+     "sustenta": [
+      "texto"
+     ],
+     "frases_adicionais": []
+    }
+   ],
+   "nota_tecnica": "As fontes sustentam o conselho geral, não a adequação da parcela de Sardoura; confirmar localmente. Os poços e muros não são referidos na fonte; aviso mantido por prudência."
+  },
+  {
+   "id": "choupo_branco",
+   "nome": "Choupo-branco",
+   "campo": "nota_sardoura",
+   "antes": "Afaste de casas, muros, poços e canalizações: as raízes crescem muito; a distância depende do solo, da árvore adulta e das construções. Em Portugal, só é nativa no sudeste, não em Sardoura; pode lançar muitos rebentos de raiz.",
+   "depois": "Plante a mais de 40 metros de casas e longe de muros, poços e canalizações: as raízes são fortes. Lança muitos rebentos de raiz. Em Portugal, só é considerado nativo no sudeste, não em Sardoura.",
+   "estado_depois": "parcial",
+   "fontes": [
+    {
+     "titulo": "RHS — Populus alba",
+     "url": "https://www.rhs.org.uk/plants/13503/populus-alba/details",
+     "frase_literal": "Avoid growing within 40m of buildings as the vigorous root systems may damage drains and foundations",
+     "artigo": "Cultivation",
+     "seccao": "Cultivation",
+     "consultado": "2026-12-29",
+     "sustenta": [
+      "texto"
+     ],
+     "frases_adicionais": [
+      "suckering freely"
+     ]
+    },
+    {
+     "titulo": "Flora-On — Populus alba",
+     "url": "https://flora-on.pt/?q=Populus+alba",
+     "frase_literal": "assumido como sendo nativo apenas no quadrante sudeste de Portugal",
+     "artigo": "Observações",
+     "seccao": "Observações",
+     "consultado": "2026-12-29",
+     "sustenta": [
+      "texto"
+     ],
+     "frases_adicionais": []
+    }
+   ],
+   "nota_tecnica": "As fontes sustentam o conselho geral, não a adequação da parcela de Sardoura; confirmar localmente. Distribuição nativa conforme a Flora-On, que cita Portela-Pereira e Rodríguez-González (2021). Os poços não são referidos na fonte; aviso mantido por prudência."
+  },
+  {
+   "id": "choupo_tremedor",
+   "nome": "Choupo-tremedor",
+   "campo": "nota_sardoura",
+   "antes": "Afaste de casas, muros, poços e canalizações: as raízes crescem muito; a distância depende do solo, da árvore adulta e das construções.",
+   "depois": "Afaste de casas, muros, poços e canalizações: as raízes são fortes. A distância depende do solo, da árvore adulta e das construções.",
+   "estado_depois": "parcial",
+   "fontes": [
+    {
+     "titulo": "RHS — Populus tremula",
+     "url": "https://www.rhs.org.uk/plants/13520/populus-tremula/details",
+     "frase_literal": "avoid planting in vicinity of buildings due to vigorous root system",
+     "artigo": "Cultivation",
+     "seccao": "Cultivation",
+     "consultado": "2026-12-29",
+     "sustenta": [
+      "texto"
+     ],
+     "frases_adicionais": []
+    }
+   ],
+   "nota_tecnica": "As fontes sustentam o conselho geral, não a adequação da parcela de Sardoura; confirmar localmente. Os poços e muros não são referidos na fonte; aviso mantido por prudência."
+  },
+  {
+   "id": "azinheira",
+   "nome": "Azinheira",
+   "campo": "nota_sardoura",
+   "antes": "É árvore de clima seco: em Sardoura escolha a encosta mais soalheira e com solo bem drenado; sofre com encharcamento.",
+   "depois": "Prefira uma encosta soalheira com solo bem drenado. A azinheira dá-se bem em locais secos; evite zonas onde a água fique parada.",
+   "estado_depois": "parcial",
+   "fontes": [
+    {
+     "titulo": "Flora-On — Quercus rotundifolia",
+     "url": "https://flora-on.pt/?q=Quercus+rotundifolia",
+     "frase_literal": "Em sítios secos, sendo mais predominante no interior do país.",
+     "artigo": "Ecologia",
+     "seccao": "Ecologia",
+     "consultado": "2026-12-29",
+     "sustenta": [
+      "texto"
+     ],
+     "frases_adicionais": []
+    },
+    {
+     "titulo": "RHS — Quercus rotundifolia",
+     "url": "https://www.rhs.org.uk/plants/20869/quercus-rotundifolia/details",
+     "frase_literal": "Well-drained",
+     "artigo": "Solo",
+     "seccao": "Solo",
+     "consultado": "2026-12-29",
+     "sustenta": [
+      "texto"
+     ],
+     "frases_adicionais": []
+    }
+   ],
+   "nota_tecnica": "As fontes sustentam o conselho geral, não a adequação da parcela de Sardoura; confirmar localmente geada, exposição, solo, drenagem e condicionantes."
+  },
+  {
+   "id": "pinheiro_bravo",
+   "nome": "Pinheiro-bravo",
+   "campo": "nota_sardoura",
+   "antes": "Muito inflamável: mantenha-o afastado de casas e respeite as faixas de gestão de combustível.",
+   "depois": "Muito inflamável: mantenha-o afastado de casas e respeite as faixas de gestão de combustível.",
+   "estado_depois": "parcial",
+   "fontes": [
+    {
+     "titulo": "Plano Municipal de Defesa da Floresta Contra Incêndios — Fronteira",
+     "url": "https://fogos.icnf.pt/pmdfci/12_Portalegre/1208/2G/Caderno_II/Texto/PMDFCI_Fronteira_Caderno_II.pdf",
+     "frase_literal": "Pinus pinaster | Elevada | -",
+     "frases_adicionais": [],
+     "artigo": "Tabela de inflamabilidade, p. 9",
+     "seccao": "Tabela de inflamabilidade, p. 9",
+     "consultado": "2026-12-29",
+     "sustenta": [
+      "texto"
+     ]
+    },
+    {
+     "titulo": "Diário da República — Sistema de Gestão Integrada de Fogos Rurais",
+     "url": "https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2021-172745166",
+     "frase_literal": "A gestão do combustível existente nos territórios rurais é realizada através de faixas",
+     "frases_adicionais": [],
+     "artigo": "Decreto-Lei 82/2021, arts. 47.º e 49.º",
+     "seccao": "Decreto-Lei 82/2021, arts. 47.º e 49.º",
+     "consultado": "2026-12-29",
+     "sustenta": [
+      "texto"
+     ]
+    }
+   ],
+   "nota_tecnica": "A tabela pública classifica a inflamabilidade de Pinus pinaster como elevada; o DL 82/2021 prevê deveres de gestão de combustível sujeitos ao enquadramento territorial. A aplicação concreta e distâncias na parcela ainda não estão validadas."
+  }
+ ],
+ "escopo": {
+  "legal": 5,
+  "nota_sardoura": 11
+ },
+ "fontes_contexto": [
+  {
+   "titulo": "Plano Municipal de Defesa da Floresta Contra Incêndios — Castelo de Paiva",
+   "url": "https://fogos.icnf.pt/pmdfci/01_Aveiro/0106/3G/Caderno_II/PMDFCI_0106_CasteloPaiva_Caderno_II.pdf",
+   "frase_literal": "O município de Castelo de Paiva passou a integrar o PROF de Entre Douro e Minho",
+   "artigo": "Enquadramento territorial, Caderno II, página impressa 2",
+   "consultado": "2026-12-29",
+   "sustenta": []
+  },
+  {
+   "titulo": "Diário da República — Portaria 18/2022",
+   "url": "https://diariodarepublica.pt/dr/detalhe/portaria/18-2022-177160279",
+   "frase_literal": "O anexo iv ao regulamento constante no «anexo A» da Portaria n.º 58/2019",
+   "artigo": "Alterações aos PROF, art. 1.º",
+   "consultado": "2026-12-29",
+   "sustenta": []
+  },
+  {
+   "titulo": "Diário da República — Decreto-Lei 95/2011 consolidado",
+   "url": "https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2011-57189341",
+   "frase_literal": "nemátodo da madeira do pinheiro",
+   "artigo": "DL 95/2011, artigos 6.º–11.º",
+   "consultado": "2026-12-29",
+   "sustenta": []
+  },
+  {
+   "titulo": "Diário da República — DL 9/2021 referenciado pelo DR",
+   "url": "https://diariodarepublica.pt/dr/detalhe/despacho/7110-2023-215144483",
+   "frase_literal": "alterado pelos Decretos-Leis n.os 123/2015, de 3 de julho, e 9/2021, de 29 de janeiro",
+   "artigo": "Histórico de alterações ao DL 95/2011",
+   "consultado": "2026-12-29",
+   "sustenta": []
+  },
+  {
+   "titulo": "ICNF — Nemátodo e zona de restrição",
+   "url": "https://icnf.pt/florestas/fitossanidade/fitossanidadefaqs",
+   "frase_literal": "É a área correspondente à totalidade do território continental, incluindo a zona tampão e a ilha da Madeira.",
+   "artigo": "Definição de zona de restrição",
+   "consultado": "2026-12-29",
+   "sustenta": []
+  },
+  {
+   "titulo": "Diário da República — DL 92/2019",
+   "url": "https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2019-124568069",
+   "frase_literal": "A introdução na natureza de espécies exóticas está sujeita a autorização do ICNF, I. P.",
+   "artigo": "Art. 13.º; não certifica, por si, pertença ao Anexo II",
+   "consultado": "2026-12-29",
+   "sustenta": []
+  },
+  {
+   "titulo": "Diário da República — DL 140/99",
+   "url": "https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/1999-34527675-134907810",
+   "frase_literal": "9580 * Florestas mediterrânicas de Taxus baccata.",
+   "artigo": "Anexo B-I",
+   "consultado": "2026-12-29",
+   "sustenta": []
+  },
+  {
+   "titulo": "Diário da República — DL 82/2021",
+   "url": "https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2021-172745166",
+   "frase_literal": "incumprimento dos deveres de gestão de combustível",
+   "artigo": "Artigos 47.º e 49.º",
+   "consultado": "2026-12-29",
+   "sustenta": []
+  }
+ ]
+}
