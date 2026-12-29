@@ -1,0 +1,293 @@
+{
+ "versao": "v189",
+ "base_commit": "11d63d6",
+ "cache": "agenda-v189",
+ "data_consulta": "2026-12-29",
+ "base_sha256": "8a0fe18f2283275d6681eb0d9fe9d4a55cca681f404d2ee17cfa064d288b78ba",
+ "output_sha256": "88ce489a923695abe26a536c960f9540c121871245a57577c1f50dc54684742d",
+ "tratamentos_sha256": "1020a02c6a8b4c5b800a15d39ce695b7733c9f65324dee115f5a7c9cf8a83eb6",
+ "calendario_sha256": "d63886805448c0d804a872d436e5a532c505620a21338e5466c5adf78f77518e",
+ "fichas": [
+  {
+   "nome": "Romãzeira",
+   "id": "romazeira",
+   "nome_cientifico": "Punica granatum",
+   "resultado": "A",
+   "toxicidade_antes": null,
+   "toxicidade_depois": "A casca do tronco, a casca do fruto e as raízes da romãzeira podem intoxicar, sobretudo em preparados concentrados. Não faça decocções dessas partes. Se houver ingestão ou sintomas, contacte o CIAV (800 250 250) ou assistência médica.",
+   "frase_literal": "Roots, bark and peels.",
+   "nota_tecnica": "A fonte direta lista raiz, casca do tronco e casca do fruto como partes venenosas, e descreve intoxicação grave após decocção de casca. Não inferir que comer os arilos normalmente é perigoso.",
+   "fonte_contacto": {
+    "titulo": "INEM — Perguntas frequentes, CIAV",
+    "url": "https://www.inem.pt/2017/06/12/perguntas-frequentes-2/",
+    "seccao": "Centro de Informação Antivenenos (800 250 250)",
+    "consultado": "2026-12-29"
+   },
+   "fonte": {
+    "titulo": "Hospital Authority Hong Kong — Atlas of Poisonous Plants",
+    "url": "https://www3.ha.org.hk/toxicplant/en/punica_granatum.html",
+    "seccao": "Poisonous parts; toxicity; case report",
+    "consultado": "2026-12-29",
+    "sustenta": [
+     "texto"
+    ]
+   }
+  },
+  {
+   "nome": "Castanheiro",
+   "id": "castanheiro",
+   "nome_cientifico": "Castanea sativa",
+   "resultado": "B",
+   "toxicidade_antes": null,
+   "toxicidade_depois": null,
+   "frase_literal": "Human Toxicity: Non-toxic; Livestock Toxicity: Non-toxic",
+   "nota_tecnica": "Classificação de não toxicidade dirigida a humanos e gado; não certifica ausência de alergias nem doses excessivas.",
+   "fonte": {
+    "titulo": "APP4Future — Castanea sativa",
+    "url": "https://app4future.org.uk/species/castanea-sativa/",
+    "seccao": "Risks",
+    "consultado": "2026-12-29",
+    "sustenta": [
+     "texto"
+    ]
+   }
+  },
+  {
+   "nome": "Aveleira",
+   "id": "aveleira",
+   "nome_cientifico": "Corylus avellana",
+   "resultado": "B",
+   "toxicidade_antes": null,
+   "toxicidade_depois": null,
+   "frase_literal": "Human Toxicity: Non-toxic; Livestock Toxicity: Non-toxic",
+   "nota_tecnica": "Classificação geral de toxicidade, sem avaliação individual de alergia a frutos de casca rija.",
+   "fonte": {
+    "titulo": "APP4Future — Corylus avellana",
+    "url": "https://app4future.org.uk/species/corylus-avellana/",
+    "seccao": "Risks",
+    "consultado": "2026-12-29",
+    "sustenta": [
+     "texto"
+    ]
+   }
+  },
+  {
+   "nome": "Pistacheiro",
+   "id": "pistacheiro",
+   "nome_cientifico": "Pistacia vera",
+   "resultado": "C",
+   "toxicidade_antes": null,
+   "toxicidade_depois": null,
+   "frase_literal": "não lido",
+   "nota_tecnica": "Sem avaliação direta de toxicidade da espécie recuperada nas fontes prioritárias; não assumir ausência de risco, incluindo alergia alimentar."
+  },
+  {
+   "nome": "Kiwi",
+   "id": "kiwi",
+   "nome_cientifico": "Actinidia deliciosa",
+   "resultado": "C",
+   "toxicidade_antes": null,
+   "toxicidade_depois": null,
+   "frase_literal": "não lido",
+   "nota_tecnica": "Não confundir fruta alimentar com avaliação direta da planta inteira e de cães/gatos."
+  },
+  {
+   "nome": "Bordo-japonês",
+   "id": "bordo_japones",
+   "nome_cientifico": "Acer palmatum",
+   "resultado": "C",
+   "toxicidade_antes": null,
+   "toxicidade_depois": null,
+   "frase_literal": "usually not toxic to people, (large) pets and livestock",
+   "nota_tecnica": "Rebaixada na verificação: só um viveiro comercial, com a frase genérica «usually not toxic», repetida em todas as páginas e sem abranger cães pequenos e gatos. Classificação qualificada geralmente não tóxica; não extrapolar a outras espécies de Acer, designadamente Acer rubrum em cavalos. Página: https://www.vdberk.com/trees/acer-palmatum/"
+  },
+  {
+   "nome": "Freixo",
+   "id": "freixo",
+   "nome_cientifico": "Fraxinus angustifolia",
+   "resultado": "C",
+   "toxicidade_antes": null,
+   "toxicidade_depois": null,
+   "frase_literal": "usually not toxic to people, (large) pets and livestock",
+   "nota_tecnica": "Rebaixada na verificação: só um viveiro comercial, com a frase genérica «usually not toxic», repetida em todas as páginas e sem abranger cães pequenos e gatos. Classificação geral e qualificada para a espécie, não para todos os freixos. Página: https://www.vdberk.com/trees/fraxinus-angustifolia/"
+  },
+  {
+   "nome": "Magnólia-de-flor-grande",
+   "id": "magnolia_grandiflora",
+   "nome_cientifico": "Magnolia grandiflora",
+   "resultado": "B",
+   "toxicidade_antes": null,
+   "toxicidade_depois": null,
+   "frase_literal": "No known toxicity.",
+   "nota_tecnica": "A fonte afirma que não há toxicidade conhecida, não uma garantia de segurança universal.",
+   "fonte": {
+    "titulo": "South Carolina Native Plant Society — Magnolia grandiflora",
+    "url": "https://scnps.org/plants/magnolia-grandiflora/",
+    "seccao": "Toxicity",
+    "consultado": "2026-12-29",
+    "sustenta": [
+     "texto"
+    ]
+   }
+  },
+  {
+   "nome": "Pinheiro-manso",
+   "id": "pinheiro_manso",
+   "nome_cientifico": "Pinus pinea",
+   "resultado": "C",
+   "toxicidade_antes": null,
+   "toxicidade_depois": null,
+   "frase_literal": "usually not toxic to people, (large) pets and livestock",
+   "nota_tecnica": "Rebaixada na verificação: só um viveiro comercial, com a frase genérica «usually not toxic», repetida em todas as páginas e sem abranger cães pequenos e gatos. Avaliação qualificada; pinhões alimentares não demonstram segurança de resina, agulhas ou preparados concentrados. Página: https://www.vdberk.com/trees/pinus-pinea/"
+  },
+  {
+   "nome": "Pinheiro-bravo",
+   "id": "pinheiro_bravo",
+   "nome_cientifico": "Pinus pinaster",
+   "resultado": "C",
+   "toxicidade_antes": null,
+   "toxicidade_depois": null,
+   "frase_literal": "usually not toxic to people, (large) pets and livestock",
+   "nota_tecnica": "Rebaixada na verificação: só um viveiro comercial, com a frase genérica «usually not toxic», repetida em todas as páginas e sem abranger cães pequenos e gatos. Avaliação geral qualificada, sem extrapolar a ingestão de resinas ou produtos derivados. Página: https://www.vdberk.com/trees/pinus-pinaster/"
+  },
+  {
+   "nome": "Cipreste-comum (cipreste-italiano)",
+   "id": "cipreste_comum",
+   "nome_cientifico": "Cupressus sempervirens",
+   "resultado": "C",
+   "toxicidade_antes": null,
+   "toxicidade_depois": null,
+   "frase_literal": "não lido",
+   "nota_tecnica": "A base veterinária suíça aponta riscos por contacto/ingestão, mas o artigo não abriu integralmente. Um viveiro descreve normalmente não tóxico; conflito impede classificação sem nova leitura."
+  },
+  {
+   "nome": "Jacarandá",
+   "id": "jacaranda",
+   "nome_cientifico": "Jacaranda mimosifolia",
+   "resultado": "C",
+   "toxicidade_antes": null,
+   "toxicidade_depois": null,
+   "frase_literal": "não lido",
+   "nota_tecnica": "NC State descreve a espécie mas não contém avaliação de toxicidade. A omissão do campo Poison não é prova de segurança."
+  },
+  {
+   "nome": "Madeira-amarela",
+   "id": "cladrastis",
+   "nome_cientifico": "Cladrastis kentukea",
+   "resultado": "C",
+   "toxicidade_antes": null,
+   "toxicidade_depois": null,
+   "frase_literal": "usually not toxic to people, (large) pets and livestock",
+   "nota_tecnica": "Rebaixada na verificação: só um viveiro comercial, com a frase genérica «usually not toxic», repetida em todas as páginas e sem abranger cães pequenos e gatos. Classificação geralmente não tóxica para a espécie exata, sem garantir segurança de partes vegetais em grande quantidade. Página: https://www.vdberk.com/trees/cladrastis-kentukea/"
+  },
+  {
+   "nome": "Olaia",
+   "id": "olaia",
+   "nome_cientifico": "Cercis siliquastrum",
+   "resultado": "C",
+   "toxicidade_antes": null,
+   "toxicidade_depois": null,
+   "frase_literal": "usually not toxic to people, (large) pets and livestock",
+   "nota_tecnica": "Rebaixada na verificação: só um viveiro comercial, com a frase genérica «usually not toxic», repetida em todas as páginas e sem abranger cães pequenos e gatos. Classificação geralmente não tóxica para a espécie exata; NC State não enumera risco específico. Página: https://www.vdberk.com/trees/cercis-siliquastrum/"
+  },
+  {
+   "nome": "Forsítia",
+   "id": "forsitia",
+   "nome_cientifico": "Forsythia × intermedia",
+   "resultado": "C",
+   "toxicidade_antes": null,
+   "toxicidade_depois": null,
+   "frase_literal": "não lido",
+   "nota_tecnica": "A ASPCA lista Forsythia mas apresenta «Scientific Name: Oleaceae» (família, não espécie). Não aplicar a identificação errada ao híbrido."
+  },
+  {
+   "nome": "Budleia",
+   "id": "budleia",
+   "nome_cientifico": "Buddleja davidii",
+   "resultado": "C",
+   "toxicidade_antes": null,
+   "toxicidade_depois": null,
+   "frase_literal": "não lido",
+   "nota_tecnica": "As páginas de cultivo não equivalem a avaliação direta de toxicidade; resultados divulgativos não bastam."
+  },
+  {
+   "nome": "Lima-dedo (caviar-cítrico)",
+   "id": "lima_dedo",
+   "nome_cientifico": "Citrus australasica",
+   "resultado": "C",
+   "toxicidade_antes": null,
+   "toxicidade_depois": null,
+   "frase_literal": "não lido",
+   "nota_tecnica": "Não transferir toxicidade de outros citrinos para esta espécie. Fruta comestível não valida folhas e casca para animais."
+  },
+  {
+   "nome": "Polígala",
+   "id": "poligala",
+   "nome_cientifico": "Polygala myrtifolia",
+   "resultado": "C",
+   "toxicidade_antes": null,
+   "toxicidade_depois": null,
+   "frase_literal": "não lido",
+   "nota_tecnica": "Falta avaliação específica de toxicidade de Polygala myrtifolia nas fontes prioritárias."
+  },
+  {
+   "nome": "Pitósporo-de-folha-fina (kohuhu)",
+   "id": "pitosporo_tenuifolium",
+   "nome_cientifico": "Pittosporum tenuifolium",
+   "resultado": "C",
+   "toxicidade_antes": null,
+   "toxicidade_depois": null,
+   "frase_literal": "não lido",
+   "nota_tecnica": "Outras espécies de Pittosporum não são equivalentes a Pittosporum tenuifolium."
+  },
+  {
+   "nome": "Leucadendro 'Wilson's Wonder'",
+   "id": "leucadendron",
+   "nome_cientifico": "Leucadendron 'Wilson's Wonder'",
+   "resultado": "C",
+   "toxicidade_antes": null,
+   "toxicidade_depois": null,
+   "frase_literal": "não lido",
+   "nota_tecnica": "Sem avaliação direta da cultivar; não extrapolar de Leucadendron spp."
+  },
+  {
+   "nome": "Ervilha",
+   "id": "ervilha",
+   "nome_cientifico": "Pisum sativum",
+   "resultado": "C",
+   "toxicidade_antes": null,
+   "toxicidade_depois": null,
+   "frase_literal": "não lido",
+   "nota_tecnica": "A comestibilidade das sementes preparadas não é avaliação toxicológica completa da planta para animais; sem fonte específica."
+  },
+  {
+   "nome": "Chicória",
+   "id": "chicoria",
+   "nome_cientifico": "Cichorium intybus",
+   "resultado": "C",
+   "toxicidade_antes": null,
+   "toxicidade_depois": null,
+   "frase_literal": "não lido",
+   "nota_tecnica": "O consumo alimentar e forrageiro não constitui afirmação explícita de não toxicidade para todas as partes e espécies animais."
+  },
+  {
+   "nome": "Rabanete",
+   "id": "rabanete",
+   "nome_cientifico": "Raphanus sativus",
+   "resultado": "A",
+   "toxicidade_antes": null,
+   "toxicidade_depois": "Folhas e raízes do rabanete podem causar irritação ligeira da pele em algumas pessoas ao manusear. Se surgir irritação, lave a zona e evite novo contacto. O rabanete continua a ser um alimento normalmente comestível.",
+   "frase_literal": "Poison Symptoms: May cause mild irritation to hands when handling.",
+   "nota_tecnica": "Fonte indica explicitamente Raphanus sativus como sinónimo e risco baixo de dermatite de contacto em folhas/raízes; não afirmar toxicidade alimentar.",
+   "fonte": {
+    "titulo": "NC State Extension — Raphanus raphanistrum subsp. sativus",
+    "url": "https://plants.ces.ncsu.edu/plants/raphanus-raphanistrum-subsp-sativus/",
+    "seccao": "Previously known as Raphanus sativus; Poison Symptoms / Poison Part",
+    "consultado": "2026-12-29",
+    "sustenta": [
+     "texto"
+    ]
+   }
+  }
+ ]
+}

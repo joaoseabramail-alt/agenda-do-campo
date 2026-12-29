@@ -2169,16 +2169,28 @@
      "nota": "Estatuto ao nível da espécie na Flora-On; não prova identidade nem proveniência de exemplares cultivados."
     },
     "toxicidade": {
-     "estado": "provisorio",
-     "data_revisao": "2026-12-18",
+     "estado": "parcial",
+     "data_revisao": "2026-12-29",
      "alcance": {
-      "verificado": [],
-      "por_rever": [
+      "verificado": [
        "texto"
+      ],
+      "por_rever": [
+       "identificacao"
       ]
      },
-     "fontes": [],
-     "nota": "Campo sem avaliação documentada de toxicidade. Um valor nulo NÃO significa que a planta seja inofensiva. Verificar órgão vegetal, ingestão/contacto e risco para crianças e animais antes de qualquer uso.",
+     "fontes": [
+      {
+       "titulo": "APP4Future — Corylus avellana",
+       "url": "https://app4future.org.uk/species/corylus-avellana/",
+       "seccao": "Risks",
+       "consultado": "2026-12-29",
+       "sustenta": [
+        "texto"
+       ]
+      }
+     ],
+     "nota": "Classificação geral de toxicidade, sem avaliação individual de alergia a frutos de casca rija.",
      "adaptacao_local": {
       "estado": "provisoria",
       "nota": "Sem validação documental e observação datada na parcela de Santa Maria de Sardoura."
@@ -2789,16 +2801,28 @@
      }
     },
     "toxicidade": {
-     "estado": "provisorio",
-     "data_revisao": "2026-12-18",
+     "estado": "parcial",
+     "data_revisao": "2026-12-29",
      "alcance": {
-      "verificado": [],
-      "por_rever": [
+      "verificado": [
        "texto"
+      ],
+      "por_rever": [
+       "identificacao"
       ]
      },
-     "fontes": [],
-     "nota": "Campo sem avaliação documentada de toxicidade. Um valor nulo NÃO significa que a planta seja inofensiva. Verificar órgão vegetal, ingestão/contacto e risco para crianças e animais antes de qualquer uso.",
+     "fontes": [
+      {
+       "titulo": "APP4Future — Castanea sativa",
+       "url": "https://app4future.org.uk/species/castanea-sativa/",
+       "seccao": "Risks",
+       "consultado": "2026-12-29",
+       "sustenta": [
+        "texto"
+       ]
+      }
+     ],
+     "nota": "Classificação de não toxicidade dirigida a humanos e gado; não certifica ausência de alergias nem doses excessivas.",
      "adaptacao_local": {
       "estado": "provisoria",
       "nota": "Sem validação documental e observação datada na parcela de Santa Maria de Sardoura."
@@ -12796,7 +12820,7 @@
    "resistencia_geada": "O repouso aumenta a tolerância ao frio. Os rebentos e flores são mais vulneráveis às geadas após a abertura dos gomos.",
    "exposicao": "Sol pleno, em local abrigado.",
    "autoctone": false,
-   "toxicidade": null,
+   "toxicidade": "A casca do tronco, a casca do fruto e as raízes da romãzeira podem intoxicar, sobretudo em preparados concentrados. Não faça decocções dessas partes. Se houver ingestão ou sintomas, contacte o CIAV (800 250 250) ou assistência médica.",
    "notas": {
     "enx": {
      "3": "Em porta-enxerto grosso, espere pelo início da circulação da seiva.",
@@ -13229,16 +13253,28 @@
      "nota": "Estatuto herdado mantido, mas ainda não demonstrado ao nível taxonómico indicado na ficha. Flora-On distingue espécies autóctones de naturalizadas; consultar a ficha taxonómica antes de usar este campo para decidir plantações ou enquadramento legal."
     },
     "toxicidade": {
-     "estado": "provisorio",
-     "data_revisao": "2026-12-18",
+     "estado": "parcial",
+     "data_revisao": "2026-12-29",
      "alcance": {
-      "verificado": [],
-      "por_rever": [
+      "verificado": [
        "texto"
+      ],
+      "por_rever": [
+       "identificacao"
       ]
      },
-     "fontes": [],
-     "nota": "Campo sem avaliação documentada de toxicidade. Um valor nulo NÃO significa que a planta seja inofensiva. Verificar órgão vegetal, ingestão/contacto e risco para crianças e animais antes de qualquer uso.",
+     "fontes": [
+      {
+       "titulo": "Hospital Authority Hong Kong — Atlas of Poisonous Plants",
+       "url": "https://www3.ha.org.hk/toxicplant/en/punica_granatum.html",
+       "seccao": "Poisonous parts; toxicity; case report",
+       "consultado": "2026-12-29",
+       "sustenta": [
+        "texto"
+       ]
+      }
+     ],
+     "nota": "A fonte direta lista raiz, casca do tronco e casca do fruto como partes venenosas, e descreve intoxicação grave após decocção de casca. Não inferir que comer os arilos normalmente é perigoso.",
      "adaptacao_local": {
       "estado": "provisoria",
       "nota": "Sem validação documental e observação datada na parcela de Santa Maria de Sardoura."
@@ -28153,16 +28189,28 @@
      }
     },
     "toxicidade": {
-     "estado": "provisorio",
-     "data_revisao": "2026-12-18",
+     "estado": "parcial",
+     "data_revisao": "2026-12-29",
      "alcance": {
-      "verificado": [],
-      "por_rever": [
+      "verificado": [
        "texto"
+      ],
+      "por_rever": [
+       "identificacao"
       ]
      },
-     "fontes": [],
-     "nota": "Campo sem avaliação documentada de toxicidade. Um valor nulo NÃO significa que a planta seja inofensiva. Verificar órgão vegetal, ingestão/contacto e risco para crianças e animais antes de qualquer uso.",
+     "fontes": [
+      {
+       "titulo": "South Carolina Native Plant Society — Magnolia grandiflora",
+       "url": "https://scnps.org/plants/magnolia-grandiflora/",
+       "seccao": "Toxicity",
+       "consultado": "2026-12-29",
+       "sustenta": [
+        "texto"
+       ]
+      }
+     ],
+     "nota": "A fonte afirma que não há toxicidade conhecida, não uma garantia de segurança universal.",
      "adaptacao_local": {
       "estado": "provisoria",
       "nota": "Sem validação documental e observação datada na parcela de Santa Maria de Sardoura."
@@ -58394,7 +58442,7 @@
    "resistencia_geada": "Depois de as plantas estarem bem enraizadas, toleram geadas ligeiras; proteja as mudas do frio forte.",
    "exposicao": "Sol pleno.",
    "autoctone": false,
-   "toxicidade": null,
+   "toxicidade": "Folhas e raízes do rabanete podem causar irritação ligeira da pele em algumas pessoas ao manusear. Se surgir irritação, lave a zona e evite novo contacto. O rabanete continua a ser um alimento normalmente comestível.",
    "notas": {
     "plantar": {
      "2": "Use variedades de todo o ano. Semeie pequenas quantidades de cada vez e proteja as primeiras do frio.",
@@ -58631,17 +58679,28 @@
      }
     },
     "toxicidade": {
-     "estado": "provisorio",
-     "data_revisao": "2026-12-23",
+     "estado": "parcial",
+     "data_revisao": "2026-12-29",
      "alcance": {
-      "verificado": [],
+      "verificado": [
+       "texto"
+      ],
       "por_rever": [
-       "texto",
        "identificacao"
       ]
      },
-     "fontes": [],
-     "nota": "Ficha: Raphanus sativus. A fonte sustenta o risco ao nível do género Raphanus, não necessariamente em todas as variedades. Não se determinou uma dose segura.",
+     "fontes": [
+      {
+       "titulo": "NC State Extension — Raphanus raphanistrum subsp. sativus",
+       "url": "https://plants.ces.ncsu.edu/plants/raphanus-raphanistrum-subsp-sativus/",
+       "seccao": "Previously known as Raphanus sativus; Poison Symptoms / Poison Part",
+       "consultado": "2026-12-29",
+       "sustenta": [
+        "texto"
+       ]
+      }
+     ],
+     "nota": "Fonte indica explicitamente Raphanus sativus como sinónimo e risco baixo de dermatite de contacto em folhas/raízes; não afirmar toxicidade alimentar.",
      "adaptacao_local": {
       "estado": "provisoria",
       "nota": "Sem validação da toxicidade para a espécie e condições locais."
