@@ -13,7 +13,7 @@ const MESES_REVISTOS={
 'azereiro.propagacao.estacas.meses':[6,7],// v184
 'sanguinho.propagacao.estacas.meses':[6,7],// v184
 'jasmim.propagacao.estacas.meses':[6,7,8],// v184
-'louro_cerejo.propagacao.estacas.meses':[8,9,10],// v184
+'louro_cerejo.propagacao.estacas.meses':[8,9,10,11,12,1,2],// v185
 };
 function types(a,b,p){if(p in MESES_REVISTOS&&JSON.stringify(b)===JSON.stringify(MESES_REVISTOS[p]))return;if(p.includes('.revisao'))return;if(p==='rabanete.toxicidade'&&kind(a)==='string'&&b===null)return;// Reversão autorizada na v172
 if(/^[^.]+\.toxicidade$/.test(p)&&a===null&&typeof b==='string')return;// Aviso novo onde não havia nenhum (v176); perder um aviso continua a ser erro

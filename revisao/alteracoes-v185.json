@@ -1,0 +1,612 @@
+{
+ "versao": "v185",
+ "base_commit": "3e8585b",
+ "cache": "agenda-v185",
+ "data_consulta": "2026-12-29",
+ "base_sha256": "f49e7c17ee11b4211910e1665ad8c615ed5671768a2f979fafedf896f69bf2c3",
+ "output_sha256": "f691ed2cb8f66d59b54463207b9d84c11a884f71b5190c6251f453938c8257d0",
+ "tratamentos_sha256": "1020a02c6a8b4c5b800a15d39ce695b7733c9f65324dee115f5a7c9cf8a83eb6",
+ "calendario_sha256": "d63886805448c0d804a872d436e5a532c505620a21338e5466c5adf78f77518e",
+ "contagem_mensal_antes": [
+  21,
+  25,
+  6,
+  5,
+  31,
+  58,
+  64,
+  52,
+  30,
+  7,
+  11,
+  21
+ ],
+ "contagem_mensal_depois": [
+  22,
+  26,
+  6,
+  5,
+  31,
+  58,
+  64,
+  52,
+  30,
+  7,
+  12,
+  22
+ ],
+ "louro_cerejo": {
+  "nome": "Louro-cerejo",
+  "nome_cientifico": "Prunus laurocerasus",
+  "antes": {
+   "dificuldade": 1,
+   "meses": [
+    8,
+    9,
+    10
+   ],
+   "nota": "No fim do verão e outono, use ramos semilenhosos: base firme e ponta flexível. Mantenha o substrato húmido."
+  },
+  "depois": {
+   "dificuldade": 1,
+   "meses": [
+    8,
+    9,
+    10,
+    11,
+    12,
+    1,
+    2
+   ],
+   "nota": "No fim do verão e no início do outono, use estacas semilenhosas (base firme e ponta flexível). Do fim do outono ao fim do inverno, use estacas lenhosas (ramos maduros). Mantenha o substrato húmido."
+  },
+  "notas_novas": {
+   "1": "Estacas lenhosas: corte ramos do ano já maduros, sem rebentação tenra; evite períodos de geada forte.",
+   "2": "Estacas lenhosas: corte ramos do ano já maduros, sem rebentação tenra; evite períodos de geada forte.",
+   "7": "Use ramos com base firme e ponta flexível (semilenhosos) de 15 cm; corte as folhas ao meio.",
+   "8": "Use ramos com base firme e ponta flexível (semilenhosos) de 15 cm; corte as folhas ao meio.",
+   "9": "Estacas semilenhosas: escolha ramos do ano com base firme e ponta flexível; use substrato húmido e bem drenado.",
+   "10": "Estacas semilenhosas: escolha ramos do ano com base firme e ponta flexível; use substrato húmido e bem drenado.",
+   "11": "Estacas lenhosas: corte ramos do ano já maduros, sem rebentação tenra; evite períodos de geada forte.",
+   "12": "Estacas lenhosas: corte ramos do ano já maduros, sem rebentação tenra; evite períodos de geada forte."
+  },
+  "fonte_url": "https://www.rhs.org.uk/plants/13977/prunus-laurocerasus/details",
+  "frase": "semi-ripe cuttings from late summer to autumn or hardwood cuttings from late autumn to late winter"
+ },
+ "jasmim": {
+  "nome": "Jasmim",
+  "nome_cientifico": "Jasminum officinale",
+  "decisao": "sem alterações: RHS confirma hardwood cuttings mas não fixa a época específica da espécie",
+  "url": "https://www.rhs.org.uk/plants/9454/jasminum-officinale/details"
+ },
+ "espargo": {
+  "nome": "Espargo",
+  "nome_cientifico": "Asparagus officinalis",
+  "antes_nota": "Fonte direta confirma divisão de coroas dormentes, mas não confirma a regra de intervalo mínimo de três anos. Método e meses visíveis conservados sem alteração; revisão parcial só quanto ao texto documentado, técnica integral e meses por rever.",
+  "depois_nota": "Fontes diretas confirmam levantar e dividir coroas dormentes em partes com raízes e gomos, replantar e deixar estabelecer antes de colher. A regra de três anos foi retirada na v184. Fevereiro–março é janela local indicativa; confirmar repouso e solo trabalhável.",
+  "alcance_depois": {
+   "verificado": [
+    "texto",
+    "tecnica"
+   ],
+   "por_rever": [
+    "meses"
+   ]
+  }
+ },
+ "estacas": [
+  {
+   "nome": "Medronheiro",
+   "nome_cientifico": "Arbutus unedo",
+   "antes": {
+    "dificuldade": 3,
+    "meses": [
+     8,
+     9
+    ],
+    "nota": "No fim do verão, corte rebentos do ano com a base firme (semilenhosos). Mantenha humidade sem encharcar; o enraizamento pode ser irregular."
+   },
+   "fonte": {
+    "titulo": "RHS — Arbutus unedo",
+    "url": "https://www.rhs.org.uk/plants/1473/arbutus-unedo/details",
+    "seccao": "Propagation — Propagate by seed and by semi-ripe cuttings in late summer",
+    "consultado": "2026-12-29",
+    "sustenta": [
+     "tecnica"
+    ]
+   },
+   "frase_fonte": "Propagate by seed and by semi-ripe cuttings in late summer",
+   "interpretacao": "estacas semilenhosas no fim do verão",
+   "alcance_depois": {
+    "verificado": [
+     "tecnica"
+    ],
+    "por_rever": [
+     "meses",
+     "dificuldade",
+     "texto"
+    ]
+   }
+  },
+  {
+   "nome": "Nespereira",
+   "nome_cientifico": "Eriobotrya japonica",
+   "antes": {
+    "dificuldade": 3,
+    "meses": [
+     6,
+     7,
+     8
+    ],
+    "nota": "No verão, corte rebentos do ano com base firme e ponta flexível (semilenhosos); proteja-os da perda de água. Para variedades de fruto, prefira enxertia."
+   },
+   "fonte": {
+    "titulo": "RHS — Eriobotrya japonica",
+    "url": "https://www.rhs.org.uk/plants/6735/eriobotrya-japonica-f/details",
+    "seccao": "Propagation — take semi-hardwood cuttings in summer",
+    "consultado": "2026-12-29",
+    "sustenta": [
+     "tecnica"
+    ]
+   },
+   "frase_fonte": "take semi-hardwood cuttings in summer",
+   "interpretacao": "estacas semilenhosas no verão",
+   "alcance_depois": {
+    "verificado": [
+     "tecnica"
+    ],
+    "por_rever": [
+     "meses",
+     "dificuldade",
+     "texto"
+    ]
+   }
+  },
+  {
+   "nome": "Amieiro",
+   "nome_cientifico": "Alnus glutinosa",
+   "antes": {
+    "dificuldade": 3,
+    "meses": [
+     11,
+     12,
+     1,
+     2
+    ],
+    "nota": "Com a árvore sem folhas e em repouso, corte ramos maduros do ano, sãos, e mantenha as estacas em solo drenante, protegidas de geadas fortes."
+   },
+   "fonte": {
+    "titulo": "RHS — Alnus glutinosa",
+    "url": "https://www.rhs.org.uk/plants/897/alnus-glutinosa/details",
+    "seccao": "Propagation — Propagate by seed or hardwood cuttings",
+    "consultado": "2026-12-29",
+    "sustenta": [
+     "tecnica"
+    ]
+   },
+   "frase_fonte": "Propagate by seed or hardwood cuttings",
+   "interpretacao": "estacas lenhosas",
+   "alcance_depois": {
+    "verificado": [
+     "tecnica"
+    ],
+    "por_rever": [
+     "meses",
+     "dificuldade",
+     "texto"
+    ]
+   }
+  },
+  {
+   "nome": "Árvore-de-ferro",
+   "nome_cientifico": "Parrotia persica",
+   "antes": {
+    "dificuldade": 3,
+    "meses": [
+     6,
+     7,
+     8
+    ],
+    "nota": "No início do verão, corte pontas tenras; mais tarde, rebentos com base firme e ponta flexível. Ponha em mistura para vaso que escoe bem e evite que murchem."
+   },
+   "fonte": {
+    "titulo": "RHS — Parrotia persica",
+    "url": "https://www.rhs.org.uk/plants/12341/parrotia-persica/details",
+    "seccao": "Propagation — Propagate by semi-hardwood or softwood cuttings",
+    "consultado": "2026-12-29",
+    "sustenta": [
+     "tecnica"
+    ]
+   },
+   "frase_fonte": "Propagate by semi-hardwood or softwood cuttings",
+   "interpretacao": "estacas tenras ou semilenhosas",
+   "alcance_depois": {
+    "verificado": [
+     "tecnica"
+    ],
+    "por_rever": [
+     "meses",
+     "dificuldade",
+     "texto"
+    ]
+   }
+  },
+  {
+   "nome": "Extremosa",
+   "nome_cientifico": "Lagerstroemia indica",
+   "antes": {
+    "dificuldade": 1,
+    "meses": [
+     5,
+     6,
+     7,
+     8
+    ],
+    "nota": "Use pontas tenras no fim da primavera; no verão, ramos do ano com base firme. Proteja do sol forte e da desidratação."
+   },
+   "fonte": {
+    "titulo": "RHS — Lagerstroemia indica",
+    "url": "https://www.rhs.org.uk/plants/100448/lagerstroemia-indica/details",
+    "seccao": "Propagation — softwood cuttings in late spring, or semi-ripe cuttings with bottom heat in summer",
+    "consultado": "2026-12-29",
+    "sustenta": [
+     "tecnica"
+    ]
+   },
+   "frase_fonte": "softwood cuttings in late spring, or semi-ripe cuttings with bottom heat in summer",
+   "interpretacao": "pontas tenras no fim da primavera ou semilenhosas com calor de fundo no verão",
+   "alcance_depois": {
+    "verificado": [
+     "tecnica"
+    ],
+    "por_rever": [
+     "meses",
+     "dificuldade",
+     "texto"
+    ]
+   }
+  },
+  {
+   "nome": "Liquidâmbar",
+   "nome_cientifico": "Liquidambar styraciflua",
+   "antes": {
+    "dificuldade": 3,
+    "meses": [
+     5,
+     6,
+     7
+    ],
+    "nota": "Corte rebentos do ano com base firme e ponta flexível (semilenhosos). Ponha em mistura leve e húmida; com hormona, conte 6–12 semanas."
+   },
+   "fonte": {
+    "titulo": "RHS — Liquidambar styraciflua",
+    "url": "https://www.rhs.org.uk/plants/10334/liquidambar-styraciflua/details",
+    "seccao": "Propagation — Propagate by seed or semi-hardwood cuttings",
+    "consultado": "2026-12-29",
+    "sustenta": [
+     "tecnica"
+    ]
+   },
+   "frase_fonte": "Propagate by seed or semi-hardwood cuttings",
+   "interpretacao": "estacas semilenhosas",
+   "alcance_depois": {
+    "verificado": [
+     "tecnica"
+    ],
+    "por_rever": [
+     "meses",
+     "dificuldade",
+     "texto"
+    ]
+   }
+  },
+  {
+   "nome": "Olaia",
+   "nome_cientifico": "Cercis siliquastrum",
+   "antes": {
+    "dificuldade": 3,
+    "meses": [
+     7,
+     8,
+     9
+    ],
+    "nota": "No verão, escolha ramos do ano com base firme e ponta flexível (semilenhosos). Mantenha as estacas em vaso protegidas da perda de água."
+   },
+   "fonte": {
+    "titulo": "RHS — Cercis siliquastrum",
+    "url": "https://www.rhs.org.uk/plants/24283/cercis-siliquastrum/details",
+    "seccao": "Propagation — Propagate by seed and semi-hardwood cuttings",
+    "consultado": "2026-12-29",
+    "sustenta": [
+     "tecnica"
+    ]
+   },
+   "frase_fonte": "Propagate by seed and semi-hardwood cuttings",
+   "interpretacao": "estacas semilenhosas",
+   "alcance_depois": {
+    "verificado": [
+     "tecnica"
+    ],
+    "por_rever": [
+     "meses",
+     "dificuldade",
+     "texto"
+    ]
+   }
+  },
+  {
+   "nome": "Stewartia",
+   "nome_cientifico": "Stewartia pseudocamellia",
+   "antes": {
+    "dificuldade": 3,
+    "meses": [
+     6,
+     7,
+     8
+    ],
+    "nota": "Corte pontas tenras no início do verão ou ramos com base firme mais tarde. Mantenha a humidade sem encharcar."
+   },
+   "fonte": {
+    "titulo": "RHS — Stewartia pseudocamellia",
+    "url": "https://www.rhs.org.uk/plants/17794/stewartia-pseudocamellia/details",
+    "seccao": "Propagation — softwood cuttings in early summer or semi-hardwood cuttings in mid to late summer",
+    "consultado": "2026-12-29",
+    "sustenta": [
+     "tecnica"
+    ]
+   },
+   "frase_fonte": "softwood cuttings in early summer or semi-hardwood cuttings in mid to late summer",
+   "interpretacao": "pontas tenras no início do verão e estacas semilenhosas mais tarde",
+   "alcance_depois": {
+    "verificado": [
+     "tecnica"
+    ],
+    "por_rever": [
+     "meses",
+     "dificuldade",
+     "texto"
+    ]
+   }
+  },
+  {
+   "nome": "Vidoeiro",
+   "nome_cientifico": "Betula pubescens",
+   "antes": {
+    "dificuldade": 3,
+    "meses": [
+     5,
+     6
+    ],
+    "nota": "Na primavera ou início do verão, corte pontas tenras e flexíveis da rebentação. Proteja-as da secura."
+   },
+   "fonte": {
+    "titulo": "RHS — Betula pubescens",
+    "url": "https://www.rhs.org.uk/plants/2269/betula-pubescens/details",
+    "seccao": "Propagation — Propagate by seed, softwood cuttings or grafting",
+    "consultado": "2026-12-29",
+    "sustenta": [
+     "tecnica"
+    ]
+   },
+   "frase_fonte": "Propagate by seed, softwood cuttings or grafting",
+   "interpretacao": "estacas tenras",
+   "alcance_depois": {
+    "verificado": [
+     "tecnica"
+    ],
+    "por_rever": [
+     "meses",
+     "dificuldade",
+     "texto"
+    ]
+   }
+  },
+  {
+   "nome": "Hibisco",
+   "nome_cientifico": "Hibiscus syriacus",
+   "antes": {
+    "dificuldade": 1,
+    "meses": [
+     5,
+     6,
+     7,
+     8
+    ],
+    "nota": "No fim da primavera, use pontas tenras e flexíveis; no verão, ramos com base firme. Enraíze em vaso protegido, sem deixar murchar."
+   },
+   "fonte": {
+    "titulo": "RHS — Hibiscus syriacus",
+    "url": "https://www.rhs.org.uk/plants/40530/hibiscus-syriacus/details",
+    "seccao": "Propagation — Propagate by semi-hardwood cuttings",
+    "consultado": "2026-12-29",
+    "sustenta": [
+     "tecnica"
+    ]
+   },
+   "frase_fonte": "Propagate by semi-hardwood cuttings",
+   "interpretacao": "estacas semilenhosas; o guia RHS de hibiscos rústicos também documenta pontas tenras",
+   "alcance_depois": {
+    "verificado": [
+     "tecnica"
+    ],
+    "por_rever": [
+     "meses",
+     "dificuldade",
+     "texto"
+    ]
+   }
+  },
+  {
+   "nome": "Limpa-garrafas",
+   "nome_cientifico": "Callistemon citrinus",
+   "antes": {
+    "dificuldade": 2,
+    "meses": [
+     6,
+     7,
+     8,
+     9
+    ],
+    "nota": "Corte rebentos do ano com base firme e ponta flexível (semilenhosos). Use mistura que escoe bem e mantenha humidade; com hormona, conte 4–8 semanas."
+   },
+   "fonte": {
+    "titulo": "RHS — Callistemon citrinus",
+    "url": "https://www.rhs.org.uk/plants/2687/callistemon-citrinus/details",
+    "seccao": "Propagation — Propagate by seed or from semi-hardwood cuttings",
+    "consultado": "2026-12-29",
+    "sustenta": [
+     "tecnica"
+    ]
+   },
+   "frase_fonte": "Propagate by seed or from semi-hardwood cuttings",
+   "interpretacao": "estacas semilenhosas",
+   "alcance_depois": {
+    "verificado": [
+     "tecnica"
+    ],
+    "por_rever": [
+     "meses",
+     "dificuldade",
+     "texto"
+    ]
+   }
+  },
+  {
+   "nome": "Lúcia-lima",
+   "nome_cientifico": "Aloysia citrodora",
+   "antes": {
+    "dificuldade": 1,
+    "meses": [
+     5,
+     6,
+     7,
+     8
+    ],
+    "nota": "Na primavera/início do verão, corte rebentos tenros sem flor. Ponha logo em mistura para vaso que escoe bem e mantenha húmida, sem encharcar."
+   },
+   "fonte": {
+    "titulo": "RHS — Aloysia citrodora",
+    "url": "https://www.rhs.org.uk/plants/990/aloysia-triphylla/details",
+    "seccao": "Propagation — Propagate by softwood cuttings",
+    "consultado": "2026-12-29",
+    "sustenta": [
+     "tecnica"
+    ]
+   },
+   "frase_fonte": "Propagate by softwood cuttings",
+   "interpretacao": "estacas tenras; nome Aloysia triphylla é sinónimo",
+   "alcance_depois": {
+    "verificado": [
+     "tecnica"
+    ],
+    "por_rever": [
+     "meses",
+     "dificuldade",
+     "texto"
+    ]
+   }
+  },
+  {
+   "nome": "Quaresmeira",
+   "nome_cientifico": "Tibouchina urvilleana",
+   "antes": {
+    "dificuldade": 1,
+    "meses": [
+     5,
+     6,
+     7,
+     8,
+     9
+    ],
+    "nota": "No fim da primavera, use pontas tenras; no verão, ramos com base firme (semilenhosos). Enraíze em vaso aquecido por baixo (calor de fundo), 4–8 semanas; abrigue no primeiro inverno."
+   },
+   "fonte": {
+    "titulo": "RHS — Tibouchina urvilleana",
+    "url": "https://www.rhs.org.uk/plants/18220/tibouchina-urvilleana/details",
+    "seccao": "Propagation — softwood cuttings in late spring and semi-hardwood cuttings in summer, both with bottom heat",
+    "consultado": "2026-12-29",
+    "sustenta": [
+     "tecnica"
+    ]
+   },
+   "frase_fonte": "softwood cuttings in late spring and semi-hardwood cuttings in summer, both with bottom heat",
+   "interpretacao": "estacas tenras no fim da primavera e semilenhosas no verão com calor de fundo",
+   "alcance_depois": {
+    "verificado": [
+     "tecnica"
+    ],
+    "por_rever": [
+     "meses",
+     "dificuldade",
+     "texto"
+    ]
+   }
+  },
+  {
+   "nome": "Tramazeira",
+   "nome_cientifico": "Sorbus aucuparia",
+   "antes": {
+    "dificuldade": 3,
+    "meses": [
+     5,
+     6
+    ],
+    "nota": "Estacas herbáceas de rebentos jovens ainda tenros, sob humidade elevada e em abrigo. Maio–junho é indicativo; ajuste ao crescimento local. Enraizamento exigente, sem garantia de sucesso."
+   },
+   "fonte": {
+    "titulo": "RHS — Sorbus aucuparia",
+    "url": "https://www.rhs.org.uk/plants/17539/sorbus-aucuparia/details",
+    "seccao": "Propagation — Propagate by seed, softwood cuttings or grafting",
+    "consultado": "2026-12-29",
+    "sustenta": [
+     "tecnica"
+    ]
+   },
+   "frase_fonte": "Propagate by seed, softwood cuttings or grafting",
+   "interpretacao": "estacas tenras",
+   "alcance_depois": {
+    "verificado": [
+     "tecnica"
+    ],
+    "por_rever": [
+     "meses",
+     "dificuldade",
+     "texto"
+    ]
+   }
+  },
+  {
+   "nome": "Sorveira",
+   "nome_cientifico": "Sorbus torminalis",
+   "antes": {
+    "dificuldade": 3,
+    "meses": [
+     5,
+     6
+    ],
+    "nota": "Estacas herbáceas de rebentos jovens ainda tenros, sob humidade elevada e em abrigo. Maio–junho é indicativo; ajuste ao crescimento local. Enraizamento exigente, sem garantia de sucesso."
+   },
+   "fonte": {
+    "titulo": "RHS — Sorbus torminalis",
+    "url": "https://www.rhs.org.uk/plants/17606/sorbus-torminalis/details",
+    "seccao": "Propagation — Propagate by seed, softwood cuttings or grafting",
+    "consultado": "2026-12-29",
+    "sustenta": [
+     "tecnica"
+    ]
+   },
+   "frase_fonte": "Propagate by seed, softwood cuttings or grafting",
+   "interpretacao": "estacas tenras",
+   "alcance_depois": {
+    "verificado": [
+     "tecnica"
+    ],
+    "por_rever": [
+     "meses",
+     "dificuldade",
+     "texto"
+    ]
+   }
+  }
+ ]
+}
