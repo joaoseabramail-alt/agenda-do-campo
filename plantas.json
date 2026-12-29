@@ -5061,14 +5061,15 @@
      "nota": "A fonte é uma orientação para o grupo, não uma prescrição de dose para esta espécie. Mantêm-se por validar a necessidade, a dose e a análise de solo da parcela."
     },
     "floracao": {
-     "estado": "provisorio",
-     "data_revisao": "2026-12-18",
+     "estado": "parcial",
+     "data_revisao": "2026-12-29",
      "alcance": {
       "verificado": [
-       "identificacao"
+       "identificacao",
+       "texto"
       ],
       "por_rever": [
-       "texto"
+       "meses"
       ]
      },
      "fontes": [
@@ -5080,9 +5081,18 @@
        "sustenta": [
         "identificacao"
        ]
+      },
+      {
+       "titulo": "RHS — Citrus reticulata Mandarin Group",
+       "url": "https://www.rhs.org.uk/plants/105707/citrus-reticulata-mandarin-group-f/details",
+       "seccao": "Floração / época e características",
+       "consultado": "2026-12-29",
+       "sustenta": [
+        "texto"
+       ]
       }
      ],
-     "nota": "Referência de época/classe botânica sem comprovação da data ou da duração da floração em Sardoura; o texto herdado não foi alterado. A referência específica provém da v97; não se presume que tenha validado este campo.",
+     "nota": "Floração por estações sustentada no alcance documentado; meses em Sardoura não foram validados. A principal época está documentada; a comparação com limoeiros não é específica da tangerineira.",
      "adaptacao_local": {
       "estado": "provisoria",
       "nota": "Não há observações fenológicas datadas nesta parcela de Sardoura; a época pode variar com o ano e a cultivar."
@@ -9838,14 +9848,15 @@
      "nota": "A fonte é uma orientação para o grupo, não uma prescrição de dose para esta espécie. Mantêm-se por validar a necessidade, a dose e a análise de solo da parcela."
     },
     "floracao": {
-     "estado": "provisorio",
-     "data_revisao": "2026-12-18",
+     "estado": "parcial",
+     "data_revisao": "2026-12-29",
      "alcance": {
       "verificado": [
-       "identificacao"
+       "identificacao",
+       "texto"
       ],
       "por_rever": [
-       "texto"
+       "meses"
       ]
      },
      "fontes": [
@@ -9857,9 +9868,27 @@
        "sustenta": [
         "identificacao"
        ]
+      },
+      {
+       "titulo": "RHS — Eriobotrya japonica",
+       "url": "https://www.rhs.org.uk/plants/6735/eriobotrya-japonica-f/details",
+       "seccao": "Floração / época e características",
+       "consultado": "2026-12-29",
+       "sustenta": [
+        "texto"
+       ]
+      },
+      {
+       "titulo": "NC State Extension — Eriobotrya japonica",
+       "url": "https://plants.ces.ncsu.edu/plants/eriobotrya-japonica/",
+       "seccao": "Floração / época e características",
+       "consultado": "2026-12-29",
+       "sustenta": [
+        "texto"
+       ]
       }
      ],
-     "nota": "Referência de época/classe botânica sem comprovação da data ou da duração da floração em Sardoura; o texto herdado não foi alterado. A referência específica provém da v97; não se presume que tenha validado este campo.",
+     "nota": "Floração por estações sustentada no alcance documentado; meses em Sardoura não foram validados. A ficha da espécie identifica floração outonal; a extensão ao início do inverno varia com o clima.",
      "adaptacao_local": {
       "estado": "provisoria",
       "nota": "Não há observações fenológicas datadas nesta parcela de Sardoura; a época pode variar com o ano e a cultivar."
@@ -12623,14 +12652,15 @@
      "nota": "A fonte é uma orientação para o grupo, não uma prescrição de dose para esta espécie. Mantêm-se por validar a necessidade, a dose e a análise de solo da parcela."
     },
     "floracao": {
-     "estado": "provisorio",
-     "data_revisao": "2026-12-18",
+     "estado": "parcial",
+     "data_revisao": "2026-12-29",
      "alcance": {
       "verificado": [
-       "identificacao"
+       "identificacao",
+       "texto"
       ],
       "por_rever": [
-       "texto"
+       "meses"
       ]
      },
      "fontes": [
@@ -12642,9 +12672,27 @@
        "sustenta": [
         "identificacao"
        ]
+      },
+      {
+       "titulo": "UC ANR — Pistachio bloom",
+       "url": "https://ucanr.edu/blog/nut-olive-and-prune-programmatic-news/article/pistachio-bloom-and-pollination-processes",
+       "seccao": "Floração / época e características",
+       "consultado": "2026-12-29",
+       "sustenta": [
+        "texto"
+       ]
+      },
+      {
+       "titulo": "UC ANR — Pistachio cultivars",
+       "url": "https://www.ucanr.edu/site/california-pistachio-research/climate-cultivars",
+       "seccao": "Floração / confirmação complementar",
+       "consultado": "2026-12-29",
+       "sustenta": [
+        "texto"
+       ]
       }
      ],
-     "nota": "Referência de época/classe botânica sem comprovação da data ou da duração da floração em Sardoura; o texto herdado não foi alterado. A referência específica provém da v97; não se presume que tenha validado este campo.",
+     "nota": "Floração por estações sustentada no alcance documentado; meses em Sardoura não foram validados. Requer coincidência fenológica entre cultivares polinizadoras; não converter abril da Califórnia em mês local.",
      "adaptacao_local": {
       "estado": "provisoria",
       "nota": "Não há observações fenológicas datadas nesta parcela de Sardoura; a época pode variar com o ano e a cultivar."
@@ -17298,16 +17346,28 @@
      "nota": "Estatuto ao nível da espécie na Flora-On; não prova identidade nem proveniência de exemplares cultivados. Flora-On usa Rosmarinus officinalis como nome aceite e indica Salvia rosmarinus como sinónimo."
     },
     "floracao": {
-     "estado": "provisorio",
-     "data_revisao": "2026-12-18",
+     "estado": "parcial",
+     "data_revisao": "2026-12-29",
      "alcance": {
-      "verificado": [],
-      "por_rever": [
+      "verificado": [
        "texto"
+      ],
+      "por_rever": [
+       "meses"
       ]
      },
-     "fontes": [],
-     "nota": "Época e descrição de floração herdadas sem fonte específica verificada nesta ronda; antecipação ou atraso dependem da cultivar, exposição e meteorologia.",
+     "fontes": [
+      {
+       "titulo": "RHS — Salvia rosmarinus",
+       "url": "https://www.rhs.org.uk/plants/384211/salvia-rosmarinus-ro/details",
+       "seccao": "Floração / época e características",
+       "consultado": "2026-12-29",
+       "sustenta": [
+        "texto"
+       ]
+      }
+     ],
+     "nota": "Floração por estações sustentada no alcance documentado; meses em Sardoura não foram validados. Confirma a janela e floração ocasional tardia; fenologia local não validada.",
      "adaptacao_local": {
       "estado": "provisoria",
       "nota": "Sem validação documental e observação datada na parcela de Santa Maria de Sardoura."
@@ -17395,7 +17455,7 @@
    ],
    "adubacao": "Em vaso, dê adubo durante o crescimento, seguindo o rótulo. Na terra, ajuste-o à força do crescimento e à fertilidade.",
    "rega": "Mantenha húmido até à emergência. Depois, no solo, regue em seca prolongada. Vigie os vasos com mais frequência.",
-   "floracao": "Flores brancas ou rosadas durante o crescimento. Calor, seca e sementeira densa antecipam a formação precoce de flores.",
+   "floracao": "Flores brancas ou rosadas durante o crescimento. Calor e seca antecipam a floração.",
    "solo": "Solo leve, fértil e drenado, sem secar depressa.",
    "resistencia_geada": "Prefira tempo fresco. Proteja as plantas jovens do frio intenso.",
    "exposicao": "Sol ou meia-sombra.",
@@ -17644,16 +17704,37 @@
      }
     },
     "floracao": {
-     "estado": "provisorio",
-     "data_revisao": "2026-12-18",
+     "estado": "parcial",
+     "data_revisao": "2026-12-29",
      "alcance": {
-      "verificado": [],
-      "por_rever": [
+      "verificado": [
        "texto"
+      ],
+      "por_rever": [
+       "meses"
       ]
      },
-     "fontes": [],
-     "nota": "Época e descrição de floração herdadas sem fonte específica verificada nesta ronda; antecipação ou atraso dependem da cultivar, exposição e meteorologia.",
+     "fontes": [
+      {
+       "titulo": "RHS — Coriander",
+       "url": "https://www.rhs.org.uk/herbs/coriander/grow-your-own",
+       "seccao": "Floração / época e características",
+       "consultado": "2026-12-29",
+       "sustenta": [
+        "texto"
+       ]
+      },
+      {
+       "titulo": "RHS — Coriandrum sativum Confetti",
+       "url": "https://www.rhs.org.uk/plants/trials-awards/using-award-winning-plants/10-award-winning-herbs",
+       "seccao": "Floração / confirmação complementar",
+       "consultado": "2026-12-29",
+       "sustenta": [
+        "texto"
+       ]
+      }
+     ],
+     "nota": "Floração por estações sustentada no alcance documentado; meses em Sardoura não foram validados. A época de emissão da haste depende do cultivo. Retirada apenas a afirmação não comprovada sobre densidade; cor documentada em variedades.",
      "adaptacao_local": {
       "estado": "provisoria",
       "nota": "Sem validação documental e observação datada na parcela de Santa Maria de Sardoura."
@@ -18415,16 +18496,28 @@
      "nota": "Estatuto ao nível da espécie na Flora-On; não prova identidade nem proveniência de exemplares cultivados."
     },
     "floracao": {
-     "estado": "provisorio",
-     "data_revisao": "2026-12-18",
+     "estado": "parcial",
+     "data_revisao": "2026-12-29",
      "alcance": {
-      "verificado": [],
-      "por_rever": [
+      "verificado": [
        "texto"
+      ],
+      "por_rever": [
+       "meses"
       ]
      },
-     "fontes": [],
-     "nota": "Época e descrição de floração herdadas sem fonte específica verificada nesta ronda; antecipação ou atraso dependem da cultivar, exposição e meteorologia.",
+     "fontes": [
+      {
+       "titulo": "RHS — Bay tree",
+       "url": "https://www.rhs.org.uk/plants/bay-tree/growing-guide",
+       "seccao": "Floração / época e características",
+       "consultado": "2026-12-29",
+       "sustenta": [
+        "texto"
+       ]
+      }
+     ],
+     "nota": "Floração por estações sustentada no alcance documentado; meses em Sardoura não foram validados. A espécie é dioica; registar que frutos aparecem nas plantas femininas, sem extrapolar meses.",
      "adaptacao_local": {
       "estado": "provisoria",
       "nota": "Sem validação documental e observação datada na parcela de Santa Maria de Sardoura."
@@ -18884,16 +18977,28 @@
      }
     },
     "floracao": {
-     "estado": "provisorio",
-     "data_revisao": "2026-12-18",
+     "estado": "parcial",
+     "data_revisao": "2026-12-29",
      "alcance": {
-      "verificado": [],
-      "por_rever": [
+      "verificado": [
        "texto"
+      ],
+      "por_rever": [
+       "meses"
       ]
      },
-     "fontes": [],
-     "nota": "Época e descrição de floração herdadas sem fonte específica verificada nesta ronda; antecipação ou atraso dependem da cultivar, exposição e meteorologia.",
+     "fontes": [
+      {
+       "titulo": "RHS — Basil",
+       "url": "https://www.rhs.org.uk/herbs/basil/grow-your-own",
+       "seccao": "Floração / época e características",
+       "consultado": "2026-12-29",
+       "sustenta": [
+        "texto"
+       ]
+      }
+     ],
+     "nota": "Floração por estações sustentada no alcance documentado; meses em Sardoura não foram validados. A página identifica floração em meados/fim do verão e explica por que retirar hastes.",
      "adaptacao_local": {
       "estado": "provisoria",
       "nota": "Sem validação documental e observação datada na parcela de Santa Maria de Sardoura."
@@ -19244,16 +19349,28 @@
      }
     },
     "floracao": {
-     "estado": "provisorio",
-     "data_revisao": "2026-12-18",
+     "estado": "parcial",
+     "data_revisao": "2026-12-29",
      "alcance": {
-      "verificado": [],
-      "por_rever": [
+      "verificado": [
        "texto"
+      ],
+      "por_rever": [
+       "meses"
       ]
      },
-     "fontes": [],
-     "nota": "Época e descrição de floração herdadas sem fonte específica verificada nesta ronda; antecipação ou atraso dependem da cultivar, exposição e meteorologia.",
+     "fontes": [
+      {
+       "titulo": "RHS — Parsley",
+       "url": "https://www.rhs.org.uk/herbs/parsley/grow-your-own",
+       "seccao": "Floração / época e características",
+       "consultado": "2026-12-29",
+       "sustenta": [
+        "texto"
+       ]
+      }
+     ],
+     "nota": "Floração por estações sustentada no alcance documentado; meses em Sardoura não foram validados. Ciclo bienal confirmado; localização e meteorologia não validada.",
      "adaptacao_local": {
       "estado": "provisoria",
       "nota": "Sem validação documental e observação datada na parcela de Santa Maria de Sardoura."
@@ -19615,16 +19732,28 @@
      "nota": "Estatuto herdado mantido, mas ainda não demonstrado ao nível taxonómico indicado na ficha. Flora-On distingue espécies autóctones de naturalizadas; consultar a ficha taxonómica antes de usar este campo para decidir plantações ou enquadramento legal."
     },
     "floracao": {
-     "estado": "provisorio",
-     "data_revisao": "2026-12-18",
+     "estado": "parcial",
+     "data_revisao": "2026-12-29",
      "alcance": {
-      "verificado": [],
-      "por_rever": [
+      "verificado": [
        "texto"
+      ],
+      "por_rever": [
+       "meses"
       ]
      },
-     "fontes": [],
-     "nota": "Época e descrição de floração herdadas sem fonte específica verificada nesta ronda; antecipação ou atraso dependem da cultivar, exposição e meteorologia.",
+     "fontes": [
+      {
+       "titulo": "RHS — Salvia officinalis",
+       "url": "https://www.rhs.org.uk/plants/16356/salvia-officinalis/details",
+       "seccao": "Floração / época e características",
+       "consultado": "2026-12-29",
+       "sustenta": [
+        "texto"
+       ]
+      }
+     ],
+     "nota": "Floração por estações sustentada no alcance documentado; meses em Sardoura não foram validados. Floração de início de verão confirmada; fim de primavera como aproximação fenológica.",
      "adaptacao_local": {
       "estado": "provisoria",
       "nota": "Sem validação documental e observação datada na parcela de Santa Maria de Sardoura."
@@ -20008,16 +20137,37 @@
      }
     },
     "floracao": {
-     "estado": "provisorio",
-     "data_revisao": "2026-12-18",
+     "estado": "parcial",
+     "data_revisao": "2026-12-29",
      "alcance": {
-      "verificado": [],
-      "por_rever": [
+      "verificado": [
        "texto"
+      ],
+      "por_rever": [
+       "meses"
       ]
      },
-     "fontes": [],
-     "nota": "Época e descrição de floração herdadas sem fonte específica verificada nesta ronda; antecipação ou atraso dependem da cultivar, exposição e meteorologia.",
+     "fontes": [
+      {
+       "titulo": "RHS — Thymus vulgaris",
+       "url": "https://www.rhs.org.uk/plants/18213/thymus-vulgaris/details",
+       "seccao": "Floração / época e características",
+       "consultado": "2026-12-29",
+       "sustenta": [
+        "texto"
+       ]
+      },
+      {
+       "titulo": "RHS — Thymus herba-barona",
+       "url": "https://www.rhs.org.uk/plants/18191/thymus-herba-barona/details",
+       "seccao": "Floração / confirmação complementar",
+       "consultado": "2026-12-29",
+       "sustenta": [
+        "texto"
+       ]
+      }
+     ],
+     "nota": "Floração por estações sustentada no alcance documentado; meses em Sardoura não foram validados. Fonte direta para T. vulgaris; acrescentar comparação com outra espécie, mantendo aviso de identificação.",
      "adaptacao_local": {
       "estado": "provisoria",
       "nota": "Sem validação documental e observação datada na parcela de Santa Maria de Sardoura."
@@ -37039,16 +37189,37 @@
      }
     },
     "floracao": {
-     "estado": "provisorio",
-     "data_revisao": "2026-12-18",
+     "estado": "parcial",
+     "data_revisao": "2026-12-29",
      "alcance": {
-      "verificado": [],
-      "por_rever": [
+      "verificado": [
        "texto"
+      ],
+      "por_rever": [
+       "meses"
       ]
      },
-     "fontes": [],
-     "nota": "Época e descrição de floração herdadas sem fonte específica verificada nesta ronda; antecipação ou atraso dependem da cultivar, exposição e meteorologia.",
+     "fontes": [
+      {
+       "titulo": "RHS — Chrysanthemum × morifolium",
+       "url": "https://www.rhs.org.uk/plants/208602/chrysanthemum-%C3%97-morifolium/details",
+       "seccao": "Floração / época e características",
+       "consultado": "2026-12-29",
+       "sustenta": [
+        "texto"
+       ]
+      },
+      {
+       "titulo": "Minnesota Extension — Photoperiod",
+       "url": "https://extension.umn.edu/garden-and-home/yard-and-garden/gardening-in-minnesota/lighting-for-indoor-plants",
+       "seccao": "Floração / confirmação complementar",
+       "consultado": "2026-12-29",
+       "sustenta": [
+        "texto"
+       ]
+      }
+     ],
+     "nota": "Floração por estações sustentada no alcance documentado; meses em Sardoura não foram validados. Floração confirmada; relação com fotoperíodo corroborada por extensão universitária, não fixa mês local.",
      "adaptacao_local": {
       "estado": "provisoria",
       "nota": "Sem validação documental e observação datada na parcela de Santa Maria de Sardoura."
@@ -38859,16 +39030,28 @@
      "nota": "A fonte é uma orientação para o grupo, não uma prescrição de dose para esta espécie. Mantêm-se por validar a necessidade, a dose e a análise de solo da parcela."
     },
     "floracao": {
-     "estado": "provisorio",
-     "data_revisao": "2026-12-18",
+     "estado": "parcial",
+     "data_revisao": "2026-12-29",
      "alcance": {
-      "verificado": [],
-      "por_rever": [
+      "verificado": [
        "texto"
+      ],
+      "por_rever": [
+       "meses"
       ]
      },
-     "fontes": [],
-     "nota": "Época e descrição de floração herdadas sem fonte específica verificada nesta ronda; antecipação ou atraso dependem da cultivar, exposição e meteorologia.",
+     "fontes": [
+      {
+       "titulo": "RHS — Fuchsias",
+       "url": "https://www.rhs.org.uk/plants/fuchsia/tender/growing-guide",
+       "seccao": "Floração / época e características",
+       "consultado": "2026-12-29",
+       "sustenta": [
+        "texto"
+       ]
+      }
+     ],
+     "nota": "Floração por estações sustentada no alcance documentado; meses em Sardoura não foram validados. Fonte para fúcsias tenras, não todo o género; qualificação original preservada.",
      "adaptacao_local": {
       "estado": "provisoria",
       "nota": "Sem validação documental e observação datada na parcela de Santa Maria de Sardoura."
@@ -39387,16 +39570,28 @@
      "nota": "A fonte é uma orientação para o grupo, não uma prescrição de dose para esta espécie. Mantêm-se por validar a necessidade, a dose e a análise de solo da parcela."
     },
     "floracao": {
-     "estado": "provisorio",
-     "data_revisao": "2026-12-18",
+     "estado": "parcial",
+     "data_revisao": "2026-12-29",
      "alcance": {
-      "verificado": [],
-      "por_rever": [
+      "verificado": [
        "texto"
+      ],
+      "por_rever": [
+       "meses"
       ]
      },
-     "fontes": [],
-     "nota": "Época e descrição de floração herdadas sem fonte específica verificada nesta ronda; antecipação ou atraso dependem da cultivar, exposição e meteorologia.",
+     "fontes": [
+      {
+       "titulo": "RHS — Wisteria sinensis",
+       "url": "https://www.rhs.org.uk/plants/wisteria/growing-guide",
+       "seccao": "Floração / época e características",
+       "consultado": "2026-12-29",
+       "sustenta": [
+        "texto"
+       ]
+      }
+     ],
+     "nota": "Floração por estações sustentada no alcance documentado; meses em Sardoura não foram validados. Confirma primavera e floração antes das folhas; diferenças por cultivar reconhecidas.",
      "adaptacao_local": {
       "estado": "provisoria",
       "nota": "Sem validação documental e observação datada na parcela de Santa Maria de Sardoura."
@@ -44887,14 +45082,15 @@
      "nota": "A fonte é uma orientação para o grupo, não uma prescrição de dose para esta espécie. Mantêm-se por validar a necessidade, a dose e a análise de solo da parcela."
     },
     "floracao": {
-     "estado": "provisorio",
-     "data_revisao": "2026-12-18",
+     "estado": "parcial",
+     "data_revisao": "2026-12-29",
      "alcance": {
       "verificado": [
-       "identificacao"
+       "identificacao",
+       "texto"
       ],
       "por_rever": [
-       "texto"
+       "meses"
       ]
      },
      "fontes": [
@@ -44906,9 +45102,18 @@
        "sustenta": [
         "identificacao"
        ]
+      },
+      {
+       "titulo": "RHS — Osmanthus decorus",
+       "url": "https://www.rhs.org.uk/plants/11982/osmanthus-decorus/details",
+       "seccao": "Floração / confirmação complementar",
+       "consultado": "2026-12-29",
+       "sustenta": [
+        "texto"
+       ]
       }
      ],
-     "nota": "Referência de época/classe botânica sem comprovação da data ou da duração da floração em Sardoura; o texto herdado não foi alterado. A referência específica provém da v97; não se presume que tenha validado este campo.",
+     "nota": "Floração por estações sustentada no alcance documentado; meses em Sardoura não foram validados. Comparada com O. decorus, que floresce na primavera; não uniformizar todo o género.",
      "adaptacao_local": {
       "estado": "provisoria",
       "nota": "Não há observações fenológicas datadas nesta parcela de Sardoura; a época pode variar com o ano e a cultivar."
@@ -46792,16 +46997,37 @@
      "nota": "A fonte é uma orientação para o grupo, não uma prescrição de dose para esta espécie. Mantêm-se por validar a necessidade, a dose e a análise de solo da parcela."
     },
     "floracao": {
-     "estado": "provisorio",
-     "data_revisao": "2026-12-18",
+     "estado": "parcial",
+     "data_revisao": "2026-12-29",
      "alcance": {
-      "verificado": [],
-      "por_rever": [
+      "verificado": [
        "texto"
+      ],
+      "por_rever": [
+       "meses"
       ]
      },
-     "fontes": [],
-     "nota": "Época e descrição de floração herdadas sem fonte específica verificada nesta ronda; antecipação ou atraso dependem da cultivar, exposição e meteorologia.",
+     "fontes": [
+      {
+       "titulo": "RHS — Pelargonium × domesticum",
+       "url": "https://www.rhs.org.uk/plants/160287/pelargonium-%C3%97-domesticum/details",
+       "seccao": "Floração / época e características",
+       "consultado": "2026-12-29",
+       "sustenta": [
+        "texto"
+       ]
+      },
+      {
+       "titulo": "RHS — Pelargonium asperum",
+       "url": "https://www.rhs.org.uk/plants/77426/pelargonium-asperum-ehr-ex-willd/details",
+       "seccao": "Floração / confirmação complementar",
+       "consultado": "2026-12-29",
+       "sustenta": [
+        "texto"
+       ]
+      }
+     ],
+     "nota": "Floração por estações sustentada no alcance documentado; meses em Sardoura não foram validados. Corroboração por outras espécies/cultivares; não extrapolar a todas as espécies em qualquer clima.",
      "adaptacao_local": {
       "estado": "provisoria",
       "nota": "Sem validação documental e observação datada na parcela de Santa Maria de Sardoura."
@@ -47639,16 +47865,37 @@
      }
     },
     "floracao": {
-     "estado": "provisorio",
-     "data_revisao": "2026-12-18",
+     "estado": "parcial",
+     "data_revisao": "2026-12-29",
      "alcance": {
-      "verificado": [],
-      "por_rever": [
+      "verificado": [
        "texto"
+      ],
+      "por_rever": [
+       "meses"
       ]
      },
-     "fontes": [],
-     "nota": "Época e descrição de floração herdadas sem fonte específica verificada nesta ronda; antecipação ou atraso dependem da cultivar, exposição e meteorologia.",
+     "fontes": [
+      {
+       "titulo": "RHS — Cucurbita spp. (abóboras)",
+       "url": "https://www.rhs.org.uk/problems/courgette-marrow-pumpkin-and-squash",
+       "seccao": "Floração / época e características",
+       "consultado": "2026-12-29",
+       "sustenta": [
+        "texto"
+       ]
+      },
+      {
+       "titulo": "RHS — Cucurbita moschata",
+       "url": "https://www.rhs.org.uk/plants/139350/cucurbita-moschata/details",
+       "seccao": "Floração / confirmação complementar",
+       "consultado": "2026-12-29",
+       "sustenta": [
+        "texto"
+       ]
+      }
+     ],
+     "nota": "Floração por estações sustentada no alcance documentado; meses em Sardoura não foram validados. Guia inclui expressamente C. pepo, C. maxima e C. moschata, mas não todas as espécies do género.",
      "adaptacao_local": {
       "estado": "provisoria",
       "nota": "Sem validação documental e observação datada na parcela de Santa Maria de Sardoura."
@@ -54018,16 +54265,28 @@
      }
     },
     "floracao": {
-     "estado": "provisorio",
-     "data_revisao": "2026-12-18",
+     "estado": "parcial",
+     "data_revisao": "2026-12-29",
      "alcance": {
-      "verificado": [],
-      "por_rever": [
+      "verificado": [
        "texto"
+      ],
+      "por_rever": [
+       "meses"
       ]
      },
-     "fontes": [],
-     "nota": "Época e descrição de floração herdadas sem fonte específica verificada nesta ronda; antecipação ou atraso dependem da cultivar, exposição e meteorologia.",
+     "fontes": [
+      {
+       "titulo": "RHS — Cucurbita pepo",
+       "url": "https://www.rhs.org.uk/plants/106106/cucurbita-pepo/details",
+       "seccao": "Floração / época e características",
+       "consultado": "2026-12-29",
+       "sustenta": [
+        "texto"
+       ]
+      }
+     ],
+     "nota": "Floração por estações sustentada no alcance documentado; meses em Sardoura não foram validados. A página mostra floração estival, com ambos os sexos no mesmo indivíduo.",
      "adaptacao_local": {
       "estado": "provisoria",
       "nota": "Sem validação documental e observação datada na parcela de Santa Maria de Sardoura."
@@ -54977,16 +55236,37 @@
      }
     },
     "floracao": {
-     "estado": "provisorio",
-     "data_revisao": "2026-12-18",
+     "estado": "parcial",
+     "data_revisao": "2026-12-29",
      "alcance": {
-      "verificado": [],
-      "por_rever": [
+      "verificado": [
        "texto"
+      ],
+      "por_rever": [
+       "meses"
       ]
      },
-     "fontes": [],
-     "nota": "Época e descrição de floração herdadas sem fonte específica verificada nesta ronda; antecipação ou atraso dependem da cultivar, exposição e meteorologia.",
+     "fontes": [
+      {
+       "titulo": "University of Minnesota — Asparagus",
+       "url": "https://extension.umn.edu/garden-and-home/yard-and-garden/gardening-in-minnesota/growing-asparagus",
+       "seccao": "Floração / época e características",
+       "consultado": "2026-12-29",
+       "sustenta": [
+        "texto"
+       ]
+      },
+      {
+       "titulo": "Minnesota Extension — flowering asparagus ferns",
+       "url": "https://blog-fruit-vegetable-ipm.extension.umn.edu/2022/05/when-and-how-to-use-insecticides-for.html",
+       "seccao": "Floração / confirmação complementar",
+       "consultado": "2026-12-29",
+       "sustenta": [
+        "texto"
+       ]
+      }
+     ],
+     "nota": "Floração por estações sustentada no alcance documentado; meses em Sardoura não foram validados. A fonte confirma formação da rama após a colheita; a floração nessa rama também é descrita por orientação da extensão.",
      "adaptacao_local": {
       "estado": "provisoria",
       "nota": "Sem validação documental e observação datada na parcela de Santa Maria de Sardoura."
@@ -56963,16 +57243,37 @@
      }
     },
     "floracao": {
-     "estado": "provisorio",
-     "data_revisao": "2026-12-18",
+     "estado": "parcial",
+     "data_revisao": "2026-12-29",
      "alcance": {
-      "verificado": [],
-      "por_rever": [
+      "verificado": [
        "texto"
+      ],
+      "por_rever": [
+       "meses"
       ]
      },
-     "fontes": [],
-     "nota": "Época e descrição de floração herdadas sem fonte específica verificada nesta ronda; antecipação ou atraso dependem da cultivar, exposição e meteorologia.",
+     "fontes": [
+      {
+       "titulo": "RHS — Zea mays",
+       "url": "https://www.rhs.org.uk/plants/105543/zea-mays/details",
+       "seccao": "Floração / época e características",
+       "consultado": "2026-12-29",
+       "sustenta": [
+        "texto"
+       ]
+      },
+      {
+       "titulo": "RHS — Zea mays cultivar",
+       "url": "https://www.rhs.org.uk/plants/307252/zea-mays-var-rugosa-minipop/details",
+       "seccao": "Floração / confirmação complementar",
+       "consultado": "2026-12-29",
+       "sustenta": [
+        "texto"
+       ]
+      }
+     ],
+     "nota": "Floração por estações sustentada no alcance documentado; meses em Sardoura não foram validados. Fonte da espécie identifica flores masculinas em bandeiras e femininas nas axilas; polinização pelo vento corroborada.",
      "adaptacao_local": {
       "estado": "provisoria",
       "nota": "Sem validação documental e observação datada na parcela de Santa Maria de Sardoura."
@@ -59764,16 +60065,37 @@
      }
     },
     "floracao": {
-     "estado": "provisorio",
-     "data_revisao": "2026-12-18",
+     "estado": "parcial",
+     "data_revisao": "2026-12-29",
      "alcance": {
-      "verificado": [],
-      "por_rever": [
+      "verificado": [
        "texto"
+      ],
+      "por_rever": [
+       "meses"
       ]
      },
-     "fontes": [],
-     "nota": "Época e descrição de floração herdadas sem fonte específica verificada nesta ronda; antecipação ou atraso dependem da cultivar, exposição e meteorologia.",
+     "fontes": [
+      {
+       "titulo": "RHS — Narcissus etruscus",
+       "url": "https://www.rhs.org.uk/plants/264587/narcissus-etruscus/details",
+       "seccao": "Floração / época e características",
+       "consultado": "2026-12-29",
+       "sustenta": [
+        "texto"
+       ]
+      },
+      {
+       "titulo": "RHS — Narcissus early cultivar",
+       "url": "https://www.rhs.org.uk/plants/55821/narcissus-rijnvelds-early-sensation-1/details",
+       "seccao": "Floração / confirmação complementar",
+       "consultado": "2026-12-29",
+       "sustenta": [
+        "texto"
+       ]
+      }
+     ],
+     "nota": "Floração por estações sustentada no alcance documentado; meses em Sardoura não foram validados. Exemplares de espécies e cultivares com floração desde o inverno até à primavera.",
      "adaptacao_local": {
       "estado": "provisoria",
       "nota": "Sem validação documental e observação datada na parcela de Santa Maria de Sardoura."
@@ -60109,16 +60431,28 @@
      }
     },
     "floracao": {
-     "estado": "provisorio",
-     "data_revisao": "2026-12-18",
+     "estado": "parcial",
+     "data_revisao": "2026-12-29",
      "alcance": {
-      "verificado": [],
-      "por_rever": [
+      "verificado": [
        "texto"
+      ],
+      "por_rever": [
+       "meses"
       ]
      },
-     "fontes": [],
-     "nota": "Época e descrição de floração herdadas sem fonte específica verificada nesta ronda; antecipação ou atraso dependem da cultivar, exposição e meteorologia.",
+     "fontes": [
+      {
+       "titulo": "RHS — Tulipa",
+       "url": "https://www.rhs.org.uk/plants/tulip",
+       "seccao": "Floração / época e características",
+       "consultado": "2026-12-29",
+       "sustenta": [
+        "texto"
+       ]
+      }
+     ],
+     "nota": "Floração por estações sustentada no alcance documentado; meses em Sardoura não foram validados. Fonte de género confirma primavera; precocidade depende da cultivar.",
      "adaptacao_local": {
       "estado": "provisoria",
       "nota": "Sem validação documental e observação datada na parcela de Santa Maria de Sardoura."
@@ -64367,16 +64701,28 @@
      "nota": "Estatuto ao nível da espécie na Flora-On; não prova identidade nem proveniência de exemplares cultivados."
     },
     "floracao": {
-     "estado": "provisorio",
-     "data_revisao": "2026-12-18",
+     "estado": "parcial",
+     "data_revisao": "2026-12-29",
      "alcance": {
-      "verificado": [],
+      "verificado": [
+       "meses"
+      ],
       "por_rever": [
        "texto"
       ]
      },
-     "fontes": [],
-     "nota": "Época e descrição de floração herdadas sem fonte específica verificada nesta ronda; antecipação ou atraso dependem da cultivar, exposição e meteorologia.",
+     "fontes": [
+      {
+       "titulo": "Câmara Municipal de Odivelas — Carvalho-cerquinho",
+       "url": "https://www.cm-odivelas.pt/cmodivelas/uploads/writer_file/document/5433/arvores_floresta_autoctone___carvalho_cerquinho.pdf",
+       "seccao": "Floração / época e características",
+       "consultado": "2026-12-29",
+       "sustenta": [
+        "meses"
+       ]
+      }
+     ],
+     "nota": "Só a época (primavera) está confirmada. Falta fonte direta para os amentilhos e para a saída simultânea das folhas.",
      "adaptacao_local": {
       "estado": "provisoria",
       "nota": "Sem validação documental e observação datada na parcela de Santa Maria de Sardoura."
@@ -64829,16 +65175,28 @@
      "nota": "Estatuto ao nível da espécie na Flora-On; não prova identidade nem proveniência de exemplares cultivados. Distribuição nacional não equivale a presença espontânea na parcela de Sardoura."
     },
     "floracao": {
-     "estado": "provisorio",
-     "data_revisao": "2026-12-18",
+     "estado": "parcial",
+     "data_revisao": "2026-12-29",
      "alcance": {
-      "verificado": [],
-      "por_rever": [
+      "verificado": [
        "texto"
+      ],
+      "por_rever": [
+       "meses"
       ]
      },
-     "fontes": [],
-     "nota": "Época e descrição de floração herdadas sem fonte específica verificada nesta ronda; antecipação ou atraso dependem da cultivar, exposição e meteorologia.",
+     "fontes": [
+      {
+       "titulo": "Florestas.pt — Azinheira",
+       "url": "https://florestas.pt/conhecer/azinheira/",
+       "seccao": "Floração / época e características",
+       "consultado": "2026-12-29",
+       "sustenta": [
+        "texto"
+       ]
+      }
+     ],
+     "nota": "Fonte portuguesa: floração entre março e junho, com flores masculinas em amentilhos pendentes. Meses em Sardoura não validados.",
      "adaptacao_local": {
       "estado": "provisoria",
       "nota": "Sem validação documental e observação datada na parcela de Santa Maria de Sardoura."
@@ -68090,21 +68448,32 @@
      "nota": "Campo null mantido: não equivale a ausência de toxicidade. Não foi recuperada avaliação primária suficiente da planta inteira e dos diferentes usos."
     },
     "floracao": {
-     "estado": "provisorio",
-     "data_revisao": "2026-11-26",
+     "estado": "parcial",
+     "data_revisao": "2026-12-29",
      "alcance": {
-      "verificado": [],
-      "por_rever": [
-       "meses",
+      "verificado": [
        "texto"
+      ],
+      "por_rever": [
+       "meses"
       ]
      },
-     "fontes": [],
+     "fontes": [
+      {
+       "titulo": "RHS — Polygala myrtifolia",
+       "url": "https://www.rhs.org.uk/plants/20908/polygala-myrtifolia/details",
+       "seccao": "Floração / época e características",
+       "consultado": "2026-12-29",
+       "sustenta": [
+        "texto"
+       ]
+      }
+     ],
      "adaptacao_local": {
       "estado": "provisoria",
       "nota": "Não há validação local deste campo para Sardoura."
      },
-     "nota": "Época herdada mantida; falta confirmação fenológica para esta planta e local. Não foi convertida uma estação estrangeira num calendário local."
+     "nota": "Floração por estações sustentada no alcance documentado; meses em Sardoura não foram validados. Época por estações confirmada; não converter em meses locais."
     },
     "rega": {
      "estado": "parcial",
@@ -68453,21 +68822,32 @@
      "nota": "Campo null mantido: não equivale a ausência de toxicidade. Não foi recuperada avaliação primária suficiente da planta inteira e dos diferentes usos."
     },
     "floracao": {
-     "estado": "provisorio",
-     "data_revisao": "2026-11-26",
+     "estado": "parcial",
+     "data_revisao": "2026-12-29",
      "alcance": {
-      "verificado": [],
-      "por_rever": [
-       "meses",
+      "verificado": [
        "texto"
+      ],
+      "por_rever": [
+       "meses"
       ]
      },
-     "fontes": [],
+     "fontes": [
+      {
+       "titulo": "RHS — Pittosporum tenuifolium",
+       "url": "https://www.rhs.org.uk/plants/13202/pittosporum-tenuifolium/details",
+       "seccao": "Floração / época e características",
+       "consultado": "2026-12-29",
+       "sustenta": [
+        "texto"
+       ]
+      }
+     ],
      "adaptacao_local": {
       "estado": "provisoria",
       "nota": "Não há validação local deste campo para Sardoura."
      },
-     "nota": "Época herdada mantida; falta confirmação fenológica para esta planta e local. Não foi convertida uma estação estrangeira num calendário local."
+     "nota": "Floração por estações sustentada no alcance documentado; meses em Sardoura não foram validados. Inclui início do verão, mas a referência a primavera não está errada; sem impor meses."
     },
     "resistencia_geada": {
      "estado": "confirmado",
