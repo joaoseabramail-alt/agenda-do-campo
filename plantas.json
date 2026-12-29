@@ -37940,12 +37940,9 @@
      "nota": null
     },
     "sementeira": {
-     "dificuldade": 2,
-     "meses": [
-      10,
-      11
-     ],
-     "nota": "Recolha sementes maduras de frutos viáveis e semeie em outubro–novembro, sabendo que a germinação nessa época é incerta. Por ser híbrido, a planta pode não conservar as características da variedade-mãe."
+     "dificuldade": null,
+     "meses": [],
+     "nota": "Multiplique por estacas semilenhosas no verão."
     },
     "alporquia": {
      "dificuldade": 1,
@@ -38305,16 +38302,30 @@
      }
     },
     "propagacao.sementeira": {
-     "estado": "provisorio",
-     "data_revisao": "2026-12-18",
+     "estado": "parcial",
+     "data_revisao": "2026-12-29",
      "alcance": {
-      "verificado": [],
-      "por_rever": [
+      "verificado": [
        "texto"
+      ],
+      "por_rever": [
+       "meses",
+       "tecnica",
+       "dificuldade"
       ]
      },
-     "fontes": [],
-     "nota": "Método com parâmetros herdados sem validação documental individual de época e dificuldade. Não tomar os meses ou grau de facilidade como garantia.",
+     "fontes": [
+      {
+       "titulo": "RHS — Photinia × fraseri",
+       "url": "https://www.rhs.org.uk/plants/99292/photinia-%C3%97-fraseri/details",
+       "seccao": "Propagation: semi-hardwood cuttings in summer (não indica sementeira)",
+       "consultado": "2026-12-29",
+       "sustenta": [
+        "texto"
+       ]
+      }
+     ],
+     "nota": "Fonte da espécie confirma apenas estacas semilenhosas de verão; sementeira desativada por ausência de protocolo direto. A ausência de registo não prova esterilidade.",
      "adaptacao_local": {
       "estado": "provisoria",
       "nota": "Sardoura: confirmação local pendente; não generalizar os parâmetros herdados."
@@ -39689,16 +39700,30 @@
      }
     },
     "propagacao.sementeira": {
-     "estado": "provisorio",
-     "data_revisao": "2026-12-18",
+     "estado": "parcial",
+     "data_revisao": "2026-12-29",
      "alcance": {
-      "verificado": [],
+      "verificado": [
+       "tecnica"
+      ],
       "por_rever": [
+       "meses",
+       "dificuldade",
        "texto"
       ]
      },
-     "fontes": [],
-     "nota": "A ficha abrange Hamamelis spp.; a fonte é de H. rotundifolia e não valida todas as espécies. Continua provisório.",
+     "fontes": [
+      {
+       "titulo": "RHS — How to grow witch hazel",
+       "url": "https://www.rhs.org.uk/plants/witch-hazel/growing-guide",
+       "seccao": "Hamamelis species plants are raised from seed; collect ripe capsules",
+       "consultado": "2026-12-29",
+       "sustenta": [
+        "tecnica"
+       ]
+      }
+     ],
+     "nota": "Guia RHS do género documenta sementes maduras de plantas de espécie, exemplificando Hamamelis mollis. Ficha cobre Hamamelis spp.; outubro–novembro e comportamento entre espécies não confirmados.",
      "adaptacao_local": {
       "estado": "provisoria",
       "nota": "Sardoura: confirmação local pendente; não generalizar os parâmetros herdados."
@@ -43941,16 +43966,30 @@
      }
     },
     "propagacao.sementeira": {
-     "estado": "provisorio",
-     "data_revisao": "2026-12-18",
+     "estado": "parcial",
+     "data_revisao": "2026-12-29",
      "alcance": {
-      "verificado": [],
+      "verificado": [
+       "tecnica"
+      ],
       "por_rever": [
+       "meses",
+       "dificuldade",
        "texto"
       ]
      },
-     "fontes": [],
-     "nota": "Método com parâmetros herdados sem validação documental individual de época e dificuldade. Não tomar os meses ou grau de facilidade como garantia.",
+     "fontes": [
+      {
+       "titulo": "RHS — Prunus laurocerasus",
+       "url": "https://www.rhs.org.uk/plants/13977/prunus-laurocerasus/details",
+       "seccao": "Propagation: propagate by seed in autumn",
+       "consultado": "2026-12-29",
+       "sustenta": [
+        "tecnica"
+       ]
+      }
+     ],
+     "nota": "RHS confirma sementeira no outono em Prunus laurocerasus; outubro–novembro são meses indicativos condicionados pela maturação dos frutos e clima local.",
      "adaptacao_local": {
       "estado": "provisoria",
       "nota": "Sardoura: confirmação local pendente; não generalizar os parâmetros herdados."
@@ -56803,11 +56842,11 @@
    "tipo_lua": "r",
    "sementeira": {
     "meses": [
+     7,
      8,
      9,
      10,
-     11,
-     7
+     11
     ],
     "modo": "direta"
    },
@@ -57075,16 +57114,28 @@
      }
     },
     "sementeira": {
-     "estado": "provisorio",
-     "data_revisao": "2026-12-18",
+     "estado": "parcial",
+     "data_revisao": "2026-12-29",
      "alcance": {
-      "verificado": [],
+      "verificado": [
+       "meses"
+      ],
       "por_rever": [
-       "texto"
+       "tecnica"
       ]
      },
-     "fontes": [],
-     "nota": "Campo presente sem registo documental suficiente; não considerar validado ou não aplicável por ausência de fonte.",
+     "fontes": [
+      {
+       "titulo": "Revista Jardins — Hortícola do mês: Nabo",
+       "url": "https://revistajardins.pt/plantas/horticolas/horticola-do-mes-nabo/",
+       "seccao": "Sementeira direta entre julho e novembro para outono/inverno (também janeiro–maio noutro ciclo)",
+       "consultado": "2026-12-29",
+       "sustenta": [
+        "meses"
+       ]
+      }
+     ],
+     "nota": "Julho–novembro corroborado por fonte portuguesa para a cultura de outono/inverno; apenas ordenação dos meses, sem introduzir janela nova. A fonte também descreve outro ciclo de janeiro a maio, não acrescentado.",
      "adaptacao_local": {
       "estado": "provisoria",
       "nota": "Sardoura: confirmação local pendente; não generalizar os parâmetros herdados."
@@ -66557,7 +66608,7 @@
     "sementeira": {
      "dificuldade": null,
      "meses": [],
-     "nota": "Calendário suspenso nesta revisão: falta confirmar um método específico de Pyrus cordata numa fonte técnica primária. Não use automaticamente o calendário nem o porta-enxerto da pereira cultivada."
+     "nota": "Calendário suspenso nesta revisão: falta confirmar um método específico de Pyrus cordata numa fonte técnica primária. Não use automaticamente o calendário nem o porta-enxerto da pereira cultivada. Raramente produz sementes viáveis."
     },
     "estacas": {
      "dificuldade": 4,
@@ -66954,16 +67005,30 @@
      }
     },
     "propagacao.sementeira": {
-     "estado": "provisorio",
-     "data_revisao": "2026-12-18",
+     "estado": "parcial",
+     "data_revisao": "2026-12-29",
      "alcance": {
-      "verificado": [],
-      "por_rever": [
+      "verificado": [
        "texto"
+      ],
+      "por_rever": [
+       "meses",
+       "tecnica",
+       "dificuldade"
       ]
      },
-     "fontes": [],
-     "nota": "Método com parâmetros herdados sem validação documental individual de época e dificuldade. Não tomar os meses ou grau de facilidade como garantia.",
+     "fontes": [
+      {
+       "titulo": "RHS — Pyrus cordata",
+       "url": "https://www.rhs.org.uk/plants/80716/pyrus-cordata/details",
+       "seccao": "Plants self-infertile, viable seed rarely produced",
+       "consultado": "2026-12-29",
+       "sustenta": [
+        "texto"
+       ]
+      }
+     ],
+     "nota": "RHS confirma autoincompatibilidade e produção rara de sementes viáveis em Pyrus cordata; calendário de sementeira permanece suspenso, sem protocolo validado.",
      "adaptacao_local": {
       "estado": "provisoria",
       "nota": "Sardoura: confirmação local pendente; não generalizar os parâmetros herdados."
@@ -67030,7 +67095,9 @@
    "recolha_sementes": [
     1,
     2,
-    3
+    3,
+    4,
+    5
    ],
    "adubacao": "Dispensa adubo.",
    "rega": "Regue só enquanto a planta cria raízes, se o tempo estiver seco.",
@@ -67338,17 +67405,28 @@
      "nota": "Estatuto ao nível da espécie na Flora-On; não prova identidade nem proveniência de exemplares cultivados."
     },
     "recolha_sementes": {
-     "estado": "provisorio",
-     "data_revisao": "2026-12-18",
+     "estado": "parcial",
+     "data_revisao": "2026-12-29",
      "alcance": {
-      "verificado": [],
+      "verificado": [
+       "meses"
+      ],
       "por_rever": [
-       "meses",
        "tecnica"
       ]
      },
-     "fontes": [],
-     "nota": "Datas de recolha herdadas; confirmar maturidade da semente, identidade da árvore e eventual restrição de recolha antes de intervir.",
+     "fontes": [
+      {
+       "titulo": "ICNF — Regras básicas para o manuseamento de sementes florestais (guia técnico)",
+       "url": "https://www.icnf.pt/api/file/doc/bb4f70909e8d421d",
+       "seccao": "Tabela 1, p. 7 do documento (página PDF 9): Pinus pinaster; colheita janeiro–maio; árvore",
+       "consultado": "2026-12-29",
+       "sustenta": [
+        "meses"
+       ]
+      }
+     ],
+     "nota": "ICNF/CENASEF, tabela 1: Pinus pinaster, recolha de janeiro a maio na árvore, em pinhas maduras e antes da abertura. Meses indicativos; verificar maturação e segurança em Sardoura.",
      "adaptacao_local": {
       "estado": "provisoria",
       "nota": "Sem validação documental e observação datada na parcela de Santa Maria de Sardoura."
@@ -67470,7 +67548,7 @@
       3,
       4
      ],
-     "nota": null
+     "nota": "Semeie na primavera, a 15–18 °C."
     }
    },
    "poda": [
@@ -67630,22 +67708,34 @@
      }
     },
     "propagacao.sementeira": {
-     "estado": "provisorio",
-     "data_revisao": "2026-11-26",
+     "estado": "parcial",
+     "data_revisao": "2026-12-29",
      "alcance": {
-      "verificado": [],
+      "verificado": [
+       "tecnica"
+      ],
       "por_rever": [
        "meses",
-       "tecnica",
-       "dificuldade"
+       "dificuldade",
+       "texto"
       ]
      },
-     "fontes": [],
+     "fontes": [
+      {
+       "titulo": "RHS — Polygala myrtifolia var. grandiflora",
+       "url": "https://www.rhs.org.uk/plants/331892/polygala-myrtifolia-var-grandiflora/details",
+       "seccao": "Propagation: sow seed at 15–18 °C in spring (variedade, não generalizar cultivares)",
+       "consultado": "2026-12-29",
+       "sustenta": [
+        "tecnica"
+       ]
+      }
+     ],
      "adaptacao_local": {
       "estado": "provisoria",
       "nota": "Referência técnica geral; não confirma os meses nem o comportamento desta planta em Sardoura."
      },
-     "nota": "Não foi recuperado um protocolo primário de sementeira desta espécie; março–abril e dificuldade 2 continuam por confirmar."
+     "nota": "Fonte específica de variedade de Polygala myrtifolia sustenta a possibilidade de sementeira, não o calendário preciso da espécie-tipo em Sardoura."
     },
     "legal": {
      "estado": "confirmado",
@@ -70319,10 +70409,7 @@
     },
     "sementeira": {
      "dificuldade": null,
-     "meses": [
-      10,
-      11
-     ],
+     "meses": [],
      "nota": "Não deixe espalhar frutos nem sementes para matas e linhas de água; podem originar novas plantas.",
      "fiel_variedade": false
     }
@@ -70412,18 +70499,30 @@
      "nota": "Acrescentado dezembro–fevereiro para a técnica lenhosa; julho–setembro para semi-lenhosas continua orientativo. A fonte não valida a dificuldade 1."
     },
     "propagacao.sementeira": {
-     "estado": "provisorio",
-     "data_revisao": "2026-12-10",
+     "estado": "parcial",
+     "data_revisao": "2026-12-29",
      "alcance": {
-      "verificado": [],
+      "verificado": [
+       "texto"
+      ],
       "por_rever": [
        "meses",
        "tecnica",
        "dificuldade"
       ]
      },
-     "fontes": [],
-     "nota": "Retiradas a garantia de germinação fácil e a dificuldade 1 sem prova. Outubro–novembro e o protocolo de sementeira continuam por confirmar."
+     "fontes": [
+      {
+       "titulo": "University of Florida IFAS — Ligustrum lucidum",
+       "url": "https://plant-directory.ifas.ufl.edu/plant-directory/ligustrum-lucidum/",
+       "seccao": "Copious seeds readily dispersed by birds; invasive impact in Florida, not Portuguese legal status",
+       "consultado": "2026-12-29",
+       "sustenta": [
+        "texto"
+       ]
+      }
+     ],
+     "nota": "Não sugerir sementeira de Ligustrum lucidum: UF IFAS documenta produção profusa de sementes e dispersão por aves, com impacto invasor fora da área de origem. Nota visível original de prevenção da dispersão preservada; não implica classificação legal portuguesa."
     },
     "poda": {
      "estado": "parcial",

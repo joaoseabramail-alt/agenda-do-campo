@@ -1,0 +1,340 @@
+{
+ "versao": "v186-r2",
+ "base_commit": "23e1585",
+ "cache": "agenda-v186",
+ "data_consulta": "2026-12-29",
+ "base_sha256": "f691ed2cb8f66d59b54463207b9d84c11a884f71b5190c6251f453938c8257d0",
+ "output_sha256": "54e5c0669453a33673bdc5cf54b2c960c8f0684e9342d9f9d46f383cade187dc",
+ "tratamentos_sha256": "1020a02c6a8b4c5b800a15d39ce695b7733c9f65324dee115f5a7c9cf8a83eb6",
+ "calendario_sha256": "d63886805448c0d804a872d436e5a532c505620a21338e5466c5adf78f77518e",
+ "alteracoes": [
+  {
+   "nome": "Fotínia",
+   "campo": "propagacao.sementeira",
+   "antes": {
+    "meses": [
+     10,
+     11
+    ],
+    "dificuldade": 2,
+    "nota": "Recolha sementes maduras de frutos viáveis e semeie em outubro–novembro, sabendo que a germinação nessa época é incerta. Por ser híbrido, a planta pode não conservar as características da variedade-mãe."
+   },
+   "depois": {
+    "meses": [],
+    "dificuldade": null,
+    "nota": "Multiplique por estacas semilenhosas no verão."
+   },
+   "revisao": {
+    "estado": "parcial",
+    "verificado": [
+     "texto"
+    ],
+    "por_rever": [
+     "meses",
+     "tecnica",
+     "dificuldade"
+    ],
+    "nota": "Fonte da espécie confirma apenas estacas semilenhosas de verão; sementeira desativada por ausência de protocolo direto. A ausência de registo não prova esterilidade."
+   },
+   "fonte": {
+    "titulo": "RHS — Photinia × fraseri",
+    "url": "https://www.rhs.org.uk/plants/99292/photinia-%C3%97-fraseri/details",
+    "seccao": "Propagation: semi-hardwood cuttings in summer (não indica sementeira)",
+    "consultado": "2026-12-29",
+    "sustenta": [
+     "texto"
+    ]
+   }
+  },
+  {
+   "nome": "Hamamélis",
+   "campo": "propagacao.sementeira",
+   "antes": {
+    "meses": [
+     10,
+     11
+    ],
+    "dificuldade": 3,
+    "nota": "Semeie sementes maduras sem as deixar secar, em vasos protegidos. Conforme a espécie, podem precisar de muito tempo para germinar, até dois anos."
+   },
+   "depois": {},
+   "revisao": {
+    "estado": "parcial",
+    "verificado": [
+     "tecnica"
+    ],
+    "por_rever": [
+     "meses",
+     "dificuldade",
+     "texto"
+    ],
+    "nota": "Guia RHS do género documenta sementes maduras de plantas de espécie, exemplificando Hamamelis mollis. Ficha cobre Hamamelis spp.; outubro–novembro e comportamento entre espécies não confirmados."
+   },
+   "fonte": {
+    "titulo": "RHS — How to grow witch hazel",
+    "url": "https://www.rhs.org.uk/plants/witch-hazel/growing-guide",
+    "seccao": "Hamamelis species plants are raised from seed; collect ripe capsules",
+    "consultado": "2026-12-29",
+    "sustenta": [
+     "tecnica"
+    ]
+   }
+  },
+  {
+   "nome": "Louro-cerejo",
+   "campo": "propagacao.sementeira",
+   "antes": {
+    "meses": [
+     10,
+     11
+    ],
+    "dificuldade": 2,
+    "nota": "Recolha frutos maduros, separe e limpe as sementes e semeie no outono. Sementes e folhas são tóxicas se ingeridas; manuseie-as sem as levar à boca."
+   },
+   "depois": {},
+   "revisao": {
+    "estado": "parcial",
+    "verificado": [
+     "tecnica"
+    ],
+    "por_rever": [
+     "meses",
+     "dificuldade",
+     "texto"
+    ],
+    "nota": "RHS confirma sementeira no outono em Prunus laurocerasus; outubro–novembro são meses indicativos condicionados pela maturação dos frutos e clima local."
+   },
+   "fonte": {
+    "titulo": "RHS — Prunus laurocerasus",
+    "url": "https://www.rhs.org.uk/plants/13977/prunus-laurocerasus/details",
+    "seccao": "Propagation: propagate by seed in autumn",
+    "consultado": "2026-12-29",
+    "sustenta": [
+     "tecnica"
+    ]
+   }
+  },
+  {
+   "nome": "Polígala",
+   "campo": "propagacao.sementeira",
+   "antes": {
+    "meses": [
+     3,
+     4
+    ],
+    "nota": null,
+    "dificuldade": 2
+   },
+   "depois": {
+    "nota": "Semeie na primavera, a 15–18 °C."
+   },
+   "revisao": {
+    "estado": "parcial",
+    "verificado": [
+     "tecnica"
+    ],
+    "por_rever": [
+     "meses",
+     "dificuldade",
+     "texto"
+    ],
+    "nota": "Fonte específica de variedade de Polygala myrtifolia sustenta a possibilidade de sementeira, não o calendário preciso da espécie-tipo em Sardoura."
+   },
+   "fonte": {
+    "titulo": "RHS — Polygala myrtifolia var. grandiflora",
+    "url": "https://www.rhs.org.uk/plants/331892/polygala-myrtifolia-var-grandiflora/details",
+    "seccao": "Propagation: sow seed at 15–18 °C in spring (variedade, não generalizar cultivares)",
+    "consultado": "2026-12-29",
+    "sustenta": [
+     "tecnica"
+    ]
+   }
+  },
+  {
+   "nome": "Alfeneiro-do-japão",
+   "campo": "propagacao.sementeira",
+   "antes": {
+    "meses": [
+     10,
+     11
+    ],
+    "dificuldade": null,
+    "nota": "Não deixe espalhar frutos nem sementes para matas e linhas de água; podem originar novas plantas.",
+    "fiel_variedade": false
+   },
+   "depois": {
+    "meses": []
+   },
+   "revisao": {
+    "estado": "parcial",
+    "verificado": [
+     "texto"
+    ],
+    "por_rever": [
+     "meses",
+     "tecnica",
+     "dificuldade"
+    ],
+    "nota": "Não sugerir sementeira de Ligustrum lucidum: UF IFAS documenta produção profusa de sementes e dispersão por aves, com impacto invasor fora da área de origem. Nota visível original de prevenção da dispersão preservada; não implica classificação legal portuguesa."
+   },
+   "fonte": {
+    "titulo": "University of Florida IFAS — Ligustrum lucidum",
+    "url": "https://plant-directory.ifas.ufl.edu/plant-directory/ligustrum-lucidum/",
+    "seccao": "Copious seeds readily dispersed by birds; invasive impact in Florida, not Portuguese legal status",
+    "consultado": "2026-12-29",
+    "sustenta": [
+     "texto"
+    ]
+   }
+  },
+  {
+   "nome": "Pereira-brava",
+   "campo": "propagacao.sementeira",
+   "antes": {
+    "meses": [],
+    "dificuldade": null,
+    "nota": "Calendário suspenso nesta revisão: falta confirmar um método específico de Pyrus cordata numa fonte técnica primária. Não use automaticamente o calendário nem o porta-enxerto da pereira cultivada."
+   },
+   "depois": {
+    "nota": "Calendário suspenso nesta revisão: falta confirmar um método específico de Pyrus cordata numa fonte técnica primária. Não use automaticamente o calendário nem o porta-enxerto da pereira cultivada. Raramente produz sementes viáveis."
+   },
+   "revisao": {
+    "estado": "parcial",
+    "verificado": [
+     "texto"
+    ],
+    "por_rever": [
+     "meses",
+     "tecnica",
+     "dificuldade"
+    ],
+    "nota": "RHS confirma autoincompatibilidade e produção rara de sementes viáveis em Pyrus cordata; calendário de sementeira permanece suspenso, sem protocolo validado."
+   },
+   "fonte": {
+    "titulo": "RHS — Pyrus cordata",
+    "url": "https://www.rhs.org.uk/plants/80716/pyrus-cordata/details",
+    "seccao": "Plants self-infertile, viable seed rarely produced",
+    "consultado": "2026-12-29",
+    "sustenta": [
+     "texto"
+    ]
+   }
+  },
+  {
+   "nome": "Nabo e nabiças",
+   "campo": "sementeira",
+   "antes": {
+    "meses": [
+     8,
+     9,
+     10,
+     11,
+     7
+    ],
+    "modo": "direta"
+   },
+   "depois": {
+    "meses": [
+     7,
+     8,
+     9,
+     10,
+     11
+    ]
+   },
+   "revisao": {
+    "estado": "parcial",
+    "verificado": [
+     "meses"
+    ],
+    "por_rever": [
+     "tecnica"
+    ],
+    "nota": "Julho–novembro corroborado por fonte portuguesa para a cultura de outono/inverno; apenas ordenação dos meses, sem introduzir janela nova. A fonte também descreve outro ciclo de janeiro a maio, não acrescentado."
+   },
+   "fonte": {
+    "titulo": "Revista Jardins — Hortícola do mês: Nabo",
+    "url": "https://revistajardins.pt/plantas/horticolas/horticola-do-mes-nabo/",
+    "seccao": "Sementeira direta entre julho e novembro para outono/inverno (também janeiro–maio noutro ciclo)",
+    "consultado": "2026-12-29",
+    "sustenta": [
+     "meses"
+    ]
+   }
+  },
+  {
+   "nome": "Pinheiro-bravo",
+   "campo": "recolha_sementes",
+   "antes": {
+    "meses": [
+     1,
+     2,
+     3
+    ]
+   },
+   "depois": {
+    "meses": [
+     1,
+     2,
+     3,
+     4,
+     5
+    ]
+   },
+   "revisao": {
+    "estado": "parcial",
+    "verificado": [
+     "meses"
+    ],
+    "por_rever": [
+     "tecnica"
+    ],
+    "nota": "ICNF/CENASEF, tabela 1: Pinus pinaster, recolha de janeiro a maio na árvore, em pinhas maduras e antes da abertura. Meses indicativos; verificar maturação e segurança em Sardoura."
+   },
+   "fonte": {
+    "titulo": "ICNF — Regras básicas para o manuseamento de sementes florestais (guia técnico)",
+    "url": "https://www.icnf.pt/api/file/doc/bb4f70909e8d421d",
+    "seccao": "Tabela 1, p. 7 do documento (página PDF 9): Pinus pinaster; colheita janeiro–maio; árvore",
+    "consultado": "2026-12-29",
+    "sustenta": [
+     "meses"
+    ]
+   }
+  }
+ ],
+ "sem_alteracao": [
+  "Árvore-de-ferro",
+  "Osmanto",
+  "Pitósporo-de-folha-fina (kohuhu)",
+  "Loureiro"
+ ],
+ "contagens_sementeira_informadas_antes": [
+  2,
+  6,
+  69,
+  70,
+  28,
+  6,
+  1,
+  0,
+  4,
+  46,
+  47,
+  4
+ ],
+ "contagens_sementeira_informadas_depois": [
+  2,
+  6,
+  69,
+  70,
+  28,
+  6,
+  1,
+  0,
+  4,
+  44,
+  45,
+  4
+ ],
+ "nota_contagem": "Contagens de referência fornecidas pelo revisor; o teste valida exclusivamente o delta observado nas duas sementeiras desativadas. Loureiro permanece integralmente inalterado."
+}

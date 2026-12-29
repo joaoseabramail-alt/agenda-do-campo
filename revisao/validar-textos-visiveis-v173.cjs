@@ -14,6 +14,10 @@ const MESES_REVISTOS={
 'sanguinho.propagacao.estacas.meses':[6,7],// v184
 'jasmim.propagacao.estacas.meses':[6,7,8],// v184
 'louro_cerejo.propagacao.estacas.meses':[8,9,10,11,12,1,2],// v185
+'fotinia.propagacao.sementeira.meses':[],// v186: híbrido, só estacas documentadas
+'fotinia.propagacao.sementeira.dificuldade':null,// v186
+'alfeneiro_japao.propagacao.sementeira.meses':[],// v186: a app deixa de sugerir semear
+'pinheiro_bravo.recolha_sementes':[1,2,3,4,5],// v186: tabela do ICNF
 };
 function types(a,b,p){if(p in MESES_REVISTOS&&JSON.stringify(b)===JSON.stringify(MESES_REVISTOS[p]))return;if(p.includes('.revisao'))return;if(p==='rabanete.toxicidade'&&kind(a)==='string'&&b===null)return;// Reversão autorizada na v172
 if(/^[^.]+\.toxicidade$/.test(p)&&a===null&&typeof b==='string')return;// Aviso novo onde não havia nenhum (v176); perder um aviso continua a ser erro
