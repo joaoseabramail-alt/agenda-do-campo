@@ -8,8 +8,16 @@ const old=JSON.parse(published?fs.readFileSync(published,'utf8'):cp.execFileSync
 const oldBy=new Map(old.plantas.map(x=>[x.id,x]));const err=[];let total=0;
 const kind=x=>x===null?'null':Array.isArray(x)?'array':typeof x;
 function text(v,p,nullable=false,max=Infinity){if(nullable&&v===null)return;if(typeof v!=='string'||(!nullable&&!v.trim())){err.push(`${p}: era esperado texto${nullable?' ou null':''}; encontrado ${kind(v)}`);return;}total++;if(v.length>max)err.push(`${p}: excede ${max} caracteres (${v.length})`);if(/\brepost(?:o|a|os|as)?\b|,merck\b|manifesto\s+(?:de\s+alterações|interno)|\bchave da fonte\b/i.test(v))err.push(`${p}: nota interna no texto`);if(/\.\.(?!\.)/.test(v)&&!/\bspp\.\./.test(v))err.push(`${p}: dupla pontuação`);}
-function types(a,b,p){if(p.includes('.revisao'))return;if(p==='rabanete.toxicidade'&&kind(a)==='string'&&b===null)return;// Reversão autorizada na v172
+// Meses revistos com fonte direta: só estes valores exatos podem diferir da v171 em número de meses
+const MESES_REVISTOS={
+'azereiro.propagacao.estacas.meses':[6,7],// v184
+'sanguinho.propagacao.estacas.meses':[6,7],// v184
+'jasmim.propagacao.estacas.meses':[6,7,8],// v184
+'louro_cerejo.propagacao.estacas.meses':[8,9,10],// v184
+};
+function types(a,b,p){if(p in MESES_REVISTOS&&JSON.stringify(b)===JSON.stringify(MESES_REVISTOS[p]))return;if(p.includes('.revisao'))return;if(p==='rabanete.toxicidade'&&kind(a)==='string'&&b===null)return;// Reversão autorizada na v172
 if(/^[^.]+\.toxicidade$/.test(p)&&a===null&&typeof b==='string')return;// Aviso novo onde não havia nenhum (v176); perder um aviso continua a ser erro
+if(/^[^.]+\.propagacao\.[a-z]+\.nota$/.test(p)&&a===null&&typeof b==='string'&&b.trim())return;// Nota de propagação nova onde não havia nenhuma (v184); perder uma nota continua a ser erro
 // v182, com fonte direta: a poda da olaia passou de maio-junho para fevereiro-março; as notas novas têm de existir
 if(/^olaia\.notas\.podas\.[56]$/.test(p)&&b===undefined){const n=data.plantas.find(x=>x.id==='olaia').notas.podas;if(typeof n['2']==='string'&&typeof n['3']==='string')return;}
 // v182: o loendro ganhou uma poda em abril-maio; a poda anterior tem de continuar igual

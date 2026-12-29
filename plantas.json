@@ -6275,7 +6275,7 @@
       7,
       8
      ],
-     "nota": null
+     "nota": "No verão, escolha ramos semilenhosos: base já firme e ponta ainda flexível. Mantenha-os em substrato húmido."
     },
     "sementeira": {
      "dificuldade": 1,
@@ -6751,16 +6751,30 @@
      }
     },
     "propagacao.estacas": {
-     "estado": "provisorio",
-     "data_revisao": "2026-12-18",
+     "estado": "parcial",
+     "data_revisao": "2026-12-29",
      "alcance": {
-      "verificado": [],
+      "verificado": [
+       "tecnica"
+      ],
       "por_rever": [
+       "meses",
+       "dificuldade",
        "texto"
       ]
      },
-     "fontes": [],
-     "nota": "Método com parâmetros herdados sem validação documental individual de época e dificuldade. Não tomar os meses ou grau de facilidade como garantia.",
+     "fontes": [
+      {
+       "titulo": "RHS — Acca sellowiana",
+       "url": "https://www.rhs.org.uk/plants/26630/acca-sellowiana/details",
+       "seccao": "Propagation — Propagate by semi-ripe cuttings in summer",
+       "consultado": "2026-12-29",
+       "sustenta": [
+        "tecnica"
+       ]
+      }
+     ],
+     "nota": "Fonte direta da espécie confirma o tipo de estaca; meses concretos, dificuldade e restantes detalhes do texto carecem de validação local. verão confirmado; meses exatos e dificuldade por verificar.",
      "adaptacao_local": {
       "estado": "provisoria",
       "nota": "Sardoura: confirmação local pendente; não generalizar os parâmetros herdados."
@@ -18049,7 +18063,7 @@
       9,
       10
      ],
-     "nota": null
+     "nota": "Use estacas semilenhosas: ramos com base firme e ponta flexível. Mantenha o substrato húmido até enraizarem."
     },
     "sementeira": {
      "dificuldade": 2,
@@ -18399,16 +18413,30 @@
      }
     },
     "propagacao.estacas": {
-     "estado": "provisorio",
-     "data_revisao": "2026-12-18",
+     "estado": "parcial",
+     "data_revisao": "2026-12-29",
      "alcance": {
-      "verificado": [],
+      "verificado": [
+       "tecnica"
+      ],
       "por_rever": [
+       "meses",
+       "dificuldade",
        "texto"
       ]
      },
-     "fontes": [],
-     "nota": "Método com parâmetros herdados sem validação documental individual de época e dificuldade. Não tomar os meses ou grau de facilidade como garantia.",
+     "fontes": [
+      {
+       "titulo": "RHS — Laurus nobilis",
+       "url": "https://www.rhs.org.uk/plants/9876/laurus-nobilis/details",
+       "seccao": "Propagation — Propagate by seed, layering or semi-hardwood cuttings",
+       "consultado": "2026-12-29",
+       "sustenta": [
+        "tecnica"
+       ]
+      }
+     ],
+     "nota": "Fonte direta da espécie confirma o tipo de estaca; meses concretos, dificuldade e restantes detalhes do texto carecem de validação local. tipo confirmado; fonte não fixa agosto–outubro.",
      "adaptacao_local": {
       "estado": "provisoria",
       "nota": "Sardoura: confirmação local pendente; não generalizar os parâmetros herdados."
@@ -20882,10 +20910,9 @@
      "dificuldade": 2,
      "meses": [
       6,
-      7,
-      8
+      7
      ],
-     "nota": "Use rebentos tenros no início do verão ou com base firme (semilenhosos) e talão (lasca de madeira velha) em julho/agosto. Setembro/outubro exigem condições controladas."
+     "nota": "Use rebentos tenros do crescimento novo (estacas herbáceas) no início do verão, em substrato leve e húmido."
     },
     "sementeira": {
      "dificuldade": 2,
@@ -21309,16 +21336,30 @@
      }
     },
     "propagacao.estacas": {
-     "estado": "provisorio",
-     "data_revisao": "2026-12-18",
+     "estado": "parcial",
+     "data_revisao": "2026-12-29",
      "alcance": {
-      "verificado": [],
+      "verificado": [
+       "tecnica"
+      ],
       "por_rever": [
+       "meses",
+       "dificuldade",
        "texto"
       ]
      },
-     "fontes": [],
-     "nota": "Método com parâmetros herdados sem validação documental individual de época e dificuldade. Não tomar os meses ou grau de facilidade como garantia.",
+     "fontes": [
+      {
+       "titulo": "RHS — Prunus lusitanica",
+       "url": "https://www.rhs.org.uk/plants/14003/prunus-lusitanica/details",
+       "seccao": "Propagation — Propagate by softwood cuttings in early summer",
+       "consultado": "2026-12-29",
+       "sustenta": [
+        "tecnica"
+       ]
+      }
+     ],
+     "nota": "Fonte direta da espécie confirma o tipo de estaca; meses concretos, dificuldade e restantes detalhes do texto carecem de validação local. agosto retirado; espécie indica estacas tenras no início do verão.",
      "adaptacao_local": {
       "estado": "provisoria",
       "nota": "Sardoura: confirmação local pendente; não generalizar os parâmetros herdados."
@@ -24283,16 +24324,30 @@
      }
     },
     "propagacao.estacas": {
-     "estado": "provisorio",
-     "data_revisao": "2026-12-18",
+     "estado": "parcial",
+     "data_revisao": "2026-12-29",
      "alcance": {
-      "verificado": [],
+      "verificado": [
+       "tecnica"
+      ],
       "por_rever": [
+       "meses",
+       "dificuldade",
        "texto"
       ]
      },
-     "fontes": [],
-     "nota": "Método com parâmetros herdados sem validação documental individual de época e dificuldade. Não tomar os meses ou grau de facilidade como garantia.",
+     "fontes": [
+      {
+       "titulo": "RHS — Prunus avium",
+       "url": "https://www.rhs.org.uk/plants/13950/prunus-avium/details",
+       "seccao": "Propagation — softwood cuttings in early summer with bottom heat can be successful",
+       "consultado": "2026-12-29",
+       "sustenta": [
+        "tecnica"
+       ]
+      }
+     ],
+     "nota": "Fonte direta da espécie confirma o tipo de estaca; meses concretos, dificuldade e restantes detalhes do texto carecem de validação local. junho–julho indicativo; dificuldade e final de julho por verificar.",
      "adaptacao_local": {
       "estado": "provisoria",
       "nota": "Sardoura: confirmação local pendente; não generalizar os parâmetros herdados."
@@ -27127,16 +27182,30 @@
      }
     },
     "propagacao.estacas": {
-     "estado": "provisorio",
-     "data_revisao": "2026-12-18",
+     "estado": "parcial",
+     "data_revisao": "2026-12-29",
      "alcance": {
-      "verificado": [],
+      "verificado": [
+       "tecnica"
+      ],
       "por_rever": [
+       "meses",
+       "dificuldade",
        "texto"
       ]
      },
-     "fontes": [],
-     "nota": "Método com parâmetros herdados sem validação documental individual de época e dificuldade. Não tomar os meses ou grau de facilidade como garantia.",
+     "fontes": [
+      {
+       "titulo": "RHS — Ginkgo biloba",
+       "url": "https://www.rhs.org.uk/plants/7990/ginkgo-biloba/details",
+       "seccao": "Propagation — Propagate by seed or semi-hardwood cuttings",
+       "consultado": "2026-12-29",
+       "sustenta": [
+        "tecnica"
+       ]
+      }
+     ],
+     "nota": "Fonte direta da espécie confirma o tipo de estaca; meses concretos, dificuldade e restantes detalhes do texto carecem de validação local. espécie confirma semilenhosas; meses exatos não especificados.",
      "adaptacao_local": {
       "estado": "provisoria",
       "nota": "Sardoura: confirmação local pendente; não generalizar os parâmetros herdados."
@@ -30883,10 +30952,9 @@
      "dificuldade": 2,
      "meses": [
       6,
-      7,
-      8
+      7
      ],
-     "nota": "Corte rebentos parcialmente firmes no início do verão. Em julho e agosto, confirme a maturação do ramo; a pega pode ser menos previsível."
+     "nota": "Use estacas semilenhosas (base firme, ponta flexível) no início do verão; mantenha o substrato húmido."
     },
     "sementeira": {
      "dificuldade": 2,
@@ -31209,16 +31277,30 @@
      "nota": "Estatuto ao nível da espécie na Flora-On; não prova identidade nem proveniência de exemplares cultivados."
     },
     "propagacao.estacas": {
-     "estado": "provisorio",
-     "data_revisao": "2026-12-18",
+     "estado": "parcial",
+     "data_revisao": "2026-12-29",
      "alcance": {
-      "verificado": [],
+      "verificado": [
+       "tecnica"
+      ],
       "por_rever": [
+       "meses",
+       "dificuldade",
        "texto"
       ]
      },
-     "fontes": [],
-     "nota": "Método com parâmetros herdados sem validação documental individual de época e dificuldade. Não tomar os meses ou grau de facilidade como garantia.",
+     "fontes": [
+      {
+       "titulo": "RHS — Frangula alnus",
+       "url": "https://www.rhs.org.uk/plants/158867/frangula-alnus/details",
+       "seccao": "Propagation — Propagate by seed or semi-ripe cuttings in early summer",
+       "consultado": "2026-12-29",
+       "sustenta": [
+        "tecnica"
+       ]
+      }
+     ],
+     "nota": "Fonte direta da espécie confirma o tipo de estaca; meses concretos, dificuldade e restantes detalhes do texto carecem de validação local. agosto retirado: fonte diz início do verão.",
      "adaptacao_local": {
       "estado": "provisoria",
       "nota": "Sardoura: confirmação local pendente; não generalizar os parâmetros herdados."
@@ -41124,13 +41206,11 @@
     "estacas": {
      "dificuldade": 1,
      "meses": [
-      5,
       6,
       7,
-      8,
-      9
+      8
      ],
-     "nota": "Use ramos maduros e duros no repouso ou, no verão, rebentos com base firme e ponta flexível (semilenhosos). Ponha em mistura leve e húmida."
+     "nota": "No verão, use estacas semilenhosas: ramos com base firme e ponta ainda flexível. Coloque em substrato leve e húmido."
     },
     "sementeira": {
      "dificuldade": 2,
@@ -41481,29 +41561,30 @@
      }
     },
     "propagacao.estacas": {
-     "estado": "provisorio",
-     "data_revisao": "2026-12-22",
+     "estado": "parcial",
+     "data_revisao": "2026-12-29",
      "alcance": {
       "verificado": [
        "tecnica"
       ],
       "por_rever": [
        "meses",
-       "dificuldade"
+       "dificuldade",
+       "texto"
       ]
      },
      "fontes": [
       {
        "titulo": "Jasminum officinale — RHS Plant Profile",
        "url": "https://www.rhs.org.uk/plants/9454/jasminum-officinale/details",
-       "seccao": "Propagation",
-       "consultado": "2026-12-22",
+       "seccao": "Propagation — Propagate by layering, hardwood cuttings or semi-hardwood cuttings",
+       "consultado": "2026-12-29",
        "sustenta": [
         "tecnica"
        ]
       }
      ],
-     "nota": "Método com parâmetros herdados sem validação documental individual de época e dificuldade. Não tomar os meses ou grau de facilidade como garantia.",
+     "nota": "Fonte direta da espécie confirma o tipo de estaca; meses concretos, dificuldade e restantes detalhes do texto carecem de validação local. maio/setembro retirados; ramo lenhoso de repouso removido da tarefa de verão.",
      "adaptacao_local": {
       "estado": "provisoria",
       "nota": "Sardoura: confirmação local pendente; não generalizar os parâmetros herdados."
@@ -43415,12 +43496,11 @@
     "estacas": {
      "dificuldade": 1,
      "meses": [
-      7,
       8,
       9,
       10
      ],
-     "nota": "Faça estacas semilenhosas (base firme) no fim do verão/outono; no fim do outono e inverno, use ramos maduros e duros. Julho pode ser cedo."
+     "nota": "No fim do verão e outono, use ramos semilenhosos: base firme e ponta flexível. Mantenha o substrato húmido."
     },
     "sementeira": {
      "dificuldade": 2,
@@ -43774,16 +43854,30 @@
      }
     },
     "propagacao.estacas": {
-     "estado": "provisorio",
-     "data_revisao": "2026-12-18",
+     "estado": "parcial",
+     "data_revisao": "2026-12-29",
      "alcance": {
-      "verificado": [],
+      "verificado": [
+       "tecnica"
+      ],
       "por_rever": [
+       "meses",
+       "dificuldade",
        "texto"
       ]
      },
-     "fontes": [],
-     "nota": "Método com parâmetros herdados sem validação documental individual de época e dificuldade. Não tomar os meses ou grau de facilidade como garantia.",
+     "fontes": [
+      {
+       "titulo": "RHS — Prunus laurocerasus",
+       "url": "https://www.rhs.org.uk/plants/13977/prunus-laurocerasus/details",
+       "seccao": "Propagation — semi-ripe cuttings from late summer to autumn or hardwood cuttings from late autumn to late winter",
+       "consultado": "2026-12-29",
+       "sustenta": [
+        "tecnica"
+       ]
+      }
+     ],
+     "nota": "Fonte direta da espécie confirma o tipo de estaca; meses concretos, dificuldade e restantes detalhes do texto carecem de validação local. julho retirado; trecho sobre inverno eliminado porque fora da janela.",
      "adaptacao_local": {
       "estado": "provisoria",
       "nota": "Sardoura: confirmação local pendente; não generalizar os parâmetros herdados."
@@ -45117,16 +45211,30 @@
      }
     },
     "propagacao.estacas": {
-     "estado": "provisorio",
-     "data_revisao": "2026-12-18",
+     "estado": "parcial",
+     "data_revisao": "2026-12-29",
      "alcance": {
-      "verificado": [],
+      "verificado": [
+       "tecnica"
+      ],
       "por_rever": [
+       "meses",
+       "dificuldade",
        "texto"
       ]
      },
-     "fontes": [],
-     "nota": "Método com parâmetros herdados sem validação documental individual de época e dificuldade. Não tomar os meses ou grau de facilidade como garantia.",
+     "fontes": [
+      {
+       "titulo": "RHS — Pittosporum tobira",
+       "url": "https://www.rhs.org.uk/plants/13205/pittosporum-tobira/details",
+       "seccao": "Propagation — Propagate by seed or semi-hardwood cuttings",
+       "consultado": "2026-12-29",
+       "sustenta": [
+        "tecnica"
+       ]
+      }
+     ],
+     "nota": "Fonte direta da espécie confirma o tipo de estaca; meses concretos, dificuldade e restantes detalhes do texto carecem de validação local. tipo confirmado, meses ainda não validados na fonte.",
      "adaptacao_local": {
       "estado": "provisoria",
       "nota": "Sardoura: confirmação local pendente; não generalizar os parâmetros herdados."
@@ -54328,7 +54436,7 @@
    ],
    "divisao": [
     {
-     "metodo": "Com a planta em repouso, levante uma coroa adulta; divida-a em partes com raízes e gomos vivos. Replante logo, sem colher rebentos no ano de instalação. Não divida a mesma coroa mais de uma vez em três anos",
+     "metodo": "Com a planta em repouso, levante uma coroa adulta; divida-a em partes com raízes e gomos vivos. Replante logo, sem colher rebentos no ano de instalação",
      "meses": [
       2,
       3
@@ -60506,16 +60614,30 @@
      }
     },
     "propagacao.estacas": {
-     "estado": "provisorio",
-     "data_revisao": "2026-12-18",
+     "estado": "parcial",
+     "data_revisao": "2026-12-29",
      "alcance": {
-      "verificado": [],
+      "verificado": [
+       "tecnica"
+      ],
       "por_rever": [
+       "meses",
+       "dificuldade",
        "texto"
       ]
      },
-     "fontes": [],
-     "nota": "Método com parâmetros herdados sem validação documental individual de época e dificuldade. Não tomar os meses ou grau de facilidade como garantia.",
+     "fontes": [
+      {
+       "titulo": "RHS — Jacaranda mimosifolia",
+       "url": "https://www.rhs.org.uk/plants/9429/jacaranda-mimosifolia/details",
+       "seccao": "Propagation — Propagate from seed or by semi-ripe cuttings",
+       "consultado": "2026-12-29",
+       "sustenta": [
+        "tecnica"
+       ]
+      }
+     ],
+     "nota": "Fonte direta da espécie confirma o tipo de estaca; meses concretos, dificuldade e restantes detalhes do texto carecem de validação local. semilenhosas confirmadas, meses exatos por verificar.",
      "adaptacao_local": {
       "estado": "provisoria",
       "nota": "Sardoura: confirmação local pendente; não generalizar os parâmetros herdados."
@@ -60921,16 +61043,30 @@
      }
     },
     "propagacao.estacas": {
-     "estado": "provisorio",
-     "data_revisao": "2026-12-18",
+     "estado": "parcial",
+     "data_revisao": "2026-12-29",
      "alcance": {
-      "verificado": [],
+      "verificado": [
+       "tecnica"
+      ],
       "por_rever": [
+       "meses",
+       "dificuldade",
        "texto"
       ]
      },
-     "fontes": [],
-     "nota": "Método com parâmetros herdados sem validação documental individual de época e dificuldade. Não tomar os meses ou grau de facilidade como garantia.",
+     "fontes": [
+      {
+       "titulo": "RHS — Melia azedarach",
+       "url": "https://www.rhs.org.uk/plants/57957/melia-azedarach/details",
+       "seccao": "Propagation — root softwood cuttings with bottom heat in summer",
+       "consultado": "2026-12-29",
+       "sustenta": [
+        "tecnica"
+       ]
+      }
+     ],
+     "nota": "Fonte direta da espécie confirma o tipo de estaca; meses concretos, dificuldade e restantes detalhes do texto carecem de validação local. verão confirmado; meses exatos e dificuldade por verificar.",
      "adaptacao_local": {
       "estado": "provisoria",
       "nota": "Sardoura: confirmação local pendente; não generalizar os parâmetros herdados."
@@ -61789,16 +61925,30 @@
      }
     },
     "propagacao.estacas": {
-     "estado": "provisorio",
-     "data_revisao": "2026-12-18",
+     "estado": "parcial",
+     "data_revisao": "2026-12-29",
      "alcance": {
-      "verificado": [],
+      "verificado": [
+       "tecnica"
+      ],
       "por_rever": [
+       "meses",
+       "dificuldade",
        "texto"
       ]
      },
-     "fontes": [],
-     "nota": "Método com parâmetros herdados sem validação documental individual de época e dificuldade. Não tomar os meses ou grau de facilidade como garantia.",
+     "fontes": [
+      {
+       "titulo": "RHS — Cupressus macrocarpa",
+       "url": "https://www.rhs.org.uk/plants/5074/cupressus-macrocarpa/details",
+       "seccao": "Propagation — Propagate by seed or semi-hardwood cuttings",
+       "consultado": "2026-12-29",
+       "sustenta": [
+        "tecnica"
+       ]
+      }
+     ],
+     "nota": "Fonte direta da espécie confirma o tipo de estaca; meses concretos, dificuldade e restantes detalhes do texto carecem de validação local. RHS confirma semilenhosas; lenhosas e meses exatos não validados.",
      "adaptacao_local": {
       "estado": "provisoria",
       "nota": "Sardoura: confirmação local pendente; não generalizar os parâmetros herdados."
@@ -65801,16 +65951,30 @@
      }
     },
     "propagacao.estacas": {
-     "estado": "provisorio",
-     "data_revisao": "2026-12-18",
+     "estado": "parcial",
+     "data_revisao": "2026-12-29",
      "alcance": {
-      "verificado": [],
+      "verificado": [
+       "tecnica"
+      ],
       "por_rever": [
+       "meses",
+       "dificuldade",
        "texto"
       ]
      },
-     "fontes": [],
-     "nota": "Método com parâmetros herdados sem validação documental individual de época e dificuldade. Não tomar os meses ou grau de facilidade como garantia.",
+     "fontes": [
+      {
+       "titulo": "RHS — Taxus baccata",
+       "url": "https://www.rhs.org.uk/plants/18001/taxus-baccata/details",
+       "seccao": "Propagation — Propagate by seed or semi-hardwood cuttings",
+       "consultado": "2026-12-29",
+       "sustenta": [
+        "tecnica"
+       ]
+      }
+     ],
+     "nota": "Fonte direta da espécie confirma o tipo de estaca; meses concretos, dificuldade e restantes detalhes do texto carecem de validação local. lenhosas não confirmadas pela fonte; apenas semilenhosas consideradas verificadas.",
      "adaptacao_local": {
       "estado": "provisoria",
       "nota": "Sardoura: confirmação local pendente; não generalizar os parâmetros herdados."
@@ -68124,23 +68288,34 @@
      }
     },
     "propagacao.estacas": {
-     "estado": "provisorio",
-     "data_revisao": "2026-11-26",
+     "estado": "parcial",
+     "data_revisao": "2026-12-29",
      "alcance": {
-      "verificado": [],
+      "verificado": [
+       "tecnica"
+      ],
       "por_rever": [
        "meses",
-       "tecnica",
        "dificuldade",
        "texto"
       ]
      },
-     "fontes": [],
+     "fontes": [
+      {
+       "titulo": "RHS — Citrus australasica",
+       "url": "https://www.rhs.org.uk/plants/243579/citrus-australasica-f/details",
+       "seccao": "Propagation — Propagate by semi-ripe cuttings in summer",
+       "consultado": "2026-12-29",
+       "sustenta": [
+        "tecnica"
+       ]
+      }
+     ],
      "adaptacao_local": {
       "estado": "provisoria",
       "nota": "Referência técnica geral; não confirma os meses nem o comportamento desta planta em Sardoura."
      },
-     "nota": "Mantém junho–agosto e dificuldade 3; não foi confirmado aqui o protocolo de estacas nem a sua taxa de sucesso. Sai apenas a recomendação em igualdade com enxertia."
+     "nota": "Fonte direta da espécie confirma o tipo de estaca; meses concretos, dificuldade e restantes detalhes do texto carecem de validação local. verão e tipo confirmados; hormona e dificuldade permanecem por verificar."
     },
     "adubacao": {
      "estado": "parcial",
