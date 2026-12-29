@@ -8707,13 +8707,15 @@
      }
     },
     "solo": {
-     "estado": "provisorio",
-     "data_revisao": "2026-12-17",
+     "estado": "parcial",
+     "data_revisao": "2026-12-29",
      "alcance": {
       "verificado": [
        "texto"
       ],
-      "por_rever": []
+      "por_rever": [
+       "identificacao"
+      ]
      },
      "fontes": [
       {
@@ -8726,7 +8728,7 @@
        ]
       }
      ],
-     "nota": "Drenagem documentada. Falta confirmar todas as preferências de solo para a proveniência local."
+     "nota": "Texto conferido em fonte direta da espécie. Identificação e adaptação ao local continuam por confirmar."
     },
     "exposicao": {
      "estado": "confirmado",
@@ -23242,13 +23244,15 @@
      }
     },
     "solo": {
-     "estado": "provisorio",
-     "data_revisao": "2026-12-17",
+     "estado": "parcial",
+     "data_revisao": "2026-12-29",
      "alcance": {
       "verificado": [
        "texto"
       ],
-      "por_rever": []
+      "por_rever": [
+       "identificacao"
+      ]
      },
      "fontes": [
       {
@@ -23259,9 +23263,18 @@
        "sustenta": [
         "texto"
        ]
+      },
+      {
+       "titulo": "Fonte direta — Carvalho-dos-pântanos",
+       "url": "https://plants.ces.ncsu.edu/plants/quercus-palustris/common-name/pin-oak/",
+       "seccao": "Condições de cultivo / solo",
+       "consultado": "2026-12-29",
+       "sustenta": [
+        "texto"
+       ]
       }
      ],
-     "nota": "Drenagem documentada. Falta confirmar todas as preferências de solo para a proveniência local."
+     "nota": "A NC State acrescenta suporte específico para clorose em solo alcalino. Identificação e adaptação ao local continuam por confirmar."
     },
     "exposicao": {
      "estado": "confirmado",
@@ -23677,13 +23690,15 @@
      }
     },
     "solo": {
-     "estado": "provisorio",
-     "data_revisao": "2026-12-17",
+     "estado": "parcial",
+     "data_revisao": "2026-12-29",
      "alcance": {
       "verificado": [
        "texto"
       ],
-      "por_rever": []
+      "por_rever": [
+       "identificacao"
+      ]
      },
      "fontes": [
       {
@@ -23694,9 +23709,18 @@
        "sustenta": [
         "texto"
        ]
+      },
+      {
+       "titulo": "Fonte direta — Carvalho-negral",
+       "url": "https://flora-on.pt/?q=Quercus+pyrenaica",
+       "seccao": "Condições de cultivo / solo",
+       "consultado": "2026-12-29",
+       "sustenta": [
+        "texto"
+       ]
       }
      ],
-     "nota": "Drenagem documentada. Falta confirmar todas as preferências de solo para a proveniência local."
+     "nota": "Flora-On sustenta acidez; RHS sustenta drenagem. Identificação e adaptação ao local continuam por confirmar."
     },
     "exposicao": {
      "estado": "confirmado",
@@ -25212,13 +25236,15 @@
      }
     },
     "solo": {
-     "estado": "provisorio",
-     "data_revisao": "2026-12-17",
+     "estado": "parcial",
+     "data_revisao": "2026-12-29",
      "alcance": {
       "verificado": [
        "texto"
       ],
-      "por_rever": []
+      "por_rever": [
+       "identificacao"
+      ]
      },
      "fontes": [
       {
@@ -25249,16 +25275,18 @@
        ]
       }
      ],
-     "nota": "Referência geral para o grupo. Confirme a espécie ou cultivar antes de aplicar."
+     "nota": "Texto conferido em fonte direta da espécie. Identificação e adaptação ao local continuam por confirmar."
     },
     "exposicao": {
-     "estado": "provisorio",
-     "data_revisao": "2026-12-17",
+     "estado": "parcial",
+     "data_revisao": "2026-12-29",
      "alcance": {
       "verificado": [
        "texto"
       ],
-      "por_rever": []
+      "por_rever": [
+       "identificacao"
+      ]
      },
      "fontes": [
       {
@@ -25289,7 +25317,7 @@
        ]
       }
      ],
-     "nota": "Referência geral para o grupo. Confirme a espécie ou cultivar antes de aplicar."
+     "nota": "Texto conferido em fonte direta da espécie. Identificação e adaptação ao local continuam por confirmar."
     },
     "adubacao": {
      "estado": "parcial",
@@ -31615,13 +31643,15 @@
      }
     },
     "solo": {
-     "estado": "provisorio",
-     "data_revisao": "2026-12-17",
+     "estado": "parcial",
+     "data_revisao": "2026-12-29",
      "alcance": {
       "verificado": [
        "texto"
       ],
-      "por_rever": []
+      "por_rever": [
+       "identificacao"
+      ]
      },
      "fontes": [
       {
@@ -31632,9 +31662,18 @@
        "sustenta": [
         "texto"
        ]
+      },
+      {
+       "titulo": "Fonte direta — Sobreiro",
+       "url": "https://www.plantarportugal.org/index.php/especies-autoctones/363-sobreiro-quercus-suber.html",
+       "seccao": "Condições de cultivo / solo",
+       "consultado": "2026-12-29",
+       "sustenta": [
+        "texto"
+       ]
       }
      ],
-     "nota": "Drenagem documentada. Falta confirmar todas as preferências de solo para a proveniência local."
+     "nota": "A RHS confirma drenagem e a fonte portuguesa complementa a reação do solo. Identificação e adaptação ao local continuam por confirmar."
     },
     "exposicao": {
      "estado": "confirmado",
@@ -44506,7 +44545,7 @@
    "adubacao": "Espalhe uma camada de folhas, casca ou composto sobre a terra, longe do tronco. Só adube mais se crescer pouco ou uma análise mostrar falta de nutrientes.",
    "rega": "Enquanto a planta cria raízes, regue em tempo seco, humedecendo a zona das raízes. Depois, ajuste à chuva e à humidade do solo.",
    "floracao": "Há espécies de floração primaveril e outras de floração outonal; identifique a planta.",
-   "solo": "Solo fértil e bem drenado, com matéria orgânica.",
+   "solo": "Solo bem drenado.",
    "resistencia_geada": "A tolerância varia entre espécies e variedades. Confirme a resistência ao frio da planta identificada.",
    "exposicao": "Sol ou meia-sombra.",
    "autoctone": null,
@@ -44646,13 +44685,15 @@
      }
     },
     "solo": {
-     "estado": "provisorio",
-     "data_revisao": "2026-12-17",
+     "estado": "parcial",
+     "data_revisao": "2026-12-29",
      "alcance": {
       "verificado": [
        "texto"
       ],
-      "por_rever": []
+      "por_rever": [
+       "identificacao"
+      ]
      },
      "fontes": [
       {
@@ -44674,16 +44715,18 @@
        ]
       }
      ],
-     "nota": "Referência geral para o grupo. Confirme a espécie ou cultivar antes de aplicar."
+     "nota": "Retira a exigência de fertilidade e matéria orgânica sem suporte nas duas espécies. Identificação e adaptação ao local continuam por confirmar."
     },
     "exposicao": {
-     "estado": "provisorio",
-     "data_revisao": "2026-12-17",
+     "estado": "parcial",
+     "data_revisao": "2026-12-29",
      "alcance": {
       "verificado": [
        "texto"
       ],
-      "por_rever": []
+      "por_rever": [
+       "identificacao"
+      ]
      },
      "fontes": [
       {
@@ -44705,7 +44748,7 @@
        ]
       }
      ],
-     "nota": "Referência geral para o grupo. Confirme a espécie ou cultivar antes de aplicar."
+     "nota": "Texto conferido em fonte direta da espécie. Identificação e adaptação ao local continuam por confirmar."
     },
     "adubacao": {
      "estado": "parcial",
@@ -47031,13 +47074,15 @@
      "nota": "Referência geral para o grupo. Confirme a espécie ou cultivar antes de aplicar."
     },
     "solo": {
-     "estado": "provisorio",
-     "data_revisao": "2026-12-17",
+     "estado": "parcial",
+     "data_revisao": "2026-12-29",
      "alcance": {
       "verificado": [
        "texto"
       ],
-      "por_rever": []
+      "por_rever": [
+       "identificacao"
+      ]
      },
      "fontes": [
       {
@@ -47057,18 +47102,29 @@
        "sustenta": [
         "texto"
        ]
+      },
+      {
+       "titulo": "Fonte direta — Tamargueira",
+       "url": "https://plants.ces.ncsu.edu/plants/tamarix-ramosissima/",
+       "seccao": "Condições de cultivo / solo",
+       "consultado": "2026-12-29",
+       "sustenta": [
+        "texto"
+       ]
       }
      ],
-     "nota": "Referência geral para o grupo. Confirme a espécie ou cultivar antes de aplicar."
+     "nota": "Salinidade confirmada em Tamarix ramosissima; a tolerância varia entre espécies. Identificação e adaptação ao local continuam por confirmar."
     },
     "exposicao": {
-     "estado": "provisorio",
-     "data_revisao": "2026-12-17",
+     "estado": "parcial",
+     "data_revisao": "2026-12-29",
      "alcance": {
       "verificado": [
        "texto"
       ],
-      "por_rever": []
+      "por_rever": [
+       "identificacao"
+      ]
      },
      "fontes": [
       {
@@ -47090,7 +47146,7 @@
        ]
       }
      ],
-     "nota": "Referência geral para o grupo. Confirme a espécie ou cultivar antes de aplicar."
+     "nota": "Texto conferido em fonte direta da espécie. Identificação e adaptação ao local continuam por confirmar."
     },
     "adubacao": {
      "estado": "parcial",
@@ -52565,13 +52621,15 @@
      }
     },
     "solo": {
-     "estado": "provisorio",
-     "data_revisao": "2026-12-17",
+     "estado": "parcial",
+     "data_revisao": "2026-12-29",
      "alcance": {
       "verificado": [
        "texto"
       ],
-      "por_rever": []
+      "por_rever": [
+       "identificacao"
+      ]
      },
      "fontes": [
       {
@@ -52584,16 +52642,18 @@
        ]
       }
      ],
-     "nota": "Referência geral para o grupo. Confirme a espécie ou cultivar antes de aplicar."
+     "nota": "Condições de cultivo do grupo kale; cultivar local não analisada. Identificação e adaptação ao local continuam por confirmar."
     },
     "exposicao": {
-     "estado": "provisorio",
-     "data_revisao": "2026-12-17",
+     "estado": "parcial",
+     "data_revisao": "2026-12-29",
      "alcance": {
       "verificado": [
        "texto"
       ],
-      "por_rever": []
+      "por_rever": [
+       "identificacao"
+      ]
      },
      "fontes": [
       {
@@ -52606,7 +52666,7 @@
        ]
       }
      ],
-     "nota": "Referência geral para o grupo. Confirme a espécie ou cultivar antes de aplicar."
+     "nota": "Texto conferido em fonte direta da espécie. Identificação e adaptação ao local continuam por confirmar."
     },
     "colheita": {
      "estado": "parcial",
@@ -53342,13 +53402,15 @@
      }
     },
     "solo": {
-     "estado": "provisorio",
-     "data_revisao": "2026-12-17",
+     "estado": "parcial",
+     "data_revisao": "2026-12-29",
      "alcance": {
       "verificado": [
        "texto"
       ],
-      "por_rever": []
+      "por_rever": [
+       "identificacao"
+      ]
      },
      "fontes": [
       {
@@ -53361,16 +53423,18 @@
        ]
       }
      ],
-     "nota": "Referência geral para o grupo. Confirme a espécie ou cultivar antes de aplicar."
+     "nota": "Condições de cultivo do grupo couves; variedade local por rever. Identificação e adaptação ao local continuam por confirmar."
     },
     "exposicao": {
-     "estado": "provisorio",
-     "data_revisao": "2026-12-17",
+     "estado": "parcial",
+     "data_revisao": "2026-12-29",
      "alcance": {
       "verificado": [
        "texto"
       ],
-      "por_rever": []
+      "por_rever": [
+       "identificacao"
+      ]
      },
      "fontes": [
       {
@@ -53381,9 +53445,18 @@
        "sustenta": [
         "texto"
        ]
+      },
+      {
+       "titulo": "Fonte direta — Couve tronchuda",
+       "url": "https://www.rhs.org.uk/plants/119154/brassica-oleracea-capitata-group-rookie/details",
+       "seccao": "Condições de cultivo / exposicao",
+       "consultado": "2026-12-29",
+       "sustenta": [
+        "texto"
+       ]
       }
      ],
-     "nota": "Referência geral para o grupo. Confirme a espécie ou cultivar antes de aplicar."
+     "nota": "Texto conferido em fonte direta da espécie. Identificação e adaptação ao local continuam por confirmar."
     },
     "colheita": {
      "estado": "parcial",
@@ -58162,13 +58235,15 @@
      }
     },
     "solo": {
-     "estado": "provisorio",
-     "data_revisao": "2026-12-17",
+     "estado": "parcial",
+     "data_revisao": "2026-12-29",
      "alcance": {
       "verificado": [
        "texto"
       ],
-      "por_rever": []
+      "por_rever": [
+       "identificacao"
+      ]
      },
      "fontes": [
       {
@@ -58179,18 +58254,29 @@
        "sustenta": [
         "texto"
        ]
+      },
+      {
+       "titulo": "Fonte direta — Pimento Padrón",
+       "url": "https://www.rhs.org.uk/plants/71018/capsicum-annuum/details",
+       "seccao": "Condições de cultivo / solo",
+       "consultado": "2026-12-29",
+       "sustenta": [
+        "texto"
+       ]
       }
      ],
-     "nota": "Referência geral para o grupo. Confirme a espécie ou cultivar antes de aplicar."
+     "nota": "Espécie Capsicum annuum, sem ensaio específico da cultivar Padrón. Identificação e adaptação ao local continuam por confirmar."
     },
     "exposicao": {
-     "estado": "provisorio",
-     "data_revisao": "2026-12-17",
+     "estado": "parcial",
+     "data_revisao": "2026-12-29",
      "alcance": {
       "verificado": [
        "texto"
       ],
-      "por_rever": []
+      "por_rever": [
+       "identificacao"
+      ]
      },
      "fontes": [
       {
@@ -58201,9 +58287,18 @@
        "sustenta": [
         "texto"
        ]
+      },
+      {
+       "titulo": "Fonte direta — Pimento Padrón",
+       "url": "https://www.rhs.org.uk/plants/71018/capsicum-annuum/details",
+       "seccao": "Condições de cultivo / exposicao",
+       "consultado": "2026-12-29",
+       "sustenta": [
+        "texto"
+       ]
       }
      ],
-     "nota": "Referência geral para o grupo. Confirme a espécie ou cultivar antes de aplicar."
+     "nota": "Texto conferido em fonte direta da espécie. Identificação e adaptação ao local continuam por confirmar."
     },
     "adubacao": {
      "estado": "parcial",
@@ -60152,13 +60247,15 @@
      }
     },
     "solo": {
-     "estado": "provisorio",
-     "data_revisao": "2026-12-17",
+     "estado": "parcial",
+     "data_revisao": "2026-12-29",
      "alcance": {
       "verificado": [
        "texto"
       ],
-      "por_rever": []
+      "por_rever": [
+       "identificacao"
+      ]
      },
      "fontes": [
       {
@@ -60171,7 +60268,7 @@
        ]
       }
      ],
-     "nota": "Referência geral para o grupo. Confirme a espécie ou cultivar antes de aplicar."
+     "nota": "Aplica-se a muitas espécies, não a todas. Identificação e adaptação ao local continuam por confirmar."
     },
     "poda": {
      "estado": "provisorio",
@@ -63176,13 +63273,15 @@
      }
     },
     "solo": {
-     "estado": "provisorio",
-     "data_revisao": "2026-12-17",
+     "estado": "parcial",
+     "data_revisao": "2026-12-29",
      "alcance": {
       "verificado": [
        "texto"
       ],
-      "por_rever": []
+      "por_rever": [
+       "identificacao"
+      ]
      },
      "fontes": [
       {
@@ -63193,9 +63292,18 @@
        "sustenta": [
         "texto"
        ]
+      },
+      {
+       "titulo": "Fonte direta — Choupo-branco",
+       "url": "https://www.euforgen.org/species/populus-alba",
+       "seccao": "Condições de cultivo / solo",
+       "consultado": "2026-12-29",
+       "sustenta": [
+        "texto"
+       ]
       }
      ],
-     "nota": "Drenagem documentada. Falta confirmar todas as preferências de solo para a proveniência local."
+     "nota": "Tolerância à salinidade na EUFORGEN; humidade na RHS. Identificação e adaptação ao local continuam por confirmar."
     },
     "exposicao": {
      "estado": "confirmado",
@@ -64058,13 +64166,15 @@
      "nota": "Referência geral para o grupo. Confirme a espécie ou cultivar antes de aplicar."
     },
     "exposicao": {
-     "estado": "provisorio",
-     "data_revisao": "2026-12-17",
+     "estado": "parcial",
+     "data_revisao": "2026-12-29",
      "alcance": {
       "verificado": [
        "texto"
       ],
-      "por_rever": []
+      "por_rever": [
+       "identificacao"
+      ]
      },
      "fontes": [
       {
@@ -64077,7 +64187,7 @@
        ]
       }
      ],
-     "nota": "Referência geral para o grupo. Confirme a espécie ou cultivar antes de aplicar."
+     "nota": "A fonte específica confirma proteção parcial das plântulas no verão quente, sem fixar um mês local. Identificação e adaptação ao local continuam por confirmar."
     },
     "adubacao": {
      "estado": "parcial",
@@ -64476,13 +64586,15 @@
      }
     },
     "solo": {
-     "estado": "provisorio",
-     "data_revisao": "2026-12-17",
+     "estado": "parcial",
+     "data_revisao": "2026-12-29",
      "alcance": {
       "verificado": [
        "texto"
       ],
-      "por_rever": []
+      "por_rever": [
+       "identificacao"
+      ]
      },
      "fontes": [
       {
@@ -64493,18 +64605,29 @@
        "sustenta": [
         "texto"
        ]
+      },
+      {
+       "titulo": "Fonte direta — Azinheira",
+       "url": "https://www.treesandshrubsonline.org/articles/quercus/quercus-rotundifolia/",
+       "seccao": "Condições de cultivo / solo",
+       "consultado": "2026-12-29",
+       "sustenta": [
+        "texto"
+       ]
       }
      ],
-     "nota": "Referência geral para o grupo. Confirme a espécie ou cultivar antes de aplicar."
+     "nota": "Substitui o blogue escolar por referência dendrológica direta. Identificação e adaptação ao local continuam por confirmar."
     },
     "exposicao": {
-     "estado": "provisorio",
-     "data_revisao": "2026-12-17",
+     "estado": "parcial",
+     "data_revisao": "2026-12-29",
      "alcance": {
       "verificado": [
        "texto"
       ],
-      "por_rever": []
+      "por_rever": [
+       "identificacao"
+      ]
      },
      "fontes": [
       {
@@ -64515,9 +64638,18 @@
        "sustenta": [
         "texto"
        ]
+      },
+      {
+       "titulo": "Fonte direta — Azinheira",
+       "url": "https://www.ebben.nl/en/treeebb/qurotund-quercus-rotundifolia/",
+       "seccao": "Condições de cultivo / exposicao",
+       "consultado": "2026-12-29",
+       "sustenta": [
+        "texto"
+       ]
       }
      ],
-     "nota": "Referência geral para o grupo. Confirme a espécie ou cultivar antes de aplicar."
+     "nota": "Preferência por boa insolação corroborada pela ecologia da espécie. Identificação e adaptação ao local continuam por confirmar."
     },
     "adubacao": {
      "estado": "parcial",
@@ -67102,7 +67234,7 @@
    "adubacao": "Dispensa adubo.",
    "rega": "Regue só enquanto a planta cria raízes, se o tempo estiver seco.",
    "floracao": "Pinhas masculinas na primavera; não tem flores verdadeiras.",
-   "solo": "Solo arenoso ou pobre, ácido e bem drenado.",
+   "solo": "Solo solto, arenoso e bem drenado, de preferência silicioso. Tolera solos pobres; evite os muito calcários.",
    "resistencia_geada": "Rústico.",
    "exposicao": "Sol pleno.",
    "revisoes_anteriores": [
@@ -67288,13 +67420,15 @@
      }
     },
     "solo": {
-     "estado": "provisorio",
-     "data_revisao": "2026-12-17",
+     "estado": "parcial",
+     "data_revisao": "2026-12-29",
      "alcance": {
       "verificado": [
        "texto"
       ],
-      "por_rever": []
+      "por_rever": [
+       "identificacao"
+      ]
      },
      "fontes": [
       {
@@ -67305,9 +67439,18 @@
        "sustenta": [
         "texto"
        ]
+      },
+      {
+       "titulo": "Fonte direta — Pinheiro-bravo",
+       "url": "https://www.agroportal.pt/pinheiro-bravo-a-conifera-mais-abundante-em-portugal/",
+       "seccao": "Condições de cultivo / solo",
+       "consultado": "2026-12-29",
+       "sustenta": [
+        "texto"
+       ]
       }
      ],
-     "nota": "Drenagem documentada. Falta confirmar todas as preferências de solo para a proveniência local."
+     "nota": "Fonte portuguesa: prefere solos siliciosos e não tolera níveis muito elevados de calcário; a EUFORGEN refere adaptação de algumas origens a solos calcários. Identificação e adaptação ao local continuam por confirmar."
     },
     "exposicao": {
      "estado": "confirmado",
@@ -70348,13 +70491,15 @@
      "nota": "Referência geral para o grupo. Confirme a espécie ou cultivar antes de aplicar."
     },
     "exposicao": {
-     "estado": "provisorio",
-     "data_revisao": "2026-12-17",
+     "estado": "parcial",
+     "data_revisao": "2026-12-29",
      "alcance": {
       "verificado": [
        "texto"
       ],
-      "por_rever": []
+      "por_rever": [
+       "identificacao"
+      ]
      },
      "fontes": [
       {
@@ -70365,9 +70510,18 @@
        "sustenta": [
         "texto"
        ]
+      },
+      {
+       "titulo": "Fonte direta — Leucadendro 'Wilson's Wonder'",
+       "url": "https://kings.co.nz/growing-guides/leucadendron",
+       "seccao": "Condições de cultivo / exposicao",
+       "consultado": "2026-12-29",
+       "sustenta": [
+        "texto"
+       ]
       }
      ],
-     "nota": "Referência geral para o grupo. Confirme a espécie ou cultivar antes de aplicar."
+     "nota": "Sol pleno confirmado na cultivar; local arejado confirmado no guia do género. Identificação e adaptação ao local continuam por confirmar."
     },
     "autoctone": {
      "estado": "provisorio",

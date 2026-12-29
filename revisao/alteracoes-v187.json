@@ -1,0 +1,272 @@
+{
+ "versao": "v187",
+ "base_commit": "8b0ec8e",
+ "cache": "agenda-v187",
+ "base_sha256": "54e5c0669453a33673bdc5cf54b2c960c8f0684e9342d9f9d46f383cade187dc",
+ "output_sha256": "5b6611a4ae20320303726570d13f23839793f83b09fffd77c8021f5e4ebe45cd",
+ "tratamentos_sha256": "1020a02c6a8b4c5b800a15d39ce695b7733c9f65324dee115f5a7c9cf8a83eb6",
+ "calendario_sha256": "d63886805448c0d804a872d436e5a532c505620a21338e5466c5adf78f77518e",
+ "alteracoes": [
+  {
+   "campo": "solo",
+   "nome": "Medronheiro",
+   "antes": "Solo fértil, rico em matéria orgânica e bem drenado.",
+   "depois": "Solo fértil, rico em matéria orgânica e bem drenado.",
+   "frase_fonte": "Grow in fertile, humus-rich, well drained soil",
+   "url_fonte": "https://www.rhs.org.uk/plants/1473/arbutus-unedo/details",
+   "justificacao": "",
+   "identificacao_grupo": false,
+   "confirmado_so_texto": true
+  },
+  {
+   "campo": "solo",
+   "nome": "Carvalho-dos-pântanos",
+   "antes": "Solo ácido a neutro, fresco mas drenado. Evite terreno calcário, que favorece a clorose.",
+   "depois": "Solo ácido a neutro, fresco mas drenado. Evite terreno calcário, que favorece a clorose.",
+   "frase_fonte": "It is susceptible to iron chlorosis due to alkaline soils",
+   "url_fonte": "https://plants.ces.ncsu.edu/plants/quercus-palustris/common-name/pin-oak/",
+   "justificacao": "A NC State acrescenta suporte específico para clorose em solo alcalino",
+   "identificacao_grupo": false,
+   "confirmado_so_texto": true
+  },
+  {
+   "campo": "solo",
+   "nome": "Carvalho-negral",
+   "antes": "Prefere solos ácidos e drenados.",
+   "depois": "Prefere solos ácidos e drenados.",
+   "frase_fonte": "Em substratos ácidos, preferentemente granitos",
+   "url_fonte": "https://flora-on.pt/?q=Quercus+pyrenaica",
+   "justificacao": "Flora-On sustenta acidez; RHS sustenta drenagem",
+   "identificacao_grupo": false,
+   "confirmado_so_texto": true
+  },
+  {
+   "campo": "solo",
+   "nome": "Choupo",
+   "antes": "Em geral solo profundo e fresco; a tolerância a encharcamento varia por espécie.",
+   "depois": "Em geral solo profundo e fresco; a tolerância a encharcamento varia por espécie.",
+   "frase_fonte": "Grow in moist but well-drained, humus-rich, fertile soils",
+   "url_fonte": "https://www.rhs.org.uk/plants/13520/populus-tremula/details",
+   "justificacao": "",
+   "identificacao_grupo": true,
+   "confirmado_so_texto": true
+  },
+  {
+   "campo": "solo",
+   "nome": "Sobreiro",
+   "antes": "Solo drenado, em geral ácido ou pouco calcário. Evite saturação prolongada.",
+   "depois": "Solo drenado, em geral ácido ou pouco calcário. Evite saturação prolongada.",
+   "frase_fonte": "desenvolve-se bem em todos os solos de textura leve a média e pH ácido ou neutro, mas evita os calcáreos",
+   "url_fonte": "https://www.plantarportugal.org/index.php/especies-autoctones/363-sobreiro-quercus-suber.html",
+   "justificacao": "A RHS confirma drenagem e a fonte portuguesa complementa a reação do solo",
+   "identificacao_grupo": false,
+   "confirmado_so_texto": true
+  },
+  {
+   "campo": "solo",
+   "nome": "Osmanto",
+   "antes": "Solo fértil e bem drenado, com matéria orgânica.",
+   "depois": "Solo bem drenado.",
+   "frase_fonte": "Grow in any well-drained or moist but well-drained soil",
+   "url_fonte": "https://www.rhs.org.uk/plants/11988/osmanthus-heterophyllus/details",
+   "justificacao": "Retira a exigência de fertilidade e matéria orgânica sem suporte nas duas espécies",
+   "identificacao_grupo": true,
+   "confirmado_so_texto": true
+  },
+  {
+   "campo": "solo",
+   "nome": "Tamargueira",
+   "antes": "Solo drenado. Várias espécies toleram salinidade e solos pobres.",
+   "depois": "Solo drenado. Várias espécies toleram salinidade e solos pobres.",
+   "frase_fonte": "ability to withstand saline conditions",
+   "url_fonte": "https://plants.ces.ncsu.edu/plants/tamarix-ramosissima/",
+   "justificacao": "Salinidade confirmada em Tamarix ramosissima; a tolerância varia entre espécies",
+   "identificacao_grupo": true,
+   "confirmado_so_texto": true
+  },
+  {
+   "campo": "solo",
+   "nome": "Couve-galega",
+   "antes": "Solo fértil, firme e bem drenado, que mantenha humidade.",
+   "depois": "Solo fértil, firme e bem drenado, que mantenha humidade.",
+   "frase_fonte": "Kale ... plant out ... well anchored in the soil",
+   "url_fonte": "https://www.rhs.org.uk/vegetables/kale/grow-your-own",
+   "justificacao": "Condições de cultivo do grupo kale; cultivar local não analisada",
+   "identificacao_grupo": false,
+   "confirmado_so_texto": true
+  },
+  {
+   "campo": "solo",
+   "nome": "Couve tronchuda",
+   "antes": "Solo fértil, firme e bem drenado, que mantenha humidade.",
+   "depois": "Solo fértil, firme e bem drenado, que mantenha humidade.",
+   "frase_fonte": "Cabbages also like firm ground; well-rotted manure or compost holds moisture",
+   "url_fonte": "https://www.rhs.org.uk/vegetables/cabbages/grow-your-own",
+   "justificacao": "Condições de cultivo do grupo couves; variedade local por rever",
+   "identificacao_grupo": false,
+   "confirmado_so_texto": true
+  },
+  {
+   "campo": "solo",
+   "nome": "Pimento Padrón",
+   "antes": "Solo fértil e bem drenado.",
+   "depois": "Solo fértil e bem drenado.",
+   "frase_fonte": "Grow in pots of fertile peat-free compost",
+   "url_fonte": "https://www.rhs.org.uk/plants/71018/capsicum-annuum/details",
+   "justificacao": "Espécie Capsicum annuum, sem ensaio específico da cultivar Padrón",
+   "identificacao_grupo": false,
+   "confirmado_so_texto": true
+  },
+  {
+   "campo": "solo",
+   "nome": "Suculentas",
+   "antes": "Para muitas suculentas em vaso, use mistura que escoe bem a água. Confirme primeiro a espécie e o seu estatuto.",
+   "depois": "Para muitas suculentas em vaso, use mistura que escoe bem a água. Confirme primeiro a espécie e o seu estatuto.",
+   "frase_fonte": "Hardy succulents ... soil must be very free draining",
+   "url_fonte": "https://www.rhs.org.uk/plants/types/cacti-succulents/houseplants/growing-guide",
+   "justificacao": "Aplica-se a muitas espécies, não a todas",
+   "identificacao_grupo": true,
+   "confirmado_so_texto": true
+  },
+  {
+   "campo": "solo",
+   "nome": "Choupo-branco",
+   "antes": "Solo fresco a húmido; tolera solos arenosos e alguma salinidade.",
+   "depois": "Solo fresco a húmido; tolera solos arenosos e alguma salinidade.",
+   "frase_fonte": "White poplar is highly adaptable, tolerating salty water",
+   "url_fonte": "https://www.euforgen.org/species/populus-alba",
+   "justificacao": "Tolerância à salinidade na EUFORGEN; humidade na RHS",
+   "identificacao_grupo": false,
+   "confirmado_so_texto": true
+  },
+  {
+   "campo": "solo",
+   "nome": "Azinheira",
+   "antes": "Solo bem drenado, mesmo pobre ou pedregoso; não tolera encharcamento.",
+   "depois": "Solo bem drenado, mesmo pobre ou pedregoso; não tolera encharcamento.",
+   "frase_fonte": "It adapts to all types of soil, so long as they are well drained",
+   "url_fonte": "https://www.treesandshrubsonline.org/articles/quercus/quercus-rotundifolia/",
+   "justificacao": "Substitui o blogue escolar por referência dendrológica direta",
+   "identificacao_grupo": false,
+   "confirmado_so_texto": true
+  },
+  {
+   "campo": "solo",
+   "nome": "Pinheiro-bravo",
+   "antes": "Solo arenoso ou pobre, ácido e bem drenado.",
+   "depois": "Solo solto, arenoso e bem drenado, de preferência silicioso. Tolera solos pobres; evite os muito calcários.",
+   "frase_fonte": "tolerante a solos pobres e degradados, embora prefira os siliciosos, permeáveis, soltos e arenosos",
+   "url_fonte": "https://www.agroportal.pt/pinheiro-bravo-a-conifera-mais-abundante-em-portugal/",
+   "justificacao": "Fonte portuguesa: prefere solos siliciosos e não tolera níveis muito elevados de calcário; a EUFORGEN refere adaptação de algumas origens a solos calcários",
+   "identificacao_grupo": false,
+   "confirmado_so_texto": true
+  },
+  {
+   "campo": "exposicao",
+   "nome": "Choupo",
+   "antes": "Sol pleno.",
+   "depois": "Sol pleno.",
+   "frase_fonte": "Full sun",
+   "url_fonte": "https://www.rhs.org.uk/plants/13520/populus-tremula/details",
+   "justificacao": "",
+   "identificacao_grupo": true,
+   "confirmado_so_texto": true
+  },
+  {
+   "campo": "exposicao",
+   "nome": "Osmanto",
+   "antes": "Sol ou meia-sombra.",
+   "depois": "Sol ou meia-sombra.",
+   "frase_fonte": "in sun or partial shade",
+   "url_fonte": "https://www.rhs.org.uk/plants/11982/osmanthus-decorus/details",
+   "justificacao": "",
+   "identificacao_grupo": true,
+   "confirmado_so_texto": true
+  },
+  {
+   "campo": "exposicao",
+   "nome": "Tamargueira",
+   "antes": "Sol pleno.",
+   "depois": "Sol pleno.",
+   "frase_fonte": "Requires full sun",
+   "url_fonte": "https://www.rhs.org.uk/plants/58409/tamarix-tetrandra/details",
+   "justificacao": "",
+   "identificacao_grupo": true,
+   "confirmado_so_texto": true
+  },
+  {
+   "campo": "exposicao",
+   "nome": "Couve-galega",
+   "antes": "Sol pleno.",
+   "depois": "Sol pleno.",
+   "frase_fonte": "sunny windowsill ... kale; vegetables in open conditions",
+   "url_fonte": "https://www.rhs.org.uk/vegetables/kale/grow-your-own",
+   "justificacao": "",
+   "identificacao_grupo": false,
+   "confirmado_so_texto": true
+  },
+  {
+   "campo": "exposicao",
+   "nome": "Couve tronchuda",
+   "antes": "Sol pleno.",
+   "depois": "Sol pleno.",
+   "frase_fonte": "Grow in firm, fertile soil in an open, sunny spot",
+   "url_fonte": "https://www.rhs.org.uk/plants/119154/brassica-oleracea-capitata-group-rookie/details",
+   "justificacao": "",
+   "identificacao_grupo": false,
+   "confirmado_so_texto": true
+  },
+  {
+   "campo": "exposicao",
+   "nome": "Pimento Padrón",
+   "antes": "Sol pleno, em local abrigado.",
+   "depois": "Sol pleno, em local abrigado.",
+   "frase_fonte": "Grow ... on a sheltered sunny patio",
+   "url_fonte": "https://www.rhs.org.uk/plants/71018/capsicum-annuum/details",
+   "justificacao": "",
+   "identificacao_grupo": false,
+   "confirmado_so_texto": true
+  },
+  {
+   "campo": "exposicao",
+   "nome": "Carvalho-cerquinho",
+   "antes": "Local luminoso. Em viveiro, resguarde as plântulas do sol forte no verão.",
+   "depois": "Local luminoso. Em viveiro, resguarde as plântulas do sol forte no verão.",
+   "frase_fonte": "En viveros muy cálidos en verano, sombreo no superior al 60%, solo durante meses estivales",
+   "url_fonte": "https://www.miteco.gob.es/content/dam/miteco/es/parques-nacionales-oapn/publicaciones/Semillas%20-%20Fichas%20de%20especies%20Q-R_tcm30-100341.pdf#page=39",
+   "justificacao": "A fonte específica confirma proteção parcial das plântulas no verão quente, sem fixar um mês local",
+   "identificacao_grupo": false,
+   "confirmado_so_texto": true
+  },
+  {
+   "campo": "exposicao",
+   "nome": "Azinheira",
+   "antes": "Sol pleno.",
+   "depois": "Sol pleno.",
+   "frase_fonte": "Light requirements: sun",
+   "url_fonte": "https://www.ebben.nl/en/treeebb/qurotund-quercus-rotundifolia/",
+   "justificacao": "Preferência por boa insolação corroborada pela ecologia da espécie",
+   "identificacao_grupo": false,
+   "confirmado_so_texto": true
+  },
+  {
+   "campo": "exposicao",
+   "nome": "Leucadendro 'Wilson's Wonder'",
+   "antes": "Sol pleno, em local arejado.",
+   "depois": "Sol pleno, em local arejado.",
+   "frase_fonte": "do best in full sun with space to grow and plenty of air movement",
+   "url_fonte": "https://kings.co.nz/growing-guides/leucadendron",
+   "justificacao": "Sol pleno confirmado na cultivar; local arejado confirmado no guia do género",
+   "identificacao_grupo": false,
+   "confirmado_so_texto": true
+  }
+ ],
+ "conservados_provisorios": [
+  {
+   "campo": "solo",
+   "nome": "Carvalho-cerquinho",
+   "motivo": "Fonte sustenta amplitude de solos mas não o aviso sobre encharcamento: conserva provisório"
+  }
+ ],
+ "meses_inalterados": true
+}
