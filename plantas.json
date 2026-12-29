@@ -6331,7 +6331,7 @@
    "rega": "Regue enquanto a planta cria raízes. Seca prolongada pode fazer cair folhas e frutos.",
    "floracao": "Floresce geralmente do fim da primavera ao início do verão. A necessidade de polinização cruzada varia com a variedade.",
    "solo": "Solo fértil e bem drenado.",
-   "resistencia_geada": "A tolerância ao frio varia com a idade e a variedade. Abrigue plantas jovens das geadas fortes.",
+   "resistencia_geada": "Aguenta geadas ligeiras, até cerca de -5 °C. A tolerância varia com a idade e a variedade; abrigue as plantas jovens das geadas fortes.",
    "exposicao": "Sol pleno para favorecer a produção; tolera meia-sombra.",
    "autoctone": null,
    "toxicidade": null,
@@ -6522,13 +6522,15 @@
      "nota": "A revisão técnica não certifica meses locais nem variedades."
     },
     "resistencia_geada": {
-     "estado": "provisorio",
-     "data_revisao": "2026-12-17",
+     "estado": "parcial",
+     "data_revisao": "2026-12-29",
      "alcance": {
       "verificado": [
        "texto"
       ],
-      "por_rever": []
+      "por_rever": [
+       "identificacao"
+      ]
      },
      "fontes": [
       {
@@ -6550,7 +6552,7 @@
        ]
       }
      ],
-     "nota": "Precaução de cultivo. Não há limiar local de dano validado para esta fase.",
+     "nota": "RHS: Acca sellowiana H3 (−5 a 1 °C); valor indicativo, sem garantia de tolerância por idade, cultivar ou microclima.",
      "adaptacao_local": {
       "estado": "provisoria",
       "nota": "A exposição à geada varia entre parcelas de Sardoura."
@@ -8512,7 +8514,7 @@
    "rega": "Regue enquanto a planta cria raízes e em períodos secos prolongados, sobretudo as plantas jovens. Use uma camada de folhas ou composto para conservar humidade.",
    "floracao": "No outono, por vezes enquanto amadurecem os frutos da floração anterior.",
    "solo": "Solo fértil, rico em matéria orgânica e bem drenado.",
-   "resistencia_geada": "Exemplares jovens são mais vulneráveis ao gelo e podem beneficiar de proteção no inverno.",
+   "resistencia_geada": "Depois de adulto, aguenta cerca de -10 °C. Os exemplares jovens são mais vulneráveis ao gelo e podem beneficiar de proteção no inverno.",
    "exposicao": "Sol, em local abrigado de ventos frios e secos.",
    "toxicidade": null,
    "notas": {
@@ -8644,13 +8646,15 @@
      "nota": "A revisão técnica não certifica meses locais nem variedades."
     },
     "resistencia_geada": {
-     "estado": "provisorio",
-     "data_revisao": "2026-12-17",
+     "estado": "parcial",
+     "data_revisao": "2026-12-29",
      "alcance": {
       "verificado": [
        "texto"
       ],
-      "por_rever": []
+      "por_rever": [
+       "identificacao"
+      ]
      },
      "fontes": [
       {
@@ -8672,7 +8676,7 @@
        ]
       }
      ],
-     "nota": "Precaução de cultivo. Não há limiar local de dano validado para esta fase.",
+     "nota": "RHS: Arbutus unedo H5 (−15 a −10 °C). −10 °C é aproximação prudente para exemplar estabelecido, não limiar garantido.",
      "adaptacao_local": {
       "estado": "provisoria",
       "nota": "A exposição à geada varia entre parcelas de Sardoura."
@@ -13004,13 +13008,15 @@
      "nota": "A revisão técnica não certifica meses locais nem variedades."
     },
     "resistencia_geada": {
-     "estado": "provisorio",
-     "data_revisao": "2026-12-17",
+     "estado": "parcial",
+     "data_revisao": "2026-12-29",
      "alcance": {
       "verificado": [
        "texto"
       ],
-      "por_rever": []
+      "por_rever": [
+       "identificacao"
+      ]
      },
      "fontes": [
       {
@@ -13032,7 +13038,7 @@
        ]
       }
      ],
-     "nota": "Precaução de cultivo. Não há limiar local de dano validado para esta fase.",
+     "nota": "RHS: Punica granatum H3 (−5 a 1 °C); conservar distinção fisiológica entre dormência e rebentação, sem transformar classe de rusticidade em limite de dano floral.",
      "adaptacao_local": {
       "estado": "provisoria",
       "nota": "A exposição à geada varia entre parcelas de Sardoura."
@@ -23181,13 +23187,15 @@
      "nota": "Técnica de referência. Os meses e a dificuldade dependem do lote e das condições de cultivo."
     },
     "resistencia_geada": {
-     "estado": "provisorio",
-     "data_revisao": "2026-12-17",
+     "estado": "parcial",
+     "data_revisao": "2026-12-29",
      "alcance": {
       "verificado": [
        "texto"
       ],
-      "por_rever": []
+      "por_rever": [
+       "identificacao"
+      ]
      },
      "fontes": [
       {
@@ -23209,7 +23217,7 @@
        ]
       }
      ],
-     "nota": "Precaução de cultivo. Não há limiar local de dano validado para esta fase.",
+     "nota": "RHS: Quercus palustris H6 (−20 a −15 °C), relativo a plantas estabelecidas; preservar proteção de vasos/plantas recém-instaladas.",
      "adaptacao_local": {
       "estado": "provisoria",
       "nota": "A exposição à geada varia entre parcelas de Sardoura."
@@ -25155,13 +25163,15 @@
      "nota": "Técnica geral de instalação. Falta validação específica da espécie e da época."
     },
     "resistencia_geada": {
-     "estado": "provisorio",
-     "data_revisao": "2026-12-17",
+     "estado": "parcial",
+     "data_revisao": "2026-12-29",
      "alcance": {
       "verificado": [
        "texto"
       ],
-      "por_rever": []
+      "por_rever": [
+       "identificacao"
+      ]
      },
      "fontes": [
       {
@@ -25201,7 +25211,7 @@
        ]
       }
      ],
-     "nota": "Referência geral para o grupo. Confirme a espécie ou cultivar antes de aplicar.",
+     "nota": "RHS: P. nigra H7; P. alba H6; P. tremula H7. A diferença por espécie sustenta o aviso geral, mas não a rusticidade de um choupo não identificado.",
      "adaptacao_local": {
       "estado": "provisoria",
       "nota": "A exposição à geada varia entre parcelas de Sardoura."
@@ -38111,13 +38121,15 @@
      "nota": "A revisão técnica não certifica meses locais nem variedades."
     },
     "resistencia_geada": {
-     "estado": "provisorio",
-     "data_revisao": "2026-12-17",
+     "estado": "parcial",
+     "data_revisao": "2026-12-29",
      "alcance": {
       "verificado": [
        "texto"
       ],
-      "por_rever": []
+      "por_rever": [
+       "identificacao"
+      ]
      },
      "fontes": [
       {
@@ -38139,7 +38151,7 @@
        ]
       }
      ],
-     "nota": "Precaução de cultivo. Não há limiar local de dano validado para esta fase.",
+     "nota": "RHS: Photinia × fraseri H5 (−15 a −10 °C) para a rusticidade da planta estabelecida; danos nos rebentos jovens devem ser avaliados separadamente.",
      "adaptacao_local": {
       "estado": "provisoria",
       "nota": "A exposição à geada varia entre parcelas de Sardoura."
@@ -42807,13 +42819,15 @@
      }
     },
     "rega": {
-     "estado": "provisorio",
-     "data_revisao": "2026-12-17",
+     "estado": "parcial",
+     "data_revisao": "2026-12-29",
      "alcance": {
       "verificado": [
        "texto"
       ],
-      "por_rever": []
+      "por_rever": [
+       "identificacao"
+      ]
      },
      "fontes": [
       {
@@ -42844,7 +42858,7 @@
        ]
       }
      ],
-     "nota": "Orientação de instalação. Ajuste a rega à chuva, à drenagem e ao enraizamento."
+     "nota": "RHS: Callistemon citrinus prefere solo húmido mas drenado ou drenado; ajustar a rega ao crescimento, ao vaso e ao tempo, sem periodicidade fixa."
     },
     "solo": {
      "estado": "confirmado",
@@ -44613,13 +44627,15 @@
      "nota": "Técnica geral de instalação. Falta validação específica da espécie e da época."
     },
     "resistencia_geada": {
-     "estado": "provisorio",
-     "data_revisao": "2026-12-17",
+     "estado": "parcial",
+     "data_revisao": "2026-12-29",
      "alcance": {
       "verificado": [
        "texto"
       ],
-      "por_rever": []
+      "por_rever": [
+       "identificacao"
+      ]
      },
      "fontes": [
       {
@@ -44650,7 +44666,7 @@
        ]
       }
      ],
-     "nota": "Referência geral para o grupo. Confirme a espécie ou cultivar antes de aplicar.",
+     "nota": "RHS: Osmanthus heterophyllus e O. decorus ambos H5 (−15 a −10 °C); igualdade entre as duas espécies consultadas não confirma todas as espécies do género.",
      "adaptacao_local": {
       "estado": "provisoria",
       "nota": "A exposição à geada varia entre parcelas de Sardoura."
@@ -45619,13 +45635,15 @@
      }
     },
     "rega": {
-     "estado": "provisorio",
-     "data_revisao": "2026-12-17",
+     "estado": "parcial",
+     "data_revisao": "2026-12-29",
      "alcance": {
       "verificado": [
        "texto"
       ],
-      "por_rever": []
+      "por_rever": [
+       "identificacao"
+      ]
      },
      "fontes": [
       {
@@ -45656,7 +45674,7 @@
        ]
       }
      ],
-     "nota": "Orientação de instalação. Ajuste a rega à chuva, à drenagem e ao enraizamento."
+     "nota": "RHS: Tibouchina urvilleana admite solo húmido mas drenado ou drenado; a frequência depende de vaso, clima e estação."
     },
     "solo": {
      "estado": "confirmado",
@@ -46990,13 +47008,15 @@
      "nota": "Falta identificar a espécie. Em T. tetrandra semeia-se na maturação da semente, sem fixar um mês para todo o género."
     },
     "resistencia_geada": {
-     "estado": "provisorio",
-     "data_revisao": "2026-12-17",
+     "estado": "parcial",
+     "data_revisao": "2026-12-29",
      "alcance": {
       "verificado": [
        "texto"
       ],
-      "por_rever": []
+      "por_rever": [
+       "identificacao"
+      ]
      },
      "fontes": [
       {
@@ -47027,20 +47047,22 @@
        ]
       }
      ],
-     "nota": "Referência geral para o grupo. Confirme a espécie ou cultivar antes de aplicar.",
+     "nota": "RHS: Tamarix gallica e T. tetrandra ambos H5 (−15 a −10 °C); igualdade entre as duas espécies consultadas não equivale a todo o género.",
      "adaptacao_local": {
       "estado": "provisoria",
       "nota": "A exposição à geada varia entre parcelas de Sardoura."
      }
     },
     "rega": {
-     "estado": "provisorio",
-     "data_revisao": "2026-12-17",
+     "estado": "parcial",
+     "data_revisao": "2026-12-29",
      "alcance": {
       "verificado": [
        "texto"
       ],
-      "por_rever": []
+      "por_rever": [
+       "identificacao"
+      ]
      },
      "fontes": [
       {
@@ -47071,7 +47093,7 @@
        ]
       }
      ],
-     "nota": "Referência geral para o grupo. Confirme a espécie ou cultivar antes de aplicar."
+     "nota": "Apoio em guias gerais de rega de arbustos e vasos, não em fonte própria de Tamarix; a rega deve respeitar as diferenças entre espécies."
     },
     "solo": {
      "estado": "parcial",
@@ -59156,13 +59178,15 @@
      ]
     },
     "resistencia_geada": {
-     "estado": "provisorio",
-     "data_revisao": "2026-12-17",
+     "estado": "parcial",
+     "data_revisao": "2026-12-29",
      "alcance": {
       "verificado": [
        "texto"
       ],
-      "por_rever": []
+      "por_rever": [
+       "identificacao"
+      ]
      },
      "fontes": [
       {
@@ -59184,7 +59208,7 @@
        ]
       }
      ],
-     "nota": "Precaução de cultivo. Não há limiar local de dano validado para esta fase.",
+     "nota": "RHS: Hyacinthus orientalis H4 (−10 a −5 °C); a proteção de vasos e flores é uma precaução diferente da rusticidade do bolbo enterrado.",
      "adaptacao_local": {
       "estado": "provisoria",
       "nota": "A exposição à geada varia entre parcelas de Sardoura."
@@ -61055,7 +61079,7 @@
     },
     "resistencia_geada": {
      "estado": "provisorio",
-     "data_revisao": "2026-12-17",
+     "data_revisao": "2026-12-29",
      "alcance": {
       "verificado": [
        "texto"
@@ -61091,7 +61115,7 @@
        ]
       }
      ],
-     "nota": "Precaução de cultivo. Não há limiar local de dano validado para esta fase.",
+     "nota": "RHS classifica Melia azedarach H1C (+5 a +10 °C; exterior só no verão nas condições britânicas). IFAS descreve comportamento em climas diferentes. Divergência a resolver; não prometer resistência à geada.",
      "adaptacao_local": {
       "estado": "provisoria",
       "nota": "A exposição à geada varia entre parcelas de Sardoura."
@@ -67952,13 +67976,15 @@
      "nota": "Época herdada mantida; falta confirmação fenológica para esta planta e local. Não foi convertida uma estação estrangeira num calendário local."
     },
     "rega": {
-     "estado": "provisorio",
-     "data_revisao": "2026-12-17",
+     "estado": "parcial",
+     "data_revisao": "2026-12-29",
      "alcance": {
       "verificado": [
        "texto"
       ],
-      "por_rever": []
+      "por_rever": [
+       "identificacao"
+      ]
      },
      "fontes": [
       {
@@ -67989,7 +68015,7 @@
        ]
       }
      ],
-     "nota": "Orientação de instalação. Ajuste a rega à chuva, à drenagem e ao enraizamento."
+     "nota": "RHS: Polygala myrtifolia prefere solo húmido mas drenado ou drenado; sem volume nem intervalo fixo de rega."
     },
     "solo": {
      "estado": "confirmado",
@@ -70238,10 +70264,10 @@
     "o_que": "torrão"
    },
    "adubacao": "Não adube por rotina. Se necessário, use adubo com pouco fósforo próprio para proteáceas, segundo o rótulo; evite adubações fortes e estrume.",
-   "rega": "Regue enquanto a planta cria raízes. Depois de bem enraizado tolera secura; o encharcamento mata a planta.",
+   "rega": "Regue enquanto a planta cria raízes. Depois de bem enraizado precisa de pouca rega; evite encharcar.",
    "floracao": "Brácteas coloridas do outono à primavera; floração sobretudo no inverno e primavera, variável com o local.",
    "solo": "Use solo muito bem drenado. Esta variedade pode tolerar alguma alcalinidade; não a plante onde a terra fique encharcada.",
-   "resistencia_geada": "Tolera geadas ligeiras; proteja as plantas jovens e as de vaso nas geadas fortes.",
+   "resistencia_geada": "Tolera geadas ligeiras, até cerca de -4 °C; proteja as plantas jovens e as de vaso nas geadas fortes.",
    "exposicao": "Sol pleno, em local arejado.",
    "autoctone": false,
    "toxicidade": null,
@@ -70425,13 +70451,15 @@
      "nota": "Null não significa planta não tóxica: não foi encontrada avaliação primária suficiente da cultivar e dos diferentes usos."
     },
     "resistencia_geada": {
-     "estado": "provisorio",
-     "data_revisao": "2026-12-17",
+     "estado": "parcial",
+     "data_revisao": "2026-12-29",
      "alcance": {
       "verificado": [
        "texto"
       ],
-      "por_rever": []
+      "por_rever": [
+       "identificacao"
+      ]
      },
      "fontes": [
       {
@@ -70453,20 +70481,22 @@
        ]
       }
      ],
-     "nota": "Referência geral para o grupo. Confirme a espécie ou cultivar antes de aplicar.",
+     "nota": "Native Sons: 25 °F corresponde a aproximadamente −3,9 °C; valor indicativo da variedade, não sobrevivência garantida de mudas ou vasos.",
      "adaptacao_local": {
       "estado": "provisoria",
       "nota": "A exposição à geada varia entre parcelas de Sardoura."
      }
     },
     "rega": {
-     "estado": "provisorio",
-     "data_revisao": "2026-12-17",
+     "estado": "parcial",
+     "data_revisao": "2026-12-29",
      "alcance": {
       "verificado": [
        "texto"
       ],
-      "por_rever": []
+      "por_rever": [
+       "identificacao"
+      ]
      },
      "fontes": [
       {
@@ -70486,9 +70516,18 @@
        "sustenta": [
         "texto"
        ]
+      },
+      {
+       "titulo": "Kings Plant Barn — Leucadendron growing guide",
+       "url": "https://kings.co.nz/growing-guides/leucadendron",
+       "seccao": "Care — Watering; Prepare — Position",
+       "consultado": "2026-12-29",
+       "sustenta": [
+        "texto"
+       ]
       }
      ],
-     "nota": "Referência geral para o grupo. Confirme a espécie ou cultivar antes de aplicar."
+     "nota": "Guia do género: pouca rega depois de estabelecido e solo muito drenado. Produtor da cultivar: rega moderada e solo bem drenado. Não afirmar morte certa por encharcamento."
     },
     "exposicao": {
      "estado": "parcial",
@@ -71973,13 +72012,15 @@
      }
     },
     "resistencia_geada": {
-     "estado": "provisorio",
-     "data_revisao": "2026-12-17",
+     "estado": "parcial",
+     "data_revisao": "2026-12-29",
      "alcance": {
       "verificado": [
        "texto"
       ],
-      "por_rever": []
+      "por_rever": [
+       "identificacao"
+      ]
      },
      "fontes": [
       {
@@ -72001,7 +72042,7 @@
        ]
       }
      ],
-     "nota": "Precaução de cultivo. Não há limiar local de dano validado para esta fase.",
+     "nota": "RHS reporta rusticidade no género e proteção geral de flores precoces; a severidade real varia por espécie/cultivar e estado da flor.",
      "adaptacao_local": {
       "estado": "provisoria",
       "nota": "A exposição à geada varia entre parcelas de Sardoura."

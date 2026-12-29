@@ -1,0 +1,254 @@
+{
+ "versao": "v188-r2",
+ "base_commit": "eadedc4",
+ "cache": "agenda-v188",
+ "base_sha256": "5b6611a4ae20320303726570d13f23839793f83b09fffd77c8021f5e4ebe45cd",
+ "tratamentos_sha256": "1020a02c6a8b4c5b800a15d39ce695b7733c9f65324dee115f5a7c9cf8a83eb6",
+ "calendario_sha256": "d63886805448c0d804a872d436e5a532c505620a21338e5466c5adf78f77518e",
+ "output_sha256": "8a0fe18f2283275d6681eb0d9fe9d4a55cca681f404d2ee17cfa064d288b78ba",
+ "alteracoes": [
+  {
+   "nome": "Feijoa",
+   "campo": "resistencia_geada",
+   "texto_antes": "A tolerância ao frio varia com a idade e a variedade. Abrigue plantas jovens das geadas fortes.",
+   "texto_depois": "Aguenta geadas ligeiras, até cerca de -5 °C. A tolerância varia com a idade e a variedade; abrigue as plantas jovens das geadas fortes.",
+   "estado_antes": "provisorio",
+   "estado_depois": "parcial",
+   "revisao_nota_depois": "RHS: Acca sellowiana H3 (−5 a 1 °C); valor indicativo, sem garantia de tolerância por idade, cultivar ou microclima.",
+   "frase_fonte": "H3"
+  },
+  {
+   "nome": "Medronheiro",
+   "campo": "resistencia_geada",
+   "texto_antes": "Exemplares jovens são mais vulneráveis ao gelo e podem beneficiar de proteção no inverno.",
+   "texto_depois": "Depois de adulto, aguenta cerca de -10 °C. Os exemplares jovens são mais vulneráveis ao gelo e podem beneficiar de proteção no inverno.",
+   "estado_antes": "provisorio",
+   "estado_depois": "parcial",
+   "revisao_nota_depois": "RHS: Arbutus unedo H5 (−15 a −10 °C). −10 °C é aproximação prudente para exemplar estabelecido, não limiar garantido.",
+   "frase_fonte": "H5"
+  },
+  {
+   "nome": "Romãzeira",
+   "campo": "resistencia_geada",
+   "texto_antes": "O repouso aumenta a tolerância ao frio. Os rebentos e flores são mais vulneráveis às geadas após a abertura dos gomos.",
+   "texto_depois": "O repouso aumenta a tolerância ao frio. Os rebentos e flores são mais vulneráveis às geadas após a abertura dos gomos.",
+   "estado_antes": "provisorio",
+   "estado_depois": "parcial",
+   "revisao_nota_depois": "RHS: Punica granatum H3 (−5 a 1 °C); conservar distinção fisiológica entre dormência e rebentação, sem transformar classe de rusticidade em limite de dano floral.",
+   "frase_fonte": "H3"
+  },
+  {
+   "nome": "Carvalho-dos-pântanos",
+   "campo": "resistencia_geada",
+   "texto_antes": "Em geral rústica no solo. Resguarde exemplares recém-plantados e vasos em períodos de geada forte.",
+   "texto_depois": "Em geral rústica no solo. Resguarde exemplares recém-plantados e vasos em períodos de geada forte.",
+   "estado_antes": "provisorio",
+   "estado_depois": "parcial",
+   "revisao_nota_depois": "RHS: Quercus palustris H6 (−20 a −15 °C), relativo a plantas estabelecidas; preservar proteção de vasos/plantas recém-instaladas.",
+   "frase_fonte": "H6"
+  },
+  {
+   "nome": "Choupo",
+   "campo": "resistencia_geada",
+   "texto_antes": "A tolerância varia entre espécies e variedades. Confirme a resistência ao frio da planta identificada.",
+   "texto_depois": "A tolerância varia entre espécies e variedades. Confirme a resistência ao frio da planta identificada.",
+   "estado_antes": "provisorio",
+   "estado_depois": "parcial",
+   "revisao_nota_depois": "RHS: P. nigra H7; P. alba H6; P. tremula H7. A diferença por espécie sustenta o aviso geral, mas não a rusticidade de um choupo não identificado.",
+   "frase_fonte": "H7; H6; H7"
+  },
+  {
+   "nome": "Fotínia",
+   "campo": "resistencia_geada",
+   "texto_antes": "Os rebentos jovens podem sofrer geadas tardias; escolha lugar abrigado.",
+   "texto_depois": "Os rebentos jovens podem sofrer geadas tardias; escolha lugar abrigado.",
+   "estado_antes": "provisorio",
+   "estado_depois": "parcial",
+   "revisao_nota_depois": "RHS: Photinia × fraseri H5 (−15 a −10 °C) para a rusticidade da planta estabelecida; danos nos rebentos jovens devem ser avaliados separadamente.",
+   "frase_fonte": "H5"
+  },
+  {
+   "nome": "Osmanto",
+   "campo": "resistencia_geada",
+   "texto_antes": "A tolerância varia entre espécies e variedades. Confirme a resistência ao frio da planta identificada.",
+   "texto_depois": "A tolerância varia entre espécies e variedades. Confirme a resistência ao frio da planta identificada.",
+   "estado_antes": "provisorio",
+   "estado_depois": "parcial",
+   "revisao_nota_depois": "RHS: Osmanthus heterophyllus e O. decorus ambos H5 (−15 a −10 °C); igualdade entre as duas espécies consultadas não confirma todas as espécies do género.",
+   "frase_fonte": "H5; H5"
+  },
+  {
+   "nome": "Tamargueira",
+   "campo": "resistencia_geada",
+   "texto_antes": "A tolerância varia entre espécies e variedades. Confirme a resistência ao frio da planta identificada.",
+   "texto_depois": "A tolerância varia entre espécies e variedades. Confirme a resistência ao frio da planta identificada.",
+   "estado_antes": "provisorio",
+   "estado_depois": "parcial",
+   "revisao_nota_depois": "RHS: Tamarix gallica e T. tetrandra ambos H5 (−15 a −10 °C); igualdade entre as duas espécies consultadas não equivale a todo o género.",
+   "frase_fonte": "H5; H5"
+  },
+  {
+   "nome": "Jacinto",
+   "campo": "resistencia_geada",
+   "texto_antes": "Os bolbos enterrados toleram frio; proteja vasos e flores de geadas fortes.",
+   "texto_depois": "Os bolbos enterrados toleram frio; proteja vasos e flores de geadas fortes.",
+   "estado_antes": "provisorio",
+   "estado_depois": "parcial",
+   "revisao_nota_depois": "RHS: Hyacinthus orientalis H4 (−10 a −5 °C); a proteção de vasos e flores é uma precaução diferente da rusticidade do bolbo enterrado.",
+   "frase_fonte": "H4"
+  },
+  {
+   "nome": "Mélia (amargoseira)",
+   "campo": "resistencia_geada",
+   "texto_antes": "Escolha uma posição abrigada. Proteja do gelo, sobretudo enquanto jovem.",
+   "texto_depois": "Escolha uma posição abrigada. Proteja do gelo, sobretudo enquanto jovem.",
+   "estado_antes": "provisorio",
+   "estado_depois": "provisorio",
+   "revisao_nota_depois": "RHS classifica Melia azedarach H1C (+5 a +10 °C; exterior só no verão nas condições britânicas). IFAS descreve comportamento em climas diferentes. Divergência a resolver; não prometer resistência à geada.",
+   "frase_fonte": "H1C"
+  },
+  {
+   "nome": "Leucadendro 'Wilson's Wonder'",
+   "campo": "resistencia_geada",
+   "texto_antes": "Tolera geadas ligeiras; proteja as plantas jovens e as de vaso nas geadas fortes.",
+   "texto_depois": "Tolera geadas ligeiras, até cerca de -4 °C; proteja as plantas jovens e as de vaso nas geadas fortes.",
+   "estado_antes": "provisorio",
+   "estado_depois": "parcial",
+   "revisao_nota_depois": "Native Sons: 25 °F corresponde a aproximadamente −3,9 °C; valor indicativo da variedade, não sobrevivência garantida de mudas ou vasos.",
+   "frase_fonte": "Hardiness: 25ºF"
+  },
+  {
+   "nome": "Marmeleiro-do-japão",
+   "campo": "resistencia_geada",
+   "texto_antes": "Rústico no solo; as flores precoces podem queimar com geadas tardias.",
+   "texto_depois": "Rústico no solo; as flores precoces podem queimar com geadas tardias.",
+   "estado_antes": "provisorio",
+   "estado_depois": "parcial",
+   "revisao_nota_depois": "RHS reporta rusticidade no género e proteção geral de flores precoces; a severidade real varia por espécie/cultivar e estado da flor.",
+   "frase_fonte": "Chaenomeles are hardy, deciduous shrubs; the trial was extended after late frosts affected flowering in 2025"
+  },
+  {
+   "nome": "Limpa-garrafas",
+   "campo": "rega",
+   "texto_antes": "Mantenha a terra húmida durante o crescimento, sem encharcar. Em vaso, verifique a humidade da mistura com mais frequência.",
+   "texto_depois": "Mantenha a terra húmida durante o crescimento, sem encharcar. Em vaso, verifique a humidade da mistura com mais frequência.",
+   "estado_antes": "provisorio",
+   "estado_depois": "parcial",
+   "revisao_nota_depois": "RHS: Callistemon citrinus prefere solo húmido mas drenado ou drenado; ajustar a rega ao crescimento, ao vaso e ao tempo, sem periodicidade fixa.",
+   "frase_fonte": "Moist but well-drained or Well-drained"
+  },
+  {
+   "nome": "Quaresmeira",
+   "campo": "rega",
+   "texto_antes": "Mantenha a terra húmida durante o crescimento, sem encharcar. Em vaso, verifique a humidade da mistura com mais frequência.",
+   "texto_depois": "Mantenha a terra húmida durante o crescimento, sem encharcar. Em vaso, verifique a humidade da mistura com mais frequência.",
+   "estado_antes": "provisorio",
+   "estado_depois": "parcial",
+   "revisao_nota_depois": "RHS: Tibouchina urvilleana admite solo húmido mas drenado ou drenado; a frequência depende de vaso, clima e estação.",
+   "frase_fonte": "Moist but well-drained or Well-drained"
+  },
+  {
+   "nome": "Tamargueira",
+   "campo": "rega",
+   "texto_antes": "Regue enquanto a planta cria raízes. Depois regue em secas prolongadas; em vaso, deixe secar a superfície da mistura entre regas.",
+   "texto_depois": "Regue enquanto a planta cria raízes. Depois regue em secas prolongadas; em vaso, deixe secar a superfície da mistura entre regas.",
+   "estado_antes": "provisorio",
+   "estado_depois": "parcial",
+   "revisao_nota_depois": "Apoio em guias gerais de rega de arbustos e vasos, não em fonte própria de Tamarix; a rega deve respeitar as diferenças entre espécies.",
+   "frase_fonte": "New plants also need water; water less often but more thoroughly – then let the surface dry before you water again"
+  },
+  {
+   "nome": "Polígala",
+   "campo": "rega",
+   "texto_antes": "Regue regularmente no verão, deixando escoar o excesso de água.",
+   "texto_depois": "Regue regularmente no verão, deixando escoar o excesso de água.",
+   "estado_antes": "provisorio",
+   "estado_depois": "parcial",
+   "revisao_nota_depois": "RHS: Polygala myrtifolia prefere solo húmido mas drenado ou drenado; sem volume nem intervalo fixo de rega.",
+   "frase_fonte": "Moist but well-drained or Well-drained"
+  },
+  {
+   "nome": "Leucadendro 'Wilson's Wonder'",
+   "campo": "rega",
+   "texto_antes": "Regue enquanto a planta cria raízes. Depois de bem enraizado tolera secura; o encharcamento mata a planta.",
+   "texto_depois": "Regue enquanto a planta cria raízes. Depois de bem enraizado precisa de pouca rega; evite encharcar.",
+   "estado_antes": "provisorio",
+   "estado_depois": "parcial",
+   "revisao_nota_depois": "Guia do género: pouca rega depois de estabelecido e solo muito drenado. Produtor da cultivar: rega moderada e solo bem drenado. Não afirmar morte certa por encharcamento.",
+   "frase_fonte": "Water once a week in the evening until well established then they will require very little watering.",
+   "fonte_adicional": {
+    "titulo": "Kings Plant Barn — Leucadendron growing guide",
+    "url": "https://kings.co.nz/growing-guides/leucadendron",
+    "seccao": "Care — Watering; Prepare — Position",
+    "consultado": "2026-12-29",
+    "sustenta": [
+     "texto"
+    ]
+   }
+  }
+ ],
+ "inalteradas": [
+  {
+   "nome": "Pistacheiro",
+   "campo": "resistencia_geada",
+   "texto": "Evite fundos de vale: geadas na floração e no crescimento inicial podem comprometer a produção.",
+   "motivo": "O texto menciona danos de geada na floração, não comprovados diretamente na página da Utah State. PDF do Arizona não foi validado nesta ronda; mantém-se provisório.",
+   "frase_fonte": "não lido"
+  },
+  {
+   "nome": "Salsa",
+   "campo": "resistencia_geada",
+   "texto": "Tolera algum frio; proteja as folhas e mudas nos períodos de geada.",
+   "motivo": "RHS consultada, mas não foi lida frase específica que confirme a totalidade do aviso para folhas e mudas; não mudar de estado.",
+   "frase_fonte": "não lido"
+  },
+  {
+   "nome": "Chicória",
+   "campo": "resistencia_geada",
+   "texto": "A tolerância depende do tipo. Proteja folhas destinadas à colheita e mudas de geadas fortes.",
+   "motivo": "Guia RHS consultado, mas não foi localizada passagem direta que sustente simultaneamente diferenças entre tipos, folhas e mudas. Mantém-se provisório.",
+   "frase_fonte": "não lido"
+  },
+  {
+   "nome": "Couve-galega",
+   "campo": "resistencia_geada",
+   "texto": "A tolerância ao frio varia com a variedade; as couves de inverno já bem enraizadas suportam mais que as mudas.",
+   "motivo": "RHS confirma valor geral das couves de inverno, mas não foi lida afirmação direta de maior tolerância de plantas enraizadas face a mudas nesta ficha.",
+   "frase_fonte": "não lido"
+  },
+  {
+   "nome": "Couve tronchuda",
+   "campo": "resistencia_geada",
+   "texto": "A tolerância ao frio varia com a variedade; as couves de inverno já bem enraizadas suportam mais que as mudas.",
+   "motivo": "RHS confirma tipos de couves e rusticidade geral, mas não foi lida comparação direta entre plantas estabelecidas e mudas desta variedade.",
+   "frase_fonte": "não lido"
+  },
+  {
+   "nome": "Suculentas",
+   "campo": "resistencia_geada",
+   "texto": "A tolerância varia muito. Identifique a espécie antes de a deixar no exterior durante geadas.",
+   "motivo": "Ficha agrega espécies com rusticidade muito variável; falta identificação da planta. Não extrapolar um intervalo único.",
+   "frase_fonte": "não lido"
+  },
+  {
+   "nome": "Carvalho-cerquinho",
+   "campo": "resistencia_geada",
+   "texto": "Proteja as plantas jovens de geadas fortes até criarem boas raízes.",
+   "motivo": "Não foi lida fonte direta sobre a vulnerabilidade específica a geadas dos juvenis de Quercus faginea; manter prudência e estado provisório.",
+   "frase_fonte": "não lido"
+  },
+  {
+   "nome": "Azinheira",
+   "campo": "resistencia_geada",
+   "texto": "Rústica depois de bem enraizada.",
+   "motivo": "Sem documentação primária de limite de frio e fase de enraizamento para Quercus rotundifolia nesta ronda; não validar em excesso.",
+   "frase_fonte": "não lido"
+  }
+ ],
+ "regras": {
+  "meses_alterados": false,
+  "listas_alteradas": false,
+  "notas_removidas": false,
+  "testes_anteriores_alterados": false
+ }
+}
