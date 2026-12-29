@@ -23,6 +23,7 @@ if(/^olaia\.notas\.podas\.[56]$/.test(p)&&b===undefined){const n=data.plantas.fi
 // v182: o loendro ganhou uma poda em abril-maio; a poda anterior tem de continuar igual
 if(p==='loendro.poda'&&a.length===1){if(!Array.isArray(b)||![1,2].includes(b.length)||JSON.stringify(b[b.length-1])!==JSON.stringify(a[0]))err.push(p+': a poda depois da floração desapareceu ou mudou');return;}
 if(kind(a)!==kind(b)){err.push(`${p}: mudou de ${kind(a)} para ${kind(b)}`);return;}
+if(typeof a==='string'&&a.trim()&&!b.trim()){err.push(p+': o texto ficou vazio');return;}
 if(a&&typeof a==='object'){if(Array.isArray(a)){if(a.length!==b.length)err.push(`${p}: tamanho alterado`);else a.forEach((v,i)=>types(v,b[i],`${p}[${i}]`));}else for(const k of Object.keys(a))if(k!=='revisao'&&k!=='revisoes_anteriores')types(a[k],b[k],`${p}.${k}`);}}
 for(const x of data.plantas){const prev=oldBy.get(x.id);if(prev)for(const k of Object.keys(prev))if(!['revisao','revisoes_anteriores'].includes(k))types(prev[k],x[k],`${x.id}.${k}`);
 text(x.toxicidade,`${x.id}.toxicidade`,true,260);
