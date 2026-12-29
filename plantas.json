@@ -5856,7 +5856,7 @@
    "resistencia_geada": "A floração tardia, após a abertura dos gomos, reduz a exposição das flores a geadas de início da primavera, mas não elimina o risco: rebentos jovens e árvores recém-plantadas podem sofrer com geadas tardias. Plante em local abrigado dos ventos frios.",
    "exposicao": "Sol pleno; evite baixadas onde se acumule ar frio.",
    "autoctone": null,
-   "toxicidade": null,
+   "toxicidade": "Não coma dióspiros verdes que ainda apertam a boca, sobretudo em quantidade: podem causar vómitos e formar uma massa dura no estômago. Espere que fiquem bem moles. Se tiver dores de barriga fortes ou vómitos, procure ajuda médica.",
    "notas": {
     "podas": {},
     "enx": {
@@ -6219,16 +6219,28 @@
      }
     },
     "toxicidade": {
-     "estado": "provisorio",
-     "data_revisao": "2026-12-18",
+     "estado": "parcial",
+     "data_revisao": "2026-12-29",
      "alcance": {
-      "verificado": [],
-      "por_rever": [
+      "verificado": [
        "texto"
+      ],
+      "por_rever": [
+       "identificacao"
       ]
      },
-     "fontes": [],
-     "nota": "Campo sem avaliação documentada de toxicidade. Um valor nulo NÃO significa que a planta seja inofensiva. Verificar órgão vegetal, ingestão/contacto e risco para crianças e animais antes de qualquer uso.",
+     "fontes": [
+      {
+       "titulo": "UF IFAS — Dried Persimmon Fruit",
+       "url": "https://ask.ifas.ufl.edu/publication/HS1479",
+       "seccao": "Toxicidade / risco específico por espécie",
+       "consultado": "2026-12-29",
+       "sustenta": [
+        "texto"
+       ]
+      }
+     ],
+     "nota": "A fonte refere diospiros pouco maduros e a formação de diospyrobezoars; não apresenta todos os frutos maduros como tóxicos.",
      "adaptacao_local": {
       "estado": "provisoria",
       "nota": "Sem validação documental e observação datada na parcela de Santa Maria de Sardoura."
@@ -8892,16 +8904,28 @@
      "nota": "Estatuto ao nível da espécie na Flora-On; não prova identidade nem proveniência de exemplares cultivados."
     },
     "toxicidade": {
-     "estado": "provisorio",
-     "data_revisao": "2026-12-18",
+     "estado": "parcial",
+     "data_revisao": "2026-12-29",
      "alcance": {
-      "verificado": [],
-      "por_rever": [
+      "verificado": [
        "texto"
+      ],
+      "por_rever": [
+       "identificacao"
       ]
      },
-     "fontes": [],
-     "nota": "Campo sem avaliação documentada de toxicidade. Um valor nulo NÃO significa que a planta seja inofensiva. Verificar órgão vegetal, ingestão/contacto e risco para crianças e animais antes de qualquer uso.",
+     "fontes": [
+      {
+       "titulo": "APP4Future — Arbutus unedo",
+       "url": "https://app4future.org.uk/species/arbutus-unedo/",
+       "seccao": "Toxicidade / risco específico por espécie",
+       "consultado": "2026-12-29",
+       "sustenta": [
+        "texto"
+       ]
+      }
+     ],
+     "nota": "Avaliação de não toxicidade para pessoas e gado; não extrapolar a gatos/cães ou a preparações medicinais concentradas.",
      "adaptacao_local": {
       "estado": "provisoria",
       "nota": "Sem validação documental e observação datada na parcela de Santa Maria de Sardoura."
@@ -20451,16 +20475,28 @@
      "nota": "Estatuto ao nível da espécie na Flora-On; não prova identidade nem proveniência de exemplares cultivados."
     },
     "toxicidade": {
-     "estado": "provisorio",
-     "data_revisao": "2026-12-18",
+     "estado": "parcial",
+     "data_revisao": "2026-12-29",
      "alcance": {
-      "verificado": [],
-      "por_rever": [
+      "verificado": [
        "texto"
+      ],
+      "por_rever": [
+       "identificacao"
       ]
      },
-     "fontes": [],
-     "nota": "Campo sem avaliação documentada de toxicidade. Um valor nulo NÃO significa que a planta seja inofensiva. Verificar órgão vegetal, ingestão/contacto e risco para crianças e animais antes de qualquer uso.",
+     "fontes": [
+      {
+       "titulo": "APP4Future — Alnus glutinosa",
+       "url": "https://app4future.org.uk/species/alnus-glutinosa/",
+       "seccao": "Toxicidade / risco específico por espécie",
+       "consultado": "2026-12-29",
+       "sustenta": [
+        "texto"
+       ]
+      }
+     ],
+     "nota": "A avaliação refere pessoas e gado; não demonstra segurança irrestrita para todos os animais e produtos.",
      "adaptacao_local": {
       "estado": "provisoria",
       "nota": "Sem validação documental e observação datada na parcela de Santa Maria de Sardoura."
@@ -32831,16 +32867,28 @@
      }
     },
     "toxicidade": {
-     "estado": "provisorio",
-     "data_revisao": "2026-12-18",
+     "estado": "parcial",
+     "data_revisao": "2026-12-29",
      "alcance": {
-      "verificado": [],
-      "por_rever": [
+      "verificado": [
        "texto"
+      ],
+      "por_rever": [
+       "identificacao"
       ]
      },
-     "fontes": [],
-     "nota": "Campo sem avaliação documentada de toxicidade. Um valor nulo NÃO significa que a planta seja inofensiva. Verificar órgão vegetal, ingestão/contacto e risco para crianças e animais antes de qualquer uso.",
+     "fontes": [
+      {
+       "titulo": "APP4Future — Tilia platyphyllos",
+       "url": "https://app4future.org.uk/species/tilia-platyphyllos/",
+       "seccao": "Toxicidade / risco específico por espécie",
+       "consultado": "2026-12-29",
+       "sustenta": [
+        "texto"
+       ]
+      }
+     ],
+     "nota": "A avaliação refere pessoas e gado; a ASPCA lista Tilia americana, não a espécie da ficha. Não extrapolar essa ficha ASPCA.",
      "adaptacao_local": {
       "estado": "provisoria",
       "nota": "Sem validação documental e observação datada na parcela de Santa Maria de Sardoura."
@@ -65474,7 +65522,7 @@
   {
    "tipo_lua": "a",
    "autoctone": true,
-   "toxicidade": null,
+   "toxicidade": "Não mastigue nem triture as sementes: contêm pequenas quantidades de cianeto. A polpa madura é comestível; retire as sementes ao preparar os frutos. Se alguém comer muitas sementes ou se sentir mal, ligue para o CIAV (800 250 250).",
    "categoria": "florestal",
    "id": "sorveira",
    "nome": "Sorveira",
@@ -65867,16 +65915,28 @@
      }
     },
     "toxicidade": {
-     "estado": "provisorio",
-     "data_revisao": "2026-12-18",
+     "estado": "parcial",
+     "data_revisao": "2026-12-29",
      "alcance": {
-      "verificado": [],
-      "por_rever": [
+      "verificado": [
        "texto"
+      ],
+      "por_rever": [
+       "identificacao"
       ]
      },
-     "fontes": [],
-     "nota": "Campo sem avaliação documentada de toxicidade. Um valor nulo NÃO significa que a planta seja inofensiva. Verificar órgão vegetal, ingestão/contacto e risco para crianças e animais antes de qualquer uso.",
+     "fontes": [
+      {
+       "titulo": "APP4Future — Torminalis glaberrima (sin. Sorbus torminalis)",
+       "url": "https://app4future.org.uk/species/torminalis-glaberrima/",
+       "seccao": "Toxicidade / risco específico por espécie",
+       "consultado": "2026-12-29",
+       "sustenta": [
+        "texto"
+       ]
+      }
+     ],
+     "nota": "A fonte especifica sementes com pequenas quantidades de cianeto; não prova toxicidade de consumo habitual da polpa. Sinónimo botânico explícito. A mesma página classifica a planta como não tóxica para pessoas e gado e o fruto como comestível; o aviso é só para as sementes.",
      "adaptacao_local": {
       "estado": "provisoria",
       "nota": "Sem validação documental e observação datada na parcela de Santa Maria de Sardoura."
@@ -66813,7 +66873,7 @@
   {
    "tipo_lua": "a",
    "autoctone": true,
-   "toxicidade": null,
+   "toxicidade": "Os frutos são considerados ornamentais e não se devem comer. Mantenha-os fora do alcance de crianças e animais de companhia, e use luvas ao mexer na planta.",
    "categoria": "florestal",
    "id": "pereira_brava",
    "nome": "Pereira-brava",
@@ -67158,16 +67218,28 @@
      }
     },
     "toxicidade": {
-     "estado": "provisorio",
-     "data_revisao": "2026-12-18",
+     "estado": "parcial",
+     "data_revisao": "2026-12-29",
      "alcance": {
-      "verificado": [],
-      "por_rever": [
+      "verificado": [
        "texto"
+      ],
+      "por_rever": [
+       "identificacao"
       ]
      },
-     "fontes": [],
-     "nota": "Campo sem avaliação documentada de toxicidade. Um valor nulo NÃO significa que a planta seja inofensiva. Verificar órgão vegetal, ingestão/contacto e risco para crianças e animais antes de qualquer uso.",
+     "fontes": [
+      {
+       "titulo": "RHS — Pyrus cordata",
+       "url": "https://www.rhs.org.uk/plants/80716/pyrus-cordata/details",
+       "seccao": "Toxicidade / risco específico por espécie",
+       "consultado": "2026-12-29",
+       "sustenta": [
+        "texto"
+       ]
+      }
+     ],
+     "nota": "Aviso baseado no campo Potentially harmful da RHS. A RHS recomenda luvas e estende o aviso aos animais de companhia. Não foi encontrada confirmação de cianeto nas sementes desta espécie.",
      "adaptacao_local": {
       "estado": "provisoria",
       "nota": "Sem validação documental e observação datada na parcela de Santa Maria de Sardoura."

@@ -1,0 +1,421 @@
+{
+ "versao": "v190",
+ "base_commit": "7636b1e",
+ "cache": "agenda-v190",
+ "data_consulta": "2026-12-29",
+ "base_sha256": "88ce489a923695abe26a536c960f9540c121871245a57577c1f50dc54684742d",
+ "tratamentos_sha256": "1020a02c6a8b4c5b800a15d39ce695b7733c9f65324dee115f5a7c9cf8a83eb6",
+ "calendario_sha256": "d63886805448c0d804a872d436e5a532c505620a21338e5466c5adf78f77518e",
+ "output_sha256": "404487634df76dc0e6413a61fa339de32851160098fa2878d25887da8d72bac0",
+ "fichas": [
+  {
+   "nome": "Diospireiro",
+   "id": "diospireiro",
+   "nome_cientifico": "Diospyros kaki",
+   "resultado": "A",
+   "toxicidade_antes": null,
+   "toxicidade_depois": "Não coma dióspiros verdes que ainda apertam a boca, sobretudo em quantidade: podem causar vómitos e formar uma massa dura no estômago. Espere que fiquem bem moles. Se tiver dores de barriga fortes ou vómitos, procure ajuda médica.",
+   "frase_literal": "avoid the toxicity of unripe persimmons by waiting until they are fully ripe before consumption",
+   "nota_tecnica": "A fonte refere diospiros pouco maduros e a formação de diospyrobezoars; não apresenta todos os frutos maduros como tóxicos.",
+   "fonte": {
+    "titulo": "UF IFAS — Dried Persimmon Fruit",
+    "url": "https://ask.ifas.ufl.edu/publication/HS1479",
+    "seccao": "Toxicidade / risco específico por espécie",
+    "consultado": "2026-12-29",
+    "sustenta": [
+     "texto"
+    ]
+   }
+  },
+  {
+   "nome": "Feijoa",
+   "id": "feijoa",
+   "nome_cientifico": "Acca sellowiana",
+   "resultado": "C",
+   "toxicidade_antes": null,
+   "toxicidade_depois": null,
+   "frase_literal": "não lido",
+   "nota_tecnica": "Não foi encontrada avaliação direta suficiente da toxicidade da espécie nos recursos consultados; o valor null não indica segurança."
+  },
+  {
+   "nome": "Medronheiro",
+   "id": "medronheiro",
+   "nome_cientifico": "Arbutus unedo",
+   "resultado": "B",
+   "toxicidade_antes": null,
+   "toxicidade_depois": null,
+   "frase_literal": "Human Toxicity: Non-toxic; Livestock Toxicity: Non-toxic",
+   "nota_tecnica": "Avaliação de não toxicidade para pessoas e gado; não extrapolar a gatos/cães ou a preparações medicinais concentradas.",
+   "fonte": {
+    "titulo": "APP4Future — Arbutus unedo",
+    "url": "https://app4future.org.uk/species/arbutus-unedo/",
+    "seccao": "Toxicidade / risco específico por espécie",
+    "consultado": "2026-12-29",
+    "sustenta": [
+     "texto"
+    ]
+   }
+  },
+  {
+   "nome": "Oliveira",
+   "id": "oliveira",
+   "nome_cientifico": "Olea europaea",
+   "resultado": "C",
+   "toxicidade_antes": null,
+   "toxicidade_depois": null,
+   "frase_literal": "não lido",
+   "nota_tecnica": "Não foi encontrada avaliação direta suficiente da toxicidade da espécie nos recursos consultados; o valor null não indica segurança."
+  },
+  {
+   "nome": "Framboeseira",
+   "id": "framboeseira",
+   "nome_cientifico": "Rubus idaeus",
+   "resultado": "C",
+   "toxicidade_antes": null,
+   "toxicidade_depois": null,
+   "frase_literal": "não lido",
+   "nota_tecnica": "Não foi encontrada avaliação direta suficiente da toxicidade da espécie nos recursos consultados; o valor null não indica segurança."
+  },
+  {
+   "nome": "Groselheira",
+   "id": "groselheira",
+   "nome_cientifico": "Ribes rubrum",
+   "resultado": "C",
+   "toxicidade_antes": null,
+   "toxicidade_depois": null,
+   "frase_literal": "não lido",
+   "nota_tecnica": "Não foi encontrada avaliação direta suficiente da toxicidade da espécie nos recursos consultados; o valor null não indica segurança."
+  },
+  {
+   "nome": "Mirtilo",
+   "id": "mirtilo",
+   "nome_cientifico": "Vaccinium corymbosum",
+   "resultado": "C",
+   "toxicidade_antes": null,
+   "toxicidade_depois": null,
+   "frase_literal": "não lido",
+   "nota_tecnica": "Não foi encontrada avaliação direta suficiente da toxicidade da espécie nos recursos consultados; o valor null não indica segurança."
+  },
+  {
+   "nome": "Amieiro",
+   "id": "amieiro",
+   "nome_cientifico": "Alnus glutinosa",
+   "resultado": "B",
+   "toxicidade_antes": null,
+   "toxicidade_depois": null,
+   "frase_literal": "Human Toxicity: Non-toxic; Livestock Toxicity: Non-toxic",
+   "nota_tecnica": "A avaliação refere pessoas e gado; não demonstra segurança irrestrita para todos os animais e produtos.",
+   "fonte": {
+    "titulo": "APP4Future — Alnus glutinosa",
+    "url": "https://app4future.org.uk/species/alnus-glutinosa/",
+    "seccao": "Toxicidade / risco específico por espécie",
+    "consultado": "2026-12-29",
+    "sustenta": [
+     "texto"
+    ]
+   }
+  },
+  {
+   "nome": "Árvore-de-ferro",
+   "id": "arvore_ferro",
+   "nome_cientifico": "Parrotia persica",
+   "resultado": "C",
+   "toxicidade_antes": null,
+   "toxicidade_depois": null,
+   "frase_literal": "não lido",
+   "nota_tecnica": "Não foi encontrada avaliação direta suficiente da toxicidade da espécie nos recursos consultados; o valor null não indica segurança."
+  },
+  {
+   "nome": "Choupo",
+   "id": "choupo",
+   "nome_cientifico": "Populus spp.",
+   "resultado": "C",
+   "toxicidade_antes": null,
+   "toxicidade_depois": null,
+   "frase_literal": "não lido",
+   "nota_tecnica": "Não foi encontrada avaliação direta suficiente da toxicidade da espécie nos recursos consultados; o valor null não indica segurança."
+  },
+  {
+   "nome": "Corniso-japonês",
+   "id": "cornus_kousa",
+   "nome_cientifico": "Cornus kousa",
+   "resultado": "C",
+   "toxicidade_antes": null,
+   "toxicidade_depois": null,
+   "frase_literal": "não lido",
+   "nota_tecnica": "Não foi encontrada avaliação direta suficiente da toxicidade da espécie nos recursos consultados; o valor null não indica segurança."
+  },
+  {
+   "nome": "Liquidâmbar",
+   "id": "liquidambar",
+   "nome_cientifico": "Liquidambar styraciflua",
+   "resultado": "C",
+   "toxicidade_antes": null,
+   "toxicidade_depois": null,
+   "frase_literal": "não lido",
+   "nota_tecnica": "Não foi encontrada avaliação direta suficiente da toxicidade da espécie nos recursos consultados; o valor null não indica segurança."
+  },
+  {
+   "nome": "Plátano",
+   "id": "platano",
+   "nome_cientifico": "Platanus × hispanica",
+   "resultado": "C",
+   "toxicidade_antes": null,
+   "toxicidade_depois": null,
+   "frase_literal": "não lido",
+   "nota_tecnica": "Não foi encontrada avaliação direta suficiente da toxicidade da espécie nos recursos consultados; o valor null não indica segurança."
+  },
+  {
+   "nome": "Salgueiro-cinzento",
+   "id": "salgueiro_cinzento",
+   "nome_cientifico": "Salix atrocinerea",
+   "resultado": "C",
+   "toxicidade_antes": null,
+   "toxicidade_depois": null,
+   "frase_literal": "não lido",
+   "nota_tecnica": "Não foi encontrada avaliação direta suficiente da toxicidade da espécie nos recursos consultados; o valor null não indica segurança."
+  },
+  {
+   "nome": "Stewartia",
+   "id": "stewartia",
+   "nome_cientifico": "Stewartia pseudocamellia",
+   "resultado": "C",
+   "toxicidade_antes": null,
+   "toxicidade_depois": null,
+   "frase_literal": "não lido",
+   "nota_tecnica": "Não foi encontrada avaliação direta suficiente da toxicidade da espécie nos recursos consultados; o valor null não indica segurança."
+  },
+  {
+   "nome": "Tília",
+   "id": "tilia",
+   "nome_cientifico": "Tilia platyphyllos",
+   "resultado": "B",
+   "toxicidade_antes": null,
+   "toxicidade_depois": null,
+   "frase_literal": "Human Toxicity: Non-toxic; Livestock Toxicity: Non-toxic",
+   "nota_tecnica": "A avaliação refere pessoas e gado; a ASPCA lista Tilia americana, não a espécie da ficha. Não extrapolar essa ficha ASPCA.",
+   "fonte": {
+    "titulo": "APP4Future — Tilia platyphyllos",
+    "url": "https://app4future.org.uk/species/tilia-platyphyllos/",
+    "seccao": "Toxicidade / risco específico por espécie",
+    "consultado": "2026-12-29",
+    "sustenta": [
+     "texto"
+    ]
+   }
+  },
+  {
+   "nome": "Vidoeiro",
+   "id": "vidoeiro",
+   "nome_cientifico": "Betula pubescens",
+   "resultado": "C",
+   "toxicidade_antes": null,
+   "toxicidade_depois": null,
+   "frase_literal": "não lido",
+   "nota_tecnica": "Não foi encontrada avaliação direta suficiente da toxicidade da espécie nos recursos consultados; o valor null não indica segurança."
+  },
+  {
+   "nome": "Hamamélis",
+   "id": "hamamelis",
+   "nome_cientifico": "Hamamelis spp.",
+   "resultado": "C",
+   "toxicidade_antes": null,
+   "toxicidade_depois": null,
+   "frase_literal": "não lido",
+   "nota_tecnica": "Não foi encontrada avaliação direta suficiente da toxicidade da espécie nos recursos consultados; o valor null não indica segurança."
+  },
+  {
+   "nome": "Osmanto",
+   "id": "osmanto",
+   "nome_cientifico": "Osmanthus spp.",
+   "resultado": "C",
+   "toxicidade_antes": null,
+   "toxicidade_depois": null,
+   "frase_literal": "não lido",
+   "nota_tecnica": "Não foi encontrada avaliação direta suficiente da toxicidade da espécie nos recursos consultados; o valor null não indica segurança."
+  },
+  {
+   "nome": "Quaresmeira",
+   "id": "quaresmeira",
+   "nome_cientifico": "Tibouchina urvilleana",
+   "resultado": "C",
+   "toxicidade_antes": null,
+   "toxicidade_depois": null,
+   "frase_literal": "não lido",
+   "nota_tecnica": "Não foi encontrada avaliação direta suficiente da toxicidade da espécie nos recursos consultados; o valor null não indica segurança."
+  },
+  {
+   "nome": "Tamargueira",
+   "id": "tamargueira",
+   "nome_cientifico": "Tamarix spp.",
+   "resultado": "C",
+   "toxicidade_antes": null,
+   "toxicidade_depois": null,
+   "frase_literal": "não lido",
+   "nota_tecnica": "Não foi encontrada avaliação direta suficiente da toxicidade da espécie nos recursos consultados; o valor null não indica segurança."
+  },
+  {
+   "nome": "Melancia",
+   "id": "melancia",
+   "nome_cientifico": "Citrullus lanatus",
+   "resultado": "C",
+   "toxicidade_antes": null,
+   "toxicidade_depois": null,
+   "frase_literal": "não lido",
+   "nota_tecnica": "Não foi encontrada avaliação direta suficiente da toxicidade da espécie nos recursos consultados; o valor null não indica segurança."
+  },
+  {
+   "nome": "Magnólia-pepino",
+   "id": "magnolia_acuminata",
+   "nome_cientifico": "Magnolia acuminata",
+   "resultado": "C",
+   "toxicidade_antes": null,
+   "toxicidade_depois": null,
+   "frase_literal": "não lido",
+   "nota_tecnica": "Não foi encontrada avaliação direta suficiente da toxicidade da espécie nos recursos consultados; o valor null não indica segurança."
+  },
+  {
+   "nome": "Choupo-negro",
+   "id": "choupo_negro",
+   "nome_cientifico": "Populus nigra",
+   "resultado": "C",
+   "toxicidade_antes": null,
+   "toxicidade_depois": null,
+   "frase_literal": "não lido",
+   "nota_tecnica": "Não foi encontrada avaliação direta suficiente da toxicidade da espécie nos recursos consultados; o valor null não indica segurança."
+  },
+  {
+   "nome": "Choupo-branco",
+   "id": "choupo_branco",
+   "nome_cientifico": "Populus alba",
+   "resultado": "C",
+   "toxicidade_antes": null,
+   "toxicidade_depois": null,
+   "frase_literal": "não lido",
+   "nota_tecnica": "Não foi encontrada avaliação direta suficiente da toxicidade da espécie nos recursos consultados; o valor null não indica segurança."
+  },
+  {
+   "nome": "Choupo-tremedor",
+   "id": "choupo_tremedor",
+   "nome_cientifico": "Populus tremula",
+   "resultado": "C",
+   "toxicidade_antes": null,
+   "toxicidade_depois": null,
+   "frase_literal": "não lido",
+   "nota_tecnica": "Não foi encontrada avaliação direta suficiente da toxicidade da espécie nos recursos consultados; o valor null não indica segurança."
+  },
+  {
+   "nome": "Sorveira",
+   "id": "sorveira",
+   "nome_cientifico": "Sorbus torminalis",
+   "resultado": "A",
+   "toxicidade_antes": null,
+   "toxicidade_depois": "Não mastigue nem triture as sementes: contêm pequenas quantidades de cianeto. A polpa madura é comestível; retire as sementes ao preparar os frutos. Se alguém comer muitas sementes ou se sentir mal, ligue para o CIAV (800 250 250).",
+   "frase_literal": "Seeds contain small quantities of hydrogen cyanide.",
+   "nota_tecnica": "A fonte especifica sementes com pequenas quantidades de cianeto; não prova toxicidade de consumo habitual da polpa. Sinónimo botânico explícito. A mesma página classifica a planta como não tóxica para pessoas e gado e o fruto como comestível; o aviso é só para as sementes.",
+   "fonte": {
+    "titulo": "APP4Future — Torminalis glaberrima (sin. Sorbus torminalis)",
+    "url": "https://app4future.org.uk/species/torminalis-glaberrima/",
+    "seccao": "Toxicidade / risco específico por espécie",
+    "consultado": "2026-12-29",
+    "sustenta": [
+     "texto"
+    ]
+   }
+  },
+  {
+   "nome": "Ulmeiro",
+   "id": "ulmeiro",
+   "nome_cientifico": "Ulmus minor",
+   "resultado": "C",
+   "toxicidade_antes": null,
+   "toxicidade_depois": null,
+   "frase_literal": "não lido",
+   "nota_tecnica": "Não foi encontrada avaliação direta suficiente da toxicidade da espécie nos recursos consultados; o valor null não indica segurança."
+  },
+  {
+   "nome": "Pereira-brava",
+   "id": "pereira_brava",
+   "nome_cientifico": "Pyrus cordata",
+   "resultado": "A",
+   "toxicidade_antes": null,
+   "toxicidade_depois": "Os frutos são considerados ornamentais e não se devem comer. Mantenha-os fora do alcance de crianças e animais de companhia, e use luvas ao mexer na planta.",
+   "frase_literal": "Fruit are ornamental - not to be eaten",
+   "nota_tecnica": "Aviso baseado no campo Potentially harmful da RHS. A RHS recomenda luvas e estende o aviso aos animais de companhia. Não foi encontrada confirmação de cianeto nas sementes desta espécie.",
+   "fonte": {
+    "titulo": "RHS — Pyrus cordata",
+    "url": "https://www.rhs.org.uk/plants/80716/pyrus-cordata/details",
+    "seccao": "Toxicidade / risco específico por espécie",
+    "consultado": "2026-12-29",
+    "sustenta": [
+     "texto"
+    ]
+   }
+  },
+  {
+   "nome": "Bordo-japonês",
+   "id": "bordo_japones",
+   "nome_cientifico": "Acer palmatum",
+   "resultado": "C",
+   "toxicidade_antes": null,
+   "toxicidade_depois": null,
+   "frase_literal": "não lido",
+   "nota_tecnica": "Não foi encontrada avaliação direta suficiente da toxicidade da espécie nos recursos consultados; o valor null não indica segurança."
+  },
+  {
+   "nome": "Freixo",
+   "id": "freixo",
+   "nome_cientifico": "Fraxinus angustifolia",
+   "resultado": "C",
+   "toxicidade_antes": null,
+   "toxicidade_depois": null,
+   "frase_literal": "não lido",
+   "nota_tecnica": "Não foi encontrada avaliação direta suficiente da toxicidade da espécie nos recursos consultados; o valor null não indica segurança."
+  },
+  {
+   "nome": "Pinheiro-manso",
+   "id": "pinheiro_manso",
+   "nome_cientifico": "Pinus pinea",
+   "resultado": "C",
+   "toxicidade_antes": null,
+   "toxicidade_depois": null,
+   "frase_literal": "não lido",
+   "nota_tecnica": "Não foi encontrada avaliação direta suficiente da toxicidade da espécie nos recursos consultados; o valor null não indica segurança."
+  },
+  {
+   "nome": "Pinheiro-bravo",
+   "id": "pinheiro_bravo",
+   "nome_cientifico": "Pinus pinaster",
+   "resultado": "C",
+   "toxicidade_antes": null,
+   "toxicidade_depois": null,
+   "frase_literal": "não lido",
+   "nota_tecnica": "Não foi encontrada avaliação direta suficiente da toxicidade da espécie nos recursos consultados; o valor null não indica segurança."
+  },
+  {
+   "nome": "Madeira-amarela",
+   "id": "cladrastis",
+   "nome_cientifico": "Cladrastis kentukea",
+   "resultado": "C",
+   "toxicidade_antes": null,
+   "toxicidade_depois": null,
+   "frase_literal": "não lido",
+   "nota_tecnica": "Não foi encontrada avaliação direta suficiente da toxicidade da espécie nos recursos consultados; o valor null não indica segurança."
+  },
+  {
+   "nome": "Olaia",
+   "id": "olaia",
+   "nome_cientifico": "Cercis siliquastrum",
+   "resultado": "C",
+   "toxicidade_antes": null,
+   "toxicidade_depois": null,
+   "frase_literal": "não lido",
+   "nota_tecnica": "Não foi encontrada avaliação direta suficiente da toxicidade da espécie nos recursos consultados; o valor null não indica segurança."
+  }
+ ],
+ "contagem": {
+  "A": 3,
+  "B": 3,
+  "C": 29
+ }
+}
