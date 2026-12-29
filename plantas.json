@@ -46609,16 +46609,28 @@
      "nota": "Documentação mais específica da cultura acrescentada à fonte geral. Valida apenas a técnica genérica de gestão da fertilidade/cobertura do solo, NÃO a necessidade concreta de adubo, doses, calendário nem todos os pormenores do texto herdado. Exige análise do solo e verificação das condições de Sardoura."
     },
     "floracao": {
-     "estado": "provisorio",
-     "data_revisao": "2026-12-18",
+     "estado": "parcial",
+     "data_revisao": "2026-12-29",
      "alcance": {
-      "verificado": [],
-      "por_rever": [
+      "verificado": [
        "texto"
+      ],
+      "por_rever": [
+       "meses"
       ]
      },
-     "fontes": [],
-     "nota": "Época e descrição de floração herdadas sem fonte específica verificada nesta ronda; antecipação ou atraso dependem da cultivar, exposição e meteorologia.",
+     "fontes": [
+      {
+       "titulo": "Revista Jardins — Roseiras",
+       "url": "https://revistajardins.pt/plantas/arbustos/nao-ha-rosas-sem-espinhos/",
+       "seccao": "Floração e colheita",
+       "consultado": "2026-12-29",
+       "sustenta": [
+        "texto"
+       ]
+      }
+     ],
+     "nota": "Documentada a afirmação visível no âmbito da fonte específica; a fenologia em Sardoura não foi validada. Fonte portuguesa confirma começo na primavera e a distinção entre variedades; não generalizar meses locais.",
      "adaptacao_local": {
       "estado": "provisoria",
       "nota": "Sem validação documental e observação datada na parcela de Santa Maria de Sardoura."
@@ -48582,16 +48594,28 @@
      }
     },
     "floracao": {
-     "estado": "provisorio",
-     "data_revisao": "2026-12-18",
+     "estado": "parcial",
+     "data_revisao": "2026-12-29",
      "alcance": {
-      "verificado": [],
-      "por_rever": [
+      "verificado": [
        "texto"
+      ],
+      "por_rever": [
+       "meses"
       ]
      },
-     "fontes": [],
-     "nota": "Época e descrição de floração herdadas sem fonte específica verificada nesta ronda; antecipação ou atraso dependem da cultivar, exposição e meteorologia.",
+     "fontes": [
+      {
+       "titulo": "RHS — Alface",
+       "url": "https://www.rhs.org.uk/vegetables/lettuce/grow-your-own",
+       "seccao": "Floração e colheita",
+       "consultado": "2026-12-29",
+       "sustenta": [
+        "texto"
+       ]
+      }
+     ],
+     "nota": "Documentada a afirmação visível no âmbito da fonte específica; a fenologia em Sardoura não foi validada. A página confirma colher antes de subir à flor; a produção de semente é finalidade distinta.",
      "adaptacao_local": {
       "estado": "provisoria",
       "nota": "Sem validação documental e observação datada na parcela de Santa Maria de Sardoura."
@@ -50554,16 +50578,28 @@
      }
     },
     "floracao": {
-     "estado": "provisorio",
-     "data_revisao": "2026-12-18",
+     "estado": "parcial",
+     "data_revisao": "2026-12-29",
      "alcance": {
-      "verificado": [],
-      "por_rever": [
+      "verificado": [
        "texto"
+      ],
+      "por_rever": [
+       "meses"
       ]
      },
-     "fontes": [],
-     "nota": "Época e descrição de floração herdadas sem fonte específica verificada nesta ronda; antecipação ou atraso dependem da cultivar, exposição e meteorologia.",
+     "fontes": [
+      {
+       "titulo": "RHS — Beterraba",
+       "url": "https://www.rhs.org.uk/vegetables/beetroot/grow-your-own",
+       "seccao": "Floração e colheita",
+       "consultado": "2026-12-29",
+       "sustenta": [
+        "texto"
+       ]
+      }
+     ],
+     "nota": "Documentada a afirmação visível no âmbito da fonte específica; a fenologia em Sardoura não foi validada. A subida à flor prejudica o engrossamento da raiz; produzir sementes exige deixar florir.",
      "adaptacao_local": {
       "estado": "provisoria",
       "nota": "Sem validação documental e observação datada na parcela de Santa Maria de Sardoura."
@@ -50903,16 +50939,28 @@
      }
     },
     "floracao": {
-     "estado": "provisorio",
-     "data_revisao": "2026-12-18",
+     "estado": "parcial",
+     "data_revisao": "2026-12-29",
      "alcance": {
-      "verificado": [],
-      "por_rever": [
+      "verificado": [
        "texto"
+      ],
+      "por_rever": [
+       "meses"
       ]
      },
-     "fontes": [],
-     "nota": "Época e descrição de floração herdadas sem fonte específica verificada nesta ronda; antecipação ou atraso dependem da cultivar, exposição e meteorologia.",
+     "fontes": [
+      {
+       "titulo": "RHS — Brócolos",
+       "url": "https://www.rhs.org.uk/vegetables/broccoli/grow-your-own",
+       "seccao": "Floração e colheita",
+       "consultado": "2026-12-29",
+       "sustenta": [
+        "texto"
+       ]
+      }
+     ],
+     "nota": "Documentada a afirmação visível no âmbito da fonte específica; a fenologia em Sardoura não foi validada. Recomendação diretamente validada.",
      "adaptacao_local": {
       "estado": "provisoria",
       "nota": "Sem validação documental e observação datada na parcela de Santa Maria de Sardoura."
@@ -51944,16 +51992,28 @@
      }
     },
     "floracao": {
-     "estado": "provisorio",
-     "data_revisao": "2026-12-18",
+     "estado": "parcial",
+     "data_revisao": "2026-12-29",
      "alcance": {
-      "verificado": [],
-      "por_rever": [
+      "verificado": [
        "texto"
+      ],
+      "por_rever": [
+       "meses"
       ]
      },
-     "fontes": [],
-     "nota": "Época e descrição de floração herdadas sem fonte específica verificada nesta ronda; antecipação ou atraso dependem da cultivar, exposição e meteorologia.",
+     "fontes": [
+      {
+       "titulo": "RHS — Chicory: grow your own",
+       "url": "https://www.rhs.org.uk/vegetables/chicory/grow-your-own",
+       "seccao": "Floração e colheita",
+       "consultado": "2026-12-29",
+       "sustenta": [
+        "texto"
+       ]
+      }
+     ],
+     "nota": "Documentada a afirmação visível no âmbito da fonte específica; a fenologia em Sardoura não foi validada. A página confirma o calor e a seca, e acrescenta o frio nas sementeiras precoces ao ar livre.",
      "adaptacao_local": {
       "estado": "provisoria",
       "nota": "Sem validação documental e observação datada na parcela de Santa Maria de Sardoura."
@@ -52659,16 +52719,28 @@
      }
     },
     "floracao": {
-     "estado": "provisorio",
-     "data_revisao": "2026-12-18",
+     "estado": "parcial",
+     "data_revisao": "2026-12-29",
      "alcance": {
-      "verificado": [],
-      "por_rever": [
+      "verificado": [
        "texto"
+      ],
+      "por_rever": [
+       "meses"
       ]
      },
-     "fontes": [],
-     "nota": "Época e descrição de floração herdadas sem fonte específica verificada nesta ronda; antecipação ou atraso dependem da cultivar, exposição e meteorologia.",
+     "fontes": [
+      {
+       "titulo": "RHS — Couve-flor",
+       "url": "https://www.rhs.org.uk/vegetables/cauliflower/grow-your-own",
+       "seccao": "Floração e colheita",
+       "consultado": "2026-12-29",
+       "sustenta": [
+        "texto"
+       ]
+      }
+     ],
+     "nota": "Documentada a afirmação visível no âmbito da fonte específica; a fenologia em Sardoura não foi validada. A cabeça é um conjunto de botões florais imaturos e fechados.",
      "adaptacao_local": {
       "estado": "provisoria",
       "nota": "Sem validação documental e observação datada na parcela de Santa Maria de Sardoura."
@@ -53090,16 +53162,28 @@
      }
     },
     "floracao": {
-     "estado": "provisorio",
-     "data_revisao": "2026-12-18",
+     "estado": "parcial",
+     "data_revisao": "2026-12-29",
      "alcance": {
-      "verificado": [],
-      "por_rever": [
+      "verificado": [
        "texto"
+      ],
+      "por_rever": [
+       "meses"
       ]
      },
-     "fontes": [],
-     "nota": "Época e descrição de floração herdadas sem fonte específica verificada nesta ronda; antecipação ou atraso dependem da cultivar, exposição e meteorologia.",
+     "fontes": [
+      {
+       "titulo": "RHS — Couve-galega",
+       "url": "https://www.rhs.org.uk/vegetables/kale/grow-your-own",
+       "seccao": "Floração e colheita",
+       "consultado": "2026-12-29",
+       "sustenta": [
+        "texto"
+       ]
+      }
+     ],
+     "nota": "Documentada a afirmação visível no âmbito da fonte específica; a fenologia em Sardoura não foi validada. A colheita das folhas dura até à floração, no segundo ano.",
      "adaptacao_local": {
       "estado": "provisoria",
       "nota": "Sem validação documental e observação datada na parcela de Santa Maria de Sardoura."
@@ -54615,16 +54699,28 @@
      }
     },
     "floracao": {
-     "estado": "provisorio",
-     "data_revisao": "2026-12-18",
+     "estado": "parcial",
+     "data_revisao": "2026-12-29",
      "alcance": {
-      "verificado": [],
-      "por_rever": [
+      "verificado": [
        "texto"
+      ],
+      "por_rever": [
+       "meses"
       ]
      },
-     "fontes": [],
-     "nota": "Época e descrição de floração herdadas sem fonte específica verificada nesta ronda; antecipação ou atraso dependem da cultivar, exposição e meteorologia.",
+     "fontes": [
+      {
+       "titulo": "RHS — Endívia",
+       "url": "https://www.rhs.org.uk/vegetables/endive/grow-your-own",
+       "seccao": "Floração e colheita",
+       "consultado": "2026-12-29",
+       "sustenta": [
+        "texto"
+       ]
+      }
+     ],
+     "nota": "Documentada a afirmação visível no âmbito da fonte específica; a fenologia em Sardoura não foi validada. A fonte específica confirma antecipação por calor ou seca e fim da colheita.",
      "adaptacao_local": {
       "estado": "provisoria",
       "nota": "Sem validação documental e observação datada na parcela de Santa Maria de Sardoura."
@@ -54909,16 +55005,28 @@
      }
     },
     "floracao": {
-     "estado": "provisorio",
-     "data_revisao": "2026-12-18",
+     "estado": "parcial",
+     "data_revisao": "2026-12-29",
      "alcance": {
-      "verificado": [],
-      "por_rever": [
+      "verificado": [
        "texto"
+      ],
+      "por_rever": [
+       "meses"
       ]
      },
-     "fontes": [],
-     "nota": "Época e descrição de floração herdadas sem fonte específica verificada nesta ronda; antecipação ou atraso dependem da cultivar, exposição e meteorologia.",
+     "fontes": [
+      {
+       "titulo": "RHS — Ervilha",
+       "url": "https://www.rhs.org.uk/vegetables/peas/grow-your-own",
+       "seccao": "Floração e colheita",
+       "consultado": "2026-12-29",
+       "sustenta": [
+        "texto"
+       ]
+      }
+     ],
+     "nota": "Documentada a afirmação visível no âmbito da fonte específica; a fenologia em Sardoura não foi validada. Confirma que floração precede enchimento das vagens; época dependente da sementeira é inferência agrícola não datada.",
      "adaptacao_local": {
       "estado": "provisoria",
       "nota": "Sem validação documental e observação datada na parcela de Santa Maria de Sardoura."
@@ -55610,16 +55718,28 @@
      }
     },
     "floracao": {
-     "estado": "provisorio",
-     "data_revisao": "2026-12-18",
+     "estado": "parcial",
+     "data_revisao": "2026-12-29",
      "alcance": {
-      "verificado": [],
-      "por_rever": [
+      "verificado": [
        "texto"
+      ],
+      "por_rever": [
+       "meses"
       ]
      },
-     "fontes": [],
-     "nota": "Época e descrição de floração herdadas sem fonte específica verificada nesta ronda; antecipação ou atraso dependem da cultivar, exposição e meteorologia.",
+     "fontes": [
+      {
+       "titulo": "RHS — Espinafre",
+       "url": "https://www.rhs.org.uk/vegetables/spinach/grow-your-own",
+       "seccao": "Floração e colheita",
+       "consultado": "2026-12-29",
+       "sustenta": [
+        "texto"
+       ]
+      }
+     ],
+     "nota": "Documentada a afirmação visível no âmbito da fonte específica; a fenologia em Sardoura não foi validada. Comprova perda de qualidade após emissão floral; calor e seca são fatores de subida à flor.",
      "adaptacao_local": {
       "estado": "provisoria",
       "nota": "Sem validação documental e observação datada na parcela de Santa Maria de Sardoura."
@@ -56215,16 +56335,28 @@
      }
     },
     "floracao": {
-     "estado": "provisorio",
-     "data_revisao": "2026-12-18",
+     "estado": "parcial",
+     "data_revisao": "2026-12-29",
      "alcance": {
-      "verificado": [],
-      "por_rever": [
+      "verificado": [
        "texto"
+      ],
+      "por_rever": [
+       "meses"
       ]
      },
-     "fontes": [],
-     "nota": "Época e descrição de floração herdadas sem fonte específica verificada nesta ronda; antecipação ou atraso dependem da cultivar, exposição e meteorologia.",
+     "fontes": [
+      {
+       "titulo": "RHS — Feijão",
+       "url": "https://www.rhs.org.uk/vegetables/french-beans/grow-your-own",
+       "seccao": "Floração e colheita",
+       "consultado": "2026-12-29",
+       "sustenta": [
+        "texto"
+       ]
+      }
+     ],
+     "nota": "Documentada a afirmação visível no âmbito da fonte específica; a fenologia em Sardoura não foi validada. A página menciona flores e vagens na sequência de crescimento.",
      "adaptacao_local": {
       "estado": "provisoria",
       "nota": "Sem validação documental e observação datada na parcela de Santa Maria de Sardoura."
@@ -57528,16 +57660,28 @@
      }
     },
     "floracao": {
-     "estado": "provisorio",
-     "data_revisao": "2026-12-18",
+     "estado": "parcial",
+     "data_revisao": "2026-12-29",
      "alcance": {
-      "verificado": [],
-      "por_rever": [
+      "verificado": [
        "texto"
+      ],
+      "por_rever": [
+       "meses"
       ]
      },
-     "fontes": [],
-     "nota": "Época e descrição de floração herdadas sem fonte específica verificada nesta ronda; antecipação ou atraso dependem da cultivar, exposição e meteorologia.",
+     "fontes": [
+      {
+       "titulo": "RHS — Nabo e nabiças",
+       "url": "https://www.rhs.org.uk/vegetables/turnips/grow-your-own",
+       "seccao": "Floração e colheita",
+       "consultado": "2026-12-29",
+       "sustenta": [
+        "texto"
+       ]
+      }
+     ],
+     "nota": "Documentada a afirmação visível no âmbito da fonte específica; a fenologia em Sardoura não foi validada. Confirma a perda de crescimento da raiz com subida à flor; semente exige produção de flor.",
      "adaptacao_local": {
       "estado": "provisoria",
       "nota": "Sem validação documental e observação datada na parcela de Santa Maria de Sardoura."
@@ -57910,16 +58054,28 @@
      }
     },
     "floracao": {
-     "estado": "provisorio",
-     "data_revisao": "2026-12-18",
+     "estado": "parcial",
+     "data_revisao": "2026-12-29",
      "alcance": {
-      "verificado": [],
-      "por_rever": [
+      "verificado": [
        "texto"
+      ],
+      "por_rever": [
+       "meses"
       ]
      },
-     "fontes": [],
-     "nota": "Época e descrição de floração herdadas sem fonte específica verificada nesta ronda; antecipação ou atraso dependem da cultivar, exposição e meteorologia.",
+     "fontes": [
+      {
+       "titulo": "RHS — Pepino",
+       "url": "https://www.rhs.org.uk/vegetables/cucumbers/grow-your-own",
+       "seccao": "Floração e colheita",
+       "consultado": "2026-12-29",
+       "sustenta": [
+        "texto"
+       ]
+      }
+     ],
+     "nota": "Documentada a afirmação visível no âmbito da fonte específica; a fenologia em Sardoura não foi validada. Variedades de estufa e exterior diferem nas flores e na necessidade de polinização.",
      "adaptacao_local": {
       "estado": "provisoria",
       "nota": "Sem validação documental e observação datada na parcela de Santa Maria de Sardoura."
